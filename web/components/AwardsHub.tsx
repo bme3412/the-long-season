@@ -1,4 +1,5 @@
 "use client";
+import { track } from "@/lib/track";
 import * as d3 from "d3";
 import { useMemo, useState } from "react";
 import { cellColor } from "@/lib/color";
@@ -79,7 +80,7 @@ export default function AwardsHub() {
 
       <div className="award-strip only-sm-flex" role="tablist" aria-label="Award">
         {GROUPS.flatMap(([, keys]) => keys).filter((k) => awards[k]).map((k) => (
-          <button key={k} role="tab" aria-pressed={award === k} onClick={() => setAward(k)}>{awards[k].short}</button>
+          <button key={k} role="tab" aria-pressed={award === k} onClick={() => { setAward(k); track("Award tab", { award: k }); }}>{awards[k].short}</button>
         ))}
       </div>
       <div className="award-nav" role="tablist" aria-label="Award">
@@ -88,7 +89,7 @@ export default function AwardsHub() {
             <span className="lbl">{g}</span>
             <div className="seg">
               {keys.filter((k) => awards[k]).map((k) => (
-                <button key={k} role="tab" aria-pressed={award === k} onClick={() => setAward(k)}>{awards[k].short}</button>
+                <button key={k} role="tab" aria-pressed={award === k} onClick={() => { setAward(k); track("Award tab", { award: k }); }}>{awards[k].short}</button>
               ))}
             </div>
           </div>
@@ -98,7 +99,7 @@ export default function AwardsHub() {
           <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Find a player…" aria-label="Find a player" />
           {matches.length > 0 && (
             <ul className="search-results">
-              {matches.map((p) => <li key={p.id}><a href={`/players/${p.slug}/`}>{p.name} <span className="muted">{p.team_name}</span></a></li>)}
+              {matches.map((p) => <li key={p.id}><a href={`/players/${p.slug}/`} onClick={() => track("Player search result", { player: p.slug })}>{p.name} <span className="muted">{p.team_name}</span></a></li>)}
             </ul>
           )}
         </div>

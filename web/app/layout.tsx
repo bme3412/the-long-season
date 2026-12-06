@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { IBM_Plex_Sans_Condensed, Source_Serif_4 } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 const serif = Source_Serif_4({ subsets: ["latin"], variable: "--serif", display: "swap", style: ["normal", "italic"] });
@@ -30,6 +31,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             No affiliation with the NBA. Team marks belong to their owners.
           </p>
         </footer>
+        <Analytics />
       </body>
     </html>
   );

@@ -1,4 +1,5 @@
 "use client";
+import { track } from "@/lib/track";
 import * as d3 from "d3";
 import { useMemo, useState } from "react";
 import { fmtDate, pctLong } from "@/lib/format";
@@ -29,7 +30,7 @@ export default function ChampionshipRace({ history, snap, selectedDate }: { hist
         <div className="ctl seg">
           <span className="lbl">Show</span>
           {VIEWS.map((v) => (
-            <button key={v.key} aria-pressed={view === v.key} onClick={() => setView(v.key)}>{v.label}</button>
+            <button key={v.key} aria-pressed={view === v.key} onClick={() => { setView(v.key); track("Season chart view", { view: v.key }); }}>{v.label}</button>
           ))}
         </div>
       </div>

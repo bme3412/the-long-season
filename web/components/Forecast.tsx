@@ -1,4 +1,5 @@
 "use client";
+import { track } from "@/lib/track";
 import { useMemo, useState } from "react";
 import { cellColor } from "@/lib/color";
 import { useJSON } from "@/lib/data";
@@ -77,27 +78,27 @@ export default function Forecast() {
         <div className="ctl seg">
           <span className="lbl">Conference</span>
           {(["all", "E", "W"] as const).map((k) => (
-            <button key={k} aria-pressed={conf === k} onClick={() => setConf(k)}>{k === "all" ? "All" : k === "E" ? "East" : "West"}</button>
+            <button key={k} aria-pressed={conf === k} onClick={() => { setConf(k); track("Conference filtered", { conference: k }); }}>{k === "all" ? "All" : k === "E" ? "East" : "West"}</button>
           ))}
         </div>
         <div className="ctl seg">
           <span className="lbl">Model</span>
           {(["blend", "elo"] as const).map((k) => (
-            <button key={k} aria-pressed={model === k} onClick={() => setModel(k)}>{MODEL_LABEL[k]}</button>
+            <button key={k} aria-pressed={model === k} onClick={() => { setModel(k); track("Model switched", { model: k }); }}>{MODEL_LABEL[k]}</button>
           ))}
         </div>
         <div className="ctl">
           <span className="lbl">Change since</span>
-          <select className="date-select" value={compare} onChange={(e) => setCompare(e.target.value as Compare)} aria-label="Compare with an earlier forecast">
+          <select className="date-select" value={compare} onChange={(e) => { setCompare(e.target.value as Compare); track("Comparison set", { since: e.target.value }); }} aria-label="Compare with an earlier forecast">
             {(Object.keys(COMPARE_LABEL) as Compare[]).map((k) => <option key={k} value={k}>{COMPARE_LABEL[k]}</option>)}
           </select>
         </div>
         <div className="ctl scrub">
           <span className="lbl">Forecast date</span>
           <input type="range" min={0} max={Math.max(0, timeline.length - 1)} value={tIdx < 0 ? timeline.length - 1 : tIdx}
-            onChange={(e) => { const d = timeline[Number(e.target.value)]; setDate(d === liveDate ? null : d); }}
+            onChange={(e) => { const d = timeline[Number(e.target.value)]; setDate(d === liveDate ? null : d); track("Forecast date changed", { via: "slider" }); }}
             aria-label="Scrub through forecast history" />
-          <select className="date-select" value={selDate ?? "latest"} onChange={(e) => setDate(e.target.value === "latest" ? null : e.target.value)} aria-label="Forecast date">
+          <select className="date-select" value={selDate ?? "latest"} onChange={(e) => { setDate(e.target.value === "latest" ? null : e.target.value); track("Forecast date changed", { via: "menu" }); }} aria-label="Forecast date">
             <option value="latest">Latest{liveDate ? ` · ${fmtDate(liveDate, { month: "short", day: "numeric" })}` : ""}</option>
             {d3group([...dates].filter((d) => !liveDate || d < liveDate).reverse()).map(([month, ds]) => (
               <optgroup key={month} label={month}>

@@ -1,4 +1,5 @@
 "use client";
+import { track } from "@/lib/track";
 import { Fragment, useMemo, useState } from "react";
 import { cellColor } from "@/lib/color";
 import { delta, pct, pctLong } from "@/lib/format";
@@ -81,12 +82,14 @@ export default function Matrix({
 
   const [shareState, setShareState] = useState<"idle" | "busy" | "copied" | "shared" | "downloaded" | "error">("idle");
   const onShare = async () => {
+    track("Copy image", { conference: conf });
     setShareState("busy");
     try {
       const replayDate = snap.run.replay ? snap.run.as_of : null;
       const res = await shareOrCopy(() => renderShareCard({ snap, rows, conf, replayDate }),
         `nba-forecast-${replayDate ?? snap.run.last_completed_date}${conf === "all" ? "" : "-" + conf.toLowerCase()}.png`);
       setShareState(res);
+      track("Copy image result", { result: res });
     } catch { setShareState("error"); }
     setTimeout(() => setShareState("idle"), 2400);
   };
@@ -141,7 +144,7 @@ export default function Matrix({
               <Fragment key={t.abbr}>
                 <tr
                   className={`team-row${isOpen ? " open" : ""}${cut ? " divider" : ""}`}
-                  onClick={() => setOpen(isOpen ? null : t.abbr)}
+                  onClick={() => { if (!isOpen) track("Team expanded", { team: t.abbr }); setOpen(isOpen ? null : t.abbr); }}
                   aria-expanded={isOpen}
                 >
                   <td className="team">
