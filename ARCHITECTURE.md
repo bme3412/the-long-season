@@ -107,6 +107,10 @@ create table historical_model_evaluations (model_version text, scope text, seaso
 | Forecast runs (`data/forecasts/<model>/<run_id>/forecast.json`, `runs.jsonl`) | Git, insert-only | Yes | ~75 KB per run; ≈0.3–0.6 MB/day uncompressed, ~0.1 MB/day packed |
 | Per-simulation arrays (`sims.npz`) | Written during the run, **never committed** | No | ~2.5 MB per run (would be >1 GB/season in git) |
 | Published site data (`web/public/data/`) | Git → Vercel static files | Yes | ≈40 MB of snapshots by the end of the season |
+| Raw box scores (`data/raw/espn/summary/`) | Local disk + private Actions cache | No | ≈90 MB once, then ~15 games/day |
+| Player tables (`data/normalized/player_games/<season>.parquet`, `players.parquet`, `awards.parquet`) | Git | Yes (facts) | ~0.6 MB per season; finished seasons never change, only the current season file (~0.2 MB now) is rewritten |
+| Player runs (`data/forecasts/players/<run_id>/players.json`) | Git, insert-only | Yes | ~1.5 MB per run, two runs a day plus one replay |
+| Player pages (`web/public/data/players/*.json`) | Git → Vercel | Yes | ~3.5 MB rewritten per update, one value per line so git stores only changed lines |
 | Injuries | Structured fields only (status, body part, expected return) | Yes | Overwritten each run |
 
 End-of-season projection: the repo stays well under 200 MB, and the Vercel output under 50 MB. If the raw cache is evicted
@@ -119,7 +123,9 @@ ESPN's written injury notes (`shortComment`/`longComment`) are licensed news tex
 ## Update pipeline
 
 `nbafc update` = ingest → normalize (validates) → forecast (both models, 50k) → backfill (missing replay dates only) →
-publish. Retries: HTTP gets retry 4× with exponential backoff, and raw writes are atomic (tmp + rename). Dedup: `run_id` hashes
+publish → players_ingest (new box scores, bios, award history → player tables) → players (ratings → player sims coupled to the
+team sims → award odds → daily replays → publish). The two player stages are non-fatal: if they fail, the team forecast still
+publishes and the last player files stay up. Retries: HTTP gets retry 4× with exponential backoff, and raw writes are atomic (tmp + rename). Dedup: `run_id` hashes
 the input data and config, so identical inputs never create a second run. Failure handling: any stage failure stops the run,
 leaves the previously published files untouched, and writes `last_error` to `status.json`; the site then shows a stale-data notice
 with the last good timestamp. Logs: `data/logs/pipeline.jsonl` and `data/logs/ingestion_runs.jsonl`.

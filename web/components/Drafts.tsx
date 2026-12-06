@@ -11,7 +11,7 @@ type Doc = { as_of: string; today: string; generated_at: string; site_url: strin
   stories: Story[] };
 
 const KIND: Record<string, string> = { race: "Title race", mover: "Biggest mover", threshold: "Crossed 50%", upset: "Upset",
-  game: "Game that matters tonight", since_opening: "Since opening night" };
+  game: "Game that matters tonight", since_opening: "Since opening night", mvp: "MVP race" };
 const STYLE: Record<string, string> = { news: "Straight", hook: "Hook", question: "Question (drives replies)" };
 
 /** Unlisted page (noindex): today's post drafts with their cards, ready to copy or open in X. */

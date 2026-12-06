@@ -1,0 +1,193 @@
+"""Publish the player forecast as static JSON for the web app.
+
+web/public/data/players/index.json        every player, key numbers + award odds
+web/public/data/players/<slug>.json       detail: percentiles, season history, game log, comparables
+web/public/data/awards/latest.json        award tables (MVP, All-NBA)
+web/public/data/awards/history.json       daily award odds for the race charts (from replays)
+"""
+from __future__ import annotations
+
+import json
+import os
+from datetime import date
+
+import numpy as np
+import polars as pl
+
+from .normalize_players import load_player_games
+
+from .models.players import REPLACEMENT, _combine_player, impact_raw, load_params, player_seasons
+from .paths import FORECASTS, NORMALIZED, WEB_DATA
+from .teams import BY_ABBR
+
+OUT = WEB_DATA / "players"
+AW = WEB_DATA / "awards"
+
+# Percentile strips on the player page: (key, label, group, higher_is_better)
+PROFILE = [
+    ("ts", "True shooting %", "Scoring", True), ("usage100", "Usage (per 100)", "Scoring", True),
+    ("ft_pct", "Free throw %", "Scoring", True),
+    ("fg3a_rate", "3-pt attempt rate", "Tendencies", None), ("fta_rate", "Free throw rate", "Tendencies", None),
+    ("ast100", "Assists per 100", "Playmaking", True), ("tov100", "Turnovers per 100", "Playmaking", False),
+    ("dreb100", "Def. rebounds per 100", "Defense and rebounding", True),
+    ("oreb100", "Off. rebounds per 100", "Defense and rebounding", True),
+    ("blk100", "Blocks per 100", "Defense and rebounding", True), ("stl100", "Steals per 100", "Defense and rebounding", True),
+]
+COMP_FEATURES = ["pts_100", "ast_100", "reb_100", "stl_100", "blk_100", "tov_100", "fg3a_rate", "fta_rate", "ts", "impact_season",
+                 "age", "height_in"]
+COMP_WEIGHTS = {"age": 1.5, "impact_season": 1.5}   # comparable = similar style, similar quality, similar age
+
+
+def _write(path, obj):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(".tmp")
+    # indent=0 puts each value on its own line, so git stores only the lines that change between updates
+    tmp.write_text(json.dumps(obj, indent=0, separators=(",", ":"), ensure_ascii=False))
+    os.replace(tmp, path)
+
+
+def latest_run(live: bool = True) -> dict:
+    runs = []
+    for d in (FORECASTS / "players").glob("*/players.json"):
+        doc = json.loads(d.read_text())
+        if doc["run"]["replay"] != live:
+            runs.append(doc)
+    if not runs:
+        raise SystemExit("no player run; run `nbafc players` first")
+    return max(runs, key=lambda r: r["run"]["forecast_ts"])
+
+
+def _history(pg: pl.DataFrame, p) -> pl.DataFrame:
+    ps = player_seasons(pg)
+    h = _combine_player(impact_raw(ps, p))
+    return h.with_columns(war=(pl.col("impact_season") - REPLACEMENT) * pl.col("poss_on") / 100 / p.pts_per_win)
+
+
+def _comp_table(pg: pl.DataFrame, p) -> pl.DataFrame:
+    ps = impact_raw(player_seasons(pg), p)
+    t = ps.group_by("player_id", "season").agg(
+        [pl.col(c).sum() for c in ["pts", "ast", "oreb", "dreb", "stl", "blk", "tov", "fga", "fta", "fg3a", "min", "poss_on"]]
+        + [(pl.col("impact_season") * pl.col("poss_on")).sum().alias("_ip"), pl.col("name").last()])
+    t = t.with_columns(impact_season=pl.col("_ip") / pl.col("poss_on"),
+                       **{f"{c}_100": 100 * pl.col(c) / pl.col("poss_on") for c in ["pts", "ast", "stl", "blk", "tov"]},
+                       reb_100=100 * (pl.col("oreb") + pl.col("dreb")) / pl.col("poss_on"),
+                       fg3a_rate=pl.col("fg3a") / pl.col("fga"), fta_rate=pl.col("fta") / pl.col("fga"),
+                       ts=pl.col("pts") / (2 * (pl.col("fga") + 0.44 * pl.col("fta"))))
+    bios = pl.read_parquet(NORMALIZED / "players.parquet") if (NORMALIZED / "players.parquet").exists() else None
+    if bios is not None and bios.height:
+        b = bios.select("player_id", pl.col("dob").str.slice(0, 4).cast(pl.Int64, strict=False).alias("birth_year"), "height_in")
+        t = t.join(b, on="player_id", how="left").with_columns(age=(pl.col("season") - pl.col("birth_year")).cast(pl.Float64))
+    else:
+        t = t.with_columns(age=pl.lit(None, pl.Float64), height_in=pl.lit(None, pl.Float64))
+    return t.drop("_ip")
+
+
+def publish(season: int) -> dict:
+    run = latest_run(live=True)
+    p = load_params()
+    pg = load_player_games().filter(pl.col("season_type") == "regular")
+    players = run["players"]
+
+    # Percentiles among players with at least 250 minutes this season.
+    qual = [x for x in players if x["min"] >= 250]
+    for x in players:
+        x["percentiles"] = {}
+        for key, _label, _g, better in PROFILE:
+            vals = np.array([q[key] for q in qual if q.get(key) is not None])
+            if x.get(key) is None or not len(vals):
+                continue
+            x["percentiles"][key] = int(round(100 * (vals < x[key]).mean()))
+
+    hist = _history(pg, p)
+    comps_t = _comp_table(pg, p)
+    hist_by = {}
+    for r in hist.sort("season").iter_rows(named=True):
+        hist_by.setdefault(r["player_id"], []).append(r)
+    pool = comps_t.filter((pl.col("min") >= 1000) & (pl.col("season") < season))
+    P = pool.select(COMP_FEATURES).to_numpy().astype(float)
+    mu, sd = np.nanmean(P, 0), np.nanstd(P, 0)
+    sd = np.where(np.isfinite(sd) & (sd > 0), sd, 1.0)
+    cw = np.array([COMP_WEIGHTS.get(f, 1.0) for f in COMP_FEATURES])
+    Pz = np.nan_to_num((P - mu) / sd) * cw          # missing bio values sit at the mean (0)
+    pool_rows = pool.select("player_id", "season", "name").to_dicts()
+    # Similarity scale: a typical nearest-neighbour distance in the pool maps to ~60.
+    rng = np.random.default_rng(0)
+    samp = rng.choice(len(Pz), size=min(300, len(Pz)), replace=False) if len(Pz) else []
+    nn = [np.sort(np.sqrt(((Pz - Pz[i]) ** 2).sum(1)))[1] for i in samp]
+    d_ref = float(np.median(nn)) if len(nn) else 1.0
+    cur_t = {r["player_id"]: r for r in comps_t.filter(pl.col("season") == season).iter_rows(named=True)}
+
+    log = pg.filter(pl.col("season") == season).sort("game_date")
+    logs = {}
+    for r in log.select("player_id", "game_date", "opp", "min", "pts", "reb", "ast", "pm", "dnp").iter_rows(named=True):
+        logs.setdefault(r["player_id"], []).append(r)
+
+    index = []
+    for x in players:
+        team = BY_ABBR[x["team"]]
+        x["team_name"], x["team_color"] = team.name, team.color
+        h = [{"season": r["season"], "impact": round(r["impact_season"], 1), "war": round(r["war"], 1), "gp": int(r["gp"])}
+             for r in hist_by.get(x["id"], []) if r["season"] < season]
+        comps = []
+        c = cur_t.get(x["id"])
+        if c and c["min"] >= 300 and len(Pz):
+            v = np.nan_to_num((np.array([c[f] if c[f] is not None else np.nan for f in COMP_FEATURES], dtype=float) - mu) / sd) * cw
+            d = np.sqrt(((Pz - v) ** 2).sum(1))
+            for j in np.argsort(d):
+                pr = pool_rows[j]
+                if pr["player_id"] == x["id"] or any(cc["id"] == pr["player_id"] for cc in comps):
+                    continue
+                nxt = [{"season": r["season"], "war": round(r["war"], 1)} for r in hist_by.get(pr["player_id"], [])
+                       if pr["season"] - 1 <= r["season"] <= pr["season"] + 4]
+                comps.append({"id": pr["player_id"], "name": pr["name"], "season": pr["season"],
+                              "similarity": int(round(100 * np.exp(-0.5 * (d[j] / d_ref) ** 2))), "seasons": nxt})
+                if len(comps) == 6:
+                    break
+        gl = [{"date": str(r["game_date"]), "opp": r["opp"], "min": r["min"], "pts": r["pts"], "reb": r["reb"],
+               "ast": r["ast"], "pm": r["pm"], "dnp": r["dnp"]} for r in logs.get(x["id"], [])][-20:]
+        detail = {**x, "history": h, "comps": comps, "game_log": gl,
+                  "profile": [{"key": k, "label": lbl, "group": g, "better": b} for k, lbl, g, b in PROFILE]}
+        _write(OUT / f"{x['slug']}.json", {"run": run["run"], "player": detail})
+        index.append({k: x.get(k) for k in ("id", "slug", "name", "team", "team_name", "team_color", "pos", "jersey", "gp",
+                                             "mpg", "ppg", "rpg", "apg", "ts", "impact", "war", "proj_war", "awards", "can_miss",
+                                             "ineligible_65", "injury", "games_left", "max_gp", "min")})
+    _write(OUT / "index.json", {"run": run["run"], "players": index})
+
+    def top(key, sub=None, n=20):
+        val = (lambda x: x["awards"][key]) if sub is None else (lambda x: x["awards"][key][sub])
+        return [x["id"] for x in sorted(index, key=lambda x: -val(x))[:n]]
+    latest = {"run": run["run"], "awards": {
+        "mvp": {"label": "Most Valuable Player", "kind": "single", "ids": top("mvp")},
+        "all_nba": {"label": "All-NBA", "kind": "teams", "ids": top("all_nba", "any", 30)},
+    }}
+    _write(AW / "latest.json", latest)
+    _write(AW / "history.json", award_history())
+    return {"players": len(index), "files": len(index) + 3}
+
+
+def award_history() -> dict:
+    """Daily MVP and All-NBA odds (replays, with the latest live run as today) for the race charts."""
+    days = {}
+    for f in (FORECASTS / "players").glob("*/players.json"):
+        doc = json.loads(f.read_text())
+        # Replays and live runs use the same team engine; the live run stands in for today's date.
+        d = doc["run"]["as_of"] or str(date.fromisoformat(doc["run"]["forecast_ts"][:10]))
+        if d in days and days[d]["run"]["forecast_ts"] >= doc["run"]["forecast_ts"]:
+            continue
+        days[d] = doc
+    dates = sorted(days)
+    keep = set()
+    for doc in days.values():
+        for x in doc["players"]:
+            if x["awards"]["mvp"] >= 0.02 or x["awards"]["all_nba"]["any"] >= 0.25:
+                keep.add(x["id"])
+    series = {}
+    for i, d in enumerate(dates):
+        for x in days[d]["players"]:
+            if x["id"] not in keep:
+                continue
+            s = series.setdefault(x["id"], {"name": x["name"], "team": x["team"], "mvp": [None] * len(dates), "all_nba": [None] * len(dates)})
+            s["mvp"][i] = x["awards"]["mvp"]
+            s["all_nba"][i] = x["awards"]["all_nba"]["any"]
+            s["team"] = x["team"]
+    return {"dates": dates, "players": series}

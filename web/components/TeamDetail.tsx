@@ -3,6 +3,9 @@ import * as d3 from "d3";
 import { cellColor } from "@/lib/color";
 import { fmtDate, pctLong } from "@/lib/format";
 import type { History, Injuries, Snapshot, Team } from "@/lib/types";
+import { useJSON } from "@/lib/data";
+import type { PlayerIndex } from "@/lib/playerTypes";
+import PlayerBadge from "./PlayerBadge";
 
 export default function TeamDetail({ team: t, snap, history, injuries }: { team: Team; snap: Snapshot; history: History | null; injuries: Injuries | null }) {
   const byAbbr = new Map(snap.teams.map((x) => [x.abbr, x]));
@@ -55,6 +58,7 @@ export default function TeamDetail({ team: t, snap, history, injuries }: { team:
           <dt>Games left</dt><dd>{t.games_remaining}</dd>
           {t.sos_remaining !== null && <><dt>Remaining SOS</dt><dd>{t.sos_remaining > 0 ? "+" : ""}{t.sos_remaining.toFixed(1)} pts <span className="note">(avg. opponent rating)</span></dd></>}
         </dl>
+        <TopPlayers abbr={t.abbr} />
         <h4 style={{ marginTop: 18 }}>Injury report</h4>
         {inj.length === 0 ? <p className="note">No players listed.</p> : (
           <ul className="inj">
@@ -156,5 +160,28 @@ function ProbPanel({ label, dates, vals, top, ticks, color, showX }: {
       <text x={x(dates[last]) + 6} y={y(vals[last]) + 4} style={{ fill: color, fontWeight: 600 }}>{fmt(vals[last])}</text>
       {showX && x.ticks(4).map((d) => <text key={+d} x={x(d)} y={H - 4} textAnchor="middle">{d3.timeFormat("%b %-d")(d)}</text>)}
     </svg>
+  );
+}
+
+function TopPlayers({ abbr }: { abbr: string }) {
+  const idx = useJSON<PlayerIndex>("players/index.json").data;
+  if (!idx) return null;
+  const top = idx.players.filter((p) => p.team === abbr).sort((a, b) => b.war - a.war).slice(0, 5);
+  if (!top.length) return null;
+  return (
+    <>
+      <h4 style={{ marginTop: 18 }}>Top players</h4>
+      <ul className="top-players">
+        {top.map((p) => (
+          <li key={p.id}>
+            <a href={`/players/${p.slug}/`}>
+              <PlayerBadge jersey={p.jersey} color={p.team_color} size={20} />
+              <span className="nm">{p.name}</span>
+            </a>
+            <span className="tnum">{p.ppg.toFixed(1)} pts · {p.impact > 0 ? "+" : ""}{p.impact.toFixed(1)} impact · {p.war.toFixed(1)} WAR</span>
+          </li>
+        ))}
+      </ul>
+    </>
   );
 }

@@ -84,6 +84,96 @@ def fetch_injuries() -> dict:
     return {"file": path.name, "teams": len(payload.get("injuries", []))}
 
 
+CORE = "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba"
+SUMMARY_KEYS = ("boxscore", "header", "gameInfo")  # plays/news/odds/video dropped to keep raw small
+
+
+def _write_gz(path, payload: dict) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(".tmp")
+    tmp.write_bytes(gzip.compress(json.dumps(payload).encode()))
+    tmp.replace(path)
+
+
+def fetch_boxscores(games: list[tuple[int, str]], workers: int = 3, pause: float = 0.6,
+                    progress_every: int = 500) -> dict:
+    """Player box scores for final games, one file per game (immutable once written).
+    `games` is [(season, game_id)]. Resumable: existing files are skipped."""
+    from concurrent.futures import ThreadPoolExecutor, as_completed
+
+    out_dir = RAW / "espn" / "summary"
+    todo = [(s, g) for s, g in games if not (out_dir / str(s) / f"{g}.json.gz").exists()]
+    done, failed = 0, []
+
+    def one(client, season, gid):
+        payload = _get(client, f"{BASE}/summary", {"event": gid})
+        keep = {k: payload[k] for k in SUMMARY_KEYS if k in payload}
+        if not keep.get("boxscore", {}).get("players"):
+            raise RuntimeError(f"{gid}: no player box score")
+        keep["_fetched_at"] = datetime.now(timezone.utc).isoformat()
+        _write_gz(out_dir / str(season) / f"{gid}.json.gz", keep)
+        time.sleep(pause)
+
+    with httpx.Client(headers=HEADERS) as client, ThreadPoolExecutor(workers) as ex:
+        futs = {ex.submit(one, client, s, g): g for s, g in todo}
+        for f in as_completed(futs):
+            try:
+                f.result()
+                done += 1
+            except Exception as e:  # keep going; failures are retried on the next run
+                failed.append(f"{futs[f]}: {e}"[:200])
+            if progress_every and (done + len(failed)) % progress_every == 0:
+                print(f"  boxscores {done + len(failed)}/{len(todo)} ({len(failed)} failed)", flush=True)
+    return {"requested": len(todo), "fetched": done, "failed": len(failed), "failures": failed[:20],
+            "already_had": len(games) - len(todo)}
+
+
+def fetch_athletes(ids: list[str], max_age_days: int = 7, pause: float = 0.25) -> dict:
+    """Player bios (age, height, weight, draft, experience, position), refreshed weekly."""
+    out_dir = RAW / "espn" / "athletes"
+    now = time.time()
+    todo = [i for i in ids if not (p := out_dir / f"{i}.json.gz").exists() or now - p.stat().st_mtime > max_age_days * 86400]
+    fetched, failed = 0, []
+    with httpx.Client(headers=HEADERS) as client:
+        for aid in todo:
+            try:
+                d = _get(client, f"{CORE}/athletes/{aid}", {})
+                keep = {k: d.get(k) for k in ("id", "displayName", "firstName", "lastName", "dateOfBirth", "age",
+                                               "height", "weight", "displayHeight", "experience", "draft", "jersey", "active")}
+                pos = d.get("position") or {}
+                keep["position"] = {k: pos.get(k) for k in ("abbreviation", "name") if k in pos}
+                keep["_fetched_at"] = datetime.now(timezone.utc).isoformat()
+                _write_gz(out_dir / f"{aid}.json.gz", keep)
+                fetched += 1
+            except Exception as e:
+                failed.append(f"{aid}: {e}"[:200])
+            time.sleep(pause)
+    return {"requested": len(todo), "fetched": fetched, "failed": len(failed), "failures": failed[:10]}
+
+
+def fetch_awards(seasons: list[int]) -> dict:
+    """Award winners and team selections per season (MVP, All-NBA, ...). One file per season."""
+    out_dir = RAW / "espn" / "awards"
+    got = 0
+    with httpx.Client(headers=HEADERS) as client:
+        for y in seasons:
+            path = out_dir / f"{y}.json.gz"
+            if path.exists():
+                continue
+            idx = _get(client, f"{CORE}/seasons/{y}/awards", {"limit": 100})
+            awards = []
+            for it in idx.get("items", []):
+                a = _get(client, it["$ref"].replace("http://", "https://"), {})
+                awards.append({"id": a.get("id"), "name": a.get("name"),
+                               "winners": [{"athlete": (w.get("athlete") or {}).get("$ref", "").split("/athletes/")[-1].split("?")[0],
+                                            "team": (w.get("team") or {}).get("$ref", "").split("/teams/")[-1].split("?")[0]}
+                                           for w in a.get("winners", [])]})
+                time.sleep(0.2)
+            _write_gz(path, {"season": y, "awards": awards, "_fetched_at": datetime.now(timezone.utc).isoformat()})
+            got += 1
+    return {"seasons_fetched": got}
+
+
 def log_run(kind: str, status: str, detail: dict, started: float) -> None:
     LOGS.mkdir(parents=True, exist_ok=True)
     rec = {

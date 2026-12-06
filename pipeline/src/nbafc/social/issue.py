@@ -7,7 +7,7 @@ from urllib.parse import quote
 from . import OUT
 
 KIND = {"race": "Title race", "mover": "Biggest mover", "threshold": "Crossed 50%", "upset": "Upset",
-        "game": "Game that matters tonight", "since_opening": "Since opening night"}
+        "game": "Game that matters tonight", "since_opening": "Since opening night", "mvp": "MVP race"}
 
 
 def render() -> tuple[str, str]:

@@ -5,7 +5,10 @@
 | Endpoint | Fields used | Latency | Notes |
 |---|---|---|---|
 | `site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=YYYYMM&limit=500` | event id, UTC start, season year/type, competitors (ESPN team id, home/away, score), status, `neutralSite`, `notes` (NBA Cup round, play-in, reschedules), competition `type` (`CC` = Cup final) | Finals appear within minutes | One call per month; a full month is about 200–240 events (limit 500, and the pipeline errors if hit). `dates=YYYYMMDD-YYYYMMDD` ranges return HTTP 400 |
-| `.../injuries` | athlete, status, short comment, date | Same day | Snapshotted per run (history kept) |
+| `.../injuries` | athlete, status, structured injury details (body part, side, type, expected return), date | Same day | Snapshotted per run (history kept). The written comments are read but never published |
+| `.../summary?event=<id>` | Player box scores (MIN, PTS, FG/3P/FT made-attempted, OREB, DREB, AST, TOV, STL, BLK, PF, +/-, starter, DNP reason) | Minutes after the final | One call per final game, stored once (only `boxscore`, `header`, `gameInfo` are kept; about 5.5 KB gzipped). Back to 2014-15. Player points are checked against the final score; a game off by more than 3 is excluded. The feed has empty box scores for about 13% of games in 2014-15 to 2017-18 (685 games in all, plus 15 genuine mismatches); per-100 rates are unaffected, while season totals for those years are correspondingly lower |
+| `sports.core.api.espn.com/v2/.../athletes/<id>` | Date of birth, height, weight, draft year and pick, experience, position, jersey | — | Refreshed weekly per player |
+| `sports.core.api.espn.com/v2/.../seasons/<y>/awards` | Award winners and team selections (MVP, DPOY, ROY, 6MOY, MIP, Clutch, All-NBA, All-Defensive, All-Rookie) | After the awards are announced | 2014-15 → 2025-26. Winners only, no vote shares |
 
 **Reliability:** no SLA, undocumented, and it could change without notice. Mitigations: raw payloads are stored verbatim, parsing fails loudly
 on unknown statuses or team ids, and the last good forecast stays published if ingestion fails.

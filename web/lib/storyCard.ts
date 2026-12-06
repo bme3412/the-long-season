@@ -9,6 +9,7 @@ export type Card =
   | { type: "race"; title: string; rows: { abbr: string; p: number; p_week: number }[]; date: string }
   | { type: "mover"; abbr: string; label: string; before: number; now: number; window: string; series: number[]; dates: string[]; record: string; mark50?: boolean }
   | { type: "upset"; winner: string; loser: string; score: string; p_win: number; po_before: number; po_now: number; date: string }
+  | { type: "award"; title: string; rows: { name: string; abbr: string; p: number; p_week: number }[] }
   | { type: "game"; away: string; home: string; tip: string; p_home: number; home_if: [number, number]; away_if: [number, number]; note?: string | null };
 
 const PAPER = "#FAF8F3", INK = "#191817", INK2 = "#5B5853", INK3 = "#8C887F", RULE = "#E4DFD5";
@@ -52,6 +53,22 @@ export async function renderStoryCard(card: Card, teams: Record<string, TeamMeta
       const y = 205 + i * 72;
       await logo(r.abbr, P, y - 4, 44);
       text(teams[r.abbr].name, P + 60, y + 30, `600 28px ${COND}`);
+      const w = Math.max(6, ((x1 - x0) * r.p) / max);
+      ctx.fillStyle = i === 0 ? ACCENT : "#E39C72"; ctx.fillRect(x0, y + 2, w, 40);
+      text(pct(r.p), x0 + w + 14, y + 34, `700 32px ${COND}`);
+      const d = Math.round((r.p - r.p_week) * 100);
+      text(d === 0 ? "no change vs. last week" : `${d > 0 ? "▲" : "▼"}${Math.abs(d)} vs. last week`, W - P, y + 32, `500 18px ${COND}`, d > 0 ? UP : d < 0 ? DOWN : INK3, "right");
+    }
+  }
+
+  if (card.type === "award") {
+    text(card.title, P, 150, `600 44px ${SERIF}`);
+    const max = Math.max(...card.rows.map((r) => r.p)) * 1.12;
+    const x0 = P + 330, x1 = W - P - 300;
+    for (const [i, r] of card.rows.entries()) {
+      const y = 205 + i * 72;
+      await logo(r.abbr, P, y - 2, 40);
+      text(r.name, P + 56, y + 30, `600 28px ${COND}`);
       const w = Math.max(6, ((x1 - x0) * r.p) / max);
       ctx.fillStyle = i === 0 ? ACCENT : "#E39C72"; ctx.fillRect(x0, y + 2, w, 40);
       text(pct(r.p), x0 + w + 14, y + 34, `700 32px ${COND}`);

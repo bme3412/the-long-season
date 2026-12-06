@@ -10,6 +10,11 @@ type Eval = {
     by_season: { season: number; elo: number; logistic: number; gbm: number }[]; calibration_test: { elo: Cal[]; logistic: Cal[] } };
   season_calibration: { summary: { model: string; sigma_team: number; dyn: boolean; win_mae: number; win_crps: number; cover80: number; po_brier: number; champ_brier: number }[];
     playoff_reliability: Record<string, { lo: number; hi: number; n: number; predicted: number; observed: number }[]> };
+  player_rating?: { lam: number; k_pm: number; prior_poss: number; pts_per_win: number; beta: Record<string, number>;
+    fit_report: { player_seasons: number; r2_on_court_pm: number; chosen: { lam: number; k_pm: number; rmse_next_season_net: number } } };
+  awards?: Record<string, { features: string[]; theta: number[]; seasons: number[];
+    backtest: null | { mean: { log_loss: number; baseline_log_loss: number; hits: number; baseline_hits: number }; beats_baseline: boolean;
+      by_season: { season: number; favorite: string; favorite_p: number; hits: number }[] } }>;
 };
 
 function Reliability({ series, title }: { series: { name: string; color: string; pts: { predicted: number; observed: number; n: number }[] }[]; title: string }) {
@@ -121,6 +126,8 @@ export default function Methodology() {
         That only tells you the simulation has converged. How much to trust the forecast comes from the backtests above.
       </p>
 
+      {ev.player_rating && ev.awards && <PlayerMethod ev={ev} />}
+
       <h2>Known limitations</h2>
       <ul>
         <li>No player data yet. Injuries and trades affect the ratings only after they show up in results. The injury list on each team page is informational.</li>
@@ -130,5 +137,53 @@ export default function Methodology() {
       </ul>
       <p className="note">Code, parameters and every forecast snapshot are versioned. Each run records its data cutoff, model version, parameters, random seed and simulation count.</p>
     </article>
+  );
+}
+
+const FEATURE_LABEL: Record<string, string> = { war: "WAR", team_wpct: "Team win %", ppg: "Points per game", impact: "Impact",
+  prior_all_nba: "All-NBA selections in the past three seasons" };
+
+function PlayerMethod({ ev }: { ev: Eval }) {
+  const pr = ev.player_rating!, aw = ev.awards!;
+  const label: Record<string, string> = { mvp: "MVP", all_nba: "All-NBA" };
+  return (
+    <>
+      <h2>Player ratings and award predictions</h2>
+      <p>
+        Every player gets an <b>Impact</b> rating: points per 100 possessions better than an average player. It combines a box-score estimate,
+        weighted by how each stat relates to on-court plus-minus across {pr.fit_report.player_seasons.toLocaleString()} player-seasons, with the
+        player&rsquo;s own plus-minus{pr.lam > 0 ? `, shrunk toward zero (weight ${pr.lam})` : ""}. Each team&rsquo;s ratings are then shifted so
+        that they add up to the team&rsquo;s actual net rating. This season&rsquo;s rating starts from the previous three seasons and gives way to
+        current results as possessions accumulate (the prior is worth {pr.prior_poss.toLocaleString()} possessions). <b>Wins above replacement</b>
+        converts Impact into wins over a replacement-level player, at {pr.pts_per_win.toFixed(1)} points of margin per win.
+      </p>
+      <p>
+        For the awards, we simulate every player&rsquo;s rest of season, covering games played, minutes and performance, inside the same simulated
+        seasons as the team forecast, so a player&rsquo;s MVP chances rise and fall with his team&rsquo;s record. In each simulation a voting model
+        picks the winners. It was fit on the actual winners from the past decade and weighs the season-end numbers voters reward. Players who can no
+        longer reach 65 games are ineligible and get exactly zero.
+      </p>
+      <table className="data">
+        <thead><tr><th>Award</th><th>What voters weigh, most first</th><th>Backtest log loss</th><th>WAR-only baseline</th><th>Correct picks</th></tr></thead>
+        <tbody>
+          {Object.entries(aw).map(([k, m]) => {
+            const order = m.features.map((f, i) => [f, m.theta[i]] as const).filter(([, t]) => t > 0).sort((a, b) => b[1] - a[1]);
+            return (
+              <tr key={k}>
+                <td>{label[k] ?? k}</td>
+                <td style={{ textAlign: "left" }}>{order.map(([f]) => FEATURE_LABEL[f] ?? f).join(", ")}</td>
+                <td>{m.backtest ? m.backtest.mean.log_loss.toFixed(3) : "–"}</td>
+                <td>{m.backtest ? m.backtest.mean.baseline_log_loss.toFixed(3) : "–"}</td>
+                <td>{m.backtest ? (k === "mvp" ? `${Math.round(m.backtest.mean.hits * m.backtest.by_season.length)} of ${m.backtest.by_season.length} seasons`
+                  : `${m.backtest.mean.hits.toFixed(1)} of 15 per season`) : "–"}</td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+      <p className="note">Backtest: each season from {Math.min(...aw.mvp.seasons)} to {Math.max(...aw.mvp.seasons)} is predicted from its final numbers by a model fit on
+        the other seasons. Lower log loss is better. The MVP feature set and regularization were chosen among 15 variants on this same
+        backtest, so its margin over the baseline is somewhat optimistic.</p>
+    </>
   );
 }

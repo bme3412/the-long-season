@@ -1,0 +1,276 @@
+{
+ "mvp": {
+  "features": [
+   "war",
+   "team_wpct",
+   "ppg"
+  ],
+  "theta": [
+   1.3262,
+   1.2091,
+   0.9676
+  ],
+  "seasons": [
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "backtest": {
+   "by_season": [
+    {
+     "season": 2016,
+     "log_loss": 0.0328,
+     "baseline_log_loss": 0.1639,
+     "hits": 1,
+     "baseline_hits": 1,
+     "favorite": "Stephen Curry",
+     "favorite_p": 0.968
+    },
+    {
+     "season": 2017,
+     "log_loss": 3.1733,
+     "baseline_log_loss": 1.8449,
+     "hits": 0,
+     "baseline_hits": 0,
+     "favorite": "Stephen Curry",
+     "favorite_p": 0.585
+    },
+    {
+     "season": 2018,
+     "log_loss": 0.3476,
+     "baseline_log_loss": 1.4159,
+     "hits": 1,
+     "baseline_hits": 1,
+     "favorite": "James Harden",
+     "favorite_p": 0.706
+    },
+    {
+     "season": 2019,
+     "log_loss": 2.8415,
+     "baseline_log_loss": 2.9545,
+     "hits": 0,
+     "baseline_hits": 0,
+     "favorite": "James Harden",
+     "favorite_p": 0.746
+    },
+    {
+     "season": 2020,
+     "log_loss": 1.7863,
+     "baseline_log_loss": 2.68,
+     "hits": 0,
+     "baseline_hits": 0,
+     "favorite": "James Harden",
+     "favorite_p": 0.565
+    },
+    {
+     "season": 2021,
+     "log_loss": 0.9026,
+     "baseline_log_loss": 0.7227,
+     "hits": 1,
+     "baseline_hits": 1,
+     "favorite": "Nikola Jokic",
+     "favorite_p": 0.405
+    },
+    {
+     "season": 2022,
+     "log_loss": 1.0401,
+     "baseline_log_loss": 0.4218,
+     "hits": 1,
+     "baseline_hits": 1,
+     "favorite": "Nikola Jokic",
+     "favorite_p": 0.353
+    },
+    {
+     "season": 2023,
+     "log_loss": 2.1595,
+     "baseline_log_loss": 3.6401,
+     "hits": 0,
+     "baseline_hits": 0,
+     "favorite": "Nikola Jokic",
+     "favorite_p": 0.412
+    },
+    {
+     "season": 2024,
+     "log_loss": 1.0579,
+     "baseline_log_loss": 0.5734,
+     "hits": 1,
+     "baseline_hits": 1,
+     "favorite": "Nikola Jokic",
+     "favorite_p": 0.347
+    },
+    {
+     "season": 2025,
+     "log_loss": 0.4499,
+     "baseline_log_loss": 1.9337,
+     "hits": 1,
+     "baseline_hits": 0,
+     "favorite": "Shai Gilgeous-Alexander",
+     "favorite_p": 0.638
+    },
+    {
+     "season": 2026,
+     "log_loss": 0.4309,
+     "baseline_log_loss": 1.2307,
+     "hits": 1,
+     "baseline_hits": 0,
+     "favorite": "Shai Gilgeous-Alexander",
+     "favorite_p": 0.65
+    }
+   ],
+   "mean": {
+    "log_loss": 1.2929,
+    "baseline_log_loss": 1.5983,
+    "hits": 0.6364,
+    "baseline_hits": 0.4545
+   },
+   "beats_baseline": true
+  }
+ },
+ "all_nba": {
+  "features": [
+   "war",
+   "ppg",
+   "team_wpct",
+   "impact",
+   "prior_all_nba"
+  ],
+  "theta": [
+   1.7935,
+   1.7286,
+   1.2507,
+   -0.6714,
+   0.2784
+  ],
+  "seasons": [
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "backtest": {
+   "by_season": [
+    {
+     "season": 2016,
+     "log_loss": 0.1017,
+     "baseline_log_loss": 0.0987,
+     "hits": 11,
+     "baseline_hits": 11,
+     "favorite": "Kawhi Leonard",
+     "favorite_p": 1.0
+    },
+    {
+     "season": 2017,
+     "log_loss": 0.0923,
+     "baseline_log_loss": 0.088,
+     "hits": 9,
+     "baseline_hits": 10,
+     "favorite": "LeBron James",
+     "favorite_p": 1.0
+    },
+    {
+     "season": 2018,
+     "log_loss": 0.075,
+     "baseline_log_loss": 0.1224,
+     "hits": 12,
+     "baseline_hits": 9,
+     "favorite": "Damian Lillard",
+     "favorite_p": 1.0
+    },
+    {
+     "season": 2019,
+     "log_loss": 0.0394,
+     "baseline_log_loss": 0.0709,
+     "hits": 13,
+     "baseline_hits": 12,
+     "favorite": "James Harden",
+     "favorite_p": 1.0
+    },
+    {
+     "season": 2020,
+     "log_loss": 0.064,
+     "baseline_log_loss": 0.0908,
+     "hits": 13,
+     "baseline_hits": 12,
+     "favorite": "Giannis Antetokounmpo",
+     "favorite_p": 1.0
+    },
+    {
+     "season": 2021,
+     "log_loss": 0.0507,
+     "baseline_log_loss": 0.0972,
+     "hits": 12,
+     "baseline_hits": 12,
+     "favorite": "Damian Lillard",
+     "favorite_p": 1.0
+    },
+    {
+     "season": 2022,
+     "log_loss": 0.0469,
+     "baseline_log_loss": 0.1192,
+     "hits": 12,
+     "baseline_hits": 8,
+     "favorite": "Giannis Antetokounmpo",
+     "favorite_p": 1.0
+    },
+    {
+     "season": 2023,
+     "log_loss": 0.0493,
+     "baseline_log_loss": 0.1035,
+     "hits": 12,
+     "baseline_hits": 9,
+     "favorite": "Jayson Tatum",
+     "favorite_p": 1.0
+    },
+    {
+     "season": 2024,
+     "log_loss": 0.0574,
+     "baseline_log_loss": 0.1062,
+     "hits": 12,
+     "baseline_hits": 11,
+     "favorite": "Luka Doncic",
+     "favorite_p": 1.0
+    },
+    {
+     "season": 2025,
+     "log_loss": 0.0523,
+     "baseline_log_loss": 0.1179,
+     "hits": 14,
+     "baseline_hits": 11,
+     "favorite": "Shai Gilgeous-Alexander",
+     "favorite_p": 1.0
+    },
+    {
+     "season": 2026,
+     "log_loss": 0.0559,
+     "baseline_log_loss": 0.1275,
+     "hits": 12,
+     "baseline_hits": 9,
+     "favorite": "Nikola Jokic",
+     "favorite_p": 1.0
+    }
+   ],
+   "mean": {
+    "log_loss": 0.0623,
+    "baseline_log_loss": 0.1038,
+    "hits": 12.0,
+    "baseline_hits": 10.3636
+   },
+   "beats_baseline": true
+  }
+ }
+}

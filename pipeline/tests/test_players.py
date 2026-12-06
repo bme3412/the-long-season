@@ -1,0 +1,93 @@
+import numpy as np
+import polars as pl
+
+from nbafc.models import awards as A
+from nbafc.normalize_players import parse_boxscore
+from nbafc.simulate.players import PlayerSims, simulate
+
+
+def _sims(P=40, S=3000, seed=0, gp=None):
+    rng = np.random.default_rng(seed)
+    war = rng.normal(5, 3, (P, 1)) + rng.normal(0, 1, (P, S))
+    return PlayerSims(
+        ids=[str(i) for i in range(P)],
+        gp=np.full((P, S), 70.0) if gp is None else gp,
+        war=war, ppg=rng.normal(18, 6, (P, 1)) + rng.normal(0, 1, (P, S)),
+        impact=war / 2, mpg=np.full((P, S), 32.0),
+        team_wpct=rng.uniform(0.3, 0.7, (P, 1)) * np.ones((1, S)),
+        team_games=np.full(P, 82.0), min_total=np.full((P, S), 2200.0),
+    )
+
+
+def test_single_award_sums_to_one():
+    s = _sims()
+    out = A.simulate_award("mvp", np.array([1.0, 1.0, 0.5]), s, 2027, {})
+    assert abs(out["win"].sum() - 1) < 1e-9
+
+
+def test_team_award_counts_and_monotone():
+    s = _sims()
+    extra = {"prior_all_nba": np.zeros_like(s.war)}
+    out = A.simulate_award("all_nba", np.array([1.0, 0.8, 0.5, 0.5, 0.3]), s, 2027, extra)
+    assert abs(out["any"].sum() - 15) < 1e-9
+    for k in (1, 2, 3):
+        assert abs(out[f"team_{k}"].sum() - 5) < 1e-9
+    assert (out["team_1"] <= out["any"] + 1e-12).all()
+
+
+def test_players_short_of_65_games_get_zero():
+    gp = np.full((40, 3000), 70.0)
+    gp[0] = 60.0            # best player can't reach 65 in any world
+    s = _sims(gp=gp)
+    s.war[0] += 50
+    out = A.simulate_award("mvp", np.array([1.0, 1.0, 0.5]), s, 2027, {})
+    assert out["win"][0] == 0
+    # before the 65-game rule, the same player is eligible (60 ≥ 0.6 × 82)
+    assert A.simulate_award("mvp", np.array([1.0, 1.0, 0.5]), s, 2023, {})["win"][0] > 0.5
+
+
+def test_conditional_logit_recovers_preference():
+    rng = np.random.default_rng(3)
+    data = []
+    for season in range(30):
+        X = rng.normal(size=(60, 2))
+        s = 2.0 * X[:, 0]                       # voters care only about feature 0
+        winner = int(np.argmax(s + rng.gumbel(size=60)))
+        data.append((X, np.ones(60, bool), [winner], season, None))
+    A.AWARDS["_t"] = {"features": ["a", "b"], "picks": 1, "groups": [("x", 1)]}
+    th = A.fit("_t", data, l2=0.01)
+    del A.AWARDS["_t"]
+    assert th[0] > 1.0 and abs(th[1]) < 0.6
+
+
+def _box(points_a, points_b, score_a, score_b):
+    def side(tid, pts):
+        return {"team": {"id": tid}, "statistics": [{"keys": ["minutes", "points"], "athletes": [
+            {"athlete": {"id": f"{tid}{i}", "displayName": f"P{i}"}, "starter": i < 5, "didNotPlay": False,
+             "stats": ["24", str(p)]} for i, p in enumerate(pts)]}]}
+    return {"header": {"competitions": [{"competitors": [{"team": {"id": "2"}, "score": str(score_a)},
+                                                         {"team": {"id": "17"}, "score": str(score_b)}]}]},
+            "boxscore": {"players": [side("2", points_a), side("17", points_b)]}}
+
+
+def test_boxscore_points_must_match_score():
+    rows, ok = parse_boxscore(_box([20] * 5, [18] * 5, 100, 90))
+    assert ok and len(rows) == 10 and {r["team"] for r in rows} == {"BOS", "BKN"}
+    _, ok = parse_boxscore(_box([20] * 5, [10] * 5, 100, 90))     # 50 vs 90: corrupt
+    assert not ok
+    _, ok = parse_boxscore(_box([0] * 5, [0] * 5, 100, 90))       # empty box score
+    assert not ok
+
+
+def test_player_sim_reproducible_and_bounded():
+    cur = pl.DataFrame([{"player_id": "1", "team": "BOS", "gp": 20, "min": 700.0, "pts": 500.0, "poss_on": 1500.0,
+                         "impact": 4.0, "impact_season": 4.5, "impact_sd": 2.0, "war": 3.0}])
+    ts = {"BOS": {"gp": 20, "left": 62, "poss_pg": 99.0}}
+    tw = np.random.default_rng(0).integers(30, 60, size=(500, 30)).astype(np.int16)
+    order = ["ATL", "BOS"] + [f"T{i}" for i in range(28)]
+    a = simulate(cur, {"1": 35.0}, ts, tw, order, {}, 30.0, n=400, seed=5)
+    b = simulate(cur, {"1": 35.0}, ts, tw, order, {}, 30.0, n=400, seed=5)
+    assert np.array_equal(a.war, b.war)
+    assert a.gp.min() >= 20 and a.gp.max() <= 82
+    out = simulate(cur, {"1": 35.0}, ts, tw, order, {"1": 62}, 30.0, n=400, seed=5)   # ruled out for the rest
+    assert (out.gp == 20).all()

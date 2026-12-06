@@ -111,6 +111,51 @@ See `pipeline/tests/`.
 * The "playoff-eligible" tiebreak criterion is approximated as top 10.
 * Unresolved NBA Cup slots use approximate pairings.
 
+## Player ratings and awards
+
+**Impact** (points per 100 possessions vs. an average player) is built in three steps (`models/players.py`):
+
+1. **Box component.** Per-100-possession rates (points, FGA, FTA, 3PA, assists, turnovers, offensive and defensive rebounds,
+   steals, blocks, fouls) are weighted by a ridge regression of each player-season's on-court plus-minus per 100 on those rates,
+   weighted by possessions (all regular seasons since 2014-15). Possessions = FGA + 0.44·FTA − OREB + TOV, averaged over both teams.
+2. **Plus-minus component.** On-court +/- per 100 relative to the team's net rating, shrunk by possessions (`k_pm`), with weight λ.
+   λ and `k_pm` are chosen by how well last season's player ratings, weighted by this season's minutes, predict this season's team
+   net rating (out of sample by construction).
+3. **Team adjustment.** Each team's players are shifted by one constant so their minute-weighted ratings add up to the team's
+   actual net rating.
+
+This season's rating starts from a possession-weighted average of the previous three seasons (weights 6/3/1) and gives way to
+current results as possessions accrue (prior worth `prior_poss` possessions). **WAR** = (Impact + 2.0) × possessions / 100 /
+points per win, with points per win fit from team seasons. All fitted values live in `data/models/player_rating.json`.
+
+**Player simulation** (`simulate/players.py`), 10,000 worlds per run, each tied to a world of the team simulation:
+games played = games so far + Binomial(team games left, availability), where players listed Out with a return date miss every
+game before it; minutes per game from recent rotation share; rest-of-season Impact = rating + talent uncertainty + sampling noise.
+Final team win % comes from the same world of the team forecast, so award odds move with team records.
+
+**Award voting models** (`models/awards.py`): a conditional logit per award, fit on each season's actual winners from 2015-16 to
+2025-26. Features are standardized within the season's candidate pool (players with 1,000+ minutes). Team awards (All-NBA) use the
+Plackett–Luce extension, with picks made in order (1st team, then 2nd, then 3rd). In each simulated world the same scores plus Gumbel
+noise produce exact draws from the fitted model. Eligibility: 65 games from 2023-24 on, and earlier seasons require ~60% of team games.
+A player who cannot reach 65 games gets exactly zero. Results and backtests: `data/models/awards.json` and the methodology page.
+
+**Backtest:** leave-one-season-out at season end, compared with a WAR-only voting model. An award ships only if it beats that baseline.
+
+| 2015-16 → 2025-26 | Log loss | WAR-only baseline | Correct |
+|---|---|---|---|
+| MVP (WAR, team win %, points per game) | 1.293 | 1.598 | 7 of 11 winners |
+| All-NBA (WAR, points, team win %, Impact, prior selections) | 0.062 | 0.104 | 12.0 of 15 per season (baseline 10.4) |
+
+The MVP feature set and its regularization were picked among 15 variants on this same backtest, so the MVP margin is somewhat
+optimistic. The rating's plus-minus weight came out at λ = 0: adding shrunk plus-minus made next-season team predictions worse at
+every weight tried, so Impact is the team-adjusted box component. That component predicts next season's team net rating from
+returning players with an RMSE of 4.0 points per 100.
+
+**Invariants on every run:** MVP sums to 1, each All-NBA team sums to 5 (15 in all), P(1st team) ≤ P(any team), and ineligible = 0.
+
+**Limitations.** Box scores and plus-minus only, with no lineup data, so defense is measured mainly through steals, blocks,
+defensive rebounds and team results. Voting models see only winners, not vote shares. Narrative and voter fatigue aren't modeled.
+
 ## Model C: player-adjusted (designed, not shipped)
 
 Interface: `rating_t = team_rating_t + Σ_players (impact_p × (expected_minutes_p − baseline_minutes_p)) / 48`, where impact

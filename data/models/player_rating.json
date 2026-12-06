@@ -1,0 +1,108 @@
+{
+  "beta": {
+    "pts": 0.6297530653660435,
+    "fga": -0.559938873176982,
+    "fta": -0.13480657142941985,
+    "fg3a": 0.29830557373700006,
+    "ast": 0.7426863025272277,
+    "tov": -2.216436929830757,
+    "oreb": 0.17325241778575132,
+    "dreb": 0.38029271792416175,
+    "stl": 1.5275475291281508,
+    "blk": 0.7987197083872514,
+    "pf": -0.23604476243306297
+  },
+  "intercept": -8.135750461567584,
+  "lam": 0.0,
+  "k_pm": 1000.0,
+  "prior_poss": 1500.0,
+  "pts_per_win": 34.24211284111502,
+  "ridge": 2.0,
+  "fit_report": {
+    "player_seasons": 6050,
+    "r2_on_court_pm": 0.252,
+    "pts_per_win": 34.24,
+    "grid": [
+      {
+        "lam": 0.0,
+        "k_pm": 1000.0,
+        "rmse_next_season_net": 4.027
+      },
+      {
+        "lam": 0.0,
+        "k_pm": 3000.0,
+        "rmse_next_season_net": 4.027
+      },
+      {
+        "lam": 0.0,
+        "k_pm": 6000.0,
+        "rmse_next_season_net": 4.027
+      },
+      {
+        "lam": 0.25,
+        "k_pm": 1000.0,
+        "rmse_next_season_net": 4.074
+      },
+      {
+        "lam": 0.25,
+        "k_pm": 3000.0,
+        "rmse_next_season_net": 4.049
+      },
+      {
+        "lam": 0.25,
+        "k_pm": 6000.0,
+        "rmse_next_season_net": 4.038
+      },
+      {
+        "lam": 0.5,
+        "k_pm": 1000.0,
+        "rmse_next_season_net": 4.224
+      },
+      {
+        "lam": 0.5,
+        "k_pm": 3000.0,
+        "rmse_next_season_net": 4.112
+      },
+      {
+        "lam": 0.5,
+        "k_pm": 6000.0,
+        "rmse_next_season_net": 4.068
+      },
+      {
+        "lam": 0.75,
+        "k_pm": 1000.0,
+        "rmse_next_season_net": 4.466
+      },
+      {
+        "lam": 0.75,
+        "k_pm": 3000.0,
+        "rmse_next_season_net": 4.215
+      },
+      {
+        "lam": 0.75,
+        "k_pm": 6000.0,
+        "rmse_next_season_net": 4.115
+      },
+      {
+        "lam": 1.0,
+        "k_pm": 1000.0,
+        "rmse_next_season_net": 4.786
+      },
+      {
+        "lam": 1.0,
+        "k_pm": 3000.0,
+        "rmse_next_season_net": 4.354
+      },
+      {
+        "lam": 1.0,
+        "k_pm": 6000.0,
+        "rmse_next_season_net": 4.18
+      }
+    ],
+    "chosen": {
+      "lam": 0.0,
+      "k_pm": 1000.0,
+      "rmse_next_season_net": 4.027
+    }
+  }
+}

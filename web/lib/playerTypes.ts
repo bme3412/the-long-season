@@ -1,0 +1,26 @@
+export type AwardOdds = { mvp: number; all_nba: { team_1: number; team_2: number; team_3: number; any: number } };
+
+export type PlayerRow = {
+  id: string; slug: string; name: string; team: string; team_name: string; team_color: string; pos: string | null;
+  jersey: string | null; gp: number; mpg: number; ppg: number; rpg: number; apg: number; ts: number | null;
+  impact: number; war: number; proj_war: [number, number, number]; awards: AwardOdds; can_miss: number;
+  ineligible_65: boolean; injury: { status: string; return_date: string | null } | null; games_left: number; max_gp: number; min: number;
+};
+
+export type PlayerRun = { season: number; as_of: string | null; forecast_ts: string; n_sims: number; run_id?: string;
+  rating: { lam: number; k_pm: number; prior_poss: number; replacement: number; pts_per_win: number } };
+
+export type PlayerIndex = { run: PlayerRun; players: PlayerRow[] };
+
+export type PlayerDetail = PlayerRow & {
+  dob: string | null; height_in: number | null; weight_lb: number | null; draft_year: number | null; draft_pick: number | null;
+  experience: number | null; gs: number; spg: number; bpg: number; fg3_pct: number | null; ft_pct: number | null;
+  impact_season: number; proj_gp: [number, number, number]; proj_ppg: number;
+  percentiles: Record<string, number>; profile: { key: string; label: string; group: string; better: boolean | null }[];
+  history: { season: number; impact: number; war: number; gp: number }[];
+  comps: { id: string; name: string; season: number; similarity: number; seasons: { season: number; war: number }[] }[];
+  game_log: { date: string; opp: string; min: number; pts: number; reb: number; ast: number; pm: number; dnp: boolean }[];
+} & Record<string, unknown>;
+
+export type AwardsLatest = { run: PlayerRun; awards: Record<string, { label: string; kind: "single" | "teams"; ids: string[] }> };
+export type AwardHistory = { dates: string[]; players: Record<string, { name: string; team: string; mvp: (number | null)[]; all_nba: (number | null)[] }> };

@@ -18,13 +18,14 @@ from datetime import date, datetime, timedelta, timezone
 
 import polars as pl
 
-from .paths import DATA, FORECASTS, LOGS, RAW, WEB_DATA
+from .paths import DATA, FORECASTS, LOGS, NORMALIZED, RAW, WEB_DATA
 
 SEASON = 2027
 OPENING_NIGHT = date(2026, 10, 20)
 MODELS = ("elo", "blend")
 LIVE_SIMS = 50_000
 REPLAY_SIMS = 10_000
+REPLAY_PLAYER_SIMS = 4000
 SEED = 20262027
 
 
@@ -140,7 +141,7 @@ def cmd_publish(args) -> dict:
                                "data_cutoff": latest["run"]["data_cutoff"], "snapshots": sorted(replays)}
     # evaluation bundle
     ev = {}
-    for name in ("elo_params", "model_b", "season_calibration"):
+    for name in ("elo_params", "model_b", "season_calibration", "player_rating", "awards"):
         p = DATA / "models" / f"{name}.json"
         if p.exists():
             ev[name] = json.loads(p.read_text())
@@ -195,6 +196,7 @@ def cmd_update(args) -> None:
     forecast with its timestamp."""
     stages = [("ingest", cmd_ingest), ("normalize", cmd_normalize), ("forecast", cmd_forecast),
               ("backfill", cmd_backfill), ("publish", cmd_publish)]
+    optional = [("players_ingest", cmd_players_ingest), ("players", cmd_players)]
     LOGS.mkdir(parents=True, exist_ok=True)
     for name, fn in stages:
         t = time.time()
@@ -209,6 +211,18 @@ def cmd_update(args) -> None:
             raise SystemExit(1)
         with open(LOGS / "pipeline.jsonl", "a") as f:
             f.write(json.dumps({"stage": name, "status": "ok", "duration_s": round(time.time() - t, 2), "at": datetime.now(timezone.utc).isoformat()}) + "\n")
+    # Player predictions never block the team forecast: on failure the last published player files stay.
+    for name, fn in optional:
+        t = time.time()
+        try:
+            fn(args)
+            status, err = "ok", None
+        except Exception:
+            status, err = "error", traceback.format_exc()[-2000:]
+            print(err, file=sys.stderr)
+        with open(LOGS / "pipeline.jsonl", "a") as f:
+            f.write(json.dumps({"stage": name, "status": status, "error": err, "duration_s": round(time.time() - t, 2),
+                                "at": datetime.now(timezone.utc).isoformat()}) + "\n")
 
 
 def cmd_social(args) -> None:
@@ -229,6 +243,67 @@ def cmd_social(args) -> None:
         print(f"\n[{s['kind']}] {s['angle']}")
         for p in s["posts"]:
             print(f"  ({p['style']}, {len(p['text'])}) {p['text']}")
+
+
+def cmd_players_ingest(args) -> dict:
+    """Box scores for newly final games, bios for this season's players, then player tables."""
+    from . import normalize_players
+    from .ingest.espn import fetch_athletes, fetch_awards, fetch_boxscores, log_run
+    t = time.time()
+    # Past seasons are committed as normalized partitions; only this season's box scores are fetched daily.
+    g = pl.read_parquet(NORMALIZED / "games.parquet").filter((pl.col("status") == "final") & (pl.col("season") == SEASON))
+    games = [(r["season"], r["game_id"]) for r in g.select("season", "game_id").iter_rows(named=True)]
+    box = fetch_boxscores(games, progress_every=0)
+    fetch_awards(list(range(2015, SEASON)))
+    info = normalize_players.build(seasons=[SEASON])
+    pg = normalize_players.load_player_games()
+    ath = fetch_athletes(pg.filter(pl.col("season") == SEASON)["player_id"].unique().to_list())
+    info = normalize_players.build(seasons=[SEASON]) if ath["fetched"] else info
+    log_run("players_ingest", "ok" if not box["failed"] else "partial", {"boxscores": {k: v for k, v in box.items() if k != "failures"},
+                                                                         "athletes": ath["fetched"]}, t)
+    return info
+
+
+def cmd_players(args) -> dict:
+    """Live player forecast (coupled to the latest team sims), missing daily replays, then publish."""
+    from . import players as P
+    from .publish_players import publish
+    wins, team_run = P._latest_team_sims("blend")
+    doc = P.run(SEASON, team_wins=wins, team_run=team_run)
+    print(f"players: {doc['run']['run_id']}")
+    from .models import awards as A
+    from .models.players import load_params
+    cfg = P.config_hash(A.load_models(), load_params(), REPLAY_PLAYER_SIMS)
+    have = set()
+    log = FORECASTS / "players" / "runs.jsonl"
+    if log.exists():
+        for line in log.read_text().splitlines():
+            r = json.loads(line)
+            if r.get("as_of") and r.get("config") == cfg:
+                have.add(r["as_of"])
+    g = pl.read_parquet(NORMALIZED / "games.parquet")
+    last = g.filter(pl.col("season") == SEASON, pl.col("status") == "final")["game_date"].max()
+    d = OPENING_NIGHT + timedelta(days=7)          # a week of games before the first replay
+    # Replays (results known before each morning) run through the day after the last final game, so the
+    # race history compares like with like: every point uses the same method, including today's.
+    while d <= last + timedelta(days=1):
+        if d.isoformat() not in have:
+            P.run(SEASON, as_of=d, n=REPLAY_PLAYER_SIMS, team_wins=P.team_sims_for(SEASON, d), team_run=f"replay-{d}")
+        d += timedelta(days=1)
+    return publish(SEASON)
+
+
+def cmd_fit_players(args) -> None:
+    from .models import awards as A
+    from .models import players as R
+    p = R.fit()
+    print("rating:", p.fit_report["chosen"], {k: p.fit_report[k] for k in p.fit_report if k not in ("grid", "chosen")})
+    pg = R.load()
+    games = pl.read_parquet(NORMALIZED / "games.parquet")
+    aw = pl.read_parquet(NORMALIZED / "awards.parquet")
+    out = A.fit_all(pg, p, games, aw, list(range(2016, SEASON)))
+    for k, v in out.items():
+        print(k, v["theta"], v["backtest"]["mean"], "beats baseline:", v["backtest"]["beats_baseline"])
 
 
 def cmd_fit(args) -> None:
@@ -253,6 +328,9 @@ def main() -> None:
     p.add_argument("--step", type=int, default=1); p.set_defaults(fn=cmd_backfill)
     sub.add_parser("publish").set_defaults(fn=cmd_publish)
     sub.add_parser("fit").set_defaults(fn=cmd_fit)
+    sub.add_parser("players-ingest").set_defaults(fn=cmd_players_ingest)
+    sub.add_parser("players").set_defaults(fn=cmd_players)
+    sub.add_parser("fit-players").set_defaults(fn=cmd_fit_players)
     p = sub.add_parser("social"); p.add_argument("--no-ai", action="store_true")
     p.add_argument("--issue-body", help="also write the daily GitHub issue body (markdown) to this path")
     p.set_defaults(fn=cmd_social)

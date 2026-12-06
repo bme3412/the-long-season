@@ -229,6 +229,42 @@ def detect(model: str = "blend", today: date | None = None, recent_teams: set[st
                 f"{_name(h)} {pct(u['home_po_if_win'])} / {pct(u['home_po_if_loss'])}, {_name(a)} {pct(u['away_po_if_win'])} / {pct(u['away_po_if_loss'])}.",
         ))
 
+    # ---- 5b. MVP race (from the player forecast's daily replays) ------------------
+    ah = WEB_DATA / "awards" / "history.json"
+    if ah.exists():
+        aw = json.loads(ah.read_text())
+        ad = aw["dates"]
+        if len(ad) >= 2:
+            j_now, j_day, j_week = len(ad) - 1, max(0, len(ad) - 2), max(0, len(ad) - 8)
+            P = aw["players"]
+            val = lambda pid, j: P[pid]["mvp"][j] or 0.0
+            ranked = sorted(P, key=lambda pid: -val(pid, j_now))[:5]
+            lead_day = max(P, key=lambda pid: val(pid, j_day))
+            lead_week = max(P, key=lambda pid: val(pid, j_week))
+            top1 = ranked[0]
+            sc, ang = 0.3, f"{P[top1]['name']} is the MVP favorite."
+            gap = val(top1, j_now) - val(ranked[1], j_now)
+            if gap < 0.03:   # within simulation noise: call it even rather than announce a new leader
+                sc, ang = 0.75, "The MVP race at the top is nearly even."
+            elif lead_day != top1:
+                sc, ang = 1.5, f"New MVP favorite: {P[top1]['name']} overtook {P[lead_day]['name']} since yesterday."
+            elif lead_week != top1:
+                sc, ang = 0.95, f"{P[top1]['name']} took over the MVP lead this week from {P[lead_week]['name']}."
+            elif gap < 0.05:
+                sc, ang = 0.75, "The MVP race at the top is nearly even."
+            f = {"date": _fmt_day(ad[j_now])}
+            for k, pid in enumerate(ranked[:3], 1):
+                f[f"player{k}"] = P[pid]["name"]
+                f[f"player{k}_team"] = _name(P[pid]["team"])
+                f[f"player{k}_mvp"] = pct(val(pid, j_now))
+                f[f"player{k}_mvp_week_ago"] = pct(val(pid, j_week))
+            stories.append(Story(
+                id="mvp-race", kind="mvp", score=sc, teams=[P[top1]["team"]], angle=ang, facts=f,
+                card={"type": "award", "title": "Chance to win MVP",
+                      "rows": [{"name": P[pid]["name"], "abbr": P[pid]["team"], "p": val(pid, j_now), "p_week": val(pid, j_week)} for pid in ranked]},
+                alt="MVP chances: " + ", ".join(f"{P[pid]['name']} {pct(val(pid, j_now))}" for pid in ranked) + ".",
+            ))
+
     # ---- 6. Since opening night (slow-news filler; strongest on Mondays) ------------
     for metric, label in (("p_playoffs", "chance to make the playoffs"),):
         best = max(H, key=lambda a: abs(H[a][metric][i_now] - H[a][metric][0]))

@@ -7,7 +7,7 @@ const cond = IBM_Plex_Sans_Condensed({ subsets: ["latin"], weight: ["400", "500"
 
 export const metadata: Metadata = {
   title: "2026–27 NBA Forecast · The Long Season",
-  description: "Every team's chances, from 50,000 simulations of the rest of the NBA season. Updated daily.",
+  description: "Every team's chances and the award races, from simulating the rest of the NBA season. Updated daily.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -17,7 +17,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <header className="masthead">
           <a href="/" className="wordmark">The Long Season</a>
           <nav>
-            <a href="/">Forecast</a>
+            <a href="/">Teams</a>
+            <a href="/players/">Players</a>
             <a href="/methodology/">Methodology</a>
             <a href="/directions/">Design directions</a>
           </nav>

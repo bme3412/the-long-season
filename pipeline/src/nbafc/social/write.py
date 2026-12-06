@@ -39,8 +39,8 @@ How posts get seen on X, and what follows from it:
 Accuracy rules (a post that breaks any of these is discarded automatically):
 - Use only the numbers given in the facts, written exactly as given (you may write 67% as "67 percent" but
   never round, recompute, or add numbers). Records like 12-10 must be copied exactly.
-- Only mention teams that appear in the facts. Do not mention players, injuries, coaches, trades, streaks, or
-  any context not in the facts. You do not know why a team moved; never speculate about causes.
+- Only mention teams and players that appear in the facts. Do not mention injuries, coaches, trades, streaks, or
+  any other context not in the facts. You do not know why a team moved; never speculate about causes.
 - These are probabilities from simulations, not predictions of what will happen. Say "chance", "projected",
   "the model gives". Never say a team will win, is a lock, is done, has clinched, or is eliminated.
 - "Points" in a change means percentage points ("down 11 points"); do not write "11%" for a change.
@@ -105,6 +105,9 @@ def template(story: Story) -> list[dict]:
     elif k == "upset":
         txt = (f"The {f['winner']} had a {f['winner_pregame_chance']} chance and beat the {f['loser']} {f['score']}. "
                f"Playoff odds: {f['winner_playoffs_before']} → {f['winner_playoffs_now']}.")
+    elif k == "mvp":
+        txt = (f"MVP chances: {f['player1']} {f['player1_mvp']}, {f['player2']} {f['player2_mvp']}, "
+               f"{f['player3']} {f['player3_mvp']}.")
     elif k == "game":
         txt = (f"Tonight's biggest game for the playoff race: {f['away']} at {f['home']}, {f['tip']}. "
                f"{f['home']} playoff odds: {f['home_playoffs_if_win']} with a win, {f['home_playoffs_if_loss']} with a loss.")
