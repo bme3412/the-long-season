@@ -130,7 +130,7 @@ export default function Methodology() {
 
       <h2>Known limitations</h2>
       <ul>
-        <li>No player data yet. Injuries and trades affect the ratings only after they show up in results. The injury list on each team page is informational.</li>
+        <li>The team forecast doesn't use player data yet: injuries and trades affect team ratings only after they show up in results. Player ratings feed the award predictions, not the team odds.</li>
         <li>Unscheduled NBA Cup games (semifinal pairings and make-up games still marked TBD) are simulated as neutral-site games between teams in the same conference.</li>
         <li>The tiebreaker &ldquo;record against playoff-eligible teams&rdquo; treats the top ten in each conference as playoff-eligible.</li>
         <li>Game data comes from an unofficial public feed, which could change without notice.</li>
