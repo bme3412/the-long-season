@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"3136193",
@@ -55,8 +55,8 @@
 "impact_season":0.8,
 "war":1.1,
 "proj_war":[
-0.2,
-4.3,
+0.3,
+4.2,
 8.5
 ],
 "proj_gp":[
@@ -72,18 +72,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0012,
+"mvp":0.001,
 "all_nba":{
-"team_1":0.0359,
-"team_2":0.1557,
-"team_3":0.1832,
-"any":0.3748
+"team_1":0.0351,
+"team_2":0.1597,
+"team_3":0.1898,
+"any":0.3846
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0058,
-"team_2":0.0115,
-"any":0.0173
+"team_1":0.0078,
+"team_2":0.0121,
+"any":0.0199
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +93,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.6576,
-"any":0.6576
+"team_1":0.6554,
+"any":0.6554
 },
-"mip":0.0077
+"mip":0.0071
 },
 "stocks100":1.9,
 "team_drtg":113.5,
@@ -193,7 +193,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2018,
-"similarity":61,
+"similarity":59,
 "seasons":[
 {
 "season":2017,
@@ -225,7 +225,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2017,
-"similarity":56,
+"similarity":53,
 "seasons":[
 {
 "season":2016,
@@ -257,7 +257,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2023,
-"similarity":52,
+"similarity":49,
 "seasons":[
 {
 "season":2022,
@@ -289,7 +289,7 @@
 "id":"3978",
 "name":"DeMar DeRozan",
 "season":2018,
-"similarity":51,
+"similarity":48,
 "seasons":[
 {
 "season":2017,
@@ -321,7 +321,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2023,
-"similarity":46,
+"similarity":43,
 "seasons":[
 {
 "season":2022,
@@ -349,7 +349,7 @@
 "id":"6609",
 "name":"Khris Middleton",
 "season":2022,
-"similarity":45,
+"similarity":42,
 "seasons":[
 {
 "season":2021,

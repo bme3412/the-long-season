@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"4431678",
@@ -55,8 +55,8 @@
 "impact_season":3.4,
 "war":2.8,
 "proj_war":[
-5.5,
-9.2,
+5.6,
+9.3,
 13.1
 ],
 "proj_gp":[
@@ -72,17 +72,17 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0105,
+"mvp":0.0115,
 "all_nba":{
-"team_1":0.2404,
-"team_2":0.431,
-"team_3":0.1933,
-"any":0.8647
+"team_1":0.2373,
+"team_2":0.4286,
+"team_3":0.1954,
+"any":0.8613
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0126,
-"team_2":0.0263,
+"team_1":0.0151,
+"team_2":0.0238,
 "any":0.0389
 },
 "roy":0.0,
@@ -93,10 +93,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.914,
-"any":0.914
+"team_1":0.9101,
+"any":0.9101
 },
-"mip":0.0015
+"mip":0.0014
 },
 "stocks100":2.2,
 "team_drtg":111.3,
@@ -163,7 +163,7 @@
 "id":"3934672",
 "name":"Jalen Brunson",
 "season":2023,
-"similarity":66,
+"similarity":63,
 "seasons":[
 {
 "season":2022,
@@ -195,7 +195,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2018,
-"similarity":62,
+"similarity":60,
 "seasons":[
 {
 "season":2017,
@@ -227,7 +227,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2023,
-"similarity":59,
+"similarity":56,
 "seasons":[
 {
 "season":2022,
@@ -259,7 +259,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2017,
-"similarity":49,
+"similarity":46,
 "seasons":[
 {
 "season":2016,
@@ -291,7 +291,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2024,
-"similarity":41,
+"similarity":37,
 "seasons":[
 {
 "season":2023,
@@ -319,7 +319,7 @@
 "id":"4066457",
 "name":"Austin Reaves",
 "season":2025,
-"similarity":39,
+"similarity":35,
 "seasons":[
 {
 "season":2024,

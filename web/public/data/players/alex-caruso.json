@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"2991350",
@@ -55,16 +55,16 @@
 "impact_season":5.6,
 "war":1.1,
 "proj_war":[
-1.9,
+1.8,
 4.2,
-6.7
+6.8
 ],
 "proj_gp":[
 57,
 62,
 66
 ],
-"proj_ppg":8.8,
+"proj_ppg":8.7,
 "min":333,
 "games_left":60,
 "max_gp":76,
@@ -75,15 +75,15 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0001,
-"team_3":0.0003,
+"team_2":0.0002,
+"team_3":0.0002,
 "any":0.0004
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.008,
-"team_2":0.0113,
-"any":0.0193
+"team_1":0.0085,
+"team_2":0.0119,
+"any":0.0204
 },
 "roy":0.0,
 "all_rookie":{
@@ -91,12 +91,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0003,
+"smoy":0.0007,
 "all_star":{
-"team_1":0.0089,
-"any":0.0089
+"team_1":0.0063,
+"any":0.0063
 },
-"mip":0.0004
+"mip":0.0006
 },
 "stocks100":4.6,
 "team_drtg":110.2,
@@ -181,7 +181,7 @@
 "id":"2596112",
 "name":"Javonte Green",
 "season":2026,
-"similarity":7,
+"similarity":6,
 "seasons":[
 {
 "season":2025,
@@ -201,7 +201,7 @@
 "id":"6450",
 "name":"Kawhi Leonard",
 "season":2024,
-"similarity":7,
+"similarity":5,
 "seasons":[
 {
 "season":2023,
@@ -229,7 +229,7 @@
 "id":"3988",
 "name":"Danny Green",
 "season":2015,
-"similarity":6,
+"similarity":5,
 "seasons":[
 {
 "season":2015,
@@ -257,7 +257,7 @@
 "id":"3134903",
 "name":"Gary Payton II",
 "season":2022,
-"similarity":5,
+"similarity":4,
 "seasons":[
 {
 "season":2021,
@@ -289,7 +289,7 @@
 "id":"3064447",
 "name":"Delon Wright",
 "season":2023,
-"similarity":4,
+"similarity":3,
 "seasons":[
 {
 "season":2022,
@@ -313,7 +313,7 @@
 "id":"4065733",
 "name":"Ty Jerome",
 "season":2025,
-"similarity":4,
+"similarity":3,
 "seasons":[
 {
 "season":2024,

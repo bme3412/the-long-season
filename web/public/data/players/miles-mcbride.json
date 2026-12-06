@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"4431823",
@@ -55,9 +55,9 @@
 "impact_season":2.6,
 "war":0.7,
 "proj_war":[
-0.6,
-2.7,
-5.0
+0.5,
+2.8,
+4.9
 ],
 "proj_gp":[
 67,
@@ -75,15 +75,15 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
-"team_3":0.0005,
-"any":0.0005
+"team_2":0.0002,
+"team_3":0.0004,
+"any":0.0006
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.001,
-"team_2":0.0028,
-"any":0.0038
+"team_1":0.0013,
+"team_2":0.0031,
+"any":0.0044
 },
 "roy":0.0,
 "all_rookie":{
@@ -91,12 +91,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0002,
+"smoy":0.0003,
 "all_star":{
-"team_1":0.0035,
-"any":0.0035
+"team_1":0.0034,
+"any":0.0034
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":2.6,
 "team_drtg":108.5,
@@ -157,7 +157,7 @@
 "id":"4395702",
 "name":"Isaiah Joe",
 "season":2025,
-"similarity":58,
+"similarity":56,
 "seasons":[
 {
 "season":2024,
@@ -181,7 +181,7 @@
 "id":"4066757",
 "name":"Sam Merrill",
 "season":2025,
-"similarity":55,
+"similarity":52,
 "seasons":[
 {
 "season":2024,
@@ -205,7 +205,7 @@
 "id":"2578239",
 "name":"Pat Connaughton",
 "season":2022,
-"similarity":46,
+"similarity":43,
 "seasons":[
 {
 "season":2021,
@@ -237,7 +237,7 @@
 "id":"3135045",
 "name":"Grayson Allen",
 "season":2022,
-"similarity":44,
+"similarity":41,
 "seasons":[
 {
 "season":2021,
@@ -269,7 +269,7 @@
 "id":"2999547",
 "name":"Gary Harris",
 "season":2023,
-"similarity":37,
+"similarity":34,
 "seasons":[
 {
 "season":2022,
@@ -297,7 +297,7 @@
 "id":"2578213",
 "name":"Ben McLemore",
 "season":2020,
-"similarity":36,
+"similarity":33,
 "seasons":[
 {
 "season":2019,

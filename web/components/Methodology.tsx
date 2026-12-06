@@ -10,6 +10,7 @@ type Eval = {
     by_season: { season: number; elo: number; logistic: number; gbm: number }[]; calibration_test: { elo: Cal[]; logistic: Cal[] } };
   season_calibration: { summary: { model: string; sigma_team: number; dyn: boolean; win_mae: number; win_crps: number; cover80: number; po_brier: number; champ_brier: number }[];
     playoff_reliability: Record<string, { lo: number; hi: number; n: number; predicted: number; observed: number }[]> };
+  model_c?: { test_2023_2026: Record<string, Metrics>; adopted: boolean };
   player_rating?: { lam: number; k_pm: number; prior_poss: number; pts_per_win: number; beta: Record<string, number>;
     fit_report: { player_seasons: number; r2_on_court_pm: number; chosen: { lam: number; k_pm: number; rmse_next_season_net: number } } };
   awards?: Record<string, { label?: string; kind?: "single" | "teams"; confidence?: string; baseline?: string; features: string[]; theta: number[]; seasons: number[];
@@ -126,11 +127,12 @@ export default function Methodology() {
         That only tells you the simulation has converged. How much to trust the forecast comes from the backtests above.
       </p>
 
+      {ev.model_c && <ModelCMethod ev={ev} />}
       {ev.player_rating && ev.awards && <PlayerMethod ev={ev} />}
 
       <h2>Known limitations</h2>
       <ul>
-        <li>The team forecast doesn't use player data yet: injuries and trades affect team ratings only after they show up in results. Player ratings feed the award predictions, not the team odds.</li>
+        <li>Injuries count only once a player is listed Out; game-day rest and late scratches are missed. Replays of past dates can't use injuries, because there's no archive of past injury reports.</li>
         <li>Unscheduled NBA Cup games (semifinal pairings and make-up games still marked TBD) are simulated as neutral-site games between teams in the same conference.</li>
         <li>The tiebreaker &ldquo;record against playoff-eligible teams&rdquo; treats the top ten in each conference as playoff-eligible.</li>
         <li>Game data comes from an unofficial public feed, which could change without notice.</li>
@@ -190,6 +192,31 @@ function PlayerMethod({ ev }: { ev: Eval }) {
         scoring for the rookie awards, Sixth Man and All-Star, change in scoring for Most Improved). All-Star is tested on the numbers as of
         each season&rsquo;s late-January selection date. Lower log loss is better. A few feature choices
         (MVP, the rookie awards, Most Improved) were made on this same backtest, so those margins are somewhat optimistic.</p>
+    </>
+  );
+}
+
+function ModelCMethod({ ev }: { ev: Eval }) {
+  const t = ev.model_c!.test_2023_2026;
+  return (
+    <>
+      <h3>Players and injuries in the team forecast</h3>
+      <p>
+        Before every game, each team&rsquo;s strength is also rebuilt from its players: every player&rsquo;s rating (see below), weighted by the
+        minutes he has been playing lately, plus whatever the team&rsquo;s results say beyond its players&rsquo; box scores. That adds two inputs to
+        the adjusted-strength model: how strong the players are, and how much the expected lineup changes when someone is ruled out. Players
+        listed Out are removed until their return date, and their minutes go to the rest of the rotation.
+      </p>
+      <table className="data">
+        <thead><tr><th>Season-by-season test, 2022-23 to 2025-26</th><th>Log loss</th><th>Brier</th><th>Accuracy</th></tr></thead>
+        <tbody>
+          {Object.entries(t).filter(([k]) => k.startsWith("B")).map(([k, m]) => (
+            <tr key={k}><td>{k.replace("(current)", "alone").replace("c1−c0", "lineup changes").replace("(c0)", "")}</td><td>{m.log_loss.toFixed(4)}</td><td>{m.brier.toFixed(4)}</td><td>{(m.accuracy * 100).toFixed(1)}%</td></tr>
+          ))}
+        </tbody>
+      </table>
+      <p className="note">The injury test treats who actually played as if it were the injury report, which includes late scratches, so its gain is an
+        upper bound. Player strength alone uses only information available before the game.</p>
     </>
   );
 }

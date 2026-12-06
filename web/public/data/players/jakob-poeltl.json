@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"3134908",
@@ -74,16 +74,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0005,
-"team_3":0.001,
-"any":0.0015
+"team_1":0.0001,
+"team_2":0.0004,
+"team_3":0.0012,
+"any":0.0017
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0067,
-"team_2":0.0114,
-"any":0.0181
+"team_1":0.006,
+"team_2":0.0135,
+"any":0.0195
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,8 +93,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.006,
-"any":0.006
+"team_1":0.0058,
+"any":0.0058
 },
 "mip":0.0001
 },
@@ -187,7 +187,7 @@
 "id":"2016",
 "name":"Zaza Pachulia",
 "season":2017,
-"similarity":47,
+"similarity":44,
 "seasons":[
 {
 "season":2016,
@@ -211,7 +211,7 @@
 "id":"3986",
 "name":"Taj Gibson",
 "season":2019,
-"similarity":38,
+"similarity":35,
 "seasons":[
 {
 "season":2018,
@@ -243,7 +243,7 @@
 "id":"2769",
 "name":"Amir Johnson",
 "season":2017,
-"similarity":35,
+"similarity":32,
 "seasons":[
 {
 "season":2016,
@@ -267,7 +267,7 @@
 "id":"2579258",
 "name":"Cody Zeller",
 "season":2021,
-"similarity":29,
+"similarity":26,
 "seasons":[
 {
 "season":2020,
@@ -295,7 +295,7 @@
 "id":"2758",
 "name":"Marcin Gortat",
 "season":2016,
-"similarity":28,
+"similarity":25,
 "seasons":[
 {
 "season":2015,
@@ -323,7 +323,7 @@
 "id":"2772",
 "name":"David Lee",
 "season":2017,
-"similarity":28,
+"similarity":25,
 "seasons":[
 {
 "season":2016,

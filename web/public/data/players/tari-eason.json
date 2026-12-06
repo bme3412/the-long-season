@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"4433192",
@@ -55,8 +55,8 @@
 "impact_season":0.4,
 "war":0.8,
 "proj_war":[
-0.0,
-3.0,
+0.1,
+2.9,
 6.0
 ],
 "proj_gp":[
@@ -70,20 +70,23 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"injury":null,
-"awards":{
-"mvp":0.0,
-"all_nba":{
-"team_1":0.0001,
-"team_2":0.0026,
-"team_3":0.005,
-"any":0.0077
+"injury":{
+"status":"Day-To-Day",
+"return_date":"2026-12-06"
 },
-"dpoy":0.0,
+"awards":{
+"mvp":0.0004,
+"all_nba":{
+"team_1":0.0005,
+"team_2":0.0029,
+"team_3":0.0056,
+"any":0.009
+},
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0067,
-"team_2":0.0106,
-"any":0.0173
+"team_1":0.007,
+"team_2":0.0135,
+"any":0.0205
 },
 "roy":0.0,
 "all_rookie":{
@@ -91,12 +94,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0039,
+"smoy":0.0042,
 "all_star":{
-"team_1":0.0241,
-"any":0.0241
+"team_1":0.0274,
+"any":0.0274
 },
-"mip":0.0002
+"mip":0.0008
 },
 "stocks100":3.6,
 "team_drtg":110.7,
@@ -151,7 +154,7 @@
 "id":"4396971",
 "name":"Naz Reid",
 "season":2026,
-"similarity":66,
+"similarity":64,
 "seasons":[
 {
 "season":2025,
@@ -171,7 +174,7 @@
 "id":"3914283",
 "name":"Chimezie Metu",
 "season":2022,
-"similarity":62,
+"similarity":60,
 "seasons":[
 {
 "season":2021,
@@ -195,7 +198,7 @@
 "id":"4431680",
 "name":"Onyeka Okongwu",
 "season":2026,
-"similarity":57,
+"similarity":54,
 "seasons":[
 {
 "season":2025,
@@ -215,7 +218,7 @@
 "id":"4248",
 "name":"Al-Farouq Aminu",
 "season":2016,
-"similarity":54,
+"similarity":52,
 "seasons":[
 {
 "season":2015,
@@ -247,7 +250,7 @@
 "id":"4431671",
 "name":"Jaden McDaniels",
 "season":2025,
-"similarity":52,
+"similarity":50,
 "seasons":[
 {
 "season":2024,
@@ -271,7 +274,7 @@
 "id":"6452",
 "name":"Jon Leuer",
 "season":2016,
-"similarity":47,
+"similarity":44,
 "seasons":[
 {
 "season":2015,

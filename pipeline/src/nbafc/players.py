@@ -52,7 +52,8 @@ def _injuries() -> list[dict]:
         tm = BY_ESPN_ID.get(str(team.get("id")))
         for i in team.get("injuries", []):
             d = i.get("details") or {}
-            out.append({"team": tm.abbr if tm else None, "player_id": str((i.get("athlete") or {}).get("id", "")),
+            from .ingest.espn import injury_athlete_id
+            out.append({"team": tm.abbr if tm else None, "player_id": injury_athlete_id(i.get("athlete") or {}) or "",
                         "name": (i.get("athlete") or {}).get("displayName"), "status": i.get("status"),
                         "return_date": d.get("returnDate")})
     return out
@@ -99,7 +100,7 @@ def run(season: int, as_of: date | None = None, team_wins: np.ndarray | None = N
     inj = _injuries() if as_of is None else []
     out_until = {}
     for i in inj:
-        if i["status"] == "Out" and i["player_id"] and i["team"]:
+        if i["status"] in ("Out", "Suspension") and i["player_id"] and i["team"]:
             rd = date.fromisoformat(i["return_date"]) if i.get("return_date") else None
             out_until[i["player_id"]] = remaining_out_games(left_df, i["team"], rd, today) if rd else team_state[i["team"]]["left"] // 2
 

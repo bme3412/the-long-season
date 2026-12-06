@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"4397002",
@@ -62,7 +62,7 @@
 "proj_gp":[
 78,
 80,
-81
+82
 ],
 "proj_ppg":18.9,
 "min":746,
@@ -74,16 +74,16 @@
 "awards":{
 "mvp":0.0013,
 "all_nba":{
-"team_1":0.0186,
-"team_2":0.1018,
-"team_3":0.1454,
-"any":0.2658
+"team_1":0.0205,
+"team_2":0.0953,
+"team_3":0.1452,
+"any":0.261
 },
 "dpoy":0.0001,
 "all_def":{
-"team_1":0.0454,
-"team_2":0.0693,
-"any":0.1147
+"team_1":0.0457,
+"team_2":0.0704,
+"any":0.1161
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +93,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.4268,
-"any":0.4268
+"team_1":0.4233,
+"any":0.4233
 },
-"mip":0.0381
+"mip":0.0397
 },
 "stocks100":2.5,
 "team_drtg":104.2,
@@ -157,7 +157,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2021,
-"similarity":57,
+"similarity":55,
 "seasons":[
 {
 "season":2020,
@@ -185,7 +185,7 @@
 "id":"4278039",
 "name":"Nickeil Alexander-Walker",
 "season":2026,
-"similarity":51,
+"similarity":48,
 "seasons":[
 {
 "season":2025,
@@ -205,7 +205,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2025,
-"similarity":51,
+"similarity":48,
 "seasons":[
 {
 "season":2024,
@@ -229,7 +229,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2020,
-"similarity":50,
+"similarity":47,
 "seasons":[
 {
 "season":2019,
@@ -261,7 +261,7 @@
 "id":"2990984",
 "name":"Buddy Hield",
 "season":2018,
-"similarity":48,
+"similarity":45,
 "seasons":[
 {
 "season":2017,
@@ -293,7 +293,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2020,
-"similarity":45,
+"similarity":42,
 "seasons":[
 {
 "season":2019,

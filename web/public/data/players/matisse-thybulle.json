@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"3907498",
@@ -56,7 +56,7 @@
 "war":1.5,
 "proj_war":[
 2.5,
-5.5,
+5.4,
 8.5
 ],
 "proj_gp":[
@@ -74,16 +74,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0018,
-"team_3":0.0037,
-"any":0.0056
+"team_1":0.0006,
+"team_2":0.0026,
+"team_3":0.0059,
+"any":0.0091
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0941,
-"team_2":0.1416,
-"any":0.2357
+"team_1":0.0939,
+"team_2":0.1446,
+"any":0.2385
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,8 +93,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0308,
-"any":0.0308
+"team_1":0.0327,
+"any":0.0327
 },
 "mip":0.0
 },
@@ -169,7 +169,7 @@
 "id":"2991350",
 "name":"Alex Caruso",
 "season":2025,
-"similarity":11,
+"similarity":9,
 "seasons":[
 {
 "season":2024,
@@ -193,7 +193,7 @@
 "id":"3134932",
 "name":"John Konchar",
 "season":2026,
-"similarity":6,
+"similarity":4,
 "seasons":[
 {
 "season":2025,
@@ -209,7 +209,7 @@
 "id":"2596112",
 "name":"Javonte Green",
 "season":2026,
-"similarity":5,
+"similarity":4,
 "seasons":[
 {
 "season":2025,
@@ -229,7 +229,7 @@
 "id":"2490620",
 "name":"Robert Covington",
 "season":2019,
-"similarity":4,
+"similarity":3,
 "seasons":[
 {
 "season":2018,
@@ -261,7 +261,7 @@
 "id":"2991139",
 "name":"Kris Dunn",
 "season":2025,
-"similarity":3,
+"similarity":2,
 "seasons":[
 {
 "season":2024,
@@ -285,7 +285,7 @@
 "id":"3134903",
 "name":"Gary Payton II",
 "season":2022,
-"similarity":3,
+"similarity":2,
 "seasons":[
 {
 "season":2021,

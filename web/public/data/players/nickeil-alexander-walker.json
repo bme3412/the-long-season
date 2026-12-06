@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"4278039",
@@ -56,8 +56,8 @@
 "war":1.2,
 "proj_war":[
 0.8,
-4.5,
-8.4
+4.6,
+8.3
 ],
 "proj_gp":[
 78,
@@ -72,18 +72,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0005,
 "all_nba":{
-"team_1":0.004,
-"team_2":0.0364,
-"team_3":0.0757,
-"any":0.1161
+"team_1":0.0048,
+"team_2":0.0371,
+"team_3":0.0706,
+"any":0.1125
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0109,
-"team_2":0.0259,
-"any":0.0368
+"team_1":0.0134,
+"team_2":0.0239,
+"any":0.0373
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +93,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.232,
-"any":0.232
+"team_1":0.2294,
+"any":0.2294
 },
-"mip":0.0003
+"mip":0.0008
 },
 "stocks100":2.2,
 "team_drtg":107.9,
@@ -169,7 +169,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2020,
-"similarity":70,
+"similarity":68,
 "seasons":[
 {
 "season":2019,
@@ -201,7 +201,7 @@
 "id":"6588",
 "name":"Evan Fournier",
 "season":2021,
-"similarity":66,
+"similarity":63,
 "seasons":[
 {
 "season":2020,
@@ -229,7 +229,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2020,
-"similarity":61,
+"similarity":59,
 "seasons":[
 {
 "season":2019,
@@ -261,7 +261,7 @@
 "id":"2778",
 "name":"CJ Miles",
 "season":2016,
-"similarity":57,
+"similarity":54,
 "seasons":[
 {
 "season":2015,
@@ -293,7 +293,7 @@
 "id":"3893016",
 "name":"Cedi Osman",
 "season":2022,
-"similarity":56,
+"similarity":53,
 "seasons":[
 {
 "season":2021,
@@ -317,7 +317,7 @@
 "id":"6619",
 "name":"Terrence Ross",
 "season":2019,
-"similarity":53,
+"similarity":50,
 "seasons":[
 {
 "season":2018,

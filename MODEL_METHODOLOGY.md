@@ -105,7 +105,7 @@ See `pipeline/tests/`.
 
 ## Limitations
 
-* **No player information.** Injuries, trades and load management reach the ratings only after they show up in results.
+* **Injuries need a report to count.** Absences enter the team forecast only when a player is listed Out; rest days and load management announced on game day are missed.
 * Ratings are per game, not per possession.
 * The Model B logistic used in season backtests was trained on all seasons, so its calibration table above is mildly optimistic.
 * The "playoff-eligible" tiebreak criterion is approximated as top 10.
@@ -173,10 +173,33 @@ returning players with an RMSE of 4.0 points per 100.
 **Limitations.** Box scores and plus-minus only, with no lineup data, so defense is measured mainly through steals, blocks,
 defensive rebounds and team results. Voting models see only winners, not vote shares. Narrative and voter fatigue aren't modeled.
 
-## Model C: player-adjusted (designed, not shipped)
+## Model C: player-based team strength (shipped, part of the default model)
 
-Interface: `rating_t = team_rating_t + Σ_players (impact_p × (expected_minutes_p − baseline_minutes_p)) / 48`, where impact
-comes from a ridge-regularized plus-minus prior, minutes come from recent rotation share, and availability comes from injury
-snapshots (`out` = 0 minutes, `doubtful` = 25%, `questionable` = 60%). The engine already accepts any per-team rating vector, so Model C
-only has to produce that vector. Blockers: possession and lineup data (nba_api access) and a historical injury archive to backtest
-against.
+Before every game, each team's strength is rebuilt from its players (`models/player_team.py`):
+
+    C = Σ_i (expected minutes_i / 48) · rating_i + team residual
+
+* **rating_i:** the player's point-in-time Impact (box component from this season's games so far, blended with his prior from the
+  previous three seasons).
+* **expected minutes:** his average over the team's last 10 games, rescaled so the team plays 240 minutes.
+* **team residual:** what the team's net rating says beyond its players' box ratings (defense, system, fit), shrunk toward
+  half of last season's residual early on.
+
+It enters the adjusted-strength logistic as two features, refit jointly with Model B's: **player strength** (C home − C away) and an
+**injury adjustment** (how much the expected lineup changes each team's C). Live, players listed Out are removed until their return
+date (a week when none is given), and their minutes go to the rest of the rotation. Replays of past dates use player strength only,
+because there's no archive of past injury reports.
+
+**Walk-forward test, 2022-23 → 2025-26 (5,279 games), box-score weights refit on seasons through 2021-22 only:**
+
+| Model | Log loss | Brier | Accuracy |
+|---|---|---|---|
+| Model B alone | 0.6151 | 0.2135 | 66.1% |
+| B + player strength (strictly pre-game information) | 0.6121 | 0.2122 | 66.2% |
+| B + injury adjustment | 0.6055 | 0.2093 | 66.7% |
+| **B + both (adopted)** | **0.6029** | **0.2082** | **66.9%** |
+
+The injury adjustment is tested by treating "who actually played" as if it were the injury report, which includes late scratches
+nobody knew about before the game. That makes its gain an upper bound. The fair, strictly pre-game gain is the player-strength line;
+live accuracy should land between the two. The simulation's team-strength uncertainty (σ = 2.25) was calibrated for Model B and has
+not been re-tuned for Model C.

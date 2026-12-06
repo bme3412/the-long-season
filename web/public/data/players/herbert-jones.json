@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"4277813",
@@ -70,20 +70,23 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"injury":null,
+"injury":{
+"status":"Day-To-Day",
+"return_date":"2026-12-07"
+},
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
+"team_1":0.0,
 "team_2":0.0,
 "team_3":0.0,
-"any":0.0001
+"any":0.0
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0044,
-"team_2":0.0079,
-"any":0.0123
+"team_1":0.0048,
+"team_2":0.0072,
+"any":0.012
 },
 "roy":0.0,
 "all_rookie":{
@@ -157,7 +160,7 @@
 "id":"4065635",
 "name":"Ky Bowman",
 "season":2020,
-"similarity":23,
+"similarity":21,
 "seasons":[
 {
 "season":2020,
@@ -169,7 +172,7 @@
 "id":"3450",
 "name":"O.J. Mayo",
 "season":2016,
-"similarity":13,
+"similarity":11,
 "seasons":[
 {
 "season":2015,
@@ -185,7 +188,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2026,
-"similarity":13,
+"similarity":11,
 "seasons":[
 {
 "season":2025,
@@ -205,7 +208,7 @@
 "id":"2579466",
 "name":"Jonathon Simmons",
 "season":2019,
-"similarity":12,
+"similarity":10,
 "seasons":[
 {
 "season":2018,
@@ -221,7 +224,7 @@
 "id":"4240",
 "name":"Avery Bradley",
 "season":2018,
-"similarity":11,
+"similarity":9,
 "seasons":[
 {
 "season":2017,
@@ -253,7 +256,7 @@
 "id":"4702384",
 "name":"Nique Clifford",
 "season":2026,
-"similarity":11,
+"similarity":9,
 "seasons":[
 {
 "season":2026,

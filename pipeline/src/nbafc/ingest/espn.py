@@ -228,3 +228,15 @@ def log_run(kind: str, status: str, detail: dict, started: float) -> None:
     }
     with open(LOGS / "ingestion_runs.jsonl", "a") as f:
         f.write(json.dumps(rec) + "\n")
+
+
+def injury_athlete_id(athlete: dict) -> str | None:
+    """Injury records carry no athlete id field; it's embedded in the athlete's profile links (/id/<n>/)."""
+    if athlete.get("id"):
+        return str(athlete["id"])
+    import re
+    for link in athlete.get("links") or []:
+        m = re.search(r"/id/(\d+)", link.get("href", ""))
+        if m:
+            return m.group(1)
+    return None

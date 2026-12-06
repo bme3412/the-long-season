@@ -47,6 +47,69 @@ def load_reports():
     return elo_rep, b_rep
 
 
+def model_c_terms(season: int, as_of: date | None, rem: pl.DataFrame) -> dict | None:
+    """Model C terms for the blend: each team's current player-based strength (c0), and for live runs
+    the injury adjustment per remaining game (strength with ruled-out players removed, minus c0).
+    Players listed Out miss every game before their return date (a week when no date is given).
+    Replays of past dates have no injury history, so only c0 is used there. None when not adopted."""
+    path = MODELS_DIR / "model_c_eval.json"
+    if not path.exists():
+        return None
+    rep = json.loads(path.read_text())
+    if not rep.get("adopted"):
+        return None
+    import gzip
+    from datetime import timedelta
+
+    from .ingest.espn import injury_athlete_id
+    from .models.player_team import current_state
+    from .models.players import load_params
+    from .normalize_players import load_player_games
+    from .paths import RAW
+    from .teams import BY_ESPN_ID
+    pg = load_player_games()
+    if not pg.filter(pl.col("season") == season).height:
+        return None
+    st = current_state(pg, load_params(), season, upto=as_of)
+    ok = {t: st.n_games(t) >= 3 and st.c(t) is not None for t in ABBRS}
+    c0 = np.array([st.c(t) if ok[t] else 0.0 for t in ABBRS])
+    inj_diff = np.zeros(rem.height)
+    out_list: dict[str, list[tuple[str, date]]] = {}
+    if as_of is None:
+        files = sorted((RAW / "espn" / "injuries").glob("*.json.gz"))
+        if files:
+            raw = json.loads(gzip.decompress(files[-1].read_bytes()))
+            fetched = date.fromisoformat(raw.get("_fetched_at", "")[:10]) if raw.get("_fetched_at") else date.today()
+            for team in raw.get("injuries", []):
+                tm = BY_ESPN_ID.get(str(team.get("id")))
+                for i in team.get("injuries", []):
+                    pid = injury_athlete_id(i.get("athlete") or {})
+                    if tm and i.get("status") in ("Out", "Suspension") and pid:
+                        rd = (i.get("details") or {}).get("returnDate")
+                        until = date.fromisoformat(rd) if rd else fetched + timedelta(days=7)
+                        out_list.setdefault(tm.abbr, []).append((pid, until))
+        cache: dict[tuple, float] = {}
+
+        def inj(team: str, d: date) -> float:
+            if not ok[team]:
+                return 0.0
+            ex = frozenset(pid for pid, until in out_list.get(team, []) if d < until)
+            if not ex:
+                return 0.0
+            key = (team, ex)
+            if key not in cache:
+                cache[key] = (st.c(team, excluded=set(ex)) or c0[INDEX[team]]) - c0[INDEX[team]]
+            return cache[key]
+        inj_diff = np.array([inj(h, d) - inj(a, d) for h, a, d in rem.select("home", "away", "game_date").iter_rows()])
+    # Current injury cost per team (everyone listed Out removed), in net-rating points per 100
+    team_inj = {}
+    for t in ABBRS:
+        outs = {pid for pid, _u in out_list.get(t, [])}
+        team_inj[t] = round((st.c(t, excluded=outs) or c0[INDEX[t]]) - c0[INDEX[t]], 2) if ok[t] and outs else 0.0
+    return {"coef": dict(zip(rep["production"]["features"], rep["production"]["coef"])), "intercept": rep["production"]["intercept"],
+            "c0": c0, "inj_diff": inj_diff, "team_injury_net": team_inj}
+
+
 def known_mask(g: pl.DataFrame, as_of: date | None) -> pl.Series:
     if as_of is None:
         return g["status"] == "final"
@@ -109,13 +172,26 @@ def build(games: pl.DataFrame, season: int, as_of: date | None, sigma_game: floa
     prior_all = preseason_net_from_elo(elo_out, epp)
     cutoff = as_of or (done["game_date"].max() + np.timedelta64(1, "D") if done.height else first_day)
     adj_r = current_ratings(g_masked, season, prior_all[season], adj, cutoff)
-    coef = dict(zip(FEATURES, b_rep["production_logistic"]["coef"]))
-    c0 = b_rep["production_logistic"]["intercept"]
+    try:
+        mc = model_c_terms(season, as_of, rem)
+    except Exception as e:   # player data missing or broken: fall back to Model B rather than fail the forecast
+        import sys
+        print(f"Model C unavailable, using Model B: {e!r}", file=sys.stderr)
+        mc = None
+    if mc:   # Model C adopted: the logistic gains player strength and an injury term (coefficients refit jointly)
+        coef, c0 = mc["coef"], mc["intercept"]
+    else:
+        coef = dict(zip(FEATURES, b_rep["production_logistic"]["coef"]))
+        c0 = b_rep["production_logistic"]["intercept"]
     to_pts = sigma_game / 1.702  # logit -> probit -> points
     rating_b = to_pts * (coef["adj_margin"] * adj_r["net"] + coef["elo_diff_raw"] * (elo_arr - MEAN))
+    if mc:
+        rating_b = rating_b + to_pts * coef["c0_margin"] * mc["c0"]
     home_b = to_pts * (c0 + coef["home_flag"])
     sit_b = (np.where(rem_neutral, 0.0, home_b) + to_pts * (coef["h_b2b_f"] * hb + coef["a_b2b_f"] * ab
                                                            + coef["rest_diff"] * rest_diff))
+    if mc:
+        sit_b = sit_b + to_pts * coef["inj_delta"] * mc["inj_diff"]
 
     def add_slots(arr_h, arr_a, sit):
         if not slots:
@@ -136,13 +212,15 @@ def build(games: pl.DataFrame, season: int, as_of: date | None, sigma_game: floa
         ("elo", "Elo", rating_a, elo_arr, "Elo", sit_a, ep.hca / epp, ep.k, None, None,
          {**ep.to_dict(), "elo_per_point": epp}),
         ("blend", "Adjusted strength", rating_b, rating_b, "Net pts", sit_b, home_b, 0.0,
-         adj_r["off"], adj_r["def"], {**b_rep["adj_params"], "logistic": b_rep["production_logistic"]}),
+         adj_r["off"], adj_r["def"], {**b_rep["adj_params"], "logistic": b_rep["production_logistic"],
+                                      **({"players": True, "logistic_c": {"coef": mc["coef"], "intercept": mc["intercept"]}} if mc else {})}),
     ):
         H, A, SIT = add_slots(rh, ra, sit)
         sch = Schedule(fh, fa, fm, H, A, SIT, rem_day, rem_ids)
         prob = 1.0 / (1.0 + np.exp(-(rating[H] - rating[A] + SIT) / to_pts)) if key == "blend" else \
             1.0 / (1.0 + 10 ** (-((rating[H] - rating[A] + SIT) * epp) / 400))
-        views[key] = (ModelView(key, label, f"{key}-v1", params, rating, disp, rlabel, off, deff, SIT,
+        version = "blend-v2" if (key == "blend" and mc) else f"{key}-v1"
+        views[key] = (ModelView(key, label, version, params, rating, disp, rlabel, off, deff, SIT,
                                 hca_p, dyn_k, epp, prob), sch)
     meta = {
         "season": season,
@@ -154,5 +232,7 @@ def build(games: pl.DataFrame, season: int, as_of: date | None, sigma_game: floa
         "rem_frame": rem,
         "done_frame": done,
         "elo_hist": elo_hist.filter(pl.col("season") == season),
+        "injury_net": (mc or {}).get("team_injury_net", {}),
+        "injury_pts": {t: round(to_pts * mc["coef"]["inj_delta"] * v, 2) for t, v in mc["team_injury_net"].items()} if mc else {},
     }
     return views, meta

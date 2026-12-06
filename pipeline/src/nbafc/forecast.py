@@ -88,6 +88,8 @@ def aggregate(view, sch, meta, r: SimResult, cfg: SimConfig) -> dict:
             "p_champ": round(float((rounds[:, i] == 5).mean()), 5),
             "sos_remaining": round(float(view.rating[opp].mean()), 2) if len(opp) else None,
             "games_remaining": int(len(opp)),
+            # estimated points per game currently lost to players ruled out (player model, live runs only)
+            "injury_pts": meta.get("injury_pts", {}).get(t) if view.key == "blend" else None,
         })
     # Playoff pathways: most likely opponents per round
     names = ["First round", "Second round", "Conference finals", "Finals"]

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"3202",
@@ -55,9 +55,9 @@
 "impact_season":0.6,
 "war":1.3,
 "proj_war":[
-1.1,
+1.0,
 4.7,
-8.6
+8.5
 ],
 "proj_gp":[
 78,
@@ -72,18 +72,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0023,
+"mvp":0.0017,
 "all_nba":{
-"team_1":0.0611,
-"team_2":0.2414,
-"team_3":0.2433,
-"any":0.5458
+"team_1":0.0562,
+"team_2":0.2549,
+"team_3":0.2453,
+"any":0.5564
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0058,
-"team_2":0.0102,
-"any":0.016
+"team_1":0.0052,
+"team_2":0.0126,
+"any":0.0178
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +93,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.6988,
-"any":0.6988
+"team_1":0.7057,
+"any":0.7057
 },
-"mip":0.0001
+"mip":0.0003
 },
 "stocks100":1.9,
 "team_drtg":110.7,
@@ -193,7 +193,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2023,
-"similarity":5,
+"similarity":4,
 "seasons":[
 {
 "season":2022,
@@ -213,7 +213,7 @@
 "id":"3059318",
 "name":"Joel Embiid",
 "season":2026,
-"similarity":4,
+"similarity":3,
 "seasons":[
 {
 "season":2025,
@@ -233,7 +233,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2026,
-"similarity":3,
+"similarity":2,
 "seasons":[
 {
 "season":2025,
@@ -253,7 +253,7 @@
 "id":"2489663",
 "name":"Kelly Olynyk",
 "season":2023,
-"similarity":3,
+"similarity":2,
 "seasons":[
 {
 "season":2022,

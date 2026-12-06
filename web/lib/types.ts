@@ -5,7 +5,7 @@ export type Team = {
   proj_w: number; proj_l: number; win_p10: number; win_p50: number; win_p90: number; win_p025: number; win_p975: number;
   win_hist: number[]; seed_probs: number[];
   p_top6: number; p_playin: number; p_playoffs: number; p_r2: number; p_cf: number; p_finals: number; p_champ: number;
-  sos_remaining: number | null; games_remaining: number;
+  sos_remaining: number | null; games_remaining: number; injury_pts?: number | null;
   pathways: { round: string; opponents: { abbr: string; p: number }[] }[];
 };
 

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"4066261",
@@ -55,9 +55,9 @@
 "impact_season":4.4,
 "war":2.3,
 "proj_war":[
-4.5,
+4.6,
 8.6,
-12.8
+13.0
 ],
 "proj_gp":[
 77,
@@ -72,18 +72,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0041,
+"mvp":0.0044,
 "all_nba":{
-"team_1":0.0411,
-"team_2":0.1764,
-"team_3":0.1955,
-"any":0.413
+"team_1":0.0396,
+"team_2":0.1768,
+"team_3":0.202,
+"any":0.4184
 },
 "dpoy":0.0001,
 "all_def":{
-"team_1":0.1551,
-"team_2":0.2163,
-"any":0.3714
+"team_1":0.156,
+"team_2":0.2148,
+"any":0.3708
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +93,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.6101,
-"any":0.6101
+"team_1":0.6181,
+"any":0.6181
 },
-"mip":0.0084
+"mip":0.009
 },
 "stocks100":3.4,
 "team_drtg":113.3,
@@ -181,7 +181,7 @@
 "id":"6430",
 "name":"Jimmy Butler III",
 "season":2018,
-"similarity":33,
+"similarity":30,
 "seasons":[
 {
 "season":2018,
@@ -209,7 +209,7 @@
 "id":"3015",
 "name":"Paul Millsap",
 "season":2015,
-"similarity":12,
+"similarity":10,
 "seasons":[
 {
 "season":2015,
@@ -237,7 +237,7 @@
 "id":"6450",
 "name":"Kawhi Leonard",
 "season":2019,
-"similarity":10,
+"similarity":8,
 "seasons":[
 {
 "season":2018,
@@ -265,7 +265,7 @@
 "id":"2531367",
 "name":"Dwight Powell",
 "season":2018,
-"similarity":9,
+"similarity":7,
 "seasons":[
 {
 "season":2017,
@@ -297,7 +297,7 @@
 "id":"2993874",
 "name":"Kyle Anderson",
 "season":2021,
-"similarity":8,
+"similarity":7,
 "seasons":[
 {
 "season":2020,
@@ -329,7 +329,7 @@
 "id":"4066328",
 "name":"Jarrett Allen",
 "season":2026,
-"similarity":7,
+"similarity":6,
 "seasons":[
 {
 "season":2025,

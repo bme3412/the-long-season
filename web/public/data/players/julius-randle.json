@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"3064514",
@@ -55,9 +55,9 @@
 "impact_season":-2.5,
 "war":0.2,
 "proj_war":[
--3.1,
+-3.0,
 1.0,
-4.9
+5.0
 ],
 "proj_gp":[
 77,
@@ -74,16 +74,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.002,
-"team_3":0.0033,
-"any":0.0054
+"team_1":0.0002,
+"team_2":0.0017,
+"team_3":0.006,
+"any":0.0079
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.001,
+"team_1":0.0011,
 "team_2":0.0024,
-"any":0.0034
+"any":0.0035
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +93,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0541,
-"any":0.0541
+"team_1":0.0512,
+"any":0.0512
 },
-"mip":0.0007
+"mip":0.0006
 },
 "stocks100":1.6,
 "team_drtg":117.8,
@@ -199,7 +199,7 @@
 "id":"2489663",
 "name":"Kelly Olynyk",
 "season":2023,
-"similarity":15,
+"similarity":13,
 "seasons":[
 {
 "season":2022,
@@ -227,7 +227,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2023,
-"similarity":15,
+"similarity":12,
 "seasons":[
 {
 "season":2022,
@@ -247,7 +247,7 @@
 "id":"3149673",
 "name":"Pascal Siakam",
 "season":2026,
-"similarity":13,
+"similarity":11,
 "seasons":[
 {
 "season":2025,
@@ -267,7 +267,7 @@
 "id":"3917376",
 "name":"Jaylen Brown",
 "season":2026,
-"similarity":13,
+"similarity":11,
 "seasons":[
 {
 "season":2025,
@@ -287,7 +287,7 @@
 "id":"3134907",
 "name":"Kyle Kuzma",
 "season":2026,
-"similarity":12,
+"similarity":10,
 "seasons":[
 {
 "season":2025,
@@ -307,7 +307,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2023,
-"similarity":12,
+"similarity":10,
 "seasons":[
 {
 "season":2022,

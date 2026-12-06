@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"4351851",
@@ -55,7 +55,7 @@
 "impact_season":-0.7,
 "war":0.6,
 "proj_war":[
--0.7,
+-0.6,
 2.0,
 4.8
 ],
@@ -72,18 +72,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.001,
-"team_3":0.0017,
-"any":0.0029
+"team_1":0.0,
+"team_2":0.0009,
+"team_3":0.0026,
+"any":0.0035
 },
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0007,
-"team_2":0.0006,
-"any":0.0013
+"team_2":0.0012,
+"any":0.0019
 },
 "roy":0.0,
 "all_rookie":{
@@ -91,12 +91,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0034,
+"smoy":0.003,
 "all_star":{
-"team_1":0.0113,
-"any":0.0113
+"team_1":0.0102,
+"any":0.0102
 },
-"mip":0.0002
+"mip":0.0
 },
 "stocks100":1.2,
 "team_drtg":111.3,
@@ -175,7 +175,7 @@
 "id":"2489530",
 "name":"Troy Daniels",
 "season":2018,
-"similarity":72,
+"similarity":70,
 "seasons":[
 {
 "season":2017,
@@ -199,7 +199,7 @@
 "id":"4065778",
 "name":"Max Strus",
 "season":2023,
-"similarity":68,
+"similarity":66,
 "seasons":[
 {
 "season":2022,
@@ -231,7 +231,7 @@
 "id":"2994526",
 "name":"Bryn Forbes",
 "season":2020,
-"similarity":68,
+"similarity":66,
 "seasons":[
 {
 "season":2019,
@@ -259,7 +259,7 @@
 "id":"2528779",
 "name":"Reggie Bullock Jr.",
 "season":2019,
-"similarity":68,
+"similarity":65,
 "seasons":[
 {
 "season":2018,
@@ -291,7 +291,7 @@
 "id":"3907822",
 "name":"Malik Beasley",
 "season":2024,
-"similarity":67,
+"similarity":65,
 "seasons":[
 {
 "season":2023,
@@ -311,7 +311,7 @@
 "id":"2990969",
 "name":"Georges Niang",
 "season":2022,
-"similarity":65,
+"similarity":62,
 "seasons":[
 {
 "season":2021,

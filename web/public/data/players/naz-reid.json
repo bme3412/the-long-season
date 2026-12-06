@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"4396971",
@@ -57,11 +57,11 @@
 "proj_war":[
 -1.7,
 2.3,
-6.3
+6.2
 ],
 "proj_gp":[
 77,
-80,
+79,
 81
 ],
 "proj_ppg":15.9,
@@ -74,16 +74,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.002,
-"team_3":0.004,
-"any":0.0061
+"team_1":0.0002,
+"team_2":0.0015,
+"team_3":0.0043,
+"any":0.006
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0055,
-"team_2":0.0079,
-"any":0.0134
+"team_1":0.0047,
+"team_2":0.0091,
+"any":0.0138
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +93,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0403,
-"any":0.0403
+"team_1":0.0402,
+"any":0.0402
 },
-"mip":0.004
+"mip":0.0031
 },
 "stocks100":2.3,
 "team_drtg":113.8,
@@ -169,7 +169,7 @@
 "id":"6461",
 "name":"Markieff Morris",
 "season":2016,
-"similarity":46,
+"similarity":43,
 "seasons":[
 {
 "season":2015,
@@ -201,7 +201,7 @@
 "id":"4397885",
 "name":"Dalano Banton",
 "season":2024,
-"similarity":36,
+"similarity":33,
 "seasons":[
 {
 "season":2023,
@@ -225,7 +225,7 @@
 "id":"3134907",
 "name":"Kyle Kuzma",
 "season":2023,
-"similarity":34,
+"similarity":31,
 "seasons":[
 {
 "season":2022,
@@ -257,7 +257,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2022,
-"similarity":32,
+"similarity":28,
 "seasons":[
 {
 "season":2021,
@@ -289,7 +289,7 @@
 "id":"3032978",
 "name":"Dario Saric",
 "season":2017,
-"similarity":31,
+"similarity":28,
 "seasons":[
 {
 "season":2017,
@@ -317,7 +317,7 @@
 "id":"4244",
 "name":"Lance Stephenson",
 "season":2018,
-"similarity":26,
+"similarity":23,
 "seasons":[
 {
 "season":2017,

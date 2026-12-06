@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"4432241",
@@ -55,9 +55,9 @@
 "impact_season":-0.3,
 "war":0.4,
 "proj_war":[
--1.5,
+-1.6,
 1.5,
-4.5
+4.4
 ],
 "proj_gp":[
 77,
@@ -74,16 +74,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0002,
-"team_3":0.0006,
-"any":0.0009
+"team_1":0.0,
+"team_2":0.0,
+"team_3":0.0004,
+"any":0.0004
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0018,
-"team_2":0.0025,
-"any":0.0043
+"team_1":0.0017,
+"team_2":0.0036,
+"any":0.0053
 },
 "roy":0.0,
 "all_rookie":{
@@ -91,12 +91,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0012,
+"smoy":0.0007,
 "all_star":{
-"team_1":0.0035,
-"any":0.0035
+"team_1":0.005,
+"any":0.005
 },
-"mip":0.0009
+"mip":0.0006
 },
 "stocks100":2.6,
 "team_drtg":112.4,
@@ -139,7 +139,7 @@
 "id":"3997",
 "name":"Brandon Jennings",
 "season":2017,
-"similarity":47,
+"similarity":44,
 "seasons":[
 {
 "season":2016,
@@ -159,7 +159,7 @@
 "id":"2583639",
 "name":"Elfrid Payton",
 "season":2019,
-"similarity":36,
+"similarity":32,
 "seasons":[
 {
 "season":2018,
@@ -187,7 +187,7 @@
 "id":"5107199",
 "name":"Daniss Jenkins",
 "season":2026,
-"similarity":32,
+"similarity":29,
 "seasons":[
 {
 "season":2025,
@@ -207,7 +207,7 @@
 "id":"4395695",
 "name":"Jared Butler",
 "season":2025,
-"similarity":30,
+"similarity":27,
 "seasons":[
 {
 "season":2024,
@@ -223,7 +223,7 @@
 "id":"2990992",
 "name":"Marcus Smart",
 "season":2018,
-"similarity":28,
+"similarity":25,
 "seasons":[
 {
 "season":2017,
@@ -255,7 +255,7 @@
 "id":"6454",
 "name":"Shelvin Mack",
 "season":2018,
-"similarity":25,
+"similarity":23,
 "seasons":[
 {
 "season":2017,

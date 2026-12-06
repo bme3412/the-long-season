@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"2490149",
@@ -56,13 +56,13 @@
 "war":0.5,
 "proj_war":[
 -0.7,
-1.9,
-4.6
+1.7,
+4.4
 ],
 "proj_gp":[
-51,
-56,
-60
+49,
+54,
+58
 ],
 "proj_ppg":12.4,
 "min":369,
@@ -70,7 +70,10 @@
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"injury":null,
+"injury":{
+"status":"Out",
+"return_date":"2026-12-19"
+},
 "awards":{
 "mvp":0.0,
 "all_nba":{
@@ -93,8 +96,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0068,
-"any":0.0068
+"team_1":0.0067,
+"any":0.0067
 },
 "mip":0.0
 },
@@ -199,7 +202,7 @@
 "id":"165",
 "name":"Jamal Crawford",
 "season":2015,
-"similarity":42,
+"similarity":39,
 "seasons":[
 {
 "season":2015,
@@ -227,7 +230,7 @@
 "id":"3456",
 "name":"Derrick Rose",
 "season":2021,
-"similarity":38,
+"similarity":35,
 "seasons":[
 {
 "season":2020,
@@ -255,7 +258,7 @@
 "id":"2753",
 "name":"Raymond Felton",
 "season":2018,
-"similarity":34,
+"similarity":31,
 "seasons":[
 {
 "season":2017,
@@ -275,7 +278,7 @@
 "id":"2382",
 "name":"Devin Harris",
 "season":2018,
-"similarity":34,
+"similarity":31,
 "seasons":[
 {
 "season":2017,
@@ -295,7 +298,7 @@
 "id":"2448",
 "name":"Beno Udrih",
 "season":2015,
-"similarity":33,
+"similarity":30,
 "seasons":[
 {
 "season":2015,
@@ -315,7 +318,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2020,
-"similarity":31,
+"similarity":28,
 "seasons":[
 {
 "season":2019,

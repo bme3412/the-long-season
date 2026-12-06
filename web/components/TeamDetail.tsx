@@ -60,6 +60,9 @@ export default function TeamDetail({ team: t, snap, history, injuries }: { team:
         </dl>
         <TopPlayers abbr={t.abbr} />
         <h4 style={{ marginTop: 18 }}>Injury report</h4>
+        {t.injury_pts !== undefined && t.injury_pts !== null && t.injury_pts < -0.05 && (
+          <p className="inj-cost">Current absences cost an estimated <b>{Math.abs(t.injury_pts).toFixed(1)} points per game</b> until players return. The forecast accounts for this.</p>
+        )}
         {inj.length === 0 ? <p className="note">No players listed.</p> : (
           <ul className="inj">
             {inj.slice(0, 6).map((i) => (
@@ -73,8 +76,8 @@ export default function TeamDetail({ team: t, snap, history, injuries }: { team:
           </ul>
         )}
         <p className="note" style={{ marginTop: 6 }}>
-          {injuries ? `As of ${fmtDate(injuries.fetched_at)}.` : ""} Informational: the current models don&rsquo;t adjust for
-          player availability.
+          {injuries ? `As of ${fmtDate(injuries.fetched_at)}.` : ""} Players listed Out are removed from the team&rsquo;s
+          expected lineup until their return date.
         </p>
       </div>
     </div>

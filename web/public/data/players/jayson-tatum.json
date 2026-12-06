@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"4065648",
@@ -55,9 +55,9 @@
 "impact_season":4.6,
 "war":2.6,
 "proj_war":[
-5.8,
-9.5,
-13.7
+5.9,
+9.6,
+13.5
 ],
 "proj_gp":[
 70,
@@ -72,18 +72,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0098,
+"mvp":0.0109,
 "all_nba":{
-"team_1":0.181,
-"team_2":0.4204,
-"team_3":0.2196,
-"any":0.821
+"team_1":0.1944,
+"team_2":0.4239,
+"team_3":0.2118,
+"any":0.8301
 },
-"dpoy":0.0001,
+"dpoy":0.0005,
 "all_def":{
-"team_1":0.0455,
-"team_2":0.0723,
-"any":0.1178
+"team_1":0.0447,
+"team_2":0.0766,
+"any":0.1213
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +93,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.8462,
-"any":0.8462
+"team_1":0.8587,
+"any":0.8587
 },
-"mip":0.0007
+"mip":0.0011
 },
 "stocks100":2.2,
 "team_drtg":104.9,
@@ -181,7 +181,7 @@
 "id":"1966",
 "name":"LeBron James",
 "season":2016,
-"similarity":28,
+"similarity":25,
 "seasons":[
 {
 "season":2015,
@@ -213,7 +213,7 @@
 "id":"3983",
 "name":"Tyreke Evans",
 "season":2018,
-"similarity":25,
+"similarity":22,
 "seasons":[
 {
 "season":2017,
@@ -233,7 +233,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2024,
-"similarity":20,
+"similarity":18,
 "seasons":[
 {
 "season":2023,
@@ -261,7 +261,7 @@
 "id":"3989",
 "name":"Blake Griffin",
 "season":2019,
-"similarity":20,
+"similarity":17,
 "seasons":[
 {
 "season":2018,
@@ -293,7 +293,7 @@
 "id":"3945274",
 "name":"Luka Doncic",
 "season":2025,
-"similarity":17,
+"similarity":14,
 "seasons":[
 {
 "season":2024,
@@ -317,7 +317,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2020,
-"similarity":16,
+"similarity":13,
 "seasons":[
 {
 "season":2019,

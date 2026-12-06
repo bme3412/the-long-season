@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"3133626",
@@ -56,7 +56,7 @@
 "war":0.9,
 "proj_war":[
 0.4,
-3.5,
+3.4,
 6.6
 ],
 "proj_gp":[
@@ -72,18 +72,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0001,
-"team_3":0.0016,
-"any":0.0018
+"team_1":0.0,
+"team_2":0.0005,
+"team_3":0.0011,
+"any":0.0016
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0022,
-"team_2":0.0046,
-"any":0.0068
+"team_1":0.0024,
+"team_2":0.006,
+"any":0.0084
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +93,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0167,
-"any":0.0167
+"team_1":0.0155,
+"any":0.0155
 },
-"mip":0.0024
+"mip":0.0028
 },
 "stocks100":2.5,
 "team_drtg":110.2,
@@ -175,7 +175,7 @@
 "id":"3416",
 "name":"Nicolas Batum",
 "season":2021,
-"similarity":65,
+"similarity":63,
 "seasons":[
 {
 "season":2020,
@@ -207,7 +207,7 @@
 "id":"2797",
 "name":"Marvin Williams",
 "season":2018,
-"similarity":53,
+"similarity":50,
 "seasons":[
 {
 "season":2017,
@@ -231,7 +231,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2020,
-"similarity":42,
+"similarity":39,
 "seasons":[
 {
 "season":2019,
@@ -263,7 +263,7 @@
 "id":"3988",
 "name":"Danny Green",
 "season":2019,
-"similarity":42,
+"similarity":38,
 "seasons":[
 {
 "season":2018,
@@ -295,7 +295,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2021,
-"similarity":40,
+"similarity":37,
 "seasons":[
 {
 "season":2020,
@@ -327,7 +327,7 @@
 "id":"3474",
 "name":"Anthony Morrow",
 "season":2015,
-"similarity":40,
+"similarity":37,
 "seasons":[
 {
 "season":2015,

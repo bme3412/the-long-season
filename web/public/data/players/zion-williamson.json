@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"4395628",
@@ -55,8 +55,8 @@
 "impact_season":1.9,
 "war":1.2,
 "proj_war":[
-0.8,
-4.3,
+0.7,
+4.2,
 7.9
 ],
 "proj_gp":[
@@ -74,16 +74,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0004,
-"team_2":0.0075,
-"team_3":0.0156,
-"any":0.0235
+"team_1":0.0006,
+"team_2":0.0065,
+"team_3":0.0149,
+"any":0.022
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0126,
-"team_2":0.02,
-"any":0.0326
+"team_1":0.0109,
+"team_2":0.0189,
+"any":0.0298
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +93,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.081,
-"any":0.081
+"team_1":0.0769,
+"any":0.0769
 },
-"mip":0.0039
+"mip":0.0032
 },
 "stocks100":3.4,
 "team_drtg":116.2,
@@ -163,7 +163,7 @@
 "id":"4066328",
 "name":"Jarrett Allen",
 "season":2026,
-"similarity":17,
+"similarity":14,
 "seasons":[
 {
 "season":2025,
@@ -183,7 +183,7 @@
 "id":"2991055",
 "name":"Montrezl Harrell",
 "season":2019,
-"similarity":16,
+"similarity":13,
 "seasons":[
 {
 "season":2018,
@@ -215,7 +215,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2023,
-"similarity":13,
+"similarity":11,
 "seasons":[
 {
 "season":2022,
@@ -247,7 +247,7 @@
 "id":"4066261",
 "name":"Bam Adebayo",
 "season":2022,
-"similarity":13,
+"similarity":11,
 "seasons":[
 {
 "season":2021,
@@ -279,7 +279,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2023,
-"similarity":11,
+"similarity":9,
 "seasons":[
 {
 "season":2022,
@@ -311,7 +311,7 @@
 "id":"6430",
 "name":"Jimmy Butler III",
 "season":2018,
-"similarity":11,
+"similarity":9,
 "seasons":[
 {
 "season":2018,

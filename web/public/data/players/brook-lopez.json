@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"3448",
@@ -57,7 +57,7 @@
 "proj_war":[
 0.4,
 3.5,
-6.8
+6.6
 ],
 "proj_gp":[
 77,
@@ -75,15 +75,15 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0004,
-"team_3":0.0012,
-"any":0.0016
+"team_2":0.0002,
+"team_3":0.0013,
+"any":0.0015
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0013,
-"team_2":0.0027,
-"any":0.004
+"team_1":0.0021,
+"team_2":0.0024,
+"any":0.0045
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +93,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0146,
-"any":0.0146
+"team_1":0.0135,
+"any":0.0135
 },
-"mip":0.0095
+"mip":0.0096
 },
 "stocks100":2.6,
 "team_drtg":114.7,
@@ -199,7 +199,7 @@
 "id":"609",
 "name":"Dirk Nowitzki",
 "season":2016,
-"similarity":26,
+"similarity":23,
 "seasons":[
 {
 "season":2015,
@@ -227,7 +227,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2025,
-"similarity":18,
+"similarity":16,
 "seasons":[
 {
 "season":2024,
@@ -251,7 +251,7 @@
 "id":"2983",
 "name":"LaMarcus Aldridge",
 "season":2022,
-"similarity":16,
+"similarity":13,
 "seasons":[
 {
 "season":2021,
@@ -267,7 +267,7 @@
 "id":"6478",
 "name":"Nikola Vucevic",
 "season":2025,
-"similarity":14,
+"similarity":12,
 "seasons":[
 {
 "season":2024,
@@ -291,7 +291,7 @@
 "id":"996",
 "name":"Pau Gasol",
 "season":2017,
-"similarity":14,
+"similarity":12,
 "seasons":[
 {
 "season":2016,
@@ -315,7 +315,7 @@
 "id":"2754",
 "name":"Channing Frye",
 "season":2017,
-"similarity":12,
+"similarity":10,
 "seasons":[
 {
 "season":2016,

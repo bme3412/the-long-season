@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"4601023",
@@ -57,7 +57,7 @@
 "proj_war":[
 -3.6,
 -0.5,
-2.5
+2.6
 ],
 "proj_gp":[
 70,
@@ -75,15 +75,15 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
-"team_3":0.0003,
+"team_2":0.0001,
+"team_3":0.0002,
 "any":0.0003
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0012,
-"team_2":0.0037,
-"any":0.0049
+"team_1":0.0021,
+"team_2":0.0038,
+"any":0.0059
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +93,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0016,
-"any":0.0016
+"team_1":0.0015,
+"any":0.0015
 },
-"mip":0.0008
+"mip":0.0005
 },
 "stocks100":2.6,
 "team_drtg":113.5,
@@ -139,7 +139,7 @@
 "id":"2579258",
 "name":"Cody Zeller",
 "season":2015,
-"similarity":19,
+"similarity":17,
 "seasons":[
 {
 "season":2015,
@@ -167,7 +167,7 @@
 "id":"2991235",
 "name":"Steven Adams",
 "season":2021,
-"similarity":16,
+"similarity":14,
 "seasons":[
 {
 "season":2020,
@@ -195,7 +195,7 @@
 "id":"4066261",
 "name":"Bam Adebayo",
 "season":2018,
-"similarity":14,
+"similarity":11,
 "seasons":[
 {
 "season":2018,
@@ -223,7 +223,7 @@
 "id":"3032977",
 "name":"Giannis Antetokounmpo",
 "season":2015,
-"similarity":13,
+"similarity":11,
 "seasons":[
 {
 "season":2015,
@@ -251,7 +251,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2017,
-"similarity":12,
+"similarity":10,
 "seasons":[
 {
 "season":2016,
@@ -283,7 +283,7 @@
 "id":"4278067",
 "name":"Nic Claxton",
 "season":2026,
-"similarity":12,
+"similarity":10,
 "seasons":[
 {
 "season":2025,

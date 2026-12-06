@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"4900671",
@@ -57,14 +57,14 @@
 "proj_war":[
 -0.4,
 3.0,
-6.4
+6.5
 ],
 "proj_gp":[
-70,
+71,
 74,
 77
 ],
-"proj_ppg":15.2,
+"proj_ppg":15.1,
 "min":579,
 "games_left":60,
 "max_gp":80,
@@ -74,16 +74,16 @@
 "awards":{
 "mvp":0.0001,
 "all_nba":{
-"team_1":0.0005,
-"team_2":0.0059,
-"team_3":0.016,
-"any":0.0224
+"team_1":0.0007,
+"team_2":0.0063,
+"team_3":0.0135,
+"any":0.0205
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0052,
+"team_1":0.006,
 "team_2":0.0105,
-"any":0.0157
+"any":0.0165
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +93,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0579,
-"any":0.0579
+"team_1":0.0536,
+"any":0.0536
 },
-"mip":0.0024
+"mip":0.0029
 },
 "stocks100":2.2,
 "team_drtg":110.2,
@@ -139,7 +139,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2018,
-"similarity":67,
+"similarity":64,
 "seasons":[
 {
 "season":2017,
@@ -171,7 +171,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2018,
-"similarity":66,
+"similarity":64,
 "seasons":[
 {
 "season":2017,
@@ -203,7 +203,7 @@
 "id":"2490149",
 "name":"CJ McCollum",
 "season":2016,
-"similarity":65,
+"similarity":62,
 "seasons":[
 {
 "season":2015,
@@ -235,7 +235,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2020,
-"similarity":63,
+"similarity":61,
 "seasons":[
 {
 "season":2019,
@@ -263,7 +263,7 @@
 "id":"4395630",
 "name":"Devin Vassell",
 "season":2024,
-"similarity":55,
+"similarity":52,
 "seasons":[
 {
 "season":2023,
@@ -291,7 +291,7 @@
 "id":"3915195",
 "name":"Shake Milton",
 "season":2021,
-"similarity":53,
+"similarity":50,
 "seasons":[
 {
 "season":2020,

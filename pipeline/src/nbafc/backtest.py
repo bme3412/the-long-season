@@ -216,3 +216,66 @@ def fit_model_b(verbose: bool = True) -> dict:
     if verbose:
         print(json.dumps({k: res[k] for k in ("adj_params", "walk_forward_2019_2026", "test_2023_2026", "production_logistic")}, indent=2))
     return res
+
+
+def evaluate_model_c(verbose: bool = True) -> dict:
+    """Does player-based strength (Model C) improve Model B? Same walk-forward as Model B (train on seasons
+    before s, predict s; scored on 2022-23..2025-26). Box-score weights for player ratings are refit on
+    regular seasons through 2021-22 only, so no test-season results leak into the ratings."""
+    from .models.adjusted import AdjParams
+    from .models.player_team import build as build_c
+    from .models.players import RatingParams, fit_box, load_params, player_seasons
+    from .normalize_players import load_player_games
+
+    pg = load_player_games()
+    base = load_params()
+    beta, intercept, _ = fit_box(player_seasons(pg.filter((pl.col("season") <= 2022) & (pl.col("season_type") == "regular"))))
+    p_train = RatingParams(beta=beta, intercept=intercept, lam=0.0, k_pm=base.k_pm, prior_poss=base.prior_poss,
+                           pts_per_win=base.pts_per_win)
+    c = build_c(pg, p_train, list(range(2016, 2027)))
+    adj = json.loads((MODELS_DIR / "model_b.json").read_text())["adj_params"]
+    wf, _ = build_model_b_frame(AdjParams(adj["halflife_days"], adj["prior_games"]))
+    h = c.select("game_id", pl.col("team").alias("home"), pl.col("c0").alias("c0_h"), pl.col("c1").alias("c1_h"), pl.col("n_games").alias("n_h"))
+    a = c.select("game_id", pl.col("team").alias("away"), pl.col("c0").alias("c0_a"), pl.col("c1").alias("c1_a"), pl.col("n_games").alias("n_a"))
+    fin = wf.filter(pl.col("status") == "final", pl.col("season") >= 2016).join(h, on=["game_id", "home"], how="left").join(a, on=["game_id", "away"], how="left")
+    ok = (pl.col("n_h") >= 3) & (pl.col("n_a") >= 3) & pl.col("c0_h").is_not_null() & pl.col("c0_a").is_not_null()
+    fin = fin.with_columns(
+        has_c=ok.fill_null(False).cast(pl.Float64),
+        c0_margin=pl.when(ok).then(pl.col("c0_h") - pl.col("c0_a")).otherwise(0.0).fill_null(0.0),
+        c1_margin=pl.when(ok).then(pl.col("c1_h") - pl.col("c1_a")).otherwise(0.0).fill_null(0.0),
+        inj_delta=pl.when(ok).then((pl.col("c1_h") - pl.col("c0_h")) - (pl.col("c1_a") - pl.col("c0_a"))).otherwise(0.0).fill_null(0.0),
+    )
+    variants = {
+        "B (current)": FEATURES,
+        "B + player strength (c0)": FEATURES + ["c0_margin"],
+        "B + injury adjustment (c1−c0)": FEATURES + ["inj_delta"],
+        "B + both": FEATURES + ["c0_margin", "inj_delta"],
+        "C alone (c1)": ["c1_margin", "home_flag", "h_b2b_f", "a_b2b_f", "rest_diff"],
+    }
+    rows = []
+    for s in range(2019, 2027):
+        tr, te = fin.filter(pl.col("season") < s), fin.filter(pl.col("season") == s)
+        ytr = (tr["home_score"] > tr["away_score"]).to_numpy()
+        cols = {}
+        for name, feats in variants.items():
+            lr = LogisticRegression(C=1.0, max_iter=2000).fit(tr.select(feats).to_numpy(), ytr)
+            cols[name] = pl.Series(lr.predict_proba(te.select(feats).to_numpy())[:, 1])
+        rows.append(te.with_columns(**{f"p_{i}": v for i, v in enumerate(cols.values())}))
+    allte = pl.concat(rows)
+    test = allte.filter(pl.col("season").is_in(TEST))
+    res = {"test_2023_2026": {name: _metrics(test, f"p_{i}") for i, name in enumerate(variants)},
+           "test_games_with_c": int(test["has_c"].sum()), "test_games": test.height,
+           "by_season": [{"season": s, **{name: _metrics(allte.filter(pl.col("season") == s), f"p_{i}")["log_loss"] for i, name in enumerate(variants)}}
+                         for s in range(2019, 2027)]}
+    # Production coefficients for the adopted variant are fit on all seasons.
+    ally = (fin["home_score"] > fin["away_score"]).to_numpy()
+    feats = FEATURES + ["c0_margin", "inj_delta"]
+    lr = LogisticRegression(C=1.0, max_iter=2000).fit(fin.select(feats).to_numpy(), ally)
+    best = min(res["test_2023_2026"], key=lambda k: res["test_2023_2026"][k]["log_loss"] if k.startswith("B") else 9)
+    res["adopted"] = best == "B + both"
+    res["production"] = {"features": feats, "coef": lr.coef_[0].round(6).tolist(), "intercept": round(float(lr.intercept_[0]), 6),
+                         "trained_on": "2015-16..2025-26 finals"}
+    (MODELS_DIR / "model_c_eval.json").write_text(json.dumps(res, indent=2))
+    if verbose:
+        print(json.dumps(res["test_2023_2026"], indent=1))
+    return res

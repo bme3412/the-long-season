@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"5023693",
@@ -55,7 +55,7 @@
 "impact_season":-0.5,
 "war":0.3,
 "proj_war":[
--1.9,
+-1.8,
 1.0,
 3.9
 ],
@@ -75,15 +75,15 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0003,
-"team_3":0.0003,
-"any":0.0006
+"team_2":0.0002,
+"team_3":0.0002,
+"any":0.0004
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0004,
-"team_2":0.0002,
-"any":0.0006
+"team_1":0.0002,
+"team_2":0.0001,
+"any":0.0003
 },
 "roy":0.0,
 "all_rookie":{
@@ -91,12 +91,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0014,
+"smoy":0.0009,
 "all_star":{
-"team_1":0.004,
-"any":0.004
+"team_1":0.0034,
+"any":0.0034
 },
-"mip":0.0028
+"mip":0.0031
 },
 "stocks100":1.1,
 "team_drtg":114.9,
@@ -133,7 +133,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2022,
-"similarity":79,
+"similarity":78,
 "seasons":[
 {
 "season":2021,
@@ -165,7 +165,7 @@
 "id":"3913174",
 "name":"Luke Kennard",
 "season":2019,
-"similarity":73,
+"similarity":71,
 "seasons":[
 {
 "season":2018,
@@ -197,7 +197,7 @@
 "id":"4351851",
 "name":"Anfernee Simons",
 "season":2021,
-"similarity":61,
+"similarity":58,
 "seasons":[
 {
 "season":2020,
@@ -229,7 +229,7 @@
 "id":"3057187",
 "name":"Sterling Brown",
 "season":2019,
-"similarity":60,
+"similarity":57,
 "seasons":[
 {
 "season":2018,
@@ -261,7 +261,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2021,
-"similarity":59,
+"similarity":56,
 "seasons":[
 {
 "season":2021,
@@ -289,7 +289,7 @@
 "id":"4066354",
 "name":"Payton Pritchard",
 "season":2021,
-"similarity":57,
+"similarity":55,
 "seasons":[
 {
 "season":2021,

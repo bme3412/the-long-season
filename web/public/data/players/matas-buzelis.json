@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"4711294",
@@ -74,16 +74,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0006,
-"team_3":0.0018,
-"any":0.0025
+"team_1":0.0,
+"team_2":0.0012,
+"team_3":0.002,
+"any":0.0032
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0022,
-"team_2":0.0026,
-"any":0.0048
+"team_1":0.0025,
+"team_2":0.0018,
+"any":0.0043
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +93,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0224,
-"any":0.0224
+"team_1":0.0183,
+"any":0.0183
 },
-"mip":0.0005
+"mip":0.0013
 },
 "stocks100":2.1,
 "team_drtg":116.0,
@@ -139,7 +139,7 @@
 "id":"5105550",
 "name":"GG Jackson",
 "season":2026,
-"similarity":59,
+"similarity":57,
 "seasons":[
 {
 "season":2025,
@@ -159,7 +159,7 @@
 "id":"4395625",
 "name":"RJ Barrett",
 "season":2024,
-"similarity":36,
+"similarity":33,
 "seasons":[
 {
 "season":2023,
@@ -187,7 +187,7 @@
 "id":"4433247",
 "name":"Jonathan Kuminga",
 "season":2022,
-"similarity":36,
+"similarity":33,
 "seasons":[
 {
 "season":2022,
@@ -215,7 +215,7 @@
 "id":"4576087",
 "name":"Peyton Watson",
 "season":2026,
-"similarity":35,
+"similarity":32,
 "seasons":[
 {
 "season":2025,
@@ -235,7 +235,7 @@
 "id":"4712896",
 "name":"Noah Clowney",
 "season":2026,
-"similarity":33,
+"similarity":30,
 "seasons":[
 {
 "season":2025,
@@ -255,7 +255,7 @@
 "id":"4683634",
 "name":"Bennedict Mathurin",
 "season":2025,
-"similarity":32,
+"similarity":29,
 "seasons":[
 {
 "season":2024,

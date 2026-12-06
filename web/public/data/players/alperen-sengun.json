@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"4871144",
@@ -57,14 +57,14 @@
 "proj_war":[
 3.7,
 7.2,
-10.8
+10.9
 ],
 "proj_gp":[
-70,
+71,
 74,
 77
 ],
-"proj_ppg":18.0,
+"proj_ppg":18.1,
 "min":664,
 "games_left":60,
 "max_gp":80,
@@ -72,18 +72,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0027,
+"mvp":0.0041,
 "all_nba":{
-"team_1":0.0237,
-"team_2":0.1379,
-"team_3":0.1894,
-"any":0.351
+"team_1":0.0259,
+"team_2":0.1404,
+"team_3":0.1964,
+"any":0.3627
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.014,
-"team_2":0.0204,
-"any":0.0344
+"team_1":0.0128,
+"team_2":0.0235,
+"any":0.0363
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +93,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.5982,
-"any":0.5982
+"team_1":0.6096,
+"any":0.6096
 },
-"mip":0.0034
+"mip":0.0036
 },
 "stocks100":2.6,
 "team_drtg":110.7,
@@ -157,7 +157,7 @@
 "id":"3112335",
 "name":"Nikola Jokic",
 "season":2020,
-"similarity":28,
+"similarity":25,
 "seasons":[
 {
 "season":2019,
@@ -189,7 +189,7 @@
 "id":"3032977",
 "name":"Giannis Antetokounmpo",
 "season":2021,
-"similarity":25,
+"similarity":22,
 "seasons":[
 {
 "season":2020,
@@ -221,7 +221,7 @@
 "id":"3155942",
 "name":"Domantas Sabonis",
 "season":2023,
-"similarity":19,
+"similarity":16,
 "seasons":[
 {
 "season":2022,
@@ -253,7 +253,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2020,
-"similarity":19,
+"similarity":16,
 "seasons":[
 {
 "season":2019,
@@ -285,7 +285,7 @@
 "id":"4065648",
 "name":"Jayson Tatum",
 "season":2024,
-"similarity":16,
+"similarity":14,
 "seasons":[
 {
 "season":2023,
@@ -313,7 +313,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2016,
-"similarity":14,
+"similarity":12,
 "seasons":[
 {
 "season":2015,

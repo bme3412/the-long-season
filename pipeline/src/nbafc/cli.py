@@ -141,8 +141,8 @@ def cmd_publish(args) -> dict:
                                "data_cutoff": latest["run"]["data_cutoff"], "snapshots": sorted(replays)}
     # evaluation bundle
     ev = {}
-    for name in ("elo_params", "model_b", "season_calibration", "player_rating", "awards"):
-        p = DATA / "models" / f"{name}.json"
+    for name in ("elo_params", "model_b", "season_calibration", "player_rating", "awards", "model_c"):
+        p = DATA / "models" / f"{'model_c_eval' if name == 'model_c' else name}.json"
         if p.exists():
             ev[name] = json.loads(p.read_text())
     (WEB_DATA / "evaluation.json").write_text(json.dumps(ev, separators=(",", ":")))
@@ -194,35 +194,28 @@ def cmd_update(args) -> None:
     """Full pipeline. On failure the previously published files are left untouched
     and status.json records the error, so the site keeps serving the last valid
     forecast with its timestamp."""
-    stages = [("ingest", cmd_ingest), ("normalize", cmd_normalize), ("forecast", cmd_forecast),
-              ("backfill", cmd_backfill), ("publish", cmd_publish)]
-    optional = [("players_ingest", cmd_players_ingest), ("players", cmd_players)]
+    # (name, function, required). Player stages are optional: on failure the team forecast still runs and
+    # publishes (Model C then falls back to the box scores already on disk, or to Model B).
+    stages = [("ingest", cmd_ingest, True), ("normalize", cmd_normalize, True), ("players_ingest", cmd_players_ingest, False),
+              ("forecast", cmd_forecast, True), ("backfill", cmd_backfill, True), ("publish", cmd_publish, True),
+              ("players", cmd_players, False)]
     LOGS.mkdir(parents=True, exist_ok=True)
-    for name, fn in stages:
-        t = time.time()
-        try:
-            fn(args)
-        except Exception:
-            err = traceback.format_exc()
-            _record_failure(name, err)
-            with open(LOGS / "pipeline.jsonl", "a") as f:
-                f.write(json.dumps({"stage": name, "status": "error", "error": err[-2000:], "at": datetime.now(timezone.utc).isoformat()}) + "\n")
-            print(err, file=sys.stderr)
-            raise SystemExit(1)
-        with open(LOGS / "pipeline.jsonl", "a") as f:
-            f.write(json.dumps({"stage": name, "status": "ok", "duration_s": round(time.time() - t, 2), "at": datetime.now(timezone.utc).isoformat()}) + "\n")
-    # Player predictions never block the team forecast: on failure the last published player files stay.
-    for name, fn in optional:
+    for name, fn, required in stages:
         t = time.time()
         try:
             fn(args)
             status, err = "ok", None
         except Exception:
-            status, err = "error", traceback.format_exc()[-2000:]
+            err = traceback.format_exc()
             print(err, file=sys.stderr)
+            status = "error"
+            if required:
+                _record_failure(name, err)
         with open(LOGS / "pipeline.jsonl", "a") as f:
-            f.write(json.dumps({"stage": name, "status": status, "error": err, "duration_s": round(time.time() - t, 2),
-                                "at": datetime.now(timezone.utc).isoformat()}) + "\n")
+            f.write(json.dumps({"stage": name, "status": status, "required": required, "error": err[-2000:] if err else None,
+                                "duration_s": round(time.time() - t, 2), "at": datetime.now(timezone.utc).isoformat()}) + "\n")
+        if status == "error" and required:
+            raise SystemExit(1)
 
 
 def cmd_social(args) -> None:

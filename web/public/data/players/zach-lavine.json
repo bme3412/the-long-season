@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"3064440",
@@ -55,14 +55,14 @@
 "impact_season":-1.2,
 "war":0.2,
 "proj_war":[
--2.5,
-0.9,
-4.3
+-2.4,
+0.8,
+4.1
 ],
 "proj_gp":[
-60,
-64,
-68
+58,
+62,
+66
 ],
 "proj_ppg":16.9,
 "min":527,
@@ -70,20 +70,23 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"injury":null,
+"injury":{
+"status":"Out",
+"return_date":"2026-12-16"
+},
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0008,
-"any":0.0008
+"team_3":0.0,
+"any":0.0
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.001,
-"team_2":0.0013,
-"any":0.0023
+"team_1":0.0001,
+"team_2":0.0006,
+"any":0.0007
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +96,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0075,
-"any":0.0075
+"team_1":0.0059,
+"any":0.0059
 },
-"mip":0.0007
+"mip":0.0
 },
 "stocks100":2.2,
 "team_drtg":118.3,
@@ -193,7 +196,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2023,
-"similarity":50,
+"similarity":47,
 "seasons":[
 {
 "season":2022,
@@ -225,7 +228,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2026,
-"similarity":49,
+"similarity":46,
 "seasons":[
 {
 "season":2025,
@@ -245,7 +248,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2020,
-"similarity":46,
+"similarity":43,
 "seasons":[
 {
 "season":2019,
@@ -277,7 +280,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2025,
-"similarity":41,
+"similarity":37,
 "seasons":[
 {
 "season":2024,
@@ -297,7 +300,7 @@
 "id":"6588",
 "name":"Evan Fournier",
 "season":2020,
-"similarity":27,
+"similarity":24,
 "seasons":[
 {
 "season":2019,
@@ -329,7 +332,7 @@
 "id":"3134907",
 "name":"Kyle Kuzma",
 "season":2026,
-"similarity":26,
+"similarity":23,
 "seasons":[
 {
 "season":2025,

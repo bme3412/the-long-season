@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"6606",
@@ -55,8 +55,8 @@
 "impact_season":3.8,
 "war":1.7,
 "proj_war":[
-3.2,
-6.4,
+3.4,
+6.5,
 9.9
 ],
 "proj_gp":[
@@ -70,19 +70,22 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"injury":null,
-"awards":{
-"mvp":0.0007,
-"all_nba":{
-"team_1":0.0068,
-"team_2":0.0437,
-"team_3":0.0865,
-"any":0.137
+"injury":{
+"status":"Out",
+"return_date":"2026-12-12"
 },
-"dpoy":0.0,
+"awards":{
+"mvp":0.0006,
+"all_nba":{
+"team_1":0.0066,
+"team_2":0.0434,
+"team_3":0.0807,
+"any":0.1307
+},
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0038,
-"team_2":0.008,
+"team_1":0.0047,
+"team_2":0.0071,
 "any":0.0118
 },
 "roy":0.0,
@@ -93,8 +96,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2656,
-"any":0.2656
+"team_1":0.2641,
+"any":0.2641
 },
 "mip":0.0
 },
@@ -193,7 +196,7 @@
 "id":"3975",
 "name":"Stephen Curry",
 "season":2024,
-"similarity":23,
+"similarity":20,
 "seasons":[
 {
 "season":2023,
@@ -221,7 +224,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2020,
-"similarity":17,
+"similarity":15,
 "seasons":[
 {
 "season":2019,
@@ -253,7 +256,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2026,
-"similarity":13,
+"similarity":11,
 "seasons":[
 {
 "season":2025,
@@ -273,7 +276,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2023,
-"similarity":11,
+"similarity":9,
 "seasons":[
 {
 "season":2022,
@@ -297,7 +300,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2017,
-"similarity":10,
+"similarity":8,
 "seasons":[
 {
 "season":2016,
@@ -329,7 +332,7 @@
 "id":"3024",
 "name":"JJ Redick",
 "season":2018,
-"similarity":10,
+"similarity":8,
 "seasons":[
 {
 "season":2017,

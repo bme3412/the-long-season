@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"6583",
@@ -57,7 +57,7 @@
 "proj_war":[
 3.4,
 7.2,
-11.2
+11.0
 ],
 "proj_gp":[
 67,
@@ -72,18 +72,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0008,
+"mvp":0.0004,
 "all_nba":{
-"team_1":0.0054,
-"team_2":0.034,
-"team_3":0.0665,
-"any":0.1059
+"team_1":0.0068,
+"team_2":0.0376,
+"team_3":0.0714,
+"any":0.1158
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0454,
-"team_2":0.0725,
-"any":0.1179
+"team_1":0.05,
+"team_2":0.0764,
+"any":0.1264
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +93,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2524,
-"any":0.2524
+"team_1":0.264,
+"any":0.264
 },
-"mip":0.0072
+"mip":0.0071
 },
 "stocks100":3.5,
 "team_drtg":115.8,
@@ -175,7 +175,7 @@
 "id":"2983",
 "name":"LaMarcus Aldridge",
 "season":2018,
-"similarity":46,
+"similarity":43,
 "seasons":[
 {
 "season":2017,
@@ -207,7 +207,7 @@
 "id":"1977",
 "name":"Chris Bosh",
 "season":2016,
-"similarity":21,
+"similarity":18,
 "seasons":[
 {
 "season":2015,
@@ -223,7 +223,7 @@
 "id":"3206",
 "name":"Marc Gasol",
 "season":2017,
-"similarity":19,
+"similarity":16,
 "seasons":[
 {
 "season":2016,
@@ -255,7 +255,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2025,
-"similarity":17,
+"similarity":15,
 "seasons":[
 {
 "season":2024,
@@ -279,7 +279,7 @@
 "id":"3015",
 "name":"Paul Millsap",
 "season":2019,
-"similarity":16,
+"similarity":14,
 "seasons":[
 {
 "season":2018,
@@ -307,7 +307,7 @@
 "id":"6477",
 "name":"Jonas Valanciunas",
 "season":2024,
-"similarity":15,
+"similarity":12,
 "seasons":[
 {
 "season":2023,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"5142718",
@@ -55,9 +55,9 @@
 "impact_season":-3.4,
 "war":-0.1,
 "proj_war":[
--4.3,
--0.5,
-3.2
+-4.4,
+-0.6,
+3.1
 ],
 "proj_gp":[
 64,
@@ -76,25 +76,25 @@
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0003,
-"team_3":0.0007,
-"any":0.001
+"team_3":0.0009,
+"any":0.0012
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0036,
-"team_2":0.0064,
-"any":0.01
+"team_1":0.0032,
+"team_2":0.0055,
+"any":0.0087
 },
-"roy":0.0586,
+"roy":0.0576,
 "all_rookie":{
-"team_1":0.5034,
-"team_2":0.3545,
-"any":0.8579
+"team_1":0.5167,
+"team_2":0.3387,
+"any":0.8554
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0115,
-"any":0.0115
+"team_1":0.0087,
+"any":0.0087
 },
 "mip":0.0
 },
@@ -126,7 +126,7 @@
 "id":"4610139",
 "name":"Jeremy Sochan",
 "season":2023,
-"similarity":56,
+"similarity":53,
 "seasons":[
 {
 "season":2023,
@@ -150,7 +150,7 @@
 "id":"4395625",
 "name":"RJ Barrett",
 "season":2020,
-"similarity":53,
+"similarity":50,
 "seasons":[
 {
 "season":2020,
@@ -178,7 +178,7 @@
 "id":"4066297",
 "name":"Josh Jackson",
 "season":2018,
-"similarity":52,
+"similarity":49,
 "seasons":[
 {
 "season":2018,
@@ -206,7 +206,7 @@
 "id":"5144126",
 "name":"Will Riley",
 "season":2026,
-"similarity":44,
+"similarity":41,
 "seasons":[
 {
 "season":2026,
@@ -222,7 +222,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2015,
-"similarity":41,
+"similarity":38,
 "seasons":[
 {
 "season":2015,
@@ -250,7 +250,7 @@
 "id":"3032978",
 "name":"Dario Saric",
 "season":2017,
-"similarity":41,
+"similarity":38,
 "seasons":[
 {
 "season":2017,

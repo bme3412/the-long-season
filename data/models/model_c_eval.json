@@ -1,0 +1,127 @@
+{
+  "test_2023_2026": {
+    "B (current)": {
+      "games": 5279,
+      "log_loss": 0.6151,
+      "brier": 0.21347,
+      "accuracy": 0.6605
+    },
+    "B + player strength (c0)": {
+      "games": 5279,
+      "log_loss": 0.6121,
+      "brier": 0.21219,
+      "accuracy": 0.6615
+    },
+    "B + injury adjustment (c1\u2212c0)": {
+      "games": 5279,
+      "log_loss": 0.60553,
+      "brier": 0.20926,
+      "accuracy": 0.6674
+    },
+    "B + both": {
+      "games": 5279,
+      "log_loss": 0.60285,
+      "brier": 0.20815,
+      "accuracy": 0.6689
+    },
+    "C alone (c1)": {
+      "games": 5279,
+      "log_loss": 0.604,
+      "brier": 0.20878,
+      "accuracy": 0.6653
+    }
+  },
+  "test_games_with_c": 5085,
+  "test_games": 5279,
+  "by_season": [
+    {
+      "season": 2019,
+      "B (current)": 0.61241,
+      "B + player strength (c0)": 0.61153,
+      "B + injury adjustment (c1\u2212c0)": 0.6085,
+      "B + both": 0.608,
+      "C alone (c1)": 0.61089
+    },
+    {
+      "season": 2020,
+      "B (current)": 0.62882,
+      "B + player strength (c0)": 0.62711,
+      "B + injury adjustment (c1\u2212c0)": 0.61918,
+      "B + both": 0.61818,
+      "C alone (c1)": 0.61927
+    },
+    {
+      "season": 2021,
+      "B (current)": 0.6456,
+      "B + player strength (c0)": 0.64129,
+      "B + injury adjustment (c1\u2212c0)": 0.63849,
+      "B + both": 0.63485,
+      "C alone (c1)": 0.62884
+    },
+    {
+      "season": 2022,
+      "B (current)": 0.6339,
+      "B + player strength (c0)": 0.63172,
+      "B + injury adjustment (c1\u2212c0)": 0.62263,
+      "B + both": 0.62088,
+      "C alone (c1)": 0.62305
+    },
+    {
+      "season": 2023,
+      "B (current)": 0.64436,
+      "B + player strength (c0)": 0.64229,
+      "B + injury adjustment (c1\u2212c0)": 0.63721,
+      "B + both": 0.63527,
+      "C alone (c1)": 0.6347
+    },
+    {
+      "season": 2024,
+      "B (current)": 0.60893,
+      "B + player strength (c0)": 0.60584,
+      "B + injury adjustment (c1\u2212c0)": 0.59915,
+      "B + both": 0.59658,
+      "C alone (c1)": 0.59677
+    },
+    {
+      "season": 2025,
+      "B (current)": 0.6065,
+      "B + player strength (c0)": 0.60469,
+      "B + injury adjustment (c1\u2212c0)": 0.59647,
+      "B + both": 0.59477,
+      "C alone (c1)": 0.59891
+    },
+    {
+      "season": 2026,
+      "B (current)": 0.6006,
+      "B + player strength (c0)": 0.59557,
+      "B + injury adjustment (c1\u2212c0)": 0.58928,
+      "B + both": 0.58477,
+      "C alone (c1)": 0.58561
+    }
+  ],
+  "adopted": true,
+  "production": {
+    "features": [
+      "adj_margin",
+      "elo_diff_raw",
+      "home_flag",
+      "h_b2b_f",
+      "a_b2b_f",
+      "rest_diff",
+      "c0_margin",
+      "inj_delta"
+    ],
+    "coef": [
+      0.033428,
+      0.00258,
+      0.1444,
+      -0.169579,
+      0.226247,
+      0.028922,
+      0.045237,
+      0.14518
+    ],
+    "intercept": 0.129181,
+    "trained_on": "2015-16..2025-26 finals"
+  }
+}

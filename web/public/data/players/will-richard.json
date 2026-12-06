@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"4897262",
@@ -56,8 +56,8 @@
 "war":0.1,
 "proj_war":[
 -2.4,
-0.2,
-2.8
+0.3,
+2.9
 ],
 "proj_gp":[
 74,
@@ -75,15 +75,15 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
-"team_3":0.0,
-"any":0.0
+"team_2":0.0002,
+"team_3":0.0003,
+"any":0.0005
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0006,
-"team_2":0.0011,
-"any":0.0017
+"team_1":0.0009,
+"team_2":0.0007,
+"any":0.0016
 },
 "roy":0.0,
 "all_rookie":{
@@ -91,12 +91,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0,
+"smoy":0.0003,
 "all_star":{
 "team_1":0.0009,
 "any":0.0009
 },
-"mip":0.0003
+"mip":0.0004
 },
 "stocks100":2.2,
 "team_drtg":111.5,
@@ -133,7 +133,7 @@
 "id":"4432811",
 "name":"Josh Green",
 "season":2024,
-"similarity":65,
+"similarity":62,
 "seasons":[
 {
 "season":2023,
@@ -161,7 +161,7 @@
 "id":"6468",
 "name":"Iman Shumpert",
 "season":2017,
-"similarity":61,
+"similarity":58,
 "seasons":[
 {
 "season":2016,
@@ -193,7 +193,7 @@
 "id":"4396909",
 "name":"Aaron Nesmith",
 "season":2023,
-"similarity":55,
+"similarity":52,
 "seasons":[
 {
 "season":2022,
@@ -225,7 +225,7 @@
 "id":"2999547",
 "name":"Gary Harris",
 "season":2022,
-"similarity":51,
+"similarity":49,
 "seasons":[
 {
 "season":2021,
@@ -257,7 +257,7 @@
 "id":"4397020",
 "name":"Luguentz Dort",
 "season":2024,
-"similarity":49,
+"similarity":46,
 "seasons":[
 {
 "season":2023,
@@ -285,7 +285,7 @@
 "id":"4433076",
 "name":"Ben Sheppard",
 "season":2026,
-"similarity":49,
+"similarity":46,
 "seasons":[
 {
 "season":2025,

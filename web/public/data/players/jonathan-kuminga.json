@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"4433247",
@@ -64,7 +64,7 @@
 77,
 79
 ],
-"proj_ppg":13.7,
+"proj_ppg":13.6,
 "min":696,
 "games_left":59,
 "max_gp":81,
@@ -72,18 +72,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0004,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0007,
-"team_2":0.0063,
-"team_3":0.0165,
-"any":0.0235
+"team_1":0.0003,
+"team_2":0.0064,
+"team_3":0.0146,
+"any":0.0213
 },
-"dpoy":0.0004,
+"dpoy":0.0002,
 "all_def":{
-"team_1":0.0358,
-"team_2":0.0599,
-"any":0.0957
+"team_1":0.0347,
+"team_2":0.056,
+"any":0.0907
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +93,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0802,
-"any":0.0802
+"team_1":0.0752,
+"any":0.0752
 },
-"mip":0.007
+"mip":0.005
 },
 "stocks100":2.5,
 "team_drtg":104.2,
@@ -157,7 +157,7 @@
 "id":"4278594",
 "name":"Naji Marshall",
 "season":2023,
-"similarity":67,
+"similarity":65,
 "seasons":[
 {
 "season":2022,
@@ -189,7 +189,7 @@
 "id":"2583632",
 "name":"Royce O'Neale",
 "season":2018,
-"similarity":67,
+"similarity":64,
 "seasons":[
 {
 "season":2018,
@@ -217,7 +217,7 @@
 "id":"6579",
 "name":"Will Barton",
 "season":2016,
-"similarity":64,
+"similarity":62,
 "seasons":[
 {
 "season":2015,
@@ -249,7 +249,7 @@
 "id":"2982340",
 "name":"Justin Anderson",
 "season":2017,
-"similarity":64,
+"similarity":61,
 "seasons":[
 {
 "season":2016,
@@ -277,7 +277,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2020,
-"similarity":63,
+"similarity":60,
 "seasons":[
 {
 "season":2019,
@@ -309,7 +309,7 @@
 "id":"6462",
 "name":"Marcus Morris Sr.",
 "season":2016,
-"similarity":59,
+"similarity":56,
 "seasons":[
 {
 "season":2015,

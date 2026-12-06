@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"3908809",
@@ -56,7 +56,7 @@
 "war":2.0,
 "proj_war":[
 3.8,
-7.5,
+7.6,
 11.6
 ],
 "proj_gp":[
@@ -64,7 +64,7 @@
 77,
 79
 ],
-"proj_ppg":21.1,
+"proj_ppg":21.0,
 "min":705,
 "games_left":60,
 "max_gp":81,
@@ -72,18 +72,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0011,
+"mvp":0.0009,
 "all_nba":{
-"team_1":0.0413,
-"team_2":0.1809,
-"team_3":0.2062,
-"any":0.4284
+"team_1":0.0373,
+"team_2":0.1841,
+"team_3":0.201,
+"any":0.4224
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0141,
-"team_2":0.0201,
-"any":0.0342
+"team_1":0.0108,
+"team_2":0.0211,
+"any":0.0319
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,8 +93,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.5741,
-"any":0.5741
+"team_1":0.5774,
+"any":0.5774
 },
 "mip":0.0
 },
@@ -181,7 +181,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2018,
-"similarity":49,
+"similarity":46,
 "seasons":[
 {
 "season":2017,
@@ -213,7 +213,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2017,
-"similarity":42,
+"similarity":39,
 "seasons":[
 {
 "season":2016,
@@ -245,7 +245,7 @@
 "id":"6442",
 "name":"Kyrie Irving",
 "season":2025,
-"similarity":36,
+"similarity":33,
 "seasons":[
 {
 "season":2024,
@@ -265,7 +265,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2025,
-"similarity":36,
+"similarity":33,
 "seasons":[
 {
 "season":2024,
@@ -289,7 +289,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2019,
-"similarity":33,
+"similarity":30,
 "seasons":[
 {
 "season":2018,
@@ -321,7 +321,7 @@
 "id":"3995",
 "name":"Jrue Holiday",
 "season":2022,
-"similarity":30,
+"similarity":26,
 "seasons":[
 {
 "season":2021,

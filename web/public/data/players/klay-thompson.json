@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"6475",
@@ -57,11 +57,11 @@
 "proj_war":[
 0.3,
 3.5,
-6.8
+6.9
 ],
 "proj_gp":[
 74,
-77,
+76,
 79
 ],
 "proj_ppg":12.9,
@@ -74,15 +74,15 @@
 "awards":{
 "mvp":0.0001,
 "all_nba":{
-"team_1":0.0004,
-"team_2":0.0042,
-"team_3":0.0094,
-"any":0.014
+"team_1":0.0006,
+"team_2":0.0047,
+"team_3":0.012,
+"any":0.0173
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0016,
-"team_2":0.0027,
+"team_1":0.0012,
+"team_2":0.0031,
 "any":0.0043
 },
 "roy":0.0,
@@ -93,10 +93,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0462,
-"any":0.0462
+"team_1":0.0482,
+"any":0.0482
 },
-"mip":0.0045
+"mip":0.0049
 },
 "stocks100":2.0,
 "team_drtg":113.3,
@@ -187,7 +187,7 @@
 "id":"2011",
 "name":"Kyle Korver",
 "season":2018,
-"similarity":32,
+"similarity":29,
 "seasons":[
 {
 "season":2017,
@@ -211,7 +211,7 @@
 "id":"3981",
 "name":"Wayne Ellington",
 "season":2021,
-"similarity":28,
+"similarity":25,
 "seasons":[
 {
 "season":2020,
@@ -231,7 +231,7 @@
 "id":"3024",
 "name":"JJ Redick",
 "season":2019,
-"similarity":24,
+"similarity":21,
 "seasons":[
 {
 "season":2018,
@@ -255,7 +255,7 @@
 "id":"2528210",
 "name":"Tim Hardaway Jr.",
 "season":2026,
-"similarity":18,
+"similarity":16,
 "seasons":[
 {
 "season":2025,
@@ -275,7 +275,7 @@
 "id":"3157465",
 "name":"Duncan Robinson",
 "season":2026,
-"similarity":16,
+"similarity":14,
 "seasons":[
 {
 "season":2025,
@@ -295,7 +295,7 @@
 "id":"1975",
 "name":"Carmelo Anthony",
 "season":2022,
-"similarity":16,
+"similarity":13,
 "seasons":[
 {
 "season":2021,

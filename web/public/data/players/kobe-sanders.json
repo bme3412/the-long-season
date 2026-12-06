@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"4702352",
@@ -55,13 +55,13 @@
 "impact_season":-2.3,
 "war":-0.2,
 "proj_war":[
--2.7,
+-2.8,
 -0.6,
-1.6
+1.5
 ],
 "proj_gp":[
 74,
-77,
+76,
 79
 ],
 "proj_ppg":6.1,
@@ -81,9 +81,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0002,
-"team_2":0.0011,
-"any":0.0013
+"team_1":0.0003,
+"team_2":0.0005,
+"any":0.0008
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +93,10 @@
 },
 "smoy":0.0001,
 "all_star":{
-"team_1":0.0005,
-"any":0.0005
+"team_1":0.0004,
+"any":0.0004
 },
-"mip":0.0002
+"mip":0.0003
 },
 "stocks100":2.2,
 "team_drtg":114.7,
@@ -133,7 +133,7 @@
 "id":"3133602",
 "name":"Svi Mykhailiuk",
 "season":2021,
-"similarity":68,
+"similarity":65,
 "seasons":[
 {
 "season":2020,
@@ -165,7 +165,7 @@
 "id":"3893016",
 "name":"Cedi Osman",
 "season":2021,
-"similarity":64,
+"similarity":61,
 "seasons":[
 {
 "season":2020,
@@ -193,7 +193,7 @@
 "id":"3893019",
 "name":"Timothe Luwawu-Cabarrot",
 "season":2021,
-"similarity":55,
+"similarity":52,
 "seasons":[
 {
 "season":2020,
@@ -213,7 +213,7 @@
 "id":"4397179",
 "name":"Tyrese Martin",
 "season":2025,
-"similarity":51,
+"similarity":48,
 "seasons":[
 {
 "season":2025,
@@ -229,7 +229,7 @@
 "id":"4594326",
 "name":"Kris Murray",
 "season":2024,
-"similarity":48,
+"similarity":45,
 "seasons":[
 {
 "season":2024,
@@ -253,7 +253,7 @@
 "id":"4432811",
 "name":"Josh Green",
 "season":2025,
-"similarity":47,
+"similarity":44,
 "seasons":[
 {
 "season":2024,

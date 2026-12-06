@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"3135045",
@@ -55,12 +55,12 @@
 "impact_season":0.3,
 "war":0.8,
 "proj_war":[
-0.3,
+0.2,
 3.3,
-6.4
+6.3
 ],
 "proj_gp":[
-63,
+62,
 67,
 70
 ],
@@ -75,15 +75,15 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0005,
-"team_3":0.0004,
-"any":0.0009
+"team_2":0.0004,
+"team_3":0.0014,
+"any":0.0018
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0005,
-"team_2":0.0017,
-"any":0.0022
+"team_1":0.0011,
+"team_2":0.0018,
+"any":0.0029
 },
 "roy":0.0,
 "all_rookie":{
@@ -91,10 +91,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0296,
+"smoy":0.0334,
 "all_star":{
-"team_1":0.0066,
-"any":0.0066
+"team_1":0.0084,
+"any":0.0084
 },
 "mip":0.0001
 },
@@ -175,7 +175,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2025,
-"similarity":21,
+"similarity":18,
 "seasons":[
 {
 "season":2024,
@@ -199,7 +199,7 @@
 "id":"3415",
 "name":"D.J. Augustin",
 "season":2018,
-"similarity":16,
+"similarity":14,
 "seasons":[
 {
 "season":2017,
@@ -231,7 +231,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2020,
-"similarity":12,
+"similarity":10,
 "seasons":[
 {
 "season":2019,
@@ -259,7 +259,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2026,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2025,
@@ -279,7 +279,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2021,
-"similarity":10,
+"similarity":8,
 "seasons":[
 {
 "season":2020,
@@ -311,7 +311,7 @@
 "id":"2990984",
 "name":"Buddy Hield",
 "season":2023,
-"similarity":9,
+"similarity":8,
 "seasons":[
 {
 "season":2022,

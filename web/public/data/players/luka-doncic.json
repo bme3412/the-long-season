@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"3945274",
@@ -55,9 +55,9 @@
 "impact_season":6.5,
 "war":3.8,
 "proj_war":[
-10.1,
+10.0,
 14.0,
-18.3
+18.4
 ],
 "proj_gp":[
 70,
@@ -72,18 +72,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.3795,
+"mvp":0.3864,
 "all_nba":{
-"team_1":0.988,
-"team_2":0.0112,
-"team_3":0.0,
-"any":0.9992
+"team_1":0.9888,
+"team_2":0.0106,
+"team_3":0.0004,
+"any":0.9998
 },
-"dpoy":0.0,
+"dpoy":0.0003,
 "all_def":{
-"team_1":0.0623,
-"team_2":0.1053,
-"any":0.1676
+"team_1":0.0626,
+"team_2":0.1055,
+"any":0.1681
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +93,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":1.0,
-"any":1.0
+"team_1":0.9999,
+"any":0.9999
 },
-"mip":0.12
+"mip":0.1149
 },
 "stocks100":3.3,
 "team_drtg":110.5,
@@ -175,7 +175,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2019,
-"similarity":61,
+"similarity":58,
 "seasons":[
 {
 "season":2018,
@@ -207,7 +207,7 @@
 "id":"1966",
 "name":"LeBron James",
 "season":2015,
-"similarity":7,
+"similarity":5,
 "seasons":[
 {
 "season":2015,
@@ -235,7 +235,7 @@
 "id":"3468",
 "name":"Russell Westbrook",
 "season":2017,
-"similarity":6,
+"similarity":5,
 "seasons":[
 {
 "season":2016,
@@ -267,7 +267,7 @@
 "id":"6450",
 "name":"Kawhi Leonard",
 "season":2020,
-"similarity":3,
+"similarity":2,
 "seasons":[
 {
 "season":2019,
@@ -295,7 +295,7 @@
 "id":"3975",
 "name":"Stephen Curry",
 "season":2018,
-"similarity":3,
+"similarity":2,
 "seasons":[
 {
 "season":2017,
@@ -327,7 +327,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2016,
-"similarity":2,
+"similarity":1,
 "seasons":[
 {
 "season":2015,

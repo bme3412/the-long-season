@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
+"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__0d07f4017e__99add838cc",
-"team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
+"run_id":"2026-12-06__ea7423055b__99add838cc",
+"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
 "id":"4066354",
@@ -57,7 +57,7 @@
 "proj_war":[
 2.5,
 5.9,
-9.4
+9.3
 ],
 "proj_gp":[
 78,
@@ -72,18 +72,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0005,
+"mvp":0.0004,
 "all_nba":{
-"team_1":0.0023,
-"team_2":0.0136,
-"team_3":0.0309,
-"any":0.0468
+"team_1":0.0011,
+"team_2":0.0139,
+"team_3":0.0288,
+"any":0.0438
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0063,
-"team_2":0.0105,
-"any":0.0168
+"team_1":0.0058,
+"team_2":0.0106,
+"any":0.0164
 },
 "roy":0.0,
 "all_rookie":{
@@ -91,10 +91,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0624,
+"smoy":0.0598,
 "all_star":{
-"team_1":0.1072,
-"any":0.1072
+"team_1":0.1106,
+"any":0.1106
 },
 "mip":0.0001
 },
@@ -163,7 +163,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2021,
-"similarity":60,
+"similarity":57,
 "seasons":[
 {
 "season":2020,
@@ -195,7 +195,7 @@
 "id":"4004",
 "name":"Patty Mills",
 "season":2019,
-"similarity":60,
+"similarity":57,
 "seasons":[
 {
 "season":2018,
@@ -227,7 +227,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2024,
-"similarity":49,
+"similarity":46,
 "seasons":[
 {
 "season":2023,
@@ -251,7 +251,7 @@
 "id":"3133601",
 "name":"Devonte' Graham",
 "season":2022,
-"similarity":47,
+"similarity":44,
 "seasons":[
 {
 "season":2021,
@@ -275,7 +275,7 @@
 "id":"3064230",
 "name":"Cameron Payne",
 "season":2024,
-"similarity":47,
+"similarity":44,
 "seasons":[
 {
 "season":2023,
@@ -299,7 +299,7 @@
 "id":"2566769",
 "name":"Malcolm Brogdon",
 "season":2021,
-"similarity":46,
+"similarity":43,
 "seasons":[
 {
 "season":2020,

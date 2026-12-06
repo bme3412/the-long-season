@@ -117,3 +117,40 @@ def test_player_sim_reproducible_and_bounded():
     assert a.gp.min() >= 20 and a.gp.max() <= 82
     out = simulate(cur, {"1": 35.0}, ts, tw, order, {"1": 62}, 30.0, n=400, seed=5)   # ruled out for the rest
     assert (out.gp == 20).all()
+
+
+def _toy_games(n_games=6):
+    """Two teams, five players each; player A1 is a star (scores a lot), B-team average."""
+    from datetime import date, timedelta
+    rows = []
+    for g in range(n_games):
+        gid, d = f"g{g}", date(2026, 11, 1) + timedelta(days=2 * g)
+        for team, opp, star in (("BOS", "NYK", True), ("NYK", "BOS", False)):
+            for k in range(5):
+                pts = 30.0 if (star and k == 0) else 14.0
+                rows.append({"game_id": gid, "season": 2027, "season_type": "regular", "game_date": d, "team": team, "opp": opp,
+                             "player_id": f"{team}{k}", "name": f"{team}{k}", "starter": True, "dnp": False, "min": 48.0,
+                             "pts": pts, "fga": pts / 1.2, "fta": 2.0, "fg3a": 4.0, "ast": 3.0 + 5 * (star and k == 0), "tov": 2.0,
+                             "oreb": 1.0, "dreb": 4.0, "reb": 5.0, "stl": 1.0, "blk": 0.5, "pf": 2.0, "pm": 0.0,
+                             "fgm": pts / 2.4, "fg3m": 1.0, "ftm": 1.5})
+    return pl.DataFrame(rows)
+
+
+def test_model_c_removing_a_starter_changes_rating():
+    from nbafc.models.player_team import current_state
+    from nbafc.models.players import RATE_COLS, RatingParams
+    p = RatingParams(beta={c: (0.5 if c in ("pts", "ast") else -0.3 if c in ("fga", "tov") else 0.0) for c in RATE_COLS},
+                     intercept=-5.0, lam=0.0, prior_poss=200.0)
+    st = current_state(_toy_games(), p, 2027)
+    full = st.c("BOS")
+    assert full is not None and st.n_games("BOS") == 6
+    without_star = st.c("BOS", excluded={"BOS0"})
+    assert without_star < full                    # the star outrates the rest, so losing him hurts
+    assert st.c("BOS", excluded={"BOS9"}) == full  # excluding someone not in the rotation changes nothing
+
+
+def test_injury_athlete_id_from_links():
+    from nbafc.ingest.espn import injury_athlete_id
+    assert injury_athlete_id({"links": [{"href": "https://example.com/nba/player/_/id/4397020/some-name"}]}) == "4397020"
+    assert injury_athlete_id({"id": 7}) == "7"
+    assert injury_athlete_id({"links": []}) is None
