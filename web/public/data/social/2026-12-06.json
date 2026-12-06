@@ -4,7 +4,7 @@
  "model": "blend",
  "forecast_ts": "2026-12-06T02:32:52.191606+00:00",
  "n_sims": 50000,
- "generated_at": "2026-12-06T15:09:46.798640+00:00",
+ "generated_at": "2026-12-06T15:59:03.622941+00:00",
  "site_url": "https://the-long-season.vercel.app",
  "writer": {
   "model": null,

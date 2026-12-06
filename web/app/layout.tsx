@@ -25,8 +25,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {children}
         <footer className="colophon">
           <p>
-            An independent statistical forecast. Game data from ESPN&rsquo;s public scoreboard; ratings and simulations are our own.
-            No affiliation with the NBA or FiveThirtyEight. Team marks belong to their owners.
+            An independent statistical forecast. Game results and schedules come from public sources; ratings and simulations are our own.
+            No affiliation with the NBA. Team marks belong to their owners.
           </p>
         </footer>
       </body>

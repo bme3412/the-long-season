@@ -10,8 +10,6 @@ type Eval = {
     by_season: { season: number; elo: number; logistic: number; gbm: number }[]; calibration_test: { elo: Cal[]; logistic: Cal[] } };
   season_calibration: { summary: { model: string; sigma_team: number; dyn: boolean; win_mae: number; win_crps: number; cover80: number; po_brier: number; champ_brier: number }[];
     playoff_reliability: Record<string, { lo: number; hi: number; n: number; predicted: number; observed: number }[]> };
-  fte_comparison: { matched_games: number; ours_elo: Metrics; fte_elo: Metrics; fte_carmelo: Metrics; fte_raptor: Metrics;
-    raptor_subset: { ours_elo: Metrics; fte_raptor: Metrics; fte_elo: Metrics } };
 };
 
 function Reliability({ series, title }: { series: { name: string; color: string; pts: { predicted: number; observed: number; n: number }[] }[]; title: string }) {
@@ -43,7 +41,7 @@ export default function Methodology() {
   const { data: ev, error } = useJSON<Eval>("evaluation.json");
   if (error) return <p className="stale">Evaluation data unavailable: {error}</p>;
   if (!ev) return <p className="meta">Loading evaluation…</p>;
-  const ep = ev.elo_params, mb = ev.model_b, sc = ev.season_calibration, fte = ev.fte_comparison;
+  const ep = ev.elo_params, mb = ev.model_b, sc = ev.season_calibration;
   const f3 = (v: number) => v.toFixed(3), f4 = (v: number) => v.toFixed(4);
   const rel = (k: string) => sc.playoff_reliability[k] ?? [];
   return (
@@ -90,22 +88,6 @@ export default function Methodology() {
         ]} />
       </div>
 
-      <h3>Against FiveThirtyEight</h3>
-      <p>
-        On the {fte.matched_games.toLocaleString()} games from 2015-16 through 2022-23 that both forecasts covered, our Elo beat FiveThirtyEight&rsquo;s
-        published Elo. Its player-based models were better, which is the case for adding player data. (Our Elo was tuned on part of this window, so its edge over 538&rsquo;s Elo is partly in-sample.)
-      </p>
-      <table className="data">
-        <thead><tr><th>Forecast</th><th>Games</th><th>Log loss</th><th>Brier</th></tr></thead>
-        <tbody>
-          <tr><td>Our Elo</td><td>{fte.ours_elo.games.toLocaleString()}</td><td>{f4(fte.ours_elo.log_loss)}</td><td>{f4(fte.ours_elo.brier)}</td></tr>
-          <tr><td>538 Elo</td><td>{fte.fte_elo.games.toLocaleString()}</td><td>{f4(fte.fte_elo.log_loss)}</td><td>{f4(fte.fte_elo.brier)}</td></tr>
-          <tr><td>538 RAPTOR (2019-20 on)</td><td>{fte.fte_raptor.games.toLocaleString()}</td><td>{f4(fte.fte_raptor.log_loss)}</td><td>{f4(fte.fte_raptor.brier)}</td></tr>
-          <tr><td>Our Elo, same games</td><td>{fte.raptor_subset.ours_elo.games.toLocaleString()}</td><td>{f4(fte.raptor_subset.ours_elo.log_loss)}</td><td>{f4(fte.raptor_subset.ours_elo.brier)}</td></tr>
-          <tr><td>538 CARM-Elo</td><td>{fte.fte_carmelo.games.toLocaleString()}</td><td>{f4(fte.fte_carmelo.log_loss)}</td><td>{f4(fte.fte_carmelo.brier)}</td></tr>
-        </tbody>
-      </table>
-
       <h2>Simulating the season</h2>
       <p>
         For each forecast we play out every remaining game 50,000 times. A game&rsquo;s margin is drawn from a normal distribution centered on the
@@ -144,7 +126,7 @@ export default function Methodology() {
         <li>No player data yet. Injuries and trades affect the ratings only after they show up in results. The injury list on each team page is informational.</li>
         <li>Unscheduled NBA Cup games (semifinal pairings and make-up games still marked TBD) are simulated as neutral-site games between teams in the same conference.</li>
         <li>The tiebreaker &ldquo;record against playoff-eligible teams&rdquo; treats the top ten in each conference as playoff-eligible.</li>
-        <li>Game data comes from ESPN&rsquo;s public scoreboard, which is unofficial and could change without notice.</li>
+        <li>Game data comes from an unofficial public feed, which could change without notice.</li>
       </ul>
       <p className="note">Code, parameters and every forecast snapshot are versioned. Each run records its data cutoff, model version, parameters, random seed and simulation count.</p>
     </article>

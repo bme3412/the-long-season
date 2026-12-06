@@ -140,7 +140,7 @@ def cmd_publish(args) -> dict:
                                "data_cutoff": latest["run"]["data_cutoff"], "snapshots": sorted(replays)}
     # evaluation bundle
     ev = {}
-    for name in ("elo_params", "model_b", "season_calibration", "fte_comparison"):
+    for name in ("elo_params", "model_b", "season_calibration"):
         p = DATA / "models" / f"{name}.json"
         if p.exists():
             ev[name] = json.loads(p.read_text())

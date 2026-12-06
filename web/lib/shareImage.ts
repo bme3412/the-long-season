@@ -120,7 +120,7 @@ export async function renderShareCard({ snap, rows, conf, replayDate }: {
   // Footer
   const fy = tableTop + rows.length * rowH + 40;
   ctx.fillStyle = RULE; ctx.fillRect(P, fy - 22, W - 2 * P, 1);
-  text("Shading = probability. <1% / >99% = fewer than 1 in 100 simulations either way. Game data: ESPN. Ratings and simulations: The Long Season.",
+  text("Shading = probability. <1% / >99% = fewer than 1 in 100 simulations either way. Ratings and simulations: The Long Season.",
     P, fy, `400 13px ${COND}`, INK2);
   text("The Long Season", W - P, fy, `700 15px ${SERIF}`, INK, "right");
 

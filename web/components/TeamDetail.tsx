@@ -69,7 +69,7 @@ export default function TeamDetail({ team: t, snap, history, injuries }: { team:
           </ul>
         )}
         <p className="note" style={{ marginTop: 6 }}>
-          Via ESPN{injuries ? `, ${fmtDate(injuries.fetched_at)}` : ""}. Informational: the current models don&rsquo;t adjust for
+          {injuries ? `As of ${fmtDate(injuries.fetched_at)}.` : ""} Informational: the current models don&rsquo;t adjust for
           player availability.
         </p>
       </div>
