@@ -42,7 +42,8 @@ export async function renderStoryCard(card: Card, teams: Record<string, TeamMeta
   text(`NBA FORECAST · ${fmtDay(asOf).toUpperCase()}`, W - P, 62, `600 15px ${COND}`, INK2, "right");
   ctx.fillStyle = INK; ctx.fillRect(P, 82, W - 2 * P, 2);
   ctx.fillStyle = RULE; ctx.fillRect(P, H - 64, W - 2 * P, 1);
-  text("Projected from 50,000 simulations of the rest of the season", P, H - 32, `500 16px ${COND}`, INK2);
+  text(card.type === "award" ? "Projected from 10,000 simulations of every player's rest of season"
+    : "Projected from 50,000 simulations of the rest of the season", P, H - 32, `500 16px ${COND}`, INK2);
   text(siteUrl.replace(/^https?:\/\//, ""), W - P, H - 32, `600 16px ${COND}`, INK, "right");
 
   if (card.type === "race") {
@@ -68,7 +69,11 @@ export async function renderStoryCard(card: Card, teams: Record<string, TeamMeta
     for (const [i, r] of card.rows.entries()) {
       const y = 205 + i * 72;
       await logo(r.abbr, P, y - 2, 40);
-      text(r.name, P + 56, y + 30, `600 28px ${COND}`);
+      // shrink long names so they never run into the bar
+      let fs = 28;
+      ctx.font = `600 ${fs}px ${COND}`;
+      while (fs > 18 && ctx.measureText(r.name).width > x0 - (P + 56) - 18) { fs -= 1; ctx.font = `600 ${fs}px ${COND}`; }
+      text(r.name, P + 56, y + 30, `600 ${fs}px ${COND}`);
       const w = Math.max(6, ((x1 - x0) * r.p) / max);
       ctx.fillStyle = i === 0 ? ACCENT : "#E39C72"; ctx.fillRect(x0, y + 2, w, 40);
       text(pct(r.p), x0 + w + 14, y + 34, `700 32px ${COND}`);
