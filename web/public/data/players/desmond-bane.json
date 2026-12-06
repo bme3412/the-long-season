@@ -165,7 +165,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2020,
-"similarity":61,
+"similarity":64,
 "seasons":[
 {
 "season":2019,
@@ -197,7 +197,7 @@
 "id":"6588",
 "name":"Evan Fournier",
 "season":2021,
-"similarity":61,
+"similarity":63,
 "seasons":[
 {
 "season":2020,
@@ -225,7 +225,7 @@
 "id":"2990984",
 "name":"Buddy Hield",
 "season":2023,
-"similarity":60,
+"similarity":62,
 "seasons":[
 {
 "season":2022,
@@ -257,7 +257,7 @@
 "id":"4278039",
 "name":"Nickeil Alexander-Walker",
 "season":2026,
-"similarity":57,
+"similarity":59,
 "seasons":[
 {
 "season":2025,
@@ -277,7 +277,7 @@
 "id":"3157465",
 "name":"Duncan Robinson",
 "season":2024,
-"similarity":54,
+"similarity":56,
 "seasons":[
 {
 "season":2023,
@@ -305,7 +305,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2020,
-"similarity":50,
+"similarity":52,
 "seasons":[
 {
 "season":2019,

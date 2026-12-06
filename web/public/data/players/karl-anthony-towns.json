@@ -195,7 +195,7 @@
 "id":"3155942",
 "name":"Domantas Sabonis",
 "season":2025,
-"similarity":10,
+"similarity":12,
 "seasons":[
 {
 "season":2024,
@@ -219,7 +219,7 @@
 "id":"3449",
 "name":"Kevin Love",
 "season":2018,
-"similarity":8,
+"similarity":10,
 "seasons":[
 {
 "season":2017,
@@ -251,7 +251,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2021,
-"similarity":6,
+"similarity":8,
 "seasons":[
 {
 "season":2021,
@@ -279,7 +279,7 @@
 "id":"3032977",
 "name":"Giannis Antetokounmpo",
 "season":2024,
-"similarity":6,
+"similarity":7,
 "seasons":[
 {
 "season":2023,
@@ -307,7 +307,7 @@
 "id":"6478",
 "name":"Nikola Vucevic",
 "season":2019,
-"similarity":5,
+"similarity":6,
 "seasons":[
 {
 "season":2018,
@@ -339,7 +339,7 @@
 "id":"1966",
 "name":"LeBron James",
 "season":2017,
-"similarity":4,
+"similarity":5,
 "seasons":[
 {
 "season":2016,

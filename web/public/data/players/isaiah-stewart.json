@@ -165,7 +165,7 @@
 "id":"3908845",
 "name":"John Collins",
 "season":2024,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2023,
@@ -193,7 +193,7 @@
 "id":"2596107",
 "name":"Alex Len",
 "season":2019,
-"similarity":15,
+"similarity":18,
 "seasons":[
 {
 "season":2018,
@@ -225,7 +225,7 @@
 "id":"3439",
 "name":"Serge Ibaka",
 "season":2017,
-"similarity":15,
+"similarity":18,
 "seasons":[
 {
 "season":2016,
@@ -257,7 +257,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2022,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2021,
@@ -289,7 +289,7 @@
 "id":"4397189",
 "name":"Jalen Smith",
 "season":2023,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2022,
@@ -321,7 +321,7 @@
 "id":"4277848",
 "name":"Marvin Bagley III",
 "season":2024,
-"similarity":13,
+"similarity":16,
 "seasons":[
 {
 "season":2023,

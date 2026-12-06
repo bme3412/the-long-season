@@ -171,7 +171,7 @@
 "id":"6461",
 "name":"Markieff Morris",
 "season":2016,
-"similarity":43,
+"similarity":45,
 "seasons":[
 {
 "season":2015,
@@ -203,7 +203,7 @@
 "id":"4397885",
 "name":"Dalano Banton",
 "season":2024,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2023,
@@ -227,7 +227,7 @@
 "id":"3134907",
 "name":"Kyle Kuzma",
 "season":2023,
-"similarity":31,
+"similarity":33,
 "seasons":[
 {
 "season":2022,
@@ -259,7 +259,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2022,
-"similarity":28,
+"similarity":31,
 "seasons":[
 {
 "season":2021,
@@ -291,7 +291,7 @@
 "id":"3032978",
 "name":"Dario Saric",
 "season":2017,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2017,
@@ -319,7 +319,7 @@
 "id":"4244",
 "name":"Lance Stephenson",
 "season":2018,
-"similarity":22,
+"similarity":25,
 "seasons":[
 {
 "season":2017,

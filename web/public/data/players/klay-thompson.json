@@ -189,7 +189,7 @@
 "id":"2011",
 "name":"Kyle Korver",
 "season":2018,
-"similarity":28,
+"similarity":31,
 "seasons":[
 {
 "season":2017,
@@ -213,7 +213,7 @@
 "id":"3981",
 "name":"Wayne Ellington",
 "season":2021,
-"similarity":24,
+"similarity":27,
 "seasons":[
 {
 "season":2020,
@@ -233,7 +233,7 @@
 "id":"3024",
 "name":"JJ Redick",
 "season":2019,
-"similarity":20,
+"similarity":23,
 "seasons":[
 {
 "season":2018,
@@ -257,7 +257,7 @@
 "id":"2528210",
 "name":"Tim Hardaway Jr.",
 "season":2026,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2025,
@@ -277,7 +277,7 @@
 "id":"3157465",
 "name":"Duncan Robinson",
 "season":2026,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2025,
@@ -297,7 +297,7 @@
 "id":"1975",
 "name":"Carmelo Anthony",
 "season":2022,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2021,

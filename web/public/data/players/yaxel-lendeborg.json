@@ -128,7 +128,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2020,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2019,
@@ -160,7 +160,7 @@
 "id":"4683021",
 "name":"Deni Avdija",
 "season":2025,
-"similarity":30,
+"similarity":33,
 "seasons":[
 {
 "season":2024,
@@ -184,7 +184,7 @@
 "id":"4066650",
 "name":"Zach Collins",
 "season":2023,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2022,
@@ -216,7 +216,7 @@
 "id":"3056600",
 "name":"Jabari Parker",
 "season":2019,
-"similarity":27,
+"similarity":30,
 "seasons":[
 {
 "season":2018,
@@ -244,7 +244,7 @@
 "id":"3913176",
 "name":"Brandon Ingram",
 "season":2020,
-"similarity":27,
+"similarity":30,
 "seasons":[
 {
 "season":2019,
@@ -276,7 +276,7 @@
 "id":"5174563",
 "name":"Kyshawn George",
 "season":2026,
-"similarity":25,
+"similarity":28,
 "seasons":[
 {
 "season":2025,

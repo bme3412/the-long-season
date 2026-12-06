@@ -201,7 +201,7 @@
 "id":"2489663",
 "name":"Kelly Olynyk",
 "season":2023,
-"similarity":12,
+"similarity":14,
 "seasons":[
 {
 "season":2022,
@@ -229,7 +229,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2023,
-"similarity":12,
+"similarity":14,
 "seasons":[
 {
 "season":2022,
@@ -249,7 +249,7 @@
 "id":"3149673",
 "name":"Pascal Siakam",
 "season":2026,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2025,
@@ -269,7 +269,7 @@
 "id":"3917376",
 "name":"Jaylen Brown",
 "season":2026,
-"similarity":10,
+"similarity":12,
 "seasons":[
 {
 "season":2025,
@@ -289,7 +289,7 @@
 "id":"3134907",
 "name":"Kyle Kuzma",
 "season":2026,
-"similarity":10,
+"similarity":12,
 "seasons":[
 {
 "season":2025,
@@ -309,7 +309,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2023,
-"similarity":10,
+"similarity":11,
 "seasons":[
 {
 "season":2022,

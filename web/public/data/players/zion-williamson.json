@@ -165,7 +165,7 @@
 "id":"4066328",
 "name":"Jarrett Allen",
 "season":2026,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2025,
@@ -185,7 +185,7 @@
 "id":"2991055",
 "name":"Montrezl Harrell",
 "season":2019,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2018,
@@ -217,7 +217,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2023,
-"similarity":10,
+"similarity":12,
 "seasons":[
 {
 "season":2022,
@@ -249,7 +249,7 @@
 "id":"4066261",
 "name":"Bam Adebayo",
 "season":2022,
-"similarity":10,
+"similarity":12,
 "seasons":[
 {
 "season":2021,
@@ -281,7 +281,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2023,
-"similarity":8,
+"similarity":10,
 "seasons":[
 {
 "season":2022,
@@ -313,7 +313,7 @@
 "id":"6430",
 "name":"Jimmy Butler III",
 "season":2018,
-"similarity":8,
+"similarity":10,
 "seasons":[
 {
 "season":2018,

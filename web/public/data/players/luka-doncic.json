@@ -177,7 +177,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2019,
-"similarity":57,
+"similarity":60,
 "seasons":[
 {
 "season":2018,
@@ -209,7 +209,7 @@
 "id":"1966",
 "name":"LeBron James",
 "season":2015,
-"similarity":5,
+"similarity":6,
 "seasons":[
 {
 "season":2015,
@@ -237,7 +237,7 @@
 "id":"3468",
 "name":"Russell Westbrook",
 "season":2017,
-"similarity":5,
+"similarity":6,
 "seasons":[
 {
 "season":2016,
@@ -269,7 +269,7 @@
 "id":"6450",
 "name":"Kawhi Leonard",
 "season":2020,
-"similarity":2,
+"similarity":3,
 "seasons":[
 {
 "season":2019,
@@ -297,7 +297,7 @@
 "id":"3975",
 "name":"Stephen Curry",
 "season":2018,
-"similarity":2,
+"similarity":3,
 "seasons":[
 {
 "season":2017,
@@ -329,7 +329,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2016,
-"similarity":1,
+"similarity":2,
 "seasons":[
 {
 "season":2015,

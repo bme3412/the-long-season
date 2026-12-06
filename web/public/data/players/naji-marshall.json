@@ -165,7 +165,7 @@
 "id":"3191",
 "name":"Corey Brewer",
 "season":2015,
-"similarity":33,
+"similarity":36,
 "seasons":[
 {
 "season":2015,
@@ -193,7 +193,7 @@
 "id":"2751",
 "name":"Monta Ellis",
 "season":2016,
-"similarity":33,
+"similarity":36,
 "seasons":[
 {
 "season":2015,
@@ -213,7 +213,7 @@
 "id":"4066436",
 "name":"De'Anthony Melton",
 "season":2026,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2025,
@@ -233,7 +233,7 @@
 "id":"4065697",
 "name":"Dennis Smith Jr.",
 "season":2024,
-"similarity":26,
+"similarity":29,
 "seasons":[
 {
 "season":2023,
@@ -249,7 +249,7 @@
 "id":"2991350",
 "name":"Alex Caruso",
 "season":2022,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2021,
@@ -281,7 +281,7 @@
 "id":"2527963",
 "name":"Victor Oladipo",
 "season":2023,
-"similarity":23,
+"similarity":26,
 "seasons":[
 {
 "season":2022,

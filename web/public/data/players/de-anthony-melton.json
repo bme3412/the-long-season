@@ -177,7 +177,7 @@
 "id":"2990992",
 "name":"Marcus Smart",
 "season":2022,
-"similarity":28,
+"similarity":31,
 "seasons":[
 {
 "season":2021,
@@ -209,7 +209,7 @@
 "id":"4277869",
 "name":"Jose Alvarado",
 "season":2025,
-"similarity":23,
+"similarity":26,
 "seasons":[
 {
 "season":2024,
@@ -233,7 +233,7 @@
 "id":"6637",
 "name":"Kent Bazemore",
 "season":2018,
-"similarity":22,
+"similarity":25,
 "seasons":[
 {
 "season":2017,
@@ -265,7 +265,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2026,
-"similarity":22,
+"similarity":25,
 "seasons":[
 {
 "season":2025,
@@ -285,7 +285,7 @@
 "id":"4066421",
 "name":"Lonzo Ball",
 "season":2022,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2021,
@@ -309,7 +309,7 @@
 "id":"2991350",
 "name":"Alex Caruso",
 "season":2026,
-"similarity":15,
+"similarity":18,
 "seasons":[
 {
 "season":2025,

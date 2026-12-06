@@ -141,7 +141,7 @@
 "id":"2579258",
 "name":"Cody Zeller",
 "season":2015,
-"similarity":16,
+"similarity":19,
 "seasons":[
 {
 "season":2015,
@@ -169,7 +169,7 @@
 "id":"2991235",
 "name":"Steven Adams",
 "season":2021,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2020,
@@ -197,7 +197,7 @@
 "id":"4066261",
 "name":"Bam Adebayo",
 "season":2018,
-"similarity":11,
+"similarity":13,
 "seasons":[
 {
 "season":2018,
@@ -225,7 +225,7 @@
 "id":"3032977",
 "name":"Giannis Antetokounmpo",
 "season":2015,
-"similarity":10,
+"similarity":12,
 "seasons":[
 {
 "season":2015,
@@ -253,7 +253,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2017,
-"similarity":9,
+"similarity":11,
 "seasons":[
 {
 "season":2016,
@@ -285,7 +285,7 @@
 "id":"4278067",
 "name":"Nic Claxton",
 "season":2026,
-"similarity":9,
+"similarity":11,
 "seasons":[
 {
 "season":2025,

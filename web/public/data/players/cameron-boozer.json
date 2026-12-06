@@ -131,7 +131,7 @@
 "id":"3945274",
 "name":"Luka Doncic",
 "season":2019,
-"similarity":40,
+"similarity":43,
 "seasons":[
 {
 "season":2019,
@@ -159,7 +159,7 @@
 "id":"4871145",
 "name":"Josh Giddey",
 "season":2025,
-"similarity":27,
+"similarity":30,
 "seasons":[
 {
 "season":2024,
@@ -183,7 +183,7 @@
 "id":"4433134",
 "name":"Scottie Barnes",
 "season":2024,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2023,
@@ -211,7 +211,7 @@
 "id":"4432573",
 "name":"Paolo Banchero",
 "season":2024,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2023,
@@ -239,7 +239,7 @@
 "id":"4701230",
 "name":"Jalen Johnson",
 "season":2026,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2025,
@@ -259,7 +259,7 @@
 "id":"4683021",
 "name":"Deni Avdija",
 "season":2025,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2024,

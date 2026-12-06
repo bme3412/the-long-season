@@ -183,7 +183,7 @@
 "id":"6430",
 "name":"Jimmy Butler III",
 "season":2018,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2018,
@@ -211,7 +211,7 @@
 "id":"3015",
 "name":"Paul Millsap",
 "season":2015,
-"similarity":9,
+"similarity":11,
 "seasons":[
 {
 "season":2015,
@@ -239,7 +239,7 @@
 "id":"6450",
 "name":"Kawhi Leonard",
 "season":2019,
-"similarity":7,
+"similarity":9,
 "seasons":[
 {
 "season":2018,
@@ -267,7 +267,7 @@
 "id":"2531367",
 "name":"Dwight Powell",
 "season":2018,
-"similarity":7,
+"similarity":8,
 "seasons":[
 {
 "season":2017,
@@ -299,7 +299,7 @@
 "id":"2993874",
 "name":"Kyle Anderson",
 "season":2021,
-"similarity":6,
+"similarity":8,
 "seasons":[
 {
 "season":2020,
@@ -331,7 +331,7 @@
 "id":"4066328",
 "name":"Jarrett Allen",
 "season":2026,
-"similarity":5,
+"similarity":7,
 "seasons":[
 {
 "season":2025,

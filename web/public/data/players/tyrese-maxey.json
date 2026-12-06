@@ -165,7 +165,7 @@
 "id":"3934672",
 "name":"Jalen Brunson",
 "season":2023,
-"similarity":63,
+"similarity":65,
 "seasons":[
 {
 "season":2022,
@@ -197,7 +197,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2018,
-"similarity":59,
+"similarity":61,
 "seasons":[
 {
 "season":2017,
@@ -229,7 +229,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2023,
-"similarity":56,
+"similarity":58,
 "seasons":[
 {
 "season":2022,
@@ -261,7 +261,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2017,
-"similarity":46,
+"similarity":48,
 "seasons":[
 {
 "season":2016,
@@ -293,7 +293,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2024,
-"similarity":37,
+"similarity":40,
 "seasons":[
 {
 "season":2023,
@@ -321,7 +321,7 @@
 "id":"4066457",
 "name":"Austin Reaves",
 "season":2025,
-"similarity":35,
+"similarity":38,
 "seasons":[
 {
 "season":2024,

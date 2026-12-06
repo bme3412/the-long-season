@@ -159,7 +159,7 @@
 "id":"4065635",
 "name":"Ky Bowman",
 "season":2020,
-"similarity":11,
+"similarity":13,
 "seasons":[
 {
 "season":2020,
@@ -171,7 +171,7 @@
 "id":"4244",
 "name":"Lance Stephenson",
 "season":2015,
-"similarity":8,
+"similarity":9,
 "seasons":[
 {
 "season":2015,
@@ -199,7 +199,7 @@
 "id":"4065697",
 "name":"Dennis Smith Jr.",
 "season":2019,
-"similarity":7,
+"similarity":8,
 "seasons":[
 {
 "season":2018,
@@ -231,7 +231,7 @@
 "id":"2596108",
 "name":"Michael Carter-Williams",
 "season":2015,
-"similarity":6,
+"similarity":8,
 "seasons":[
 {
 "season":2015,
@@ -255,7 +255,7 @@
 "id":"3450",
 "name":"O.J. Mayo",
 "season":2016,
-"similarity":6,
+"similarity":8,
 "seasons":[
 {
 "season":2015,
@@ -271,7 +271,7 @@
 "id":"3892818",
 "name":"Emmanuel Mudiay",
 "season":2018,
-"similarity":6,
+"similarity":8,
 "seasons":[
 {
 "season":2017,

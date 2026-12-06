@@ -153,7 +153,7 @@
 "id":"6468",
 "name":"Iman Shumpert",
 "season":2019,
-"similarity":49,
+"similarity":52,
 "seasons":[
 {
 "season":2018,
@@ -177,7 +177,7 @@
 "id":"4397020",
 "name":"Luguentz Dort",
 "season":2026,
-"similarity":37,
+"similarity":39,
 "seasons":[
 {
 "season":2025,
@@ -197,7 +197,7 @@
 "id":"3062679",
 "name":"Josh Hart",
 "season":2019,
-"similarity":36,
+"similarity":39,
 "seasons":[
 {
 "season":2018,
@@ -229,7 +229,7 @@
 "id":"3988",
 "name":"Danny Green",
 "season":2017,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2016,
@@ -261,7 +261,7 @@
 "id":"4065663",
 "name":"Josh Okogie",
 "season":2026,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2025,
@@ -281,7 +281,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2019,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2019,

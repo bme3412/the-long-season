@@ -201,7 +201,7 @@
 "id":"136",
 "name":"Vince Carter",
 "season":2015,
-"similarity":0,
+"similarity":1,
 "seasons":[
 {
 "season":2015,
@@ -229,7 +229,7 @@
 "id":"3448",
 "name":"Brook Lopez",
 "season":2026,
-"similarity":0,
+"similarity":1,
 "seasons":[
 {
 "season":2025,

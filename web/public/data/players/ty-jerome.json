@@ -171,7 +171,7 @@
 "id":"3983",
 "name":"Tyreke Evans",
 "season":2018,
-"similarity":48,
+"similarity":50,
 "seasons":[
 {
 "season":2017,
@@ -191,7 +191,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2020,
-"similarity":40,
+"similarity":43,
 "seasons":[
 {
 "season":2019,
@@ -223,7 +223,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2021,
-"similarity":40,
+"similarity":43,
 "seasons":[
 {
 "season":2020,
@@ -255,7 +255,7 @@
 "id":"6442",
 "name":"Kyrie Irving",
 "season":2022,
-"similarity":38,
+"similarity":41,
 "seasons":[
 {
 "season":2021,
@@ -283,7 +283,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2026,
-"similarity":37,
+"similarity":39,
 "seasons":[
 {
 "season":2025,
@@ -303,7 +303,7 @@
 "id":"3908809",
 "name":"Donovan Mitchell",
 "season":2022,
-"similarity":36,
+"similarity":39,
 "seasons":[
 {
 "season":2021,

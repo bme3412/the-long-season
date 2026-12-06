@@ -171,7 +171,7 @@
 "id":"4277811",
 "name":"Collin Sexton",
 "season":2025,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2024,
@@ -195,7 +195,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2023,
-"similarity":21,
+"similarity":24,
 "seasons":[
 {
 "season":2022,
@@ -227,7 +227,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2022,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2021,
@@ -259,7 +259,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2026,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2025,
@@ -279,7 +279,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2017,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2016,
@@ -311,7 +311,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2017,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2016,

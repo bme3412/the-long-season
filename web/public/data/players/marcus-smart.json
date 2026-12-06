@@ -201,7 +201,7 @@
 "id":"3003",
 "name":"Randy Foye",
 "season":2017,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2016,
@@ -217,7 +217,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2023,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2022,
@@ -241,7 +241,7 @@
 "id":"6589",
 "name":"Draymond Green",
 "season":2026,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2025,
@@ -261,7 +261,7 @@
 "id":"2527963",
 "name":"Victor Oladipo",
 "season":2023,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2022,
@@ -277,7 +277,7 @@
 "id":"2751",
 "name":"Monta Ellis",
 "season":2017,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2016,
@@ -293,7 +293,7 @@
 "id":"3102532",
 "name":"Vasilije Micic",
 "season":2024,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2024,

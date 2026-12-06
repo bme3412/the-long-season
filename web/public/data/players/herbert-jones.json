@@ -162,7 +162,7 @@
 "id":"4065635",
 "name":"Ky Bowman",
 "season":2020,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2020,
@@ -174,7 +174,7 @@
 "id":"3450",
 "name":"O.J. Mayo",
 "season":2016,
-"similarity":10,
+"similarity":12,
 "seasons":[
 {
 "season":2015,
@@ -190,7 +190,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2026,
-"similarity":10,
+"similarity":12,
 "seasons":[
 {
 "season":2025,
@@ -210,7 +210,7 @@
 "id":"2579466",
 "name":"Jonathon Simmons",
 "season":2019,
-"similarity":9,
+"similarity":11,
 "seasons":[
 {
 "season":2018,
@@ -226,7 +226,7 @@
 "id":"4240",
 "name":"Avery Bradley",
 "season":2018,
-"similarity":9,
+"similarity":11,
 "seasons":[
 {
 "season":2017,
@@ -258,7 +258,7 @@
 "id":"4702384",
 "name":"Nique Clifford",
 "season":2026,
-"similarity":9,
+"similarity":10,
 "seasons":[
 {
 "season":2026,

@@ -159,7 +159,7 @@
 "id":"4601025",
 "name":"Pelle Larsson",
 "season":2026,
-"similarity":50,
+"similarity":53,
 "seasons":[
 {
 "season":2025,
@@ -179,7 +179,7 @@
 "id":"4066457",
 "name":"Austin Reaves",
 "season":2024,
-"similarity":34,
+"similarity":37,
 "seasons":[
 {
 "season":2023,
@@ -207,7 +207,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2022,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2021,
@@ -239,7 +239,7 @@
 "id":"4396818",
 "name":"Jordan Miller",
 "season":2026,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2025,
@@ -255,7 +255,7 @@
 "id":"4280151",
 "name":"Corey Kispert",
 "season":2026,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2025,
@@ -275,7 +275,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2025,
-"similarity":28,
+"similarity":31,
 "seasons":[
 {
 "season":2024,

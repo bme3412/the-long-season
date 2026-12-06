@@ -147,7 +147,7 @@
 "id":"4397885",
 "name":"Dalano Banton",
 "season":2024,
-"similarity":35,
+"similarity":38,
 "seasons":[
 {
 "season":2023,
@@ -171,7 +171,7 @@
 "id":"4278039",
 "name":"Nickeil Alexander-Walker",
 "season":2022,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2021,
@@ -203,7 +203,7 @@
 "id":"3155526",
 "name":"Dillon Brooks",
 "season":2021,
-"similarity":26,
+"similarity":29,
 "seasons":[
 {
 "season":2020,
@@ -235,7 +235,7 @@
 "id":"4066297",
 "name":"Josh Jackson",
 "season":2021,
-"similarity":26,
+"similarity":29,
 "seasons":[
 {
 "season":2020,
@@ -255,7 +255,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2024,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2023,
@@ -283,7 +283,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2019,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2018,

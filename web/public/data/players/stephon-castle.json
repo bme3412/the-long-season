@@ -141,7 +141,7 @@
 "id":"4432816",
 "name":"LaMelo Ball",
 "season":2023,
-"similarity":60,
+"similarity":62,
 "seasons":[
 {
 "season":2022,
@@ -173,7 +173,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2023,
-"similarity":42,
+"similarity":44,
 "seasons":[
 {
 "season":2023,
@@ -201,7 +201,7 @@
 "id":"4871145",
 "name":"Josh Giddey",
 "season":2025,
-"similarity":40,
+"similarity":43,
 "seasons":[
 {
 "season":2024,
@@ -225,7 +225,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2022,
-"similarity":33,
+"similarity":36,
 "seasons":[
 {
 "season":2021,
@@ -257,7 +257,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2025,
-"similarity":33,
+"similarity":36,
 "seasons":[
 {
 "season":2024,
@@ -281,7 +281,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2023,
-"similarity":30,
+"similarity":33,
 "seasons":[
 {
 "season":2022,

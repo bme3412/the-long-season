@@ -183,7 +183,7 @@
 "id":"2745",
 "name":"Brandon Bass",
 "season":2016,
-"similarity":11,
+"similarity":13,
 "seasons":[
 {
 "season":2015,
@@ -203,7 +203,7 @@
 "id":"984",
 "name":"Tyson Chandler",
 "season":2018,
-"similarity":10,
+"similarity":11,
 "seasons":[
 {
 "season":2017,
@@ -227,7 +227,7 @@
 "id":"2758",
 "name":"Marcin Gortat",
 "season":2017,
-"similarity":8,
+"similarity":9,
 "seasons":[
 {
 "season":2016,
@@ -251,7 +251,7 @@
 "id":"2488653",
 "name":"Mason Plumlee",
 "season":2025,
-"similarity":7,
+"similarity":9,
 "seasons":[
 {
 "season":2024,
@@ -275,7 +275,7 @@
 "id":"3032976",
 "name":"Rudy Gobert",
 "season":2025,
-"similarity":7,
+"similarity":9,
 "seasons":[
 {
 "season":2024,
@@ -299,7 +299,7 @@
 "id":"6474",
 "name":"Tristan Thompson",
 "season":2017,
-"similarity":7,
+"similarity":8,
 "seasons":[
 {
 "season":2016,

@@ -183,7 +183,7 @@
 "id":"3003",
 "name":"Randy Foye",
 "season":2017,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2016,
@@ -199,7 +199,7 @@
 "id":"2444",
 "name":"JR Smith",
 "season":2018,
-"similarity":39,
+"similarity":42,
 "seasons":[
 {
 "season":2017,
@@ -223,7 +223,7 @@
 "id":"4023",
 "name":"Garrett Temple",
 "season":2021,
-"similarity":36,
+"similarity":39,
 "seasons":[
 {
 "season":2020,
@@ -255,7 +255,7 @@
 "id":"1705",
 "name":"Caron Butler",
 "season":2015,
-"similarity":34,
+"similarity":37,
 "seasons":[
 {
 "season":2015,
@@ -271,7 +271,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2025,
-"similarity":30,
+"similarity":33,
 "seasons":[
 {
 "season":2024,
@@ -295,7 +295,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2022,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2021,

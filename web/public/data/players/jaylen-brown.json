@@ -192,7 +192,7 @@
 "id":"3149673",
 "name":"Pascal Siakam",
 "season":2026,
-"similarity":71,
+"similarity":73,
 "seasons":[
 {
 "season":2025,
@@ -212,7 +212,7 @@
 "id":"4249",
 "name":"Gordon Hayward",
 "season":2021,
-"similarity":64,
+"similarity":66,
 "seasons":[
 {
 "season":2020,
@@ -240,7 +240,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2025,
-"similarity":50,
+"similarity":53,
 "seasons":[
 {
 "season":2024,
@@ -264,7 +264,7 @@
 "id":"1975",
 "name":"Carmelo Anthony",
 "season":2017,
-"similarity":44,
+"similarity":47,
 "seasons":[
 {
 "season":2016,
@@ -296,7 +296,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2024,
-"similarity":43,
+"similarity":45,
 "seasons":[
 {
 "season":2023,
@@ -324,7 +324,7 @@
 "id":"3005",
 "name":"Rudy Gay",
 "season":2015,
-"similarity":42,
+"similarity":45,
 "seasons":[
 {
 "season":2015,

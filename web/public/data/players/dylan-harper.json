@@ -135,7 +135,7 @@
 "id":"4593803",
 "name":"Jalen Williams",
 "season":2024,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2023,
@@ -163,7 +163,7 @@
 "id":"4431678",
 "name":"Tyrese Maxey",
 "season":2023,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2022,
@@ -195,7 +195,7 @@
 "id":"4395630",
 "name":"Devin Vassell",
 "season":2024,
-"similarity":31,
+"similarity":34,
 "seasons":[
 {
 "season":2023,
@@ -223,7 +223,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2020,
-"similarity":31,
+"similarity":34,
 "seasons":[
 {
 "season":2019,
@@ -251,7 +251,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2023,
-"similarity":30,
+"similarity":33,
 "seasons":[
 {
 "season":2022,
@@ -283,7 +283,7 @@
 "id":"5061575",
 "name":"Kon Knueppel",
 "season":2026,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2026,

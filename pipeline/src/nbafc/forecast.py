@@ -23,7 +23,7 @@ from .state import build
 from .teams import ABBRS, BY_ABBR, INDEX
 
 PIPELINE_VERSION = "0.1.0"
-LOGO = "https://a.espncdn.com/i/teamlogos/nba/500/{}.png"
+LOGO = "/logos/{}.png"   # served by the site (web/public/logos), 256px
 SIGMA_GAME = 13.19
 SIGMA_TEAM = {"elo": 0.0, "blend": 2.25}   # set from season_calibration.json (see MODEL_METHODOLOGY.md)
 
@@ -65,7 +65,7 @@ def aggregate(view, sch, meta, r: SimResult, cfg: SimConfig) -> dict:
         last10 = rr["seq"][-10:]
         teams.append({
             "abbr": t, "name": tm.name, "location": tm.location, "conf": tm.conference, "div": tm.division,
-            "color": tm.color, "logo": LOGO.format(tm.espn_abbr.lower()),
+            "color": tm.color, "logo": LOGO.format(tm.abbr.lower()),
             "w": rr["w"], "l": rr["l"], "home": f'{rr["hw"]}-{rr["hl"]}', "away": f'{rr["aw"]}-{rr["al"]}',
             "last10": f"{sum(last10)}-{len(last10) - sum(last10)}",
             "pts_diff_pg": round((rr["pf"] - rr["pa"]) / max(1, rr["w"] + rr["l"]), 2),

@@ -189,7 +189,7 @@
 "id":"2797",
 "name":"Marvin Williams",
 "season":2018,
-"similarity":38,
+"similarity":41,
 "seasons":[
 {
 "season":2017,
@@ -213,7 +213,7 @@
 "id":"3412",
 "name":"Ryan Anderson",
 "season":2018,
-"similarity":33,
+"similarity":36,
 "seasons":[
 {
 "season":2017,
@@ -237,7 +237,7 @@
 "id":"3998",
 "name":"Jonas Jerebko",
 "season":2019,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2018,
@@ -253,7 +253,7 @@
 "id":"3276",
 "name":"Anthony Tolliver",
 "season":2018,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2017,
@@ -281,7 +281,7 @@
 "id":"4248",
 "name":"Al-Farouq Aminu",
 "season":2019,
-"similarity":28,
+"similarity":31,
 "seasons":[
 {
 "season":2018,
@@ -305,7 +305,7 @@
 "id":"3428",
 "name":"Danilo Gallinari",
 "season":2021,
-"similarity":27,
+"similarity":30,
 "seasons":[
 {
 "season":2020,

@@ -177,7 +177,7 @@
 "id":"4015",
 "name":"Jeff Teague",
 "season":2017,
-"similarity":41,
+"similarity":44,
 "seasons":[
 {
 "season":2016,
@@ -209,7 +209,7 @@
 "id":"4000",
 "name":"Ty Lawson",
 "season":2015,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2015,
@@ -229,7 +229,7 @@
 "id":"3277",
 "name":"C.J. Watson",
 "season":2015,
-"similarity":17,
+"similarity":20,
 "seasons":[
 {
 "season":2015,
@@ -249,7 +249,7 @@
 "id":"4011",
 "name":"Ricky Rubio",
 "season":2020,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2019,
@@ -277,7 +277,7 @@
 "id":"4238",
 "name":"Eric Bledsoe",
 "season":2017,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2016,
@@ -309,7 +309,7 @@
 "id":"3415",
 "name":"D.J. Augustin",
 "season":2016,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2015,

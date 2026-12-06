@@ -171,7 +171,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2023,
-"similarity":71,
+"similarity":73,
 "seasons":[
 {
 "season":2022,
@@ -203,7 +203,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2024,
-"similarity":69,
+"similarity":71,
 "seasons":[
 {
 "season":2023,
@@ -231,7 +231,7 @@
 "id":"3917376",
 "name":"Jaylen Brown",
 "season":2022,
-"similarity":63,
+"similarity":65,
 "seasons":[
 {
 "season":2021,
@@ -263,7 +263,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2018,
-"similarity":58,
+"similarity":60,
 "seasons":[
 {
 "season":2017,
@@ -295,7 +295,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2023,
-"similarity":56,
+"similarity":58,
 "seasons":[
 {
 "season":2022,
@@ -327,7 +327,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2025,
-"similarity":55,
+"similarity":57,
 "seasons":[
 {
 "season":2024,

@@ -141,7 +141,7 @@
 "id":"4593125",
 "name":"Santi Aldama",
 "season":2023,
-"similarity":58,
+"similarity":60,
 "seasons":[
 {
 "season":2022,
@@ -173,7 +173,7 @@
 "id":"4432639",
 "name":"Jabari Smith Jr.",
 "season":2024,
-"similarity":41,
+"similarity":44,
 "seasons":[
 {
 "season":2023,
@@ -201,7 +201,7 @@
 "id":"4065654",
 "name":"Jonathan Isaac",
 "season":2019,
-"similarity":36,
+"similarity":39,
 "seasons":[
 {
 "season":2018,
@@ -225,7 +225,7 @@
 "id":"4396971",
 "name":"Naz Reid",
 "season":2021,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2020,
@@ -257,7 +257,7 @@
 "id":"5105623",
 "name":"Kel'el Ware",
 "season":2025,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2025,
@@ -277,7 +277,7 @@
 "id":"2490089",
 "name":"Mike Muscala",
 "season":2017,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2016,

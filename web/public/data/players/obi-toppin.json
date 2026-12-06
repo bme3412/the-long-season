@@ -165,7 +165,7 @@
 "id":"4278104",
 "name":"Michael Porter Jr.",
 "season":2025,
-"similarity":52,
+"similarity":54,
 "seasons":[
 {
 "season":2024,
@@ -189,7 +189,7 @@
 "id":"6462",
 "name":"Marcus Morris Sr.",
 "season":2019,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2018,
@@ -221,7 +221,7 @@
 "id":"2528588",
 "name":"Doug McDermott",
 "season":2021,
-"similarity":46,
+"similarity":49,
 "seasons":[
 {
 "season":2020,
@@ -253,7 +253,7 @@
 "id":"3412",
 "name":"Ryan Anderson",
 "season":2017,
-"similarity":44,
+"similarity":46,
 "seasons":[
 {
 "season":2017,
@@ -277,7 +277,7 @@
 "id":"4280151",
 "name":"Corey Kispert",
 "season":2026,
-"similarity":38,
+"similarity":41,
 "seasons":[
 {
 "season":2025,
@@ -297,7 +297,7 @@
 "id":"2528794",
 "name":"Joe Harris",
 "season":2020,
-"similarity":37,
+"similarity":39,
 "seasons":[
 {
 "season":2019,

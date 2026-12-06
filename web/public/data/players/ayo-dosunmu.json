@@ -159,7 +159,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2021,
-"similarity":54,
+"similarity":56,
 "seasons":[
 {
 "season":2020,
@@ -187,7 +187,7 @@
 "id":"4278039",
 "name":"Nickeil Alexander-Walker",
 "season":2026,
-"similarity":47,
+"similarity":50,
 "seasons":[
 {
 "season":2025,
@@ -207,7 +207,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2025,
-"similarity":47,
+"similarity":50,
 "seasons":[
 {
 "season":2024,
@@ -231,7 +231,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2020,
-"similarity":46,
+"similarity":49,
 "seasons":[
 {
 "season":2019,
@@ -263,7 +263,7 @@
 "id":"2990984",
 "name":"Buddy Hield",
 "season":2018,
-"similarity":44,
+"similarity":47,
 "seasons":[
 {
 "season":2017,
@@ -295,7 +295,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2020,
-"similarity":42,
+"similarity":44,
 "seasons":[
 {
 "season":2019,

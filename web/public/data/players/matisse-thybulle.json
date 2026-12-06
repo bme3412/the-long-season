@@ -171,7 +171,7 @@
 "id":"2991350",
 "name":"Alex Caruso",
 "season":2025,
-"similarity":9,
+"similarity":11,
 "seasons":[
 {
 "season":2024,
@@ -195,7 +195,7 @@
 "id":"3134932",
 "name":"John Konchar",
 "season":2026,
-"similarity":4,
+"similarity":5,
 "seasons":[
 {
 "season":2025,
@@ -211,7 +211,7 @@
 "id":"2596112",
 "name":"Javonte Green",
 "season":2026,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2025,
@@ -231,7 +231,7 @@
 "id":"2490620",
 "name":"Robert Covington",
 "season":2019,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2018,
@@ -263,7 +263,7 @@
 "id":"2991139",
 "name":"Kris Dunn",
 "season":2025,
-"similarity":2,
+"similarity":3,
 "seasons":[
 {
 "season":2024,

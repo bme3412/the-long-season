@@ -189,7 +189,7 @@
 "id":"2011",
 "name":"Kyle Korver",
 "season":2015,
-"similarity":19,
+"similarity":22,
 "seasons":[
 {
 "season":2015,
@@ -217,7 +217,7 @@
 "id":"2583632",
 "name":"Royce O'Neale",
 "season":2026,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2025,
@@ -237,7 +237,7 @@
 "id":"2968436",
 "name":"Joe Ingles",
 "season":2021,
-"similarity":16,
+"similarity":19,
 "seasons":[
 {
 "season":2020,
@@ -269,7 +269,7 @@
 "id":"3988",
 "name":"Danny Green",
 "season":2019,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2018,
@@ -301,7 +301,7 @@
 "id":"3981",
 "name":"Wayne Ellington",
 "season":2021,
-"similarity":12,
+"similarity":14,
 "seasons":[
 {
 "season":2020,
@@ -321,7 +321,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2023,
-"similarity":10,
+"similarity":12,
 "seasons":[
 {
 "season":2022,

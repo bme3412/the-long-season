@@ -189,7 +189,7 @@
 "id":"4278076",
 "name":"Nick Richards",
 "season":2025,
-"similarity":21,
+"similarity":24,
 "seasons":[
 {
 "season":2024,
@@ -213,7 +213,7 @@
 "id":"2968439",
 "name":"Aron Baynes",
 "season":2015,
-"similarity":21,
+"similarity":24,
 "seasons":[
 {
 "season":2015,
@@ -241,7 +241,7 @@
 "id":"6474",
 "name":"Tristan Thompson",
 "season":2021,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2020,
@@ -269,7 +269,7 @@
 "id":"4298",
 "name":"Timofey Mozgov",
 "season":2017,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2016,
@@ -289,7 +289,7 @@
 "id":"1982",
 "name":"Chris Kaman",
 "season":2015,
-"similarity":12,
+"similarity":14,
 "seasons":[
 {
 "season":2015,
@@ -305,7 +305,7 @@
 "id":"6477",
 "name":"Jonas Valanciunas",
 "season":2023,
-"similarity":12,
+"similarity":14,
 "seasons":[
 {
 "season":2022,

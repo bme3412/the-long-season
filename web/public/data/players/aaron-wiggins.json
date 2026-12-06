@@ -159,7 +159,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2020,
-"similarity":71,
+"similarity":73,
 "seasons":[
 {
 "season":2019,
@@ -191,7 +191,7 @@
 "id":"3056247",
 "name":"Kendrick Nunn",
 "season":2021,
-"similarity":61,
+"similarity":63,
 "seasons":[
 {
 "season":2020,
@@ -211,7 +211,7 @@
 "id":"2990984",
 "name":"Buddy Hield",
 "season":2020,
-"similarity":59,
+"similarity":62,
 "seasons":[
 {
 "season":2019,
@@ -243,7 +243,7 @@
 "id":"6475",
 "name":"Klay Thompson",
 "season":2018,
-"similarity":57,
+"similarity":59,
 "seasons":[
 {
 "season":2017,
@@ -267,7 +267,7 @@
 "id":"6588",
 "name":"Evan Fournier",
 "season":2022,
-"similarity":55,
+"similarity":58,
 "seasons":[
 {
 "season":2021,
@@ -291,7 +291,7 @@
 "id":"4351851",
 "name":"Anfernee Simons",
 "season":2026,
-"similarity":53,
+"similarity":55,
 "seasons":[
 {
 "season":2025,

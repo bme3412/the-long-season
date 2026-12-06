@@ -141,7 +141,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2018,
-"similarity":64,
+"similarity":66,
 "seasons":[
 {
 "season":2017,
@@ -173,7 +173,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2018,
-"similarity":63,
+"similarity":65,
 "seasons":[
 {
 "season":2017,
@@ -205,7 +205,7 @@
 "id":"2490149",
 "name":"CJ McCollum",
 "season":2016,
-"similarity":62,
+"similarity":64,
 "seasons":[
 {
 "season":2015,
@@ -237,7 +237,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2020,
-"similarity":60,
+"similarity":62,
 "seasons":[
 {
 "season":2019,
@@ -265,7 +265,7 @@
 "id":"4395630",
 "name":"Devin Vassell",
 "season":2024,
-"similarity":52,
+"similarity":54,
 "seasons":[
 {
 "season":2023,
@@ -293,7 +293,7 @@
 "id":"3915195",
 "name":"Shake Milton",
 "season":2021,
-"similarity":50,
+"similarity":52,
 "seasons":[
 {
 "season":2020,

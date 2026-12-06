@@ -135,7 +135,7 @@
 "id":"4593803",
 "name":"Jalen Williams",
 "season":2025,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2024,
@@ -159,7 +159,7 @@
 "id":"4065648",
 "name":"Jayson Tatum",
 "season":2020,
-"similarity":22,
+"similarity":25,
 "seasons":[
 {
 "season":2019,
@@ -191,7 +191,7 @@
 "id":"4397688",
 "name":"Trey Murphy III",
 "season":2026,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2025,
@@ -211,7 +211,7 @@
 "id":"6589",
 "name":"Draymond Green",
 "season":2015,
-"similarity":17,
+"similarity":20,
 "seasons":[
 {
 "season":2015,
@@ -239,7 +239,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2022,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2021,
@@ -271,7 +271,7 @@
 "id":"2594922",
 "name":"Otto Porter Jr.",
 "season":2018,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2017,

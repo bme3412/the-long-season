@@ -128,7 +128,7 @@
 "id":"3908845",
 "name":"John Collins",
 "season":2023,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2022,
@@ -160,7 +160,7 @@
 "id":"4431680",
 "name":"Onyeka Okongwu",
 "season":2024,
-"similarity":30,
+"similarity":33,
 "seasons":[
 {
 "season":2023,
@@ -188,7 +188,7 @@
 "id":"2960236",
 "name":"Maxi Kleber",
 "season":2018,
-"similarity":28,
+"similarity":31,
 "seasons":[
 {
 "season":2018,
@@ -216,7 +216,7 @@
 "id":"4432810",
 "name":"Isaiah Stewart",
 "season":2024,
-"similarity":28,
+"similarity":31,
 "seasons":[
 {
 "season":2023,
@@ -244,7 +244,7 @@
 "id":"4066218",
 "name":"Grant Williams",
 "season":2022,
-"similarity":26,
+"similarity":29,
 "seasons":[
 {
 "season":2021,
@@ -276,7 +276,7 @@
 "id":"4066264",
 "name":"Wenyen Gabriel",
 "season":2023,
-"similarity":24,
+"similarity":27,
 "seasons":[
 {
 "season":2022,

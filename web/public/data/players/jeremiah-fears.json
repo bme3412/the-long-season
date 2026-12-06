@@ -135,7 +135,7 @@
 "id":"4065697",
 "name":"Dennis Smith Jr.",
 "season":2019,
-"similarity":69,
+"similarity":70,
 "seasons":[
 {
 "season":2018,
@@ -167,7 +167,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2016,
-"similarity":53,
+"similarity":55,
 "seasons":[
 {
 "season":2016,
@@ -195,7 +195,7 @@
 "id":"4683678",
 "name":"Scoot Henderson",
 "season":2025,
-"similarity":49,
+"similarity":52,
 "seasons":[
 {
 "season":2024,
@@ -219,7 +219,7 @@
 "id":"3892818",
 "name":"Emmanuel Mudiay",
 "season":2018,
-"similarity":48,
+"similarity":51,
 "seasons":[
 {
 "season":2017,
@@ -247,7 +247,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2018,
-"similarity":46,
+"similarity":49,
 "seasons":[
 {
 "season":2018,
@@ -275,7 +275,7 @@
 "id":"4396991",
 "name":"Talen Horton-Tucker",
 "season":2023,
-"similarity":40,
+"similarity":43,
 "seasons":[
 {
 "season":2022,

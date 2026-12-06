@@ -159,7 +159,7 @@
 "id":"4222252",
 "name":"Isaiah Hartenstein",
 "season":2022,
-"similarity":38,
+"similarity":41,
 "seasons":[
 {
 "season":2021,
@@ -191,7 +191,7 @@
 "id":"4684740",
 "name":"Amen Thompson",
 "season":2025,
-"similarity":24,
+"similarity":27,
 "seasons":[
 {
 "season":2024,
@@ -215,7 +215,7 @@
 "id":"4433134",
 "name":"Scottie Barnes",
 "season":2026,
-"similarity":24,
+"similarity":26,
 "seasons":[
 {
 "season":2025,
@@ -235,7 +235,7 @@
 "id":"2488653",
 "name":"Mason Plumlee",
 "season":2019,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2018,
@@ -267,7 +267,7 @@
 "id":"4348700",
 "name":"Goga Bitadze",
 "season":2025,
-"similarity":21,
+"similarity":24,
 "seasons":[
 {
 "season":2024,
@@ -291,7 +291,7 @@
 "id":"3134908",
 "name":"Jakob Poeltl",
 "season":2023,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2022,

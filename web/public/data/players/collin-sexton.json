@@ -177,7 +177,7 @@
 "id":"4299",
 "name":"Jeremy Lin",
 "season":2016,
-"similarity":66,
+"similarity":68,
 "seasons":[
 {
 "season":2015,
@@ -205,7 +205,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2022,
-"similarity":50,
+"similarity":53,
 "seasons":[
 {
 "season":2021,
@@ -237,7 +237,7 @@
 "id":"2488689",
 "name":"Sean Kilpatrick",
 "season":2017,
-"similarity":49,
+"similarity":52,
 "seasons":[
 {
 "season":2016,
@@ -257,7 +257,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2022,
-"similarity":42,
+"similarity":45,
 "seasons":[
 {
 "season":2021,
@@ -289,7 +289,7 @@
 "id":"3915195",
 "name":"Shake Milton",
 "season":2021,
-"similarity":42,
+"similarity":45,
 "seasons":[
 {
 "season":2020,
@@ -321,7 +321,7 @@
 "id":"2527963",
 "name":"Victor Oladipo",
 "season":2021,
-"similarity":39,
+"similarity":42,
 "seasons":[
 {
 "season":2020,

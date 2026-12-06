@@ -141,7 +141,7 @@
 "id":"4396993",
 "name":"Tyrese Haliburton",
 "season":2025,
-"similarity":12,
+"similarity":14,
 "seasons":[
 {
 "season":2024,
@@ -161,7 +161,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2026,
-"similarity":11,
+"similarity":13,
 "seasons":[
 {
 "season":2025,
@@ -181,7 +181,7 @@
 "id":"3438",
 "name":"George Hill",
 "season":2015,
-"similarity":9,
+"similarity":11,
 "seasons":[
 {
 "season":2015,
@@ -209,7 +209,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2017,
-"similarity":8,
+"similarity":9,
 "seasons":[
 {
 "season":2016,
@@ -241,7 +241,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2020,
-"similarity":7,
+"similarity":9,
 "seasons":[
 {
 "season":2019,
@@ -273,7 +273,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2017,
-"similarity":7,
+"similarity":9,
 "seasons":[
 {
 "season":2016,

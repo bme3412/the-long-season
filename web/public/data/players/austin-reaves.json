@@ -159,7 +159,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2025,
-"similarity":41,
+"similarity":44,
 "seasons":[
 {
 "season":2024,
@@ -183,7 +183,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2026,
-"similarity":38,
+"similarity":41,
 "seasons":[
 {
 "season":2025,
@@ -203,7 +203,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2025,
-"similarity":36,
+"similarity":39,
 "seasons":[
 {
 "season":2024,
@@ -227,7 +227,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2023,
-"similarity":34,
+"similarity":37,
 "seasons":[
 {
 "season":2022,
@@ -259,7 +259,7 @@
 "id":"2580782",
 "name":"Spencer Dinwiddie",
 "season":2019,
-"similarity":28,
+"similarity":31,
 "seasons":[
 {
 "season":2018,
@@ -291,7 +291,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2023,
-"similarity":27,
+"similarity":30,
 "seasons":[
 {
 "season":2022,

@@ -195,7 +195,7 @@
 "id":"2797",
 "name":"Marvin Williams",
 "season":2018,
-"similarity":36,
+"similarity":39,
 "seasons":[
 {
 "season":2017,
@@ -219,7 +219,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2026,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2025,
@@ -239,7 +239,7 @@
 "id":"3936099",
 "name":"Derrick Jones Jr.",
 "season":2026,
-"similarity":33,
+"similarity":36,
 "seasons":[
 {
 "season":2025,
@@ -259,7 +259,7 @@
 "id":"6440",
 "name":"Tobias Harris",
 "season":2025,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2024,
@@ -279,7 +279,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2025,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2024,
@@ -303,7 +303,7 @@
 "id":"3948153",
 "name":"Chris Boucher",
 "season":2023,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2022,

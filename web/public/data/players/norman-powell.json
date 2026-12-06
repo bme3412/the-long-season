@@ -198,7 +198,7 @@
 "id":"165",
 "name":"Jamal Crawford",
 "season":2015,
-"similarity":26,
+"similarity":29,
 "seasons":[
 {
 "season":2015,
@@ -226,7 +226,7 @@
 "id":"2382",
 "name":"Devin Harris",
 "season":2018,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2017,
@@ -246,7 +246,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2017,
-"similarity":17,
+"similarity":20,
 "seasons":[
 {
 "season":2016,
@@ -278,7 +278,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2023,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2022,
@@ -302,7 +302,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2026,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2025,
@@ -322,7 +322,7 @@
 "id":"2394",
 "name":"Kevin Martin",
 "season":2015,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2015,

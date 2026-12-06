@@ -183,7 +183,7 @@
 "id":"3102532",
 "name":"Vasilije Micic",
 "season":2024,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2024,
@@ -199,7 +199,7 @@
 "id":"4237",
 "name":"John Wall",
 "season":2021,
-"similarity":35,
+"similarity":38,
 "seasons":[
 {
 "season":2021,
@@ -215,7 +215,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2022,
-"similarity":33,
+"similarity":36,
 "seasons":[
 {
 "season":2021,
@@ -247,7 +247,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2018,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2017,
@@ -279,7 +279,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2016,
-"similarity":25,
+"similarity":28,
 "seasons":[
 {
 "season":2015,
@@ -311,7 +311,7 @@
 "id":"6454",
 "name":"Shelvin Mack",
 "season":2017,
-"similarity":24,
+"similarity":27,
 "seasons":[
 {
 "season":2016,

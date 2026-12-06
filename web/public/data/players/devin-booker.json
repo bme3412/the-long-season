@@ -195,7 +195,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2018,
-"similarity":58,
+"similarity":60,
 "seasons":[
 {
 "season":2017,
@@ -227,7 +227,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2017,
-"similarity":53,
+"similarity":55,
 "seasons":[
 {
 "season":2016,
@@ -259,7 +259,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2023,
-"similarity":48,
+"similarity":51,
 "seasons":[
 {
 "season":2022,
@@ -291,7 +291,7 @@
 "id":"3978",
 "name":"DeMar DeRozan",
 "season":2018,
-"similarity":48,
+"similarity":50,
 "seasons":[
 {
 "season":2017,
@@ -323,7 +323,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2023,
-"similarity":42,
+"similarity":45,
 "seasons":[
 {
 "season":2022,
@@ -351,7 +351,7 @@
 "id":"6609",
 "name":"Khris Middleton",
 "season":2022,
-"similarity":41,
+"similarity":44,
 "seasons":[
 {
 "season":2021,

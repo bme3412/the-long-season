@@ -144,7 +144,7 @@
 "id":"4397014",
 "name":"Quentin Grimes",
 "season":2026,
-"similarity":19,
+"similarity":22,
 "seasons":[
 {
 "season":2025,
@@ -164,7 +164,7 @@
 "id":"4432811",
 "name":"Josh Green",
 "season":2023,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2022,
@@ -196,7 +196,7 @@
 "id":"4592691",
 "name":"Jake LaRavia",
 "season":2025,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2024,
@@ -220,7 +220,7 @@
 "id":"4702352",
 "name":"Kobe Sanders",
 "season":2026,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2026,
@@ -236,7 +236,7 @@
 "id":"4997536",
 "name":"Gui Santos",
 "season":2026,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2025,
@@ -256,7 +256,7 @@
 "id":"4277811",
 "name":"Collin Sexton",
 "season":2023,
-"similarity":12,
+"similarity":14,
 "seasons":[
 {
 "season":2022,

@@ -128,7 +128,7 @@
 "id":"4017837",
 "name":"Ivica Zubac",
 "season":2019,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2018,
@@ -160,7 +160,7 @@
 "id":"4600663",
 "name":"Zach Edey",
 "season":2025,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2025,
@@ -180,7 +180,7 @@
 "id":"4397102",
 "name":"Bol Bol",
 "season":2023,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2022,
@@ -204,7 +204,7 @@
 "id":"3134908",
 "name":"Jakob Poeltl",
 "season":2018,
-"similarity":12,
+"similarity":14,
 "seasons":[
 {
 "season":2017,
@@ -236,7 +236,7 @@
 "id":"3447",
 "name":"Robin Lopez",
 "season":2016,
-"similarity":7,
+"similarity":9,
 "seasons":[
 {
 "season":2015,
@@ -260,7 +260,7 @@
 "id":"4066328",
 "name":"Jarrett Allen",
 "season":2018,
-"similarity":7,
+"similarity":9,
 "seasons":[
 {
 "season":2018,

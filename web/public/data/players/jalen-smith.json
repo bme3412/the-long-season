@@ -165,7 +165,7 @@
 "id":"4278355",
 "name":"Obi Toppin",
 "season":2025,
-"similarity":36,
+"similarity":38,
 "seasons":[
 {
 "season":2024,
@@ -189,7 +189,7 @@
 "id":"4278580",
 "name":"Sandro Mamukelashvili",
 "season":2026,
-"similarity":35,
+"similarity":38,
 "seasons":[
 {
 "season":2025,
@@ -209,7 +209,7 @@
 "id":"4278104",
 "name":"Michael Porter Jr.",
 "season":2021,
-"similarity":26,
+"similarity":29,
 "seasons":[
 {
 "season":2020,
@@ -241,7 +241,7 @@
 "id":"4396971",
 "name":"Naz Reid",
 "season":2025,
-"similarity":22,
+"similarity":25,
 "seasons":[
 {
 "season":2024,
@@ -265,7 +265,7 @@
 "id":"6459",
 "name":"Nikola Mirotic",
 "season":2019,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2019,
@@ -277,7 +277,7 @@
 "id":"4277951",
 "name":"Luka Garza",
 "season":2026,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2025,

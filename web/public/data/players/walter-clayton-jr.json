@@ -135,7 +135,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2022,
-"similarity":54,
+"similarity":56,
 "seasons":[
 {
 "season":2021,
@@ -163,7 +163,7 @@
 "id":"4432107",
 "name":"Marcus Sasser",
 "season":2024,
-"similarity":35,
+"similarity":38,
 "seasons":[
 {
 "season":2024,
@@ -187,7 +187,7 @@
 "id":"4683678",
 "name":"Scoot Henderson",
 "season":2025,
-"similarity":34,
+"similarity":37,
 "seasons":[
 {
 "season":2024,
@@ -211,7 +211,7 @@
 "id":"4395695",
 "name":"Jared Butler",
 "season":2025,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2024,
@@ -227,7 +227,7 @@
 "id":"4395712",
 "name":"Andrew Nembhard",
 "season":2025,
-"similarity":33,
+"similarity":36,
 "seasons":[
 {
 "season":2024,
@@ -251,7 +251,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2024,
-"similarity":31,
+"similarity":34,
 "seasons":[
 {
 "season":2023,

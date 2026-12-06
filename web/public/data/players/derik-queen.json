@@ -135,7 +135,7 @@
 "id":"4871144",
 "name":"Alperen Sengun",
 "season":2022,
-"similarity":28,
+"similarity":31,
 "seasons":[
 {
 "season":2022,
@@ -163,7 +163,7 @@
 "id":"3102530",
 "name":"Jusuf Nurkic",
 "season":2017,
-"similarity":27,
+"similarity":30,
 "seasons":[
 {
 "season":2016,
@@ -195,7 +195,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2018,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2017,
@@ -227,7 +227,7 @@
 "id":"4066261",
 "name":"Bam Adebayo",
 "season":2020,
-"similarity":9,
+"similarity":11,
 "seasons":[
 {
 "season":2019,
@@ -259,7 +259,7 @@
 "id":"4258",
 "name":"DeMarcus Cousins",
 "season":2015,
-"similarity":9,
+"similarity":11,
 "seasons":[
 {
 "season":2015,
@@ -283,7 +283,7 @@
 "id":"3907487",
 "name":"Marquese Chriss",
 "season":2020,
-"similarity":8,
+"similarity":10,
 "seasons":[
 {
 "season":2019,

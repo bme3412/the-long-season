@@ -183,7 +183,7 @@
 "id":"2596112",
 "name":"Javonte Green",
 "season":2026,
-"similarity":5,
+"similarity":7,
 "seasons":[
 {
 "season":2025,
@@ -203,7 +203,7 @@
 "id":"6450",
 "name":"Kawhi Leonard",
 "season":2024,
-"similarity":5,
+"similarity":6,
 "seasons":[
 {
 "season":2023,
@@ -231,7 +231,7 @@
 "id":"3988",
 "name":"Danny Green",
 "season":2015,
-"similarity":4,
+"similarity":5,
 "seasons":[
 {
 "season":2015,
@@ -259,7 +259,7 @@
 "id":"3134903",
 "name":"Gary Payton II",
 "season":2022,
-"similarity":4,
+"similarity":5,
 "seasons":[
 {
 "season":2021,
@@ -291,7 +291,7 @@
 "id":"3064447",
 "name":"Delon Wright",
 "season":2023,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2022,
@@ -315,7 +315,7 @@
 "id":"4065733",
 "name":"Ty Jerome",
 "season":2025,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2024,

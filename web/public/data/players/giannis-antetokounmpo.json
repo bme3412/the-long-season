@@ -201,7 +201,7 @@
 "id":"3059318",
 "name":"Joel Embiid",
 "season":2023,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2022,
@@ -233,7 +233,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2021,
-"similarity":10,
+"similarity":12,
 "seasons":[
 {
 "season":2021,
@@ -261,7 +261,7 @@
 "id":"6583",
 "name":"Anthony Davis",
 "season":2023,
-"similarity":8,
+"similarity":10,
 "seasons":[
 {
 "season":2022,
@@ -293,7 +293,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2026,
-"similarity":7,
+"similarity":9,
 "seasons":[
 {
 "season":2025,
@@ -313,7 +313,7 @@
 "id":"1966",
 "name":"LeBron James",
 "season":2017,
-"similarity":5,
+"similarity":6,
 "seasons":[
 {
 "season":2016,
@@ -345,7 +345,7 @@
 "id":"4258",
 "name":"DeMarcus Cousins",
 "season":2017,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2016,

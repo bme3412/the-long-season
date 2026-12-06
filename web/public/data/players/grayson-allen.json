@@ -177,7 +177,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2025,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2024,
@@ -201,7 +201,7 @@
 "id":"3415",
 "name":"D.J. Augustin",
 "season":2018,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2017,
@@ -233,7 +233,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2020,
-"similarity":9,
+"similarity":11,
 "seasons":[
 {
 "season":2019,
@@ -261,7 +261,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2026,
-"similarity":8,
+"similarity":10,
 "seasons":[
 {
 "season":2025,
@@ -281,7 +281,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2021,
-"similarity":8,
+"similarity":9,
 "seasons":[
 {
 "season":2020,
@@ -313,7 +313,7 @@
 "id":"2990984",
 "name":"Buddy Hield",
 "season":2023,
-"similarity":7,
+"similarity":9,
 "seasons":[
 {
 "season":2022,

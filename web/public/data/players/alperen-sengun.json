@@ -159,7 +159,7 @@
 "id":"3112335",
 "name":"Nikola Jokic",
 "season":2020,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2019,
@@ -191,7 +191,7 @@
 "id":"3032977",
 "name":"Giannis Antetokounmpo",
 "season":2021,
-"similarity":21,
+"similarity":24,
 "seasons":[
 {
 "season":2020,
@@ -223,7 +223,7 @@
 "id":"3155942",
 "name":"Domantas Sabonis",
 "season":2023,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2022,
@@ -255,7 +255,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2020,
-"similarity":15,
+"similarity":18,
 "seasons":[
 {
 "season":2019,
@@ -287,7 +287,7 @@
 "id":"4065648",
 "name":"Jayson Tatum",
 "season":2024,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2023,
@@ -315,7 +315,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2016,
-"similarity":11,
+"similarity":13,
 "seasons":[
 {
 "season":2015,

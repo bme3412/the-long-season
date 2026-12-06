@@ -141,7 +141,7 @@
 "id":"2991230",
 "name":"Fred VanVleet",
 "season":2018,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2017,
@@ -173,7 +173,7 @@
 "id":"4066421",
 "name":"Lonzo Ball",
 "season":2021,
-"similarity":26,
+"similarity":29,
 "seasons":[
 {
 "season":2020,
@@ -197,7 +197,7 @@
 "id":"4277869",
 "name":"Jose Alvarado",
 "season":2024,
-"similarity":25,
+"similarity":28,
 "seasons":[
 {
 "season":2023,
@@ -225,7 +225,7 @@
 "id":"2990992",
 "name":"Marcus Smart",
 "season":2020,
-"similarity":24,
+"similarity":27,
 "seasons":[
 {
 "season":2019,
@@ -257,7 +257,7 @@
 "id":"4278585",
 "name":"Collin Gillespie",
 "season":2026,
-"similarity":22,
+"similarity":25,
 "seasons":[
 {
 "season":2025,
@@ -277,7 +277,7 @@
 "id":"4066436",
 "name":"De'Anthony Melton",
 "season":2024,
-"similarity":22,
+"similarity":24,
 "seasons":[
 {
 "season":2023,

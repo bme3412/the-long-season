@@ -183,7 +183,7 @@
 "id":"3064230",
 "name":"Cameron Payne",
 "season":2025,
-"similarity":68,
+"similarity":70,
 "seasons":[
 {
 "season":2024,
@@ -203,7 +203,7 @@
 "id":"2444",
 "name":"JR Smith",
 "season":2015,
-"similarity":34,
+"similarity":37,
 "seasons":[
 {
 "season":2015,
@@ -231,7 +231,7 @@
 "id":"2753",
 "name":"Raymond Felton",
 "season":2018,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2017,
@@ -251,7 +251,7 @@
 "id":"2991043",
 "name":"Caris LeVert",
 "season":2024,
-"similarity":30,
+"similarity":33,
 "seasons":[
 {
 "season":2023,
@@ -279,7 +279,7 @@
 "id":"2991230",
 "name":"Fred VanVleet",
 "season":2025,
-"similarity":30,
+"similarity":33,
 "seasons":[
 {
 "season":2024,
@@ -299,7 +299,7 @@
 "id":"2382",
 "name":"Devin Harris",
 "season":2015,
-"similarity":30,
+"similarity":33,
 "seasons":[
 {
 "season":2015,

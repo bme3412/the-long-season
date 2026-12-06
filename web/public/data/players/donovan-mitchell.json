@@ -183,7 +183,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2018,
-"similarity":45,
+"similarity":48,
 "seasons":[
 {
 "season":2017,
@@ -215,7 +215,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2017,
-"similarity":38,
+"similarity":41,
 "seasons":[
 {
 "season":2016,
@@ -247,7 +247,7 @@
 "id":"6442",
 "name":"Kyrie Irving",
 "season":2025,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2024,
@@ -267,7 +267,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2025,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2024,
@@ -291,7 +291,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2019,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2018,
@@ -323,7 +323,7 @@
 "id":"3995",
 "name":"Jrue Holiday",
 "season":2022,
-"similarity":26,
+"similarity":29,
 "seasons":[
 {
 "season":2021,

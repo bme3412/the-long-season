@@ -201,7 +201,7 @@
 "id":"2016",
 "name":"Zaza Pachulia",
 "season":2016,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2015,
@@ -261,7 +261,7 @@
 "id":"2488653",
 "name":"Mason Plumlee",
 "season":2025,
-"similarity":2,
+"similarity":3,
 "seasons":[
 {
 "season":2024,
@@ -285,7 +285,7 @@
 "id":"3991",
 "name":"Tyler Hansbrough",
 "season":2015,
-"similarity":2,
+"similarity":3,
 "seasons":[
 {
 "season":2015,
@@ -301,7 +301,7 @@
 "id":"2384",
 "name":"Dwight Howard",
 "season":2016,
-"similarity":2,
+"similarity":3,
 "seasons":[
 {
 "season":2015,

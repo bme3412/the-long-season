@@ -171,7 +171,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2020,
-"similarity":51,
+"similarity":54,
 "seasons":[
 {
 "season":2019,
@@ -203,7 +203,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2020,
-"similarity":50,
+"similarity":52,
 "seasons":[
 {
 "season":2019,
@@ -235,7 +235,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2020,
-"similarity":40,
+"similarity":43,
 "seasons":[
 {
 "season":2019,
@@ -267,7 +267,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2025,
-"similarity":34,
+"similarity":37,
 "seasons":[
 {
 "season":2024,
@@ -291,7 +291,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2024,
-"similarity":31,
+"similarity":34,
 "seasons":[
 {
 "season":2023,
@@ -319,7 +319,7 @@
 "id":"4279888",
 "name":"Ja Morant",
 "season":2025,
-"similarity":31,
+"similarity":33,
 "seasons":[
 {
 "season":2024,

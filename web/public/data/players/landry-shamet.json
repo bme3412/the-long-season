@@ -177,7 +177,7 @@
 "id":"2528794",
 "name":"Joe Harris",
 "season":2021,
-"similarity":61,
+"similarity":63,
 "seasons":[
 {
 "season":2020,
@@ -205,7 +205,7 @@
 "id":"3913174",
 "name":"Luke Kennard",
 "season":2026,
-"similarity":53,
+"similarity":56,
 "seasons":[
 {
 "season":2025,
@@ -225,7 +225,7 @@
 "id":"4066757",
 "name":"Sam Merrill",
 "season":2026,
-"similarity":50,
+"similarity":53,
 "seasons":[
 {
 "season":2025,
@@ -245,7 +245,7 @@
 "id":"3135045",
 "name":"Grayson Allen",
 "season":2024,
-"similarity":44,
+"similarity":47,
 "seasons":[
 {
 "season":2023,
@@ -273,7 +273,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2026,
-"similarity":40,
+"similarity":43,
 "seasons":[
 {
 "season":2025,
@@ -293,7 +293,7 @@
 "id":"2326307",
 "name":"Seth Curry",
 "season":2020,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2019,

@@ -135,7 +135,7 @@
 "id":"4066328",
 "name":"Jarrett Allen",
 "season":2018,
-"similarity":32,
+"similarity":34,
 "seasons":[
 {
 "season":2018,
@@ -163,7 +163,7 @@
 "id":"4017837",
 "name":"Ivica Zubac",
 "season":2019,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2018,
@@ -195,7 +195,7 @@
 "id":"4433621",
 "name":"Jalen Duren",
 "season":2023,
-"similarity":26,
+"similarity":29,
 "seasons":[
 {
 "season":2023,
@@ -223,7 +223,7 @@
 "id":"4432808",
 "name":"James Wiseman",
 "season":2024,
-"similarity":25,
+"similarity":28,
 "seasons":[
 {
 "season":2023,
@@ -251,7 +251,7 @@
 "id":"4600663",
 "name":"Zach Edey",
 "season":2025,
-"similarity":23,
+"similarity":26,
 "seasons":[
 {
 "season":2025,
@@ -271,7 +271,7 @@
 "id":"3134908",
 "name":"Jakob Poeltl",
 "season":2018,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2017,

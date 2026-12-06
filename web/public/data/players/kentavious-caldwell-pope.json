@@ -201,7 +201,7 @@
 "id":"2578185",
 "name":"Dorian Finney-Smith",
 "season":2025,
-"similarity":63,
+"similarity":65,
 "seasons":[
 {
 "season":2024,
@@ -225,7 +225,7 @@
 "id":"2990962",
 "name":"Taurean Prince",
 "season":2025,
-"similarity":50,
+"similarity":53,
 "seasons":[
 {
 "season":2024,
@@ -249,7 +249,7 @@
 "id":"3201",
 "name":"Jared Dudley",
 "season":2019,
-"similarity":49,
+"similarity":52,
 "seasons":[
 {
 "season":2018,
@@ -273,7 +273,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2024,
-"similarity":49,
+"similarity":51,
 "seasons":[
 {
 "season":2023,
@@ -293,7 +293,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2021,
-"similarity":48,
+"similarity":50,
 "seasons":[
 {
 "season":2020,
@@ -321,7 +321,7 @@
 "id":"3416",
 "name":"Nicolas Batum",
 "season":2024,
-"similarity":48,
+"similarity":50,
 "seasons":[
 {
 "season":2023,

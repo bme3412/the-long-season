@@ -141,7 +141,7 @@
 "id":"3157465",
 "name":"Duncan Robinson",
 "season":2020,
-"similarity":71,
+"similarity":73,
 "seasons":[
 {
 "season":2019,
@@ -173,7 +173,7 @@
 "id":"4065778",
 "name":"Max Strus",
 "season":2022,
-"similarity":51,
+"similarity":54,
 "seasons":[
 {
 "season":2021,
@@ -205,7 +205,7 @@
 "id":"4065804",
 "name":"Sam Hauser",
 "season":2023,
-"similarity":45,
+"similarity":48,
 "seasons":[
 {
 "season":2022,
@@ -237,7 +237,7 @@
 "id":"3913174",
 "name":"Luke Kennard",
 "season":2023,
-"similarity":45,
+"similarity":47,
 "seasons":[
 {
 "season":2022,
@@ -269,7 +269,7 @@
 "id":"6426",
 "name":"Davis Bertans",
 "season":2019,
-"similarity":35,
+"similarity":38,
 "seasons":[
 {
 "season":2018,
@@ -301,7 +301,7 @@
 "id":"2528588",
 "name":"Doug McDermott",
 "season":2020,
-"similarity":34,
+"similarity":37,
 "seasons":[
 {
 "season":2019,

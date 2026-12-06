@@ -195,7 +195,7 @@
 "id":"2490149",
 "name":"CJ McCollum",
 "season":2024,
-"similarity":50,
+"similarity":52,
 "seasons":[
 {
 "season":2023,
@@ -223,7 +223,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2022,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2021,
@@ -255,7 +255,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2021,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2020,
@@ -279,7 +279,7 @@
 "id":"2566769",
 "name":"Malcolm Brogdon",
 "season":2024,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2023,
@@ -299,7 +299,7 @@
 "id":"3074752",
 "name":"Terry Rozier",
 "season":2024,
-"similarity":21,
+"similarity":24,
 "seasons":[
 {
 "season":2023,
@@ -319,7 +319,7 @@
 "id":"3078576",
 "name":"Derrick White",
 "season":2026,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2025,

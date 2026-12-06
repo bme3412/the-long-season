@@ -128,7 +128,7 @@
 "id":"4683634",
 "name":"Bennedict Mathurin",
 "season":2026,
-"similarity":23,
+"similarity":26,
 "seasons":[
 {
 "season":2025,
@@ -148,7 +148,7 @@
 "id":"4432573",
 "name":"Paolo Banchero",
 "season":2023,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2023,
@@ -176,7 +176,7 @@
 "id":"4437244",
 "name":"Jalen Green",
 "season":2023,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2022,
@@ -208,7 +208,7 @@
 "id":"4845367",
 "name":"Stephon Castle",
 "season":2025,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2025,
@@ -228,7 +228,7 @@
 "id":"4433627",
 "name":"Keyonte George",
 "season":2025,
-"similarity":10,
+"similarity":12,
 "seasons":[
 {
 "season":2024,
@@ -252,7 +252,7 @@
 "id":"4433247",
 "name":"Jonathan Kuminga",
 "season":2025,
-"similarity":9,
+"similarity":11,
 "seasons":[
 {
 "season":2024,

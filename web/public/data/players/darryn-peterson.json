@@ -128,7 +128,7 @@
 "id":"4712849",
 "name":"Anthony Black",
 "season":2026,
-"similarity":49,
+"similarity":51,
 "seasons":[
 {
 "season":2025,
@@ -148,7 +148,7 @@
 "id":"4594268",
 "name":"Anthony Edwards",
 "season":2022,
-"similarity":45,
+"similarity":48,
 "seasons":[
 {
 "season":2021,
@@ -180,7 +180,7 @@
 "id":"5124612",
 "name":"VJ Edgecombe",
 "season":2026,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2026,
@@ -196,7 +196,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2018,
-"similarity":36,
+"similarity":39,
 "seasons":[
 {
 "season":2017,
@@ -224,7 +224,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2015,
-"similarity":35,
+"similarity":38,
 "seasons":[
 {
 "season":2015,
@@ -252,7 +252,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2020,
-"similarity":34,
+"similarity":37,
 "seasons":[
 {
 "season":2019,

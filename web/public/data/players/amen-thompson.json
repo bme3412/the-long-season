@@ -147,7 +147,7 @@
 "id":"3149673",
 "name":"Pascal Siakam",
 "season":2019,
-"similarity":69,
+"similarity":71,
 "seasons":[
 {
 "season":2018,
@@ -179,7 +179,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2023,
-"similarity":38,
+"similarity":40,
 "seasons":[
 {
 "season":2022,
@@ -211,7 +211,7 @@
 "id":"2991055",
 "name":"Montrezl Harrell",
 "season":2018,
-"similarity":37,
+"similarity":40,
 "seasons":[
 {
 "season":2017,
@@ -243,7 +243,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2020,
-"similarity":36,
+"similarity":39,
 "seasons":[
 {
 "season":2019,
@@ -275,7 +275,7 @@
 "id":"4433247",
 "name":"Jonathan Kuminga",
 "season":2024,
-"similarity":33,
+"similarity":36,
 "seasons":[
 {
 "season":2023,
@@ -303,7 +303,7 @@
 "id":"4396818",
 "name":"Jordan Miller",
 "season":2026,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2025,

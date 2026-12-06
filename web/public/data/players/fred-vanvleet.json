@@ -183,7 +183,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2024,
-"similarity":27,
+"similarity":29,
 "seasons":[
 {
 "season":2023,
@@ -211,7 +211,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2018,
-"similarity":18,
+"similarity":21,
 "seasons":[
 {
 "season":2017,
@@ -243,7 +243,7 @@
 "id":"3973",
 "name":"Darren Collison",
 "season":2018,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2017,
@@ -267,7 +267,7 @@
 "id":"2490149",
 "name":"CJ McCollum",
 "season":2024,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2023,
@@ -295,7 +295,7 @@
 "id":"3135046",
 "name":"Tyus Jones",
 "season":2023,
-"similarity":12,
+"similarity":14,
 "seasons":[
 {
 "season":2022,
@@ -327,7 +327,7 @@
 "id":"3078576",
 "name":"Derrick White",
 "season":2024,
-"similarity":10,
+"similarity":12,
 "seasons":[
 {
 "season":2023,

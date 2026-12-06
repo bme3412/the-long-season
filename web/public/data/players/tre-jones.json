@@ -165,7 +165,7 @@
 "id":"4015",
 "name":"Jeff Teague",
 "season":2017,
-"similarity":36,
+"similarity":38,
 "seasons":[
 {
 "season":2016,
@@ -197,7 +197,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2016,
-"similarity":31,
+"similarity":33,
 "seasons":[
 {
 "season":2015,
@@ -229,7 +229,7 @@
 "id":"3973",
 "name":"Darren Collison",
 "season":2015,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2015,
@@ -257,7 +257,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2015,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2015,
@@ -285,7 +285,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2015,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2015,
@@ -313,7 +313,7 @@
 "id":"4238",
 "name":"Eric Bledsoe",
 "season":2017,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2016,

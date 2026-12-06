@@ -159,7 +159,7 @@
 "id":"3975",
 "name":"Stephen Curry",
 "season":2017,
-"similarity":37,
+"similarity":40,
 "seasons":[
 {
 "season":2016,
@@ -191,7 +191,7 @@
 "id":"4396993",
 "name":"Tyrese Haliburton",
 "season":2025,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2024,
@@ -211,7 +211,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2017,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2016,
@@ -243,7 +243,7 @@
 "id":"4431678",
 "name":"Tyrese Maxey",
 "season":2026,
-"similarity":11,
+"similarity":13,
 "seasons":[
 {
 "season":2025,
@@ -263,7 +263,7 @@
 "id":"6442",
 "name":"Kyrie Irving",
 "season":2018,
-"similarity":10,
+"similarity":12,
 "seasons":[
 {
 "season":2017,
@@ -295,7 +295,7 @@
 "id":"3908809",
 "name":"Donovan Mitchell",
 "season":2024,
-"similarity":10,
+"similarity":12,
 "seasons":[
 {
 "season":2023,

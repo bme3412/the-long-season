@@ -153,7 +153,7 @@
 "id":"2991139",
 "name":"Kris Dunn",
 "season":2020,
-"similarity":5,
+"similarity":7,
 "seasons":[
 {
 "season":2019,
@@ -185,7 +185,7 @@
 "id":"4684742",
 "name":"Ausar Thompson",
 "season":2026,
-"similarity":5,
+"similarity":6,
 "seasons":[
 {
 "season":2025,
@@ -205,7 +205,7 @@
 "id":"6450",
 "name":"Kawhi Leonard",
 "season":2015,
-"similarity":4,
+"similarity":5,
 "seasons":[
 {
 "season":2015,
@@ -233,7 +233,7 @@
 "id":"3064447",
 "name":"Delon Wright",
 "season":2023,
-"similarity":4,
+"similarity":5,
 "seasons":[
 {
 "season":2022,
@@ -257,7 +257,7 @@
 "id":"4433192",
 "name":"Tari Eason",
 "season":2025,
-"similarity":4,
+"similarity":5,
 "seasons":[
 {
 "season":2024,

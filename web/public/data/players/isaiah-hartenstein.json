@@ -177,7 +177,7 @@
 "id":"3444",
 "name":"Kosta Koufos",
 "season":2018,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2017,
@@ -197,7 +197,7 @@
 "id":"2016",
 "name":"Zaza Pachulia",
 "season":2015,
-"similarity":18,
+"similarity":21,
 "seasons":[
 {
 "season":2015,
@@ -225,7 +225,7 @@
 "id":"3102530",
 "name":"Jusuf Nurkic",
 "season":2026,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2025,
@@ -245,7 +245,7 @@
 "id":"4270",
 "name":"Trevor Booker",
 "season":2017,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2016,
@@ -265,7 +265,7 @@
 "id":"3155535",
 "name":"Kevon Looney",
 "season":2025,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2024,
@@ -289,7 +289,7 @@
 "id":"6474",
 "name":"Tristan Thompson",
 "season":2019,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2018,

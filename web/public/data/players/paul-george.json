@@ -201,7 +201,7 @@
 "id":"272",
 "name":"Manu Ginobili",
 "season":2016,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2015,
@@ -225,7 +225,7 @@
 "id":"6450",
 "name":"Kawhi Leonard",
 "season":2025,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2024,
@@ -249,7 +249,7 @@
 "id":"3995",
 "name":"Jrue Holiday",
 "season":2022,
-"similarity":4,
+"similarity":5,
 "seasons":[
 {
 "season":2021,
@@ -281,7 +281,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2022,
-"similarity":2,
+"similarity":3,
 "seasons":[
 {
 "season":2021,

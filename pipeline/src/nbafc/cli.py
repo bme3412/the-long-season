@@ -102,12 +102,13 @@ def cmd_publish(args) -> dict:
         replays, live = {}, []
         for r in _runs(m):
             snap = json.loads(r["path"].read_text())
-            # Presentation metadata (team colours) comes from the current team table, so a
+            # Presentation metadata (team colours, logo paths) comes from the current team table, so a
             # palette fix applies to every published date. The stored run itself is untouched.
             from .teams import BY_ABBR
             for t in snap.get("teams", []):
                 if t.get("abbr") in BY_ABBR:
                     t["color"] = BY_ABBR[t["abbr"]].color
+                    t["logo"] = f"/logos/{t['abbr'].lower()}.png"   # logos are hosted by the site
             run = snap["run"]
             if run["season"] != SEASON:
                 continue

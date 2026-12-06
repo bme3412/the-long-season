@@ -171,7 +171,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2020,
-"similarity":67,
+"similarity":69,
 "seasons":[
 {
 "season":2019,
@@ -203,7 +203,7 @@
 "id":"6588",
 "name":"Evan Fournier",
 "season":2021,
-"similarity":63,
+"similarity":65,
 "seasons":[
 {
 "season":2020,
@@ -231,7 +231,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2020,
-"similarity":58,
+"similarity":60,
 "seasons":[
 {
 "season":2019,
@@ -263,7 +263,7 @@
 "id":"2778",
 "name":"CJ Miles",
 "season":2016,
-"similarity":53,
+"similarity":56,
 "seasons":[
 {
 "season":2015,
@@ -295,7 +295,7 @@
 "id":"3893016",
 "name":"Cedi Osman",
 "season":2022,
-"similarity":52,
+"similarity":55,
 "seasons":[
 {
 "season":2021,
@@ -319,7 +319,7 @@
 "id":"6619",
 "name":"Terrence Ross",
 "season":2019,
-"similarity":50,
+"similarity":52,
 "seasons":[
 {
 "season":2018,

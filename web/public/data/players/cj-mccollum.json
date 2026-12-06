@@ -204,7 +204,7 @@
 "id":"165",
 "name":"Jamal Crawford",
 "season":2015,
-"similarity":38,
+"similarity":41,
 "seasons":[
 {
 "season":2015,
@@ -232,7 +232,7 @@
 "id":"3456",
 "name":"Derrick Rose",
 "season":2021,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2020,
@@ -260,7 +260,7 @@
 "id":"2753",
 "name":"Raymond Felton",
 "season":2018,
-"similarity":31,
+"similarity":33,
 "seasons":[
 {
 "season":2017,
@@ -280,7 +280,7 @@
 "id":"2382",
 "name":"Devin Harris",
 "season":2018,
-"similarity":31,
+"similarity":33,
 "seasons":[
 {
 "season":2017,
@@ -300,7 +300,7 @@
 "id":"2448",
 "name":"Beno Udrih",
 "season":2015,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2015,
@@ -320,7 +320,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2020,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2019,

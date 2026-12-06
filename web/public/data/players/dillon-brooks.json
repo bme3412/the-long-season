@@ -183,7 +183,7 @@
 "id":"6622",
 "name":"Mike Scott",
 "season":2018,
-"similarity":64,
+"similarity":66,
 "seasons":[
 {
 "season":2017,
@@ -211,7 +211,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2026,
-"similarity":52,
+"similarity":54,
 "seasons":[
 {
 "season":2025,
@@ -231,7 +231,7 @@
 "id":"4065732",
 "name":"De'Andre Hunter",
 "season":2026,
-"similarity":49,
+"similarity":51,
 "seasons":[
 {
 "season":2025,
@@ -251,7 +251,7 @@
 "id":"6619",
 "name":"Terrence Ross",
 "season":2022,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2021,
@@ -271,7 +271,7 @@
 "id":"3134907",
 "name":"Kyle Kuzma",
 "season":2026,
-"similarity":46,
+"similarity":49,
 "seasons":[
 {
 "season":2025,
@@ -291,7 +291,7 @@
 "id":"3187",
 "name":"Arron Afflalo",
 "season":2015,
-"similarity":42,
+"similarity":45,
 "seasons":[
 {
 "season":2015,

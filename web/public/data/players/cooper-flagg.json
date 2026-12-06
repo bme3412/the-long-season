@@ -135,7 +135,7 @@
 "id":"3032977",
 "name":"Giannis Antetokounmpo",
 "season":2017,
-"similarity":12,
+"similarity":14,
 "seasons":[
 {
 "season":2016,
@@ -167,7 +167,7 @@
 "id":"3945274",
 "name":"Luka Doncic",
 "season":2025,
-"similarity":12,
+"similarity":14,
 "seasons":[
 {
 "season":2024,
@@ -191,7 +191,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2016,
-"similarity":6,
+"similarity":8,
 "seasons":[
 {
 "season":2015,
@@ -223,7 +223,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2015,
-"similarity":6,
+"similarity":7,
 "seasons":[
 {
 "season":2015,
@@ -251,7 +251,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2023,
-"similarity":6,
+"similarity":7,
 "seasons":[
 {
 "season":2022,
@@ -283,7 +283,7 @@
 "id":"4593803",
 "name":"Jalen Williams",
 "season":2025,
-"similarity":6,
+"similarity":7,
 "seasons":[
 {
 "season":2024,

@@ -141,7 +141,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2020,
-"similarity":37,
+"similarity":40,
 "seasons":[
 {
 "season":2019,
@@ -173,7 +173,7 @@
 "id":"5105550",
 "name":"GG Jackson",
 "season":2026,
-"similarity":34,
+"similarity":37,
 "seasons":[
 {
 "season":2025,
@@ -193,7 +193,7 @@
 "id":"4711294",
 "name":"Matas Buzelis",
 "season":2026,
-"similarity":30,
+"similarity":33,
 "seasons":[
 {
 "season":2025,
@@ -213,7 +213,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2021,
-"similarity":30,
+"similarity":33,
 "seasons":[
 {
 "season":2020,
@@ -245,7 +245,7 @@
 "id":"2990962",
 "name":"Taurean Prince",
 "season":2018,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2017,
@@ -277,7 +277,7 @@
 "id":"4903027",
 "name":"Cedric Coward",
 "season":2026,
-"similarity":27,
+"similarity":30,
 "seasons":[
 {
 "season":2026,

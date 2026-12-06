@@ -159,7 +159,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2023,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2022,
@@ -187,7 +187,7 @@
 "id":"3415",
 "name":"D.J. Augustin",
 "season":2018,
-"similarity":24,
+"similarity":27,
 "seasons":[
 {
 "season":2017,
@@ -219,7 +219,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2026,
-"similarity":22,
+"similarity":24,
 "seasons":[
 {
 "season":2025,
@@ -239,7 +239,7 @@
 "id":"3064230",
 "name":"Cameron Payne",
 "season":2021,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2020,
@@ -271,7 +271,7 @@
 "id":"4433083",
 "name":"Cam Spencer",
 "season":2026,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2025,
@@ -291,7 +291,7 @@
 "id":"3973",
 "name":"Darren Collison",
 "season":2016,
-"similarity":16,
+"similarity":19,
 "seasons":[
 {
 "season":2015,

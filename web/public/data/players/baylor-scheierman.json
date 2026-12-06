@@ -141,7 +141,7 @@
 "id":"2968436",
 "name":"Joe Ingles",
 "season":2016,
-"similarity":49,
+"similarity":51,
 "seasons":[
 {
 "season":2015,
@@ -173,7 +173,7 @@
 "id":"4431736",
 "name":"Toumani Camara",
 "season":2025,
-"similarity":45,
+"similarity":48,
 "seasons":[
 {
 "season":2024,
@@ -197,7 +197,7 @@
 "id":"3934673",
 "name":"Donte DiVincenzo",
 "season":2023,
-"similarity":45,
+"similarity":48,
 "seasons":[
 {
 "season":2022,
@@ -225,7 +225,7 @@
 "id":"4066372",
 "name":"Kevin Huerter",
 "season":2025,
-"similarity":42,
+"similarity":44,
 "seasons":[
 {
 "season":2024,
@@ -249,7 +249,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2017,
-"similarity":41,
+"similarity":43,
 "seasons":[
 {
 "season":2016,
@@ -277,7 +277,7 @@
 "id":"2580365",
 "name":"Larry Nance Jr.",
 "season":2021,
-"similarity":37,
+"similarity":40,
 "seasons":[
 {
 "season":2020,

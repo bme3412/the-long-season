@@ -159,7 +159,7 @@
 "id":"4017837",
 "name":"Ivica Zubac",
 "season":2022,
-"similarity":37,
+"similarity":40,
 "seasons":[
 {
 "season":2021,
@@ -191,7 +191,7 @@
 "id":"4278076",
 "name":"Nick Richards",
 "season":2025,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2024,
@@ -215,7 +215,7 @@
 "id":"4298",
 "name":"Timofey Mozgov",
 "season":2015,
-"similarity":28,
+"similarity":31,
 "seasons":[
 {
 "season":2015,
@@ -239,7 +239,7 @@
 "id":"3914285",
 "name":"Drew Eubanks",
 "season":2022,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2021,
@@ -271,7 +271,7 @@
 "id":"3064559",
 "name":"Damian Jones",
 "season":2022,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2021,
@@ -295,7 +295,7 @@
 "id":"2488653",
 "name":"Mason Plumlee",
 "season":2020,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2019,

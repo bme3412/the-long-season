@@ -141,7 +141,7 @@
 "id":"5105550",
 "name":"GG Jackson",
 "season":2026,
-"similarity":56,
+"similarity":58,
 "seasons":[
 {
 "season":2025,
@@ -161,7 +161,7 @@
 "id":"4395625",
 "name":"RJ Barrett",
 "season":2024,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2023,
@@ -189,7 +189,7 @@
 "id":"4433247",
 "name":"Jonathan Kuminga",
 "season":2022,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2022,
@@ -217,7 +217,7 @@
 "id":"4576087",
 "name":"Peyton Watson",
 "season":2026,
-"similarity":32,
+"similarity":34,
 "seasons":[
 {
 "season":2025,
@@ -237,7 +237,7 @@
 "id":"4712896",
 "name":"Noah Clowney",
 "season":2026,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2025,
@@ -257,7 +257,7 @@
 "id":"4683634",
 "name":"Bennedict Mathurin",
 "season":2025,
-"similarity":28,
+"similarity":31,
 "seasons":[
 {
 "season":2024,

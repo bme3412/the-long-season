@@ -153,7 +153,7 @@
 "id":"4066336",
 "name":"Lauri Markkanen",
 "season":2022,
-"similarity":47,
+"similarity":50,
 "seasons":[
 {
 "season":2021,
@@ -185,7 +185,7 @@
 "id":"4278104",
 "name":"Michael Porter Jr.",
 "season":2023,
-"similarity":45,
+"similarity":48,
 "seasons":[
 {
 "season":2022,
@@ -217,7 +217,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2018,
-"similarity":41,
+"similarity":44,
 "seasons":[
 {
 "season":2017,
@@ -249,7 +249,7 @@
 "id":"4278355",
 "name":"Obi Toppin",
 "season":2022,
-"similarity":36,
+"similarity":39,
 "seasons":[
 {
 "season":2021,
@@ -281,7 +281,7 @@
 "id":"4593125",
 "name":"Santi Aldama",
 "season":2025,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2024,
@@ -305,7 +305,7 @@
 "id":"6426",
 "name":"Davis Bertans",
 "season":2018,
-"similarity":30,
+"similarity":33,
 "seasons":[
 {
 "season":2017,

@@ -174,7 +174,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2022,
-"similarity":34,
+"similarity":37,
 "seasons":[
 {
 "season":2021,
@@ -202,7 +202,7 @@
 "id":"2426",
 "name":"Trevor Ariza",
 "season":2017,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2016,
@@ -234,7 +234,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2020,
-"similarity":30,
+"similarity":33,
 "seasons":[
 {
 "season":2019,
@@ -266,7 +266,7 @@
 "id":"3970",
 "name":"DeMarre Carroll",
 "season":2017,
-"similarity":19,
+"similarity":22,
 "seasons":[
 {
 "season":2016,
@@ -294,7 +294,7 @@
 "id":"3988",
 "name":"Danny Green",
 "season":2021,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2020,
@@ -322,7 +322,7 @@
 "id":"3981",
 "name":"Wayne Ellington",
 "season":2019,
-"similarity":17,
+"similarity":20,
 "seasons":[
 {
 "season":2018,

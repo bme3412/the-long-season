@@ -147,7 +147,7 @@
 "id":"4433134",
 "name":"Scottie Barnes",
 "season":2026,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2025,
@@ -167,7 +167,7 @@
 "id":"4684740",
 "name":"Amen Thompson",
 "season":2024,
-"similarity":25,
+"similarity":28,
 "seasons":[
 {
 "season":2024,
@@ -191,7 +191,7 @@
 "id":"3907387",
 "name":"Ben Simmons",
 "season":2018,
-"similarity":24,
+"similarity":27,
 "seasons":[
 {
 "season":2018,
@@ -215,7 +215,7 @@
 "id":"2580365",
 "name":"Larry Nance Jr.",
 "season":2019,
-"similarity":21,
+"similarity":24,
 "seasons":[
 {
 "season":2018,
@@ -247,7 +247,7 @@
 "id":"4701230",
 "name":"Jalen Johnson",
 "season":2025,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2024,
@@ -271,7 +271,7 @@
 "id":"2993874",
 "name":"Kyle Anderson",
 "season":2016,
-"similarity":14,
+"similarity":17,
 "seasons":[
 {
 "season":2015,

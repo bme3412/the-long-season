@@ -183,7 +183,7 @@
 "id":"6442",
 "name":"Kyrie Irving",
 "season":2023,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2022,
@@ -211,7 +211,7 @@
 "id":"3908809",
 "name":"Donovan Mitchell",
 "season":2026,
-"similarity":27,
+"similarity":29,
 "seasons":[
 {
 "season":2025,
@@ -231,7 +231,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2024,
-"similarity":26,
+"similarity":29,
 "seasons":[
 {
 "season":2023,
@@ -259,7 +259,7 @@
 "id":"6450",
 "name":"Kawhi Leonard",
 "season":2023,
-"similarity":25,
+"similarity":28,
 "seasons":[
 {
 "season":2023,
@@ -287,7 +287,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2019,
-"similarity":25,
+"similarity":28,
 "seasons":[
 {
 "season":2018,
@@ -319,7 +319,7 @@
 "id":"3438",
 "name":"George Hill",
 "season":2017,
-"similarity":22,
+"similarity":24,
 "seasons":[
 {
 "season":2016,

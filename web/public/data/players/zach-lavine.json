@@ -198,7 +198,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2023,
-"similarity":46,
+"similarity":49,
 "seasons":[
 {
 "season":2022,
@@ -230,7 +230,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2026,
-"similarity":45,
+"similarity":48,
 "seasons":[
 {
 "season":2025,
@@ -250,7 +250,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2020,
-"similarity":42,
+"similarity":45,
 "seasons":[
 {
 "season":2019,
@@ -282,7 +282,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2025,
-"similarity":37,
+"similarity":40,
 "seasons":[
 {
 "season":2024,
@@ -302,7 +302,7 @@
 "id":"6588",
 "name":"Evan Fournier",
 "season":2020,
-"similarity":24,
+"similarity":26,
 "seasons":[
 {
 "season":2019,
@@ -334,7 +334,7 @@
 "id":"3134907",
 "name":"Kyle Kuzma",
 "season":2026,
-"similarity":22,
+"similarity":25,
 "seasons":[
 {
 "season":2025,

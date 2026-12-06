@@ -153,7 +153,7 @@
 "id":"2991235",
 "name":"Steven Adams",
 "season":2018,
-"similarity":32,
+"similarity":34,
 "seasons":[
 {
 "season":2017,
@@ -185,7 +185,7 @@
 "id":"4066261",
 "name":"Bam Adebayo",
 "season":2019,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2018,
@@ -217,7 +217,7 @@
 "id":"4222252",
 "name":"Isaiah Hartenstein",
 "season":2024,
-"similarity":27,
+"similarity":29,
 "seasons":[
 {
 "season":2023,
@@ -245,7 +245,7 @@
 "id":"3134908",
 "name":"Jakob Poeltl",
 "season":2023,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2022,
@@ -277,7 +277,7 @@
 "id":"4701232",
 "name":"Mark Williams",
 "season":2026,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2025,
@@ -293,7 +293,7 @@
 "id":"2993370",
 "name":"Richaun Holmes",
 "season":2020,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2019,

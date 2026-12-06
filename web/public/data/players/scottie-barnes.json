@@ -159,7 +159,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2022,
-"similarity":24,
+"similarity":27,
 "seasons":[
 {
 "season":2021,
@@ -191,7 +191,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2017,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2016,
@@ -223,7 +223,7 @@
 "id":"4566434",
 "name":"Franz Wagner",
 "season":2025,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2024,
@@ -247,7 +247,7 @@
 "id":"4593803",
 "name":"Jalen Williams",
 "season":2025,
-"similarity":19,
+"similarity":22,
 "seasons":[
 {
 "season":2024,
@@ -271,7 +271,7 @@
 "id":"3917376",
 "name":"Jaylen Brown",
 "season":2021,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2020,
@@ -303,7 +303,7 @@
 "id":"3149673",
 "name":"Pascal Siakam",
 "season":2022,
-"similarity":17,
+"similarity":20,
 "seasons":[
 {
 "season":2021,

@@ -198,7 +198,7 @@
 "id":"3975",
 "name":"Stephen Curry",
 "season":2024,
-"similarity":19,
+"similarity":22,
 "seasons":[
 {
 "season":2023,
@@ -226,7 +226,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2020,
-"similarity":14,
+"similarity":17,
 "seasons":[
 {
 "season":2019,
@@ -258,7 +258,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2026,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2025,
@@ -278,7 +278,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2023,
-"similarity":9,
+"similarity":11,
 "seasons":[
 {
 "season":2022,
@@ -302,7 +302,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2017,
-"similarity":8,
+"similarity":9,
 "seasons":[
 {
 "season":2016,
@@ -334,7 +334,7 @@
 "id":"3024",
 "name":"JJ Redick",
 "season":2018,
-"similarity":8,
+"similarity":9,
 "seasons":[
 {
 "season":2017,

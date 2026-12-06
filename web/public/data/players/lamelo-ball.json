@@ -168,7 +168,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2026,
-"similarity":26,
+"similarity":29,
 "seasons":[
 {
 "season":2025,
@@ -188,7 +188,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2019,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2018,
@@ -220,7 +220,7 @@
 "id":"4591725",
 "name":"Ryan Rollins",
 "season":2026,
-"similarity":10,
+"similarity":12,
 "seasons":[
 {
 "season":2025,
@@ -240,7 +240,7 @@
 "id":"6448",
 "name":"Brandon Knight",
 "season":2015,
-"similarity":10,
+"similarity":12,
 "seasons":[
 {
 "season":2015,
@@ -264,7 +264,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2025,
-"similarity":9,
+"similarity":11,
 "seasons":[
 {
 "season":2025,
@@ -284,7 +284,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2022,
-"similarity":9,
+"similarity":10,
 "seasons":[
 {
 "season":2021,

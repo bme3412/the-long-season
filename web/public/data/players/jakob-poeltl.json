@@ -189,7 +189,7 @@
 "id":"2016",
 "name":"Zaza Pachulia",
 "season":2017,
-"similarity":43,
+"similarity":46,
 "seasons":[
 {
 "season":2016,
@@ -213,7 +213,7 @@
 "id":"3986",
 "name":"Taj Gibson",
 "season":2019,
-"similarity":34,
+"similarity":37,
 "seasons":[
 {
 "season":2018,
@@ -245,7 +245,7 @@
 "id":"2769",
 "name":"Amir Johnson",
 "season":2017,
-"similarity":31,
+"similarity":34,
 "seasons":[
 {
 "season":2016,
@@ -269,7 +269,7 @@
 "id":"2579258",
 "name":"Cody Zeller",
 "season":2021,
-"similarity":25,
+"similarity":28,
 "seasons":[
 {
 "season":2020,
@@ -297,7 +297,7 @@
 "id":"2758",
 "name":"Marcin Gortat",
 "season":2016,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2015,
@@ -325,7 +325,7 @@
 "id":"2772",
 "name":"David Lee",
 "season":2017,
-"similarity":24,
+"similarity":27,
 "seasons":[
 {
 "season":2016,

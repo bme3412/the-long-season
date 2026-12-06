@@ -177,7 +177,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2024,
-"similarity":26,
+"similarity":28,
 "seasons":[
 {
 "season":2023,
@@ -205,7 +205,7 @@
 "id":"3934672",
 "name":"Jalen Brunson",
 "season":2024,
-"similarity":25,
+"similarity":28,
 "seasons":[
 {
 "season":2023,
@@ -233,7 +233,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2017,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2016,
@@ -265,7 +265,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2026,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2025,
@@ -285,7 +285,7 @@
 "id":"4249",
 "name":"Gordon Hayward",
 "season":2017,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2016,
@@ -317,7 +317,7 @@
 "id":"4065648",
 "name":"Jayson Tatum",
 "season":2024,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2023,

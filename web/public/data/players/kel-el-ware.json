@@ -141,7 +141,7 @@
 "id":"5160992",
 "name":"Alex Sarr",
 "season":2026,
-"similarity":32,
+"similarity":34,
 "seasons":[
 {
 "season":2025,
@@ -161,7 +161,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2016,
-"similarity":28,
+"similarity":31,
 "seasons":[
 {
 "season":2016,
@@ -189,7 +189,7 @@
 "id":"3133628",
 "name":"Myles Turner",
 "season":2018,
-"similarity":26,
+"similarity":28,
 "seasons":[
 {
 "season":2017,
@@ -221,7 +221,7 @@
 "id":"3102531",
 "name":"Kristaps Porzingis",
 "season":2016,
-"similarity":26,
+"similarity":28,
 "seasons":[
 {
 "season":2016,
@@ -245,7 +245,7 @@
 "id":"4432158",
 "name":"Evan Mobley",
 "season":2024,
-"similarity":25,
+"similarity":28,
 "seasons":[
 {
 "season":2023,
@@ -273,7 +273,7 @@
 "id":"4396971",
 "name":"Naz Reid",
 "season":2022,
-"similarity":24,
+"similarity":26,
 "seasons":[
 {
 "season":2021,

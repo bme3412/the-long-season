@@ -177,7 +177,7 @@
 "id":"3416",
 "name":"Nicolas Batum",
 "season":2021,
-"similarity":62,
+"similarity":64,
 "seasons":[
 {
 "season":2020,
@@ -209,7 +209,7 @@
 "id":"2797",
 "name":"Marvin Williams",
 "season":2018,
-"similarity":49,
+"similarity":52,
 "seasons":[
 {
 "season":2017,
@@ -233,7 +233,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2020,
-"similarity":38,
+"similarity":41,
 "seasons":[
 {
 "season":2019,
@@ -265,7 +265,7 @@
 "id":"3988",
 "name":"Danny Green",
 "season":2019,
-"similarity":38,
+"similarity":41,
 "seasons":[
 {
 "season":2018,
@@ -297,7 +297,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2021,
-"similarity":36,
+"similarity":39,
 "seasons":[
 {
 "season":2020,
@@ -329,7 +329,7 @@
 "id":"3474",
 "name":"Anthony Morrow",
 "season":2015,
-"similarity":36,
+"similarity":39,
 "seasons":[
 {
 "season":2015,

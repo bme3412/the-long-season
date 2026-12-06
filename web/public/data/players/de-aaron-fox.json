@@ -183,7 +183,7 @@
 "id":"4299",
 "name":"Jeremy Lin",
 "season":2019,
-"similarity":59,
+"similarity":61,
 "seasons":[
 {
 "season":2018,
@@ -199,7 +199,7 @@
 "id":"4015",
 "name":"Jeff Teague",
 "season":2020,
-"similarity":58,
+"similarity":60,
 "seasons":[
 {
 "season":2019,
@@ -219,7 +219,7 @@
 "id":"3231",
 "name":"Ramon Sessions",
 "season":2016,
-"similarity":46,
+"similarity":49,
 "seasons":[
 {
 "season":2015,
@@ -243,7 +243,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2021,
-"similarity":38,
+"similarity":41,
 "seasons":[
 {
 "season":2020,
@@ -275,7 +275,7 @@
 "id":"4397040",
 "name":"Brandon Williams",
 "season":2026,
-"similarity":31,
+"similarity":33,
 "seasons":[
 {
 "season":2025,
@@ -295,7 +295,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2017,
-"similarity":26,
+"similarity":29,
 "seasons":[
 {
 "season":2016,

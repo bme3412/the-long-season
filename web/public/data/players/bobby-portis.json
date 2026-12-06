@@ -183,7 +183,7 @@
 "id":"2429",
 "name":"Luol Deng",
 "season":2017,
-"similarity":37,
+"similarity":39,
 "seasons":[
 {
 "season":2016,
@@ -207,7 +207,7 @@
 "id":"4269",
 "name":"Nemanja Bjelica",
 "season":2017,
-"similarity":30,
+"similarity":33,
 "seasons":[
 {
 "season":2016,
@@ -239,7 +239,7 @@
 "id":"6461",
 "name":"Markieff Morris",
 "season":2021,
-"similarity":25,
+"similarity":28,
 "seasons":[
 {
 "season":2020,
@@ -271,7 +271,7 @@
 "id":"3138161",
 "name":"Cody Martin",
 "season":2025,
-"similarity":22,
+"similarity":24,
 "seasons":[
 {
 "season":2024,
@@ -291,7 +291,7 @@
 "id":"1765",
 "name":"Matt Barnes",
 "season":2016,
-"similarity":21,
+"similarity":24,
 "seasons":[
 {
 "season":2015,
@@ -311,7 +311,7 @@
 "id":"4248",
 "name":"Al-Farouq Aminu",
 "season":2018,
-"similarity":20,
+"similarity":23,
 "seasons":[
 {
 "season":2017,

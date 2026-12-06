@@ -153,7 +153,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2017,
-"similarity":43,
+"similarity":46,
 "seasons":[
 {
 "season":2016,
@@ -185,7 +185,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2022,
-"similarity":33,
+"similarity":36,
 "seasons":[
 {
 "season":2021,
@@ -217,7 +217,7 @@
 "id":"3102532",
 "name":"Vasilije Micic",
 "season":2024,
-"similarity":33,
+"similarity":36,
 "seasons":[
 {
 "season":2024,
@@ -233,7 +233,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2025,
-"similarity":28,
+"similarity":31,
 "seasons":[
 {
 "season":2024,
@@ -257,7 +257,7 @@
 "id":"2489716",
 "name":"Matthew Dellavedova",
 "season":2017,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2016,
@@ -289,7 +289,7 @@
 "id":"3415",
 "name":"D.J. Augustin",
 "season":2015,
-"similarity":27,
+"similarity":29,
 "seasons":[
 {
 "season":2015,

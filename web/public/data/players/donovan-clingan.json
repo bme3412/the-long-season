@@ -141,7 +141,7 @@
 "id":"4433255",
 "name":"Chet Holmgren",
 "season":2024,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2024,
@@ -165,7 +165,7 @@
 "id":"4433136",
 "name":"Walker Kessler",
 "season":2025,
-"similarity":12,
+"similarity":14,
 "seasons":[
 {
 "season":2024,
@@ -189,7 +189,7 @@
 "id":"3102529",
 "name":"Clint Capela",
 "season":2018,
-"similarity":8,
+"similarity":9,
 "seasons":[
 {
 "season":2017,
@@ -221,7 +221,7 @@
 "id":"5105623",
 "name":"Kel'el Ware",
 "season":2026,
-"similarity":7,
+"similarity":8,
 "seasons":[
 {
 "season":2025,
@@ -241,7 +241,7 @@
 "id":"3133628",
 "name":"Myles Turner",
 "season":2019,
-"similarity":7,
+"similarity":8,
 "seasons":[
 {
 "season":2018,
@@ -273,7 +273,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2018,
-"similarity":5,
+"similarity":7,
 "seasons":[
 {
 "season":2017,

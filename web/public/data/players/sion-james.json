@@ -135,7 +135,7 @@
 "id":"3893019",
 "name":"Timothe Luwawu-Cabarrot",
 "season":2021,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2020,
@@ -155,7 +155,7 @@
 "id":"2594816",
 "name":"P.J. Hairston",
 "season":2016,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2015,
@@ -171,7 +171,7 @@
 "id":"2578185",
 "name":"Dorian Finney-Smith",
 "season":2017,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2017,
@@ -199,7 +199,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2026,
-"similarity":26,
+"similarity":28,
 "seasons":[
 {
 "season":2025,
@@ -219,7 +219,7 @@
 "id":"4594326",
 "name":"Kris Murray",
 "season":2025,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2024,
@@ -243,7 +243,7 @@
 "id":"6617",
 "name":"Austin Rivers",
 "season":2019,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2018,

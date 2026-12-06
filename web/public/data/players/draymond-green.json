@@ -201,7 +201,7 @@
 "id":"165",
 "name":"Jamal Crawford",
 "season":2019,
-"similarity":6,
+"similarity":8,
 "seasons":[
 {
 "season":2018,
@@ -221,7 +221,7 @@
 "id":"1765",
 "name":"Matt Barnes",
 "season":2017,
-"similarity":4,
+"similarity":5,
 "seasons":[
 {
 "season":2016,
@@ -237,7 +237,7 @@
 "id":"2768",
 "name":"Jarrett Jack",
 "season":2018,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2018,
@@ -249,7 +249,7 @@
 "id":"3468",
 "name":"Russell Westbrook",
 "season":2025,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2024,
@@ -269,7 +269,7 @@
 "id":"1994",
 "name":"Steve Blake",
 "season":2015,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2015,
@@ -285,7 +285,7 @@
 "id":"1987",
 "name":"Dwyane Wade",
 "season":2018,
-"similarity":2,
+"similarity":3,
 "seasons":[
 {
 "season":2018,

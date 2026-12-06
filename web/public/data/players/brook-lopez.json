@@ -201,7 +201,7 @@
 "id":"609",
 "name":"Dirk Nowitzki",
 "season":2016,
-"similarity":22,
+"similarity":25,
 "seasons":[
 {
 "season":2015,
@@ -229,7 +229,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2025,
-"similarity":15,
+"similarity":18,
 "seasons":[
 {
 "season":2024,
@@ -253,7 +253,7 @@
 "id":"2983",
 "name":"LaMarcus Aldridge",
 "season":2022,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2021,
@@ -269,7 +269,7 @@
 "id":"6478",
 "name":"Nikola Vucevic",
 "season":2025,
-"similarity":11,
+"similarity":13,
 "seasons":[
 {
 "season":2024,
@@ -293,7 +293,7 @@
 "id":"996",
 "name":"Pau Gasol",
 "season":2017,
-"similarity":11,
+"similarity":13,
 "seasons":[
 {
 "season":2016,
@@ -317,7 +317,7 @@
 "id":"2754",
 "name":"Channing Frye",
 "season":2017,
-"similarity":10,
+"similarity":11,
 "seasons":[
 {
 "season":2016,

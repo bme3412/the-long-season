@@ -189,7 +189,7 @@
 "id":"4249",
 "name":"Gordon Hayward",
 "season":2021,
-"similarity":53,
+"similarity":56,
 "seasons":[
 {
 "season":2020,
@@ -217,7 +217,7 @@
 "id":"1975",
 "name":"Carmelo Anthony",
 "season":2017,
-"similarity":42,
+"similarity":45,
 "seasons":[
 {
 "season":2016,
@@ -249,7 +249,7 @@
 "id":"3978",
 "name":"DeMar DeRozan",
 "season":2022,
-"similarity":41,
+"similarity":43,
 "seasons":[
 {
 "season":2021,
@@ -281,7 +281,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2019,
-"similarity":30,
+"similarity":33,
 "seasons":[
 {
 "season":2018,
@@ -313,7 +313,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2026,
-"similarity":30,
+"similarity":33,
 "seasons":[
 {
 "season":2025,
@@ -333,7 +333,7 @@
 "id":"6440",
 "name":"Tobias Harris",
 "season":2024,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2023,

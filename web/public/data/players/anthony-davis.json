@@ -177,7 +177,7 @@
 "id":"2983",
 "name":"LaMarcus Aldridge",
 "season":2018,
-"similarity":42,
+"similarity":45,
 "seasons":[
 {
 "season":2017,
@@ -209,7 +209,7 @@
 "id":"1977",
 "name":"Chris Bosh",
 "season":2016,
-"similarity":17,
+"similarity":20,
 "seasons":[
 {
 "season":2015,
@@ -225,7 +225,7 @@
 "id":"3206",
 "name":"Marc Gasol",
 "season":2017,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2016,
@@ -257,7 +257,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2025,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2024,
@@ -281,7 +281,7 @@
 "id":"3015",
 "name":"Paul Millsap",
 "season":2019,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2018,
@@ -309,7 +309,7 @@
 "id":"6477",
 "name":"Jonas Valanciunas",
 "season":2024,
-"similarity":12,
+"similarity":14,
 "seasons":[
 {
 "season":2023,

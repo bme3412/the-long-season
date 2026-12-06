@@ -180,7 +180,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2022,
-"similarity":36,
+"similarity":39,
 "seasons":[
 {
 "season":2021,
@@ -212,7 +212,7 @@
 "id":"272",
 "name":"Manu Ginobili",
 "season":2016,
-"similarity":27,
+"similarity":30,
 "seasons":[
 {
 "season":2015,
@@ -236,7 +236,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2022,
-"similarity":24,
+"similarity":27,
 "seasons":[
 {
 "season":2021,
@@ -268,7 +268,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2026,
-"similarity":22,
+"similarity":24,
 "seasons":[
 {
 "season":2025,
@@ -288,7 +288,7 @@
 "id":"2382",
 "name":"Devin Harris",
 "season":2017,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2016,
@@ -312,7 +312,7 @@
 "id":"6442",
 "name":"Kyrie Irving",
 "season":2025,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2024,

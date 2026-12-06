@@ -135,7 +135,7 @@
 "id":"3032976",
 "name":"Rudy Gobert",
 "season":2015,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2015,
@@ -163,7 +163,7 @@
 "id":"4351852",
 "name":"Mitchell Robinson",
 "season":2022,
-"similarity":10,
+"similarity":12,
 "seasons":[
 {
 "season":2021,
@@ -195,7 +195,7 @@
 "id":"4066328",
 "name":"Jarrett Allen",
 "season":2020,
-"similarity":9,
+"similarity":10,
 "seasons":[
 {
 "season":2019,
@@ -227,7 +227,7 @@
 "id":"3442",
 "name":"DeAndre Jordan",
 "season":2015,
-"similarity":6,
+"similarity":7,
 "seasons":[
 {
 "season":2015,
@@ -255,7 +255,7 @@
 "id":"4278067",
 "name":"Nic Claxton",
 "season":2023,
-"similarity":5,
+"similarity":6,
 "seasons":[
 {
 "season":2022,
@@ -287,7 +287,7 @@
 "id":"6427",
 "name":"Bismack Biyombo",
 "season":2016,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2015,

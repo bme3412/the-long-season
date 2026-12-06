@@ -201,7 +201,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2026,
-"similarity":5,
+"similarity":7,
 "seasons":[
 {
 "season":2025,
@@ -221,7 +221,7 @@
 "id":"272",
 "name":"Manu Ginobili",
 "season":2016,
-"similarity":4,
+"similarity":5,
 "seasons":[
 {
 "season":2015,
@@ -245,7 +245,7 @@
 "id":"662",
 "name":"Paul Pierce",
 "season":2015,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2015,
@@ -285,7 +285,7 @@
 "id":"3995",
 "name":"Jrue Holiday",
 "season":2026,
-"similarity":1,
+"similarity":2,
 "seasons":[
 {
 "season":2025,
@@ -305,7 +305,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2026,
-"similarity":1,
+"similarity":2,
 "seasons":[
 {
 "season":2025,

@@ -141,7 +141,7 @@
 "id":"4395625",
 "name":"RJ Barrett",
 "season":2026,
-"similarity":39,
+"similarity":42,
 "seasons":[
 {
 "season":2025,
@@ -161,7 +161,7 @@
 "id":"2580782",
 "name":"Spencer Dinwiddie",
 "season":2019,
-"similarity":36,
+"similarity":39,
 "seasons":[
 {
 "season":2018,
@@ -193,7 +193,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2022,
-"similarity":35,
+"similarity":38,
 "seasons":[
 {
 "season":2021,
@@ -225,7 +225,7 @@
 "id":"4066457",
 "name":"Austin Reaves",
 "season":2025,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2024,
@@ -249,7 +249,7 @@
 "id":"6578",
 "name":"Harrison Barnes",
 "season":2022,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2021,
@@ -281,7 +281,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2025,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2024,

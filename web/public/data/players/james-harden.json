@@ -201,7 +201,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2020,
-"similarity":25,
+"similarity":28,
 "seasons":[
 {
 "season":2019,
@@ -229,7 +229,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2020,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2019,
@@ -253,7 +253,7 @@
 "id":"272",
 "name":"Manu Ginobili",
 "season":2015,
-"similarity":12,
+"similarity":14,
 "seasons":[
 {
 "season":2015,
@@ -277,7 +277,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2021,
-"similarity":9,
+"similarity":10,
 "seasons":[
 {
 "season":2020,
@@ -309,7 +309,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2024,
-"similarity":8,
+"similarity":9,
 "seasons":[
 {
 "season":2023,
@@ -333,7 +333,7 @@
 "id":"2382",
 "name":"Devin Harris",
 "season":2018,
-"similarity":6,
+"similarity":7,
 "seasons":[
 {
 "season":2017,

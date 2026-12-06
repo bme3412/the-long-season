@@ -171,7 +171,7 @@
 "id":"2489663",
 "name":"Kelly Olynyk",
 "season":2019,
-"similarity":43,
+"similarity":45,
 "seasons":[
 {
 "season":2018,
@@ -203,7 +203,7 @@
 "id":"4065732",
 "name":"De'Andre Hunter",
 "season":2025,
-"similarity":41,
+"similarity":43,
 "seasons":[
 {
 "season":2024,
@@ -227,7 +227,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2025,
-"similarity":35,
+"similarity":38,
 "seasons":[
 {
 "season":2024,
@@ -251,7 +251,7 @@
 "id":"3150844",
 "name":"Moritz Wagner",
 "season":2023,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2022,
@@ -283,7 +283,7 @@
 "id":"3554",
 "name":"Omri Casspi",
 "season":2016,
-"similarity":31,
+"similarity":34,
 "seasons":[
 {
 "season":2015,
@@ -311,7 +311,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2019,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2018,

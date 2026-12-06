@@ -162,7 +162,7 @@
 "id":"3983",
 "name":"Tyreke Evans",
 "season":2018,
-"similarity":26,
+"similarity":28,
 "seasons":[
 {
 "season":2017,
@@ -182,7 +182,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2024,
-"similarity":25,
+"similarity":28,
 "seasons":[
 {
 "season":2023,
@@ -210,7 +210,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2016,
-"similarity":22,
+"similarity":25,
 "seasons":[
 {
 "season":2015,
@@ -242,7 +242,7 @@
 "id":"4279888",
 "name":"Ja Morant",
 "season":2023,
-"similarity":22,
+"similarity":24,
 "seasons":[
 {
 "season":2022,
@@ -274,7 +274,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2024,
-"similarity":20,
+"similarity":23,
 "seasons":[
 {
 "season":2023,
@@ -302,7 +302,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2023,
-"similarity":20,
+"similarity":23,
 "seasons":[
 {
 "season":2022,

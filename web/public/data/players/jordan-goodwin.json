@@ -159,7 +159,7 @@
 "id":"3964",
 "name":"Patrick Beverley",
 "season":2017,
-"similarity":24,
+"similarity":27,
 "seasons":[
 {
 "season":2016,
@@ -191,7 +191,7 @@
 "id":"4278585",
 "name":"Collin Gillespie",
 "season":2026,
-"similarity":21,
+"similarity":24,
 "seasons":[
 {
 "season":2025,
@@ -211,7 +211,7 @@
 "id":"3934673",
 "name":"Donte DiVincenzo",
 "season":2025,
-"similarity":19,
+"similarity":22,
 "seasons":[
 {
 "season":2024,
@@ -231,7 +231,7 @@
 "id":"4066436",
 "name":"De'Anthony Melton",
 "season":2024,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2023,
@@ -259,7 +259,7 @@
 "id":"4277869",
 "name":"Jose Alvarado",
 "season":2024,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2023,
@@ -287,7 +287,7 @@
 "id":"2991350",
 "name":"Alex Caruso",
 "season":2026,
-"similarity":16,
+"similarity":19,
 "seasons":[
 {
 "season":2025,

@@ -177,7 +177,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2022,
-"similarity":40,
+"similarity":43,
 "seasons":[
 {
 "season":2021,
@@ -205,7 +205,7 @@
 "id":"3074752",
 "name":"Terry Rozier",
 "season":2024,
-"similarity":39,
+"similarity":42,
 "seasons":[
 {
 "season":2023,
@@ -225,7 +225,7 @@
 "id":"2566769",
 "name":"Malcolm Brogdon",
 "season":2022,
-"similarity":38,
+"similarity":41,
 "seasons":[
 {
 "season":2021,
@@ -253,7 +253,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2019,
-"similarity":34,
+"similarity":37,
 "seasons":[
 {
 "season":2018,
@@ -285,7 +285,7 @@
 "id":"2490149",
 "name":"CJ McCollum",
 "season":2022,
-"similarity":34,
+"similarity":37,
 "seasons":[
 {
 "season":2021,
@@ -317,7 +317,7 @@
 "id":"3456",
 "name":"Derrick Rose",
 "season":2019,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2018,

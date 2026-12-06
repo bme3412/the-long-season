@@ -171,7 +171,7 @@
 "id":"4278049",
 "name":"Daniel Gafford",
 "season":2026,
-"similarity":58,
+"similarity":61,
 "seasons":[
 {
 "season":2025,
@@ -191,7 +191,7 @@
 "id":"3064559",
 "name":"Damian Jones",
 "season":2022,
-"similarity":40,
+"similarity":43,
 "seasons":[
 {
 "season":2021,
@@ -215,7 +215,7 @@
 "id":"4433249",
 "name":"Moussa Diabate",
 "season":2026,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2025,
@@ -235,7 +235,7 @@
 "id":"2774",
 "name":"Ian Mahinmi",
 "season":2016,
-"similarity":27,
+"similarity":30,
 "seasons":[
 {
 "season":2015,
@@ -267,7 +267,7 @@
 "id":"3032976",
 "name":"Rudy Gobert",
 "season":2023,
-"similarity":26,
+"similarity":29,
 "seasons":[
 {
 "season":2022,
@@ -299,7 +299,7 @@
 "id":"4066328",
 "name":"Jarrett Allen",
 "season":2026,
-"similarity":22,
+"similarity":25,
 "seasons":[
 {
 "season":2025,
