@@ -1,10 +1,10 @@
 # Social posts
 
-After every forecast update the pipeline drafts posts for X from the new numbers. You review and post them
-yourself. The forecast never depends on any of this, and Claude never sees anything but pre-formatted facts.
+The pipeline drafts posts for X from the latest forecast. Drafts are **private**: they're generated on your machine,
+never committed and never deployed. You review and post them yourself. The forecast never depends on any of this, and Claude never sees anything but pre-formatted facts.
 
 ```
-forecast data ──▶ stories.py ──▶ write.py (Claude) ──▶ validator ──▶ /drafts page + daily GitHub issue
+forecast data ──▶ stories.py ──▶ write.py (Claude) ──▶ validator ──▶ local /drafts page
                  (rules pick    (rewords facts      (rejects any     (16:9 cards, copy buttons,
                   what's news)   for reach)          unbacked claim)   "Open in X")
 ```
@@ -63,20 +63,20 @@ drafts page. Tests: `pipeline/tests/test_social.py`.
 ## Running it
 
 ```bash
-cd pipeline
-uv run nbafc social            # writes web/public/data/social/latest.json (+ a dated copy)
-uv run nbafc social --no-ai    # templates only
+cd pipeline && git pull && uv run nbafc social    # writes web/public/data/social/latest.json (gitignored)
+cd ../web && npm run dev                          # then open http://localhost:3000/drafts/
 ```
 
-* **Drafts page:** `/drafts/` on the site. It's unlisted and not indexed, but public like the rest of the site.
-* **Daily issue:** the GitHub workflow runs this after each forecast and opens (or updates) a "Post drafts ·
-  date" issue. GitHub notifies repo watchers, so set the repo's Watch setting to include issues if emails don't arrive.
-* **Claude API key:** add it as the repo secret `ANTHROPIC_API_KEY`. Without it, drafts use templates.
-* **Model:** `claude-opus-5-5` at high effort, with server-side fallback if a request is refused. That's one call
-  per run, roughly 10 cents, or a few dollars a month at two runs a day.
+* `uv run nbafc social --no-ai` uses templates only.
+* **The drafts page only exists under `npm run dev`.** It's `app/drafts/page.dev.tsx`, and `next.config.mjs` only treats
+  `.dev.tsx` files as pages in development, so production builds and the Vercel deployment never include it. The drafts
+  data folder is gitignored, so it never reaches the deployed site either.
+* **Claude API key:** export `ANTHROPIC_API_KEY` in your shell (or sign in with `ant auth login`). Without it, drafts use templates.
+* **Model:** `claude-opus-5-5` at high effort, with server-side fallback if a request is refused. That's one call per
+  run, roughly 10 cents.
 
 ## Later
 
+* Private delivery from the daily job (for example email, or a private repo), so drafts arrive without running anything locally.
 * Auto-post through the X API once the drafts are consistently good (needs X API access and keys as secrets).
-* Server-rendered card images attached to the issue (currently rendered in the browser on the drafts page).
 * Weekly thread: a Monday roundup of the week's movers.

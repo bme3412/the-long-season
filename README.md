@@ -76,8 +76,8 @@ sheet on a phone). Every page is laid out for phones:
 
 ## How it works
 
-* **Data:** game results, schedules, box scores, player bios, injury reports and award history from ESPN's public
-  scoreboard, refreshed twice daily.
+* **Data:** game results, schedules, box scores, player bios, injury reports and award history from public sources,
+  refreshed twice daily.
 * **Team models:** an Elo rating, and an opponent-adjusted team strength blended with Elo, rest, home court and a
   player-based rating. The player part rebuilds each team from its players' ratings and recent minutes, and removes
   players listed Out until their return date.
@@ -122,8 +122,8 @@ cd ../web && npm install && npm run build   # static site in web/out
 ```
 
 A GitHub Actions workflow runs `nbafc update` at 10:00 and 15:00 UTC and commits the new forecast, and Vercel redeploys
-the site. It also drafts posts for X from the new numbers (see [SOCIAL.md](SOCIAL.md)). Raw ESPN responses are kept out
-of the repo (see "Where the data lives" in ARCHITECTURE.md).
+the site. Raw source data is kept out of the repo (see "Where the data lives" in ARCHITECTURE.md). Post drafts for X are
+generated locally and never deployed (see [SOCIAL.md](SOCIAL.md)).
 
 **Docs:** [RESEARCH.md](RESEARCH.md) · [DATA_SOURCES.md](DATA_SOURCES.md) · [ARCHITECTURE.md](ARCHITECTURE.md) ·
 [MODEL_METHODOLOGY.md](MODEL_METHODOLOGY.md) · [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md) · [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md) · [SOCIAL.md](SOCIAL.md)

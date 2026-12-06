@@ -14,3 +14,6 @@ data/logs/*.log
 data/raw/
 # Per-simulation arrays are large (~2.5 MB/run) and only used within a run.
 data/forecasts/**/sims.npz
+
+# Post drafts are private: generated locally, never committed or deployed.
+web/public/data/social/
