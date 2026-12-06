@@ -1,0 +1,48 @@
+{
+  "matched_games": 10202,
+  "unmatched_ours": 4,
+  "ours_elo": {
+    "games": 10202,
+    "log_loss": 0.62238,
+    "brier": 0.21668,
+    "accuracy": 0.6478
+  },
+  "fte_elo": {
+    "games": 10202,
+    "log_loss": 0.63097,
+    "brier": 0.22016,
+    "accuracy": 0.6478
+  },
+  "fte_raptor": {
+    "games": 6265,
+    "log_loss": 0.62857,
+    "brier": 0.21861,
+    "accuracy": 0.6511
+  },
+  "fte_carmelo": {
+    "games": 5249,
+    "log_loss": 0.61087,
+    "brier": 0.21135,
+    "accuracy": 0.6668
+  },
+  "raptor_subset": {
+    "ours_elo": {
+      "games": 6265,
+      "log_loss": 0.63251,
+      "brier": 0.22111,
+      "accuracy": 0.638
+    },
+    "fte_raptor": {
+      "games": 6265,
+      "log_loss": 0.62857,
+      "brier": 0.21861,
+      "accuracy": 0.6511
+    },
+    "fte_elo": {
+      "games": 6265,
+      "log_loss": 0.64397,
+      "brier": 0.2258,
+      "accuracy": 0.634
+    }
+  }
+}

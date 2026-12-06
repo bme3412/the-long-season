@@ -1,0 +1,248 @@
+{
+  "adj_params": {
+    "halflife_days": 90,
+    "prior_games": 12
+  },
+  "walk_forward_2019_2026": {
+    "elo": {
+      "games": 10228,
+      "log_loss": 0.62263,
+      "brier": 0.21677,
+      "accuracy": 0.6511
+    },
+    "logistic": {
+      "games": 10228,
+      "log_loss": 0.62221,
+      "brier": 0.21658,
+      "accuracy": 0.6535
+    },
+    "gbm": {
+      "games": 10228,
+      "log_loss": 0.62794,
+      "brier": 0.21863,
+      "accuracy": 0.6501
+    }
+  },
+  "test_2023_2026": {
+    "elo": {
+      "games": 5279,
+      "log_loss": 0.61647,
+      "brier": 0.21407,
+      "accuracy": 0.6609
+    },
+    "logistic": {
+      "games": 5279,
+      "log_loss": 0.6151,
+      "brier": 0.21347,
+      "accuracy": 0.6605
+    },
+    "gbm": {
+      "games": 5279,
+      "log_loss": 0.61916,
+      "brier": 0.21507,
+      "accuracy": 0.6592
+    }
+  },
+  "by_season": [
+    {
+      "season": 2019,
+      "elo": 0.6145,
+      "logistic": 0.61241,
+      "gbm": 0.61768
+    },
+    {
+      "season": 2020,
+      "elo": 0.62863,
+      "logistic": 0.62882,
+      "gbm": 0.63712
+    },
+    {
+      "season": 2021,
+      "elo": 0.6441,
+      "logistic": 0.6456,
+      "gbm": 0.6544
+    },
+    {
+      "season": 2022,
+      "elo": 0.63109,
+      "logistic": 0.6339,
+      "gbm": 0.64176
+    },
+    {
+      "season": 2023,
+      "elo": 0.64543,
+      "logistic": 0.64436,
+      "gbm": 0.64842
+    },
+    {
+      "season": 2024,
+      "elo": 0.61004,
+      "logistic": 0.60893,
+      "gbm": 0.61535
+    },
+    {
+      "season": 2025,
+      "elo": 0.6087,
+      "logistic": 0.6065,
+      "gbm": 0.61192
+    },
+    {
+      "season": 2026,
+      "elo": 0.60173,
+      "logistic": 0.6006,
+      "gbm": 0.60098
+    }
+  ],
+  "calibration_test": {
+    "elo": [
+      {
+        "bin_lo": 0.1,
+        "bin_hi": 0.2,
+        "n": 89,
+        "predicted": 0.1684,
+        "observed": 0.1011
+      },
+      {
+        "bin_lo": 0.2,
+        "bin_hi": 0.3,
+        "n": 293,
+        "predicted": 0.2573,
+        "observed": 0.2048
+      },
+      {
+        "bin_lo": 0.3,
+        "bin_hi": 0.4,
+        "n": 579,
+        "predicted": 0.3534,
+        "observed": 0.3402
+      },
+      {
+        "bin_lo": 0.4,
+        "bin_hi": 0.5,
+        "n": 794,
+        "predicted": 0.4545,
+        "observed": 0.4282
+      },
+      {
+        "bin_lo": 0.5,
+        "bin_hi": 0.6,
+        "n": 1117,
+        "predicted": 0.5519,
+        "observed": 0.5649
+      },
+      {
+        "bin_lo": 0.6,
+        "bin_hi": 0.7,
+        "n": 1072,
+        "predicted": 0.6491,
+        "observed": 0.6269
+      },
+      {
+        "bin_lo": 0.7,
+        "bin_hi": 0.8,
+        "n": 838,
+        "predicted": 0.7471,
+        "observed": 0.7422
+      },
+      {
+        "bin_lo": 0.8,
+        "bin_hi": 0.9,
+        "n": 426,
+        "predicted": 0.8397,
+        "observed": 0.8216
+      },
+      {
+        "bin_lo": 0.9,
+        "bin_hi": 1.0,
+        "n": 64,
+        "predicted": 0.9187,
+        "observed": 0.9219
+      }
+    ],
+    "logistic": [
+      {
+        "bin_lo": 0.1,
+        "bin_hi": 0.2,
+        "n": 102,
+        "predicted": 0.1674,
+        "observed": 0.1275
+      },
+      {
+        "bin_lo": 0.2,
+        "bin_hi": 0.3,
+        "n": 337,
+        "predicted": 0.2568,
+        "observed": 0.2166
+      },
+      {
+        "bin_lo": 0.3,
+        "bin_hi": 0.4,
+        "n": 580,
+        "predicted": 0.3524,
+        "observed": 0.3569
+      },
+      {
+        "bin_lo": 0.4,
+        "bin_hi": 0.5,
+        "n": 758,
+        "predicted": 0.453,
+        "observed": 0.4327
+      },
+      {
+        "bin_lo": 0.5,
+        "bin_hi": 0.6,
+        "n": 1128,
+        "predicted": 0.5502,
+        "observed": 0.5594
+      },
+      {
+        "bin_lo": 0.6,
+        "bin_hi": 0.7,
+        "n": 1013,
+        "predicted": 0.6492,
+        "observed": 0.6199
+      },
+      {
+        "bin_lo": 0.7,
+        "bin_hi": 0.8,
+        "n": 817,
+        "predicted": 0.7474,
+        "observed": 0.765
+      },
+      {
+        "bin_lo": 0.8,
+        "bin_hi": 0.9,
+        "n": 456,
+        "predicted": 0.8403,
+        "observed": 0.8004
+      },
+      {
+        "bin_lo": 0.9,
+        "bin_hi": 1.0,
+        "n": 75,
+        "predicted": 0.9199,
+        "observed": 0.9333
+      }
+    ]
+  },
+  "production_logistic": {
+    "features": [
+      "adj_margin",
+      "elo_diff_raw",
+      "home_flag",
+      "h_b2b_f",
+      "a_b2b_f",
+      "rest_diff"
+    ],
+    "coef": [
+      0.076603,
+      0.002774,
+      0.140325,
+      -0.190587,
+      0.266727,
+      0.035087
+    ],
+    "intercept": 0.129608,
+    "trained_on": "2015-16..2025-26 finals"
+  }
+}

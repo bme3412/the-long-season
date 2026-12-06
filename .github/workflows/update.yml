@@ -1,0 +1,43 @@
+name: Update forecast
+on:
+  schedule:
+    - cron: "0 10 * * *"   # after West Coast games go final
+    - cron: "0 15 * * *"   # catch late stat corrections
+  workflow_dispatch:
+concurrency: { group: forecast-update, cancel-in-progress: false }
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v3
+      # Raw ESPN payloads are not committed (vendor data stays private). Keep them in the
+      # repo's private Actions cache so completed months aren't re-fetched every run.
+      # On a cache miss, ingest rebuilds them from ESPN (slower, same result).
+      - name: Restore raw data cache
+        uses: actions/cache@v4
+        with:
+          path: data/raw
+          key: espn-raw-${{ github.run_id }}
+          restore-keys: espn-raw-
+      - name: Run pipeline (ingest → normalize → forecast → backfill → publish)
+        working-directory: pipeline
+        run: uv run nbafc update
+      - name: Tests
+        working-directory: pipeline
+        run: uv run pytest -q
+      - name: Commit new snapshots
+        if: success()
+        run: |
+          git config user.name "forecast-bot"
+          git config user.email "forecast-bot@users.noreply.github.com"
+          git add data/forecasts data/normalized web/public/data data/logs
+          git diff --cached --quiet || git commit -m "Forecast update $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
+      - name: Publish failure status
+        if: failure()
+        run: |
+          git add web/public/data/status.json data/logs || true
+          git diff --cached --quiet || (git commit -m "Forecast update failed" && git push)

@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+.venv/
+__pycache__/
+*.tsbuildinfo
+.DS_Store
+
+# ad-hoc local logs (pipeline logs are .jsonl and are committed)
+data/logs/*.log
+
+# Raw vendor payloads stay private: local disk + a private GitHub Actions cache.
+# Re-creatable with `nbafc ingest`. Normalized games (facts) are committed.
+data/raw/
+# Per-simulation arrays are large (~2.5 MB/run) and only used within a run.
+data/forecasts/**/sims.npz
