@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2026,
 "draft_pick":3,
 "experience":0,
+"country":"USA",
+"country_code":"us",
 "gp":16,
 "gs":16,
 "mpg":30.8,
@@ -57,7 +59,7 @@
 "proj_war":[
 -0.9,
 1.8,
-4.5
+4.6
 ],
 "proj_gp":[
 52,
@@ -88,16 +90,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0234,
+"roy":0.0235,
 "all_rookie":{
-"team_1":0.3507,
-"team_2":0.4288,
-"any":0.7795
+"team_1":0.3635,
+"team_2":0.4168,
+"any":0.7803
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0156,
-"any":0.0156
+"team_1":0.0168,
+"any":0.0168
 },
 "mip":0.0
 },
@@ -129,7 +131,7 @@
 "id":"3945274",
 "name":"Luka Doncic",
 "season":2019,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2019,
@@ -157,7 +159,7 @@
 "id":"4871145",
 "name":"Josh Giddey",
 "season":2025,
-"similarity":28,
+"similarity":29,
 "seasons":[
 {
 "season":2024,
@@ -181,7 +183,7 @@
 "id":"4433134",
 "name":"Scottie Barnes",
 "season":2024,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2023,
@@ -209,7 +211,7 @@
 "id":"4432573",
 "name":"Paolo Banchero",
 "season":2024,
-"similarity":19,
+"similarity":20,
 "seasons":[
 {
 "season":2023,
@@ -237,7 +239,7 @@
 "id":"4701230",
 "name":"Jalen Johnson",
 "season":2026,
-"similarity":16,
+"similarity":17,
 "seasons":[
 {
 "season":2025,
@@ -257,7 +259,7 @@
 "id":"4683021",
 "name":"Deni Avdija",
 "season":2025,
-"similarity":15,
+"similarity":16,
 "seasons":[
 {
 "season":2024,

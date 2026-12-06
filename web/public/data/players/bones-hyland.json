@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2021,
 "draft_pick":26,
 "experience":6,
+"country":"USA",
+"country_code":"us",
 "gp":23,
 "gs":0,
 "mpg":16.2,
@@ -72,18 +74,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0004,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0018,
-"team_3":0.0042,
-"any":0.0062
+"team_1":0.0004,
+"team_2":0.0014,
+"team_3":0.0049,
+"any":0.0067
 },
-"dpoy":0.0,
+"dpoy":0.0004,
 "all_def":{
-"team_1":0.007,
-"team_2":0.0096,
-"any":0.0166
+"team_1":0.0071,
+"team_2":0.012,
+"any":0.0191
 },
 "roy":0.0,
 "all_rookie":{
@@ -91,12 +93,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0067,
+"smoy":0.0058,
 "all_star":{
-"team_1":0.0523,
-"any":0.0523
+"team_1":0.0509,
+"any":0.0509
 },
-"mip":0.0021
+"mip":0.0016
 },
 "stocks100":3.2,
 "team_drtg":104.2,
@@ -157,7 +159,7 @@
 "id":"3975",
 "name":"Stephen Curry",
 "season":2017,
-"similarity":38,
+"similarity":39,
 "seasons":[
 {
 "season":2016,
@@ -189,7 +191,7 @@
 "id":"4396993",
 "name":"Tyrese Haliburton",
 "season":2025,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2024,
@@ -209,7 +211,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2017,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2016,
@@ -241,7 +243,7 @@
 "id":"4431678",
 "name":"Tyrese Maxey",
 "season":2026,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2025,
@@ -261,7 +263,7 @@
 "id":"6442",
 "name":"Kyrie Irving",
 "season":2018,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2017,
@@ -293,7 +295,7 @@
 "id":"3908809",
 "name":"Donovan Mitchell",
 "season":2024,
-"similarity":10,
+"similarity":11,
 "seasons":[
 {
 "season":2023,

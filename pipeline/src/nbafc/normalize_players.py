@@ -128,13 +128,13 @@ def build_players() -> pl.DataFrame:
                      "height_in": _height_in(a), "weight_lb": a.get("weight"), "jersey": a.get("jersey"),
                      "pos": (a.get("position") or {}).get("abbreviation"),
                      "experience": (a.get("experience") or {}).get("years"),
-                     "draft_year": dr.get("year"), "draft_pick": dr.get("selection"), "draft_round": dr.get("round")})
+                     "draft_year": dr.get("year"), "draft_pick": dr.get("selection"), "draft_round": dr.get("round"),
+                     "birth_country": (a.get("birthPlace") or {}).get("country")})
     new = pl.DataFrame(rows, infer_schema_length=None) if rows else pl.DataFrame()
     old_path = NORMALIZED / "players.parquet"
     if old_path.exists():
         old = pl.read_parquet(old_path)
-        if new.height:
-            new = new.select(old.columns) if set(old.columns) <= set(new.columns) else new
+        if new.height:   # new rows replace old ones; columns are the union (new fields appear as null for old rows)
             return pl.concat([old.filter(~pl.col("player_id").is_in(new["player_id"].implode())), new], how="diagonal_relaxed")
         return old
     return new

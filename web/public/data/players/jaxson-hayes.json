@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2019,
 "draft_pick":8,
 "experience":8,
+"country":"USA",
+"country_code":"us",
 "gp":19,
 "gs":12,
 "mpg":23.6,
@@ -55,8 +57,8 @@
 "impact_season":0.5,
 "war":0.6,
 "proj_war":[
--0.4,
-2.1,
+-0.3,
+2.2,
 4.8
 ],
 "proj_gp":[
@@ -64,7 +66,7 @@
 68,
 72
 ],
-"proj_ppg":8.8,
+"proj_ppg":8.9,
 "min":448,
 "games_left":59,
 "max_gp":78,
@@ -75,15 +77,15 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0003,
-"team_3":0.0001,
-"any":0.0004
+"team_2":0.0,
+"team_3":0.0,
+"any":0.0
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0041,
-"team_2":0.0071,
-"any":0.0112
+"team_1":0.0028,
+"team_2":0.0069,
+"any":0.0097
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +95,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0016,
-"any":0.0016
+"team_1":0.0007,
+"any":0.0007
 },
-"mip":0.0007
+"mip":0.0006
 },
 "stocks100":3.8,
 "team_drtg":113.2,
@@ -169,7 +171,7 @@
 "id":"4278049",
 "name":"Daniel Gafford",
 "season":2026,
-"similarity":59,
+"similarity":60,
 "seasons":[
 {
 "season":2025,
@@ -189,7 +191,7 @@
 "id":"3064559",
 "name":"Damian Jones",
 "season":2022,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2021,
@@ -213,7 +215,7 @@
 "id":"4433249",
 "name":"Moussa Diabate",
 "season":2026,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2025,
@@ -233,7 +235,7 @@
 "id":"2774",
 "name":"Ian Mahinmi",
 "season":2016,
-"similarity":28,
+"similarity":29,
 "seasons":[
 {
 "season":2015,
@@ -265,7 +267,7 @@
 "id":"3032976",
 "name":"Rudy Gobert",
 "season":2023,
-"similarity":27,
+"similarity":28,
 "seasons":[
 {
 "season":2022,
@@ -297,7 +299,7 @@
 "id":"4066328",
 "name":"Jarrett Allen",
 "season":2026,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2025,

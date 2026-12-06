@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2022,
 "draft_pick":57,
 "experience":5,
+"country":"USA",
+"country_code":"us",
 "gp":20,
 "gs":5,
 "mpg":15.5,
@@ -56,7 +58,7 @@
 "war":0.2,
 "proj_war":[
 -1.2,
-0.8,
+0.9,
 2.9
 ],
 "proj_gp":[
@@ -81,8 +83,8 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0001,
-"team_2":0.0003,
+"team_1":0.0002,
+"team_2":0.0002,
 "any":0.0004
 },
 "roy":0.0,
@@ -91,12 +93,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0,
+"smoy":0.0002,
 "all_star":{
-"team_1":0.001,
-"any":0.001
+"team_1":0.0014,
+"any":0.0014
 },
-"mip":0.001
+"mip":0.0008
 },
 "stocks100":1.4,
 "team_drtg":111.3,
@@ -151,7 +153,7 @@
 "id":"3062679",
 "name":"Josh Hart",
 "season":2021,
-"similarity":43,
+"similarity":44,
 "seasons":[
 {
 "season":2020,
@@ -183,7 +185,7 @@
 "id":"6578",
 "name":"Harrison Barnes",
 "season":2015,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2015,
@@ -211,7 +213,7 @@
 "id":"4278031",
 "name":"Oshae Brissett",
 "season":2022,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2021,
@@ -239,7 +241,7 @@
 "id":"4397136",
 "name":"Saddiq Bey",
 "season":2024,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2023,
@@ -263,7 +265,7 @@
 "id":"3907823",
 "name":"Terance Mann",
 "season":2021,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2020,
@@ -295,7 +297,7 @@
 "id":"6440",
 "name":"Tobias Harris",
 "season":2016,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2015,

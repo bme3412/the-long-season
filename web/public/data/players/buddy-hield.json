@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2016,
 "draft_pick":6,
 "experience":11,
+"country":"Bahamas",
+"country_code":"bs",
 "gp":19,
 "gs":6,
 "mpg":20.2,
@@ -55,9 +57,9 @@
 "impact_season":1.8,
 "war":0.6,
 "proj_war":[
--0.7,
+-0.6,
 2.5,
-5.7
+5.6
 ],
 "proj_gp":[
 70,
@@ -72,18 +74,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
+"team_1":0.0,
 "team_2":0.0002,
-"team_3":0.0005,
-"any":0.0008
+"team_3":0.0003,
+"any":0.0005
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0007,
+"team_1":0.0003,
 "team_2":0.0008,
-"any":0.0015
+"any":0.0011
 },
 "roy":0.0,
 "all_rookie":{
@@ -91,12 +93,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0088,
+"smoy":0.0098,
 "all_star":{
-"team_1":0.0053,
-"any":0.0053
+"team_1":0.0044,
+"any":0.0044
 },
-"mip":0.0047
+"mip":0.0051
 },
 "stocks100":2.1,
 "team_drtg":116.0,
@@ -187,7 +189,7 @@
 "id":"2011",
 "name":"Kyle Korver",
 "season":2015,
-"similarity":20,
+"similarity":21,
 "seasons":[
 {
 "season":2015,
@@ -215,7 +217,7 @@
 "id":"2583632",
 "name":"Royce O'Neale",
 "season":2026,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2025,
@@ -235,7 +237,7 @@
 "id":"2968436",
 "name":"Joe Ingles",
 "season":2021,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2020,
@@ -267,7 +269,7 @@
 "id":"3988",
 "name":"Danny Green",
 "season":2019,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2018,
@@ -299,7 +301,7 @@
 "id":"3981",
 "name":"Wayne Ellington",
 "season":2021,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2020,
@@ -319,7 +321,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2023,
-"similarity":10,
+"similarity":11,
 "seasons":[
 {
 "season":2022,

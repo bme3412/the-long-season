@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2017,
 "draft_pick":23,
 "experience":10,
+"country":"England",
+"country_code":"gb-eng",
 "gp":18,
 "gs":18,
 "mpg":34.1,
@@ -75,18 +77,18 @@
 "return_date":"2026-12-06"
 },
 "awards":{
-"mvp":0.0004,
+"mvp":0.0003,
 "all_nba":{
-"team_1":0.0009,
-"team_2":0.0086,
-"team_3":0.0218,
-"any":0.0313
+"team_1":0.0015,
+"team_2":0.0096,
+"team_3":0.0237,
+"any":0.0348
 },
 "dpoy":0.0003,
 "all_def":{
-"team_1":0.1282,
-"team_2":0.179,
-"any":0.3072
+"team_1":0.134,
+"team_2":0.1721,
+"any":0.3061
 },
 "roy":0.0,
 "all_rookie":{
@@ -96,10 +98,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0836,
-"any":0.0836
+"team_1":0.0853,
+"any":0.0853
 },
-"mip":0.0003
+"mip":0.0012
 },
 "stocks100":3.5,
 "team_drtg":108.5,
@@ -184,7 +186,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2025,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2024,
@@ -208,7 +210,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2022,
-"similarity":30,
+"similarity":31,
 "seasons":[
 {
 "season":2021,
@@ -240,7 +242,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2020,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2019,
@@ -272,7 +274,7 @@
 "id":"3015",
 "name":"Paul Millsap",
 "season":2017,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2016,
@@ -304,7 +306,7 @@
 "id":"3133603",
 "name":"Kelly Oubre Jr.",
 "season":2026,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2025,
@@ -324,7 +326,7 @@
 "id":"3970",
 "name":"DeMarre Carroll",
 "season":2018,
-"similarity":20,
+"similarity":21,
 "seasons":[
 {
 "season":2017,

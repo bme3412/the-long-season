@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2026,
 "draft_pick":6,
 "experience":0,
+"country":"USA",
+"country_code":"us",
 "gp":17,
 "gs":6,
 "mpg":24.4,
@@ -64,7 +66,7 @@
 67,
 71
 ],
-"proj_ppg":11.3,
+"proj_ppg":11.4,
 "min":415,
 "games_left":61,
 "max_gp":78,
@@ -75,23 +77,23 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
+"team_2":0.0001,
 "team_3":0.0,
-"any":0.0
+"any":0.0001
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0,
-"team_2":0.0002,
-"any":0.0002
+"team_1":0.0002,
+"team_2":0.0005,
+"any":0.0007
 },
 "roy":0.0035,
 "all_rookie":{
-"team_1":0.1158,
-"team_2":0.3138,
-"any":0.4296
+"team_1":0.1147,
+"team_2":0.3034,
+"any":0.4181
 },
-"smoy":0.0076,
+"smoy":0.0062,
 "all_star":{
 "team_1":0.001,
 "any":0.001
@@ -126,7 +128,7 @@
 "id":"4433627",
 "name":"Keyonte George",
 "season":2025,
-"similarity":63,
+"similarity":64,
 "seasons":[
 {
 "season":2024,
@@ -150,7 +152,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2021,
-"similarity":48,
+"similarity":49,
 "seasons":[
 {
 "season":2020,
@@ -182,7 +184,7 @@
 "id":"4433218",
 "name":"Jaden Ivey",
 "season":2024,
-"similarity":44,
+"similarity":45,
 "seasons":[
 {
 "season":2023,
@@ -206,7 +208,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2019,
-"similarity":43,
+"similarity":44,
 "seasons":[
 {
 "season":2018,
@@ -238,7 +240,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2016,
-"similarity":43,
+"similarity":44,
 "seasons":[
 {
 "season":2016,
@@ -266,7 +268,7 @@
 "id":"4914336",
 "name":"Shaedon Sharpe",
 "season":2024,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2023,

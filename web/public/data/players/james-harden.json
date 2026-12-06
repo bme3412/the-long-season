@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2009,
 "draft_pick":3,
 "experience":18,
+"country":"USA",
+"country_code":"us",
 "gp":20,
 "gs":20,
 "mpg":33.8,
@@ -74,16 +76,16 @@
 "awards":{
 "mvp":0.0001,
 "all_nba":{
-"team_1":0.0028,
-"team_2":0.0257,
-"team_3":0.052,
-"any":0.0805
+"team_1":0.0034,
+"team_2":0.0231,
+"team_3":0.0526,
+"any":0.0791
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0033,
-"team_2":0.0067,
-"any":0.01
+"team_1":0.004,
+"team_2":0.0044,
+"any":0.0084
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,8 +95,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1455,
-"any":0.1455
+"team_1":0.1444,
+"any":0.1444
 },
 "mip":0.0
 },
@@ -199,7 +201,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2020,
-"similarity":26,
+"similarity":27,
 "seasons":[
 {
 "season":2019,
@@ -227,7 +229,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2020,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2019,
@@ -251,7 +253,7 @@
 "id":"272",
 "name":"Manu Ginobili",
 "season":2015,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2015,
@@ -275,7 +277,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2021,
-"similarity":9,
+"similarity":10,
 "seasons":[
 {
 "season":2020,
@@ -307,7 +309,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2024,
-"similarity":8,
+"similarity":9,
 "seasons":[
 {
 "season":2023,

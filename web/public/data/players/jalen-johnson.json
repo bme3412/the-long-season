@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2021,
 "draft_pick":20,
 "experience":6,
+"country":"USA",
+"country_code":"us",
 "gp":19,
 "gs":19,
 "mpg":34.1,
@@ -55,9 +57,9 @@
 "impact_season":0.4,
 "war":1.2,
 "proj_war":[
-0.6,
-4.3,
-8.1
+0.7,
+4.4,
+8.2
 ],
 "proj_gp":[
 67,
@@ -74,16 +76,16 @@
 "awards":{
 "mvp":0.0004,
 "all_nba":{
-"team_1":0.0081,
-"team_2":0.0549,
-"team_3":0.0964,
-"any":0.1594
+"team_1":0.0082,
+"team_2":0.0552,
+"team_3":0.0946,
+"any":0.158
 },
-"dpoy":0.0002,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0149,
-"team_2":0.0255,
-"any":0.0404
+"team_1":0.0146,
+"team_2":0.024,
+"any":0.0386
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,8 +95,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2258,
-"any":0.2258
+"team_1":0.2218,
+"any":0.2218
 },
 "mip":0.0
 },
@@ -157,7 +159,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2021,
-"similarity":62,
+"similarity":63,
 "seasons":[
 {
 "season":2020,
@@ -189,7 +191,7 @@
 "id":"3155942",
 "name":"Domantas Sabonis",
 "season":2021,
-"similarity":48,
+"similarity":49,
 "seasons":[
 {
 "season":2020,
@@ -221,7 +223,7 @@
 "id":"4395625",
 "name":"RJ Barrett",
 "season":2025,
-"similarity":47,
+"similarity":48,
 "seasons":[
 {
 "season":2024,
@@ -245,7 +247,7 @@
 "id":"3913176",
 "name":"Brandon Ingram",
 "season":2022,
-"similarity":45,
+"similarity":46,
 "seasons":[
 {
 "season":2021,
@@ -277,7 +279,7 @@
 "id":"3989",
 "name":"Blake Griffin",
 "season":2018,
-"similarity":45,
+"similarity":46,
 "seasons":[
 {
 "season":2017,
@@ -309,7 +311,7 @@
 "id":"3149673",
 "name":"Pascal Siakam",
 "season":2022,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2021,

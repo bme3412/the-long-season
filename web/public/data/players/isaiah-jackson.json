@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2021,
 "draft_pick":22,
 "experience":6,
+"country":"USA",
+"country_code":"us",
 "gp":20,
 "gs":6,
 "mpg":16.6,
@@ -61,7 +63,7 @@
 ],
 "proj_gp":[
 74,
-76,
+77,
 79
 ],
 "proj_ppg":6.4,
@@ -76,14 +78,14 @@
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0,
-"any":0.0
+"team_3":0.0002,
+"any":0.0002
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0027,
-"team_2":0.0066,
-"any":0.0093
+"team_1":0.004,
+"team_2":0.0077,
+"any":0.0117
 },
 "roy":0.0,
 "all_rookie":{
@@ -91,12 +93,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0002,
+"smoy":0.0003,
 "all_star":{
-"team_1":0.0006,
-"any":0.0006
+"team_1":0.0009,
+"any":0.0009
 },
-"mip":0.0005
+"mip":0.0007
 },
 "stocks100":5.5,
 "team_drtg":114.7,
@@ -157,7 +159,7 @@
 "id":"3999",
 "name":"James Johnson",
 "season":2015,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2015,
@@ -185,7 +187,7 @@
 "id":"4278562",
 "name":"Paul Reed",
 "season":2024,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2023,
@@ -213,7 +215,7 @@
 "id":"2534781",
 "name":"Gorgui Dieng",
 "season":2016,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2015,
@@ -245,7 +247,7 @@
 "id":"4260",
 "name":"Greg Monroe",
 "season":2017,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2016,
@@ -269,7 +271,7 @@
 "id":"4684740",
 "name":"Amen Thompson",
 "season":2025,
-"similarity":10,
+"similarity":11,
 "seasons":[
 {
 "season":2024,
@@ -293,7 +295,7 @@
 "id":"5093267",
 "name":"Collin Murray-Boyles",
 "season":2026,
-"similarity":10,
+"similarity":11,
 "seasons":[
 {
 "season":2026,

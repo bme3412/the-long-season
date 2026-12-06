@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2014,
 "draft_pick":41,
 "experience":12,
+"country":"Serbia",
+"country_code":"rs",
 "gp":20,
 "gs":20,
 "mpg":37.0,
@@ -72,18 +74,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0737,
+"mvp":0.0729,
 "all_nba":{
-"team_1":0.7174,
-"team_2":0.2341,
-"team_3":0.0362,
-"any":0.9877
+"team_1":0.7042,
+"team_2":0.2468,
+"team_3":0.0364,
+"any":0.9874
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0259,
-"team_2":0.0501,
-"any":0.076
+"team_1":0.0283,
+"team_2":0.0463,
+"any":0.0746
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +95,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.9858,
-"any":0.9858
+"team_1":0.9847,
+"any":0.9847
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":3.1,
 "team_drtg":114.4,
@@ -193,7 +195,7 @@
 "id":"1966",
 "name":"LeBron James",
 "season":2016,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2015,
@@ -257,7 +259,7 @@
 "id":"3155942",
 "name":"Domantas Sabonis",
 "season":2024,
-"similarity":5,
+"similarity":6,
 "seasons":[
 {
 "season":2023,
@@ -285,7 +287,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2021,
-"similarity":5,
+"similarity":6,
 "seasons":[
 {
 "season":2020,
@@ -317,7 +319,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2020,
-"similarity":5,
+"similarity":6,
 "seasons":[
 {
 "season":2019,

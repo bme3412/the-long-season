@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2026,
 "draft_pick":34,
 "experience":0,
+"country":"USA",
+"country_code":"us",
 "gp":19,
 "gs":3,
 "mpg":22.8,
@@ -57,7 +59,7 @@
 "proj_war":[
 -1.5,
 1.2,
-4.0
+4.1
 ],
 "proj_gp":[
 67,
@@ -72,29 +74,29 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0,
-"team_3":0.0009,
-"any":0.0009
+"team_1":0.0003,
+"team_2":0.0005,
+"team_3":0.0004,
+"any":0.0012
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0013,
-"team_2":0.0028,
-"any":0.0041
+"team_1":0.0018,
+"team_2":0.0026,
+"any":0.0044
 },
-"roy":0.0039,
+"roy":0.005,
 "all_rookie":{
-"team_1":0.16,
-"team_2":0.3684,
-"any":0.5284
+"team_1":0.1617,
+"team_2":0.3659,
+"any":0.5276
 },
-"smoy":0.0069,
+"smoy":0.0064,
 "all_star":{
-"team_1":0.0041,
-"any":0.0041
+"team_1":0.0052,
+"any":0.0052
 },
 "mip":0.0
 },
@@ -126,7 +128,7 @@
 "id":"2999547",
 "name":"Gary Harris",
 "season":2018,
-"similarity":42,
+"similarity":44,
 "seasons":[
 {
 "season":2017,
@@ -158,7 +160,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2024,
-"similarity":26,
+"similarity":27,
 "seasons":[
 {
 "season":2023,
@@ -186,7 +188,7 @@
 "id":"4066436",
 "name":"De'Anthony Melton",
 "season":2021,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2020,
@@ -218,7 +220,7 @@
 "id":"4683692",
 "name":"Cason Wallace",
 "season":2024,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2024,
@@ -242,7 +244,7 @@
 "id":"3919454",
 "name":"Terence Davis",
 "season":2021,
-"similarity":20,
+"similarity":21,
 "seasons":[
 {
 "season":2020,
@@ -270,7 +272,7 @@
 "id":"4277843",
 "name":"Gary Trent Jr.",
 "season":2022,
-"similarity":20,
+"similarity":21,
 "seasons":[
 {
 "season":2021,

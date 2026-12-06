@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2022,
 "draft_pick":52,
 "experience":3,
+"country":null,
+"country_code":null,
 "gp":20,
 "gs":8,
 "mpg":16.0,
@@ -57,7 +59,7 @@
 "proj_war":[
 -1.3,
 0.6,
-2.4
+2.5
 ],
 "proj_gp":[
 68,
@@ -81,9 +83,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0001,
+"team_1":0.0002,
 "team_2":0.0004,
-"any":0.0005
+"any":0.0006
 },
 "roy":0.0,
 "all_rookie":{
@@ -91,10 +93,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0,
+"smoy":0.0001,
 "all_star":{
-"team_1":0.0001,
-"any":0.0001
+"team_1":0.0003,
+"any":0.0003
 },
 "mip":0.0
 },
@@ -139,7 +141,7 @@
 "id":"4066218",
 "name":"Grant Williams",
 "season":2024,
-"similarity":36,
+"similarity":38,
 "seasons":[
 {
 "season":2023,
@@ -167,7 +169,7 @@
 "id":"4702352",
 "name":"Kobe Sanders",
 "season":2026,
-"similarity":25,
+"similarity":26,
 "seasons":[
 {
 "season":2026,
@@ -183,7 +185,7 @@
 "id":"4431671",
 "name":"Jaden McDaniels",
 "season":2024,
-"similarity":25,
+"similarity":26,
 "seasons":[
 {
 "season":2023,
@@ -211,7 +213,7 @@
 "id":"4432813",
 "name":"Jeremiah Robinson-Earl",
 "season":2025,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2024,
@@ -231,7 +233,7 @@
 "id":"4277883",
 "name":"Jordan Nwora",
 "season":2023,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2022,
@@ -251,7 +253,7 @@
 "id":"4684806",
 "name":"Taylor Hendricks",
 "season":2026,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2025,

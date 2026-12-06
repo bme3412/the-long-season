@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":null,
 "draft_pick":null,
 "experience":8,
+"country":"Canada",
+"country_code":"ca",
 "gp":22,
 "gs":3,
 "mpg":24.5,
@@ -75,18 +77,18 @@
 "return_date":"2026-12-08"
 },
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0008,
-"team_3":0.0015,
-"any":0.0024
+"team_1":0.0,
+"team_2":0.0005,
+"team_3":0.001,
+"any":0.0015
 },
-"dpoy":0.0002,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.018,
-"team_2":0.0286,
-"any":0.0466
+"team_1":0.0143,
+"team_2":0.0257,
+"any":0.04
 },
 "roy":0.0,
 "all_rookie":{
@@ -94,12 +96,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0039,
+"smoy":0.0028,
 "all_star":{
-"team_1":0.0126,
-"any":0.0126
+"team_1":0.01,
+"any":0.01
 },
-"mip":0.0012
+"mip":0.001
 },
 "stocks100":2.7,
 "team_drtg":107.9,
@@ -172,7 +174,7 @@
 "id":"4065663",
 "name":"Josh Okogie",
 "season":2026,
-"similarity":67,
+"similarity":68,
 "seasons":[
 {
 "season":2025,
@@ -192,7 +194,7 @@
 "id":"2999547",
 "name":"Gary Harris",
 "season":2020,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2019,
@@ -224,7 +226,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2019,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2019,
@@ -252,7 +254,7 @@
 "id":"2581018",
 "name":"Kentavious Caldwell-Pope",
 "season":2022,
-"similarity":46,
+"similarity":47,
 "seasons":[
 {
 "season":2021,
@@ -284,7 +286,7 @@
 "id":"2488958",
 "name":"Solomon Hill",
 "season":2020,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2019,
@@ -308,7 +310,7 @@
 "id":"4003",
 "name":"Jodie Meeks",
 "season":2015,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2015,

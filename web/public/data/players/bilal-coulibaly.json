@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2023,
 "draft_pick":7,
 "experience":4,
+"country":"France",
+"country_code":"fr",
 "gp":21,
 "gs":6,
 "mpg":24.7,
@@ -72,17 +74,17 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0001,
+"team_2":0.0,
 "team_3":0.0,
-"any":0.0001
+"any":0.0
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0017,
-"team_2":0.0048,
+"team_1":0.0029,
+"team_2":0.0036,
 "any":0.0065
 },
 "roy":0.0,
@@ -91,10 +93,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0004,
+"smoy":0.0005,
 "all_star":{
-"team_1":0.0009,
-"any":0.0009
+"team_1":0.0015,
+"any":0.0015
 },
 "mip":0.0
 },
@@ -177,7 +179,7 @@
 "id":"5105553",
 "name":"Julian Phillips",
 "season":2025,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2024,
@@ -197,7 +199,7 @@
 "id":"4592479",
 "name":"Julian Champagnie",
 "season":2024,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2023,
@@ -225,7 +227,7 @@
 "id":"4576087",
 "name":"Peyton Watson",
 "season":2025,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2024,
@@ -249,7 +251,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2023,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2022,
@@ -281,7 +283,7 @@
 "id":"4066218",
 "name":"Grant Williams",
 "season":2020,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2020,

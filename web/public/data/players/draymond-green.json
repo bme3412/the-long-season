@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2012,
 "draft_pick":35,
 "experience":15,
+"country":"USA",
+"country_code":"us",
 "gp":18,
 "gs":18,
 "mpg":25.7,
@@ -75,15 +77,15 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
-"team_3":0.0001,
-"any":0.0001
+"team_2":0.0002,
+"team_3":0.0002,
+"any":0.0004
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0109,
-"team_2":0.0194,
-"any":0.0303
+"team_1":0.0117,
+"team_2":0.0212,
+"any":0.0329
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +95,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0006,
-"any":0.0006
+"team_1":0.0007,
+"any":0.0007
 },
-"mip":0.0
+"mip":0.0002
 },
 "stocks100":3.1,
 "team_drtg":111.5,
@@ -247,7 +249,7 @@
 "id":"3468",
 "name":"Russell Westbrook",
 "season":2025,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2024,
@@ -267,7 +269,7 @@
 "id":"1994",
 "name":"Steve Blake",
 "season":2015,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2015,

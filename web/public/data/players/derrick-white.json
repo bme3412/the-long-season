@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2017,
 "draft_pick":29,
 "experience":10,
+"country":"USA",
+"country_code":"us",
 "gp":21,
 "gs":21,
 "mpg":29.7,
@@ -72,18 +74,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0006,
+"mvp":0.0008,
 "all_nba":{
 "team_1":0.0018,
-"team_2":0.0155,
-"team_3":0.0337,
-"any":0.051
+"team_2":0.017,
+"team_3":0.0371,
+"any":0.0559
 },
-"dpoy":0.0016,
+"dpoy":0.0025,
 "all_def":{
-"team_1":0.2293,
-"team_2":0.2721,
-"any":0.5014
+"team_1":0.2307,
+"team_2":0.2701,
+"any":0.5008
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +95,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1157,
-"any":0.1157
+"team_1":0.1206,
+"any":0.1206
 },
-"mip":0.0003
+"mip":0.0001
 },
 "stocks100":2.8,
 "team_drtg":104.9,
@@ -181,7 +183,7 @@
 "id":"3064230",
 "name":"Cameron Payne",
 "season":2025,
-"similarity":69,
+"similarity":70,
 "seasons":[
 {
 "season":2024,
@@ -201,7 +203,7 @@
 "id":"2444",
 "name":"JR Smith",
 "season":2015,
-"similarity":35,
+"similarity":36,
 "seasons":[
 {
 "season":2015,
@@ -229,7 +231,7 @@
 "id":"2753",
 "name":"Raymond Felton",
 "season":2018,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2017,
@@ -249,7 +251,7 @@
 "id":"2991043",
 "name":"Caris LeVert",
 "season":2024,
-"similarity":31,
+"similarity":32,
 "seasons":[
 {
 "season":2023,
@@ -277,7 +279,7 @@
 "id":"2991230",
 "name":"Fred VanVleet",
 "season":2025,
-"similarity":31,
+"similarity":32,
 "seasons":[
 {
 "season":2024,
@@ -297,7 +299,7 @@
 "id":"2382",
 "name":"Devin Harris",
 "season":2015,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2015,

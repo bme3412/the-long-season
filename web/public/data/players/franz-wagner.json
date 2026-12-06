@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2021,
 "draft_pick":8,
 "experience":6,
+"country":"Germany",
+"country_code":"de",
 "gp":20,
 "gs":20,
 "mpg":36.2,
@@ -57,11 +59,11 @@
 "proj_war":[
 1.2,
 5.4,
-9.6
+9.7
 ],
 "proj_gp":[
 77,
-79,
+80,
 81
 ],
 "proj_ppg":20.5,
@@ -72,18 +74,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0005,
+"mvp":0.0004,
 "all_nba":{
-"team_1":0.012,
-"team_2":0.072,
-"team_3":0.1054,
-"any":0.1894
+"team_1":0.0113,
+"team_2":0.0668,
+"team_3":0.1067,
+"any":0.1848
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0119,
-"team_2":0.022,
-"any":0.0339
+"team_1":0.0117,
+"team_2":0.0173,
+"any":0.029
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +95,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.3868,
-"any":0.3868
+"team_1":0.3848,
+"any":0.3848
 },
-"mip":0.0089
+"mip":0.0075
 },
 "stocks100":2.0,
 "team_drtg":111.6,
@@ -157,7 +159,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2021,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2020,
@@ -189,7 +191,7 @@
 "id":"4701230",
 "name":"Jalen Johnson",
 "season":2026,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2025,
@@ -209,7 +211,7 @@
 "id":"3913176",
 "name":"Brandon Ingram",
 "season":2023,
-"similarity":35,
+"similarity":36,
 "seasons":[
 {
 "season":2022,
@@ -241,7 +243,7 @@
 "id":"3989",
 "name":"Blake Griffin",
 "season":2018,
-"similarity":31,
+"similarity":32,
 "seasons":[
 {
 "season":2017,
@@ -273,7 +275,7 @@
 "id":"4871144",
 "name":"Alperen Sengun",
 "season":2026,
-"similarity":26,
+"similarity":28,
 "seasons":[
 {
 "season":2025,
@@ -293,7 +295,7 @@
 "id":"4395625",
 "name":"RJ Barrett",
 "season":2025,
-"similarity":26,
+"similarity":27,
 "seasons":[
 {
 "season":2024,

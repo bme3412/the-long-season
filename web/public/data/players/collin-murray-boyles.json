@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2025,
 "draft_pick":9,
 "experience":2,
+"country":"USA",
+"country_code":"us",
 "gp":18,
 "gs":8,
 "mpg":23.9,
@@ -55,7 +57,7 @@
 "impact_season":-2.6,
 "war":0.2,
 "proj_war":[
--2.2,
+-2.3,
 0.8,
 3.8
 ],
@@ -76,14 +78,14 @@
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0002,
-"team_3":0.0011,
-"any":0.0013
+"team_3":0.0006,
+"any":0.0008
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0239,
-"team_2":0.0332,
-"any":0.0571
+"team_1":0.0224,
+"team_2":0.0381,
+"any":0.0605
 },
 "roy":0.0,
 "all_rookie":{
@@ -91,12 +93,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.005,
+"smoy":0.0029,
 "all_star":{
-"team_1":0.004,
-"any":0.004
+"team_1":0.0038,
+"any":0.0038
 },
-"mip":0.001
+"mip":0.0006
 },
 "stocks100":5.1,
 "team_drtg":112.4,
@@ -133,7 +135,7 @@
 "id":"2991280",
 "name":"Nerlens Noel",
 "season":2016,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2015,
@@ -165,7 +167,7 @@
 "id":"5104155",
 "name":"Bilal Coulibaly",
 "season":2026,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2025,
@@ -185,7 +187,7 @@
 "id":"4683771",
 "name":"Ronald Holland II",
 "season":2026,
-"similarity":20,
+"similarity":21,
 "seasons":[
 {
 "season":2025,
@@ -205,7 +207,7 @@
 "id":"4712849",
 "name":"Anthony Black",
 "season":2025,
-"similarity":16,
+"similarity":17,
 "seasons":[
 {
 "season":2024,
@@ -229,7 +231,7 @@
 "id":"4433192",
 "name":"Tari Eason",
 "season":2023,
-"similarity":15,
+"similarity":16,
 "seasons":[
 {
 "season":2023,
@@ -257,7 +259,7 @@
 "id":"4684742",
 "name":"Ausar Thompson",
 "season":2024,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2024,

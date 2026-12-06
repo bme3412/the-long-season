@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2026,
 "draft_pick":19,
 "experience":0,
+"country":"USA",
+"country_code":"us",
 "gp":21,
 "gs":6,
 "mpg":19.5,
@@ -55,8 +57,8 @@
 "impact_season":1.5,
 "war":0.4,
 "proj_war":[
--1.4,
-1.6,
+-1.5,
+1.7,
 4.8
 ],
 "proj_gp":[
@@ -76,25 +78,25 @@
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0007,
-"any":0.0007
+"team_3":0.0005,
+"any":0.0005
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0021,
-"team_2":0.0037,
-"any":0.0058
+"team_1":0.0022,
+"team_2":0.0044,
+"any":0.0066
 },
-"roy":0.0041,
+"roy":0.0037,
 "all_rookie":{
-"team_1":0.1927,
-"team_2":0.3858,
-"any":0.5785
+"team_1":0.1917,
+"team_2":0.3899,
+"any":0.5816
 },
 "smoy":0.0011,
 "all_star":{
-"team_1":0.0054,
-"any":0.0054
+"team_1":0.0062,
+"any":0.0062
 },
 "mip":0.0
 },
@@ -126,7 +128,7 @@
 "id":"4683689",
 "name":"Jordan Walsh",
 "season":2026,
-"similarity":47,
+"similarity":48,
 "seasons":[
 {
 "season":2025,
@@ -146,7 +148,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2020,
-"similarity":46,
+"similarity":47,
 "seasons":[
 {
 "season":2019,
@@ -178,7 +180,7 @@
 "id":"2594922",
 "name":"Otto Porter Jr.",
 "season":2016,
-"similarity":45,
+"similarity":46,
 "seasons":[
 {
 "season":2015,
@@ -210,7 +212,7 @@
 "id":"3936099",
 "name":"Derrick Jones Jr.",
 "season":2020,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2019,
@@ -242,7 +244,7 @@
 "id":"3062679",
 "name":"Josh Hart",
 "season":2018,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2018,
@@ -270,7 +272,7 @@
 "id":"4684272",
 "name":"Ja'Kobe Walter",
 "season":2026,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2025,

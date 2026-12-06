@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2026,
 "draft_pick":4,
 "experience":0,
+"country":"USA",
+"country_code":"us",
 "gp":10,
 "gs":10,
 "mpg":30.7,
@@ -55,9 +57,9 @@
 "impact_season":-2.4,
 "war":0.0,
 "proj_war":[
--2.5,
+-2.4,
 0.2,
-2.9
+3.0
 ],
 "proj_gp":[
 39,
@@ -88,16 +90,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0112,
+"roy":0.0117,
 "all_rookie":{
-"team_1":0.1375,
-"team_2":0.3276,
-"any":0.4651
+"team_1":0.1373,
+"team_2":0.323,
+"any":0.4603
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0024,
-"any":0.0024
+"team_1":0.0031,
+"any":0.0031
 },
 "mip":0.0
 },
@@ -129,7 +131,7 @@
 "id":"4683771",
 "name":"Ronald Holland II",
 "season":2026,
-"similarity":35,
+"similarity":36,
 "seasons":[
 {
 "season":2025,
@@ -149,7 +151,7 @@
 "id":"4395627",
 "name":"Cam Reddish",
 "season":2022,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2021,
@@ -177,7 +179,7 @@
 "id":"4712849",
 "name":"Anthony Black",
 "season":2026,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2025,
@@ -197,7 +199,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2023,
-"similarity":19,
+"similarity":20,
 "seasons":[
 {
 "season":2022,
@@ -229,7 +231,7 @@
 "id":"4433192",
 "name":"Tari Eason",
 "season":2023,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2023,
@@ -257,7 +259,7 @@
 "id":"3907487",
 "name":"Marquese Chriss",
 "season":2017,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2017,

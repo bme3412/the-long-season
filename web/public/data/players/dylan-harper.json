@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2025,
 "draft_pick":2,
 "experience":2,
+"country":"USA",
+"country_code":"us",
 "gp":19,
 "gs":17,
 "mpg":31.2,
@@ -56,15 +58,15 @@
 "war":1.1,
 "proj_war":[
 0.6,
-3.6,
-6.8
+3.5,
+6.6
 ],
 "proj_gp":[
 62,
 66,
 70
 ],
-"proj_ppg":16.5,
+"proj_ppg":16.4,
 "min":592,
 "games_left":58,
 "max_gp":77,
@@ -72,18 +74,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0005,
+"mvp":0.0004,
 "all_nba":{
-"team_1":0.0044,
+"team_1":0.0035,
 "team_2":0.0277,
-"team_3":0.0568,
-"any":0.0889
+"team_3":0.0564,
+"any":0.0876
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0055,
-"team_2":0.0068,
-"any":0.0123
+"team_1":0.004,
+"team_2":0.0079,
+"any":0.0119
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +95,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1483,
-"any":0.1483
+"team_1":0.1452,
+"any":0.1452
 },
-"mip":0.0206
+"mip":0.0202
 },
 "stocks100":1.4,
 "team_drtg":106.9,
@@ -133,7 +135,7 @@
 "id":"4593803",
 "name":"Jalen Williams",
 "season":2024,
-"similarity":47,
+"similarity":48,
 "seasons":[
 {
 "season":2023,
@@ -161,7 +163,7 @@
 "id":"4431678",
 "name":"Tyrese Maxey",
 "season":2023,
-"similarity":35,
+"similarity":36,
 "seasons":[
 {
 "season":2022,
@@ -193,7 +195,7 @@
 "id":"4395630",
 "name":"Devin Vassell",
 "season":2024,
-"similarity":32,
+"similarity":33,
 "seasons":[
 {
 "season":2023,
@@ -221,7 +223,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2020,
-"similarity":32,
+"similarity":33,
 "seasons":[
 {
 "season":2019,
@@ -249,7 +251,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2023,
-"similarity":31,
+"similarity":32,
 "seasons":[
 {
 "season":2022,
@@ -281,7 +283,7 @@
 "id":"5061575",
 "name":"Kon Knueppel",
 "season":2026,
-"similarity":30,
+"similarity":31,
 "seasons":[
 {
 "season":2026,

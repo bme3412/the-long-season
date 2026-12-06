@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2018,
 "draft_pick":14,
 "experience":8,
+"country":"USA",
+"country_code":"us",
 "gp":20,
 "gs":20,
 "mpg":33.5,
@@ -72,18 +74,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.0009,
-"team_2":0.0055,
-"team_3":0.0126,
-"any":0.019
+"team_1":0.0008,
+"team_2":0.0054,
+"team_3":0.0121,
+"any":0.0183
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0029,
-"team_2":0.0046,
-"any":0.0075
+"team_1":0.0028,
+"team_2":0.004,
+"any":0.0068
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +95,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0785,
-"any":0.0785
+"team_1":0.0752,
+"any":0.0752
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":2.0,
 "team_drtg":117.8,
@@ -169,7 +171,7 @@
 "id":"2489663",
 "name":"Kelly Olynyk",
 "season":2019,
-"similarity":43,
+"similarity":45,
 "seasons":[
 {
 "season":2018,
@@ -201,7 +203,7 @@
 "id":"4065732",
 "name":"De'Andre Hunter",
 "season":2025,
-"similarity":41,
+"similarity":43,
 "seasons":[
 {
 "season":2024,
@@ -225,7 +227,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2025,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2024,
@@ -249,7 +251,7 @@
 "id":"3150844",
 "name":"Moritz Wagner",
 "season":2023,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2022,
@@ -281,7 +283,7 @@
 "id":"3554",
 "name":"Omri Casspi",
 "season":2016,
-"similarity":31,
+"similarity":33,
 "seasons":[
 {
 "season":2015,
@@ -309,7 +311,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2019,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2018,

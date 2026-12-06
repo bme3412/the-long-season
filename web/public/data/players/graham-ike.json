@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":null,
 "draft_pick":null,
 "experience":0,
+"country":"USA",
+"country_code":"us",
 "gp":13,
 "gs":2,
 "mpg":9.5,
@@ -87,9 +89,9 @@
 },
 "roy":0.0,
 "all_rookie":{
-"team_1":0.0006,
-"team_2":0.0039,
-"any":0.0045
+"team_1":0.0007,
+"team_2":0.0042,
+"any":0.0049
 },
 "smoy":0.0,
 "all_star":{

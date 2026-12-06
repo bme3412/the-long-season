@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2015,
 "draft_pick":1,
 "experience":12,
+"country":"USA",
+"country_code":"us",
 "gp":20,
 "gs":20,
 "mpg":32.6,
@@ -60,7 +62,7 @@
 11.0
 ],
 "proj_gp":[
-71,
+70,
 74,
 77
 ],
@@ -72,18 +74,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0014,
+"mvp":0.0015,
 "all_nba":{
-"team_1":0.0193,
-"team_2":0.103,
-"team_3":0.1642,
-"any":0.2865
+"team_1":0.0201,
+"team_2":0.11,
+"team_3":0.154,
+"any":0.2841
 },
 "dpoy":0.0001,
 "all_def":{
-"team_1":0.0248,
-"team_2":0.041,
-"any":0.0658
+"team_1":0.0236,
+"team_2":0.0406,
+"any":0.0642
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +95,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.5418,
-"any":0.5418
+"team_1":0.5386,
+"any":0.5386
 },
-"mip":0.0011
+"mip":0.0012
 },
 "stocks100":2.7,
 "team_drtg":108.5,
@@ -217,7 +219,7 @@
 "id":"3449",
 "name":"Kevin Love",
 "season":2018,
-"similarity":8,
+"similarity":9,
 "seasons":[
 {
 "season":2017,
@@ -305,7 +307,7 @@
 "id":"6478",
 "name":"Nikola Vucevic",
 "season":2019,
-"similarity":5,
+"similarity":6,
 "seasons":[
 {
 "season":2018,
@@ -337,7 +339,7 @@
 "id":"1966",
 "name":"LeBron James",
 "season":2017,
-"similarity":4,
+"similarity":5,
 "seasons":[
 {
 "season":2016,

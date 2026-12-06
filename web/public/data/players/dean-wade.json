@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":null,
 "draft_pick":null,
 "experience":8,
+"country":"USA",
+"country_code":"us",
 "gp":15,
 "gs":6,
 "mpg":26.7,
@@ -96,8 +98,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0023,
-"any":0.0023
+"team_1":0.0027,
+"any":0.0027
 },
 "mip":0.0
 },
@@ -172,7 +174,7 @@
 "id":"4264",
 "name":"Patrick Patterson",
 "season":2018,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2017,
@@ -200,7 +202,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2025,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2024,
@@ -220,7 +222,7 @@
 "id":"2490620",
 "name":"Robert Covington",
 "season":2021,
-"similarity":28,
+"similarity":29,
 "seasons":[
 {
 "season":2020,
@@ -248,7 +250,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2021,
-"similarity":27,
+"similarity":28,
 "seasons":[
 {
 "season":2020,
@@ -276,7 +278,7 @@
 "id":"3033",
 "name":"P.J. Tucker",
 "season":2019,
-"similarity":26,
+"similarity":27,
 "seasons":[
 {
 "season":2018,
@@ -308,7 +310,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2024,
-"similarity":26,
+"similarity":27,
 "seasons":[
 {
 "season":2023,

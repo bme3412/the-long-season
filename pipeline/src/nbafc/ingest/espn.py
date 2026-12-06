@@ -139,7 +139,7 @@ def fetch_athletes(ids: list[str], max_age_days: int = 7, pause: float = 0.25) -
             try:
                 d = _get(client, f"{CORE}/athletes/{aid}", {})
                 keep = {k: d.get(k) for k in ("id", "displayName", "firstName", "lastName", "dateOfBirth", "age",
-                                               "height", "weight", "displayHeight", "experience", "draft", "jersey", "active")}
+                                               "height", "weight", "displayHeight", "experience", "draft", "jersey", "active", "birthPlace")}
                 pos = d.get("position") or {}
                 keep["position"] = {k: pos.get(k) for k in ("abbreviation", "name") if k in pos}
                 keep["_fetched_at"] = datetime.now(timezone.utc).isoformat()

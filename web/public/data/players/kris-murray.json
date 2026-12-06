@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2023,
 "draft_pick":23,
 "experience":4,
+"country":"USA",
+"country_code":"us",
 "gp":19,
 "gs":6,
 "mpg":16.8,
@@ -74,16 +76,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0,
-"team_3":0.0001,
-"any":0.0002
+"team_1":0.0,
+"team_2":0.0001,
+"team_3":0.0003,
+"any":0.0004
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.01,
-"team_2":0.0167,
-"any":0.0267
+"team_1":0.0101,
+"team_2":0.0177,
+"any":0.0278
 },
 "roy":0.0,
 "all_rookie":{
@@ -91,12 +93,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0001,
+"smoy":0.0002,
 "all_star":{
-"team_1":0.0013,
-"any":0.0013
+"team_1":0.002,
+"any":0.002
 },
-"mip":0.0003
+"mip":0.0008
 },
 "stocks100":4.7,
 "team_drtg":109.2,
@@ -145,7 +147,7 @@
 "id":"3907498",
 "name":"Matisse Thybulle",
 "season":2024,
-"similarity":34,
+"similarity":35,
 "seasons":[
 {
 "season":2023,
@@ -173,7 +175,7 @@
 "id":"4278052",
 "name":"Chuma Okeke",
 "season":2022,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2021,
@@ -201,7 +203,7 @@
 "id":"4247",
 "name":"Wesley Johnson",
 "season":2016,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2015,
@@ -229,7 +231,7 @@
 "id":"3134932",
 "name":"John Konchar",
 "season":2023,
-"similarity":15,
+"similarity":16,
 "seasons":[
 {
 "season":2022,
@@ -257,7 +259,7 @@
 "id":"2490620",
 "name":"Robert Covington",
 "season":2018,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2017,
@@ -289,7 +291,7 @@
 "id":"3988",
 "name":"Danny Green",
 "season":2016,
-"similarity":10,
+"similarity":11,
 "seasons":[
 {
 "season":2015,

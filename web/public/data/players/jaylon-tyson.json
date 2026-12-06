@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2024,
 "draft_pick":20,
 "experience":3,
+"country":"USA",
+"country_code":"us",
 "gp":13,
 "gs":5,
 "mpg":24.3,
@@ -57,7 +59,7 @@
 "proj_war":[
 -2.7,
 -0.2,
-2.3
+2.2
 ],
 "proj_gp":[
 48,
@@ -93,8 +95,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0006,
-"any":0.0006
+"team_1":0.0007,
+"any":0.0007
 },
 "mip":0.0
 },
@@ -139,7 +141,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2026,
-"similarity":70,
+"similarity":71,
 "seasons":[
 {
 "season":2025,
@@ -159,7 +161,7 @@
 "id":"3893019",
 "name":"Timothe Luwawu-Cabarrot",
 "season":2021,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2020,
@@ -179,7 +181,7 @@
 "id":"4593041",
 "name":"David Roddy",
 "season":2024,
-"similarity":42,
+"similarity":44,
 "seasons":[
 {
 "season":2023,
@@ -203,7 +205,7 @@
 "id":"4397018",
 "name":"Ochai Agbaji",
 "season":2024,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2023,
@@ -227,7 +229,7 @@
 "id":"2594816",
 "name":"P.J. Hairston",
 "season":2016,
-"similarity":38,
+"similarity":39,
 "seasons":[
 {
 "season":2015,
@@ -243,7 +245,7 @@
 "id":"3059316",
 "name":"Wayne Selden",
 "season":2019,
-"similarity":37,
+"similarity":39,
 "seasons":[
 {
 "season":2018,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2023,
 "draft_pick":44,
 "experience":4,
+"country":"France",
+"country_code":"fr",
 "gp":22,
 "gs":13,
 "mpg":25.7,
@@ -72,18 +74,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0001,
+"team_1":0.0,
 "team_2":0.0005,
-"team_3":0.0012,
-"any":0.0018
+"team_3":0.0021,
+"any":0.0026
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0049,
-"team_2":0.0084,
-"any":0.0133
+"team_1":0.0039,
+"team_2":0.01,
+"any":0.0139
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +95,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0163,
-"any":0.0163
+"team_1":0.0181,
+"any":0.0181
 },
-"mip":0.0088
+"mip":0.0091
 },
 "stocks100":2.1,
 "team_drtg":107.8,
@@ -145,7 +147,7 @@
 "id":"3062679",
 "name":"Josh Hart",
 "season":2018,
-"similarity":55,
+"similarity":56,
 "seasons":[
 {
 "season":2018,
@@ -173,7 +175,7 @@
 "id":"4066387",
 "name":"Amir Coffey",
 "season":2022,
-"similarity":48,
+"similarity":49,
 "seasons":[
 {
 "season":2021,
@@ -205,7 +207,7 @@
 "id":"4066457",
 "name":"Austin Reaves",
 "season":2022,
-"similarity":46,
+"similarity":47,
 "seasons":[
 {
 "season":2022,
@@ -233,7 +235,7 @@
 "id":"3913180",
 "name":"Garrison Mathews",
 "season":2022,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2021,
@@ -265,7 +267,7 @@
 "id":"4017839",
 "name":"Juancho Hernangomez",
 "season":2019,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2018,
@@ -297,7 +299,7 @@
 "id":"4432171",
 "name":"Moses Moody",
 "season":2025,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2024,

@@ -148,7 +148,8 @@ def publish(season: int) -> dict:
         detail = {**x, "history": h, "comps": comps, "game_log": gl,
                   "profile": [{"key": k, "label": lbl, "group": g, "better": b} for k, lbl, g, b in PROFILE]}
         _write(OUT / f"{x['slug']}.json", {"run": run["run"], "player": detail})
-        index.append({k: x.get(k) for k in ("id", "slug", "name", "team", "team_name", "team_color", "pos", "jersey", "gp",
+        index.append({k: x.get(k) for k in ("id", "slug", "name", "team", "team_name", "team_color", "pos", "jersey", "country",
+                                             "country_code", "gp",
                                              "mpg", "ppg", "rpg", "apg", "spg", "bpg", "ts", "impact", "war", "proj_war", "awards",
                                              "can_miss", "ineligible_65", "injury", "games_left", "max_gp", "min", "stocks100",
                                              "team_drtg", "d_ppg", "d_impact", "bench_share", "rookie", "gs")})

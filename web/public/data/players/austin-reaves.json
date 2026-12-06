@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":null,
 "draft_pick":null,
 "experience":6,
+"country":"USA",
+"country_code":"us",
 "gp":16,
 "gs":16,
 "mpg":35.9,
@@ -74,16 +76,16 @@
 "awards":{
 "mvp":0.0002,
 "all_nba":{
-"team_1":0.0018,
-"team_2":0.0161,
-"team_3":0.0224,
-"any":0.0403
+"team_1":0.0019,
+"team_2":0.0159,
+"team_3":0.0217,
+"any":0.0395
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0023,
-"team_2":0.0027,
-"any":0.005
+"team_1":0.0024,
+"team_2":0.003,
+"any":0.0054
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +95,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.193,
-"any":0.193
+"team_1":0.1928,
+"any":0.1928
 },
-"mip":0.0001
+"mip":0.0003
 },
 "stocks100":1.6,
 "team_drtg":110.5,
@@ -157,7 +159,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2025,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2024,
@@ -181,7 +183,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2026,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2025,
@@ -201,7 +203,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2025,
-"similarity":37,
+"similarity":38,
 "seasons":[
 {
 "season":2024,
@@ -225,7 +227,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2023,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2022,
@@ -257,7 +259,7 @@
 "id":"2580782",
 "name":"Spencer Dinwiddie",
 "season":2019,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2018,
@@ -289,7 +291,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2023,
-"similarity":28,
+"similarity":29,
 "seasons":[
 {
 "season":2022,

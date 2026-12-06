@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2019,
 "draft_pick":28,
 "experience":8,
+"country":"USA",
+"country_code":"us",
 "gp":17,
 "gs":0,
 "mpg":22.4,
@@ -55,7 +57,7 @@
 "impact_season":1.5,
 "war":0.3,
 "proj_war":[
--1.5,
+-1.4,
 1.2,
 3.8
 ],
@@ -82,8 +84,8 @@
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0001,
-"team_2":0.0005,
-"any":0.0006
+"team_2":0.0002,
+"any":0.0003
 },
 "roy":0.0,
 "all_rookie":{
@@ -91,12 +93,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0039,
+"smoy":0.0031,
 "all_star":{
-"team_1":0.0014,
-"any":0.0014
+"team_1":0.0021,
+"any":0.0021
 },
-"mip":0.0001
+"mip":0.0002
 },
 "stocks100":2.0,
 "team_drtg":116.2,
@@ -169,7 +171,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2016,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2015,
@@ -201,7 +203,7 @@
 "id":"4066457",
 "name":"Austin Reaves",
 "season":2026,
-"similarity":22,
+"similarity":23,
 "seasons":[
 {
 "season":2025,
@@ -221,7 +223,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2023,
-"similarity":15,
+"similarity":16,
 "seasons":[
 {
 "season":2022,
@@ -245,7 +247,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2023,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2022,
@@ -277,7 +279,7 @@
 "id":"4396818",
 "name":"Jordan Miller",
 "season":2026,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2025,

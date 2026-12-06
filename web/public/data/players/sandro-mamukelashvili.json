@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2021,
 "draft_pick":54,
 "experience":6,
+"country":"Georgia",
+"country_code":"ge",
 "gp":22,
 "gs":0,
 "mpg":21.8,
@@ -72,18 +74,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0009,
-"team_3":0.004,
-"any":0.0049
+"team_1":0.0002,
+"team_2":0.0015,
+"team_3":0.0035,
+"any":0.0052
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0022,
-"team_2":0.0057,
-"any":0.0079
+"team_1":0.0026,
+"team_2":0.0056,
+"any":0.0082
 },
 "roy":0.0,
 "all_rookie":{
@@ -91,10 +93,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0012,
+"smoy":0.0021,
 "all_star":{
-"team_1":0.0197,
-"any":0.0197
+"team_1":0.0204,
+"any":0.0204
 },
 "mip":0.0
 },
@@ -185,7 +187,7 @@
 "id":"3998",
 "name":"Jonas Jerebko",
 "season":2015,
-"similarity":67,
+"similarity":68,
 "seasons":[
 {
 "season":2015,
@@ -213,7 +215,7 @@
 "id":"4248",
 "name":"Al-Farouq Aminu",
 "season":2016,
-"similarity":65,
+"similarity":66,
 "seasons":[
 {
 "season":2015,
@@ -245,7 +247,7 @@
 "id":"4341",
 "name":"Nicolo Melli",
 "season":2020,
-"similarity":62,
+"similarity":63,
 "seasons":[
 {
 "season":2020,
@@ -261,7 +263,7 @@
 "id":"2767",
 "name":"Ersan Ilyasova",
 "season":2016,
-"similarity":59,
+"similarity":60,
 "seasons":[
 {
 "season":2015,
@@ -293,7 +295,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2023,
-"similarity":58,
+"similarity":59,
 "seasons":[
 {
 "season":2022,

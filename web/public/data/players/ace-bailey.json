@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2025,
 "draft_pick":5,
 "experience":2,
+"country":"USA",
+"country_code":"us",
 "gp":23,
 "gs":22,
 "mpg":30.7,
@@ -55,8 +57,8 @@
 "impact_season":-1.4,
 "war":-0.2,
 "proj_war":[
--4.1,
--0.6,
+-4.0,
+-0.5,
 2.9
 ],
 "proj_gp":[
@@ -64,7 +66,7 @@
 80,
 81
 ],
-"proj_ppg":13.1,
+"proj_ppg":13.0,
 "min":707,
 "games_left":59,
 "max_gp":82,
@@ -75,15 +77,15 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0001,
-"team_3":0.0002,
+"team_2":0.0,
+"team_3":0.0003,
 "any":0.0003
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0084,
-"team_2":0.0151,
-"any":0.0235
+"team_1":0.0078,
+"team_2":0.0137,
+"any":0.0215
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +95,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0087,
-"any":0.0087
+"team_1":0.0077,
+"any":0.0077
 },
-"mip":0.0015
+"mip":0.001
 },
 "stocks100":3.2,
 "team_drtg":113.2,
@@ -133,7 +135,7 @@
 "id":"4278078",
 "name":"P.J. Washington",
 "season":2021,
-"similarity":55,
+"similarity":56,
 "seasons":[
 {
 "season":2020,
@@ -165,7 +167,7 @@
 "id":"5211175",
 "name":"Zaccharie Risacher",
 "season":2026,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2025,
@@ -185,7 +187,7 @@
 "id":"4230548",
 "name":"Rodions Kurucs",
 "season":2019,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2019,
@@ -205,7 +207,7 @@
 "id":"4065648",
 "name":"Jayson Tatum",
 "season":2019,
-"similarity":43,
+"similarity":45,
 "seasons":[
 {
 "season":2018,
@@ -237,7 +239,7 @@
 "id":"4683021",
 "name":"Deni Avdija",
 "season":2022,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2021,
@@ -269,7 +271,7 @@
 "id":"4684806",
 "name":"Taylor Hendricks",
 "season":2026,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2025,

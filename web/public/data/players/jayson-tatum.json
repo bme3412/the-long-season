@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2017,
 "draft_pick":3,
 "experience":10,
+"country":"USA",
+"country_code":"us",
 "gp":20,
 "gs":20,
 "mpg":34.6,
@@ -55,12 +57,12 @@
 "impact_season":4.6,
 "war":2.6,
 "proj_war":[
-5.9,
-9.6,
-13.5
+5.8,
+9.5,
+13.6
 ],
 "proj_gp":[
-70,
+71,
 74,
 77
 ],
@@ -72,18 +74,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0109,
+"mvp":0.0104,
 "all_nba":{
-"team_1":0.1944,
-"team_2":0.4239,
-"team_3":0.2118,
-"any":0.8301
+"team_1":0.191,
+"team_2":0.4197,
+"team_3":0.215,
+"any":0.8257
 },
 "dpoy":0.0005,
 "all_def":{
-"team_1":0.0447,
-"team_2":0.0766,
-"any":0.1213
+"team_1":0.046,
+"team_2":0.0749,
+"any":0.1209
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +95,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.8587,
-"any":0.8587
+"team_1":0.8496,
+"any":0.8496
 },
-"mip":0.0011
+"mip":0.0008
 },
 "stocks100":2.2,
 "team_drtg":104.9,
@@ -181,7 +183,7 @@
 "id":"1966",
 "name":"LeBron James",
 "season":2016,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2015,
@@ -213,7 +215,7 @@
 "id":"3983",
 "name":"Tyreke Evans",
 "season":2018,
-"similarity":22,
+"similarity":23,
 "seasons":[
 {
 "season":2017,
@@ -233,7 +235,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2024,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2023,
@@ -261,7 +263,7 @@
 "id":"3989",
 "name":"Blake Griffin",
 "season":2019,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2018,
@@ -293,7 +295,7 @@
 "id":"3945274",
 "name":"Luka Doncic",
 "season":2025,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2024,
@@ -317,7 +319,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2020,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2019,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2020,
 "draft_pick":11,
 "experience":7,
+"country":"USA",
+"country_code":"us",
 "gp":22,
 "gs":22,
 "mpg":31.0,
@@ -55,7 +57,7 @@
 "impact_season":3.1,
 "war":1.6,
 "proj_war":[
-2.1,
+2.2,
 5.5,
 9.1
 ],
@@ -72,18 +74,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0007,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0024,
-"team_2":0.0187,
-"team_3":0.043,
-"any":0.0641
+"team_1":0.0018,
+"team_2":0.021,
+"team_3":0.0455,
+"any":0.0683
 },
-"dpoy":0.0003,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0447,
-"team_2":0.0739,
-"any":0.1186
+"team_1":0.0442,
+"team_2":0.0743,
+"any":0.1185
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +95,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1344,
-"any":0.1344
+"team_1":0.1435,
+"any":0.1435
 },
-"mip":0.0003
+"mip":0.0004
 },
 "stocks100":3.4,
 "team_drtg":106.9,
@@ -163,7 +165,7 @@
 "id":"4066436",
 "name":"De'Anthony Melton",
 "season":2024,
-"similarity":55,
+"similarity":56,
 "seasons":[
 {
 "season":2023,
@@ -191,7 +193,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2016,
-"similarity":43,
+"similarity":44,
 "seasons":[
 {
 "season":2015,
@@ -223,7 +225,7 @@
 "id":"2990992",
 "name":"Marcus Smart",
 "season":2020,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2019,
@@ -255,7 +257,7 @@
 "id":"3064447",
 "name":"Delon Wright",
 "season":2019,
-"similarity":35,
+"similarity":36,
 "seasons":[
 {
 "season":2018,
@@ -287,7 +289,7 @@
 "id":"2581018",
 "name":"Kentavious Caldwell-Pope",
 "season":2018,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2017,
@@ -319,7 +321,7 @@
 "id":"2490620",
 "name":"Robert Covington",
 "season":2018,
-"similarity":31,
+"similarity":32,
 "seasons":[
 {
 "season":2017,

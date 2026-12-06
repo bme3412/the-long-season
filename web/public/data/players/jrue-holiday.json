@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2009,
 "draft_pick":17,
 "experience":18,
+"country":"USA",
+"country_code":"us",
 "gp":22,
 "gs":1,
 "mpg":28.1,
@@ -77,16 +79,16 @@
 "awards":{
 "mvp":0.0004,
 "all_nba":{
-"team_1":0.0009,
-"team_2":0.0119,
-"team_3":0.025,
-"any":0.0378
+"team_1":0.0018,
+"team_2":0.0125,
+"team_3":0.0218,
+"any":0.0361
 },
-"dpoy":0.0001,
+"dpoy":0.0002,
 "all_def":{
-"team_1":0.0301,
-"team_2":0.0485,
-"any":0.0786
+"team_1":0.0335,
+"team_2":0.0496,
+"any":0.0831
 },
 "roy":0.0,
 "all_rookie":{
@@ -94,12 +96,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.101,
+"smoy":0.1006,
 "all_star":{
-"team_1":0.1018,
-"any":0.1018
+"team_1":0.103,
+"any":0.103
 },
-"mip":0.0004
+"mip":0.0002
 },
 "stocks100":2.4,
 "team_drtg":107.8,
@@ -178,7 +180,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2022,
-"similarity":37,
+"similarity":38,
 "seasons":[
 {
 "season":2021,
@@ -210,7 +212,7 @@
 "id":"272",
 "name":"Manu Ginobili",
 "season":2016,
-"similarity":28,
+"similarity":29,
 "seasons":[
 {
 "season":2015,
@@ -234,7 +236,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2022,
-"similarity":25,
+"similarity":26,
 "seasons":[
 {
 "season":2021,
@@ -266,7 +268,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2026,
-"similarity":22,
+"similarity":24,
 "seasons":[
 {
 "season":2025,
@@ -286,7 +288,7 @@
 "id":"2382",
 "name":"Devin Harris",
 "season":2017,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2016,
@@ -310,7 +312,7 @@
 "id":"6442",
 "name":"Kyrie Irving",
 "season":2025,
-"similarity":16,
+"similarity":17,
 "seasons":[
 {
 "season":2024,

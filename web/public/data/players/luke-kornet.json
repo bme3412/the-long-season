@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":null,
 "draft_pick":null,
 "experience":10,
+"country":"USA",
+"country_code":"us",
 "gp":24,
 "gs":2,
 "mpg":15.0,
@@ -55,9 +57,9 @@
 "impact_season":-0.9,
 "war":0.6,
 "proj_war":[
-0.0,
+0.1,
 2.1,
-4.1
+4.2
 ],
 "proj_gp":[
 78,
@@ -72,18 +74,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0,
+"team_1":0.0001,
 "team_2":0.0002,
-"team_3":0.0009,
-"any":0.0011
+"team_3":0.001,
+"any":0.0013
 },
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0008,
-"team_2":0.0008,
-"any":0.0016
+"team_2":0.0011,
+"any":0.0019
 },
 "roy":0.0,
 "all_rookie":{
@@ -91,12 +93,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0,
+"smoy":0.0001,
 "all_star":{
-"team_1":0.0035,
-"any":0.0035
+"team_1":0.0037,
+"any":0.0037
 },
-"mip":0.0
+"mip":0.0002
 },
 "stocks100":2.0,
 "team_drtg":106.9,
@@ -181,7 +183,7 @@
 "id":"2745",
 "name":"Brandon Bass",
 "season":2016,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2015,
@@ -201,7 +203,7 @@
 "id":"984",
 "name":"Tyson Chandler",
 "season":2018,
-"similarity":10,
+"similarity":11,
 "seasons":[
 {
 "season":2017,
@@ -225,7 +227,7 @@
 "id":"2758",
 "name":"Marcin Gortat",
 "season":2017,
-"similarity":8,
+"similarity":9,
 "seasons":[
 {
 "season":2016,
@@ -297,7 +299,7 @@
 "id":"6474",
 "name":"Tristan Thompson",
 "season":2017,
-"similarity":7,
+"similarity":8,
 "seasons":[
 {
 "season":2016,

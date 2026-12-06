@@ -306,3 +306,4 @@ table.award-odds td.cell { text-align: center; font-family: var(--cond); font-we
 @media (max-width: 720px) { .award-nav .player-search { margin-left: 0; } }
 .inj-cost { font-family: var(--cond); font-size: 13.5px; margin: 2px 0 8px; color: var(--down); }
 .inj-cost b { font-weight: 600; }
+.pflag { display: inline-block; border-radius: 50%; object-fit: cover; flex: none; box-shadow: 0 0 0 1px var(--rule); background: var(--rule); }

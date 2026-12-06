@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2020,
 "draft_pick":25,
 "experience":7,
+"country":"USA",
+"country_code":"us",
 "gp":18,
 "gs":18,
 "mpg":32.5,
@@ -56,8 +58,8 @@
 "war":2.1,
 "proj_war":[
 4.8,
-8.3,
-12.3
+8.4,
+12.2
 ],
 "proj_gp":[
 67,
@@ -72,18 +74,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0005,
+"mvp":0.0009,
 "all_nba":{
-"team_1":0.0045,
-"team_2":0.0292,
-"team_3":0.0507,
-"any":0.0844
+"team_1":0.0048,
+"team_2":0.0252,
+"team_3":0.0537,
+"any":0.0837
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0046,
-"team_2":0.0076,
-"any":0.0122
+"team_1":0.0043,
+"team_2":0.0064,
+"any":0.0107
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +95,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1769,
-"any":0.1769
+"team_1":0.1823,
+"any":0.1823
 },
-"mip":0.0033
+"mip":0.0031
 },
 "stocks100":1.4,
 "team_drtg":112.4,
@@ -163,7 +165,7 @@
 "id":"4066354",
 "name":"Payton Pritchard",
 "season":2026,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2025,
@@ -183,7 +185,7 @@
 "id":"2991230",
 "name":"Fred VanVleet",
 "season":2024,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2023,
@@ -207,7 +209,7 @@
 "id":"3133601",
 "name":"Devonte' Graham",
 "season":2021,
-"similarity":32,
+"similarity":34,
 "seasons":[
 {
 "season":2020,
@@ -235,7 +237,7 @@
 "id":"3135046",
 "name":"Tyus Jones",
 "season":2023,
-"similarity":30,
+"similarity":31,
 "seasons":[
 {
 "season":2022,
@@ -267,7 +269,7 @@
 "id":"3438",
 "name":"George Hill",
 "season":2015,
-"similarity":30,
+"similarity":31,
 "seasons":[
 {
 "season":2015,
@@ -295,7 +297,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2016,
-"similarity":28,
+"similarity":29,
 "seasons":[
 {
 "season":2015,

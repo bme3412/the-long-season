@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2023,
 "draft_pick":19,
 "experience":4,
+"country":"USA",
+"country_code":"us",
 "gp":19,
 "gs":19,
 "mpg":32.8,
@@ -56,7 +58,7 @@
 "war":1.2,
 "proj_war":[
 0.9,
-4.6,
+4.7,
 8.4
 ],
 "proj_gp":[
@@ -74,16 +76,16 @@
 "awards":{
 "mvp":0.0001,
 "all_nba":{
-"team_1":0.0005,
-"team_2":0.0058,
-"team_3":0.0128,
-"any":0.0191
+"team_1":0.0008,
+"team_2":0.006,
+"team_3":0.0121,
+"any":0.0189
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0072,
-"team_2":0.0153,
-"any":0.0225
+"team_1":0.0073,
+"team_2":0.0138,
+"any":0.0211
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +95,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0715,
-"any":0.0715
+"team_1":0.0688,
+"any":0.0688
 },
-"mip":0.0037
+"mip":0.0046
 },
 "stocks100":2.2,
 "team_drtg":111.5,
@@ -145,7 +147,7 @@
 "id":"4395724",
 "name":"Immanuel Quickley",
 "season":2023,
-"similarity":59,
+"similarity":60,
 "seasons":[
 {
 "season":2022,
@@ -177,7 +179,7 @@
 "id":"2528210",
 "name":"Tim Hardaway Jr.",
 "season":2017,
-"similarity":57,
+"similarity":58,
 "seasons":[
 {
 "season":2016,
@@ -209,7 +211,7 @@
 "id":"4395630",
 "name":"Devin Vassell",
 "season":2024,
-"similarity":56,
+"similarity":57,
 "seasons":[
 {
 "season":2023,
@@ -237,7 +239,7 @@
 "id":"4066372",
 "name":"Kevin Huerter",
 "season":2023,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2022,
@@ -269,7 +271,7 @@
 "id":"4592492",
 "name":"Bones Hyland",
 "season":2022,
-"similarity":47,
+"similarity":48,
 "seasons":[
 {
 "season":2022,
@@ -297,7 +299,7 @@
 "id":"4397688",
 "name":"Trey Murphy III",
 "season":2025,
-"similarity":46,
+"similarity":48,
 "seasons":[
 {
 "season":2024,

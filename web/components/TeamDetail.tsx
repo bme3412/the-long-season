@@ -178,7 +178,7 @@ function TopPlayers({ abbr }: { abbr: string }) {
         {top.map((p) => (
           <li key={p.id}>
             <a href={`/players/${p.slug}/`}>
-              <PlayerBadge jersey={p.jersey} color={p.team_color} size={20} />
+              <PlayerBadge jersey={p.jersey} color={p.team_color} size={20} country={p.country} countryCode={p.country_code} />
               <span className="nm">{p.name}</span>
             </a>
             <span className="tnum">{p.ppg.toFixed(1)} pts · {p.impact > 0 ? "+" : ""}{p.impact.toFixed(1)} impact · {p.war.toFixed(1)} WAR</span>

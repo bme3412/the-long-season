@@ -21,12 +21,13 @@ export default function PlayerPage({ slug }: { slug: string }) {
     <main className="page player">
       <p className="meta"><a href="/players/">← Award predictions</a></p>
       <div className="player-head">
-        <PlayerBadge jersey={p.jersey} color={p.team_color} size={64} />
+        <PlayerBadge jersey={p.jersey} color={p.team_color} size={64} country={p.country} countryCode={p.country_code} />
         <div>
           <h1 className="hed" style={{ margin: 0 }}>{p.name}</h1>
           <p className="meta" style={{ margin: "4px 0 0" }}>
             {p.team_name}{p.pos ? ` · ${p.pos}` : ""}{age ? ` · ${age} years old` : ""}{ht ? ` · ${ht}` : ""}{p.weight_lb ? `, ${p.weight_lb} lb` : ""}
             {p.draft_year ? ` · ${p.draft_pick ? `No. ${p.draft_pick} pick` : "Drafted"} in ${p.draft_year}` : ""}
+            {p.country ? ` · Born in ${p.country}` : ""}
           </p>
           {p.injury && <p className="inj-flag">{p.injury.status}{p.injury.return_date ? `, expected back ${fmtDate(p.injury.return_date)}` : ""}</p>}
         </div>

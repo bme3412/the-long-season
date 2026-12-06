@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2022,
 "draft_pick":22,
 "experience":5,
+"country":"USA",
+"country_code":"us",
 "gp":21,
 "gs":21,
 "mpg":31.6,
@@ -72,18 +74,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0005,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.0023,
-"team_2":0.0163,
-"team_3":0.0317,
-"any":0.0503
+"team_1":0.0022,
+"team_2":0.0139,
+"team_3":0.0323,
+"any":0.0484
 },
 "dpoy":0.0001,
 "all_def":{
-"team_1":0.0709,
-"team_2":0.1056,
-"any":0.1765
+"team_1":0.0685,
+"team_2":0.1087,
+"any":0.1772
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,8 +95,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.13,
-"any":0.13
+"team_1":0.1238,
+"any":0.1238
 },
 "mip":0.0
 },
@@ -171,7 +173,7 @@
 "id":"4348700",
 "name":"Goga Bitadze",
 "season":2025,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2024,
@@ -195,7 +197,7 @@
 "id":"4351852",
 "name":"Mitchell Robinson",
 "season":2023,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2022,
@@ -227,7 +229,7 @@
 "id":"4701232",
 "name":"Mark Williams",
 "season":2026,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2025,
@@ -243,7 +245,7 @@
 "id":"3102529",
 "name":"Clint Capela",
 "season":2018,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2017,
@@ -275,7 +277,7 @@
 "id":"4278067",
 "name":"Nic Claxton",
 "season":2024,
-"similarity":34,
+"similarity":35,
 "seasons":[
 {
 "season":2023,

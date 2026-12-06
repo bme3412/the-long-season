@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2023,
 "draft_pick":6,
 "experience":4,
+"country":"USA",
+"country_code":"us",
 "gp":16,
 "gs":13,
 "mpg":31.9,
@@ -55,12 +57,12 @@
 "impact_season":-1.7,
 "war":0.2,
 "proj_war":[
--2.9,
+-2.8,
 0.7,
-4.4
+4.3
 ],
 "proj_gp":[
-62,
+63,
 67,
 70
 ],
@@ -72,18 +74,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0003,
-"team_2":0.0007,
-"team_3":0.003,
-"any":0.004
+"team_1":0.0,
+"team_2":0.0006,
+"team_3":0.002,
+"any":0.0026
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0161,
-"team_2":0.0278,
-"any":0.0439
+"team_1":0.018,
+"team_2":0.0309,
+"any":0.0489
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +95,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0169,
-"any":0.0169
+"team_1":0.0152,
+"any":0.0152
 },
-"mip":0.0004
+"mip":0.0003
 },
 "stocks100":3.6,
 "team_drtg":111.6,
@@ -145,7 +147,7 @@
 "id":"2991043",
 "name":"Caris LeVert",
 "season":2018,
-"similarity":35,
+"similarity":36,
 "seasons":[
 {
 "season":2017,
@@ -177,7 +179,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2025,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2024,
@@ -201,7 +203,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2025,
-"similarity":30,
+"similarity":31,
 "seasons":[
 {
 "season":2025,
@@ -221,7 +223,7 @@
 "id":"4396991",
 "name":"Talen Horton-Tucker",
 "season":2021,
-"similarity":27,
+"similarity":28,
 "seasons":[
 {
 "season":2020,
@@ -253,7 +255,7 @@
 "id":"5174563",
 "name":"Kyshawn George",
 "season":2026,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2025,
@@ -273,7 +275,7 @@
 "id":"4432848",
 "name":"Jaime Jaquez Jr.",
 "season":2025,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2024,

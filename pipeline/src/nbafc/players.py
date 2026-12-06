@@ -22,6 +22,7 @@ from .models import awards as A
 from .models.players import REPLACEMENT, current, load_params
 from .paths import DATA, FORECASTS, NORMALIZED, RAW
 from .simulate.players import binomial_team_wins, remaining_out_games, simulate
+from .countries import code as country_code
 from .teams import BY_ABBR, TEAMS
 
 N_SIMS = 10000
@@ -187,6 +188,7 @@ def assemble(season, cur, sims, res, team_state, bios, inj, pg, params, today, a
             "pos": b.get("pos"), "jersey": b.get("jersey"), "dob": b.get("dob"), "height_in": b.get("height_in"),
             "weight_lb": b.get("weight_lb"), "draft_year": b.get("draft_year"), "draft_pick": b.get("draft_pick"),
             "experience": b.get("experience"),
+            "country": b.get("birth_country"), "country_code": country_code(b.get("birth_country")),
             "gp": int(r["gp"]), "gs": int(r["gs"]), "mpg": round(r["min"] / r["gp"], 1),
             "ppg": round(r["pts"] / r["gp"], 1), "rpg": round(r["reb"] / r["gp"], 1), "apg": round(r["ast"] / r["gp"], 1),
             "spg": round(r["stl"] / r["gp"], 1), "bpg": round(r["blk"] / r["gp"], 1),

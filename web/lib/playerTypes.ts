@@ -3,7 +3,7 @@ export type AwardOdds = Record<string, number | TeamOdds> & { mvp: number; all_n
 
 export type PlayerRow = {
   id: string; slug: string; name: string; team: string; team_name: string; team_color: string; pos: string | null;
-  jersey: string | null; gp: number; mpg: number; ppg: number; rpg: number; apg: number; ts: number | null;
+  jersey: string | null; country?: string | null; country_code?: string | null; gp: number; mpg: number; ppg: number; rpg: number; apg: number; ts: number | null;
   impact: number; war: number; proj_war: [number, number, number]; awards: AwardOdds; can_miss: number;
   ineligible_65: boolean; injury: { status: string; return_date: string | null } | null; games_left: number; max_gp: number; min: number;
   spg?: number; bpg?: number; gs?: number; stocks100?: number; team_drtg?: number; d_ppg?: number; d_impact?: number;

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2016,
 "draft_pick":32,
 "experience":11,
+"country":"Bosnia & Herzegovina",
+"country_code":"ba",
 "gp":17,
 "gs":17,
 "mpg":25.0,
@@ -57,14 +59,14 @@
 "proj_war":[
 -2.3,
 0.5,
-3.3
+3.2
 ],
 "proj_gp":[
-60,
+61,
 65,
-69
+68
 ],
-"proj_ppg":10.4,
+"proj_ppg":10.3,
 "min":425,
 "games_left":60,
 "max_gp":77,
@@ -74,15 +76,15 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0,
+"team_1":0.0001,
+"team_2":0.0001,
 "team_3":0.0,
-"any":0.0
+"any":0.0002
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0006,
-"team_2":0.0015,
+"team_1":0.0007,
+"team_2":0.0014,
 "any":0.0021
 },
 "roy":0.0,
@@ -93,10 +95,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0012,
-"any":0.0012
+"team_1":0.0013,
+"any":0.0013
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":1.2,
 "team_drtg":113.0,
@@ -187,7 +189,7 @@
 "id":"4278076",
 "name":"Nick Richards",
 "season":2025,
-"similarity":22,
+"similarity":23,
 "seasons":[
 {
 "season":2024,
@@ -211,7 +213,7 @@
 "id":"2968439",
 "name":"Aron Baynes",
 "season":2015,
-"similarity":22,
+"similarity":23,
 "seasons":[
 {
 "season":2015,
@@ -239,7 +241,7 @@
 "id":"6474",
 "name":"Tristan Thompson",
 "season":2021,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2020,
@@ -267,7 +269,7 @@
 "id":"4298",
 "name":"Timofey Mozgov",
 "season":2017,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2016,
@@ -287,7 +289,7 @@
 "id":"1982",
 "name":"Chris Kaman",
 "season":2015,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2015,
@@ -303,7 +305,7 @@
 "id":"6477",
 "name":"Jonas Valanciunas",
 "season":2023,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2022,

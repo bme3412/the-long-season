@@ -126,7 +126,7 @@ function PlayerCell({ p }: { p: PlayerRow }) {
   return (
     <a className="team-cell" href={`/players/${p.slug}/`}>
       <span className="tick" style={{ background: p.team_color }} />
-      <PlayerBadge jersey={p.jersey} color={p.team_color} size={24} />
+      <PlayerBadge jersey={p.jersey} color={p.team_color} size={24} country={p.country} countryCode={p.country_code} />
       <span><span className="nm">{p.name}</span> <span className="cf">{p.team}</span></span>
     </a>
   );

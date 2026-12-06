@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2022,
 "draft_pick":4,
 "experience":5,
+"country":"USA",
+"country_code":"us",
 "gp":14,
 "gs":12,
 "mpg":31.1,
@@ -55,7 +57,7 @@
 "impact_season":-4.3,
 "war":-0.0,
 "proj_war":[
--3.5,
+-3.4,
 -0.2,
 3.1
 ],
@@ -64,7 +66,7 @@
 58,
 62
 ],
-"proj_ppg":11.7,
+"proj_ppg":11.8,
 "min":436,
 "games_left":61,
 "max_gp":75,
@@ -81,9 +83,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0001,
-"team_2":0.0001,
-"any":0.0002
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,8 +95,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0003,
-"any":0.0003
+"team_1":0.0015,
+"any":0.0015
 },
 "mip":0.0
 },
@@ -151,7 +153,7 @@
 "id":"4594326",
 "name":"Kris Murray",
 "season":2025,
-"similarity":52,
+"similarity":54,
 "seasons":[
 {
 "season":2024,
@@ -175,7 +177,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2026,
-"similarity":50,
+"similarity":52,
 "seasons":[
 {
 "season":2025,
@@ -195,7 +197,7 @@
 "id":"4397018",
 "name":"Ochai Agbaji",
 "season":2024,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2023,
@@ -219,7 +221,7 @@
 "id":"3155526",
 "name":"Dillon Brooks",
 "season":2023,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2022,
@@ -251,7 +253,7 @@
 "id":"3913220",
 "name":"DaQuan Jeffries",
 "season":2025,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2024,
@@ -271,7 +273,7 @@
 "id":"4277883",
 "name":"Jordan Nwora",
 "season":2022,
-"similarity":34,
+"similarity":35,
 "seasons":[
 {
 "season":2021,

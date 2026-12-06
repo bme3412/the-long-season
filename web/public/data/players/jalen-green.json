@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2021,
 "draft_pick":2,
 "experience":6,
+"country":"USA",
+"country_code":"us",
 "gp":20,
 "gs":20,
 "mpg":27.4,
@@ -55,13 +57,13 @@
 "impact_season":-4.6,
 "war":-0.1,
 "proj_war":[
--3.7,
+-3.8,
 -0.4,
-2.8
+2.9
 ],
 "proj_gp":[
 74,
-76,
+77,
 79
 ],
 "proj_ppg":11.9,
@@ -77,16 +79,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0007,
-"team_3":0.0016,
-"any":0.0023
+"team_1":0.0001,
+"team_2":0.0003,
+"team_3":0.0007,
+"any":0.0011
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0017,
-"team_2":0.004,
-"any":0.0057
+"team_1":0.002,
+"team_2":0.0036,
+"any":0.0056
 },
 "roy":0.0,
 "all_rookie":{
@@ -96,8 +98,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.006,
-"any":0.006
+"team_1":0.0057,
+"any":0.0057
 },
 "mip":0.0
 },
@@ -160,7 +162,7 @@
 "id":"6448",
 "name":"Brandon Knight",
 "season":2017,
-"similarity":51,
+"similarity":52,
 "seasons":[
 {
 "season":2016,
@@ -184,7 +186,7 @@
 "id":"3892818",
 "name":"Emmanuel Mudiay",
 "season":2019,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2018,
@@ -208,7 +210,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2024,
-"similarity":45,
+"similarity":47,
 "seasons":[
 {
 "season":2023,
@@ -236,7 +238,7 @@
 "id":"4433218",
 "name":"Jaden Ivey",
 "season":2024,
-"similarity":45,
+"similarity":46,
 "seasons":[
 {
 "season":2023,
@@ -260,7 +262,7 @@
 "id":"4244",
 "name":"Lance Stephenson",
 "season":2016,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2015,
@@ -288,7 +290,7 @@
 "id":"4066297",
 "name":"Josh Jackson",
 "season":2021,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2020,

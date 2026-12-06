@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2026,
 "draft_pick":18,
 "experience":0,
+"country":"USA",
+"country_code":"us",
 "gp":19,
 "gs":0,
 "mpg":16.3,
@@ -76,22 +78,22 @@
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0001,
-"any":0.0001
+"team_3":0.0,
+"any":0.0
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0005,
-"team_2":0.0012,
-"any":0.0017
+"team_1":0.0004,
+"team_2":0.0006,
+"any":0.001
 },
-"roy":0.0004,
+"roy":0.0002,
 "all_rookie":{
-"team_1":0.0361,
-"team_2":0.1551,
-"any":0.1912
+"team_1":0.0389,
+"team_2":0.155,
+"any":0.1939
 },
-"smoy":0.0004,
+"smoy":0.0001,
 "all_star":{
 "team_1":0.0005,
 "any":0.0005
@@ -126,7 +128,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2022,
-"similarity":26,
+"similarity":27,
 "seasons":[
 {
 "season":2021,
@@ -154,7 +156,7 @@
 "id":"4396907",
 "name":"Darius Garland",
 "season":2021,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2020,
@@ -186,7 +188,7 @@
 "id":"4432107",
 "name":"Marcus Sasser",
 "season":2024,
-"similarity":22,
+"similarity":23,
 "seasons":[
 {
 "season":2024,
@@ -210,7 +212,7 @@
 "id":"4683678",
 "name":"Scoot Henderson",
 "season":2025,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2024,
@@ -234,7 +236,7 @@
 "id":"4845374",
 "name":"Bub Carrington",
 "season":2026,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2025,
@@ -254,7 +256,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2021,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2020,

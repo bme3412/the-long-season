@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2025,
 "draft_pick":13,
 "experience":2,
+"country":"USA",
+"country_code":"us",
 "gp":23,
 "gs":1,
 "mpg":22.0,
@@ -57,12 +59,12 @@
 "proj_war":[
 -3.3,
 -0.5,
-2.4
+2.5
 ],
 "proj_gp":[
 78,
 80,
-81
+82
 ],
 "proj_ppg":10.9,
 "min":507,
@@ -75,15 +77,15 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
-"team_3":0.0,
-"any":0.0
+"team_2":0.0001,
+"team_3":0.0002,
+"any":0.0003
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0015,
-"team_2":0.0058,
-"any":0.0073
+"team_1":0.003,
+"team_2":0.0048,
+"any":0.0078
 },
 "roy":0.0,
 "all_rookie":{
@@ -91,12 +93,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0046,
+"smoy":0.0062,
 "all_star":{
-"team_1":0.0018,
-"any":0.0018
+"team_1":0.0031,
+"any":0.0031
 },
-"mip":0.0003
+"mip":0.0007
 },
 "stocks100":4.1,
 "team_drtg":116.2,
@@ -133,7 +135,7 @@
 "id":"4871144",
 "name":"Alperen Sengun",
 "season":2022,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2022,
@@ -161,7 +163,7 @@
 "id":"3102530",
 "name":"Jusuf Nurkic",
 "season":2017,
-"similarity":28,
+"similarity":29,
 "seasons":[
 {
 "season":2016,
@@ -193,7 +195,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2018,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2017,
@@ -225,7 +227,7 @@
 "id":"4066261",
 "name":"Bam Adebayo",
 "season":2020,
-"similarity":10,
+"similarity":11,
 "seasons":[
 {
 "season":2019,
@@ -281,7 +283,7 @@
 "id":"3907487",
 "name":"Marquese Chriss",
 "season":2020,
-"similarity":8,
+"similarity":9,
 "seasons":[
 {
 "season":2019,

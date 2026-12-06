@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2026,
 "draft_pick":1,
 "experience":0,
+"country":"USA",
+"country_code":"us",
 "gp":18,
 "gs":18,
 "mpg":34.4,
@@ -55,9 +57,9 @@
 "impact_season":-3.4,
 "war":-0.1,
 "proj_war":[
--4.4,
--0.6,
-3.1
+-4.2,
+-0.5,
+3.2
 ],
 "proj_gp":[
 64,
@@ -74,27 +76,27 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0003,
-"team_3":0.0009,
-"any":0.0012
+"team_1":0.0002,
+"team_2":0.0004,
+"team_3":0.0013,
+"any":0.0019
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0032,
-"team_2":0.0055,
-"any":0.0087
+"team_1":0.0031,
+"team_2":0.0072,
+"any":0.0103
 },
-"roy":0.0576,
+"roy":0.0615,
 "all_rookie":{
-"team_1":0.5167,
-"team_2":0.3387,
-"any":0.8554
+"team_1":0.518,
+"team_2":0.3472,
+"any":0.8652
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0087,
-"any":0.0087
+"team_1":0.0111,
+"any":0.0111
 },
 "mip":0.0
 },
@@ -126,7 +128,7 @@
 "id":"4610139",
 "name":"Jeremy Sochan",
 "season":2023,
-"similarity":53,
+"similarity":54,
 "seasons":[
 {
 "season":2023,
@@ -150,7 +152,7 @@
 "id":"4395625",
 "name":"RJ Barrett",
 "season":2020,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2020,
@@ -178,7 +180,7 @@
 "id":"4066297",
 "name":"Josh Jackson",
 "season":2018,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2018,
@@ -206,7 +208,7 @@
 "id":"5144126",
 "name":"Will Riley",
 "season":2026,
-"similarity":41,
+"similarity":43,
 "seasons":[
 {
 "season":2026,
@@ -222,7 +224,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2015,
-"similarity":38,
+"similarity":40,
 "seasons":[
 {
 "season":2015,
@@ -250,7 +252,7 @@
 "id":"3032978",
 "name":"Dario Saric",
 "season":2017,
-"similarity":38,
+"similarity":39,
 "seasons":[
 {
 "season":2017,

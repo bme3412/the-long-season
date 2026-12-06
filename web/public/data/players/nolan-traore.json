@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2025,
 "draft_pick":19,
 "experience":2,
+"country":"France",
+"country_code":"fr",
 "gp":14,
 "gs":10,
 "mpg":22.3,
@@ -96,8 +98,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0004,
-"any":0.0004
+"team_1":0.0,
+"any":0.0
 },
 "mip":0.0
 },
@@ -136,7 +138,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2024,
-"similarity":48,
+"similarity":49,
 "seasons":[
 {
 "season":2023,
@@ -164,7 +166,7 @@
 "id":"4594268",
 "name":"Anthony Edwards",
 "season":2022,
-"similarity":41,
+"similarity":43,
 "seasons":[
 {
 "season":2021,
@@ -196,7 +198,7 @@
 "id":"4900671",
 "name":"Ajay Mitchell",
 "season":2026,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2025,
@@ -216,7 +218,7 @@
 "id":"2999547",
 "name":"Gary Harris",
 "season":2018,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2017,
@@ -248,7 +250,7 @@
 "id":"4593803",
 "name":"Jalen Williams",
 "season":2023,
-"similarity":37,
+"similarity":38,
 "seasons":[
 {
 "season":2023,
@@ -276,7 +278,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2021,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2020,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:37:39.787144+00:00",
+"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__ea7423055b__99add838cc",
+"run_id":"2026-12-06__c1e29d808b__99add838cc",
 "team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
 },
 "player":{
@@ -29,6 +29,8 @@
 "draft_year":2026,
 "draft_pick":8,
 "experience":0,
+"country":"USA",
+"country_code":"us",
 "gp":18,
 "gs":11,
 "mpg":23.2,
@@ -57,7 +59,7 @@
 "proj_war":[
 -3.9,
 -1.0,
-1.8
+1.9
 ],
 "proj_gp":[
 64,
@@ -75,26 +77,26 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0002,
-"team_3":0.0007,
-"any":0.0009
+"team_2":0.0,
+"team_3":0.0004,
+"any":0.0004
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0019,
-"team_2":0.0039,
-"any":0.0058
+"team_1":0.0015,
+"team_2":0.0024,
+"any":0.0039
 },
-"roy":0.0016,
+"roy":0.0009,
 "all_rookie":{
-"team_1":0.0408,
-"team_2":0.1465,
-"any":0.1873
+"team_1":0.0377,
+"team_2":0.1473,
+"any":0.185
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0018,
-"any":0.0018
+"team_1":0.0008,
+"any":0.0008
 },
 "mip":0.0
 },
@@ -126,7 +128,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2018,
-"similarity":46,
+"similarity":47,
 "seasons":[
 {
 "season":2018,
@@ -154,7 +156,7 @@
 "id":"3136477",
 "name":"Isaiah Whitehead",
 "season":2017,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2017,
@@ -170,7 +172,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2015,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2015,
@@ -194,7 +196,7 @@
 "id":"3892818",
 "name":"Emmanuel Mudiay",
 "season":2018,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2017,
@@ -222,7 +224,7 @@
 "id":"4683766",
 "name":"Isaiah Collier",
 "season":2025,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2025,
@@ -242,7 +244,7 @@
 "id":"4432809",
 "name":"Cole Anthony",
 "season":2021,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2021,
