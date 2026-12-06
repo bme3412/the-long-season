@@ -1,1 +1,3 @@
 {"kind": "scoreboard", "status": "ok", "started_at": "2026-12-06T02:17:49.541452+00:00", "duration_s": 70.17, "months": 153, "events": 17838}
+{"kind": "ingest", "status": "ok", "started_at": "2026-12-06T22:15:39.719143+00:00", "duration_s": 4.14, "scoreboard": {"fetched": ["202610.json.gz", "202611.json.gz", "202612.json.gz", "202701.json.gz", "202702.json.gz", "202703.json.gz", "202704.json.gz", "202705.json.gz", "202706.json.gz"], "skipped": 0, "events_fetched": 1298}, "injuries": {"file": "20261206T221543Z.json.gz", "teams": 27}}
+{"kind": "players_ingest", "status": "ok", "started_at": "2026-12-06T22:15:44.115423+00:00", "duration_s": 265.63, "boxscores": {"requested": 329, "fetched": 329, "failed": 0, "already_had": 0}, "athletes": 508}

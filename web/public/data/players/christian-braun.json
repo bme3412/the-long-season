@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"4431767",
@@ -57,7 +57,7 @@
 "impact_season":1.6,
 "war":0.9,
 "proj_war":[
--0.1,
+-0.2,
 3.8,
 7.8
 ],
@@ -66,7 +66,7 @@
 76,
 79
 ],
-"proj_ppg":13.2,
+"proj_ppg":13.3,
 "min":634,
 "games_left":62,
 "max_gp":81,
@@ -74,18 +74,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0005,
-"team_2":0.0038,
-"team_3":0.0104,
-"any":0.0147
+"team_1":0.0008,
+"team_2":0.0041,
+"team_3":0.0101,
+"any":0.015
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0118,
-"team_2":0.0208,
-"any":0.0326
+"team_1":0.0126,
+"team_2":0.0209,
+"any":0.0335
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0641,
-"any":0.0641
+"team_1":0.0629,
+"any":0.0629
 },
-"mip":0.0048
+"mip":0.0069
 },
 "stocks100":3.2,
 "team_drtg":114.4,
@@ -153,7 +153,7 @@
 "id":"3147657",
 "name":"Mikal Bridges",
 "season":2020,
-"similarity":49,
+"similarity":45,
 "seasons":[
 {
 "season":2019,
@@ -185,7 +185,7 @@
 "id":"2594922",
 "name":"Otto Porter Jr.",
 "season":2019,
-"similarity":48,
+"similarity":44,
 "seasons":[
 {
 "season":2018,
@@ -217,7 +217,7 @@
 "id":"3138160",
 "name":"Caleb Martin",
 "season":2022,
-"similarity":48,
+"similarity":44,
 "seasons":[
 {
 "season":2021,
@@ -249,7 +249,7 @@
 "id":"2999547",
 "name":"Gary Harris",
 "season":2018,
-"similarity":41,
+"similarity":37,
 "seasons":[
 {
 "season":2017,
@@ -281,7 +281,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2020,
-"similarity":39,
+"similarity":35,
 "seasons":[
 {
 "season":2019,
@@ -313,7 +313,7 @@
 "id":"4277813",
 "name":"Herbert Jones",
 "season":2024,
-"similarity":39,
+"similarity":35,
 "seasons":[
 {
 "season":2023,

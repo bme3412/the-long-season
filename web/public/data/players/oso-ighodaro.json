@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"4601023",
@@ -59,7 +59,7 @@
 "proj_war":[
 -3.6,
 -0.5,
-2.5
+2.6
 ],
 "proj_gp":[
 70,
@@ -77,15 +77,15 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0002,
-"team_3":0.0003,
-"any":0.0005
+"team_2":0.0,
+"team_3":0.0004,
+"any":0.0004
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0012,
-"team_2":0.0026,
-"any":0.0038
+"team_1":0.0018,
+"team_2":0.0028,
+"any":0.0046
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0014,
-"any":0.0014
+"team_1":0.0016,
+"any":0.0016
 },
-"mip":0.0004
+"mip":0.0008
 },
 "stocks100":2.6,
 "team_drtg":113.5,
@@ -109,14 +109,14 @@
 "returning":true,
 "percentiles":{
 "ts":50,
-"usage100":9,
+"usage100":8,
 "ft_pct":1,
 "fg3a_rate":0,
 "fta_rate":96,
 "ast100":73,
-"tov100":56,
+"tov100":57,
 "dreb100":71,
-"oreb100":73,
+"oreb100":72,
 "blk100":76,
 "stl100":20
 },
@@ -141,7 +141,7 @@
 "id":"2579258",
 "name":"Cody Zeller",
 "season":2015,
-"similarity":19,
+"similarity":15,
 "seasons":[
 {
 "season":2015,
@@ -169,7 +169,7 @@
 "id":"2991235",
 "name":"Steven Adams",
 "season":2021,
-"similarity":15,
+"similarity":12,
 "seasons":[
 {
 "season":2020,
@@ -197,7 +197,7 @@
 "id":"4066261",
 "name":"Bam Adebayo",
 "season":2018,
-"similarity":13,
+"similarity":10,
 "seasons":[
 {
 "season":2018,
@@ -225,7 +225,7 @@
 "id":"3032977",
 "name":"Giannis Antetokounmpo",
 "season":2015,
-"similarity":12,
+"similarity":10,
 "seasons":[
 {
 "season":2015,
@@ -253,7 +253,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2017,
-"similarity":11,
+"similarity":9,
 "seasons":[
 {
 "season":2016,
@@ -285,7 +285,7 @@
 "id":"4278067",
 "name":"Nic Claxton",
 "season":2026,
-"similarity":11,
+"similarity":8,
 "seasons":[
 {
 "season":2025,

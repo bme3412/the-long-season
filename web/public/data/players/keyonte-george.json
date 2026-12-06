@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"4433627",
@@ -66,7 +66,7 @@
 77,
 79
 ],
-"proj_ppg":21.8,
+"proj_ppg":21.7,
 "min":752,
 "games_left":59,
 "max_gp":81,
@@ -76,16 +76,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.001,
-"team_2":0.0068,
-"team_3":0.0149,
-"any":0.0227
+"team_1":0.0008,
+"team_2":0.0074,
+"team_3":0.0205,
+"any":0.0287
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0047,
-"team_2":0.0091,
-"any":0.0138
+"team_1":0.0057,
+"team_2":0.0094,
+"any":0.0151
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1104,
-"any":0.1104
+"team_1":0.121,
+"any":0.121
 },
-"mip":0.0034
+"mip":0.0032
 },
 "stocks100":1.7,
 "team_drtg":113.2,
@@ -108,17 +108,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":56,
+"ts":57,
 "usage100":86,
-"ft_pct":64,
-"fg3a_rate":43,
-"fta_rate":83,
+"ft_pct":65,
+"fg3a_rate":44,
+"fta_rate":84,
 "ast100":89,
-"tov100":96,
-"dreb100":37,
+"tov100":97,
+"dreb100":36,
 "oreb100":3,
 "blk100":14,
-"stl100":35
+"stl100":36
 },
 "team_name":"Jazz",
 "team_color":"#002B5C",
@@ -147,7 +147,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2023,
-"similarity":60,
+"similarity":57,
 "seasons":[
 {
 "season":2022,
@@ -179,7 +179,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2026,
-"similarity":58,
+"similarity":54,
 "seasons":[
 {
 "season":2025,
@@ -199,7 +199,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2019,
-"similarity":50,
+"similarity":46,
 "seasons":[
 {
 "season":2018,
@@ -231,7 +231,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2019,
-"similarity":43,
+"similarity":39,
 "seasons":[
 {
 "season":2019,
@@ -259,7 +259,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2023,
-"similarity":41,
+"similarity":38,
 "seasons":[
 {
 "season":2022,
@@ -287,7 +287,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2023,
-"similarity":39,
+"similarity":35,
 "seasons":[
 {
 "season":2022,

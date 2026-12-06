@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"5060701",
@@ -83,20 +83,20 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0004,
-"team_2":0.0006,
-"any":0.001
+"team_1":0.0002,
+"team_2":0.001,
+"any":0.0012
 },
-"roy":0.0002,
+"roy":0.0007,
 "all_rookie":{
-"team_1":0.0389,
-"team_2":0.155,
-"any":0.1939
+"team_1":0.0391,
+"team_2":0.1683,
+"any":0.2074
 },
-"smoy":0.0001,
+"smoy":0.0002,
 "all_star":{
-"team_1":0.0005,
-"any":0.0005
+"team_1":0.0003,
+"any":0.0003
 },
 "mip":0.0
 },
@@ -108,7 +108,7 @@
 "rookie":true,
 "returning":false,
 "percentiles":{
-"ts":42,
+"ts":43,
 "usage100":61,
 "ft_pct":97,
 "fg3a_rate":84,
@@ -116,8 +116,8 @@
 "ast100":85,
 "tov100":93,
 "dreb100":3,
-"oreb100":69,
-"blk100":52,
+"oreb100":70,
+"blk100":53,
 "stl100":49
 },
 "team_name":"Hornets",
@@ -128,7 +128,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2022,
-"similarity":28,
+"similarity":24,
 "seasons":[
 {
 "season":2021,
@@ -156,7 +156,7 @@
 "id":"4396907",
 "name":"Darius Garland",
 "season":2021,
-"similarity":26,
+"similarity":22,
 "seasons":[
 {
 "season":2020,
@@ -188,7 +188,7 @@
 "id":"4432107",
 "name":"Marcus Sasser",
 "season":2024,
-"similarity":24,
+"similarity":21,
 "seasons":[
 {
 "season":2024,
@@ -212,7 +212,7 @@
 "id":"4683678",
 "name":"Scoot Henderson",
 "season":2025,
-"similarity":20,
+"similarity":17,
 "seasons":[
 {
 "season":2024,
@@ -228,7 +228,7 @@
 },
 {
 "season":2027,
-"war":-0.9
+"war":-1.0
 }
 ]
 },
@@ -236,7 +236,7 @@
 "id":"4845374",
 "name":"Bub Carrington",
 "season":2026,
-"similarity":20,
+"similarity":16,
 "seasons":[
 {
 "season":2025,
@@ -256,7 +256,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2021,
-"similarity":19,
+"similarity":15,
 "seasons":[
 {
 "season":2020,

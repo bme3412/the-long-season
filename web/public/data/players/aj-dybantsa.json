@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"5142718",
@@ -57,9 +57,9 @@
 "impact_season":-3.4,
 "war":-0.1,
 "proj_war":[
--4.2,
--0.5,
-3.2
+-4.3,
+-0.6,
+3.0
 ],
 "proj_gp":[
 64,
@@ -76,27 +76,27 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0004,
-"team_3":0.0013,
-"any":0.0019
+"team_1":0.0,
+"team_2":0.0003,
+"team_3":0.0011,
+"any":0.0014
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0031,
-"team_2":0.0072,
-"any":0.0103
+"team_1":0.0025,
+"team_2":0.0056,
+"any":0.0081
 },
-"roy":0.0615,
+"roy":0.0583,
 "all_rookie":{
-"team_1":0.518,
-"team_2":0.3472,
-"any":0.8652
+"team_1":0.5111,
+"team_2":0.3409,
+"any":0.852
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0111,
-"any":0.0111
+"team_1":0.01,
+"any":0.01
 },
 "mip":0.0
 },
@@ -108,13 +108,13 @@
 "rookie":true,
 "returning":false,
 "percentiles":{
-"ts":12,
+"ts":11,
 "usage100":79,
 "ft_pct":29,
 "fg3a_rate":16,
 "fta_rate":66,
 "ast100":50,
-"tov100":63,
+"tov100":64,
 "dreb100":77,
 "oreb100":65,
 "blk100":30,
@@ -128,7 +128,7 @@
 "id":"4610139",
 "name":"Jeremy Sochan",
 "season":2023,
-"similarity":55,
+"similarity":52,
 "seasons":[
 {
 "season":2023,
@@ -152,7 +152,7 @@
 "id":"4395625",
 "name":"RJ Barrett",
 "season":2020,
-"similarity":52,
+"similarity":48,
 "seasons":[
 {
 "season":2020,
@@ -180,7 +180,7 @@
 "id":"4066297",
 "name":"Josh Jackson",
 "season":2018,
-"similarity":51,
+"similarity":47,
 "seasons":[
 {
 "season":2018,
@@ -208,7 +208,7 @@
 "id":"5144126",
 "name":"Will Riley",
 "season":2026,
-"similarity":43,
+"similarity":39,
 "seasons":[
 {
 "season":2026,
@@ -224,7 +224,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2015,
-"similarity":40,
+"similarity":36,
 "seasons":[
 {
 "season":2015,
@@ -252,7 +252,7 @@
 "id":"3032978",
 "name":"Dario Saric",
 "season":2017,
-"similarity":40,
+"similarity":36,
 "seasons":[
 {
 "season":2017,

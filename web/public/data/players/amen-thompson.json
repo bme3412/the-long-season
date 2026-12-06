@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"4684740",
@@ -59,7 +59,7 @@
 "proj_war":[
 1.0,
 4.6,
-8.2
+8.3
 ],
 "proj_gp":[
 74,
@@ -74,18 +74,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0014,
+"mvp":0.0007,
 "all_nba":{
-"team_1":0.0064,
-"team_2":0.0386,
-"team_3":0.0679,
-"any":0.1129
+"team_1":0.0043,
+"team_2":0.0389,
+"team_3":0.0734,
+"any":0.1166
 },
-"dpoy":0.0002,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0322,
-"team_2":0.0449,
-"any":0.0771
+"team_1":0.0282,
+"team_2":0.0495,
+"any":0.0777
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1983,
-"any":0.1983
+"team_1":0.2047,
+"any":0.2047
 },
-"mip":0.0004
+"mip":0.0006
 },
 "stocks100":2.4,
 "team_drtg":110.7,
@@ -109,7 +109,7 @@
 "returning":true,
 "percentiles":{
 "ts":79,
-"usage100":58,
+"usage100":59,
 "ft_pct":20,
 "fg3a_rate":9,
 "fta_rate":84,
@@ -117,8 +117,8 @@
 "tov100":45,
 "dreb100":53,
 "oreb100":81,
-"blk100":62,
-"stl100":35
+"blk100":61,
+"stl100":36
 },
 "team_name":"Rockets",
 "team_color":"#CE1141",
@@ -147,7 +147,7 @@
 "id":"3149673",
 "name":"Pascal Siakam",
 "season":2019,
-"similarity":71,
+"similarity":68,
 "seasons":[
 {
 "season":2018,
@@ -179,7 +179,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2023,
-"similarity":40,
+"similarity":37,
 "seasons":[
 {
 "season":2022,
@@ -211,7 +211,7 @@
 "id":"2991055",
 "name":"Montrezl Harrell",
 "season":2018,
-"similarity":40,
+"similarity":36,
 "seasons":[
 {
 "season":2017,
@@ -243,7 +243,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2020,
-"similarity":39,
+"similarity":35,
 "seasons":[
 {
 "season":2019,
@@ -275,7 +275,7 @@
 "id":"4433247",
 "name":"Jonathan Kuminga",
 "season":2024,
-"similarity":36,
+"similarity":32,
 "seasons":[
 {
 "season":2023,
@@ -303,7 +303,7 @@
 "id":"4396818",
 "name":"Jordan Miller",
 "season":2026,
-"similarity":35,
+"similarity":31,
 "seasons":[
 {
 "season":2025,

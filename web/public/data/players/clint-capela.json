@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"3102529",
@@ -64,9 +64,9 @@
 "proj_gp":[
 33,
 38,
-42
+43
 ],
-"proj_ppg":4.2,
+"proj_ppg":4.3,
 "min":105,
 "games_left":60,
 "max_gp":68,
@@ -95,8 +95,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0002,
-"any":0.0002
+"team_1":0.0,
+"any":0.0
 },
 "mip":0.0
 },
@@ -118,7 +118,7 @@
 "dreb100":86,
 "oreb100":100,
 "blk100":92,
-"stl100":83
+"stl100":84
 },
 "team_name":"Rockets",
 "team_color":"#CE1141",

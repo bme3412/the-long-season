@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"4396993",
@@ -66,16 +66,13 @@
 29,
 33
 ],
-"proj_ppg":14.1,
+"proj_ppg":14.0,
 "min":148,
 "games_left":60,
 "max_gp":65,
 "can_miss":0,
 "ineligible_65":false,
-"injury":{
-"status":"Out",
-"return_date":"2026-12-07"
-},
+"injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
@@ -98,8 +95,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0123,
-"any":0.0123
+"team_1":0.014,
+"any":0.014
 },
 "mip":0.0
 },
@@ -111,7 +108,7 @@
 "rookie":false,
 "returning":false,
 "percentiles":{
-"ts":82,
+"ts":83,
 "usage100":80,
 "ft_pct":75,
 "fg3a_rate":46,
@@ -119,7 +116,7 @@
 "ast100":100,
 "tov100":53,
 "dreb100":46,
-"oreb100":5,
+"oreb100":6,
 "blk100":58,
 "stl100":49
 },

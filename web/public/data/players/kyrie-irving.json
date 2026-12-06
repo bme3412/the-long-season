@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"6442",
@@ -74,18 +74,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0003,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.0026,
-"team_2":0.0158,
-"team_3":0.0333,
-"any":0.0517
+"team_1":0.0034,
+"team_2":0.0173,
+"team_3":0.0433,
+"any":0.064
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0068,
-"team_2":0.0116,
-"any":0.0184
+"team_1":0.0074,
+"team_2":0.0111,
+"any":0.0185
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,8 +95,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1463,
-"any":0.1463
+"team_1":0.1625,
+"any":0.1625
 },
 "mip":0.0
 },
@@ -195,7 +195,7 @@
 "id":"2490149",
 "name":"CJ McCollum",
 "season":2024,
-"similarity":52,
+"similarity":49,
 "seasons":[
 {
 "season":2023,
@@ -223,7 +223,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2022,
-"similarity":36,
+"similarity":32,
 "seasons":[
 {
 "season":2021,
@@ -255,7 +255,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2021,
-"similarity":35,
+"similarity":31,
 "seasons":[
 {
 "season":2020,
@@ -279,7 +279,7 @@
 "id":"2566769",
 "name":"Malcolm Brogdon",
 "season":2024,
-"similarity":27,
+"similarity":24,
 "seasons":[
 {
 "season":2023,
@@ -299,7 +299,7 @@
 "id":"3074752",
 "name":"Terry Rozier",
 "season":2024,
-"similarity":24,
+"similarity":20,
 "seasons":[
 {
 "season":2023,
@@ -319,7 +319,7 @@
 "id":"3078576",
 "name":"Derrick White",
 "season":2026,
-"similarity":22,
+"similarity":19,
 "seasons":[
 {
 "season":2025,
@@ -331,7 +331,7 @@
 },
 {
 "season":2027,
-"war":1.6
+"war":2.0
 }
 ]
 }

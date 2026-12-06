@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"5279133",
@@ -57,7 +57,7 @@
 "impact_season":3.9,
 "war":0.9,
 "proj_war":[
-0.6,
+0.7,
 3.2,
 5.8
 ],
@@ -74,18 +74,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0002,
-"team_3":0.0008,
-"any":0.001
+"team_1":0.0001,
+"team_2":0.0008,
+"team_3":0.0014,
+"any":0.0023
 },
 "dpoy":0.0022,
 "all_def":{
-"team_1":0.0566,
-"team_2":0.0905,
-"any":0.1471
+"team_1":0.0534,
+"team_2":0.0917,
+"any":0.1451
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +93,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0002,
+"smoy":0.0003,
 "all_star":{
-"team_1":0.0127,
-"any":0.0127
+"team_1":0.0116,
+"any":0.0116
 },
 "mip":0.0
 },
@@ -116,7 +116,7 @@
 "ast100":3,
 "tov100":12,
 "dreb100":90,
-"oreb100":96,
+"oreb100":97,
 "blk100":99,
 "stl100":42
 },
@@ -135,7 +135,7 @@
 "id":"3032976",
 "name":"Rudy Gobert",
 "season":2015,
-"similarity":32,
+"similarity":29,
 "seasons":[
 {
 "season":2015,
@@ -163,7 +163,7 @@
 "id":"4351852",
 "name":"Mitchell Robinson",
 "season":2022,
-"similarity":12,
+"similarity":9,
 "seasons":[
 {
 "season":2021,
@@ -195,7 +195,7 @@
 "id":"4066328",
 "name":"Jarrett Allen",
 "season":2020,
-"similarity":10,
+"similarity":8,
 "seasons":[
 {
 "season":2019,
@@ -227,7 +227,7 @@
 "id":"3442",
 "name":"DeAndre Jordan",
 "season":2015,
-"similarity":7,
+"similarity":5,
 "seasons":[
 {
 "season":2015,
@@ -255,7 +255,7 @@
 "id":"4278067",
 "name":"Nic Claxton",
 "season":2023,
-"similarity":6,
+"similarity":4,
 "seasons":[
 {
 "season":2022,
@@ -287,7 +287,7 @@
 "id":"6427",
 "name":"Bismack Biyombo",
 "season":2016,
-"similarity":4,
+"similarity":3,
 "seasons":[
 {
 "season":2015,

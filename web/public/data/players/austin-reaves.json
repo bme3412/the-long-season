@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"4066457",
@@ -74,17 +74,17 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0019,
-"team_2":0.0159,
-"team_3":0.0217,
-"any":0.0395
+"team_1":0.0033,
+"team_2":0.0137,
+"team_3":0.0273,
+"any":0.0443
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0024,
-"team_2":0.003,
+"team_1":0.0017,
+"team_2":0.0037,
 "any":0.0054
 },
 "roy":0.0,
@@ -95,10 +95,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1928,
-"any":0.1928
+"team_1":0.1978,
+"any":0.1978
 },
-"mip":0.0003
+"mip":0.0002
 },
 "stocks100":1.6,
 "team_drtg":110.5,
@@ -114,7 +114,7 @@
 "fg3a_rate":33,
 "fta_rate":85,
 "ast100":67,
-"tov100":88,
+"tov100":89,
 "dreb100":19,
 "oreb100":10,
 "blk100":14,
@@ -159,7 +159,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2025,
-"similarity":44,
+"similarity":40,
 "seasons":[
 {
 "season":2024,
@@ -183,7 +183,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2026,
-"similarity":41,
+"similarity":37,
 "seasons":[
 {
 "season":2025,
@@ -203,7 +203,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2025,
-"similarity":39,
+"similarity":35,
 "seasons":[
 {
 "season":2024,
@@ -227,7 +227,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2023,
-"similarity":37,
+"similarity":33,
 "seasons":[
 {
 "season":2022,
@@ -259,7 +259,7 @@
 "id":"2580782",
 "name":"Spencer Dinwiddie",
 "season":2019,
-"similarity":31,
+"similarity":27,
 "seasons":[
 {
 "season":2018,
@@ -291,7 +291,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2023,
-"similarity":30,
+"similarity":26,
 "seasons":[
 {
 "season":2022,

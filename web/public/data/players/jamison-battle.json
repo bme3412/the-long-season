@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"4431893",
@@ -59,7 +59,7 @@
 "proj_war":[
 -1.7,
 1.0,
-3.7
+3.8
 ],
 "proj_gp":[
 77,
@@ -76,16 +76,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
+"team_1":0.0,
 "team_2":0.0001,
-"team_3":0.0005,
-"any":0.0007
+"team_3":0.0002,
+"any":0.0003
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0004,
-"team_2":0.0007,
-"any":0.0011
+"team_1":0.0007,
+"team_2":0.0001,
+"any":0.0008
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,12 +93,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0009,
+"smoy":0.0008,
 "all_star":{
-"team_1":0.0035,
-"any":0.0035
+"team_1":0.0034,
+"any":0.0034
 },
-"mip":0.0081
+"mip":0.0087
 },
 "stocks100":1.4,
 "team_drtg":112.4,
@@ -114,11 +114,11 @@
 "fg3a_rate":90,
 "fta_rate":11,
 "ast100":0,
-"tov100":9,
-"dreb100":23,
+"tov100":8,
+"dreb100":22,
 "oreb100":49,
 "blk100":1,
-"stl100":25
+"stl100":26
 },
 "team_name":"Raptors",
 "team_color":"#CE1141",
@@ -141,7 +141,7 @@
 "id":"2528353",
 "name":"Tony Snell",
 "season":2017,
-"similarity":57,
+"similarity":54,
 "seasons":[
 {
 "season":2016,
@@ -173,7 +173,7 @@
 "id":"3157465",
 "name":"Duncan Robinson",
 "season":2021,
-"similarity":55,
+"similarity":52,
 "seasons":[
 {
 "season":2020,
@@ -205,7 +205,7 @@
 "id":"4578893",
 "name":"Vit Krejci",
 "season":2026,
-"similarity":51,
+"similarity":47,
 "seasons":[
 {
 "season":2025,
@@ -225,7 +225,7 @@
 "id":"2990969",
 "name":"Georges Niang",
 "season":2021,
-"similarity":47,
+"similarity":44,
 "seasons":[
 {
 "season":2020,
@@ -257,7 +257,7 @@
 "id":"4280151",
 "name":"Corey Kispert",
 "season":2023,
-"similarity":46,
+"similarity":42,
 "seasons":[
 {
 "season":2022,
@@ -289,7 +289,7 @@
 "id":"4432817",
 "name":"Johnny Juzang",
 "season":2025,
-"similarity":46,
+"similarity":42,
 "seasons":[
 {
 "season":2024,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"4432822",
@@ -57,9 +57,9 @@
 "impact_season":-3.0,
 "war":-0.2,
 "proj_war":[
--4.3,
+-4.4,
 -0.7,
-2.8
+2.9
 ],
 "proj_gp":[
 77,
@@ -83,9 +83,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0007,
-"team_2":0.0021,
-"any":0.0028
+"team_1":0.0008,
+"team_2":0.0012,
+"any":0.002
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0025,
-"any":0.0025
+"team_1":0.003,
+"any":0.003
 },
-"mip":0.0003
+"mip":0.0004
 },
 "stocks100":2.1,
 "team_drtg":116.0,
@@ -109,16 +109,16 @@
 "returning":true,
 "percentiles":{
 "ts":34,
-"usage100":9,
+"usage100":8,
 "ft_pct":50,
-"fg3a_rate":72,
+"fg3a_rate":73,
 "fta_rate":85,
-"ast100":30,
+"ast100":29,
 "tov100":12,
 "dreb100":6,
-"oreb100":53,
+"oreb100":52,
 "blk100":44,
-"stl100":25
+"stl100":26
 },
 "team_name":"Bulls",
 "team_color":"#CE1141",
@@ -165,7 +165,7 @@
 "id":"3074797",
 "name":"Wes Iwundu",
 "season":2019,
-"similarity":38,
+"similarity":34,
 "seasons":[
 {
 "season":2018,
@@ -193,7 +193,7 @@
 "id":"4431714",
 "name":"Jalen Wilson",
 "season":2025,
-"similarity":34,
+"similarity":30,
 "seasons":[
 {
 "season":2024,
@@ -213,7 +213,7 @@
 "id":"4278031",
 "name":"Oshae Brissett",
 "season":2023,
-"similarity":34,
+"similarity":30,
 "seasons":[
 {
 "season":2022,
@@ -237,7 +237,7 @@
 "id":"4396909",
 "name":"Aaron Nesmith",
 "season":2023,
-"similarity":32,
+"similarity":28,
 "seasons":[
 {
 "season":2022,
@@ -269,7 +269,7 @@
 "id":"2579321",
 "name":"James Ennis III",
 "season":2017,
-"similarity":31,
+"similarity":27,
 "seasons":[
 {
 "season":2016,
@@ -301,7 +301,7 @@
 "id":"3134881",
 "name":"Stanley Johnson",
 "season":2022,
-"similarity":30,
+"similarity":26,
 "seasons":[
 {
 "season":2021,

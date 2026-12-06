@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"4702352",
@@ -57,7 +57,7 @@
 "impact_season":-2.3,
 "war":-0.2,
 "proj_war":[
--2.7,
+-2.8,
 -0.6,
 1.6
 ],
@@ -84,8 +84,8 @@
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0002,
-"team_2":0.0006,
-"any":0.0008
+"team_2":0.0001,
+"any":0.0003
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,12 +93,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0001,
+"smoy":0.0,
 "all_star":{
 "team_1":0.0002,
 "any":0.0002
 },
-"mip":0.0003
+"mip":0.0
 },
 "stocks100":2.2,
 "team_drtg":114.7,
@@ -108,7 +108,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":17,
+"ts":16,
 "usage100":27,
 "ft_pct":97,
 "fg3a_rate":79,
@@ -135,7 +135,7 @@
 "id":"3133602",
 "name":"Svi Mykhailiuk",
 "season":2021,
-"similarity":67,
+"similarity":64,
 "seasons":[
 {
 "season":2020,
@@ -167,7 +167,7 @@
 "id":"3893016",
 "name":"Cedi Osman",
 "season":2021,
-"similarity":63,
+"similarity":60,
 "seasons":[
 {
 "season":2020,
@@ -195,7 +195,7 @@
 "id":"3893019",
 "name":"Timothe Luwawu-Cabarrot",
 "season":2021,
-"similarity":54,
+"similarity":50,
 "seasons":[
 {
 "season":2020,
@@ -215,7 +215,7 @@
 "id":"4397179",
 "name":"Tyrese Martin",
 "season":2025,
-"similarity":50,
+"similarity":46,
 "seasons":[
 {
 "season":2025,
@@ -231,7 +231,7 @@
 "id":"4594326",
 "name":"Kris Murray",
 "season":2024,
-"similarity":47,
+"similarity":43,
 "seasons":[
 {
 "season":2024,
@@ -247,7 +247,7 @@
 },
 {
 "season":2027,
-"war":0.9
+"war":1.0
 }
 ]
 },
@@ -255,7 +255,7 @@
 "id":"4432811",
 "name":"Josh Green",
 "season":2025,
-"similarity":46,
+"similarity":42,
 "seasons":[
 {
 "season":2024,

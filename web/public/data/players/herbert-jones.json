@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"4277813",
@@ -72,23 +72,20 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"injury":{
-"status":"Day-To-Day",
-"return_date":"2026-12-07"
-},
+"injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0001,
-"any":0.0001
+"team_3":0.0,
+"any":0.0
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0047,
-"team_2":0.0079,
-"any":0.0126
+"team_1":0.005,
+"team_2":0.0084,
+"any":0.0134
 },
 "roy":0.0,
 "all_rookie":{
@@ -98,8 +95,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0004,
-"any":0.0004
+"team_1":0.0009,
+"any":0.0009
 },
 "mip":0.0001
 },
@@ -114,9 +111,9 @@
 "ts":1,
 "usage100":18,
 "ft_pct":12,
-"fg3a_rate":49,
+"fg3a_rate":48,
 "fta_rate":14,
-"ast100":29,
+"ast100":28,
 "tov100":39,
 "dreb100":16,
 "oreb100":40,
@@ -162,7 +159,7 @@
 "id":"4065635",
 "name":"Ky Bowman",
 "season":2020,
-"similarity":22,
+"similarity":19,
 "seasons":[
 {
 "season":2020,
@@ -174,7 +171,7 @@
 "id":"3450",
 "name":"O.J. Mayo",
 "season":2016,
-"similarity":12,
+"similarity":10,
 "seasons":[
 {
 "season":2015,
@@ -190,7 +187,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2026,
-"similarity":12,
+"similarity":9,
 "seasons":[
 {
 "season":2025,
@@ -210,7 +207,7 @@
 "id":"2579466",
 "name":"Jonathon Simmons",
 "season":2019,
-"similarity":11,
+"similarity":9,
 "seasons":[
 {
 "season":2018,
@@ -226,7 +223,7 @@
 "id":"4240",
 "name":"Avery Bradley",
 "season":2018,
-"similarity":11,
+"similarity":8,
 "seasons":[
 {
 "season":2017,
@@ -258,7 +255,7 @@
 "id":"4702384",
 "name":"Nique Clifford",
 "season":2026,
-"similarity":10,
+"similarity":8,
 "seasons":[
 {
 "season":2026,

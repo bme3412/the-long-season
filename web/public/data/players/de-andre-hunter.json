@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"4065732",
@@ -57,7 +57,7 @@
 "impact_season":-3.7,
 "war":-0.3,
 "proj_war":[
--5.1,
+-5.0,
 -1.0,
 2.9
 ],
@@ -78,14 +78,14 @@
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0001,
-"any":0.0001
+"team_3":0.0002,
+"any":0.0002
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0008,
-"team_2":0.0017,
-"any":0.0025
+"team_1":0.0011,
+"team_2":0.0031,
+"any":0.0042
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0057,
-"any":0.0057
+"team_1":0.0066,
+"any":0.0066
 },
-"mip":0.0025
+"mip":0.0018
 },
 "stocks100":1.1,
 "team_drtg":118.3,
@@ -108,15 +108,15 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":33,
+"ts":32,
 "usage100":39,
 "ft_pct":37,
 "fg3a_rate":49,
 "fta_rate":65,
 "ast100":20,
-"tov100":26,
-"dreb100":34,
-"oreb100":23,
+"tov100":27,
+"dreb100":33,
+"oreb100":24,
 "blk100":6,
 "stl100":8
 },
@@ -171,7 +171,7 @@
 "id":"6619",
 "name":"Terrence Ross",
 "season":2022,
-"similarity":66,
+"similarity":63,
 "seasons":[
 {
 "season":2021,
@@ -191,7 +191,7 @@
 "id":"6485",
 "name":"Lance Thomas",
 "season":2016,
-"similarity":64,
+"similarity":61,
 "seasons":[
 {
 "season":2015,
@@ -223,7 +223,7 @@
 "id":"3209",
 "name":"Jeff Green",
 "season":2017,
-"similarity":63,
+"similarity":60,
 "seasons":[
 {
 "season":2016,
@@ -255,7 +255,7 @@
 "id":"3187",
 "name":"Arron Afflalo",
 "season":2015,
-"similarity":62,
+"similarity":59,
 "seasons":[
 {
 "season":2015,
@@ -279,7 +279,7 @@
 "id":"3155526",
 "name":"Dillon Brooks",
 "season":2024,
-"similarity":51,
+"similarity":47,
 "seasons":[
 {
 "season":2023,
@@ -307,7 +307,7 @@
 "id":"2579321",
 "name":"James Ennis III",
 "season":2020,
-"similarity":46,
+"similarity":42,
 "seasons":[
 {
 "season":2019,

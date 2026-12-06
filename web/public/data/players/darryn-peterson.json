@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"5041955",
@@ -57,16 +57,16 @@
 "impact_season":0.1,
 "war":0.6,
 "proj_war":[
--1.5,
+-1.6,
 2.0,
 5.6
 ],
 "proj_gp":[
 78,
 80,
-82
+81
 ],
-"proj_ppg":16.9,
+"proj_ppg":16.8,
 "min":719,
 "games_left":59,
 "max_gp":82,
@@ -74,29 +74,29 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0009,
-"team_3":0.004,
-"any":0.0051
+"team_1":0.0001,
+"team_2":0.0017,
+"team_3":0.0035,
+"any":0.0053
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0104,
-"team_2":0.018,
-"any":0.0284
+"team_1":0.0101,
+"team_2":0.0173,
+"any":0.0274
 },
-"roy":0.1466,
+"roy":0.142,
 "all_rookie":{
-"team_1":0.8421,
-"team_2":0.1387,
-"any":0.9808
+"team_1":0.8528,
+"team_2":0.1287,
+"any":0.9815
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0372,
-"any":0.0372
+"team_1":0.037,
+"any":0.037
 },
 "mip":0.0
 },
@@ -115,7 +115,7 @@
 "fta_rate":66,
 "ast100":66,
 "tov100":62,
-"dreb100":34,
+"dreb100":33,
 "oreb100":49,
 "blk100":76,
 "stl100":55
@@ -128,7 +128,7 @@
 "id":"4712849",
 "name":"Anthony Black",
 "season":2026,
-"similarity":51,
+"similarity":48,
 "seasons":[
 {
 "season":2025,
@@ -148,7 +148,7 @@
 "id":"4594268",
 "name":"Anthony Edwards",
 "season":2022,
-"similarity":48,
+"similarity":44,
 "seasons":[
 {
 "season":2021,
@@ -180,7 +180,7 @@
 "id":"5124612",
 "name":"VJ Edgecombe",
 "season":2026,
-"similarity":42,
+"similarity":38,
 "seasons":[
 {
 "season":2026,
@@ -196,7 +196,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2018,
-"similarity":39,
+"similarity":35,
 "seasons":[
 {
 "season":2017,
@@ -224,7 +224,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2015,
-"similarity":38,
+"similarity":34,
 "seasons":[
 {
 "season":2015,
@@ -252,7 +252,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2020,
-"similarity":37,
+"similarity":33,
 "seasons":[
 {
 "season":2019,

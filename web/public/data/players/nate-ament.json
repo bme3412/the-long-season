@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"5164559",
@@ -78,25 +78,25 @@
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0,
-"any":0.0
+"team_3":0.0001,
+"any":0.0001
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0,
-"team_2":0.0008,
-"any":0.0008
-},
-"roy":0.0006,
-"all_rookie":{
-"team_1":0.017,
-"team_2":0.0797,
-"any":0.0967
-},
-"smoy":0.0002,
-"all_star":{
 "team_1":0.0002,
-"any":0.0002
+"team_2":0.0002,
+"any":0.0004
+},
+"roy":0.0003,
+"all_rookie":{
+"team_1":0.0184,
+"team_2":0.085,
+"any":0.1034
+},
+"smoy":0.0001,
+"all_star":{
+"team_1":0.0004,
+"any":0.0004
 },
 "mip":0.0
 },
@@ -110,15 +110,15 @@
 "percentiles":{
 "ts":12,
 "usage100":35,
-"ft_pct":28,
+"ft_pct":29,
 "fg3a_rate":56,
 "fta_rate":59,
 "ast100":2,
 "tov100":39,
 "dreb100":51,
-"oreb100":60,
+"oreb100":61,
 "blk100":38,
-"stl100":17
+"stl100":16
 },
 "team_name":"Bucks",
 "team_color":"#00471B",
@@ -128,7 +128,7 @@
 "id":"4278075",
 "name":"Kevin Knox II",
 "season":2019,
-"similarity":49,
+"similarity":45,
 "seasons":[
 {
 "season":2019,
@@ -156,7 +156,7 @@
 "id":"4423545",
 "name":"Darius Bazley",
 "season":2021,
-"similarity":36,
+"similarity":32,
 "seasons":[
 {
 "season":2020,
@@ -184,7 +184,7 @@
 "id":"4065732",
 "name":"De'Andre Hunter",
 "season":2020,
-"similarity":34,
+"similarity":30,
 "seasons":[
 {
 "season":2020,
@@ -212,7 +212,7 @@
 "id":"3913176",
 "name":"Brandon Ingram",
 "season":2017,
-"similarity":33,
+"similarity":29,
 "seasons":[
 {
 "season":2017,
@@ -240,7 +240,7 @@
 "id":"5104155",
 "name":"Bilal Coulibaly",
 "season":2024,
-"similarity":31,
+"similarity":27,
 "seasons":[
 {
 "season":2024,
@@ -264,7 +264,7 @@
 "id":"3893019",
 "name":"Timothe Luwawu-Cabarrot",
 "season":2017,
-"similarity":31,
+"similarity":27,
 "seasons":[
 {
 "season":2017,

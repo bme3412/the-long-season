@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"2990969",
@@ -59,7 +59,7 @@
 "proj_war":[
 -2.5,
 -0.2,
-2.1
+2.0
 ],
 "proj_gp":[
 77,
@@ -78,14 +78,14 @@
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0,
-"any":0.0
+"team_3":0.0001,
+"any":0.0001
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0001,
-"team_2":0.0003,
-"any":0.0004
+"team_1":0.0002,
+"team_2":0.0005,
+"any":0.0007
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,7 +93,7 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0,
+"smoy":0.0003,
 "all_star":{
 "team_1":0.0007,
 "any":0.0007
@@ -113,12 +113,12 @@
 "ft_pct":21,
 "fg3a_rate":82,
 "fta_rate":4,
-"ast100":30,
+"ast100":29,
 "tov100":39,
-"dreb100":37,
-"oreb100":53,
+"dreb100":36,
+"oreb100":52,
 "blk100":14,
-"stl100":35
+"stl100":36
 },
 "team_name":"Warriors",
 "team_color":"#1D428A",
@@ -183,7 +183,7 @@
 "id":"3003",
 "name":"Randy Foye",
 "season":2017,
-"similarity":42,
+"similarity":38,
 "seasons":[
 {
 "season":2016,
@@ -199,7 +199,7 @@
 "id":"2444",
 "name":"JR Smith",
 "season":2018,
-"similarity":42,
+"similarity":38,
 "seasons":[
 {
 "season":2017,
@@ -223,7 +223,7 @@
 "id":"4023",
 "name":"Garrett Temple",
 "season":2021,
-"similarity":39,
+"similarity":35,
 "seasons":[
 {
 "season":2020,
@@ -255,7 +255,7 @@
 "id":"1705",
 "name":"Caron Butler",
 "season":2015,
-"similarity":37,
+"similarity":33,
 "seasons":[
 {
 "season":2015,
@@ -271,7 +271,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2025,
-"similarity":33,
+"similarity":29,
 "seasons":[
 {
 "season":2024,
@@ -295,7 +295,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2022,
-"similarity":30,
+"similarity":27,
 "seasons":[
 {
 "season":2021,

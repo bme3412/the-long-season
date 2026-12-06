@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"1966",
@@ -74,18 +74,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0003,
 "all_nba":{
 "team_1":0.0026,
-"team_2":0.0167,
-"team_3":0.0303,
-"any":0.0496
+"team_2":0.0169,
+"team_3":0.0325,
+"any":0.052
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0033,
+"team_1":0.0038,
 "team_2":0.006,
-"any":0.0093
+"any":0.0098
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,8 +95,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2011,
-"any":0.2011
+"team_1":0.2152,
+"any":0.2152
 },
 "mip":0.0
 },
@@ -111,13 +111,13 @@
 "ts":68,
 "usage100":72,
 "ft_pct":43,
-"fg3a_rate":22,
+"fg3a_rate":21,
 "fta_rate":62,
 "ast100":93,
-"tov100":73,
+"tov100":72,
 "dreb100":85,
 "oreb100":13,
-"blk100":52,
+"blk100":53,
 "stl100":42
 },
 "team_name":"76ers",
@@ -201,7 +201,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2026,
-"similarity":7,
+"similarity":5,
 "seasons":[
 {
 "season":2025,
@@ -221,7 +221,7 @@
 "id":"272",
 "name":"Manu Ginobili",
 "season":2016,
-"similarity":5,
+"similarity":3,
 "seasons":[
 {
 "season":2015,
@@ -245,7 +245,7 @@
 "id":"662",
 "name":"Paul Pierce",
 "season":2015,
-"similarity":4,
+"similarity":3,
 "seasons":[
 {
 "season":2015,
@@ -285,7 +285,7 @@
 "id":"3995",
 "name":"Jrue Holiday",
 "season":2026,
-"similarity":2,
+"similarity":1,
 "seasons":[
 {
 "season":2025,
@@ -305,7 +305,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2026,
-"similarity":2,
+"similarity":1,
 "seasons":[
 {
 "season":2025,

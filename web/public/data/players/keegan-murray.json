@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"4594327",
@@ -57,16 +57,16 @@
 "impact_season":-4.3,
 "war":-0.0,
 "proj_war":[
--3.4,
+-3.5,
 -0.2,
-3.1
+3.0
 ],
 "proj_gp":[
 53,
 58,
 62
 ],
-"proj_ppg":11.8,
+"proj_ppg":11.7,
 "min":436,
 "games_left":61,
 "max_gp":75,
@@ -83,9 +83,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0,
-"team_2":0.0,
-"any":0.0
+"team_1":0.0001,
+"team_2":0.0001,
+"any":0.0002
 },
 "roy":0.0,
 "all_rookie":{
@@ -109,7 +109,7 @@
 "returning":true,
 "percentiles":{
 "ts":4,
-"usage100":39,
+"usage100":38,
 "ft_pct":32,
 "fg3a_rate":30,
 "fta_rate":19,
@@ -117,8 +117,8 @@
 "tov100":23,
 "dreb100":41,
 "oreb100":40,
-"blk100":62,
-"stl100":25
+"blk100":61,
+"stl100":26
 },
 "team_name":"Kings",
 "team_color":"#5A2D81",
@@ -153,7 +153,7 @@
 "id":"4594326",
 "name":"Kris Murray",
 "season":2025,
-"similarity":54,
+"similarity":51,
 "seasons":[
 {
 "season":2024,
@@ -169,7 +169,7 @@
 },
 {
 "season":2027,
-"war":0.9
+"war":1.0
 }
 ]
 },
@@ -177,7 +177,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2026,
-"similarity":52,
+"similarity":49,
 "seasons":[
 {
 "season":2025,
@@ -197,7 +197,7 @@
 "id":"4397018",
 "name":"Ochai Agbaji",
 "season":2024,
-"similarity":43,
+"similarity":39,
 "seasons":[
 {
 "season":2023,
@@ -221,7 +221,7 @@
 "id":"3155526",
 "name":"Dillon Brooks",
 "season":2023,
-"similarity":43,
+"similarity":39,
 "seasons":[
 {
 "season":2022,
@@ -253,7 +253,7 @@
 "id":"3913220",
 "name":"DaQuan Jeffries",
 "season":2025,
-"similarity":37,
+"similarity":33,
 "seasons":[
 {
 "season":2024,
@@ -273,7 +273,7 @@
 "id":"4277883",
 "name":"Jordan Nwora",
 "season":2022,
-"similarity":36,
+"similarity":32,
 "seasons":[
 {
 "season":2021,

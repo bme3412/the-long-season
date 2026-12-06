@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"3133626",
@@ -76,16 +76,16 @@
 "awards":{
 "mvp":0.0001,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0005,
-"team_3":0.0011,
-"any":0.0017
+"team_1":0.0,
+"team_2":0.0006,
+"team_3":0.0016,
+"any":0.0022
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0026,
-"team_2":0.0051,
-"any":0.0077
+"team_1":0.003,
+"team_2":0.005,
+"any":0.008
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.016,
-"any":0.016
+"team_1":0.0125,
+"any":0.0125
 },
-"mip":0.0018
+"mip":0.0028
 },
 "stocks100":2.5,
 "team_drtg":110.2,
@@ -108,7 +108,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":61,
+"ts":62,
 "usage100":21,
 "ft_pct":9,
 "fg3a_rate":67,
@@ -117,7 +117,7 @@
 "tov100":2,
 "dreb100":53,
 "oreb100":65,
-"blk100":52,
+"blk100":53,
 "stl100":55
 },
 "team_name":"Thunder",
@@ -177,7 +177,7 @@
 "id":"3416",
 "name":"Nicolas Batum",
 "season":2021,
-"similarity":64,
+"similarity":61,
 "seasons":[
 {
 "season":2020,
@@ -209,7 +209,7 @@
 "id":"2797",
 "name":"Marvin Williams",
 "season":2018,
-"similarity":52,
+"similarity":48,
 "seasons":[
 {
 "season":2017,
@@ -233,7 +233,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2020,
-"similarity":41,
+"similarity":37,
 "seasons":[
 {
 "season":2019,
@@ -265,7 +265,7 @@
 "id":"3988",
 "name":"Danny Green",
 "season":2019,
-"similarity":41,
+"similarity":37,
 "seasons":[
 {
 "season":2018,
@@ -297,7 +297,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2021,
-"similarity":39,
+"similarity":35,
 "seasons":[
 {
 "season":2020,
@@ -329,7 +329,7 @@
 "id":"3474",
 "name":"Anthony Morrow",
 "season":2015,
-"similarity":39,
+"similarity":35,
 "seasons":[
 {
 "season":2015,

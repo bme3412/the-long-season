@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"4395723",
@@ -57,7 +57,7 @@
 "impact_season":-2.5,
 "war":0.3,
 "proj_war":[
--1.7,
+-1.8,
 1.0,
 3.7
 ],
@@ -76,16 +76,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0011,
-"team_3":0.0037,
-"any":0.005
+"team_1":0.0001,
+"team_2":0.0009,
+"team_3":0.0028,
+"any":0.0038
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0015,
-"team_2":0.0034,
-"any":0.0049
+"team_1":0.0014,
+"team_2":0.0023,
+"any":0.0037
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,8 +95,8 @@
 },
 "smoy":0.001,
 "all_star":{
-"team_1":0.012,
-"any":0.012
+"team_1":0.0118,
+"any":0.0118
 },
 "mip":0.0
 },
@@ -112,13 +112,13 @@
 "usage100":29,
 "ft_pct":46,
 "fg3a_rate":19,
-"fta_rate":80,
-"ast100":52,
-"tov100":35,
-"dreb100":68,
+"fta_rate":79,
+"ast100":53,
+"tov100":36,
+"dreb100":67,
 "oreb100":83,
 "blk100":1,
-"stl100":35
+"stl100":36
 },
 "team_name":"Spurs",
 "team_color":"#2F3B45",
@@ -171,7 +171,7 @@
 "id":"4065670",
 "name":"Bruce Brown",
 "season":2024,
-"similarity":45,
+"similarity":41,
 "seasons":[
 {
 "season":2023,
@@ -195,7 +195,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2019,
-"similarity":42,
+"similarity":38,
 "seasons":[
 {
 "season":2018,
@@ -227,7 +227,7 @@
 "id":"4278594",
 "name":"Naji Marshall",
 "season":2023,
-"similarity":41,
+"similarity":37,
 "seasons":[
 {
 "season":2022,
@@ -259,7 +259,7 @@
 "id":"2579466",
 "name":"Jonathon Simmons",
 "season":2017,
-"similarity":39,
+"similarity":35,
 "seasons":[
 {
 "season":2016,
@@ -283,7 +283,7 @@
 "id":"6462",
 "name":"Marcus Morris Sr.",
 "season":2016,
-"similarity":36,
+"similarity":32,
 "seasons":[
 {
 "season":2015,
@@ -315,7 +315,7 @@
 "id":"6576",
 "name":"Quincy Acy",
 "season":2015,
-"similarity":36,
+"similarity":32,
 "seasons":[
 {
 "season":2015,

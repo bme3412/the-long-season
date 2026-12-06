@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"4431680",
@@ -57,7 +57,7 @@
 "impact_season":1.4,
 "war":1.3,
 "proj_war":[
-1.0,
+1.1,
 4.8,
 8.7
 ],
@@ -66,7 +66,7 @@
 80,
 81
 ],
-"proj_ppg":13.4,
+"proj_ppg":13.3,
 "min":678,
 "games_left":60,
 "max_gp":82,
@@ -76,16 +76,16 @@
 "awards":{
 "mvp":0.0002,
 "all_nba":{
-"team_1":0.0011,
-"team_2":0.0093,
-"team_3":0.0258,
-"any":0.0362
+"team_1":0.0021,
+"team_2":0.0096,
+"team_3":0.0244,
+"any":0.0361
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0207,
-"team_2":0.0358,
-"any":0.0565
+"team_1":0.0201,
+"team_2":0.0356,
+"any":0.0557
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1044,
-"any":0.1044
+"team_1":0.1056,
+"any":0.1056
 },
-"mip":0.0007
+"mip":0.0009
 },
 "stocks100":2.8,
 "team_drtg":107.9,
@@ -109,16 +109,16 @@
 "returning":true,
 "percentiles":{
 "ts":48,
-"usage100":41,
+"usage100":42,
 "ft_pct":24,
 "fg3a_rate":55,
-"fta_rate":36,
+"fta_rate":35,
 "ast100":33,
-"tov100":26,
-"dreb100":84,
-"oreb100":73,
+"tov100":27,
+"dreb100":85,
+"oreb100":72,
 "blk100":76,
-"stl100":35
+"stl100":36
 },
 "team_name":"Hawks",
 "team_color":"#C8102E",
@@ -165,7 +165,7 @@
 "id":"4396971",
 "name":"Naz Reid",
 "season":2025,
-"similarity":69,
+"similarity":66,
 "seasons":[
 {
 "season":2024,
@@ -189,7 +189,7 @@
 "id":"4066268",
 "name":"Duop Reath",
 "season":2024,
-"similarity":68,
+"similarity":65,
 "seasons":[
 {
 "season":2024,
@@ -213,7 +213,7 @@
 "id":"4593125",
 "name":"Santi Aldama",
 "season":2026,
-"similarity":64,
+"similarity":61,
 "seasons":[
 {
 "season":2025,
@@ -233,7 +233,7 @@
 "id":"6590",
 "name":"Justin Hamilton",
 "season":2017,
-"similarity":62,
+"similarity":59,
 "seasons":[
 {
 "season":2017,
@@ -245,7 +245,7 @@
 "id":"4248",
 "name":"Al-Farouq Aminu",
 "season":2016,
-"similarity":57,
+"similarity":54,
 "seasons":[
 {
 "season":2015,
@@ -277,7 +277,7 @@
 "id":"3998",
 "name":"Jonas Jerebko",
 "season":2015,
-"similarity":52,
+"similarity":48,
 "seasons":[
 {
 "season":2015,

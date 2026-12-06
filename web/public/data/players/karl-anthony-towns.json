@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"3136195",
@@ -74,18 +74,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0015,
+"mvp":0.001,
 "all_nba":{
-"team_1":0.0201,
-"team_2":0.11,
-"team_3":0.154,
-"any":0.2841
+"team_1":0.0143,
+"team_2":0.0841,
+"team_3":0.1342,
+"any":0.2326
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0236,
-"team_2":0.0406,
-"any":0.0642
+"team_1":0.0262,
+"team_2":0.0398,
+"any":0.066
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,8 +95,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.5386,
-"any":0.5386
+"team_1":0.4881,
+"any":0.4881
 },
 "mip":0.0012
 },
@@ -118,7 +118,7 @@
 "dreb100":100,
 "oreb100":89,
 "blk100":72,
-"stl100":35
+"stl100":36
 },
 "team_name":"Knicks",
 "team_color":"#006BB6",
@@ -195,7 +195,7 @@
 "id":"3155942",
 "name":"Domantas Sabonis",
 "season":2025,
-"similarity":12,
+"similarity":9,
 "seasons":[
 {
 "season":2024,
@@ -219,7 +219,7 @@
 "id":"3449",
 "name":"Kevin Love",
 "season":2018,
-"similarity":10,
+"similarity":7,
 "seasons":[
 {
 "season":2017,
@@ -251,7 +251,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2021,
-"similarity":8,
+"similarity":6,
 "seasons":[
 {
 "season":2021,
@@ -279,7 +279,7 @@
 "id":"3032977",
 "name":"Giannis Antetokounmpo",
 "season":2024,
-"similarity":7,
+"similarity":5,
 "seasons":[
 {
 "season":2023,
@@ -307,7 +307,7 @@
 "id":"6478",
 "name":"Nikola Vucevic",
 "season":2019,
-"similarity":6,
+"similarity":5,
 "seasons":[
 {
 "season":2018,
@@ -339,7 +339,7 @@
 "id":"1966",
 "name":"LeBron James",
 "season":2017,
-"similarity":5,
+"similarity":4,
 "seasons":[
 {
 "season":2016,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"4888725",
@@ -83,9 +83,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0001,
-"team_2":0.0012,
-"any":0.0013
+"team_1":0.0003,
+"team_2":0.0005,
+"any":0.0008
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.001,
-"any":0.001
+"team_1":0.0008,
+"any":0.0008
 },
-"mip":0.0001
+"mip":0.0003
 },
 "stocks100":2.9,
 "team_drtg":113.5,
@@ -112,13 +112,13 @@
 "usage100":7,
 "ft_pct":3,
 "fg3a_rate":52,
-"fta_rate":53,
+"fta_rate":54,
 "ast100":33,
 "tov100":5,
 "dreb100":80,
 "oreb100":86,
 "blk100":77,
-"stl100":35
+"stl100":36
 },
 "team_name":"Suns",
 "team_color":"#1D1160",
@@ -141,7 +141,7 @@
 "id":"4264",
 "name":"Patrick Patterson",
 "season":2015,
-"similarity":45,
+"similarity":41,
 "seasons":[
 {
 "season":2015,
@@ -169,7 +169,7 @@
 "id":"4701230",
 "name":"Jalen Johnson",
 "season":2023,
-"similarity":44,
+"similarity":40,
 "seasons":[
 {
 "season":2022,
@@ -201,7 +201,7 @@
 "id":"3134932",
 "name":"John Konchar",
 "season":2022,
-"similarity":43,
+"similarity":39,
 "seasons":[
 {
 "season":2021,
@@ -233,7 +233,7 @@
 "id":"4432907",
 "name":"Justin Champagnie",
 "season":2026,
-"similarity":42,
+"similarity":38,
 "seasons":[
 {
 "season":2025,
@@ -253,7 +253,7 @@
 "id":"2530596",
 "name":"Andre Roberson",
 "season":2016,
-"similarity":38,
+"similarity":34,
 "seasons":[
 {
 "season":2015,
@@ -281,7 +281,7 @@
 "id":"3062679",
 "name":"Josh Hart",
 "season":2021,
-"similarity":36,
+"similarity":32,
 "seasons":[
 {
 "season":2020,

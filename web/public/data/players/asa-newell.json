@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"4873201",
@@ -64,7 +64,7 @@
 "proj_gp":[
 8,
 10,
-13
+12
 ],
 "proj_ppg":3.9,
 "min":55,
@@ -115,13 +115,13 @@
 "usage100":24,
 "ft_pct":1,
 "fg3a_rate":66,
-"fta_rate":55,
+"fta_rate":56,
 "ast100":46,
-"tov100":73,
+"tov100":72,
 "dreb100":73,
 "oreb100":78,
-"blk100":52,
-"stl100":7
+"blk100":53,
+"stl100":6
 },
 "team_name":"Hawks",
 "team_color":"#C8102E",

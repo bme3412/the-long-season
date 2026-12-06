@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"2991230",
@@ -58,8 +58,8 @@
 "war":2.0,
 "proj_war":[
 4.2,
-7.4,
-10.8
+7.3,
+10.7
 ],
 "proj_gp":[
 64,
@@ -74,18 +74,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0012,
+"mvp":0.0007,
 "all_nba":{
-"team_1":0.0033,
-"team_2":0.0249,
-"team_3":0.0502,
-"any":0.0784
+"team_1":0.0023,
+"team_2":0.0218,
+"team_3":0.0476,
+"any":0.0717
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.007,
-"team_2":0.0148,
-"any":0.0218
+"team_1":0.005,
+"team_2":0.0137,
+"any":0.0187
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,8 +95,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1594,
-"any":0.1594
+"team_1":0.1561,
+"any":0.1561
 },
 "mip":0.0
 },
@@ -110,9 +110,9 @@
 "percentiles":{
 "ts":48,
 "usage100":46,
-"ft_pct":29,
+"ft_pct":30,
 "fg3a_rate":83,
-"fta_rate":19,
+"fta_rate":18,
 "ast100":91,
 "tov100":17,
 "dreb100":16,
@@ -183,7 +183,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2024,
-"similarity":29,
+"similarity":26,
 "seasons":[
 {
 "season":2023,
@@ -211,7 +211,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2018,
-"similarity":21,
+"similarity":17,
 "seasons":[
 {
 "season":2017,
@@ -243,7 +243,7 @@
 "id":"3973",
 "name":"Darren Collison",
 "season":2018,
-"similarity":19,
+"similarity":16,
 "seasons":[
 {
 "season":2017,
@@ -267,7 +267,7 @@
 "id":"2490149",
 "name":"CJ McCollum",
 "season":2024,
-"similarity":16,
+"similarity":13,
 "seasons":[
 {
 "season":2023,
@@ -295,7 +295,7 @@
 "id":"3135046",
 "name":"Tyus Jones",
 "season":2023,
-"similarity":14,
+"similarity":11,
 "seasons":[
 {
 "season":2022,
@@ -327,7 +327,7 @@
 "id":"3078576",
 "name":"Derrick White",
 "season":2024,
-"similarity":12,
+"similarity":9,
 "seasons":[
 {
 "season":2023,
@@ -347,7 +347,7 @@
 },
 {
 "season":2027,
-"war":1.6
+"war":2.0
 }
 ]
 }

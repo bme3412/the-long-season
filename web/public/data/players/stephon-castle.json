@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"4845367",
@@ -58,11 +58,11 @@
 "war":1.0,
 "proj_war":[
 -0.0,
-3.4,
+3.5,
 7.0
 ],
 "proj_gp":[
-75,
+74,
 77,
 79
 ],
@@ -74,18 +74,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0012,
+"mvp":0.0006,
 "all_nba":{
-"team_1":0.0055,
-"team_2":0.0398,
-"team_3":0.0768,
-"any":0.1221
+"team_1":0.0049,
+"team_2":0.033,
+"team_3":0.0737,
+"any":0.1116
 },
-"dpoy":0.0003,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0154,
-"team_2":0.0287,
-"any":0.0441
+"team_1":0.014,
+"team_2":0.0277,
+"any":0.0417
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2515,
-"any":0.2515
+"team_1":0.2402,
+"any":0.2402
 },
-"mip":0.0025
+"mip":0.0023
 },
 "stocks100":2.2,
 "team_drtg":106.9,
@@ -108,15 +108,15 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":40,
+"ts":41,
 "usage100":83,
 "ft_pct":56,
 "fg3a_rate":42,
-"fta_rate":36,
+"fta_rate":35,
 "ast100":95,
 "tov100":80,
-"dreb100":65,
-"oreb100":53,
+"dreb100":64,
+"oreb100":52,
 "blk100":38,
 "stl100":49
 },
@@ -141,7 +141,7 @@
 "id":"4432816",
 "name":"LaMelo Ball",
 "season":2023,
-"similarity":62,
+"similarity":59,
 "seasons":[
 {
 "season":2022,
@@ -173,7 +173,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2023,
-"similarity":44,
+"similarity":40,
 "seasons":[
 {
 "season":2023,
@@ -201,7 +201,7 @@
 "id":"4871145",
 "name":"Josh Giddey",
 "season":2025,
-"similarity":43,
+"similarity":39,
 "seasons":[
 {
 "season":2024,
@@ -225,7 +225,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2022,
-"similarity":36,
+"similarity":32,
 "seasons":[
 {
 "season":2021,
@@ -257,7 +257,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2025,
-"similarity":36,
+"similarity":32,
 "seasons":[
 {
 "season":2024,
@@ -281,7 +281,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2023,
-"similarity":33,
+"similarity":29,
 "seasons":[
 {
 "season":2022,

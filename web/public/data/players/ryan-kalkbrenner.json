@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"4576060",
@@ -57,7 +57,7 @@
 "impact_season":0.1,
 "war":0.4,
 "proj_war":[
--0.8,
+-0.7,
 1.7,
 4.3
 ],
@@ -78,14 +78,14 @@
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0,
-"any":0.0
+"team_3":0.0001,
+"any":0.0001
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0033,
-"team_2":0.0043,
-"any":0.0076
+"team_1":0.0038,
+"team_2":0.0047,
+"any":0.0085
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +93,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0001,
+"smoy":0.0002,
 "all_star":{
-"team_1":0.0012,
-"any":0.0012
+"team_1":0.0006,
+"any":0.0006
 },
 "mip":0.0
 },
@@ -110,15 +110,15 @@
 "percentiles":{
 "ts":100,
 "usage100":1,
-"ft_pct":93,
+"ft_pct":94,
 "fg3a_rate":0,
 "fta_rate":88,
 "ast100":38,
 "tov100":39,
-"dreb100":49,
+"dreb100":48,
 "oreb100":99,
 "blk100":95,
-"stl100":25
+"stl100":26
 },
 "team_name":"Hornets",
 "team_color":"#1D1160",
@@ -135,7 +135,7 @@
 "id":"4397077",
 "name":"Jaxson Hayes",
 "season":2025,
-"similarity":53,
+"similarity":49,
 "seasons":[
 {
 "season":2024,
@@ -159,7 +159,7 @@
 "id":"4278049",
 "name":"Daniel Gafford",
 "season":2023,
-"similarity":42,
+"similarity":38,
 "seasons":[
 {
 "season":2022,
@@ -191,7 +191,7 @@
 "id":"3914285",
 "name":"Drew Eubanks",
 "season":2023,
-"similarity":30,
+"similarity":26,
 "seasons":[
 {
 "season":2022,
@@ -219,7 +219,7 @@
 "id":"4431680",
 "name":"Onyeka Okongwu",
 "season":2023,
-"similarity":24,
+"similarity":21,
 "seasons":[
 {
 "season":2022,
@@ -251,7 +251,7 @@
 "id":"4017837",
 "name":"Ivica Zubac",
 "season":2021,
-"similarity":23,
+"similarity":19,
 "seasons":[
 {
 "season":2020,
@@ -283,7 +283,7 @@
 "id":"4351852",
 "name":"Mitchell Robinson",
 "season":2022,
-"similarity":21,
+"similarity":18,
 "seasons":[
 {
 "season":2021,

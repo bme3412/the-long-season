@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"5106060",
@@ -83,8 +83,8 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0004,
-"team_2":0.0002,
+"team_1":0.0003,
+"team_2":0.0003,
 "any":0.0006
 },
 "roy":0.0,
@@ -93,10 +93,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0,
+"smoy":0.0001,
 "all_star":{
-"team_1":0.0003,
-"any":0.0003
+"team_1":0.0002,
+"any":0.0002
 },
 "mip":0.0
 },
@@ -109,14 +109,14 @@
 "returning":true,
 "percentiles":{
 "ts":2,
-"usage100":39,
+"usage100":38,
 "ft_pct":16,
 "fg3a_rate":66,
 "fta_rate":58,
-"ast100":52,
+"ast100":53,
 "tov100":53,
 "dreb100":87,
-"oreb100":69,
+"oreb100":70,
 "blk100":64,
 "stl100":11
 },
@@ -147,7 +147,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2017,
-"similarity":33,
+"similarity":29,
 "seasons":[
 {
 "season":2016,
@@ -179,7 +179,7 @@
 "id":"4397166",
 "name":"CJ Elleby",
 "season":2022,
-"similarity":33,
+"similarity":29,
 "seasons":[
 {
 "season":2021,
@@ -195,7 +195,7 @@
 "id":"5211176",
 "name":"Tidjane Salaun",
 "season":2025,
-"similarity":29,
+"similarity":26,
 "seasons":[
 {
 "season":2025,
@@ -215,7 +215,7 @@
 "id":"4594326",
 "name":"Kris Murray",
 "season":2025,
-"similarity":28,
+"similarity":24,
 "seasons":[
 {
 "season":2024,
@@ -231,7 +231,7 @@
 },
 {
 "season":2027,
-"war":0.9
+"war":1.0
 }
 ]
 },
@@ -239,7 +239,7 @@
 "id":"4278075",
 "name":"Kevin Knox II",
 "season":2020,
-"similarity":27,
+"similarity":23,
 "seasons":[
 {
 "season":2019,
@@ -271,7 +271,7 @@
 "id":"4066218",
 "name":"Grant Williams",
 "season":2020,
-"similarity":25,
+"similarity":21,
 "seasons":[
 {
 "season":2020,

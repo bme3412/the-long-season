@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"4437244",
@@ -57,13 +57,13 @@
 "impact_season":-4.6,
 "war":-0.1,
 "proj_war":[
--3.8,
+-3.7,
 -0.4,
-2.9
+2.8
 ],
 "proj_gp":[
 74,
-77,
+76,
 79
 ],
 "proj_ppg":11.9,
@@ -72,23 +72,20 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"injury":{
-"status":"Day-To-Day",
-"return_date":"2026-12-07"
-},
+"injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0003,
-"team_3":0.0007,
-"any":0.0011
+"team_1":0.0,
+"team_2":0.0002,
+"team_3":0.0005,
+"any":0.0007
 },
 "dpoy":0.0,
 "all_def":{
 "team_1":0.002,
-"team_2":0.0036,
-"any":0.0056
+"team_2":0.0033,
+"any":0.0053
 },
 "roy":0.0,
 "all_rookie":{
@@ -98,8 +95,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0057,
-"any":0.0057
+"team_1":0.0054,
+"any":0.0054
 },
 "mip":0.0
 },
@@ -115,10 +112,10 @@
 "usage100":78,
 "ft_pct":19,
 "fg3a_rate":26,
-"fta_rate":56,
+"fta_rate":57,
 "ast100":60,
 "tov100":82,
-"dreb100":43,
+"dreb100":42,
 "oreb100":16,
 "blk100":44,
 "stl100":49
@@ -162,7 +159,7 @@
 "id":"6448",
 "name":"Brandon Knight",
 "season":2017,
-"similarity":53,
+"similarity":49,
 "seasons":[
 {
 "season":2016,
@@ -186,7 +183,7 @@
 "id":"3892818",
 "name":"Emmanuel Mudiay",
 "season":2019,
-"similarity":51,
+"similarity":47,
 "seasons":[
 {
 "season":2018,
@@ -210,7 +207,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2024,
-"similarity":47,
+"similarity":44,
 "seasons":[
 {
 "season":2023,
@@ -238,7 +235,7 @@
 "id":"4433218",
 "name":"Jaden Ivey",
 "season":2024,
-"similarity":47,
+"similarity":43,
 "seasons":[
 {
 "season":2023,
@@ -262,7 +259,7 @@
 "id":"4244",
 "name":"Lance Stephenson",
 "season":2016,
-"similarity":42,
+"similarity":38,
 "seasons":[
 {
 "season":2015,
@@ -290,7 +287,7 @@
 "id":"4066297",
 "name":"Josh Jackson",
 "season":2021,
-"similarity":41,
+"similarity":37,
 "seasons":[
 {
 "season":2020,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"5041939",
@@ -57,9 +57,9 @@
 "impact_season":5.1,
 "war":2.0,
 "proj_war":[
-3.6,
-7.4,
-11.4
+3.7,
+7.5,
+11.5
 ],
 "proj_gp":[
 74,
@@ -74,18 +74,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0041,
+"mvp":0.004,
 "all_nba":{
-"team_1":0.0806,
-"team_2":0.2493,
-"team_3":0.2269,
-"any":0.5568
+"team_1":0.0955,
+"team_2":0.274,
+"team_3":0.228,
+"any":0.5975
 },
 "dpoy":0.0001,
 "all_def":{
-"team_1":0.074,
-"team_2":0.1157,
-"any":0.1897
+"team_1":0.0724,
+"team_2":0.1136,
+"any":0.186
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.7326,
-"any":0.7326
+"team_1":0.7665,
+"any":0.7665
 },
-"mip":0.2938
+"mip":0.2973
 },
 "stocks100":4.3,
 "team_drtg":111.9,
@@ -110,7 +110,7 @@
 "percentiles":{
 "ts":57,
 "usage100":95,
-"ft_pct":80,
+"ft_pct":81,
 "fg3a_rate":19,
 "fta_rate":86,
 "ast100":92,
@@ -135,7 +135,7 @@
 "id":"3032977",
 "name":"Giannis Antetokounmpo",
 "season":2017,
-"similarity":14,
+"similarity":11,
 "seasons":[
 {
 "season":2016,
@@ -167,7 +167,7 @@
 "id":"3945274",
 "name":"Luka Doncic",
 "season":2025,
-"similarity":14,
+"similarity":11,
 "seasons":[
 {
 "season":2024,
@@ -191,7 +191,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2016,
-"similarity":8,
+"similarity":6,
 "seasons":[
 {
 "season":2015,
@@ -223,7 +223,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2015,
-"similarity":7,
+"similarity":5,
 "seasons":[
 {
 "season":2015,
@@ -251,7 +251,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2023,
-"similarity":7,
+"similarity":5,
 "seasons":[
 {
 "season":2022,
@@ -283,7 +283,7 @@
 "id":"4593803",
 "name":"Jalen Williams",
 "season":2025,
-"similarity":7,
+"similarity":5,
 "seasons":[
 {
 "season":2024,

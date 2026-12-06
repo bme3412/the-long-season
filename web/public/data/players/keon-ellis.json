@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"4702177",
@@ -58,12 +58,12 @@
 "war":0.5,
 "proj_war":[
 -0.7,
-1.7,
-4.1
+1.6,
+4.0
 ],
 "proj_gp":[
 74,
-76,
+77,
 79
 ],
 "proj_ppg":5.5,
@@ -78,14 +78,14 @@
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0,
-"any":0.0
+"team_3":0.0001,
+"any":0.0001
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0009,
-"team_2":0.0012,
-"any":0.0021
+"team_1":0.0014,
+"team_2":0.001,
+"any":0.0024
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +93,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0,
+"smoy":0.0001,
 "all_star":{
-"team_1":0.0006,
-"any":0.0006
+"team_1":0.0007,
+"any":0.0007
 },
 "mip":0.0001
 },
@@ -109,10 +109,10 @@
 "returning":true,
 "percentiles":{
 "ts":11,
-"usage100":4,
+"usage100":3,
 "ft_pct":16,
 "fg3a_rate":90,
-"fta_rate":17,
+"fta_rate":16,
 "ast100":46,
 "tov100":7,
 "dreb100":9,
@@ -153,7 +153,7 @@
 "id":"6468",
 "name":"Iman Shumpert",
 "season":2019,
-"similarity":52,
+"similarity":48,
 "seasons":[
 {
 "season":2018,
@@ -177,7 +177,7 @@
 "id":"4397020",
 "name":"Luguentz Dort",
 "season":2026,
-"similarity":39,
+"similarity":35,
 "seasons":[
 {
 "season":2025,
@@ -197,7 +197,7 @@
 "id":"3062679",
 "name":"Josh Hart",
 "season":2019,
-"similarity":39,
+"similarity":35,
 "seasons":[
 {
 "season":2018,
@@ -229,7 +229,7 @@
 "id":"3988",
 "name":"Danny Green",
 "season":2017,
-"similarity":30,
+"similarity":26,
 "seasons":[
 {
 "season":2016,
@@ -261,7 +261,7 @@
 "id":"4065663",
 "name":"Josh Okogie",
 "season":2026,
-"similarity":30,
+"similarity":26,
 "seasons":[
 {
 "season":2025,
@@ -281,7 +281,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2019,
-"similarity":30,
+"similarity":26,
 "seasons":[
 {
 "season":2019,

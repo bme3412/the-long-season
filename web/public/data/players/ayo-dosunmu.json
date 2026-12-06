@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"4397002",
@@ -59,7 +59,7 @@
 "proj_war":[
 0.9,
 4.6,
-8.4
+8.5
 ],
 "proj_gp":[
 78,
@@ -74,18 +74,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0011,
+"mvp":0.0016,
 "all_nba":{
-"team_1":0.0153,
-"team_2":0.095,
-"team_3":0.1515,
-"any":0.2618
+"team_1":0.0214,
+"team_2":0.1032,
+"team_3":0.1455,
+"any":0.2701
 },
-"dpoy":0.0005,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0416,
-"team_2":0.07,
-"any":0.1116
+"team_1":0.0431,
+"team_2":0.0741,
+"any":0.1172
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.4261,
-"any":0.4261
+"team_1":0.436,
+"any":0.436
 },
-"mip":0.0358
+"mip":0.0379
 },
 "stocks100":2.5,
 "team_drtg":104.2,
@@ -108,15 +108,15 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":73,
+"ts":75,
 "usage100":71,
 "ft_pct":76,
 "fg3a_rate":28,
-"fta_rate":20,
+"fta_rate":19,
 "ast100":60,
 "tov100":66,
 "dreb100":35,
-"oreb100":23,
+"oreb100":24,
 "blk100":20,
 "stl100":72
 },
@@ -159,7 +159,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2021,
-"similarity":56,
+"similarity":53,
 "seasons":[
 {
 "season":2020,
@@ -187,7 +187,7 @@
 "id":"4278039",
 "name":"Nickeil Alexander-Walker",
 "season":2026,
-"similarity":50,
+"similarity":46,
 "seasons":[
 {
 "season":2025,
@@ -207,7 +207,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2025,
-"similarity":50,
+"similarity":46,
 "seasons":[
 {
 "season":2024,
@@ -231,7 +231,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2020,
-"similarity":49,
+"similarity":45,
 "seasons":[
 {
 "season":2019,
@@ -263,7 +263,7 @@
 "id":"2990984",
 "name":"Buddy Hield",
 "season":2018,
-"similarity":47,
+"similarity":43,
 "seasons":[
 {
 "season":2017,
@@ -295,7 +295,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2020,
-"similarity":44,
+"similarity":41,
 "seasons":[
 {
 "season":2019,

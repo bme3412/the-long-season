@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"4871144",
@@ -74,18 +74,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.003,
+"mvp":0.0037,
 "all_nba":{
-"team_1":0.0284,
-"team_2":0.1412,
-"team_3":0.1991,
-"any":0.3687
+"team_1":0.0255,
+"team_2":0.149,
+"team_3":0.1965,
+"any":0.371
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0148,
-"team_2":0.0236,
-"any":0.0384
+"team_1":0.0134,
+"team_2":0.0238,
+"any":0.0372
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.6169,
-"any":0.6169
+"team_1":0.6137,
+"any":0.6137
 },
-"mip":0.0034
+"mip":0.0039
 },
 "stocks100":2.6,
 "team_drtg":110.7,
@@ -108,17 +108,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":78,
+"ts":77,
 "usage100":85,
-"ft_pct":27,
+"ft_pct":28,
 "fg3a_rate":11,
 "fta_rate":87,
-"ast100":95,
+"ast100":96,
 "tov100":78,
 "dreb100":81,
 "oreb100":89,
 "blk100":72,
-"stl100":25
+"stl100":26
 },
 "team_name":"Rockets",
 "team_color":"#CE1141",
@@ -159,7 +159,7 @@
 "id":"3112335",
 "name":"Nikola Jokic",
 "season":2020,
-"similarity":27,
+"similarity":23,
 "seasons":[
 {
 "season":2019,
@@ -191,7 +191,7 @@
 "id":"3032977",
 "name":"Giannis Antetokounmpo",
 "season":2021,
-"similarity":24,
+"similarity":20,
 "seasons":[
 {
 "season":2020,
@@ -223,7 +223,7 @@
 "id":"3155942",
 "name":"Domantas Sabonis",
 "season":2023,
-"similarity":18,
+"similarity":15,
 "seasons":[
 {
 "season":2022,
@@ -255,7 +255,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2020,
-"similarity":18,
+"similarity":15,
 "seasons":[
 {
 "season":2019,
@@ -287,7 +287,7 @@
 "id":"4065648",
 "name":"Jayson Tatum",
 "season":2024,
-"similarity":15,
+"similarity":12,
 "seasons":[
 {
 "season":2023,
@@ -307,7 +307,7 @@
 },
 {
 "season":2027,
-"war":2.7
+"war":2.9
 }
 ]
 },
@@ -315,7 +315,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2016,
-"similarity":13,
+"similarity":10,
 "seasons":[
 {
 "season":2015,

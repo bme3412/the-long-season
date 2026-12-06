@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"4066262",
@@ -59,12 +59,12 @@
 "proj_war":[
 -1.8,
 0.4,
-2.5
+2.6
 ],
 "proj_gp":[
-67,
+66,
 70,
-74
+73
 ],
 "proj_ppg":7.3,
 "min":300,
@@ -78,8 +78,8 @@
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0001,
-"any":0.0001
+"team_3":0.0,
+"any":0.0
 },
 "dpoy":0.0,
 "all_def":{
@@ -93,10 +93,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0007,
+"smoy":0.0002,
 "all_star":{
-"team_1":0.0005,
-"any":0.0005
+"team_1":0.0002,
+"any":0.0002
 },
 "mip":0.0
 },
@@ -183,7 +183,7 @@
 "id":"3102532",
 "name":"Vasilije Micic",
 "season":2024,
-"similarity":42,
+"similarity":38,
 "seasons":[
 {
 "season":2024,
@@ -199,7 +199,7 @@
 "id":"4237",
 "name":"John Wall",
 "season":2021,
-"similarity":38,
+"similarity":34,
 "seasons":[
 {
 "season":2021,
@@ -215,7 +215,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2022,
-"similarity":36,
+"similarity":32,
 "seasons":[
 {
 "season":2021,
@@ -247,7 +247,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2018,
-"similarity":30,
+"similarity":27,
 "seasons":[
 {
 "season":2017,
@@ -279,7 +279,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2016,
-"similarity":28,
+"similarity":24,
 "seasons":[
 {
 "season":2015,
@@ -311,7 +311,7 @@
 "id":"6454",
 "name":"Shelvin Mack",
 "season":2017,
-"similarity":27,
+"similarity":23,
 "seasons":[
 {
 "season":2016,

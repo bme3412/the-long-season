@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"4278594",
@@ -77,14 +77,14 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
-"team_3":0.0001,
-"any":0.0001
+"team_2":0.0001,
+"team_3":0.0006,
+"any":0.0007
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0035,
-"team_2":0.0059,
+"team_1":0.0038,
+"team_2":0.0056,
 "any":0.0094
 },
 "roy":0.0,
@@ -93,10 +93,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0011,
+"smoy":0.0016,
 "all_star":{
-"team_1":0.0014,
-"any":0.0014
+"team_1":0.0027,
+"any":0.0027
 },
 "mip":0.0
 },
@@ -165,7 +165,7 @@
 "id":"3191",
 "name":"Corey Brewer",
 "season":2015,
-"similarity":36,
+"similarity":32,
 "seasons":[
 {
 "season":2015,
@@ -193,7 +193,7 @@
 "id":"2751",
 "name":"Monta Ellis",
 "season":2016,
-"similarity":36,
+"similarity":32,
 "seasons":[
 {
 "season":2015,
@@ -213,7 +213,7 @@
 "id":"4066436",
 "name":"De'Anthony Melton",
 "season":2026,
-"similarity":35,
+"similarity":31,
 "seasons":[
 {
 "season":2025,
@@ -233,7 +233,7 @@
 "id":"4065697",
 "name":"Dennis Smith Jr.",
 "season":2024,
-"similarity":29,
+"similarity":25,
 "seasons":[
 {
 "season":2023,
@@ -249,7 +249,7 @@
 "id":"2991350",
 "name":"Alex Caruso",
 "season":2022,
-"similarity":27,
+"similarity":24,
 "seasons":[
 {
 "season":2021,
@@ -281,7 +281,7 @@
 "id":"2527963",
 "name":"Victor Oladipo",
 "season":2023,
-"similarity":26,
+"similarity":22,
 "seasons":[
 {
 "season":2022,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"4432639",
@@ -57,16 +57,16 @@
 "impact_season":3.2,
 "war":1.6,
 "proj_war":[
-2.2,
-5.6,
-9.1
+2.1,
+5.5,
+9.2
 ],
 "proj_gp":[
 78,
 80,
 81
 ],
-"proj_ppg":13.7,
+"proj_ppg":13.6,
 "min":712,
 "games_left":60,
 "max_gp":82,
@@ -74,18 +74,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0004,
+"mvp":0.0007,
 "all_nba":{
-"team_1":0.0038,
-"team_2":0.0295,
-"team_3":0.0555,
-"any":0.0888
+"team_1":0.0037,
+"team_2":0.0305,
+"team_3":0.0596,
+"any":0.0938
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0071,
+"team_1":0.007,
 "team_2":0.0126,
-"any":0.0197
+"any":0.0196
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2199,
-"any":0.2199
+"team_1":0.224,
+"any":0.224
 },
-"mip":0.0009
+"mip":0.001
 },
 "stocks100":2.3,
 "team_drtg":110.7,
@@ -111,8 +111,8 @@
 "ts":79,
 "usage100":42,
 "ft_pct":72,
-"fg3a_rate":59,
-"fta_rate":43,
+"fg3a_rate":60,
+"fta_rate":44,
 "ast100":20,
 "tov100":10,
 "dreb100":71,
@@ -153,7 +153,7 @@
 "id":"4066336",
 "name":"Lauri Markkanen",
 "season":2022,
-"similarity":50,
+"similarity":46,
 "seasons":[
 {
 "season":2021,
@@ -185,7 +185,7 @@
 "id":"4278104",
 "name":"Michael Porter Jr.",
 "season":2023,
-"similarity":48,
+"similarity":44,
 "seasons":[
 {
 "season":2022,
@@ -217,7 +217,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2018,
-"similarity":44,
+"similarity":40,
 "seasons":[
 {
 "season":2017,
@@ -249,7 +249,7 @@
 "id":"4278355",
 "name":"Obi Toppin",
 "season":2022,
-"similarity":39,
+"similarity":35,
 "seasons":[
 {
 "season":2021,
@@ -281,7 +281,7 @@
 "id":"4593125",
 "name":"Santi Aldama",
 "season":2025,
-"similarity":35,
+"similarity":31,
 "seasons":[
 {
 "season":2024,
@@ -305,7 +305,7 @@
 "id":"6426",
 "name":"Davis Bertans",
 "season":2018,
-"similarity":33,
+"similarity":29,
 "seasons":[
 {
 "season":2017,

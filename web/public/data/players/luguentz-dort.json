@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"4397020",
@@ -57,7 +57,7 @@
 "impact_season":-1.2,
 "war":0.3,
 "proj_war":[
--2.0,
+-2.1,
 1.1,
 4.2
 ],
@@ -80,15 +80,15 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0005,
-"team_3":0.001,
-"any":0.0015
+"team_2":0.001,
+"team_3":0.002,
+"any":0.003
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0143,
-"team_2":0.0257,
-"any":0.04
+"team_1":0.0171,
+"team_2":0.0261,
+"any":0.0432
 },
 "roy":0.0,
 "all_rookie":{
@@ -96,12 +96,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0028,
+"smoy":0.0042,
 "all_star":{
-"team_1":0.01,
-"any":0.01
+"team_1":0.0133,
+"any":0.0133
 },
-"mip":0.001
+"mip":0.0016
 },
 "stocks100":2.7,
 "team_drtg":107.9,
@@ -113,15 +113,15 @@
 "percentiles":{
 "ts":21,
 "usage100":37,
-"ft_pct":52,
-"fg3a_rate":71,
-"fta_rate":49,
+"ft_pct":53,
+"fg3a_rate":72,
+"fta_rate":51,
 "ast100":11,
 "tov100":18,
 "dreb100":10,
-"oreb100":60,
+"oreb100":61,
 "blk100":14,
-"stl100":83
+"stl100":84
 },
 "team_name":"Hawks",
 "team_color":"#C8102E",
@@ -174,7 +174,7 @@
 "id":"4065663",
 "name":"Josh Okogie",
 "season":2026,
-"similarity":68,
+"similarity":65,
 "seasons":[
 {
 "season":2025,
@@ -194,7 +194,7 @@
 "id":"2999547",
 "name":"Gary Harris",
 "season":2020,
-"similarity":52,
+"similarity":48,
 "seasons":[
 {
 "season":2019,
@@ -226,7 +226,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2019,
-"similarity":51,
+"similarity":48,
 "seasons":[
 {
 "season":2019,
@@ -254,7 +254,7 @@
 "id":"2581018",
 "name":"Kentavious Caldwell-Pope",
 "season":2022,
-"similarity":48,
+"similarity":44,
 "seasons":[
 {
 "season":2021,
@@ -286,7 +286,7 @@
 "id":"2488958",
 "name":"Solomon Hill",
 "season":2020,
-"similarity":43,
+"similarity":39,
 "seasons":[
 {
 "season":2019,
@@ -310,7 +310,7 @@
 "id":"4003",
 "name":"Jodie Meeks",
 "season":2015,
-"similarity":43,
+"similarity":39,
 "seasons":[
 {
 "season":2015,

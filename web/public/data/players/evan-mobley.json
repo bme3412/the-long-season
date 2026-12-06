@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"4432158",
@@ -66,7 +66,7 @@
 49,
 54
 ],
-"proj_ppg":14.6,
+"proj_ppg":14.7,
 "min":385,
 "games_left":60,
 "max_gp":72,
@@ -98,8 +98,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0225,
-"any":0.0225
+"team_1":0.0231,
+"any":0.0231
 },
 "mip":0.0
 },
@@ -111,7 +111,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":88,
+"ts":87,
 "usage100":53,
 "ft_pct":10,
 "fg3a_rate":26,
@@ -120,7 +120,7 @@
 "tov100":31,
 "dreb100":76,
 "oreb100":75,
-"blk100":82,
+"blk100":81,
 "stl100":8
 },
 "team_name":"Cavaliers",
@@ -162,7 +162,7 @@
 "id":"4278355",
 "name":"Obi Toppin",
 "season":2022,
-"similarity":43,
+"similarity":40,
 "seasons":[
 {
 "season":2021,
@@ -194,7 +194,7 @@
 "id":"3908845",
 "name":"John Collins",
 "season":2022,
-"similarity":40,
+"similarity":36,
 "seasons":[
 {
 "season":2021,
@@ -226,7 +226,7 @@
 "id":"3934723",
 "name":"Thomas Bryant",
 "season":2020,
-"similarity":40,
+"similarity":36,
 "seasons":[
 {
 "season":2019,
@@ -258,7 +258,7 @@
 "id":"4277951",
 "name":"Luka Garza",
 "season":2026,
-"similarity":39,
+"similarity":35,
 "seasons":[
 {
 "season":2025,
@@ -278,7 +278,7 @@
 "id":"4277847",
 "name":"Wendell Carter Jr.",
 "season":2024,
-"similarity":39,
+"similarity":35,
 "seasons":[
 {
 "season":2023,
@@ -306,7 +306,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2023,
-"similarity":36,
+"similarity":32,
 "seasons":[
 {
 "season":2022,

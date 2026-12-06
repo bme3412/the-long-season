@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"3202",
@@ -59,7 +59,7 @@
 "proj_war":[
 1.0,
 4.7,
-8.5
+8.4
 ],
 "proj_gp":[
 78,
@@ -74,18 +74,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.002,
+"mvp":0.0022,
 "all_nba":{
-"team_1":0.0619,
-"team_2":0.2526,
-"team_3":0.2447,
-"any":0.5592
+"team_1":0.0672,
+"team_2":0.2487,
+"team_3":0.2495,
+"any":0.5654
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0069,
-"team_2":0.0104,
-"any":0.0173
+"team_1":0.0061,
+"team_2":0.0118,
+"any":0.0179
 },
 "roy":0.0,
 "all_rookie":{
@@ -98,7 +98,7 @@
 "team_1":0.7103,
 "any":0.7103
 },
-"mip":0.0003
+"mip":0.0001
 },
 "stocks100":1.9,
 "team_drtg":110.7,
@@ -111,9 +111,9 @@
 "ts":92,
 "usage100":81,
 "ft_pct":84,
-"fg3a_rate":22,
+"fg3a_rate":21,
 "fta_rate":95,
-"ast100":63,
+"ast100":64,
 "tov100":84,
 "dreb100":72,
 "oreb100":2,
@@ -195,7 +195,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2023,
-"similarity":5,
+"similarity":3,
 "seasons":[
 {
 "season":2022,
@@ -215,7 +215,7 @@
 "id":"3059318",
 "name":"Joel Embiid",
 "season":2026,
-"similarity":3,
+"similarity":2,
 "seasons":[
 {
 "season":2025,
@@ -235,7 +235,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2026,
-"similarity":3,
+"similarity":2,
 "seasons":[
 {
 "season":2025,
@@ -283,7 +283,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2026,
-"similarity":2,
+"similarity":1,
 "seasons":[
 {
 "season":2025,
@@ -303,7 +303,7 @@
 "id":"1966",
 "name":"LeBron James",
 "season":2026,
-"similarity":2,
+"similarity":1,
 "seasons":[
 {
 "season":2025,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"4396971",
@@ -57,13 +57,13 @@
 "impact_season":-2.7,
 "war":0.6,
 "proj_war":[
--1.7,
+-1.8,
 2.3,
 6.3
 ],
 "proj_gp":[
 77,
-79,
+80,
 81
 ],
 "proj_ppg":15.9,
@@ -76,16 +76,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0011,
-"team_3":0.0043,
-"any":0.0056
+"team_1":0.0,
+"team_2":0.0018,
+"team_3":0.0039,
+"any":0.0057
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0055,
-"team_2":0.0099,
-"any":0.0154
+"team_1":0.0061,
+"team_2":0.0107,
+"any":0.0168
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0406,
-"any":0.0406
+"team_1":0.0359,
+"any":0.0359
 },
-"mip":0.0037
+"mip":0.0034
 },
 "stocks100":2.3,
 "team_drtg":113.8,
@@ -111,14 +111,14 @@
 "ts":5,
 "usage100":94,
 "ft_pct":33,
-"fg3a_rate":38,
+"fg3a_rate":39,
 "fta_rate":37,
-"ast100":36,
+"ast100":35,
 "tov100":82,
 "dreb100":90,
 "oreb100":49,
 "blk100":58,
-"stl100":35
+"stl100":36
 },
 "team_name":"Hornets",
 "team_color":"#1D1160",
@@ -171,7 +171,7 @@
 "id":"6461",
 "name":"Markieff Morris",
 "season":2016,
-"similarity":45,
+"similarity":41,
 "seasons":[
 {
 "season":2015,
@@ -203,7 +203,7 @@
 "id":"4397885",
 "name":"Dalano Banton",
 "season":2024,
-"similarity":35,
+"similarity":31,
 "seasons":[
 {
 "season":2023,
@@ -227,7 +227,7 @@
 "id":"3134907",
 "name":"Kyle Kuzma",
 "season":2023,
-"similarity":33,
+"similarity":29,
 "seasons":[
 {
 "season":2022,
@@ -259,7 +259,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2022,
-"similarity":31,
+"similarity":27,
 "seasons":[
 {
 "season":2021,
@@ -291,7 +291,7 @@
 "id":"3032978",
 "name":"Dario Saric",
 "season":2017,
-"similarity":30,
+"similarity":26,
 "seasons":[
 {
 "season":2017,
@@ -319,7 +319,7 @@
 "id":"4244",
 "name":"Lance Stephenson",
 "season":2018,
-"similarity":25,
+"similarity":21,
 "seasons":[
 {
 "season":2017,

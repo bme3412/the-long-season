@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"4395651",
@@ -59,7 +59,7 @@
 "proj_war":[
 -1.4,
 1.2,
-3.9
+3.8
 ],
 "proj_gp":[
 52,
@@ -83,9 +83,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0,
+"team_1":0.0001,
 "team_2":0.0001,
-"any":0.0001
+"any":0.0002
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,8 +95,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0031,
-"any":0.0031
+"team_1":0.0017,
+"any":0.0017
 },
 "mip":0.0
 },
@@ -108,16 +108,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":33,
+"ts":32,
 "usage100":99,
-"ft_pct":90,
+"ft_pct":91,
 "fg3a_rate":54,
 "fta_rate":57,
 "ast100":85,
 "tov100":97,
-"dreb100":23,
+"dreb100":22,
 "oreb100":28,
-"blk100":52,
+"blk100":53,
 "stl100":42
 },
 "team_name":"Hornets",
@@ -171,7 +171,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2020,
-"similarity":54,
+"similarity":50,
 "seasons":[
 {
 "season":2019,
@@ -203,7 +203,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2020,
-"similarity":52,
+"similarity":49,
 "seasons":[
 {
 "season":2019,
@@ -235,7 +235,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2020,
-"similarity":43,
+"similarity":39,
 "seasons":[
 {
 "season":2019,
@@ -267,7 +267,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2025,
-"similarity":37,
+"similarity":33,
 "seasons":[
 {
 "season":2024,
@@ -291,7 +291,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2024,
-"similarity":34,
+"similarity":30,
 "seasons":[
 {
 "season":2023,
@@ -319,7 +319,7 @@
 "id":"4279888",
 "name":"Ja Morant",
 "season":2025,
-"similarity":33,
+"similarity":29,
 "seasons":[
 {
 "season":2024,
@@ -335,7 +335,7 @@
 },
 {
 "season":2027,
-"war":0.1
+"war":0.3
 }
 ]
 }

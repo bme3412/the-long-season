@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"3136196",
@@ -57,16 +57,16 @@
 "impact_season":2.7,
 "war":0.8,
 "proj_war":[
-0.2,
-2.9,
+0.3,
+3.0,
 5.7
 ],
 "proj_gp":[
 78,
 80,
-82
+81
 ],
-"proj_ppg":7.4,
+"proj_ppg":7.3,
 "min":450,
 "games_left":59,
 "max_gp":82,
@@ -76,16 +76,16 @@
 "awards":{
 "mvp":0.0001,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0003,
-"team_3":0.0017,
-"any":0.0021
+"team_1":0.0002,
+"team_2":0.0006,
+"team_3":0.0022,
+"any":0.003
 },
 "dpoy":0.0001,
 "all_def":{
-"team_1":0.0014,
-"team_2":0.0034,
-"any":0.0048
+"team_1":0.0022,
+"team_2":0.0038,
+"any":0.006
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,8 +95,8 @@
 },
 "smoy":0.0004,
 "all_star":{
-"team_1":0.0139,
-"any":0.0139
+"team_1":0.0146,
+"any":0.0146
 },
 "mip":0.0
 },
@@ -115,7 +115,7 @@
 "fta_rate":73,
 "ast100":23,
 "tov100":10,
-"dreb100":77,
+"dreb100":76,
 "oreb100":67,
 "blk100":38,
 "stl100":8
@@ -189,7 +189,7 @@
 "id":"2797",
 "name":"Marvin Williams",
 "season":2018,
-"similarity":41,
+"similarity":37,
 "seasons":[
 {
 "season":2017,
@@ -213,7 +213,7 @@
 "id":"3412",
 "name":"Ryan Anderson",
 "season":2018,
-"similarity":36,
+"similarity":32,
 "seasons":[
 {
 "season":2017,
@@ -237,7 +237,7 @@
 "id":"3998",
 "name":"Jonas Jerebko",
 "season":2019,
-"similarity":35,
+"similarity":31,
 "seasons":[
 {
 "season":2018,
@@ -253,7 +253,7 @@
 "id":"3276",
 "name":"Anthony Tolliver",
 "season":2018,
-"similarity":32,
+"similarity":28,
 "seasons":[
 {
 "season":2017,
@@ -281,7 +281,7 @@
 "id":"4248",
 "name":"Al-Farouq Aminu",
 "season":2019,
-"similarity":31,
+"similarity":27,
 "seasons":[
 {
 "season":2018,
@@ -305,7 +305,7 @@
 "id":"3428",
 "name":"Danilo Gallinari",
 "season":2021,
-"similarity":30,
+"similarity":26,
 "seasons":[
 {
 "season":2020,

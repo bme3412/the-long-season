@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"4712849",
@@ -76,16 +76,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0006,
-"team_3":0.002,
-"any":0.0026
+"team_1":0.0002,
+"team_2":0.001,
+"team_3":0.0017,
+"any":0.0029
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.018,
-"team_2":0.0309,
-"any":0.0489
+"team_1":0.0186,
+"team_2":0.0319,
+"any":0.0505
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0152,
-"any":0.0152
+"team_1":0.0163,
+"any":0.0163
 },
-"mip":0.0003
+"mip":0.0005
 },
 "stocks100":3.6,
 "team_drtg":111.6,
@@ -108,7 +108,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":28,
+"ts":27,
 "usage100":74,
 "ft_pct":23,
 "fg3a_rate":34,
@@ -147,7 +147,7 @@
 "id":"2991043",
 "name":"Caris LeVert",
 "season":2018,
-"similarity":37,
+"similarity":33,
 "seasons":[
 {
 "season":2017,
@@ -179,7 +179,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2025,
-"similarity":35,
+"similarity":31,
 "seasons":[
 {
 "season":2024,
@@ -203,7 +203,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2025,
-"similarity":32,
+"similarity":28,
 "seasons":[
 {
 "season":2025,
@@ -223,7 +223,7 @@
 "id":"4396991",
 "name":"Talen Horton-Tucker",
 "season":2021,
-"similarity":29,
+"similarity":25,
 "seasons":[
 {
 "season":2020,
@@ -255,7 +255,7 @@
 "id":"5174563",
 "name":"Kyshawn George",
 "season":2026,
-"similarity":25,
+"similarity":22,
 "seasons":[
 {
 "season":2025,
@@ -275,7 +275,7 @@
 "id":"4432848",
 "name":"Jaime Jaquez Jr.",
 "season":2025,
-"similarity":24,
+"similarity":21,
 "seasons":[
 {
 "season":2024,

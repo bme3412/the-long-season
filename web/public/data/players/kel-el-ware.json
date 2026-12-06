@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"5105623",
@@ -77,15 +77,15 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0002,
-"team_3":0.0003,
-"any":0.0005
+"team_2":0.0003,
+"team_3":0.0006,
+"any":0.0009
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0045,
-"team_2":0.0071,
-"any":0.0116
+"team_1":0.0028,
+"team_2":0.0073,
+"any":0.0101
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +93,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.008,
+"smoy":0.0064,
 "all_star":{
-"team_1":0.0057,
-"any":0.0057
+"team_1":0.0051,
+"any":0.0051
 },
 "mip":0.0002
 },
@@ -109,14 +109,14 @@
 "returning":true,
 "percentiles":{
 "ts":48,
-"usage100":67,
+"usage100":66,
 "ft_pct":47,
 "fg3a_rate":23,
-"fta_rate":46,
+"fta_rate":47,
 "ast100":18,
 "tov100":53,
 "dreb100":90,
-"oreb100":98,
+"oreb100":97,
 "blk100":96,
 "stl100":55
 },
@@ -141,7 +141,7 @@
 "id":"5160992",
 "name":"Alex Sarr",
 "season":2026,
-"similarity":34,
+"similarity":30,
 "seasons":[
 {
 "season":2025,
@@ -161,7 +161,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2016,
-"similarity":31,
+"similarity":27,
 "seasons":[
 {
 "season":2016,
@@ -189,7 +189,7 @@
 "id":"3133628",
 "name":"Myles Turner",
 "season":2018,
-"similarity":28,
+"similarity":24,
 "seasons":[
 {
 "season":2017,
@@ -221,7 +221,7 @@
 "id":"3102531",
 "name":"Kristaps Porzingis",
 "season":2016,
-"similarity":28,
+"similarity":24,
 "seasons":[
 {
 "season":2016,
@@ -245,7 +245,7 @@
 "id":"4432158",
 "name":"Evan Mobley",
 "season":2024,
-"similarity":28,
+"similarity":24,
 "seasons":[
 {
 "season":2023,
@@ -273,7 +273,7 @@
 "id":"4396971",
 "name":"Naz Reid",
 "season":2022,
-"similarity":26,
+"similarity":23,
 "seasons":[
 {
 "season":2021,

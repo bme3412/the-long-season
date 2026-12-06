@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"5175737",
@@ -57,9 +57,9 @@
 "impact_season":-1.9,
 "war":0.1,
 "proj_war":[
--3.4,
+-3.5,
 0.4,
-4.2
+4.3
 ],
 "proj_gp":[
 77,
@@ -76,27 +76,27 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0039,
-"team_3":0.0057,
-"any":0.0097
+"team_1":0.0006,
+"team_2":0.0036,
+"team_3":0.0091,
+"any":0.0133
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0115,
-"team_2":0.0183,
-"any":0.0298
+"team_1":0.0128,
+"team_2":0.0213,
+"any":0.0341
 },
-"roy":0.1082,
+"roy":0.1101,
 "all_rookie":{
-"team_1":0.7407,
-"team_2":0.2149,
-"any":0.9556
+"team_1":0.7448,
+"team_2":0.2073,
+"any":0.9521
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0535,
-"any":0.0535
+"team_1":0.0594,
+"any":0.0594
 },
 "mip":0.0
 },
@@ -115,7 +115,7 @@
 "fta_rate":81,
 "ast100":62,
 "tov100":94,
-"dreb100":68,
+"dreb100":67,
 "oreb100":86,
 "blk100":64,
 "stl100":49
@@ -128,7 +128,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2020,
-"similarity":37,
+"similarity":33,
 "seasons":[
 {
 "season":2019,
@@ -160,7 +160,7 @@
 "id":"4683021",
 "name":"Deni Avdija",
 "season":2025,
-"similarity":33,
+"similarity":29,
 "seasons":[
 {
 "season":2024,
@@ -176,7 +176,7 @@
 },
 {
 "season":2027,
-"war":2.3
+"war":2.4
 }
 ]
 },
@@ -184,7 +184,7 @@
 "id":"4066650",
 "name":"Zach Collins",
 "season":2023,
-"similarity":31,
+"similarity":28,
 "seasons":[
 {
 "season":2022,
@@ -216,7 +216,7 @@
 "id":"3056600",
 "name":"Jabari Parker",
 "season":2019,
-"similarity":30,
+"similarity":26,
 "seasons":[
 {
 "season":2018,
@@ -244,7 +244,7 @@
 "id":"3913176",
 "name":"Brandon Ingram",
 "season":2020,
-"similarity":30,
+"similarity":26,
 "seasons":[
 {
 "season":2019,
@@ -276,7 +276,7 @@
 "id":"5174563",
 "name":"Kyshawn George",
 "season":2026,
-"similarity":28,
+"similarity":24,
 "seasons":[
 {
 "season":2025,

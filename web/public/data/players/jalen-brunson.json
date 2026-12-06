@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"3934672",
@@ -57,9 +57,9 @@
 "impact_season":2.0,
 "war":2.0,
 "proj_war":[
-3.2,
-7.1,
-11.3
+3.4,
+7.2,
+11.2
 ],
 "proj_gp":[
 78,
@@ -74,18 +74,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0078,
+"mvp":0.0065,
 "all_nba":{
-"team_1":0.279,
-"team_2":0.4181,
-"team_3":0.1837,
-"any":0.8808
+"team_1":0.2385,
+"team_2":0.405,
+"team_3":0.1945,
+"any":0.838
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0105,
-"team_2":0.0203,
-"any":0.0308
+"team_1":0.0134,
+"team_2":0.0223,
+"any":0.0357
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.9264,
-"any":0.9264
+"team_1":0.9028,
+"any":0.9028
 },
-"mip":0.0016
+"mip":0.0017
 },
 "stocks100":1.5,
 "team_drtg":108.5,
@@ -110,15 +110,15 @@
 "percentiles":{
 "ts":23,
 "usage100":97,
-"ft_pct":61,
-"fg3a_rate":24,
+"ft_pct":62,
+"fg3a_rate":25,
 "fta_rate":61,
 "ast100":87,
-"tov100":56,
+"tov100":57,
 "dreb100":10,
 "oreb100":13,
 "blk100":20,
-"stl100":17
+"stl100":16
 },
 "team_name":"Knicks",
 "team_color":"#006BB6",
@@ -177,7 +177,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2022,
-"similarity":43,
+"similarity":39,
 "seasons":[
 {
 "season":2021,
@@ -205,7 +205,7 @@
 "id":"3074752",
 "name":"Terry Rozier",
 "season":2024,
-"similarity":42,
+"similarity":38,
 "seasons":[
 {
 "season":2023,
@@ -225,7 +225,7 @@
 "id":"2566769",
 "name":"Malcolm Brogdon",
 "season":2022,
-"similarity":41,
+"similarity":37,
 "seasons":[
 {
 "season":2021,
@@ -253,7 +253,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2019,
-"similarity":37,
+"similarity":33,
 "seasons":[
 {
 "season":2018,
@@ -285,7 +285,7 @@
 "id":"2490149",
 "name":"CJ McCollum",
 "season":2022,
-"similarity":37,
+"similarity":33,
 "seasons":[
 {
 "season":2021,
@@ -317,7 +317,7 @@
 "id":"3456",
 "name":"Derrick Rose",
 "season":2019,
-"similarity":35,
+"similarity":31,
 "seasons":[
 {
 "season":2018,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"4278073",
@@ -57,9 +57,9 @@
 "impact_season":4.6,
 "war":3.7,
 "proj_war":[
-9.7,
+9.6,
 13.6,
-17.8
+17.9
 ],
 "proj_gp":[
 74,
@@ -74,18 +74,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.1216,
+"mvp":0.1067,
 "all_nba":{
-"team_1":0.9289,
-"team_2":0.0675,
-"team_3":0.0032,
-"any":0.9996
+"team_1":0.9088,
+"team_2":0.0841,
+"team_3":0.0061,
+"any":0.999
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0209,
-"team_2":0.0387,
-"any":0.0596
+"team_1":0.0205,
+"team_2":0.037,
+"any":0.0575
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.9994,
-"any":0.9994
+"team_1":0.9979,
+"any":0.9979
 },
-"mip":0.0139
+"mip":0.0115
 },
 "stocks100":2.4,
 "team_drtg":110.2,
@@ -112,10 +112,10 @@
 "usage100":99,
 "ft_pct":66,
 "fg3a_rate":18,
-"fta_rate":72,
+"fta_rate":73,
 "ast100":78,
 "tov100":62,
-"dreb100":34,
+"dreb100":33,
 "oreb100":13,
 "blk100":68,
 "stl100":20
@@ -177,7 +177,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2024,
-"similarity":28,
+"similarity":25,
 "seasons":[
 {
 "season":2023,
@@ -205,7 +205,7 @@
 "id":"3934672",
 "name":"Jalen Brunson",
 "season":2024,
-"similarity":28,
+"similarity":24,
 "seasons":[
 {
 "season":2023,
@@ -233,7 +233,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2017,
-"similarity":20,
+"similarity":17,
 "seasons":[
 {
 "season":2016,
@@ -265,7 +265,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2026,
-"similarity":19,
+"similarity":16,
 "seasons":[
 {
 "season":2025,
@@ -285,7 +285,7 @@
 "id":"4249",
 "name":"Gordon Hayward",
 "season":2017,
-"similarity":19,
+"similarity":16,
 "seasons":[
 {
 "season":2016,
@@ -317,7 +317,7 @@
 "id":"4065648",
 "name":"Jayson Tatum",
 "season":2024,
-"similarity":17,
+"similarity":14,
 "seasons":[
 {
 "season":2023,
@@ -337,7 +337,7 @@
 },
 {
 "season":2027,
-"war":2.7
+"war":2.9
 }
 ]
 }

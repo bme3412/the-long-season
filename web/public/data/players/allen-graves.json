@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:43:56.416616+00:00",
+"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__c1e29d808b__99add838cc",
-"team_run":"2026-12-06T1735Z__259a1639e0__8d38fdd9d5"
+"run_id":"2026-12-06__44bb46821f__99add838cc",
+"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
 },
 "player":{
 "id":"5149115",
@@ -57,9 +57,9 @@
 "impact_season":1.5,
 "war":0.4,
 "proj_war":[
--1.5,
-1.7,
-4.8
+-1.4,
+1.6,
+4.9
 ],
 "proj_gp":[
 77,
@@ -77,26 +77,26 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
-"team_3":0.0005,
-"any":0.0005
+"team_2":0.0002,
+"team_3":0.0004,
+"any":0.0006
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0022,
+"team_1":0.0025,
 "team_2":0.0044,
-"any":0.0066
+"any":0.0069
 },
-"roy":0.0037,
+"roy":0.0049,
 "all_rookie":{
-"team_1":0.1917,
-"team_2":0.3899,
-"any":0.5816
+"team_1":0.2008,
+"team_2":0.3743,
+"any":0.5751
 },
 "smoy":0.0011,
 "all_star":{
-"team_1":0.0062,
-"any":0.0062
+"team_1":0.0056,
+"any":0.0056
 },
 "mip":0.0
 },
@@ -108,16 +108,16 @@
 "rookie":true,
 "returning":false,
 "percentiles":{
-"ts":59,
+"ts":60,
 "usage100":16,
-"ft_pct":29,
+"ft_pct":30,
 "fg3a_rate":65,
-"fta_rate":52,
+"fta_rate":53,
 "ast100":8,
 "tov100":2,
 "dreb100":24,
 "oreb100":92,
-"blk100":52,
+"blk100":53,
 "stl100":80
 },
 "team_name":"Raptors",
@@ -128,7 +128,7 @@
 "id":"4683689",
 "name":"Jordan Walsh",
 "season":2026,
-"similarity":49,
+"similarity":45,
 "seasons":[
 {
 "season":2025,
@@ -140,7 +140,7 @@
 },
 {
 "season":2027,
-"war":0.3
+"war":0.6
 }
 ]
 },
@@ -148,7 +148,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2020,
-"similarity":48,
+"similarity":44,
 "seasons":[
 {
 "season":2019,
@@ -180,7 +180,7 @@
 "id":"2594922",
 "name":"Otto Porter Jr.",
 "season":2016,
-"similarity":47,
+"similarity":43,
 "seasons":[
 {
 "season":2015,
@@ -212,7 +212,7 @@
 "id":"3936099",
 "name":"Derrick Jones Jr.",
 "season":2020,
-"similarity":43,
+"similarity":39,
 "seasons":[
 {
 "season":2019,
@@ -244,7 +244,7 @@
 "id":"3062679",
 "name":"Josh Hart",
 "season":2018,
-"similarity":38,
+"similarity":34,
 "seasons":[
 {
 "season":2018,
@@ -272,7 +272,7 @@
 "id":"4684272",
 "name":"Ja'Kobe Walter",
 "season":2026,
-"similarity":35,
+"similarity":31,
 "seasons":[
 {
 "season":2025,
