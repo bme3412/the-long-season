@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -57,7 +57,7 @@
 "proj_war":[
 -3.4,
 -0.9,
-1.6
+1.5
 ],
 "proj_gp":[
 74,
@@ -75,11 +75,32 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0001,
-"team_3":0.0001,
+"team_2":0.0,
+"team_3":0.0002,
 "any":0.0002
-}
 },
+"dpoy":0.0,
+"all_def":{
+"team_1":0.0002,
+"team_2":0.0005,
+"any":0.0007
+},
+"roy":0.0002,
+"all_rookie":{
+"team_1":0.0213,
+"team_2":0.096,
+"any":0.1173
+},
+"smoy":0.0001,
+"mip":0.0
+},
+"stocks100":2.1,
+"team_drtg":111.9,
+"d_ppg":0.0,
+"d_impact":0.0,
+"bench_share":1.0,
+"rookie":true,
+"returning":false,
 "percentiles":{
 "ts":13,
 "usage100":45,
@@ -101,7 +122,7 @@
 "id":"4610139",
 "name":"Jeremy Sochan",
 "season":2023,
-"similarity":46,
+"similarity":48,
 "seasons":[
 {
 "season":2023,
@@ -125,7 +146,7 @@
 "id":"4066297",
 "name":"Josh Jackson",
 "season":2019,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2018,
@@ -153,7 +174,7 @@
 "id":"4066392",
 "name":"Isaiah Roby",
 "season":2021,
-"similarity":31,
+"similarity":33,
 "seasons":[
 {
 "season":2020,
@@ -177,7 +198,7 @@
 "id":"4395625",
 "name":"RJ Barrett",
 "season":2020,
-"similarity":24,
+"similarity":26,
 "seasons":[
 {
 "season":2020,
@@ -205,7 +226,7 @@
 "id":"5104155",
 "name":"Bilal Coulibaly",
 "season":2025,
-"similarity":22,
+"similarity":24,
 "seasons":[
 {
 "season":2024,
@@ -229,7 +250,7 @@
 "id":"4423545",
 "name":"Darius Bazley",
 "season":2021,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2020,

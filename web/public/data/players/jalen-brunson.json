@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -57,7 +57,7 @@
 "proj_war":[
 3.3,
 7.2,
-11.2
+11.3
 ],
 "proj_gp":[
 78,
@@ -72,14 +72,35 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0068,
+"mvp":0.0097,
 "all_nba":{
-"team_1":0.2915,
-"team_2":0.4317,
-"team_3":0.172,
-"any":0.8952
-}
+"team_1":0.3027,
+"team_2":0.4238,
+"team_3":0.1673,
+"any":0.8938
 },
+"dpoy":0.0001,
+"all_def":{
+"team_1":0.0124,
+"team_2":0.0224,
+"any":0.0348
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0,
+"mip":0.002
+},
+"stocks100":1.5,
+"team_drtg":108.5,
+"d_ppg":-0.7,
+"d_impact":-0.9,
+"bench_share":0.0,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":23,
 "usage100":97,
@@ -150,7 +171,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2022,
-"similarity":41,
+"similarity":43,
 "seasons":[
 {
 "season":2021,
@@ -178,7 +199,7 @@
 "id":"3074752",
 "name":"Terry Rozier",
 "season":2024,
-"similarity":40,
+"similarity":43,
 "seasons":[
 {
 "season":2023,
@@ -198,7 +219,7 @@
 "id":"2566769",
 "name":"Malcolm Brogdon",
 "season":2022,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2021,
@@ -226,7 +247,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2019,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2018,
@@ -258,7 +279,7 @@
 "id":"2490149",
 "name":"CJ McCollum",
 "season":2022,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2021,
@@ -290,7 +311,7 @@
 "id":"3456",
 "name":"Derrick Rose",
 "season":2019,
-"similarity":33,
+"similarity":36,
 "seasons":[
 {
 "season":2018,

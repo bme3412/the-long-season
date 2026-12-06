@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,7 +55,7 @@
 "impact_season":2.7,
 "war":0.8,
 "proj_war":[
-0.3,
+0.2,
 2.9,
 5.7
 ],
@@ -72,14 +72,35 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0006,
-"team_3":0.0017,
-"any":0.0023
-}
+"team_1":0.0001,
+"team_2":0.0009,
+"team_3":0.0018,
+"any":0.0028
 },
+"dpoy":0.0,
+"all_def":{
+"team_1":0.0023,
+"team_2":0.0035,
+"any":0.0058
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0004,
+"mip":0.0
+},
+"stocks100":1.6,
+"team_drtg":104.2,
+"d_ppg":0.0,
+"d_impact":0.0,
+"bench_share":1.0,
+"rookie":false,
+"returning":false,
 "percentiles":{
 "ts":65,
 "usage100":10,
@@ -162,7 +183,7 @@
 "id":"2797",
 "name":"Marvin Williams",
 "season":2018,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2017,
@@ -186,7 +207,7 @@
 "id":"3412",
 "name":"Ryan Anderson",
 "season":2018,
-"similarity":34,
+"similarity":37,
 "seasons":[
 {
 "season":2017,
@@ -210,7 +231,7 @@
 "id":"3998",
 "name":"Jonas Jerebko",
 "season":2019,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2018,
@@ -226,7 +247,7 @@
 "id":"3276",
 "name":"Anthony Tolliver",
 "season":2018,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2017,
@@ -254,7 +275,7 @@
 "id":"4248",
 "name":"Al-Farouq Aminu",
 "season":2019,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2018,
@@ -278,7 +299,7 @@
 "id":"3428",
 "name":"Danilo Gallinari",
 "season":2021,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2020,

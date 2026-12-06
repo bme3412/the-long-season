@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,8 +55,8 @@
 "impact_season":1.5,
 "war":0.7,
 "proj_war":[
--0.6,
-2.9,
+-0.7,
+2.8,
 6.5
 ],
 "proj_gp":[
@@ -74,12 +74,33 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0023,
-"team_3":0.0043,
-"any":0.0067
-}
+"team_1":0.0002,
+"team_2":0.0024,
+"team_3":0.0042,
+"any":0.0068
 },
+"dpoy":0.0,
+"all_def":{
+"team_1":0.002,
+"team_2":0.0039,
+"any":0.0059
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0859,
+"mip":0.0098
+},
+"stocks100":1.2,
+"team_drtg":111.6,
+"d_ppg":4.9,
+"d_impact":1.6,
+"bench_share":0.89,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":92,
 "usage100":44,
@@ -114,7 +135,7 @@
 "id":"3157465",
 "name":"Duncan Robinson",
 "season":2020,
-"similarity":72,
+"similarity":73,
 "seasons":[
 {
 "season":2019,
@@ -146,7 +167,7 @@
 "id":"4065778",
 "name":"Max Strus",
 "season":2022,
-"similarity":52,
+"similarity":54,
 "seasons":[
 {
 "season":2021,
@@ -178,7 +199,7 @@
 "id":"4065804",
 "name":"Sam Hauser",
 "season":2023,
-"similarity":46,
+"similarity":48,
 "seasons":[
 {
 "season":2022,
@@ -210,7 +231,7 @@
 "id":"3913174",
 "name":"Luke Kennard",
 "season":2023,
-"similarity":45,
+"similarity":48,
 "seasons":[
 {
 "season":2022,
@@ -242,7 +263,7 @@
 "id":"6426",
 "name":"Davis Bertans",
 "season":2019,
-"similarity":36,
+"similarity":38,
 "seasons":[
 {
 "season":2018,
@@ -274,7 +295,7 @@
 "id":"2528588",
 "name":"Doug McDermott",
 "season":2020,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2019,

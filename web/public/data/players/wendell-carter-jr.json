@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,13 +55,13 @@
 "impact_season":0.3,
 "war":0.8,
 "proj_war":[
--0.8,
+-0.9,
 2.9,
-6.8
+6.9
 ],
 "proj_gp":[
 77,
-80,
+79,
 81
 ],
 "proj_ppg":12.2,
@@ -74,12 +74,33 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0016,
-"team_3":0.0053,
-"any":0.007
-}
+"team_1":0.0003,
+"team_2":0.0026,
+"team_3":0.0033,
+"any":0.0062
 },
+"dpoy":0.0001,
+"all_def":{
+"team_1":0.0091,
+"team_2":0.0189,
+"any":0.028
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0,
+"mip":0.0019
+},
+"stocks100":2.8,
+"team_drtg":111.6,
+"d_ppg":0.6,
+"d_impact":0.7,
+"bench_share":0.0,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":90,
 "usage100":20,
@@ -150,7 +171,7 @@
 "id":"2531367",
 "name":"Dwight Powell",
 "season":2018,
-"similarity":54,
+"similarity":56,
 "seasons":[
 {
 "season":2017,
@@ -182,7 +203,7 @@
 "id":"4277951",
 "name":"Luka Garza",
 "season":2026,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2025,
@@ -202,7 +223,7 @@
 "id":"4277848",
 "name":"Marvin Bagley III",
 "season":2026,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2025,
@@ -222,7 +243,7 @@
 "id":"3150844",
 "name":"Moritz Wagner",
 "season":2023,
-"similarity":31,
+"similarity":34,
 "seasons":[
 {
 "season":2022,
@@ -254,7 +275,7 @@
 "id":"2579258",
 "name":"Cody Zeller",
 "season":2019,
-"similarity":30,
+"similarity":33,
 "seasons":[
 {
 "season":2018,
@@ -286,7 +307,7 @@
 "id":"4431680",
 "name":"Onyeka Okongwu",
 "season":2025,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2024,

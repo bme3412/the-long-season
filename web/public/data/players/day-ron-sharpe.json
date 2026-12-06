@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -75,11 +75,32 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0003,
-"team_3":0.0,
+"team_2":0.0002,
+"team_3":0.0001,
 "any":0.0003
-}
 },
+"dpoy":0.0,
+"all_def":{
+"team_1":0.0068,
+"team_2":0.0096,
+"any":0.0164
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0,
+"mip":0.002
+},
+"stocks100":4.5,
+"team_drtg":117.8,
+"d_ppg":0.9,
+"d_impact":2.4,
+"bench_share":0.0,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":80,
 "usage100":28,
@@ -132,7 +153,7 @@
 "id":"4222252",
 "name":"Isaiah Hartenstein",
 "season":2022,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2021,
@@ -164,7 +185,7 @@
 "id":"4684740",
 "name":"Amen Thompson",
 "season":2025,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2024,
@@ -188,7 +209,7 @@
 "id":"4433134",
 "name":"Scottie Barnes",
 "season":2026,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2025,
@@ -208,7 +229,7 @@
 "id":"2488653",
 "name":"Mason Plumlee",
 "season":2019,
-"similarity":23,
+"similarity":26,
 "seasons":[
 {
 "season":2018,
@@ -240,7 +261,7 @@
 "id":"4348700",
 "name":"Goga Bitadze",
 "season":2025,
-"similarity":22,
+"similarity":24,
 "seasons":[
 {
 "season":2024,
@@ -264,7 +285,7 @@
 "id":"3134908",
 "name":"Jakob Poeltl",
 "season":2023,
-"similarity":21,
+"similarity":24,
 "seasons":[
 {
 "season":2022,

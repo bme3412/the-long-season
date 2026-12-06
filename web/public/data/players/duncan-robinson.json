@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -64,7 +64,7 @@
 58,
 62
 ],
-"proj_ppg":13.8,
+"proj_ppg":13.7,
 "min":415,
 "games_left":61,
 "max_gp":75,
@@ -72,14 +72,35 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0004,
-"team_3":0.0008,
-"any":0.0013
-}
+"team_1":0.0,
+"team_2":0.0003,
+"team_3":0.0007,
+"any":0.001
 },
+"dpoy":0.0,
+"all_def":{
+"team_1":0.0004,
+"team_2":0.0003,
+"any":0.0007
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0,
+"mip":0.0
+},
+"stocks100":2.4,
+"team_drtg":106.4,
+"d_ppg":4.0,
+"d_impact":1.4,
+"bench_share":0.0,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":82,
 "usage100":57,
@@ -150,7 +171,7 @@
 "id":"4032",
 "name":"Wesley Matthews",
 "season":2015,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2015,
@@ -178,7 +199,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2023,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2022,
@@ -202,7 +223,7 @@
 "id":"3135045",
 "name":"Grayson Allen",
 "season":2026,
-"similarity":12,
+"similarity":14,
 "seasons":[
 {
 "season":2025,
@@ -222,7 +243,7 @@
 "id":"4004",
 "name":"Patty Mills",
 "season":2020,
-"similarity":12,
+"similarity":14,
 "seasons":[
 {
 "season":2019,
@@ -254,7 +275,7 @@
 "id":"3981",
 "name":"Wayne Ellington",
 "season":2019,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2018,
@@ -282,7 +303,7 @@
 "id":"3438",
 "name":"George Hill",
 "season":2020,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2019,

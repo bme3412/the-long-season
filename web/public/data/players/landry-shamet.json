@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -56,7 +56,7 @@
 "war":0.6,
 "proj_war":[
 -1.1,
-2.4,
+2.3,
 5.8
 ],
 "proj_gp":[
@@ -75,11 +75,32 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0004,
-"team_2":0.0021,
-"team_3":0.0047,
-"any":0.0072
-}
+"team_2":0.0022,
+"team_3":0.0065,
+"any":0.0091
 },
+"dpoy":0.0,
+"all_def":{
+"team_1":0.0035,
+"team_2":0.0053,
+"any":0.0088
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0174,
+"mip":0.0016
+},
+"stocks100":1.2,
+"team_drtg":108.5,
+"d_ppg":1.8,
+"d_impact":-0.3,
+"bench_share":0.59,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":95,
 "usage100":18,
@@ -150,7 +171,7 @@
 "id":"2528794",
 "name":"Joe Harris",
 "season":2021,
-"similarity":62,
+"similarity":64,
 "seasons":[
 {
 "season":2020,
@@ -178,7 +199,7 @@
 "id":"3913174",
 "name":"Luke Kennard",
 "season":2026,
-"similarity":54,
+"similarity":56,
 "seasons":[
 {
 "season":2025,
@@ -198,7 +219,7 @@
 "id":"4066757",
 "name":"Sam Merrill",
 "season":2026,
-"similarity":51,
+"similarity":53,
 "seasons":[
 {
 "season":2025,
@@ -218,7 +239,7 @@
 "id":"3135045",
 "name":"Grayson Allen",
 "season":2024,
-"similarity":45,
+"similarity":47,
 "seasons":[
 {
 "season":2023,
@@ -246,7 +267,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2026,
-"similarity":41,
+"similarity":44,
 "seasons":[
 {
 "season":2025,
@@ -266,7 +287,7 @@
 "id":"2326307",
 "name":"Seth Curry",
 "season":2020,
-"similarity":41,
+"similarity":43,
 "seasons":[
 {
 "season":2019,

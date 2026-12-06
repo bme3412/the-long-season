@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -56,8 +56,8 @@
 "war":0.2,
 "proj_war":[
 -2.5,
-0.7,
-4.1
+0.8,
+4.0
 ],
 "proj_gp":[
 77,
@@ -75,11 +75,32 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0001,
-"team_2":0.0007,
-"team_3":0.0011,
-"any":0.0019
-}
+"team_2":0.0005,
+"team_3":0.0014,
+"any":0.002
 },
+"dpoy":0.0,
+"all_def":{
+"team_1":0.0022,
+"team_2":0.0041,
+"any":0.0063
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0025,
+"mip":0.0
+},
+"stocks100":2.6,
+"team_drtg":113.3,
+"d_ppg":-6.6,
+"d_impact":-2.4,
+"bench_share":0.57,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":31,
 "usage100":18,
@@ -174,7 +195,7 @@
 "id":"3194",
 "name":"Wilson Chandler",
 "season":2018,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2017,
@@ -198,7 +219,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2025,
-"similarity":45,
+"similarity":47,
 "seasons":[
 {
 "season":2024,
@@ -222,7 +243,7 @@
 "id":"2990962",
 "name":"Taurean Prince",
 "season":2024,
-"similarity":43,
+"similarity":45,
 "seasons":[
 {
 "season":2023,
@@ -250,7 +271,7 @@
 "id":"2528693",
 "name":"Torrey Craig",
 "season":2022,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2021,
@@ -278,7 +299,7 @@
 "id":"2579321",
 "name":"James Ennis III",
 "season":2020,
-"similarity":38,
+"similarity":41,
 "seasons":[
 {
 "season":2019,
@@ -302,7 +323,7 @@
 "id":"4023",
 "name":"Garrett Temple",
 "season":2019,
-"similarity":38,
+"similarity":40,
 "seasons":[
 {
 "season":2018,

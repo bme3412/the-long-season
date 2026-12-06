@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,7 +55,7 @@
 "impact_season":-3.0,
 "war":-0.2,
 "proj_war":[
--4.2,
+-4.4,
 -0.8,
 2.8
 ],
@@ -75,11 +75,32 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
-"team_3":0.0,
-"any":0.0
-}
+"team_2":0.0004,
+"team_3":0.0001,
+"any":0.0005
 },
+"dpoy":0.0,
+"all_def":{
+"team_1":0.001,
+"team_2":0.0015,
+"any":0.0025
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0,
+"mip":0.0003
+},
+"stocks100":2.1,
+"team_drtg":116.0,
+"d_ppg":-2.0,
+"d_impact":0.0,
+"bench_share":0.38,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":34,
 "usage100":9,
@@ -138,7 +159,7 @@
 "id":"3074797",
 "name":"Wes Iwundu",
 "season":2019,
-"similarity":36,
+"similarity":39,
 "seasons":[
 {
 "season":2018,
@@ -166,7 +187,7 @@
 "id":"4431714",
 "name":"Jalen Wilson",
 "season":2025,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2024,
@@ -186,7 +207,7 @@
 "id":"4278031",
 "name":"Oshae Brissett",
 "season":2023,
-"similarity":32,
+"similarity":34,
 "seasons":[
 {
 "season":2022,
@@ -210,7 +231,7 @@
 "id":"4396909",
 "name":"Aaron Nesmith",
 "season":2023,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2022,
@@ -242,7 +263,7 @@
 "id":"2579321",
 "name":"James Ennis III",
 "season":2017,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2016,
@@ -274,7 +295,7 @@
 "id":"3134881",
 "name":"Stanley Johnson",
 "season":2022,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2021,

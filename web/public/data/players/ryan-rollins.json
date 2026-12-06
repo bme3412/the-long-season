@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,9 +55,9 @@
 "impact_season":-3.1,
 "war":0.2,
 "proj_war":[
--2.4,
-0.7,
-3.8
+-2.5,
+0.6,
+3.7
 ],
 "proj_gp":[
 71,
@@ -76,10 +76,31 @@
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0001,
-"team_3":0.0003,
-"any":0.0004
-}
+"team_3":0.0002,
+"any":0.0003
 },
+"dpoy":0.0,
+"all_def":{
+"team_1":0.001,
+"team_2":0.0023,
+"any":0.0033
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0,
+"mip":0.0
+},
+"stocks100":2.7,
+"team_drtg":117.3,
+"d_ppg":-5.8,
+"d_impact":-3.1,
+"bench_share":0.33,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":8,
 "usage100":75,
@@ -126,7 +147,7 @@
 "id":"6454",
 "name":"Shelvin Mack",
 "season":2017,
-"similarity":37,
+"similarity":39,
 "seasons":[
 {
 "season":2016,
@@ -150,7 +171,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2024,
-"similarity":36,
+"similarity":39,
 "seasons":[
 {
 "season":2023,
@@ -178,7 +199,7 @@
 "id":"2968361",
 "name":"Raul Neto",
 "season":2016,
-"similarity":36,
+"similarity":39,
 "seasons":[
 {
 "season":2016,
@@ -206,7 +227,7 @@
 "id":"4432809",
 "name":"Cole Anthony",
 "season":2025,
-"similarity":33,
+"similarity":36,
 "seasons":[
 {
 "season":2024,
@@ -226,7 +247,7 @@
 "id":"4432241",
 "name":"Jamal Shead",
 "season":2025,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2025,
@@ -246,7 +267,7 @@
 "id":"6448",
 "name":"Brandon Knight",
 "season":2016,
-"similarity":32,
+"similarity":34,
 "seasons":[
 {
 "season":2015,

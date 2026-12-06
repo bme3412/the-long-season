@@ -141,10 +141,21 @@ A player who cannot reach 65 games gets exactly zero. Results and backtests: `da
 
 **Backtest:** leave-one-season-out at season end, compared with a WAR-only voting model. An award ships only if it beats that baseline.
 
-| 2015-16 → 2025-26 | Log loss | WAR-only baseline | Correct |
-|---|---|---|---|
-| MVP (WAR, team win %, points per game) | 1.293 | 1.598 | 7 of 11 winners |
-| All-NBA (WAR, points, team win %, Impact, prior selections) | 0.062 | 0.104 | 12.0 of 15 per season (baseline 10.4) |
+| 2015-16 → 2025-26 | Features (voters' weights, from the fit) | Log loss | Simple rule | Correct |
+|---|---|---|---|---|
+| MVP | WAR, team win %, points per game | 1.293 | 1.598 (WAR) | 7 of 11 winners (rule: 5) |
+| All-NBA | WAR, points, team win %, Impact, prior All-NBA | 0.062 | 0.104 (WAR) | 11.9 of 15 per season (rule: 10.2) |
+| DPOY | steals+blocks/100, def. rebounds/100, team defense, Impact, minutes, prior All-Defensive | 1.268 | 3.954 (stl+blk) | 8 of 11 (rule: 2) |
+| All-Defensive | same as DPOY | 0.090 | 0.151 | 6.1 of 10 per season (rule: 2.5) |
+| ROY | WAR, points, minutes, share of games played | 1.214 | 1.890 (points) | 6 of 11 (rule: 5) |
+| All-Rookie | same as ROY | 0.169 | 0.265 | 8.4 of 10 per season (rule: 7.4) |
+| Sixth Man (low confidence) | points, WAR, Impact, minutes; bench role required | 1.747 | 1.757 (points) | 5 of 11 (rule: 4) |
+| MIP (low confidence) | change in scoring and Impact, points, WAR; penalizes recent All-NBA | 2.107 | 2.717 (change in scoring) | 5 of 11 (rule: 5) |
+
+Eligibility: the 65-game rule (about 60% of team games before 2023-24) for every award except ROY and All-Rookie; rookies = first
+season in the data and drafted within four years (or undrafted); Sixth Man = more games off the bench than started; MIP = a prior
+season of 500+ minutes. Feature choices made on this backtest: MVP (15 variants), rookie awards (adding share of games played) and MIP
+(adding prior All-NBA, which stops it favoring established stars), so those margins are somewhat optimistic.
 
 The MVP feature set and its regularization were picked among 15 variants on this same backtest, so the MVP margin is somewhat
 optimistic. The rating's plus-minus weight came out at λ = 0: adding shrunk plus-minus made next-season team predictions worse at

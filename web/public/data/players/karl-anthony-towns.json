@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,12 +55,12 @@
 "impact_season":4.3,
 "war":1.9,
 "proj_war":[
-3.6,
+3.7,
 7.2,
 11.1
 ],
 "proj_gp":[
-70,
+71,
 74,
 77
 ],
@@ -72,14 +72,35 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0027,
+"mvp":0.0016,
 "all_nba":{
-"team_1":0.0209,
-"team_2":0.1191,
-"team_3":0.1741,
-"any":0.3141
-}
+"team_1":0.0225,
+"team_2":0.1143,
+"team_3":0.167,
+"any":0.3038
 },
+"dpoy":0.0003,
+"all_def":{
+"team_1":0.0244,
+"team_2":0.0421,
+"any":0.0665
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0,
+"mip":0.0014
+},
+"stocks100":2.7,
+"team_drtg":108.5,
+"d_ppg":1.4,
+"d_impact":2.2,
+"bench_share":0.0,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":84,
 "usage100":86,
@@ -168,7 +189,7 @@
 "id":"3155942",
 "name":"Domantas Sabonis",
 "season":2025,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2024,
@@ -192,7 +213,7 @@
 "id":"3449",
 "name":"Kevin Love",
 "season":2018,
-"similarity":8,
+"similarity":10,
 "seasons":[
 {
 "season":2017,
@@ -224,7 +245,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2021,
-"similarity":7,
+"similarity":8,
 "seasons":[
 {
 "season":2021,
@@ -252,7 +273,7 @@
 "id":"3032977",
 "name":"Giannis Antetokounmpo",
 "season":2024,
-"similarity":6,
+"similarity":7,
 "seasons":[
 {
 "season":2023,
@@ -280,7 +301,7 @@
 "id":"6478",
 "name":"Nikola Vucevic",
 "season":2019,
-"similarity":5,
+"similarity":6,
 "seasons":[
 {
 "season":2018,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,8 +55,8 @@
 "impact_season":-1.6,
 "war":-0.2,
 "proj_war":[
--3.7,
--0.6,
+-3.8,
+-0.5,
 2.7
 ],
 "proj_gp":[
@@ -72,14 +72,35 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
+"team_1":0.0001,
+"team_2":0.0001,
+"team_3":0.0004,
+"any":0.0006
+},
+"dpoy":0.0,
+"all_def":{
+"team_1":0.0013,
+"team_2":0.0016,
+"any":0.0029
+},
+"roy":0.0,
+"all_rookie":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0004,
-"any":0.0004
-}
+"any":0.0
 },
+"smoy":0.0,
+"mip":0.0009
+},
+"stocks100":2.0,
+"team_drtg":117.3,
+"d_ppg":0.3,
+"d_impact":0.9,
+"bench_share":0.0,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":30,
 "usage100":62,
@@ -156,7 +177,7 @@
 "id":"6461",
 "name":"Markieff Morris",
 "season":2020,
-"similarity":78,
+"similarity":79,
 "seasons":[
 {
 "season":2019,
@@ -188,7 +209,7 @@
 "id":"4249",
 "name":"Gordon Hayward",
 "season":2022,
-"similarity":61,
+"similarity":63,
 "seasons":[
 {
 "season":2021,
@@ -212,7 +233,7 @@
 "id":"3989",
 "name":"Blake Griffin",
 "season":2021,
-"similarity":59,
+"similarity":61,
 "seasons":[
 {
 "season":2020,
@@ -236,7 +257,7 @@
 "id":"3005",
 "name":"Rudy Gay",
 "season":2020,
-"similarity":59,
+"similarity":61,
 "seasons":[
 {
 "season":2019,
@@ -264,7 +285,7 @@
 "id":"6462",
 "name":"Marcus Morris Sr.",
 "season":2020,
-"similarity":57,
+"similarity":59,
 "seasons":[
 {
 "season":2019,
@@ -296,7 +317,7 @@
 "id":"3194",
 "name":"Wilson Chandler",
 "season":2017,
-"similarity":53,
+"similarity":55,
 "seasons":[
 {
 "season":2017,

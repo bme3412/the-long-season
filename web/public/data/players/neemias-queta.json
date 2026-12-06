@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -57,7 +57,7 @@
 "proj_war":[
 -0.8,
 2.2,
-5.2
+5.3
 ],
 "proj_gp":[
 74,
@@ -72,14 +72,35 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
 "team_1":0.0001,
-"team_2":0.0018,
-"team_3":0.0055,
-"any":0.0074
-}
+"team_2":0.0025,
+"team_3":0.0041,
+"any":0.0067
 },
+"dpoy":0.0003,
+"all_def":{
+"team_1":0.0119,
+"team_2":0.0228,
+"any":0.0347
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0,
+"mip":0.0001
+},
+"stocks100":3.0,
+"team_drtg":104.9,
+"d_ppg":0.4,
+"d_impact":-4.2,
+"bench_share":0.24,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":87,
 "usage100":52,
@@ -132,7 +153,7 @@
 "id":"4017837",
 "name":"Ivica Zubac",
 "season":2022,
-"similarity":38,
+"similarity":40,
 "seasons":[
 {
 "season":2021,
@@ -164,7 +185,7 @@
 "id":"4278076",
 "name":"Nick Richards",
 "season":2025,
-"similarity":34,
+"similarity":37,
 "seasons":[
 {
 "season":2024,
@@ -188,7 +209,7 @@
 "id":"4298",
 "name":"Timofey Mozgov",
 "season":2015,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2015,
@@ -212,7 +233,7 @@
 "id":"3914285",
 "name":"Drew Eubanks",
 "season":2022,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2021,
@@ -244,7 +265,7 @@
 "id":"3064559",
 "name":"Damian Jones",
 "season":2022,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2021,
@@ -268,7 +289,7 @@
 "id":"2488653",
 "name":"Mason Plumlee",
 "season":2020,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2019,

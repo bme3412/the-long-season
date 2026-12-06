@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -56,7 +56,7 @@
 "war":0.2,
 "proj_war":[
 -3.1,
-0.9,
+1.0,
 4.9
 ],
 "proj_gp":[
@@ -64,7 +64,7 @@
 80,
 81
 ],
-"proj_ppg":18.8,
+"proj_ppg":18.7,
 "min":706,
 "games_left":61,
 "max_gp":82,
@@ -74,12 +74,33 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0024,
-"team_3":0.0037,
-"any":0.0063
-}
+"team_1":0.0,
+"team_2":0.0017,
+"team_3":0.0056,
+"any":0.0073
 },
+"dpoy":0.0,
+"all_def":{
+"team_1":0.0009,
+"team_2":0.0029,
+"any":0.0038
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0,
+"mip":0.0007
+},
+"stocks100":1.6,
+"team_drtg":117.8,
+"d_ppg":0.8,
+"d_impact":-2.7,
+"bench_share":0.0,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":65,
 "usage100":91,
@@ -174,7 +195,7 @@
 "id":"2489663",
 "name":"Kelly Olynyk",
 "season":2023,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2022,
@@ -202,7 +223,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2023,
-"similarity":12,
+"similarity":14,
 "seasons":[
 {
 "season":2022,
@@ -222,7 +243,7 @@
 "id":"3149673",
 "name":"Pascal Siakam",
 "season":2026,
-"similarity":11,
+"similarity":13,
 "seasons":[
 {
 "season":2025,
@@ -242,7 +263,7 @@
 "id":"3917376",
 "name":"Jaylen Brown",
 "season":2026,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2025,
@@ -262,7 +283,7 @@
 "id":"3134907",
 "name":"Kyle Kuzma",
 "season":2026,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2025,
@@ -282,7 +303,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2023,
-"similarity":10,
+"similarity":12,
 "seasons":[
 {
 "season":2022,

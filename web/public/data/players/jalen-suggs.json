@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,16 +55,16 @@
 "impact_season":-5.0,
 "war":0.2,
 "proj_war":[
--1.9,
+-2.1,
 0.8,
-3.7
+3.5
 ],
 "proj_gp":[
 49,
 54,
 58
 ],
-"proj_ppg":9.6,
+"proj_ppg":9.7,
 "min":346,
 "games_left":62,
 "max_gp":74,
@@ -78,8 +78,29 @@
 "team_2":0.0,
 "team_3":0.0,
 "any":0.0
-}
 },
+"dpoy":0.0,
+"all_def":{
+"team_1":0.0001,
+"team_2":0.0,
+"any":0.0001
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0,
+"mip":0.0
+},
+"stocks100":3.0,
+"team_drtg":111.6,
+"d_ppg":-5.1,
+"d_impact":-6.7,
+"bench_share":0.08,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":1,
 "usage100":55,
@@ -132,7 +153,7 @@
 "id":"4065635",
 "name":"Ky Bowman",
 "season":2020,
-"similarity":11,
+"similarity":13,
 "seasons":[
 {
 "season":2020,
@@ -144,7 +165,7 @@
 "id":"4244",
 "name":"Lance Stephenson",
 "season":2015,
-"similarity":8,
+"similarity":9,
 "seasons":[
 {
 "season":2015,
@@ -172,7 +193,7 @@
 "id":"4065697",
 "name":"Dennis Smith Jr.",
 "season":2019,
-"similarity":7,
+"similarity":8,
 "seasons":[
 {
 "season":2018,
@@ -204,7 +225,7 @@
 "id":"2596108",
 "name":"Michael Carter-Williams",
 "season":2015,
-"similarity":7,
+"similarity":8,
 "seasons":[
 {
 "season":2015,
@@ -228,7 +249,7 @@
 "id":"3450",
 "name":"O.J. Mayo",
 "season":2016,
-"similarity":7,
+"similarity":8,
 "seasons":[
 {
 "season":2015,
@@ -244,7 +265,7 @@
 "id":"3892818",
 "name":"Emmanuel Mudiay",
 "season":2018,
-"similarity":7,
+"similarity":8,
 "seasons":[
 {
 "season":2017,

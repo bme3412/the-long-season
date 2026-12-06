@@ -12,7 +12,7 @@ type Eval = {
     playoff_reliability: Record<string, { lo: number; hi: number; n: number; predicted: number; observed: number }[]> };
   player_rating?: { lam: number; k_pm: number; prior_poss: number; pts_per_win: number; beta: Record<string, number>;
     fit_report: { player_seasons: number; r2_on_court_pm: number; chosen: { lam: number; k_pm: number; rmse_next_season_net: number } } };
-  awards?: Record<string, { features: string[]; theta: number[]; seasons: number[];
+  awards?: Record<string, { label?: string; kind?: "single" | "teams"; confidence?: string; baseline?: string; features: string[]; theta: number[]; seasons: number[];
     backtest: null | { mean: { log_loss: number; baseline_log_loss: number; hits: number; baseline_hits: number }; beats_baseline: boolean;
       by_season: { season: number; favorite: string; favorite_p: number; hits: number }[] } }>;
 };
@@ -141,11 +141,14 @@ export default function Methodology() {
 }
 
 const FEATURE_LABEL: Record<string, string> = { war: "WAR", team_wpct: "Team win %", ppg: "Points per game", impact: "Impact",
-  prior_all_nba: "All-NBA selections in the past three seasons" };
+  prior_all_nba: "recent All-NBA selections", prior_all_def: "recent All-Defensive selections", stocks_100: "steals + blocks per 100",
+  dreb_100: "defensive rebounds per 100", team_drtg_neg: "team defense", mpg: "minutes per game", gp_frac: "share of games played",
+  d_ppg: "change in scoring", d_impact: "change in Impact" };
+const PICKS: Record<string, number> = { all_nba: 15, all_def: 10, all_rookie: 10 };
 
 function PlayerMethod({ ev }: { ev: Eval }) {
   const pr = ev.player_rating!, aw = ev.awards!;
-  const label: Record<string, string> = { mvp: "MVP", all_nba: "All-NBA" };
+
   return (
     <>
       <h2>Player ratings and award predictions</h2>
@@ -154,36 +157,38 @@ function PlayerMethod({ ev }: { ev: Eval }) {
         weighted by how each stat relates to on-court plus-minus across {pr.fit_report.player_seasons.toLocaleString()} player-seasons, with the
         player&rsquo;s own plus-minus{pr.lam > 0 ? `, shrunk toward zero (weight ${pr.lam})` : ""}. Each team&rsquo;s ratings are then shifted so
         that they add up to the team&rsquo;s actual net rating. This season&rsquo;s rating starts from the previous three seasons and gives way to
-        current results as possessions accumulate (the prior is worth {pr.prior_poss.toLocaleString()} possessions). <b>Wins above replacement</b>
+        current results as possessions accumulate (the prior is worth {pr.prior_poss.toLocaleString()} possessions). <b>Wins above replacement</b>{" "}
         converts Impact into wins over a replacement-level player, at {pr.pts_per_win.toFixed(1)} points of margin per win.
       </p>
       <p>
         For the awards, we simulate every player&rsquo;s rest of season, covering games played, minutes and performance, inside the same simulated
         seasons as the team forecast, so a player&rsquo;s MVP chances rise and fall with his team&rsquo;s record. In each simulation a voting model
-        picks the winners. It was fit on the actual winners from the past decade and weighs the season-end numbers voters reward. Players who can no
-        longer reach 65 games are ineligible and get exactly zero.
+        picks the winners. It was fit on the actual winners from the past decade and weighs the season-end numbers voters reward. The 65-game
+        rule applies to every award except Rookie of the Year and All-Rookie; players who can no longer reach it get exactly zero.
       </p>
       <table className="data">
-        <thead><tr><th>Award</th><th>What voters weigh, most first</th><th>Backtest log loss</th><th>WAR-only baseline</th><th>Correct picks</th></tr></thead>
+        <thead><tr><th>Award</th><th style={{ textAlign: "left" }}>What voters weigh, most first</th><th>Log loss</th><th>Simple rule</th><th>Correct picks</th></tr></thead>
         <tbody>
           {Object.entries(aw).map(([k, m]) => {
             const order = m.features.map((f, i) => [f, m.theta[i]] as const).filter(([, t]) => t > 0).sort((a, b) => b[1] - a[1]);
+            const neg = m.features.map((f, i) => [f, m.theta[i]] as const).filter(([, t]) => t < -0.3);
             return (
               <tr key={k}>
-                <td>{label[k] ?? k}</td>
-                <td style={{ textAlign: "left" }}>{order.map(([f]) => FEATURE_LABEL[f] ?? f).join(", ")}</td>
+                <td>{m.label ?? k}{m.confidence === "low" ? " (low confidence)" : ""}</td>
+                <td style={{ textAlign: "left" }}>{order.map(([f]) => FEATURE_LABEL[f] ?? f).join(", ")}{neg.length ? `; penalizes ${neg.map(([f]) => FEATURE_LABEL[f] ?? f).join(", ")}` : ""}</td>
                 <td>{m.backtest ? m.backtest.mean.log_loss.toFixed(3) : "–"}</td>
                 <td>{m.backtest ? m.backtest.mean.baseline_log_loss.toFixed(3) : "–"}</td>
-                <td>{m.backtest ? (k === "mvp" ? `${Math.round(m.backtest.mean.hits * m.backtest.by_season.length)} of ${m.backtest.by_season.length} seasons`
-                  : `${m.backtest.mean.hits.toFixed(1)} of 15 per season`) : "–"}</td>
+                <td>{m.backtest ? (!PICKS[k] ? `${Math.round(m.backtest.mean.hits * m.backtest.by_season.length)} of ${m.backtest.by_season.length} winners`
+                  : `${m.backtest.mean.hits.toFixed(1)} of ${PICKS[k]} per season`) : "–"}</td>
               </tr>
             );
           })}
         </tbody>
       </table>
       <p className="note">Backtest: each season from {Math.min(...aw.mvp.seasons)} to {Math.max(...aw.mvp.seasons)} is predicted from its final numbers by a model fit on
-        the other seasons. Lower log loss is better. The MVP feature set and regularization were chosen among 15 variants on this same
-        backtest, so its margin over the baseline is somewhat optimistic.</p>
+        the other seasons, and compared with a one-number rule (WAR for MVP and All-NBA, steals plus blocks for the defensive awards,
+        scoring for the rookie awards and Sixth Man, change in scoring for Most Improved). Lower log loss is better. A few feature choices
+        (MVP, the rookie awards, Most Improved) were made on this same backtest, so those margins are somewhat optimistic.</p>
     </>
   );
 }

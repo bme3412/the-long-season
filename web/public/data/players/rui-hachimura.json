@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -74,12 +74,33 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0004,
-"team_3":0.0013,
-"any":0.0017
-}
+"team_1":0.0004,
+"team_2":0.0005,
+"team_3":0.0019,
+"any":0.0028
 },
+"dpoy":0.0,
+"all_def":{
+"team_1":0.0024,
+"team_2":0.0034,
+"any":0.0058
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0,
+"mip":0.0048
+},
+"stocks100":1.8,
+"team_drtg":114.7,
+"d_ppg":3.3,
+"d_impact":1.1,
+"bench_share":0.0,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":40,
 "usage100":62,
@@ -144,7 +165,7 @@
 "id":"6462",
 "name":"Marcus Morris Sr.",
 "season":2019,
-"similarity":82,
+"similarity":83,
 "seasons":[
 {
 "season":2018,
@@ -176,7 +197,7 @@
 "id":"3194",
 "name":"Wilson Chandler",
 "season":2017,
-"similarity":80,
+"similarity":81,
 "seasons":[
 {
 "season":2017,
@@ -200,7 +221,7 @@
 "id":"2767",
 "name":"Ersan Ilyasova",
 "season":2017,
-"similarity":78,
+"similarity":79,
 "seasons":[
 {
 "season":2016,
@@ -232,7 +253,7 @@
 "id":"3554",
 "name":"Omri Casspi",
 "season":2016,
-"similarity":70,
+"similarity":71,
 "seasons":[
 {
 "season":2015,
@@ -260,7 +281,7 @@
 "id":"2595209",
 "name":"Damion Lee",
 "season":2020,
-"similarity":58,
+"similarity":60,
 "seasons":[
 {
 "season":2019,
@@ -288,7 +309,7 @@
 "id":"6622",
 "name":"Mike Scott",
 "season":2016,
-"similarity":58,
+"similarity":60,
 "seasons":[
 {
 "season":2015,

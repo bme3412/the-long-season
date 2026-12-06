@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,9 +55,9 @@
 "impact_season":-2.6,
 "war":-0.0,
 "proj_war":[
--4.4,
+-4.3,
 -0.2,
-4.1
+4.0
 ],
 "proj_gp":[
 77,
@@ -74,12 +74,33 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0006,
-"team_2":0.0063,
-"team_3":0.0144,
-"any":0.0213
-}
+"team_1":0.001,
+"team_2":0.0071,
+"team_3":0.0136,
+"any":0.0217
 },
+"dpoy":0.0,
+"all_def":{
+"team_1":0.0015,
+"team_2":0.0025,
+"any":0.004
+},
+"roy":0.6082,
+"all_rookie":{
+"team_1":0.9662,
+"team_2":0.033,
+"any":0.9992
+},
+"smoy":0.0,
+"mip":0.0
+},
+"stocks100":1.3,
+"team_drtg":118.3,
+"d_ppg":0.0,
+"d_impact":0.0,
+"bench_share":0.0,
+"rookie":true,
+"returning":false,
 "percentiles":{
 "ts":14,
 "usage100":96,
@@ -101,7 +122,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2018,
-"similarity":45,
+"similarity":48,
 "seasons":[
 {
 "season":2017,
@@ -133,7 +154,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2017,
-"similarity":33,
+"similarity":36,
 "seasons":[
 {
 "season":2016,
@@ -165,7 +186,7 @@
 "id":"4432809",
 "name":"Cole Anthony",
 "season":2022,
-"similarity":33,
+"similarity":36,
 "seasons":[
 {
 "season":2021,
@@ -197,7 +218,7 @@
 "id":"4396907",
 "name":"Darius Garland",
 "season":2021,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2020,
@@ -229,7 +250,7 @@
 "id":"3892818",
 "name":"Emmanuel Mudiay",
 "season":2019,
-"similarity":32,
+"similarity":34,
 "seasons":[
 {
 "season":2018,
@@ -253,7 +274,7 @@
 "id":"4433627",
 "name":"Keyonte George",
 "season":2025,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2024,

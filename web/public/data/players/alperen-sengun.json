@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,9 +55,9 @@
 "impact_season":5.2,
 "war":2.0,
 "proj_war":[
-3.8,
-7.2,
-10.8
+3.7,
+7.1,
+10.7
 ],
 "proj_gp":[
 70,
@@ -72,14 +72,35 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.003,
+"mvp":0.0032,
 "all_nba":{
-"team_1":0.025,
-"team_2":0.1429,
-"team_3":0.1845,
-"any":0.3524
-}
+"team_1":0.0221,
+"team_2":0.1331,
+"team_3":0.1889,
+"any":0.3441
 },
+"dpoy":0.0,
+"all_def":{
+"team_1":0.0136,
+"team_2":0.0208,
+"any":0.0344
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0,
+"mip":0.0037
+},
+"stocks100":2.6,
+"team_drtg":110.7,
+"d_ppg":1.7,
+"d_impact":4.0,
+"bench_share":0.0,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":78,
 "usage100":85,
@@ -132,7 +153,7 @@
 "id":"3112335",
 "name":"Nikola Jokic",
 "season":2020,
-"similarity":25,
+"similarity":28,
 "seasons":[
 {
 "season":2019,
@@ -164,7 +185,7 @@
 "id":"3032977",
 "name":"Giannis Antetokounmpo",
 "season":2021,
-"similarity":22,
+"similarity":24,
 "seasons":[
 {
 "season":2020,
@@ -196,7 +217,7 @@
 "id":"3155942",
 "name":"Domantas Sabonis",
 "season":2023,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2022,
@@ -228,7 +249,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2020,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2019,
@@ -260,7 +281,7 @@
 "id":"4065648",
 "name":"Jayson Tatum",
 "season":2024,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2023,
@@ -288,7 +309,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2016,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2015,

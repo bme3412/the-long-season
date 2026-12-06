@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,13 +55,13 @@
 "impact_season":-1.8,
 "war":0.5,
 "proj_war":[
--1.5,
+-1.6,
 2.1,
 5.7
 ],
 "proj_gp":[
 74,
-77,
+76,
 79
 ],
 "proj_ppg":10.9,
@@ -74,12 +74,33 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
+"team_1":0.0,
 "team_2":0.0002,
-"team_3":0.0013,
-"any":0.0016
-}
+"team_3":0.0009,
+"any":0.0011
 },
+"dpoy":0.0,
+"all_def":{
+"team_1":0.0006,
+"team_2":0.0021,
+"any":0.0027
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0,
+"mip":0.0001
+},
+"stocks100":1.7,
+"team_drtg":116.0,
+"d_ppg":-6.7,
+"d_impact":-2.6,
+"bench_share":0.0,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":6,
 "usage100":57,
@@ -132,7 +153,7 @@
 "id":"2583639",
 "name":"Elfrid Payton",
 "season":2019,
-"similarity":9,
+"similarity":10,
 "seasons":[
 {
 "season":2018,
@@ -160,7 +181,7 @@
 "id":"3416",
 "name":"Nicolas Batum",
 "season":2016,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2015,
@@ -192,7 +213,7 @@
 "id":"4396991",
 "name":"Talen Horton-Tucker",
 "season":2023,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2022,
@@ -216,7 +237,7 @@
 "id":"4239",
 "name":"Evan Turner",
 "season":2015,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2015,
@@ -244,7 +265,7 @@
 "id":"3064230",
 "name":"Cameron Payne",
 "season":2022,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2021,
@@ -276,7 +297,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2022,
-"similarity":2,
+"similarity":3,
 "seasons":[
 {
 "season":2021,

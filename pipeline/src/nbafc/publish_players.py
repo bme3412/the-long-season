@@ -149,45 +149,52 @@ def publish(season: int) -> dict:
                   "profile": [{"key": k, "label": lbl, "group": g, "better": b} for k, lbl, g, b in PROFILE]}
         _write(OUT / f"{x['slug']}.json", {"run": run["run"], "player": detail})
         index.append({k: x.get(k) for k in ("id", "slug", "name", "team", "team_name", "team_color", "pos", "jersey", "gp",
-                                             "mpg", "ppg", "rpg", "apg", "ts", "impact", "war", "proj_war", "awards", "can_miss",
-                                             "ineligible_65", "injury", "games_left", "max_gp", "min")})
+                                             "mpg", "ppg", "rpg", "apg", "spg", "bpg", "ts", "impact", "war", "proj_war", "awards",
+                                             "can_miss", "ineligible_65", "injury", "games_left", "max_gp", "min", "stocks100",
+                                             "team_drtg", "d_ppg", "d_impact", "bench_share", "rookie", "gs")})
     _write(OUT / "index.json", {"run": run["run"], "players": index})
 
-    def top(key, sub=None, n=20):
-        val = (lambda x: x["awards"][key]) if sub is None else (lambda x: x["awards"][key][sub])
-        return [x["id"] for x in sorted(index, key=lambda x: -val(x))[:n]]
-    latest = {"run": run["run"], "awards": {
-        "mvp": {"label": "Most Valuable Player", "kind": "single", "ids": top("mvp")},
-        "all_nba": {"label": "All-NBA", "kind": "teams", "ids": top("all_nba", "any", 30)},
-    }}
+    from .models.awards import AWARDS, load_models
+    fitted = load_models()
+
+    def odds(x, key):
+        v = x["awards"].get(key, 0)
+        return v["any"] if isinstance(v, dict) else v
+    latest = {"run": run["run"], "awards": {}}
+    for key, spec in AWARDS.items():
+        if key not in fitted:
+            continue
+        n = 20 if spec["picks"] == 1 else max(25, 2 * spec["picks"])
+        latest["awards"][key] = {"label": spec["label"], "short": spec["short"], "kind": "single" if spec["picks"] == 1 else "teams",
+                                 "teams": len(spec["groups"]) if spec["picks"] > 1 else 0, "rules": spec["rules"],
+                                 "confidence": spec.get("confidence", "normal"),
+                                 "ids": [x["id"] for x in sorted(index, key=lambda x: -odds(x, key))[:n]]}
     _write(AW / "latest.json", latest)
     _write(AW / "history.json", award_history())
     return {"players": len(index), "files": len(index) + 3}
 
 
 def award_history() -> dict:
-    """Daily MVP and All-NBA odds (replays, with the latest live run as today) for the race charts."""
+    """Daily odds per award (replays, with the latest live run as today) for the race charts.
+    Team awards store the chance of making any team."""
     days = {}
     for f in (FORECASTS / "players").glob("*/players.json"):
         doc = json.loads(f.read_text())
-        # Replays and live runs use the same team engine; the live run stands in for today's date.
         d = doc["run"]["as_of"] or str(date.fromisoformat(doc["run"]["forecast_ts"][:10]))
         if d in days and days[d]["run"]["forecast_ts"] >= doc["run"]["forecast_ts"]:
             continue
         days[d] = doc
     dates = sorted(days)
-    keep = set()
-    for doc in days.values():
-        for x in doc["players"]:
-            if x["awards"]["mvp"] >= 0.02 or x["awards"]["all_nba"]["any"] >= 0.25:
-                keep.add(x["id"])
+    val = lambda v: v["any"] if isinstance(v, dict) else v
+    keys = sorted({k for doc in days.values() for x in doc["players"] for k in x["awards"]})
+    thresh = {k: (0.02 if all(not isinstance(x["awards"].get(k), dict) for x in days[dates[-1]]["players"][:5]) else 0.25) for k in keys}
     series = {}
     for i, d in enumerate(dates):
         for x in days[d]["players"]:
-            if x["id"] not in keep:
-                continue
-            s = series.setdefault(x["id"], {"name": x["name"], "team": x["team"], "mvp": [None] * len(dates), "all_nba": [None] * len(dates)})
-            s["mvp"][i] = x["awards"]["mvp"]
-            s["all_nba"][i] = x["awards"]["all_nba"]["any"]
-            s["team"] = x["team"]
-    return {"dates": dates, "players": series}
+            for k, v in x["awards"].items():
+                if val(v) < thresh[k] and x["id"] not in series.get(k, {}):
+                    continue
+                s = series.setdefault(k, {}).setdefault(x["id"], {"name": x["name"], "team": x["team"], "values": [None] * len(dates)})
+                s["values"][i] = val(v)
+                s["team"] = x["team"]
+    return {"dates": dates, "awards": series}

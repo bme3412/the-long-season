@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -56,8 +56,8 @@
 "war":0.5,
 "proj_war":[
 -1.1,
-1.7,
-4.6
+1.8,
+4.7
 ],
 "proj_gp":[
 53,
@@ -75,11 +75,32 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0001,
+"team_2":0.0,
 "team_3":0.0005,
-"any":0.0006
-}
+"any":0.0005
 },
+"dpoy":0.0,
+"all_def":{
+"team_1":0.0002,
+"team_2":0.0001,
+"any":0.0003
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0,
+"mip":0.0
+},
+"stocks100":2.4,
+"team_drtg":111.3,
+"d_ppg":-7.4,
+"d_impact":-0.2,
+"bench_share":0.0,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":51,
 "usage100":85,
@@ -162,7 +183,7 @@
 "id":"3149673",
 "name":"Pascal Siakam",
 "season":2026,
-"similarity":71,
+"similarity":73,
 "seasons":[
 {
 "season":2025,
@@ -182,7 +203,7 @@
 "id":"4249",
 "name":"Gordon Hayward",
 "season":2021,
-"similarity":64,
+"similarity":66,
 "seasons":[
 {
 "season":2020,
@@ -210,7 +231,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2025,
-"similarity":51,
+"similarity":53,
 "seasons":[
 {
 "season":2024,
@@ -234,7 +255,7 @@
 "id":"1975",
 "name":"Carmelo Anthony",
 "season":2017,
-"similarity":45,
+"similarity":47,
 "seasons":[
 {
 "season":2016,
@@ -266,7 +287,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2024,
-"similarity":44,
+"similarity":46,
 "seasons":[
 {
 "season":2023,
@@ -294,7 +315,7 @@
 "id":"3005",
 "name":"Rudy Gay",
 "season":2015,
-"similarity":43,
+"similarity":45,
 "seasons":[
 {
 "season":2015,

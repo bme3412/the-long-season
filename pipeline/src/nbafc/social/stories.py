@@ -234,10 +234,10 @@ def detect(model: str = "blend", today: date | None = None, recent_teams: set[st
     if ah.exists():
         aw = json.loads(ah.read_text())
         ad = aw["dates"]
-        if len(ad) >= 2:
+        if len(ad) >= 2 and aw.get("awards", {}).get("mvp"):
             j_now, j_day, j_week = len(ad) - 1, max(0, len(ad) - 2), max(0, len(ad) - 8)
-            P = aw["players"]
-            val = lambda pid, j: P[pid]["mvp"][j] or 0.0
+            P = aw["awards"].get("mvp", {})
+            val = lambda pid, j: P[pid]["values"][j] or 0.0
             ranked = sorted(P, key=lambda pid: -val(pid, j_now))[:5]
             lead_day = max(P, key=lambda pid: val(pid, j_day))
             lead_week = max(P, key=lambda pid: val(pid, j_week))

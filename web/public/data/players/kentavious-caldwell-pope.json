@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,7 +55,7 @@
 "impact_season":-1.4,
 "war":0.2,
 "proj_war":[
--2.1,
+-2.2,
 0.9,
 3.9
 ],
@@ -75,11 +75,32 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0001,
-"team_2":0.0005,
-"team_3":0.001,
-"any":0.0016
-}
+"team_2":0.0,
+"team_3":0.0012,
+"any":0.0013
 },
+"dpoy":0.0,
+"all_def":{
+"team_1":0.0019,
+"team_2":0.0045,
+"any":0.0064
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0008,
+"mip":0.0004
+},
+"stocks100":2.2,
+"team_drtg":111.3,
+"d_ppg":-2.2,
+"d_impact":0.8,
+"bench_share":0.79,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":72,
 "usage100":1,
@@ -174,7 +195,7 @@
 "id":"2578185",
 "name":"Dorian Finney-Smith",
 "season":2025,
-"similarity":64,
+"similarity":66,
 "seasons":[
 {
 "season":2024,
@@ -198,7 +219,7 @@
 "id":"2990962",
 "name":"Taurean Prince",
 "season":2025,
-"similarity":51,
+"similarity":53,
 "seasons":[
 {
 "season":2024,
@@ -222,7 +243,7 @@
 "id":"3201",
 "name":"Jared Dudley",
 "season":2019,
-"similarity":50,
+"similarity":52,
 "seasons":[
 {
 "season":2018,
@@ -246,7 +267,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2024,
-"similarity":49,
+"similarity":52,
 "seasons":[
 {
 "season":2023,
@@ -266,7 +287,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2021,
-"similarity":48,
+"similarity":51,
 "seasons":[
 {
 "season":2020,
@@ -294,7 +315,7 @@
 "id":"3416",
 "name":"Nicolas Batum",
 "season":2024,
-"similarity":48,
+"similarity":51,
 "seasons":[
 {
 "season":2023,

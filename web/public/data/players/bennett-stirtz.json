@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,9 +55,9 @@
 "impact_season":3.1,
 "war":0.6,
 "proj_war":[
--0.4,
+-0.5,
 2.2,
-5.0
+4.9
 ],
 "proj_gp":[
 78,
@@ -78,8 +78,29 @@
 "team_2":0.0003,
 "team_3":0.0006,
 "any":0.0009
-}
 },
+"dpoy":0.0,
+"all_def":{
+"team_1":0.0017,
+"team_2":0.0025,
+"any":0.0042
+},
+"roy":0.0021,
+"all_rookie":{
+"team_1":0.1681,
+"team_2":0.3839,
+"any":0.552
+},
+"smoy":0.0006,
+"mip":0.0
+},
+"stocks100":2.4,
+"team_drtg":110.2,
+"d_ppg":0.0,
+"d_impact":0.0,
+"bench_share":0.82,
+"rookie":true,
+"returning":false,
 "percentiles":{
 "ts":75,
 "usage100":21,
@@ -101,7 +122,7 @@
 "id":"4431823",
 "name":"Miles McBride",
 "season":2024,
-"similarity":64,
+"similarity":66,
 "seasons":[
 {
 "season":2023,
@@ -129,7 +150,7 @@
 "id":"4395702",
 "name":"Isaiah Joe",
 "season":2023,
-"similarity":58,
+"similarity":60,
 "seasons":[
 {
 "season":2022,
@@ -161,7 +182,7 @@
 "id":"4066372",
 "name":"Kevin Huerter",
 "season":2023,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2022,
@@ -193,7 +214,7 @@
 "id":"4684272",
 "name":"Ja'Kobe Walter",
 "season":2026,
-"similarity":32,
+"similarity":34,
 "seasons":[
 {
 "season":2025,
@@ -213,7 +234,7 @@
 "id":"4277843",
 "name":"Gary Trent Jr.",
 "season":2020,
-"similarity":31,
+"similarity":34,
 "seasons":[
 {
 "season":2019,
@@ -245,7 +266,7 @@
 "id":"4397688",
 "name":"Trey Murphy III",
 "season":2023,
-"similarity":31,
+"similarity":33,
 "seasons":[
 {
 "season":2022,

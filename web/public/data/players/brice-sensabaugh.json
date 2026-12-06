@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,8 +55,8 @@
 "impact_season":-0.3,
 "war":0.1,
 "proj_war":[
--2.3,
-0.6,
+-2.4,
+0.5,
 3.6
 ],
 "proj_gp":[
@@ -75,11 +75,32 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
+"team_2":0.0001,
 "team_3":0.0002,
-"any":0.0002
-}
+"any":0.0003
 },
+"dpoy":0.0,
+"all_def":{
+"team_1":0.001,
+"team_2":0.0021,
+"any":0.0031
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0058,
+"mip":0.0001
+},
+"stocks100":2.1,
+"team_drtg":113.2,
+"d_ppg":-4.0,
+"d_impact":2.2,
+"bench_share":0.96,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":59,
 "usage100":76,
@@ -120,7 +141,7 @@
 "id":"4395725",
 "name":"Tyler Herro",
 "season":2023,
-"similarity":62,
+"similarity":63,
 "seasons":[
 {
 "season":2022,
@@ -152,7 +173,7 @@
 "id":"4683747",
 "name":"Jaylon Tyson",
 "season":2026,
-"similarity":57,
+"similarity":59,
 "seasons":[
 {
 "season":2025,
@@ -172,7 +193,7 @@
 "id":"3919454",
 "name":"Terence Davis",
 "season":2020,
-"similarity":55,
+"similarity":57,
 "seasons":[
 {
 "season":2020,
@@ -196,7 +217,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2022,
-"similarity":50,
+"similarity":52,
 "seasons":[
 {
 "season":2021,
@@ -228,7 +249,7 @@
 "id":"4397014",
 "name":"Quentin Grimes",
 "season":2025,
-"similarity":46,
+"similarity":49,
 "seasons":[
 {
 "season":2024,
@@ -252,7 +273,7 @@
 "id":"4433287",
 "name":"Brandon Miller",
 "season":2026,
-"similarity":44,
+"similarity":46,
 "seasons":[
 {
 "season":2025,

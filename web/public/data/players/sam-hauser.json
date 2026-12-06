@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -72,14 +72,35 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0017,
-"team_3":0.0029,
-"any":0.0047
-}
+"team_1":0.0003,
+"team_2":0.0008,
+"team_3":0.0033,
+"any":0.0044
 },
+"dpoy":0.0001,
+"all_def":{
+"team_1":0.0029,
+"team_2":0.0045,
+"any":0.0074
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0017,
+"mip":0.0005
+},
+"stocks100":1.7,
+"team_drtg":104.9,
+"d_ppg":-1.1,
+"d_impact":3.0,
+"bench_share":0.82,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":75,
 "usage100":13,
@@ -132,7 +153,7 @@
 "id":"4066757",
 "name":"Sam Merrill",
 "season":2024,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2023,
@@ -160,7 +181,7 @@
 "id":"2578239",
 "name":"Pat Connaughton",
 "season":2022,
-"similarity":21,
+"similarity":24,
 "seasons":[
 {
 "season":2021,
@@ -192,7 +213,7 @@
 "id":"3981",
 "name":"Wayne Ellington",
 "season":2018,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2017,
@@ -224,7 +245,7 @@
 "id":"2778",
 "name":"CJ Miles",
 "season":2017,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2016,
@@ -252,7 +273,7 @@
 "id":"3157465",
 "name":"Duncan Robinson",
 "season":2026,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2025,
@@ -272,7 +293,7 @@
 "id":"4395702",
 "name":"Isaiah Joe",
 "season":2025,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2024,

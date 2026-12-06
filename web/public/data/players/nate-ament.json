@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -76,10 +76,31 @@
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0,
-"any":0.0
-}
+"team_3":0.0001,
+"any":0.0001
 },
+"dpoy":0.0,
+"all_def":{
+"team_1":0.0001,
+"team_2":0.0001,
+"any":0.0002
+},
+"roy":0.0002,
+"all_rookie":{
+"team_1":0.0156,
+"team_2":0.0826,
+"any":0.0982
+},
+"smoy":0.0001,
+"mip":0.0
+},
+"stocks100":1.8,
+"team_drtg":117.3,
+"d_ppg":0.0,
+"d_impact":0.0,
+"bench_share":0.81,
+"rookie":true,
+"returning":false,
 "percentiles":{
 "ts":12,
 "usage100":35,
@@ -101,7 +122,7 @@
 "id":"4278075",
 "name":"Kevin Knox II",
 "season":2019,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2019,
@@ -129,7 +150,7 @@
 "id":"4423545",
 "name":"Darius Bazley",
 "season":2021,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2020,
@@ -157,7 +178,7 @@
 "id":"4065732",
 "name":"De'Andre Hunter",
 "season":2020,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2020,
@@ -185,7 +206,7 @@
 "id":"3913176",
 "name":"Brandon Ingram",
 "season":2017,
-"similarity":31,
+"similarity":33,
 "seasons":[
 {
 "season":2017,
@@ -213,7 +234,7 @@
 "id":"5104155",
 "name":"Bilal Coulibaly",
 "season":2024,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2024,
@@ -237,7 +258,7 @@
 "id":"3893019",
 "name":"Timothe Luwawu-Cabarrot",
 "season":2017,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2017,

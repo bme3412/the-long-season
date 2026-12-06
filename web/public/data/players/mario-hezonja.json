@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,7 +55,7 @@
 "impact_season":-0.5,
 "war":0.2,
 "proj_war":[
--1.5,
+-1.6,
 0.7,
 3.0
 ],
@@ -75,11 +75,32 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
-"team_3":0.0,
-"any":0.0
-}
+"team_2":0.0002,
+"team_3":0.0002,
+"any":0.0004
 },
+"dpoy":0.0,
+"all_def":{
+"team_1":0.0003,
+"team_2":0.0004,
+"any":0.0007
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0005,
+"mip":0.0
+},
+"stocks100":1.6,
+"team_drtg":114.9,
+"d_ppg":0.0,
+"d_impact":0.0,
+"bench_share":0.9,
+"rookie":false,
+"returning":false,
 "percentiles":{
 "ts":40,
 "usage100":50,
@@ -132,7 +153,7 @@
 "id":"2327577",
 "name":"JaMychal Green",
 "season":2021,
-"similarity":47,
+"similarity":50,
 "seasons":[
 {
 "season":2020,
@@ -156,7 +177,7 @@
 "id":"3064482",
 "name":"Bobby Portis",
 "season":2026,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2025,
@@ -176,7 +197,7 @@
 "id":"6462",
 "name":"Marcus Morris Sr.",
 "season":2019,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2018,
@@ -208,7 +229,7 @@
 "id":"4269",
 "name":"Nemanja Bjelica",
 "season":2020,
-"similarity":33,
+"similarity":36,
 "seasons":[
 {
 "season":2019,
@@ -232,7 +253,7 @@
 "id":"3194",
 "name":"Wilson Chandler",
 "season":2017,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2017,
@@ -256,7 +277,7 @@
 "id":"2767",
 "name":"Ersan Ilyasova",
 "season":2017,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2016,

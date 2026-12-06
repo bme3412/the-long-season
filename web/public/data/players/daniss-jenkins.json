@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,8 +55,8 @@
 "impact_season":-0.9,
 "war":0.5,
 "proj_war":[
--2.2,
-1.8,
+-2.1,
+1.9,
 5.9
 ],
 "proj_gp":[
@@ -72,14 +72,35 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0004,
 "all_nba":{
-"team_1":0.0011,
-"team_2":0.007,
-"team_3":0.018,
-"any":0.0261
-}
+"team_1":0.0014,
+"team_2":0.0084,
+"team_3":0.0217,
+"any":0.0315
 },
+"dpoy":0.0001,
+"all_def":{
+"team_1":0.0137,
+"team_2":0.0236,
+"any":0.0373
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0,
+"mip":0.0141
+},
+"stocks100":1.7,
+"team_drtg":106.4,
+"d_ppg":4.5,
+"d_impact":-0.3,
+"bench_share":0.38,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":31,
 "usage100":59,
@@ -114,7 +135,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2018,
-"similarity":80,
+"similarity":82,
 "seasons":[
 {
 "season":2018,
@@ -142,7 +163,7 @@
 "id":"6617",
 "name":"Austin Rivers",
 "season":2018,
-"similarity":68,
+"similarity":70,
 "seasons":[
 {
 "season":2017,
@@ -174,7 +195,7 @@
 "id":"3074752",
 "name":"Terry Rozier",
 "season":2020,
-"similarity":61,
+"similarity":63,
 "seasons":[
 {
 "season":2019,
@@ -206,7 +227,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2018,
-"similarity":60,
+"similarity":62,
 "seasons":[
 {
 "season":2017,
@@ -238,7 +259,7 @@
 "id":"6588",
 "name":"Evan Fournier",
 "season":2019,
-"similarity":59,
+"similarity":61,
 "seasons":[
 {
 "season":2018,
@@ -270,7 +291,7 @@
 "id":"4397002",
 "name":"Ayo Dosunmu",
 "season":2025,
-"similarity":57,
+"similarity":59,
 "seasons":[
 {
 "season":2024,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -75,11 +75,32 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0001,
-"team_3":0.0,
-"any":0.0001
-}
+"team_2":0.0,
+"team_3":0.0002,
+"any":0.0002
 },
+"dpoy":0.0,
+"all_def":{
+"team_1":0.0091,
+"team_2":0.017,
+"any":0.0261
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0,
+"mip":0.0005
+},
+"stocks100":4.7,
+"team_drtg":109.2,
+"d_ppg":-2.0,
+"d_impact":4.7,
+"bench_share":0.68,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":6,
 "usage100":3,
@@ -120,7 +141,7 @@
 "id":"3907498",
 "name":"Matisse Thybulle",
 "season":2024,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2023,
@@ -148,7 +169,7 @@
 "id":"4278052",
 "name":"Chuma Okeke",
 "season":2022,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2021,
@@ -176,7 +197,7 @@
 "id":"4247",
 "name":"Wesley Johnson",
 "season":2016,
-"similarity":24,
+"similarity":26,
 "seasons":[
 {
 "season":2015,
@@ -204,7 +225,7 @@
 "id":"3134932",
 "name":"John Konchar",
 "season":2023,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2022,
@@ -232,7 +253,7 @@
 "id":"2490620",
 "name":"Robert Covington",
 "season":2018,
-"similarity":11,
+"similarity":13,
 "seasons":[
 {
 "season":2017,
@@ -264,7 +285,7 @@
 "id":"3988",
 "name":"Danny Green",
 "season":2016,
-"similarity":10,
+"similarity":12,
 "seasons":[
 {
 "season":2015,

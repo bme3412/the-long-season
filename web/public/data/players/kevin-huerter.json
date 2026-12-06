@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,9 +55,9 @@
 "impact_season":-1.7,
 "war":0.5,
 "proj_war":[
--1.5,
-2.1,
-5.7
+-1.6,
+2.0,
+5.6
 ],
 "proj_gp":[
 74,
@@ -72,14 +72,35 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0003,
 "all_nba":{
-"team_1":0.0004,
-"team_2":0.0019,
-"team_3":0.0055,
-"any":0.0078
-}
+"team_1":0.0005,
+"team_2":0.0034,
+"team_3":0.0053,
+"any":0.0092
 },
+"dpoy":0.0,
+"all_def":{
+"team_1":0.0186,
+"team_2":0.0283,
+"any":0.0469
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0115,
+"mip":0.0008
+},
+"stocks100":2.9,
+"team_drtg":106.4,
+"d_ppg":-0.1,
+"d_impact":-2.8,
+"bench_share":0.65,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":19,
 "usage100":41,
@@ -150,7 +171,7 @@
 "id":"6579",
 "name":"Will Barton",
 "season":2021,
-"similarity":56,
+"similarity":58,
 "seasons":[
 {
 "season":2020,
@@ -174,7 +195,7 @@
 "id":"3999",
 "name":"James Johnson",
 "season":2019,
-"similarity":53,
+"similarity":55,
 "seasons":[
 {
 "season":2018,
@@ -206,7 +227,7 @@
 "id":"2581190",
 "name":"Josh Richardson",
 "season":2020,
-"similarity":50,
+"similarity":52,
 "seasons":[
 {
 "season":2019,
@@ -238,7 +259,7 @@
 "id":"3138160",
 "name":"Caleb Martin",
 "season":2024,
-"similarity":50,
+"similarity":52,
 "seasons":[
 {
 "season":2023,
@@ -266,7 +287,7 @@
 "id":"2583632",
 "name":"Royce O'Neale",
 "season":2023,
-"similarity":44,
+"similarity":46,
 "seasons":[
 {
 "season":2022,
@@ -298,7 +319,7 @@
 "id":"4247",
 "name":"Wesley Johnson",
 "season":2015,
-"similarity":43,
+"similarity":45,
 "seasons":[
 {
 "season":2015,

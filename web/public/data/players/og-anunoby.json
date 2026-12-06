@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -56,7 +56,7 @@
 "war":1.0,
 "proj_war":[
 0.1,
-3.5,
+3.7,
 7.2
 ],
 "proj_gp":[
@@ -72,14 +72,35 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0017,
-"team_2":0.0088,
-"team_3":0.0232,
-"any":0.0337
-}
+"team_1":0.0018,
+"team_2":0.0102,
+"team_3":0.0249,
+"any":0.0369
 },
+"dpoy":0.0002,
+"all_def":{
+"team_1":0.1264,
+"team_2":0.1744,
+"any":0.3008
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0,
+"mip":0.001
+},
+"stocks100":3.5,
+"team_drtg":108.5,
+"d_ppg":-0.5,
+"d_impact":-0.9,
+"bench_share":0.0,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":45,
 "usage100":63,
@@ -156,7 +177,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2025,
-"similarity":35,
+"similarity":38,
 "seasons":[
 {
 "season":2024,
@@ -180,7 +201,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2022,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2021,
@@ -212,7 +233,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2020,
-"similarity":24,
+"similarity":27,
 "seasons":[
 {
 "season":2019,
@@ -244,7 +265,7 @@
 "id":"3015",
 "name":"Paul Millsap",
 "season":2017,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2016,
@@ -276,7 +297,7 @@
 "id":"3133603",
 "name":"Kelly Oubre Jr.",
 "season":2026,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2025,
@@ -296,7 +317,7 @@
 "id":"3970",
 "name":"DeMarre Carroll",
 "season":2018,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2017,

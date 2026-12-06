@@ -19,16 +19,23 @@ def _sims(P=40, S=3000, seed=0, gp=None):
     )
 
 
+def _static(P=40, **over):
+    st = {k: np.zeros(P) for k in ("prior_all_nba", "prior_all_def", "stocks_100", "dreb_100", "team_drtg_neg", "prior_ppg", "prior_impact")}
+    fl = {"rookie": np.ones(P, bool), "bench": np.ones(P, bool), "returning": np.ones(P, bool)}
+    for k, v in over.items():
+        (fl if k in fl else st)[k] = v
+    return st, fl
+
+
 def test_single_award_sums_to_one():
     s = _sims()
-    out = A.simulate_award("mvp", np.array([1.0, 1.0, 0.5]), s, 2027, {})
+    out = A.simulate_award("mvp", np.array([1.0, 1.0, 0.5]), s, 2027, *_static())
     assert abs(out["win"].sum() - 1) < 1e-9
 
 
 def test_team_award_counts_and_monotone():
     s = _sims()
-    extra = {"prior_all_nba": np.zeros_like(s.war)}
-    out = A.simulate_award("all_nba", np.array([1.0, 0.8, 0.5, 0.5, 0.3]), s, 2027, extra)
+    out = A.simulate_award("all_nba", np.array([1.0, 0.8, 0.5, 0.5, 0.3]), s, 2027, *_static())
     assert abs(out["any"].sum() - 15) < 1e-9
     for k in (1, 2, 3):
         assert abs(out[f"team_{k}"].sum() - 5) < 1e-9
@@ -40,10 +47,22 @@ def test_players_short_of_65_games_get_zero():
     gp[0] = 60.0            # best player can't reach 65 in any world
     s = _sims(gp=gp)
     s.war[0] += 50
-    out = A.simulate_award("mvp", np.array([1.0, 1.0, 0.5]), s, 2027, {})
+    out = A.simulate_award("mvp", np.array([1.0, 1.0, 0.5]), s, 2027, *_static())
     assert out["win"][0] == 0
     # before the 65-game rule, the same player is eligible (60 ≥ 0.6 × 82)
-    assert A.simulate_award("mvp", np.array([1.0, 1.0, 0.5]), s, 2023, {})["win"][0] > 0.5
+    assert A.simulate_award("mvp", np.array([1.0, 1.0, 0.5]), s, 2023, *_static())["win"][0] > 0.5
+
+
+def test_rookie_and_bench_rules():
+    s = _sims()
+    rookie = np.zeros(40, bool); rookie[[3, 7, 9]] = True
+    out = A.simulate_award("roy", np.array([1.0, 1.0, 0.5, 0.5]), s, 2027, *_static(rookie=rookie))
+    assert out["win"][~rookie].sum() == 0 and abs(out["win"].sum() - 1) < 1e-9
+    teams = A.simulate_award("all_rookie", np.array([1.0, 1.0, 0.5, 0.5]), s, 2027, *_static(rookie=np.arange(40) < 20))
+    assert abs(teams["any"].sum() - 10) < 1e-9 and teams["any"][20:].sum() == 0
+    bench = np.zeros(40, bool); bench[:6] = True
+    smoy = A.simulate_award("smoy", np.array([1.0, 0.5, 0.2, 0.2]), s, 2027, *_static(bench=bench))
+    assert smoy["win"][6:].sum() == 0
 
 
 def test_conditional_logit_recovers_preference():

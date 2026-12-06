@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -56,8 +56,8 @@
 "war":1.2,
 "proj_war":[
 0.6,
-4.4,
-8.3
+4.3,
+8.2
 ],
 "proj_gp":[
 67,
@@ -72,14 +72,35 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0005,
+"mvp":0.0007,
 "all_nba":{
-"team_1":0.0094,
-"team_2":0.0527,
-"team_3":0.0933,
-"any":0.1554
-}
+"team_1":0.0068,
+"team_2":0.0516,
+"team_3":0.0915,
+"any":0.1499
 },
+"dpoy":0.0001,
+"all_def":{
+"team_1":0.0131,
+"team_2":0.0248,
+"any":0.0379
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0,
+"mip":0.0002
+},
+"stocks100":1.9,
+"team_drtg":107.9,
+"d_ppg":-1.7,
+"d_impact":-1.9,
+"bench_share":0.0,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":40,
 "usage100":85,
@@ -132,7 +153,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2021,
-"similarity":62,
+"similarity":64,
 "seasons":[
 {
 "season":2020,
@@ -164,7 +185,7 @@
 "id":"3155942",
 "name":"Domantas Sabonis",
 "season":2021,
-"similarity":48,
+"similarity":50,
 "seasons":[
 {
 "season":2020,
@@ -196,7 +217,7 @@
 "id":"4395625",
 "name":"RJ Barrett",
 "season":2025,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2024,
@@ -220,7 +241,7 @@
 "id":"3913176",
 "name":"Brandon Ingram",
 "season":2022,
-"similarity":45,
+"similarity":47,
 "seasons":[
 {
 "season":2021,
@@ -252,7 +273,7 @@
 "id":"3989",
 "name":"Blake Griffin",
 "season":2018,
-"similarity":45,
+"similarity":47,
 "seasons":[
 {
 "season":2017,
@@ -284,7 +305,7 @@
 "id":"3149673",
 "name":"Pascal Siakam",
 "season":2022,
-"similarity":36,
+"similarity":38,
 "seasons":[
 {
 "season":2021,

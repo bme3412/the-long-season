@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -56,8 +56,8 @@
 "war":0.6,
 "proj_war":[
 -0.3,
-2.2,
-4.7
+2.1,
+4.8
 ],
 "proj_gp":[
 77,
@@ -74,12 +74,33 @@
 "awards":{
 "mvp":0.0001,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0001,
-"team_3":0.0006,
-"any":0.0008
-}
+"team_1":0.0,
+"team_2":0.0004,
+"team_3":0.0009,
+"any":0.0013
 },
+"dpoy":0.0,
+"all_def":{
+"team_1":0.0011,
+"team_2":0.0009,
+"any":0.002
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0006,
+"mip":0.0
+},
+"stocks100":2.7,
+"team_drtg":113.3,
+"d_ppg":-6.3,
+"d_impact":-1.5,
+"bench_share":0.9,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":5,
 "usage100":46,
@@ -156,7 +177,7 @@
 "id":"2429",
 "name":"Luol Deng",
 "season":2017,
-"similarity":38,
+"similarity":40,
 "seasons":[
 {
 "season":2016,
@@ -180,7 +201,7 @@
 "id":"4269",
 "name":"Nemanja Bjelica",
 "season":2017,
-"similarity":31,
+"similarity":33,
 "seasons":[
 {
 "season":2016,
@@ -212,7 +233,7 @@
 "id":"6461",
 "name":"Markieff Morris",
 "season":2021,
-"similarity":26,
+"similarity":28,
 "seasons":[
 {
 "season":2020,
@@ -244,7 +265,7 @@
 "id":"3138161",
 "name":"Cody Martin",
 "season":2025,
-"similarity":22,
+"similarity":25,
 "seasons":[
 {
 "season":2024,
@@ -264,7 +285,7 @@
 "id":"1765",
 "name":"Matt Barnes",
 "season":2016,
-"similarity":22,
+"similarity":24,
 "seasons":[
 {
 "season":2015,
@@ -284,7 +305,7 @@
 "id":"4248",
 "name":"Al-Farouq Aminu",
 "season":2018,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2017,

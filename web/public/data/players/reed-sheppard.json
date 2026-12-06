@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,8 +55,8 @@
 "impact_season":4.0,
 "war":1.2,
 "proj_war":[
-2.1,
-4.4,
+2.0,
+4.3,
 6.8
 ],
 "proj_gp":[
@@ -74,12 +74,33 @@
 "awards":{
 "mvp":0.0001,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0014,
-"team_3":0.0029,
-"any":0.0044
-}
+"team_1":0.0002,
+"team_2":0.0006,
+"team_3":0.0028,
+"any":0.0036
 },
+"dpoy":0.0,
+"all_def":{
+"team_1":0.0028,
+"team_2":0.0047,
+"any":0.0075
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0013,
+"mip":0.0
+},
+"stocks100":3.4,
+"team_drtg":110.7,
+"d_ppg":-4.4,
+"d_impact":-0.4,
+"bench_share":0.95,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":29,
 "usage100":62,
@@ -114,7 +135,7 @@
 "id":"2991230",
 "name":"Fred VanVleet",
 "season":2018,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2017,
@@ -146,7 +167,7 @@
 "id":"4066421",
 "name":"Lonzo Ball",
 "season":2021,
-"similarity":27,
+"similarity":29,
 "seasons":[
 {
 "season":2020,
@@ -170,7 +191,7 @@
 "id":"4277869",
 "name":"Jose Alvarado",
 "season":2024,
-"similarity":26,
+"similarity":28,
 "seasons":[
 {
 "season":2023,
@@ -198,7 +219,7 @@
 "id":"2990992",
 "name":"Marcus Smart",
 "season":2020,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2019,
@@ -230,7 +251,7 @@
 "id":"4278585",
 "name":"Collin Gillespie",
 "season":2026,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2025,
@@ -250,7 +271,7 @@
 "id":"4066436",
 "name":"De'Anthony Melton",
 "season":2024,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2023,

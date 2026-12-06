@@ -132,16 +132,39 @@ function WarChart({ p }: { p: PlayerDetail }) {
   );
 }
 
+const AWARD_ORDER: [string, string, boolean][] = [["mvp", "MVP", true], ["all_nba", "All-NBA", true], ["dpoy", "Defensive Player of the Year", true],
+  ["all_def", "All-Defensive", true], ["roy", "Rookie of the Year", false], ["all_rookie", "All-Rookie", false],
+  ["smoy", "Sixth Man of the Year", true], ["mip", "Most Improved", true]];
+
 function AwardOdds({ p }: { p: PlayerDetail }) {
-  if (p.ineligible_65) return <p className="note">Can no longer reach the 65 games required for MVP and All-NBA.</p>;
-  const cells: [string, number, "champ" | "prob"][] = [["MVP", p.awards.mvp, "champ"], ["All-NBA (any)", p.awards.all_nba.any, "champ"],
-    ["1st team", p.awards.all_nba.team_1, "prob"], ["2nd team", p.awards.all_nba.team_2, "prob"], ["3rd team", p.awards.all_nba.team_3, "prob"]];
+  const rows = AWARD_ORDER.filter(([k]) => p.awards[k] !== undefined).map(([k, label, g65]) => {
+    const v = p.awards[k];
+    const team = typeof v === "object" ? v as { team_1: number; team_2: number; team_3?: number; any: number } : null;
+    return { k, label, g65, any: team ? team.any : (v as number), team };
+  }).filter((r) => r.any >= 0.005);
   return (
     <>
-      <div className="odds-row">
-        {cells.map(([k, v, kind]) => { const { bg, fg } = cellColor(v, kind); return <div key={k}><span className="label">{k}</span><b style={{ background: bg, color: fg }}>{pct(v)}</b></div>; })}
-      </div>
-      <p className="note">Has played {p.gp} games and can miss {p.can_miss} more of the team&rsquo;s {p.games_left} remaining and still reach 65.</p>
+      {rows.length === 0 ? <p className="note">Under 1% for every award.</p> : (
+        <table className="data award-odds">
+          <thead><tr><th>Award</th><th>Chance</th><th className="hide-sm">1st</th><th className="hide-sm">2nd</th><th className="hide-sm">3rd</th></tr></thead>
+          <tbody>
+            {rows.map((r) => {
+              const { bg, fg } = cellColor(r.any, "champ");
+              return (
+                <tr key={r.k}>
+                  <td>{r.label}{r.team ? " (any team)" : ""}</td>
+                  <td className="cell" style={{ background: bg, color: fg }}>{pct(r.any)}</td>
+                  {[r.team?.team_1, r.team?.team_2, r.team?.team_3].map((t, i) => <td key={i} className="hide-sm">{t === undefined ? "" : pct(t)}</td>)}
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      )}
+      <p className="note">
+        {p.ineligible_65 ? "Can no longer reach the 65 games required for most awards (Rookie of the Year and All-Rookie are exempt)."
+          : `Has played ${p.gp} games and can miss ${p.can_miss} more of the team’s ${p.games_left} remaining and still reach 65.`}
+      </p>
     </>
   );
 }

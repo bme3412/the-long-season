@@ -71,7 +71,6 @@ def run(season: int, as_of: date | None = None, team_wins: np.ndarray | None = N
     cur = current(pg, season, params, upto=as_of)
     cur = cur.filter(pl.col("gp") > 0)
     tbl = A.season_table(pg, season, params, games, awards, upto=as_of)
-    prior_all_nba = dict(zip(tbl["player_id"], tbl["prior_all_nba"]))
 
     # Team state: games played/left (regular season) and pace.
     reg = games.filter((pl.col("season") == season) & (pl.col("season_type") == "regular"))
@@ -105,12 +104,23 @@ def run(season: int, as_of: date | None = None, team_wins: np.ndarray | None = N
             out_until[i["player_id"]] = remaining_out_games(left_df, i["team"], rd, today) if rd else team_state[i["team"]]["left"] // 2
 
     sims = simulate(cur, recent_mpg, team_state, team_wins, ORDER, out_until, params.pts_per_win, n=n, seed=SEED)
-    extra = {"prior_all_nba": np.array([prior_all_nba.get(pid, 0) for pid in sims.ids], dtype=float)[:, None] * np.ones((1, n))}
+    # Per-player features that don't vary across worlds, and non-games eligibility (rookie, bench, returning).
+    t = tbl.join(pl.DataFrame({"player_id": sims.ids}).with_row_index("_i"), on="player_id", how="right").sort("_i")
+    static = {c: t[c].fill_null(0.0).to_numpy().astype(float)
+              for c in ("prior_all_nba", "prior_all_def", "stocks_100", "dreb_100", "team_drtg_neg", "prior_ppg", "prior_impact")}
+    flags = A.flags_of(t)
     res = {}
     for award, m in models.items():
-        res[award] = A.simulate_award(award, np.array(m["theta"]), sims, season, extra)
+        res[award] = A.simulate_award(award, np.array(m["theta"]), sims, season, static, flags)
+    extra_cols = {pid: {"stocks100": round(float(t["stocks_100"][i] or 0), 1), "team_drtg": round(float(-(t["team_drtg_neg"][i] or 0)), 1),
+                        "d_ppg": round(float(t["d_ppg"][i] or 0), 1), "d_impact": round(float(t["d_impact"][i] or 0), 1),
+                        "bench_share": round(float(t["bench_share"][i] or 0), 2), "rookie": bool(flags["rookie"][i]),
+                        "returning": bool(flags["returning"][i])}
+                  for i, pid in enumerate(sims.ids)}
 
     doc = assemble(season, cur, sims, res, team_state, bios, inj, pg, params, today, as_of)
+    for p in doc["players"]:
+        p.update(extra_cols.get(p["id"], {}))
     validate(doc)
     if save:
         h = hashlib.sha1(json.dumps([season, str(as_of), cur["poss_on"].sum(), team_run], default=str).encode()).hexdigest()[:10]
@@ -190,7 +200,7 @@ def assemble(season, cur, sims, res, team_state, bios, inj, pg, params, today, a
             if "win" in out:
                 p["awards"][award] = round(float(out["win"][i]), 4)
             else:
-                p["awards"][award] = {k: round(float(out[k][i]), 4) for k in ("team_1", "team_2", "team_3", "any")}
+                p["awards"][award] = {k: round(float(v[i]), 4) for k, v in out.items() if k.startswith("team_") or k == "any"}
         players.append(p)
     # Unique slugs (two players can share a name).
     seen = {}
@@ -206,21 +216,30 @@ def assemble(season, cur, sims, res, team_state, bios, inj, pg, params, today, a
 
 
 def validate(doc: dict) -> None:
+    """Every award: single-winner odds sum to 1; team awards fill exactly their slots (5 per team);
+    P(1st team) ≤ P(any team); players who can't reach 65 games get zero for 65-game awards."""
     ps = doc["players"]
     tol = 0.00005 * len(ps) + 1e-6       # published odds are rounded to 4 decimals per player
-    mvp = sum(p["awards"]["mvp"] for p in ps)
-    if abs(mvp - 1) > tol:
-        raise ValueError(f"MVP probabilities sum to {mvp}")
-    any15 = sum(p["awards"]["all_nba"]["any"] for p in ps)
-    if abs(any15 - 15) > 3 * tol:
-        raise ValueError(f"All-NBA selections sum to {any15}, expected 15")
-    for team in (1, 2, 3):
-        s = sum(p["awards"]["all_nba"][f"team_{team}"] for p in ps)
-        if abs(s - 5) > tol:
-            raise ValueError(f"All-NBA team {team} sums to {s}")
-    for p in ps:
-        a = p["awards"]["all_nba"]
-        if a["team_1"] > a["any"] + 1e-9:
-            raise ValueError(f"non-monotone award odds for {p['name']}")
-        if p["ineligible_65"] and (p["awards"]["mvp"] > 0 or a["any"] > 0):
-            raise ValueError(f"{p['name']} cannot reach 65 games but has award odds")
+    for award, spec in A.AWARDS.items():
+        if award not in ps[0]["awards"]:
+            continue
+        if spec["picks"] == 1:
+            tot = sum(p["awards"][award] for p in ps)
+            if abs(tot - 1) > tol:
+                raise ValueError(f"{award} probabilities sum to {tot}")
+        else:
+            tot = sum(p["awards"][award]["any"] for p in ps)
+            if abs(tot - spec["picks"]) > len(spec["groups"]) * tol:
+                raise ValueError(f"{award} selections sum to {tot}, expected {spec['picks']}")
+            for k, (_key, n) in enumerate(spec["groups"], 1):
+                st = sum(p["awards"][award][f"team_{k}"] for p in ps)
+                if abs(st - n) > tol:
+                    raise ValueError(f"{award} team {k} sums to {st}")
+            for p in ps:
+                if p["awards"][award]["team_1"] > p["awards"][award]["any"] + 1e-9:
+                    raise ValueError(f"non-monotone {award} odds for {p['name']}")
+        if "g65" in spec["rules"]:
+            for p in ps:
+                v = p["awards"][award]
+                if p["ineligible_65"] and (v if spec["picks"] == 1 else v["any"]) > 0:
+                    raise ValueError(f"{p['name']} cannot reach 65 games but has {award} odds")

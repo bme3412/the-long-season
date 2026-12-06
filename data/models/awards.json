@@ -1,10 +1,15 @@
 {
  "mvp": {
+  "label": "Most Valuable Player",
+  "short": "MVP",
+  "kind": "single",
+  "confidence": "normal",
   "features": [
    "war",
    "team_wpct",
    "ppg"
   ],
+  "baseline": "war",
   "theta": [
    1.3262,
    1.2091,
@@ -135,6 +140,10 @@
   }
  },
  "all_nba": {
+  "label": "All-NBA",
+  "short": "All-NBA",
+  "kind": "teams",
+  "confidence": "normal",
   "features": [
    "war",
    "ppg",
@@ -142,6 +151,7 @@
    "impact",
    "prior_all_nba"
   ],
+  "baseline": "war",
   "theta": [
    1.7935,
    1.7286,
@@ -166,109 +176,971 @@
    "by_season": [
     {
      "season": 2016,
-     "log_loss": 0.1017,
-     "baseline_log_loss": 0.0987,
+     "log_loss": 0.1011,
+     "baseline_log_loss": 0.0991,
      "hits": 11,
-     "baseline_hits": 11,
-     "favorite": "Kawhi Leonard",
+     "baseline_hits": 10,
+     "favorite": "Kevin Durant",
      "favorite_p": 1.0
     },
     {
      "season": 2017,
-     "log_loss": 0.0923,
-     "baseline_log_loss": 0.088,
+     "log_loss": 0.0913,
+     "baseline_log_loss": 0.0868,
      "hits": 9,
      "baseline_hits": 10,
-     "favorite": "LeBron James",
+     "favorite": "Kevin Durant",
      "favorite_p": 1.0
     },
     {
      "season": 2018,
-     "log_loss": 0.075,
-     "baseline_log_loss": 0.1224,
+     "log_loss": 0.0754,
+     "baseline_log_loss": 0.1194,
      "hits": 12,
      "baseline_hits": 9,
-     "favorite": "Damian Lillard",
+     "favorite": "Kevin Durant",
      "favorite_p": 1.0
     },
     {
      "season": 2019,
-     "log_loss": 0.0394,
-     "baseline_log_loss": 0.0709,
+     "log_loss": 0.0398,
+     "baseline_log_loss": 0.0714,
+     "hits": 13,
+     "baseline_hits": 12,
+     "favorite": "Paul George",
+     "favorite_p": 1.0
+    },
+    {
+     "season": 2020,
+     "log_loss": 0.0643,
+     "baseline_log_loss": 0.0927,
      "hits": 13,
      "baseline_hits": 12,
      "favorite": "James Harden",
      "favorite_p": 1.0
     },
     {
-     "season": 2020,
-     "log_loss": 0.064,
-     "baseline_log_loss": 0.0908,
-     "hits": 13,
-     "baseline_hits": 12,
-     "favorite": "Giannis Antetokounmpo",
-     "favorite_p": 1.0
-    },
-    {
      "season": 2021,
-     "log_loss": 0.0507,
-     "baseline_log_loss": 0.0972,
+     "log_loss": 0.051,
+     "baseline_log_loss": 0.0969,
      "hits": 12,
      "baseline_hits": 12,
-     "favorite": "Damian Lillard",
+     "favorite": "Giannis Antetokounmpo",
      "favorite_p": 1.0
     },
     {
      "season": 2022,
      "log_loss": 0.0469,
-     "baseline_log_loss": 0.1192,
+     "baseline_log_loss": 0.1201,
      "hits": 12,
      "baseline_hits": 8,
-     "favorite": "Giannis Antetokounmpo",
+     "favorite": "Joel Embiid",
      "favorite_p": 1.0
     },
     {
      "season": 2023,
-     "log_loss": 0.0493,
-     "baseline_log_loss": 0.1035,
+     "log_loss": 0.049,
+     "baseline_log_loss": 0.1025,
      "hits": 12,
      "baseline_hits": 9,
-     "favorite": "Jayson Tatum",
+     "favorite": "Nikola Jokic",
      "favorite_p": 1.0
     },
     {
      "season": 2024,
-     "log_loss": 0.0574,
-     "baseline_log_loss": 0.1062,
+     "log_loss": 0.0575,
+     "baseline_log_loss": 0.1059,
      "hits": 12,
      "baseline_hits": 11,
-     "favorite": "Luka Doncic",
+     "favorite": "Nikola Jokic",
      "favorite_p": 1.0
     },
     {
      "season": 2025,
-     "log_loss": 0.0523,
-     "baseline_log_loss": 0.1179,
-     "hits": 14,
+     "log_loss": 0.0528,
+     "baseline_log_loss": 0.1196,
+     "hits": 13,
      "baseline_hits": 11,
-     "favorite": "Shai Gilgeous-Alexander",
+     "favorite": "Giannis Antetokounmpo",
      "favorite_p": 1.0
     },
     {
      "season": 2026,
-     "log_loss": 0.0559,
-     "baseline_log_loss": 0.1275,
+     "log_loss": 0.0563,
+     "baseline_log_loss": 0.1276,
      "hits": 12,
      "baseline_hits": 9,
-     "favorite": "Nikola Jokic",
+     "favorite": "Shai Gilgeous-Alexander",
      "favorite_p": 1.0
     }
    ],
    "mean": {
     "log_loss": 0.0623,
     "baseline_log_loss": 0.1038,
-    "hits": 12.0,
-    "baseline_hits": 10.3636
+    "hits": 11.9091,
+    "baseline_hits": 10.2727
+   },
+   "beats_baseline": true
+  }
+ },
+ "dpoy": {
+  "label": "Defensive Player of the Year",
+  "short": "DPOY",
+  "kind": "single",
+  "confidence": "normal",
+  "features": [
+   "stocks_100",
+   "dreb_100",
+   "team_drtg_neg",
+   "impact",
+   "mpg",
+   "prior_all_def"
+  ],
+  "baseline": "stocks_100",
+  "theta": [
+   1.0166,
+   0.3876,
+   2.0233,
+   0.209,
+   0.6548,
+   1.2224
+  ],
+  "seasons": [
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "backtest": {
+   "by_season": [
+    {
+     "season": 2016,
+     "log_loss": 1.0501,
+     "baseline_log_loss": 4.7897,
+     "hits": 1,
+     "baseline_hits": 0,
+     "favorite": "Kawhi Leonard",
+     "favorite_p": 0.35
+    },
+    {
+     "season": 2017,
+     "log_loss": 0.4989,
+     "baseline_log_loss": 3.4478,
+     "hits": 1,
+     "baseline_hits": 0,
+     "favorite": "Draymond Green",
+     "favorite_p": 0.607
+    },
+    {
+     "season": 2018,
+     "log_loss": 0.8367,
+     "baseline_log_loss": 3.424,
+     "hits": 1,
+     "baseline_hits": 0,
+     "favorite": "Rudy Gobert",
+     "favorite_p": 0.433
+    },
+    {
+     "season": 2019,
+     "log_loss": 0.5439,
+     "baseline_log_loss": 4.3648,
+     "hits": 1,
+     "baseline_hits": 0,
+     "favorite": "Rudy Gobert",
+     "favorite_p": 0.58
+    },
+    {
+     "season": 2020,
+     "log_loss": 1.3136,
+     "baseline_log_loss": 5.7902,
+     "hits": 0,
+     "baseline_hits": 0,
+     "favorite": "Anthony Davis",
+     "favorite_p": 0.532
+    },
+    {
+     "season": 2021,
+     "log_loss": 0.1039,
+     "baseline_log_loss": 3.3663,
+     "hits": 1,
+     "baseline_hits": 0,
+     "favorite": "Rudy Gobert",
+     "favorite_p": 0.901
+    },
+    {
+     "season": 2022,
+     "log_loss": 4.4778,
+     "baseline_log_loss": 5.7407,
+     "hits": 0,
+     "baseline_hits": 0,
+     "favorite": "Rudy Gobert",
+     "favorite_p": 0.622
+    },
+    {
+     "season": 2023,
+     "log_loss": 0.7724,
+     "baseline_log_loss": 1.658,
+     "hits": 1,
+     "baseline_hits": 1,
+     "favorite": "Jaren Jackson Jr.",
+     "favorite_p": 0.462
+    },
+    {
+     "season": 2024,
+     "log_loss": 0.1789,
+     "baseline_log_loss": 4.8777,
+     "hits": 1,
+     "baseline_hits": 0,
+     "favorite": "Rudy Gobert",
+     "favorite_p": 0.836
+    },
+    {
+     "season": 2025,
+     "log_loss": 3.9635,
+     "baseline_log_loss": 4.4749,
+     "hits": 0,
+     "baseline_hits": 0,
+     "favorite": "Shai Gilgeous-Alexander",
+     "favorite_p": 0.29
+    },
+    {
+     "season": 2026,
+     "log_loss": 0.2108,
+     "baseline_log_loss": 1.5636,
+     "hits": 1,
+     "baseline_hits": 1,
+     "favorite": "Victor Wembanyama",
+     "favorite_p": 0.81
+    }
+   ],
+   "mean": {
+    "log_loss": 1.2682,
+    "baseline_log_loss": 3.9543,
+    "hits": 0.7273,
+    "baseline_hits": 0.1818
+   },
+   "beats_baseline": true
+  }
+ },
+ "all_def": {
+  "label": "All-Defensive",
+  "short": "All-Defensive",
+  "kind": "teams",
+  "confidence": "normal",
+  "features": [
+   "stocks_100",
+   "dreb_100",
+   "team_drtg_neg",
+   "impact",
+   "mpg",
+   "prior_all_def"
+  ],
+  "baseline": "stocks_100",
+  "theta": [
+   0.9354,
+   -0.0201,
+   0.686,
+   0.1251,
+   1.0915,
+   1.0173
+  ],
+  "seasons": [
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "backtest": {
+   "by_season": [
+    {
+     "season": 2016,
+     "log_loss": 0.0723,
+     "baseline_log_loss": 0.1256,
+     "hits": 6,
+     "baseline_hits": 4,
+     "favorite": "Jimmy Butler III",
+     "favorite_p": 1.0
+    },
+    {
+     "season": 2017,
+     "log_loss": 0.0823,
+     "baseline_log_loss": 0.1277,
+     "hits": 6,
+     "baseline_hits": 3,
+     "favorite": "Draymond Green",
+     "favorite_p": 1.0
+    },
+    {
+     "season": 2018,
+     "log_loss": 0.0888,
+     "baseline_log_loss": 0.121,
+     "hits": 5,
+     "baseline_hits": 2,
+     "favorite": "Draymond Green",
+     "favorite_p": 0.978
+    },
+    {
+     "season": 2019,
+     "log_loss": 0.0946,
+     "baseline_log_loss": 0.1618,
+     "hits": 5,
+     "baseline_hits": 1,
+     "favorite": "Rudy Gobert",
+     "favorite_p": 0.974
+    },
+    {
+     "season": 2020,
+     "log_loss": 0.0818,
+     "baseline_log_loss": 0.1614,
+     "hits": 6,
+     "baseline_hits": 2,
+     "favorite": "Anthony Davis",
+     "favorite_p": 1.0
+    },
+    {
+     "season": 2021,
+     "log_loss": 0.0576,
+     "baseline_log_loss": 0.1537,
+     "hits": 9,
+     "baseline_hits": 2,
+     "favorite": "Rudy Gobert",
+     "favorite_p": 1.0
+    },
+    {
+     "season": 2022,
+     "log_loss": 0.0598,
+     "baseline_log_loss": 0.1335,
+     "hits": 8,
+     "baseline_hits": 3,
+     "favorite": "Rudy Gobert",
+     "favorite_p": 0.963
+    },
+    {
+     "season": 2023,
+     "log_loss": 0.1126,
+     "baseline_log_loss": 0.1451,
+     "hits": 3,
+     "baseline_hits": 3,
+     "favorite": "Jaren Jackson Jr.",
+     "favorite_p": 0.993
+    },
+    {
+     "season": 2024,
+     "log_loss": 0.1113,
+     "baseline_log_loss": 0.1708,
+     "hits": 6,
+     "baseline_hits": 3,
+     "favorite": "Rudy Gobert",
+     "favorite_p": 0.987
+    },
+    {
+     "season": 2025,
+     "log_loss": 0.138,
+     "baseline_log_loss": 0.1957,
+     "hits": 6,
+     "baseline_hits": 2,
+     "favorite": "Bam Adebayo",
+     "favorite_p": 0.79
+    },
+    {
+     "season": 2026,
+     "log_loss": 0.089,
+     "baseline_log_loss": 0.1692,
+     "hits": 7,
+     "baseline_hits": 3,
+     "favorite": "Victor Wembanyama",
+     "favorite_p": 0.998
+    }
+   ],
+   "mean": {
+    "log_loss": 0.0898,
+    "baseline_log_loss": 0.1514,
+    "hits": 6.0909,
+    "baseline_hits": 2.5455
+   },
+   "beats_baseline": true
+  }
+ },
+ "roy": {
+  "label": "Rookie of the Year",
+  "short": "ROY",
+  "kind": "single",
+  "confidence": "normal",
+  "features": [
+   "war",
+   "ppg",
+   "mpg",
+   "gp_frac"
+  ],
+  "baseline": "ppg",
+  "theta": [
+   0.6933,
+   1.321,
+   1.2359,
+   0.7393
+  ],
+  "seasons": [
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "backtest": {
+   "by_season": [
+    {
+     "season": 2016,
+     "log_loss": 0.0947,
+     "baseline_log_loss": 1.0832,
+     "hits": 1,
+     "baseline_hits": 1,
+     "favorite": "Karl-Anthony Towns",
+     "favorite_p": 0.91
+    },
+    {
+     "season": 2017,
+     "log_loss": 2.1926,
+     "baseline_log_loss": 5.4741,
+     "hits": 0,
+     "baseline_hits": 0,
+     "favorite": "Joel Embiid",
+     "favorite_p": 0.689
+    },
+    {
+     "season": 2018,
+     "log_loss": 0.8789,
+     "baseline_log_loss": 2.5929,
+     "hits": 0,
+     "baseline_hits": 0,
+     "favorite": "Donovan Mitchell",
+     "favorite_p": 0.463
+    },
+    {
+     "season": 2019,
+     "log_loss": 0.2303,
+     "baseline_log_loss": 1.0904,
+     "hits": 1,
+     "baseline_hits": 1,
+     "favorite": "Luka Doncic",
+     "favorite_p": 0.794
+    },
+    {
+     "season": 2020,
+     "log_loss": 1.0702,
+     "baseline_log_loss": 2.2175,
+     "hits": 1,
+     "baseline_hits": 0,
+     "favorite": "Ja Morant",
+     "favorite_p": 0.343
+    },
+    {
+     "season": 2021,
+     "log_loss": 2.6939,
+     "baseline_log_loss": 2.0852,
+     "hits": 0,
+     "baseline_hits": 0,
+     "favorite": "Anthony Edwards",
+     "favorite_p": 0.728
+    },
+    {
+     "season": 2022,
+     "log_loss": 0.7365,
+     "baseline_log_loss": 2.3717,
+     "hits": 1,
+     "baseline_hits": 0,
+     "favorite": "Scottie Barnes",
+     "favorite_p": 0.479
+    },
+    {
+     "season": 2023,
+     "log_loss": 0.6891,
+     "baseline_log_loss": 0.8063,
+     "hits": 1,
+     "baseline_hits": 1,
+     "favorite": "Paolo Banchero",
+     "favorite_p": 0.502
+    },
+    {
+     "season": 2024,
+     "log_loss": 0.725,
+     "baseline_log_loss": 0.705,
+     "hits": 1,
+     "baseline_hits": 1,
+     "favorite": "Victor Wembanyama",
+     "favorite_p": 0.484
+    },
+    {
+     "season": 2025,
+     "log_loss": 2.6862,
+     "baseline_log_loss": 1.5233,
+     "hits": 0,
+     "baseline_hits": 0,
+     "favorite": "Alex Sarr",
+     "favorite_p": 0.161
+    },
+    {
+     "season": 2026,
+     "log_loss": 1.3595,
+     "baseline_log_loss": 0.8355,
+     "hits": 0,
+     "baseline_hits": 1,
+     "favorite": "Kon Knueppel",
+     "favorite_p": 0.682
+    }
+   ],
+   "mean": {
+    "log_loss": 1.2143,
+    "baseline_log_loss": 1.8896,
+    "hits": 0.5455,
+    "baseline_hits": 0.4545
+   },
+   "beats_baseline": true
+  }
+ },
+ "all_rookie": {
+  "label": "All-Rookie",
+  "short": "All-Rookie",
+  "kind": "teams",
+  "confidence": "normal",
+  "features": [
+   "war",
+   "ppg",
+   "mpg",
+   "gp_frac"
+  ],
+  "baseline": "ppg",
+  "theta": [
+   0.927,
+   1.2723,
+   1.0344,
+   1.1465
+  ],
+  "seasons": [
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "backtest": {
+   "by_season": [
+    {
+     "season": 2016,
+     "log_loss": 0.1695,
+     "baseline_log_loss": 0.2104,
+     "hits": 8,
+     "baseline_hits": 9,
+     "favorite": "Kristaps Porzingis",
+     "favorite_p": 1.0
+    },
+    {
+     "season": 2017,
+     "log_loss": 0.2207,
+     "baseline_log_loss": 0.2468,
+     "hits": 8,
+     "baseline_hits": 9,
+     "favorite": "Joel Embiid",
+     "favorite_p": 1.0
+    },
+    {
+     "season": 2018,
+     "log_loss": 0.0726,
+     "baseline_log_loss": 0.1648,
+     "hits": 9,
+     "baseline_hits": 7,
+     "favorite": "Donovan Mitchell",
+     "favorite_p": 1.0
+    },
+    {
+     "season": 2019,
+     "log_loss": 0.3874,
+     "baseline_log_loss": 0.315,
+     "hits": 7,
+     "baseline_hits": 7,
+     "favorite": "Lauri Markkanen",
+     "favorite_p": 1.0
+    },
+    {
+     "season": 2020,
+     "log_loss": 0.1347,
+     "baseline_log_loss": 0.2479,
+     "hits": 9,
+     "baseline_hits": 7,
+     "favorite": "Ja Morant",
+     "favorite_p": 1.0
+    },
+    {
+     "season": 2021,
+     "log_loss": 0.128,
+     "baseline_log_loss": 0.2986,
+     "hits": 9,
+     "baseline_hits": 6,
+     "favorite": "LaMelo Ball",
+     "favorite_p": 1.0
+    },
+    {
+     "season": 2022,
+     "log_loss": 0.117,
+     "baseline_log_loss": 0.2214,
+     "hits": 8,
+     "baseline_hits": 7,
+     "favorite": "Evan Mobley",
+     "favorite_p": 1.0
+    },
+    {
+     "season": 2023,
+     "log_loss": 0.136,
+     "baseline_log_loss": 0.2551,
+     "hits": 9,
+     "baseline_hits": 7,
+     "favorite": "Jalen Williams",
+     "favorite_p": 1.0
+    },
+    {
+     "season": 2024,
+     "log_loss": 0.1529,
+     "baseline_log_loss": 0.3294,
+     "hits": 9,
+     "baseline_hits": 8,
+     "favorite": "Brandon Miller",
+     "favorite_p": 1.0
+    },
+    {
+     "season": 2025,
+     "log_loss": 0.2309,
+     "baseline_log_loss": 0.4192,
+     "hits": 7,
+     "baseline_hits": 6,
+     "favorite": "Jaylen Wells",
+     "favorite_p": 0.99
+    },
+    {
+     "season": 2026,
+     "log_loss": 0.1096,
+     "baseline_log_loss": 0.2097,
+     "hits": 9,
+     "baseline_hits": 8,
+     "favorite": "Cooper Flagg",
+     "favorite_p": 1.0
+    }
+   ],
+   "mean": {
+    "log_loss": 0.169,
+    "baseline_log_loss": 0.2653,
+    "hits": 8.3636,
+    "baseline_hits": 7.3636
+   },
+   "beats_baseline": true
+  }
+ },
+ "smoy": {
+  "label": "Sixth Man of the Year",
+  "short": "Sixth Man",
+  "kind": "single",
+  "confidence": "low",
+  "features": [
+   "ppg",
+   "war",
+   "impact",
+   "mpg"
+  ],
+  "baseline": "ppg",
+  "theta": [
+   1.8755,
+   0.407,
+   0.1546,
+   0.1888
+  ],
+  "seasons": [
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "backtest": {
+   "by_season": [
+    {
+     "season": 2016,
+     "log_loss": 2.6757,
+     "baseline_log_loss": 1.8395,
+     "hits": 0,
+     "baseline_hits": 0,
+     "favorite": "Darren Collison",
+     "favorite_p": 0.312
+    },
+    {
+     "season": 2017,
+     "log_loss": 2.7956,
+     "baseline_log_loss": 1.9482,
+     "hits": 0,
+     "baseline_hits": 0,
+     "favorite": "Lou Williams",
+     "favorite_p": 0.712
+    },
+    {
+     "season": 2018,
+     "log_loss": 0.0398,
+     "baseline_log_loss": 0.095,
+     "hits": 1,
+     "baseline_hits": 1,
+     "favorite": "Lou Williams",
+     "favorite_p": 0.961
+    },
+    {
+     "season": 2019,
+     "log_loss": 0.573,
+     "baseline_log_loss": 0.7582,
+     "hits": 1,
+     "baseline_hits": 1,
+     "favorite": "Lou Williams",
+     "favorite_p": 0.564
+    },
+    {
+     "season": 2020,
+     "log_loss": 1.2585,
+     "baseline_log_loss": 1.6234,
+     "hits": 1,
+     "baseline_hits": 0,
+     "favorite": "Montrezl Harrell",
+     "favorite_p": 0.284
+    },
+    {
+     "season": 2021,
+     "log_loss": 0.6286,
+     "baseline_log_loss": 0.7638,
+     "hits": 1,
+     "baseline_hits": 1,
+     "favorite": "Jordan Clarkson",
+     "favorite_p": 0.533
+    },
+    {
+     "season": 2022,
+     "log_loss": 0.4503,
+     "baseline_log_loss": 0.1736,
+     "hits": 1,
+     "baseline_hits": 1,
+     "favorite": "Tyler Herro",
+     "favorite_p": 0.637
+    },
+    {
+     "season": 2023,
+     "log_loss": 2.4308,
+     "baseline_log_loss": 2.9778,
+     "hits": 0,
+     "baseline_hits": 0,
+     "favorite": "Immanuel Quickley",
+     "favorite_p": 0.2
+    },
+    {
+     "season": 2024,
+     "log_loss": 3.4103,
+     "baseline_log_loss": 3.4182,
+     "hits": 0,
+     "baseline_hits": 0,
+     "favorite": "Bogdan Bogdanovic",
+     "favorite_p": 0.578
+    },
+    {
+     "season": 2025,
+     "log_loss": 1.6245,
+     "baseline_log_loss": 2.4075,
+     "hits": 0,
+     "baseline_hits": 0,
+     "favorite": "Malik Beasley",
+     "favorite_p": 0.428
+    },
+    {
+     "season": 2026,
+     "log_loss": 3.3323,
+     "baseline_log_loss": 3.3237,
+     "hits": 0,
+     "baseline_hits": 0,
+     "favorite": "Reed Sheppard",
+     "favorite_p": 0.229
+    }
+   ],
+   "mean": {
+    "log_loss": 1.7472,
+    "baseline_log_loss": 1.7572,
+    "hits": 0.4545,
+    "baseline_hits": 0.3636
+   },
+   "beats_baseline": true
+  }
+ },
+ "mip": {
+  "label": "Most Improved Player",
+  "short": "MIP",
+  "kind": "single",
+  "confidence": "low",
+  "features": [
+   "d_ppg",
+   "d_impact",
+   "ppg",
+   "war",
+   "prior_all_nba"
+  ],
+  "baseline": "d_ppg",
+  "theta": [
+   1.7401,
+   0.7535,
+   0.9324,
+   0.2853,
+   -1.2208
+  ],
+  "seasons": [
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "backtest": {
+   "by_season": [
+    {
+     "season": 2016,
+     "log_loss": 0.4701,
+     "baseline_log_loss": 0.3214,
+     "hits": 1,
+     "baseline_hits": 1,
+     "favorite": "CJ McCollum",
+     "favorite_p": 0.625
+    },
+    {
+     "season": 2017,
+     "log_loss": 2.1234,
+     "baseline_log_loss": 3.7072,
+     "hits": 0,
+     "baseline_hits": 0,
+     "favorite": "Isaiah Thomas",
+     "favorite_p": 0.216
+    },
+    {
+     "season": 2018,
+     "log_loss": 0.8358,
+     "baseline_log_loss": 2.919,
+     "hits": 1,
+     "baseline_hits": 0,
+     "favorite": "Victor Oladipo",
+     "favorite_p": 0.434
+    },
+    {
+     "season": 2019,
+     "log_loss": 3.2735,
+     "baseline_log_loss": 1.6676,
+     "hits": 0,
+     "baseline_hits": 1,
+     "favorite": "D'Angelo Russell",
+     "favorite_p": 0.212
+    },
+    {
+     "season": 2020,
+     "log_loss": 4.6619,
+     "baseline_log_loss": 5.2801,
+     "hits": 0,
+     "baseline_hits": 0,
+     "favorite": "Trae Young",
+     "favorite_p": 0.464
+    },
+    {
+     "season": 2021,
+     "log_loss": 2.7911,
+     "baseline_log_loss": 4.7137,
+     "hits": 0,
+     "baseline_hits": 0,
+     "favorite": "Michael Porter Jr.",
+     "favorite_p": 0.281
+    },
+    {
+     "season": 2022,
+     "log_loss": 1.0864,
+     "baseline_log_loss": 2.5309,
+     "hits": 1,
+     "baseline_hits": 0,
+     "favorite": "Ja Morant",
+     "favorite_p": 0.337
+    },
+    {
+     "season": 2023,
+     "log_loss": 0.8627,
+     "baseline_log_loss": 1.1427,
+     "hits": 1,
+     "baseline_hits": 1,
+     "favorite": "Lauri Markkanen",
+     "favorite_p": 0.422
+    },
+    {
+     "season": 2024,
+     "log_loss": 3.1489,
+     "baseline_log_loss": 4.4865,
+     "hits": 0,
+     "baseline_hits": 0,
+     "favorite": "Cam Thomas",
+     "favorite_p": 0.804
+    },
+    {
+     "season": 2025,
+     "log_loss": 2.6862,
+     "baseline_log_loss": 1.8156,
+     "hits": 0,
+     "baseline_hits": 1,
+     "favorite": "Christian Braun",
+     "favorite_p": 0.134
+    },
+    {
+     "season": 2026,
+     "log_loss": 1.2388,
+     "baseline_log_loss": 1.301,
+     "hits": 1,
+     "baseline_hits": 1,
+     "favorite": "Nickeil Alexander-Walker",
+     "favorite_p": 0.29
+    }
+   ],
+   "mean": {
+    "log_loss": 2.1072,
+    "baseline_log_loss": 2.7169,
+    "hits": 0.4545,
+    "baseline_hits": 0.4545
    },
    "beats_baseline": true
   }

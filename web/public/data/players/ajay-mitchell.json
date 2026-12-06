@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,9 +55,9 @@
 "impact_season":-0.1,
 "war":0.8,
 "proj_war":[
--0.3,
+-0.4,
 3.0,
-6.4
+6.5
 ],
 "proj_gp":[
 70,
@@ -72,14 +72,35 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0008,
-"team_2":0.007,
-"team_3":0.0149,
-"any":0.0227
-}
+"team_1":0.0006,
+"team_2":0.0062,
+"team_3":0.0199,
+"any":0.0267
 },
+"dpoy":0.0,
+"all_def":{
+"team_1":0.0052,
+"team_2":0.0106,
+"any":0.0158
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0,
+"mip":0.0025
+},
+"stocks100":2.2,
+"team_drtg":110.2,
+"d_ppg":3.7,
+"d_impact":-1.7,
+"bench_share":0.15,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":39,
 "usage100":83,
@@ -114,7 +135,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2018,
-"similarity":64,
+"similarity":66,
 "seasons":[
 {
 "season":2017,
@@ -146,7 +167,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2018,
-"similarity":64,
+"similarity":66,
 "seasons":[
 {
 "season":2017,
@@ -178,7 +199,7 @@
 "id":"2490149",
 "name":"CJ McCollum",
 "season":2016,
-"similarity":62,
+"similarity":64,
 "seasons":[
 {
 "season":2015,
@@ -210,7 +231,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2020,
-"similarity":61,
+"similarity":63,
 "seasons":[
 {
 "season":2019,
@@ -238,7 +259,7 @@
 "id":"4395630",
 "name":"Devin Vassell",
 "season":2024,
-"similarity":53,
+"similarity":55,
 "seasons":[
 {
 "season":2023,
@@ -266,7 +287,7 @@
 "id":"3915195",
 "name":"Shake Milton",
 "season":2021,
-"similarity":51,
+"similarity":53,
 "seasons":[
 {
 "season":2020,

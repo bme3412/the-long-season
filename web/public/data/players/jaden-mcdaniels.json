@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -57,14 +57,14 @@
 "proj_war":[
 0.6,
 4.5,
-8.4
+8.3
 ],
 "proj_gp":[
 78,
 80,
 82
 ],
-"proj_ppg":18.2,
+"proj_ppg":18.1,
 "min":774,
 "games_left":59,
 "max_gp":82,
@@ -72,14 +72,35 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0019,
+"mvp":0.001,
 "all_nba":{
-"team_1":0.014,
-"team_2":0.0731,
-"team_3":0.1312,
-"any":0.2183
-}
+"team_1":0.0137,
+"team_2":0.074,
+"team_3":0.1241,
+"any":0.2118
 },
+"dpoy":0.0023,
+"all_def":{
+"team_1":0.2097,
+"team_2":0.2505,
+"any":0.4602
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0,
+"mip":0.039
+},
+"stocks100":3.1,
+"team_drtg":104.2,
+"d_ppg":3.0,
+"d_impact":3.5,
+"bench_share":0.0,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":77,
 "usage100":65,
@@ -138,7 +159,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2025,
-"similarity":40,
+"similarity":43,
 "seasons":[
 {
 "season":2024,
@@ -162,7 +183,7 @@
 "id":"4431680",
 "name":"Onyeka Okongwu",
 "season":2026,
-"similarity":37,
+"similarity":40,
 "seasons":[
 {
 "season":2025,
@@ -182,7 +203,7 @@
 "id":"6466",
 "name":"Chandler Parsons",
 "season":2016,
-"similarity":37,
+"similarity":40,
 "seasons":[
 {
 "season":2015,
@@ -214,7 +235,7 @@
 "id":"6440",
 "name":"Tobias Harris",
 "season":2021,
-"similarity":36,
+"similarity":38,
 "seasons":[
 {
 "season":2020,
@@ -246,7 +267,7 @@
 "id":"4396971",
 "name":"Naz Reid",
 "season":2026,
-"similarity":35,
+"similarity":38,
 "seasons":[
 {
 "season":2025,
@@ -266,7 +287,7 @@
 "id":"4278355",
 "name":"Obi Toppin",
 "season":2025,
-"similarity":35,
+"similarity":38,
 "seasons":[
 {
 "season":2024,

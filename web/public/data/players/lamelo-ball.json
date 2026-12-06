@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,16 +55,16 @@
 "impact_season":1.5,
 "war":1.5,
 "proj_war":[
-2.4,
-5.6,
-8.9
+2.5,
+5.7,
+9.0
 ],
 "proj_gp":[
 64,
 68,
 72
 ],
-"proj_ppg":15.1,
+"proj_ppg":15.2,
 "min":542,
 "games_left":59,
 "max_gp":78,
@@ -72,14 +72,35 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0009,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0044,
-"team_2":0.0338,
-"team_3":0.0672,
-"any":0.1054
-}
+"team_1":0.0038,
+"team_2":0.0298,
+"team_3":0.0624,
+"any":0.096
 },
+"dpoy":0.0001,
+"all_def":{
+"team_1":0.0284,
+"team_2":0.0514,
+"any":0.0798
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0,
+"mip":0.0
+},
+"stocks100":3.0,
+"team_drtg":104.2,
+"d_ppg":-2.8,
+"d_impact":-3.9,
+"bench_share":0.0,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":22,
 "usage100":93,
@@ -138,7 +159,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2026,
-"similarity":27,
+"similarity":29,
 "seasons":[
 {
 "season":2025,
@@ -158,7 +179,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2019,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2018,
@@ -190,7 +211,7 @@
 "id":"4591725",
 "name":"Ryan Rollins",
 "season":2026,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2025,
@@ -210,7 +231,7 @@
 "id":"6448",
 "name":"Brandon Knight",
 "season":2015,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2015,
@@ -234,7 +255,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2025,
-"similarity":10,
+"similarity":11,
 "seasons":[
 {
 "season":2025,
@@ -254,7 +275,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2022,
-"similarity":9,
+"similarity":11,
 "seasons":[
 {
 "season":2021,

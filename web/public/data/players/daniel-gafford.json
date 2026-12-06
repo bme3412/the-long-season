@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -72,14 +72,35 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
 "team_1":0.0001,
-"team_2":0.0002,
-"team_3":0.0016,
-"any":0.0019
-}
+"team_2":0.0004,
+"team_3":0.0015,
+"any":0.002
 },
+"dpoy":0.0001,
+"all_def":{
+"team_1":0.0214,
+"team_2":0.0342,
+"any":0.0556
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0,
+"mip":0.0009
+},
+"stocks100":4.9,
+"team_drtg":111.9,
+"d_ppg":-0.1,
+"d_impact":0.8,
+"bench_share":0.0,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":98,
 "usage100":22,
@@ -144,7 +165,7 @@
 "id":"2993370",
 "name":"Richaun Holmes",
 "season":2019,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2018,
@@ -176,7 +197,7 @@
 "id":"3064559",
 "name":"Damian Jones",
 "season":2022,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2021,
@@ -200,7 +221,7 @@
 "id":"3914285",
 "name":"Drew Eubanks",
 "season":2023,
-"similarity":27,
+"similarity":29,
 "seasons":[
 {
 "season":2022,
@@ -228,7 +249,7 @@
 "id":"4397424",
 "name":"Neemias Queta",
 "season":2026,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2025,
@@ -248,7 +269,7 @@
 "id":"2991280",
 "name":"Nerlens Noel",
 "season":2020,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2019,
@@ -276,7 +297,7 @@
 "id":"4348700",
 "name":"Goga Bitadze",
 "season":2025,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2024,

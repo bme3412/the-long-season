@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -56,7 +56,7 @@
 "war":0.2,
 "proj_war":[
 -2.8,
-0.7,
+0.8,
 4.4
 ],
 "proj_gp":[
@@ -64,7 +64,7 @@
 67,
 70
 ],
-"proj_ppg":13.6,
+"proj_ppg":13.7,
 "min":511,
 "games_left":62,
 "max_gp":78,
@@ -74,12 +74,33 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0005,
-"team_3":0.0019,
-"any":0.0026
-}
+"team_1":0.0001,
+"team_2":0.0006,
+"team_3":0.0024,
+"any":0.0031
 },
+"dpoy":0.0,
+"all_def":{
+"team_1":0.0187,
+"team_2":0.0278,
+"any":0.0465
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0,
+"mip":0.0002
+},
+"stocks100":3.6,
+"team_drtg":111.6,
+"d_ppg":-0.5,
+"d_impact":-1.2,
+"bench_share":0.19,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":28,
 "usage100":74,
@@ -120,7 +141,7 @@
 "id":"2991043",
 "name":"Caris LeVert",
 "season":2018,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2017,
@@ -152,7 +173,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2025,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2024,
@@ -176,7 +197,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2025,
-"similarity":30,
+"similarity":33,
 "seasons":[
 {
 "season":2025,
@@ -196,7 +217,7 @@
 "id":"4396991",
 "name":"Talen Horton-Tucker",
 "season":2021,
-"similarity":27,
+"similarity":30,
 "seasons":[
 {
 "season":2020,
@@ -228,7 +249,7 @@
 "id":"5174563",
 "name":"Kyshawn George",
 "season":2026,
-"similarity":24,
+"similarity":26,
 "seasons":[
 {
 "season":2025,
@@ -248,7 +269,7 @@
 "id":"4432848",
 "name":"Jaime Jaquez Jr.",
 "season":2025,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2024,

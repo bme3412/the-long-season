@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -75,11 +75,32 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
+"team_2":0.0002,
 "team_3":0.0,
-"any":0.0
-}
+"any":0.0002
 },
+"dpoy":0.0,
+"all_def":{
+"team_1":0.0004,
+"team_2":0.0009,
+"any":0.0013
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0002,
+"mip":0.0
+},
+"stocks100":2.4,
+"team_drtg":111.9,
+"d_ppg":-5.7,
+"d_impact":-1.2,
+"bench_share":0.58,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":44,
 "usage100":33,
@@ -126,7 +147,7 @@
 "id":"2528794",
 "name":"Joe Harris",
 "season":2017,
-"similarity":51,
+"similarity":53,
 "seasons":[
 {
 "season":2016,
@@ -158,7 +179,7 @@
 "id":"4396909",
 "name":"Aaron Nesmith",
 "season":2023,
-"similarity":43,
+"similarity":46,
 "seasons":[
 {
 "season":2022,
@@ -190,7 +211,7 @@
 "id":"4432181",
 "name":"Julian Strawther",
 "season":2025,
-"similarity":42,
+"similarity":44,
 "seasons":[
 {
 "season":2024,
@@ -214,7 +235,7 @@
 "id":"4592479",
 "name":"Julian Champagnie",
 "season":2025,
-"similarity":42,
+"similarity":44,
 "seasons":[
 {
 "season":2024,
@@ -238,7 +259,7 @@
 "id":"4397179",
 "name":"Tyrese Martin",
 "season":2025,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2025,
@@ -254,7 +275,7 @@
 "id":"2990962",
 "name":"Taurean Prince",
 "season":2019,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2018,

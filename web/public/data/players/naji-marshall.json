@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,8 +55,8 @@
 "impact_season":-1.1,
 "war":0.3,
 "proj_war":[
--1.4,
-1.1,
+-1.5,
+1.2,
 3.8
 ],
 "proj_gp":[
@@ -72,14 +72,35 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0003,
-"team_3":0.0003,
-"any":0.0006
-}
+"team_1":0.0002,
+"team_2":0.0001,
+"team_3":0.0004,
+"any":0.0007
 },
+"dpoy":0.0,
+"all_def":{
+"team_1":0.0043,
+"team_2":0.0068,
+"any":0.0111
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0024,
+"mip":0.0001
+},
+"stocks100":3.5,
+"team_drtg":111.9,
+"d_ppg":-5.2,
+"d_impact":-0.6,
+"bench_share":0.89,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":14,
 "usage100":64,
@@ -138,7 +159,7 @@
 "id":"3191",
 "name":"Corey Brewer",
 "season":2015,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2015,
@@ -166,7 +187,7 @@
 "id":"2751",
 "name":"Monta Ellis",
 "season":2016,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2015,
@@ -186,7 +207,7 @@
 "id":"4066436",
 "name":"De'Anthony Melton",
 "season":2026,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2025,
@@ -206,7 +227,7 @@
 "id":"4065697",
 "name":"Dennis Smith Jr.",
 "season":2024,
-"similarity":27,
+"similarity":29,
 "seasons":[
 {
 "season":2023,
@@ -222,7 +243,7 @@
 "id":"2991350",
 "name":"Alex Caruso",
 "season":2022,
-"similarity":26,
+"similarity":28,
 "seasons":[
 {
 "season":2021,
@@ -254,7 +275,7 @@
 "id":"2527963",
 "name":"Victor Oladipo",
 "season":2023,
-"similarity":24,
+"similarity":26,
 "seasons":[
 {
 "season":2022,

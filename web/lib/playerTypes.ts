@@ -1,10 +1,13 @@
-export type AwardOdds = { mvp: number; all_nba: { team_1: number; team_2: number; team_3: number; any: number } };
+export type TeamOdds = { team_1: number; team_2: number; team_3?: number; any: number };
+export type AwardOdds = Record<string, number | TeamOdds> & { mvp: number; all_nba: TeamOdds };
 
 export type PlayerRow = {
   id: string; slug: string; name: string; team: string; team_name: string; team_color: string; pos: string | null;
   jersey: string | null; gp: number; mpg: number; ppg: number; rpg: number; apg: number; ts: number | null;
   impact: number; war: number; proj_war: [number, number, number]; awards: AwardOdds; can_miss: number;
   ineligible_65: boolean; injury: { status: string; return_date: string | null } | null; games_left: number; max_gp: number; min: number;
+  spg?: number; bpg?: number; gs?: number; stocks100?: number; team_drtg?: number; d_ppg?: number; d_impact?: number;
+  bench_share?: number; rookie?: boolean;
 };
 
 export type PlayerRun = { season: number; as_of: string | null; forecast_ts: string; n_sims: number; run_id?: string;
@@ -22,5 +25,7 @@ export type PlayerDetail = PlayerRow & {
   game_log: { date: string; opp: string; min: number; pts: number; reb: number; ast: number; pm: number; dnp: boolean }[];
 } & Record<string, unknown>;
 
-export type AwardsLatest = { run: PlayerRun; awards: Record<string, { label: string; kind: "single" | "teams"; ids: string[] }> };
-export type AwardHistory = { dates: string[]; players: Record<string, { name: string; team: string; mvp: (number | null)[]; all_nba: (number | null)[] }> };
+export type AwardMeta = { label: string; short: string; kind: "single" | "teams"; teams: number; rules: string[];
+  confidence: "normal" | "low"; ids: string[] };
+export type AwardsLatest = { run: PlayerRun; awards: Record<string, AwardMeta> };
+export type AwardHistory = { dates: string[]; awards: Record<string, Record<string, { name: string; team: string; values: (number | null)[] }>> };

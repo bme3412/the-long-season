@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,9 +55,9 @@
 "impact_season":1.7,
 "war":1.2,
 "proj_war":[
-0.8,
+0.9,
 4.6,
-8.3
+8.4
 ],
 "proj_gp":[
 70,
@@ -72,14 +72,35 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0003,
 "all_nba":{
-"team_1":0.0004,
-"team_2":0.0056,
-"team_3":0.0127,
-"any":0.0187
-}
+"team_1":0.0011,
+"team_2":0.0065,
+"team_3":0.0139,
+"any":0.0215
 },
+"dpoy":0.0001,
+"all_def":{
+"team_1":0.0101,
+"team_2":0.0143,
+"any":0.0244
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0,
+"mip":0.0057
+},
+"stocks100":2.2,
+"team_drtg":111.5,
+"d_ppg":2.7,
+"d_impact":0.9,
+"bench_share":0.0,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":61,
 "usage100":59,
@@ -120,7 +141,7 @@
 "id":"4395724",
 "name":"Immanuel Quickley",
 "season":2023,
-"similarity":60,
+"similarity":62,
 "seasons":[
 {
 "season":2022,
@@ -152,7 +173,7 @@
 "id":"2528210",
 "name":"Tim Hardaway Jr.",
 "season":2017,
-"similarity":57,
+"similarity":59,
 "seasons":[
 {
 "season":2016,
@@ -184,7 +205,7 @@
 "id":"4395630",
 "name":"Devin Vassell",
 "season":2024,
-"similarity":56,
+"similarity":58,
 "seasons":[
 {
 "season":2023,
@@ -212,7 +233,7 @@
 "id":"4066372",
 "name":"Kevin Huerter",
 "season":2023,
-"similarity":50,
+"similarity":52,
 "seasons":[
 {
 "season":2022,
@@ -244,7 +265,7 @@
 "id":"4592492",
 "name":"Bones Hyland",
 "season":2022,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2022,
@@ -272,7 +293,7 @@
 "id":"4397688",
 "name":"Trey Murphy III",
 "season":2025,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2024,

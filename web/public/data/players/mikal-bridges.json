@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -72,14 +72,35 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0005,
-"team_2":0.0015,
-"team_3":0.0046,
-"any":0.0066
-}
+"team_1":0.0001,
+"team_2":0.0017,
+"team_3":0.0065,
+"any":0.0083
 },
+"dpoy":0.0001,
+"all_def":{
+"team_1":0.0145,
+"team_2":0.0238,
+"any":0.0383
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0,
+"mip":0.0
+},
+"stocks100":2.8,
+"team_drtg":108.5,
+"d_ppg":-4.9,
+"d_impact":-4.6,
+"bench_share":0.0,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":14,
 "usage100":33,
@@ -150,7 +171,7 @@
 "id":"4023",
 "name":"Garrett Temple",
 "season":2018,
-"similarity":59,
+"similarity":61,
 "seasons":[
 {
 "season":2017,
@@ -182,7 +203,7 @@
 "id":"6460",
 "name":"E'Twaun Moore",
 "season":2020,
-"similarity":44,
+"similarity":46,
 "seasons":[
 {
 "season":2019,
@@ -202,7 +223,7 @@
 "id":"3999",
 "name":"James Johnson",
 "season":2019,
-"similarity":42,
+"similarity":45,
 "seasons":[
 {
 "season":2018,
@@ -234,7 +255,7 @@
 "id":"6468",
 "name":"Iman Shumpert",
 "season":2019,
-"similarity":42,
+"similarity":44,
 "seasons":[
 {
 "season":2018,
@@ -258,7 +279,7 @@
 "id":"3138160",
 "name":"Caleb Martin",
 "season":2024,
-"similarity":41,
+"similarity":44,
 "seasons":[
 {
 "season":2023,
@@ -286,7 +307,7 @@
 "id":"2528693",
 "name":"Torrey Craig",
 "season":2022,
-"similarity":41,
+"similarity":43,
 "seasons":[
 {
 "season":2021,

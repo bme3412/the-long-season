@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -56,8 +56,8 @@
 "war":0.8,
 "proj_war":[
 -0.8,
-2.9,
-6.7
+3.0,
+6.8
 ],
 "proj_gp":[
 78,
@@ -74,12 +74,33 @@
 "awards":{
 "mvp":0.0002,
 "all_nba":{
-"team_1":0.0009,
-"team_2":0.0067,
-"team_3":0.0152,
-"any":0.0228
-}
+"team_1":0.0008,
+"team_2":0.0059,
+"team_3":0.0154,
+"any":0.0221
 },
+"dpoy":0.0,
+"all_def":{
+"team_1":0.0422,
+"team_2":0.07,
+"any":0.1122
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0,
+"mip":0.0009
+},
+"stocks100":2.5,
+"team_drtg":107.8,
+"d_ppg":-0.8,
+"d_impact":0.9,
+"bench_share":0.0,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":65,
 "usage100":28,
@@ -120,7 +141,7 @@
 "id":"2578185",
 "name":"Dorian Finney-Smith",
 "season":2022,
-"similarity":71,
+"similarity":73,
 "seasons":[
 {
 "season":2021,
@@ -152,7 +173,7 @@
 "id":"4578893",
 "name":"Vit Krejci",
 "season":2026,
-"similarity":70,
+"similarity":71,
 "seasons":[
 {
 "season":2025,
@@ -172,7 +193,7 @@
 "id":"2991155",
 "name":"Danuel House Jr.",
 "season":2020,
-"similarity":67,
+"similarity":69,
 "seasons":[
 {
 "season":2019,
@@ -204,7 +225,7 @@
 "id":"2990962",
 "name":"Taurean Prince",
 "season":2022,
-"similarity":65,
+"similarity":67,
 "seasons":[
 {
 "season":2021,
@@ -236,7 +257,7 @@
 "id":"3899664",
 "name":"Simone Fontecchio",
 "season":2024,
-"similarity":59,
+"similarity":61,
 "seasons":[
 {
 "season":2023,
@@ -264,7 +285,7 @@
 "id":"4702382",
 "name":"Tristan da Silva",
 "season":2026,
-"similarity":55,
+"similarity":57,
 "seasons":[
 {
 "season":2025,

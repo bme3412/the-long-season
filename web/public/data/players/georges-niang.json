@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -57,7 +57,7 @@
 "proj_war":[
 -2.4,
 -0.2,
-2.1
+2.0
 ],
 "proj_gp":[
 77,
@@ -78,8 +78,29 @@
 "team_2":0.0,
 "team_3":0.0001,
 "any":0.0001
-}
 },
+"dpoy":0.0,
+"all_def":{
+"team_1":0.0002,
+"team_2":0.0006,
+"any":0.0008
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0,
+"mip":0.0
+},
+"stocks100":1.7,
+"team_drtg":111.5,
+"d_ppg":0.0,
+"d_impact":0.0,
+"bench_share":0.9,
+"rookie":false,
+"returning":false,
 "percentiles":{
 "ts":9,
 "usage100":45,
@@ -156,7 +177,7 @@
 "id":"3003",
 "name":"Randy Foye",
 "season":2017,
-"similarity":40,
+"similarity":43,
 "seasons":[
 {
 "season":2016,
@@ -172,7 +193,7 @@
 "id":"2444",
 "name":"JR Smith",
 "season":2018,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2017,
@@ -196,7 +217,7 @@
 "id":"4023",
 "name":"Garrett Temple",
 "season":2021,
-"similarity":37,
+"similarity":40,
 "seasons":[
 {
 "season":2020,
@@ -228,7 +249,7 @@
 "id":"1705",
 "name":"Caron Butler",
 "season":2015,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2015,
@@ -244,7 +265,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2025,
-"similarity":31,
+"similarity":33,
 "seasons":[
 {
 "season":2024,
@@ -268,7 +289,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2022,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2021,

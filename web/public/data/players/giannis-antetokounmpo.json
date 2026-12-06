@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,7 +55,7 @@
 "impact_season":4.6,
 "war":2.6,
 "proj_war":[
-6.3,
+6.1,
 10.0,
 14.1
 ],
@@ -72,14 +72,35 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0086,
+"mvp":0.0109,
 "all_nba":{
-"team_1":0.185,
-"team_2":0.4153,
-"team_3":0.219,
-"any":0.8193
-}
+"team_1":0.1836,
+"team_2":0.4055,
+"team_3":0.2189,
+"any":0.808
 },
+"dpoy":0.0,
+"all_def":{
+"team_1":0.013,
+"team_2":0.02,
+"any":0.033
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0,
+"mip":0.0003
+},
+"stocks100":2.9,
+"team_drtg":113.3,
+"d_ppg":0.9,
+"d_impact":-0.3,
+"bench_share":0.05,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":83,
 "usage100":96,
@@ -174,7 +195,7 @@
 "id":"3059318",
 "name":"Joel Embiid",
 "season":2023,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2022,
@@ -206,7 +227,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2021,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2021,
@@ -234,7 +255,7 @@
 "id":"6583",
 "name":"Anthony Davis",
 "season":2023,
-"similarity":9,
+"similarity":10,
 "seasons":[
 {
 "season":2022,
@@ -266,7 +287,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2026,
-"similarity":8,
+"similarity":9,
 "seasons":[
 {
 "season":2025,
@@ -286,7 +307,7 @@
 "id":"1966",
 "name":"LeBron James",
 "season":2017,
-"similarity":5,
+"similarity":6,
 "seasons":[
 {
 "season":2016,
@@ -318,7 +339,7 @@
 "id":"4258",
 "name":"DeMarcus Cousins",
 "season":2017,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2016,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -57,7 +57,7 @@
 "proj_war":[
 -1.5,
 1.2,
-4.0
+3.9
 ],
 "proj_gp":[
 67,
@@ -72,14 +72,35 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0002,
-"team_3":0.0009,
+"team_2":0.0004,
+"team_3":0.0007,
 "any":0.0011
-}
 },
+"dpoy":0.0,
+"all_def":{
+"team_1":0.0014,
+"team_2":0.0032,
+"any":0.0046
+},
+"roy":0.0038,
+"all_rookie":{
+"team_1":0.1517,
+"team_2":0.373,
+"any":0.5247
+},
+"smoy":0.0063,
+"mip":0.0
+},
+"stocks100":3.1,
+"team_drtg":114.9,
+"d_ppg":0.0,
+"d_impact":0.0,
+"bench_share":0.84,
+"rookie":true,
+"returning":false,
 "percentiles":{
 "ts":62,
 "usage100":67,
@@ -101,7 +122,7 @@
 "id":"2999547",
 "name":"Gary Harris",
 "season":2018,
-"similarity":43,
+"similarity":45,
 "seasons":[
 {
 "season":2017,
@@ -133,7 +154,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2024,
-"similarity":26,
+"similarity":28,
 "seasons":[
 {
 "season":2023,
@@ -161,7 +182,7 @@
 "id":"4066436",
 "name":"De'Anthony Melton",
 "season":2021,
-"similarity":24,
+"similarity":26,
 "seasons":[
 {
 "season":2020,
@@ -193,7 +214,7 @@
 "id":"4683692",
 "name":"Cason Wallace",
 "season":2024,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2024,
@@ -217,7 +238,7 @@
 "id":"3919454",
 "name":"Terence Davis",
 "season":2021,
-"similarity":20,
+"similarity":23,
 "seasons":[
 {
 "season":2020,
@@ -245,7 +266,7 @@
 "id":"4277843",
 "name":"Gary Trent Jr.",
 "season":2022,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2021,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,16 +55,16 @@
 "impact_season":4.9,
 "war":2.1,
 "proj_war":[
-4.6,
+4.5,
 8.0,
 11.7
 ],
 "proj_gp":[
-78,
+77,
 80,
 81
 ],
-"proj_ppg":11.6,
+"proj_ppg":11.5,
 "min":600,
 "games_left":60,
 "max_gp":82,
@@ -72,14 +72,35 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0012,
+"mvp":0.0005,
 "all_nba":{
-"team_1":0.0031,
-"team_2":0.0174,
-"team_3":0.0398,
-"any":0.0603
-}
+"team_1":0.0024,
+"team_2":0.018,
+"team_3":0.0348,
+"any":0.0552
 },
+"dpoy":0.0008,
+"all_def":{
+"team_1":0.083,
+"team_2":0.1362,
+"any":0.2192
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0,
+"mip":0.0008
+},
+"stocks100":4.9,
+"team_drtg":107.8,
+"d_ppg":-0.6,
+"d_impact":0.3,
+"bench_share":0.0,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":77,
 "usage100":33,
@@ -114,7 +135,7 @@
 "id":"4433255",
 "name":"Chet Holmgren",
 "season":2024,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2024,
@@ -138,7 +159,7 @@
 "id":"4433136",
 "name":"Walker Kessler",
 "season":2025,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2024,
@@ -162,7 +183,7 @@
 "id":"3102529",
 "name":"Clint Capela",
 "season":2018,
-"similarity":8,
+"similarity":9,
 "seasons":[
 {
 "season":2017,
@@ -194,7 +215,7 @@
 "id":"5105623",
 "name":"Kel'el Ware",
 "season":2026,
-"similarity":7,
+"similarity":8,
 "seasons":[
 {
 "season":2025,
@@ -214,7 +235,7 @@
 "id":"3133628",
 "name":"Myles Turner",
 "season":2019,
-"similarity":7,
+"similarity":8,
 "seasons":[
 {
 "season":2018,
@@ -246,7 +267,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2018,
-"similarity":6,
+"similarity":7,
 "seasons":[
 {
 "season":2017,

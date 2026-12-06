@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,9 +55,9 @@
 "impact_season":0.3,
 "war":0.5,
 "proj_war":[
--0.4,
+-0.5,
 1.8,
-4.1
+4.2
 ],
 "proj_gp":[
 78,
@@ -72,14 +72,35 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0,
+"team_1":0.0001,
 "team_2":0.0003,
 "team_3":0.0006,
-"any":0.0009
-}
+"any":0.001
 },
+"dpoy":0.0001,
+"all_def":{
+"team_1":0.0022,
+"team_2":0.0036,
+"any":0.0058
+},
+"roy":0.0,
+"all_rookie":{
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
+},
+"smoy":0.0002,
+"mip":0.0002
+},
+"stocks100":2.4,
+"team_drtg":104.9,
+"d_ppg":0.6,
+"d_impact":-0.1,
+"bench_share":0.86,
+"rookie":false,
+"returning":true,
 "percentiles":{
 "ts":40,
 "usage100":21,
@@ -114,7 +135,7 @@
 "id":"2968436",
 "name":"Joe Ingles",
 "season":2016,
-"similarity":49,
+"similarity":52,
 "seasons":[
 {
 "season":2015,
@@ -146,7 +167,7 @@
 "id":"4431736",
 "name":"Toumani Camara",
 "season":2025,
-"similarity":46,
+"similarity":48,
 "seasons":[
 {
 "season":2024,
@@ -170,7 +191,7 @@
 "id":"3934673",
 "name":"Donte DiVincenzo",
 "season":2023,
-"similarity":46,
+"similarity":48,
 "seasons":[
 {
 "season":2022,
@@ -198,7 +219,7 @@
 "id":"4066372",
 "name":"Kevin Huerter",
 "season":2025,
-"similarity":42,
+"similarity":45,
 "seasons":[
 {
 "season":2024,
@@ -222,7 +243,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2017,
-"similarity":41,
+"similarity":44,
 "seasons":[
 {
 "season":2016,
@@ -250,7 +271,7 @@
 "id":"2580365",
 "name":"Larry Nance Jr.",
 "season":2021,
-"similarity":38,
+"similarity":40,
 "seasons":[
 {
 "season":2020,

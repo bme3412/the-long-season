@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:06:36.948023+00:00",
+"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__851d46c3ca",
+"run_id":"2026-12-06__abf4757470__63a20e2d47",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -76,10 +76,31 @@
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0001,
-"team_3":0.0003,
-"any":0.0004
-}
+"team_3":0.0001,
+"any":0.0002
 },
+"dpoy":0.0,
+"all_def":{
+"team_1":0.0001,
+"team_2":0.0007,
+"any":0.0008
+},
+"roy":0.0004,
+"all_rookie":{
+"team_1":0.0221,
+"team_2":0.1193,
+"any":0.1414
+},
+"smoy":0.0,
+"mip":0.0
+},
+"stocks100":2.7,
+"team_drtg":114.4,
+"d_ppg":0.0,
+"d_impact":0.0,
+"bench_share":0.9,
+"rookie":true,
+"returning":false,
 "percentiles":{
 "ts":85,
 "usage100":7,
@@ -101,7 +122,7 @@
 "id":"3908845",
 "name":"John Collins",
 "season":2023,
-"similarity":36,
+"similarity":38,
 "seasons":[
 {
 "season":2022,
@@ -133,7 +154,7 @@
 "id":"4431680",
 "name":"Onyeka Okongwu",
 "season":2024,
-"similarity":31,
+"similarity":33,
 "seasons":[
 {
 "season":2023,
@@ -161,7 +182,7 @@
 "id":"2960236",
 "name":"Maxi Kleber",
 "season":2018,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2018,
@@ -189,7 +210,7 @@
 "id":"4432810",
 "name":"Isaiah Stewart",
 "season":2024,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2023,
@@ -217,7 +238,7 @@
 "id":"4066218",
 "name":"Grant Williams",
 "season":2022,
-"similarity":27,
+"similarity":30,
 "seasons":[
 {
 "season":2021,
@@ -249,7 +270,7 @@
 "id":"4066264",
 "name":"Wenyen Gabriel",
 "season":2023,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2022,
