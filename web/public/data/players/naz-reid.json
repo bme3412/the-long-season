@@ -171,7 +171,7 @@
 "id":"6461",
 "name":"Markieff Morris",
 "season":2016,
-"similarity":44,
+"similarity":43,
 "seasons":[
 {
 "season":2015,
@@ -203,7 +203,7 @@
 "id":"4397885",
 "name":"Dalano Banton",
 "season":2024,
-"similarity":34,
+"similarity":32,
 "seasons":[
 {
 "season":2023,
@@ -227,7 +227,7 @@
 "id":"3134907",
 "name":"Kyle Kuzma",
 "season":2023,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2022,
@@ -259,7 +259,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2022,
-"similarity":30,
+"similarity":28,
 "seasons":[
 {
 "season":2021,
@@ -291,7 +291,7 @@
 "id":"3032978",
 "name":"Dario Saric",
 "season":2017,
-"similarity":29,
+"similarity":28,
 "seasons":[
 {
 "season":2017,
@@ -319,7 +319,7 @@
 "id":"4244",
 "name":"Lance Stephenson",
 "season":2018,
-"similarity":24,
+"similarity":22,
 "seasons":[
 {
 "season":2017,
@@ -551,7 +551,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -575,37 +575,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

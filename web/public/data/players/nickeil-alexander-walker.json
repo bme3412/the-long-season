@@ -171,7 +171,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2020,
-"similarity":69,
+"similarity":67,
 "seasons":[
 {
 "season":2019,
@@ -203,7 +203,7 @@
 "id":"6588",
 "name":"Evan Fournier",
 "season":2021,
-"similarity":64,
+"similarity":63,
 "seasons":[
 {
 "season":2020,
@@ -231,7 +231,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2020,
-"similarity":60,
+"similarity":58,
 "seasons":[
 {
 "season":2019,
@@ -263,7 +263,7 @@
 "id":"2778",
 "name":"CJ Miles",
 "season":2016,
-"similarity":55,
+"similarity":53,
 "seasons":[
 {
 "season":2015,
@@ -295,7 +295,7 @@
 "id":"3893016",
 "name":"Cedi Osman",
 "season":2022,
-"similarity":54,
+"similarity":52,
 "seasons":[
 {
 "season":2021,
@@ -319,7 +319,7 @@
 "id":"6619",
 "name":"Terrence Ross",
 "season":2019,
-"similarity":52,
+"similarity":50,
 "seasons":[
 {
 "season":2018,
@@ -559,7 +559,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -583,37 +583,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

@@ -135,7 +135,7 @@
 "id":"4432810",
 "name":"Isaiah Stewart",
 "season":2024,
-"similarity":37,
+"similarity":35,
 "seasons":[
 {
 "season":2023,
@@ -163,7 +163,7 @@
 "id":"4066218",
 "name":"Grant Williams",
 "season":2024,
-"similarity":27,
+"similarity":26,
 "seasons":[
 {
 "season":2023,
@@ -191,7 +191,7 @@
 "id":"4277883",
 "name":"Jordan Nwora",
 "season":2023,
-"similarity":26,
+"similarity":24,
 "seasons":[
 {
 "season":2022,
@@ -211,7 +211,7 @@
 "id":"6605",
 "name":"Meyers Leonard",
 "season":2016,
-"similarity":24,
+"similarity":23,
 "seasons":[
 {
 "season":2015,
@@ -243,7 +243,7 @@
 "id":"3032978",
 "name":"Dario Saric",
 "season":2019,
-"similarity":22,
+"similarity":21,
 "seasons":[
 {
 "season":2018,
@@ -271,7 +271,7 @@
 "id":"4712896",
 "name":"Noah Clowney",
 "season":2026,
-"similarity":20,
+"similarity":19,
 "seasons":[
 {
 "season":2025,
@@ -499,7 +499,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -523,37 +523,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

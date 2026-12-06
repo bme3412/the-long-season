@@ -183,7 +183,7 @@
 "id":"3138161",
 "name":"Cody Martin",
 "season":2025,
-"similarity":21,
+"similarity":20,
 "seasons":[
 {
 "season":2024,
@@ -203,7 +203,7 @@
 "id":"3033",
 "name":"P.J. Tucker",
 "season":2016,
-"similarity":18,
+"similarity":17,
 "seasons":[
 {
 "season":2015,
@@ -235,7 +235,7 @@
 "id":"6446",
 "name":"Cory Joseph",
 "season":2019,
-"similarity":16,
+"similarity":14,
 "seasons":[
 {
 "season":2018,
@@ -267,7 +267,7 @@
 "id":"2807",
 "name":"Ronnie Price",
 "season":2016,
-"similarity":14,
+"similarity":12,
 "seasons":[
 {
 "season":2015,
@@ -287,7 +287,7 @@
 "id":"4278402",
 "name":"Jordan Goodwin",
 "season":2024,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2023,
@@ -315,7 +315,7 @@
 "id":"6589",
 "name":"Draymond Green",
 "season":2020,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2019,
@@ -525,7 +525,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -549,37 +549,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

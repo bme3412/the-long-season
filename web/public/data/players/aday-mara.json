@@ -128,7 +128,7 @@
 "id":"4017837",
 "name":"Ivica Zubac",
 "season":2019,
-"similarity":21,
+"similarity":19,
 "seasons":[
 {
 "season":2018,
@@ -160,7 +160,7 @@
 "id":"4600663",
 "name":"Zach Edey",
 "season":2025,
-"similarity":16,
+"similarity":14,
 "seasons":[
 {
 "season":2025,
@@ -180,7 +180,7 @@
 "id":"4397102",
 "name":"Bol Bol",
 "season":2023,
-"similarity":15,
+"similarity":14,
 "seasons":[
 {
 "season":2022,
@@ -204,7 +204,7 @@
 "id":"3134908",
 "name":"Jakob Poeltl",
 "season":2018,
-"similarity":14,
+"similarity":12,
 "seasons":[
 {
 "season":2017,
@@ -236,7 +236,7 @@
 "id":"3447",
 "name":"Robin Lopez",
 "season":2016,
-"similarity":8,
+"similarity":7,
 "seasons":[
 {
 "season":2015,
@@ -260,7 +260,7 @@
 "id":"4066328",
 "name":"Jarrett Allen",
 "season":2018,
-"similarity":8,
+"similarity":7,
 "seasons":[
 {
 "season":2018,
@@ -496,7 +496,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -520,37 +520,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

@@ -135,7 +135,7 @@
 "id":"4845367",
 "name":"Stephon Castle",
 "season":2025,
-"similarity":22,
+"similarity":20,
 "seasons":[
 {
 "season":2025,
@@ -155,7 +155,7 @@
 "id":"4683027",
 "name":"Theo Maledon",
 "season":2021,
-"similarity":20,
+"similarity":18,
 "seasons":[
 {
 "season":2021,
@@ -179,7 +179,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2020,
-"similarity":19,
+"similarity":17,
 "seasons":[
 {
 "season":2020,
@@ -203,7 +203,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2022,
-"similarity":18,
+"similarity":17,
 "seasons":[
 {
 "season":2022,
@@ -231,7 +231,7 @@
 "id":"4432168",
 "name":"Josh Christopher",
 "season":2022,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2022,
@@ -251,7 +251,7 @@
 "id":"4432166",
 "name":"Cade Cunningham",
 "season":2022,
-"similarity":17,
+"similarity":15,
 "seasons":[
 {
 "season":2022,
@@ -437,7 +437,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -461,37 +461,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

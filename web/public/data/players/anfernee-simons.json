@@ -177,7 +177,7 @@
 "id":"2489530",
 "name":"Troy Daniels",
 "season":2018,
-"similarity":71,
+"similarity":69,
 "seasons":[
 {
 "season":2017,
@@ -201,7 +201,7 @@
 "id":"4065778",
 "name":"Max Strus",
 "season":2023,
-"similarity":67,
+"similarity":66,
 "seasons":[
 {
 "season":2022,
@@ -233,7 +233,7 @@
 "id":"2994526",
 "name":"Bryn Forbes",
 "season":2020,
-"similarity":67,
+"similarity":65,
 "seasons":[
 {
 "season":2019,
@@ -261,7 +261,7 @@
 "id":"2528779",
 "name":"Reggie Bullock Jr.",
 "season":2019,
-"similarity":66,
+"similarity":65,
 "seasons":[
 {
 "season":2018,
@@ -293,7 +293,7 @@
 "id":"3907822",
 "name":"Malik Beasley",
 "season":2024,
-"similarity":66,
+"similarity":64,
 "seasons":[
 {
 "season":2023,
@@ -313,7 +313,7 @@
 "id":"2990969",
 "name":"Georges Niang",
 "season":2022,
-"similarity":63,
+"similarity":62,
 "seasons":[
 {
 "season":2021,
@@ -549,7 +549,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -573,37 +573,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

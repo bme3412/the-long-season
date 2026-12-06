@@ -25,13 +25,13 @@ AW = WEB_DATA / "awards"
 
 # Percentile strips on the player page: (key, label, group, higher_is_better)
 PROFILE = [
-    ("ts", "True shooting %", "Scoring", True), ("usage100", "Usage (per 100)", "Scoring", True),
+    ("ts", "True shooting %", "Scoring", True), ("usage100", "Usage /100", "Scoring", True),
     ("ft_pct", "Free throw %", "Scoring", True),
     ("fg3a_rate", "3-pt attempt rate", "Tendencies", None), ("fta_rate", "Free throw rate", "Tendencies", None),
-    ("ast100", "Assists per 100", "Playmaking", True), ("tov100", "Turnovers per 100", "Playmaking", False),
-    ("dreb100", "Def. rebounds per 100", "Defense and rebounding", True),
-    ("oreb100", "Off. rebounds per 100", "Defense and rebounding", True),
-    ("blk100", "Blocks per 100", "Defense and rebounding", True), ("stl100", "Steals per 100", "Defense and rebounding", True),
+    ("ast100", "Assists /100", "Playmaking", True), ("tov100", "Turnovers /100", "Playmaking", False),
+    ("dreb100", "Def. rebounds /100", "Defense and rebounding", True),
+    ("oreb100", "Off. rebounds /100", "Defense and rebounding", True),
+    ("blk100", "Blocks /100", "Defense and rebounding", True), ("stl100", "Steals /100", "Defense and rebounding", True),
 ]
 COMP_FEATURES = ["pts_100", "ast_100", "reb_100", "stl_100", "blk_100", "tov_100", "fg3a_rate", "fta_rate", "ts", "impact_season",
                  "age", "height_in"]

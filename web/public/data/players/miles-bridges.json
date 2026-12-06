@@ -171,7 +171,7 @@
 "id":"2993874",
 "name":"Kyle Anderson",
 "season":2021,
-"similarity":41,
+"similarity":39,
 "seasons":[
 {
 "season":2020,
@@ -203,7 +203,7 @@
 "id":"2580365",
 "name":"Larry Nance Jr.",
 "season":2020,
-"similarity":40,
+"similarity":38,
 "seasons":[
 {
 "season":2019,
@@ -235,7 +235,7 @@
 "id":"2797",
 "name":"Marvin Williams",
 "season":2016,
-"similarity":39,
+"similarity":37,
 "seasons":[
 {
 "season":2015,
@@ -267,7 +267,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2021,
-"similarity":38,
+"similarity":36,
 "seasons":[
 {
 "season":2020,
@@ -299,7 +299,7 @@
 "id":"4278580",
 "name":"Sandro Mamukelashvili",
 "season":2026,
-"similarity":37,
+"similarity":35,
 "seasons":[
 {
 "season":2025,
@@ -319,7 +319,7 @@
 "id":"2594922",
 "name":"Otto Porter Jr.",
 "season":2022,
-"similarity":36,
+"similarity":34,
 "seasons":[
 {
 "season":2021,
@@ -551,7 +551,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -575,37 +575,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

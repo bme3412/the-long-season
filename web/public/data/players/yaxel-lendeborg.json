@@ -128,7 +128,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2020,
-"similarity":37,
+"similarity":35,
 "seasons":[
 {
 "season":2019,
@@ -160,7 +160,7 @@
 "id":"4683021",
 "name":"Deni Avdija",
 "season":2025,
-"similarity":32,
+"similarity":30,
 "seasons":[
 {
 "season":2024,
@@ -184,7 +184,7 @@
 "id":"4066650",
 "name":"Zach Collins",
 "season":2023,
-"similarity":31,
+"similarity":29,
 "seasons":[
 {
 "season":2022,
@@ -216,7 +216,7 @@
 "id":"3056600",
 "name":"Jabari Parker",
 "season":2019,
-"similarity":29,
+"similarity":27,
 "seasons":[
 {
 "season":2018,
@@ -244,7 +244,7 @@
 "id":"3913176",
 "name":"Brandon Ingram",
 "season":2020,
-"similarity":29,
+"similarity":27,
 "seasons":[
 {
 "season":2019,
@@ -276,7 +276,7 @@
 "id":"5174563",
 "name":"Kyshawn George",
 "season":2026,
-"similarity":27,
+"similarity":25,
 "seasons":[
 {
 "season":2025,
@@ -504,7 +504,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -528,37 +528,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

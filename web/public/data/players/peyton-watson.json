@@ -153,7 +153,7 @@
 "id":"2566741",
 "name":"KJ McDaniels",
 "season":2015,
-"similarity":35,
+"similarity":33,
 "seasons":[
 {
 "season":2015,
@@ -173,7 +173,7 @@
 "id":"4278078",
 "name":"P.J. Washington",
 "season":2021,
-"similarity":22,
+"similarity":21,
 "seasons":[
 {
 "season":2020,
@@ -205,7 +205,7 @@
 "id":"4066218",
 "name":"Grant Williams",
 "season":2020,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2020,
@@ -233,7 +233,7 @@
 "id":"3064517",
 "name":"Jarell Martin",
 "season":2018,
-"similarity":19,
+"similarity":17,
 "seasons":[
 {
 "season":2017,
@@ -253,7 +253,7 @@
 "id":"3211",
 "name":"Spencer Hawes",
 "season":2015,
-"similarity":19,
+"similarity":17,
 "seasons":[
 {
 "season":2015,
@@ -273,7 +273,7 @@
 "id":"3907487",
 "name":"Marquese Chriss",
 "season":2018,
-"similarity":18,
+"similarity":17,
 "seasons":[
 {
 "season":2017,
@@ -503,7 +503,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -527,37 +527,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

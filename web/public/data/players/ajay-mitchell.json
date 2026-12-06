@@ -141,7 +141,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2018,
-"similarity":65,
+"similarity":64,
 "seasons":[
 {
 "season":2017,
@@ -173,7 +173,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2018,
-"similarity":65,
+"similarity":63,
 "seasons":[
 {
 "season":2017,
@@ -205,7 +205,7 @@
 "id":"2490149",
 "name":"CJ McCollum",
 "season":2016,
-"similarity":63,
+"similarity":62,
 "seasons":[
 {
 "season":2015,
@@ -237,7 +237,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2020,
-"similarity":62,
+"similarity":60,
 "seasons":[
 {
 "season":2019,
@@ -265,7 +265,7 @@
 "id":"4395630",
 "name":"Devin Vassell",
 "season":2024,
-"similarity":54,
+"similarity":52,
 "seasons":[
 {
 "season":2023,
@@ -293,7 +293,7 @@
 "id":"3915195",
 "name":"Shake Milton",
 "season":2021,
-"similarity":52,
+"similarity":50,
 "seasons":[
 {
 "season":2020,
@@ -533,7 +533,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -557,37 +557,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

@@ -183,7 +183,7 @@
 "id":"2596112",
 "name":"Javonte Green",
 "season":2026,
-"similarity":6,
+"similarity":5,
 "seasons":[
 {
 "season":2025,
@@ -203,7 +203,7 @@
 "id":"6450",
 "name":"Kawhi Leonard",
 "season":2024,
-"similarity":6,
+"similarity":5,
 "seasons":[
 {
 "season":2023,
@@ -231,7 +231,7 @@
 "id":"3988",
 "name":"Danny Green",
 "season":2015,
-"similarity":5,
+"similarity":4,
 "seasons":[
 {
 "season":2015,
@@ -291,7 +291,7 @@
 "id":"3064447",
 "name":"Delon Wright",
 "season":2023,
-"similarity":4,
+"similarity":3,
 "seasons":[
 {
 "season":2022,
@@ -527,7 +527,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -551,37 +551,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

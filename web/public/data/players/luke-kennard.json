@@ -183,7 +183,7 @@
 "id":"4066757",
 "name":"Sam Merrill",
 "season":2026,
-"similarity":70,
+"similarity":68,
 "seasons":[
 {
 "season":2025,
@@ -203,7 +203,7 @@
 "id":"2528794",
 "name":"Joe Harris",
 "season":2021,
-"similarity":65,
+"similarity":64,
 "seasons":[
 {
 "season":2020,
@@ -231,7 +231,7 @@
 "id":"3157465",
 "name":"Duncan Robinson",
 "season":2026,
-"similarity":58,
+"similarity":56,
 "seasons":[
 {
 "season":2025,
@@ -251,7 +251,7 @@
 "id":"3981",
 "name":"Wayne Ellington",
 "season":2021,
-"similarity":52,
+"similarity":50,
 "seasons":[
 {
 "season":2020,
@@ -271,7 +271,7 @@
 "id":"2528779",
 "name":"Reggie Bullock Jr.",
 "season":2021,
-"similarity":43,
+"similarity":41,
 "seasons":[
 {
 "season":2020,
@@ -299,7 +299,7 @@
 "id":"2990969",
 "name":"Georges Niang",
 "season":2023,
-"similarity":41,
+"similarity":39,
 "seasons":[
 {
 "season":2022,
@@ -535,7 +535,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -559,37 +559,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

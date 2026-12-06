@@ -153,7 +153,7 @@
 "id":"4066336",
 "name":"Lauri Markkanen",
 "season":2022,
-"similarity":49,
+"similarity":47,
 "seasons":[
 {
 "season":2021,
@@ -185,7 +185,7 @@
 "id":"4278104",
 "name":"Michael Porter Jr.",
 "season":2023,
-"similarity":47,
+"similarity":45,
 "seasons":[
 {
 "season":2022,
@@ -217,7 +217,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2018,
-"similarity":43,
+"similarity":41,
 "seasons":[
 {
 "season":2017,
@@ -249,7 +249,7 @@
 "id":"4278355",
 "name":"Obi Toppin",
 "season":2022,
-"similarity":38,
+"similarity":36,
 "seasons":[
 {
 "season":2021,
@@ -281,7 +281,7 @@
 "id":"4593125",
 "name":"Santi Aldama",
 "season":2025,
-"similarity":34,
+"similarity":32,
 "seasons":[
 {
 "season":2024,
@@ -305,7 +305,7 @@
 "id":"6426",
 "name":"Davis Bertans",
 "season":2018,
-"similarity":32,
+"similarity":30,
 "seasons":[
 {
 "season":2017,
@@ -545,7 +545,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -569,37 +569,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

@@ -183,7 +183,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2018,
-"similarity":47,
+"similarity":45,
 "seasons":[
 {
 "season":2017,
@@ -215,7 +215,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2017,
-"similarity":40,
+"similarity":38,
 "seasons":[
 {
 "season":2016,
@@ -247,7 +247,7 @@
 "id":"6442",
 "name":"Kyrie Irving",
 "season":2025,
-"similarity":34,
+"similarity":33,
 "seasons":[
 {
 "season":2024,
@@ -267,7 +267,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2025,
-"similarity":34,
+"similarity":33,
 "seasons":[
 {
 "season":2024,
@@ -291,7 +291,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2019,
-"similarity":32,
+"similarity":30,
 "seasons":[
 {
 "season":2018,
@@ -323,7 +323,7 @@
 "id":"3995",
 "name":"Jrue Holiday",
 "season":2022,
-"similarity":28,
+"similarity":26,
 "seasons":[
 {
 "season":2021,
@@ -563,7 +563,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -587,37 +587,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

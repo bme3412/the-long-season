@@ -174,7 +174,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2021,
-"similarity":41,
+"similarity":39,
 "seasons":[
 {
 "season":2020,
@@ -206,7 +206,7 @@
 "id":"3913176",
 "name":"Brandon Ingram",
 "season":2026,
-"similarity":40,
+"similarity":38,
 "seasons":[
 {
 "season":2025,
@@ -226,7 +226,7 @@
 "id":"6578",
 "name":"Harrison Barnes",
 "season":2018,
-"similarity":39,
+"similarity":37,
 "seasons":[
 {
 "season":2017,
@@ -258,7 +258,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2020,
-"similarity":39,
+"similarity":37,
 "seasons":[
 {
 "season":2019,
@@ -290,7 +290,7 @@
 "id":"3149673",
 "name":"Pascal Siakam",
 "season":2021,
-"similarity":37,
+"similarity":35,
 "seasons":[
 {
 "season":2020,
@@ -322,7 +322,7 @@
 "id":"4066383",
 "name":"Miles Bridges",
 "season":2024,
-"similarity":37,
+"similarity":35,
 "seasons":[
 {
 "season":2024,
@@ -494,7 +494,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -518,37 +518,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

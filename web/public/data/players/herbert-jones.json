@@ -162,7 +162,7 @@
 "id":"4065635",
 "name":"Ky Bowman",
 "season":2020,
-"similarity":22,
+"similarity":20,
 "seasons":[
 {
 "season":2020,
@@ -174,7 +174,7 @@
 "id":"3450",
 "name":"O.J. Mayo",
 "season":2016,
-"similarity":12,
+"similarity":10,
 "seasons":[
 {
 "season":2015,
@@ -190,7 +190,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2026,
-"similarity":11,
+"similarity":10,
 "seasons":[
 {
 "season":2025,
@@ -210,7 +210,7 @@
 "id":"2579466",
 "name":"Jonathon Simmons",
 "season":2019,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2018,
@@ -226,7 +226,7 @@
 "id":"4240",
 "name":"Avery Bradley",
 "season":2018,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2017,
@@ -258,7 +258,7 @@
 "id":"4702384",
 "name":"Nique Clifford",
 "season":2026,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2026,
@@ -482,7 +482,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -506,37 +506,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

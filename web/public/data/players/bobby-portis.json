@@ -183,7 +183,7 @@
 "id":"2429",
 "name":"Luol Deng",
 "season":2017,
-"similarity":39,
+"similarity":37,
 "seasons":[
 {
 "season":2016,
@@ -207,7 +207,7 @@
 "id":"4269",
 "name":"Nemanja Bjelica",
 "season":2017,
-"similarity":32,
+"similarity":30,
 "seasons":[
 {
 "season":2016,
@@ -239,7 +239,7 @@
 "id":"6461",
 "name":"Markieff Morris",
 "season":2021,
-"similarity":27,
+"similarity":25,
 "seasons":[
 {
 "season":2020,
@@ -271,7 +271,7 @@
 "id":"3138161",
 "name":"Cody Martin",
 "season":2025,
-"similarity":23,
+"similarity":22,
 "seasons":[
 {
 "season":2024,
@@ -291,7 +291,7 @@
 "id":"1765",
 "name":"Matt Barnes",
 "season":2016,
-"similarity":23,
+"similarity":21,
 "seasons":[
 {
 "season":2015,
@@ -311,7 +311,7 @@
 "id":"4248",
 "name":"Al-Farouq Aminu",
 "season":2018,
-"similarity":22,
+"similarity":20,
 "seasons":[
 {
 "season":2017,
@@ -547,7 +547,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -571,37 +571,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

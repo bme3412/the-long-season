@@ -141,7 +141,7 @@
 "id":"5105550",
 "name":"GG Jackson",
 "season":2026,
-"similarity":58,
+"similarity":56,
 "seasons":[
 {
 "season":2025,
@@ -161,7 +161,7 @@
 "id":"4395625",
 "name":"RJ Barrett",
 "season":2024,
-"similarity":35,
+"similarity":33,
 "seasons":[
 {
 "season":2023,
@@ -189,7 +189,7 @@
 "id":"4433247",
 "name":"Jonathan Kuminga",
 "season":2022,
-"similarity":34,
+"similarity":32,
 "seasons":[
 {
 "season":2022,
@@ -217,7 +217,7 @@
 "id":"4576087",
 "name":"Peyton Watson",
 "season":2026,
-"similarity":34,
+"similarity":32,
 "seasons":[
 {
 "season":2025,
@@ -237,7 +237,7 @@
 "id":"4712896",
 "name":"Noah Clowney",
 "season":2026,
-"similarity":31,
+"similarity":29,
 "seasons":[
 {
 "season":2025,
@@ -257,7 +257,7 @@
 "id":"4683634",
 "name":"Bennedict Mathurin",
 "season":2025,
-"similarity":30,
+"similarity":28,
 "seasons":[
 {
 "season":2024,
@@ -489,7 +489,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -513,37 +513,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

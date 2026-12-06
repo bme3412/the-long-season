@@ -153,7 +153,7 @@
 "id":"3157465",
 "name":"Duncan Robinson",
 "season":2021,
-"similarity":33,
+"similarity":31,
 "seasons":[
 {
 "season":2020,
@@ -185,7 +185,7 @@
 "id":"2489530",
 "name":"Troy Daniels",
 "season":2018,
-"similarity":32,
+"similarity":30,
 "seasons":[
 {
 "season":2017,
@@ -209,7 +209,7 @@
 "id":"2990969",
 "name":"Georges Niang",
 "season":2022,
-"similarity":29,
+"similarity":27,
 "seasons":[
 {
 "season":2021,
@@ -237,7 +237,7 @@
 "id":"3133602",
 "name":"Svi Mykhailiuk",
 "season":2026,
-"similarity":27,
+"similarity":25,
 "seasons":[
 {
 "season":2025,
@@ -257,7 +257,7 @@
 "id":"2994526",
 "name":"Bryn Forbes",
 "season":2021,
-"similarity":24,
+"similarity":22,
 "seasons":[
 {
 "season":2020,
@@ -281,7 +281,7 @@
 "id":"3907822",
 "name":"Malik Beasley",
 "season":2024,
-"similarity":24,
+"similarity":22,
 "seasons":[
 {
 "season":2023,
@@ -509,7 +509,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -533,37 +533,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

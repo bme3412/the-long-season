@@ -128,7 +128,7 @@
 "id":"4610139",
 "name":"Jeremy Sochan",
 "season":2023,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2023,
@@ -152,7 +152,7 @@
 "id":"4395625",
 "name":"RJ Barrett",
 "season":2020,
-"similarity":51,
+"similarity":49,
 "seasons":[
 {
 "season":2020,
@@ -180,7 +180,7 @@
 "id":"4066297",
 "name":"Josh Jackson",
 "season":2018,
-"similarity":50,
+"similarity":48,
 "seasons":[
 {
 "season":2018,
@@ -208,7 +208,7 @@
 "id":"5144126",
 "name":"Will Riley",
 "season":2026,
-"similarity":43,
+"similarity":41,
 "seasons":[
 {
 "season":2026,
@@ -224,7 +224,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2015,
-"similarity":40,
+"similarity":38,
 "seasons":[
 {
 "season":2015,
@@ -252,7 +252,7 @@
 "id":"3032978",
 "name":"Dario Saric",
 "season":2017,
-"similarity":39,
+"similarity":38,
 "seasons":[
 {
 "season":2017,
@@ -468,7 +468,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -492,37 +492,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

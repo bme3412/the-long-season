@@ -147,7 +147,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2023,
-"similarity":59,
+"similarity":58,
 "seasons":[
 {
 "season":2022,
@@ -179,7 +179,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2026,
-"similarity":57,
+"similarity":55,
 "seasons":[
 {
 "season":2025,
@@ -199,7 +199,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2019,
-"similarity":49,
+"similarity":47,
 "seasons":[
 {
 "season":2018,
@@ -231,7 +231,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2019,
-"similarity":43,
+"similarity":41,
 "seasons":[
 {
 "season":2019,
@@ -259,7 +259,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2023,
-"similarity":41,
+"similarity":39,
 "seasons":[
 {
 "season":2022,
@@ -287,7 +287,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2023,
-"similarity":39,
+"similarity":37,
 "seasons":[
 {
 "season":2022,
@@ -527,7 +527,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -551,37 +551,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

@@ -147,7 +147,7 @@
 "id":"3907498",
 "name":"Matisse Thybulle",
 "season":2024,
-"similarity":35,
+"similarity":33,
 "seasons":[
 {
 "season":2023,
@@ -175,7 +175,7 @@
 "id":"4278052",
 "name":"Chuma Okeke",
 "season":2022,
-"similarity":30,
+"similarity":28,
 "seasons":[
 {
 "season":2021,
@@ -203,7 +203,7 @@
 "id":"4247",
 "name":"Wesley Johnson",
 "season":2016,
-"similarity":25,
+"similarity":24,
 "seasons":[
 {
 "season":2015,
@@ -231,7 +231,7 @@
 "id":"3134932",
 "name":"John Konchar",
 "season":2023,
-"similarity":16,
+"similarity":14,
 "seasons":[
 {
 "season":2022,
@@ -259,7 +259,7 @@
 "id":"2490620",
 "name":"Robert Covington",
 "season":2018,
-"similarity":12,
+"similarity":11,
 "seasons":[
 {
 "season":2017,
@@ -291,7 +291,7 @@
 "id":"3988",
 "name":"Danny Green",
 "season":2016,
-"similarity":11,
+"similarity":10,
 "seasons":[
 {
 "season":2015,
@@ -531,7 +531,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -555,37 +555,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

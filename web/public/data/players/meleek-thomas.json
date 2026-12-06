@@ -128,7 +128,7 @@
 "id":"2999547",
 "name":"Gary Harris",
 "season":2018,
-"similarity":44,
+"similarity":42,
 "seasons":[
 {
 "season":2017,
@@ -160,7 +160,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2024,
-"similarity":27,
+"similarity":25,
 "seasons":[
 {
 "season":2023,
@@ -188,7 +188,7 @@
 "id":"4066436",
 "name":"De'Anthony Melton",
 "season":2021,
-"similarity":25,
+"similarity":23,
 "seasons":[
 {
 "season":2020,
@@ -220,7 +220,7 @@
 "id":"4683692",
 "name":"Cason Wallace",
 "season":2024,
-"similarity":22,
+"similarity":21,
 "seasons":[
 {
 "season":2024,
@@ -244,7 +244,7 @@
 "id":"3919454",
 "name":"Terence Davis",
 "season":2021,
-"similarity":21,
+"similarity":20,
 "seasons":[
 {
 "season":2020,
@@ -272,7 +272,7 @@
 "id":"4277843",
 "name":"Gary Trent Jr.",
 "season":2022,
-"similarity":21,
+"similarity":19,
 "seasons":[
 {
 "season":2021,
@@ -512,7 +512,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -536,37 +536,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

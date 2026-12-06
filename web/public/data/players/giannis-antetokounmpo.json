@@ -201,7 +201,7 @@
 "id":"3059318",
 "name":"Joel Embiid",
 "season":2023,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2022,
@@ -233,7 +233,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2021,
-"similarity":12,
+"similarity":10,
 "seasons":[
 {
 "season":2021,
@@ -261,7 +261,7 @@
 "id":"6583",
 "name":"Anthony Davis",
 "season":2023,
-"similarity":10,
+"similarity":8,
 "seasons":[
 {
 "season":2022,
@@ -293,7 +293,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2026,
-"similarity":9,
+"similarity":7,
 "seasons":[
 {
 "season":2025,
@@ -313,7 +313,7 @@
 "id":"1966",
 "name":"LeBron James",
 "season":2017,
-"similarity":6,
+"similarity":5,
 "seasons":[
 {
 "season":2016,
@@ -577,7 +577,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -601,37 +601,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

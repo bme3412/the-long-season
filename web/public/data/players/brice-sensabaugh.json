@@ -147,7 +147,7 @@
 "id":"4395725",
 "name":"Tyler Herro",
 "season":2023,
-"similarity":62,
+"similarity":61,
 "seasons":[
 {
 "season":2022,
@@ -179,7 +179,7 @@
 "id":"4683747",
 "name":"Jaylon Tyson",
 "season":2026,
-"similarity":58,
+"similarity":56,
 "seasons":[
 {
 "season":2025,
@@ -199,7 +199,7 @@
 "id":"3919454",
 "name":"Terence Davis",
 "season":2020,
-"similarity":56,
+"similarity":54,
 "seasons":[
 {
 "season":2020,
@@ -223,7 +223,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2022,
-"similarity":51,
+"similarity":49,
 "seasons":[
 {
 "season":2021,
@@ -255,7 +255,7 @@
 "id":"4397014",
 "name":"Quentin Grimes",
 "season":2025,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2024,
@@ -279,7 +279,7 @@
 "id":"4433287",
 "name":"Brandon Miller",
 "season":2026,
-"similarity":45,
+"similarity":43,
 "seasons":[
 {
 "season":2025,
@@ -507,7 +507,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -531,37 +531,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

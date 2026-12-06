@@ -159,7 +159,7 @@
 "id":"6466",
 "name":"Chandler Parsons",
 "season":2015,
-"similarity":57,
+"similarity":56,
 "seasons":[
 {
 "season":2015,
@@ -187,7 +187,7 @@
 "id":"6622",
 "name":"Mike Scott",
 "season":2015,
-"similarity":57,
+"similarity":55,
 "seasons":[
 {
 "season":2015,
@@ -215,7 +215,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2024,
-"similarity":54,
+"similarity":52,
 "seasons":[
 {
 "season":2023,
@@ -243,7 +243,7 @@
 "id":"3893016",
 "name":"Cedi Osman",
 "season":2023,
-"similarity":52,
+"similarity":51,
 "seasons":[
 {
 "season":2022,
@@ -263,7 +263,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2019,
-"similarity":52,
+"similarity":51,
 "seasons":[
 {
 "season":2018,
@@ -295,7 +295,7 @@
 "id":"2528210",
 "name":"Tim Hardaway Jr.",
 "season":2022,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2021,
@@ -535,7 +535,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -559,37 +559,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

@@ -201,7 +201,7 @@
 "id":"165",
 "name":"Jamal Crawford",
 "season":2019,
-"similarity":7,
+"similarity":6,
 "seasons":[
 {
 "season":2018,
@@ -237,7 +237,7 @@
 "id":"2768",
 "name":"Jarrett Jack",
 "season":2018,
-"similarity":4,
+"similarity":3,
 "seasons":[
 {
 "season":2018,
@@ -249,7 +249,7 @@
 "id":"3468",
 "name":"Russell Westbrook",
 "season":2025,
-"similarity":4,
+"similarity":3,
 "seasons":[
 {
 "season":2024,
@@ -269,7 +269,7 @@
 "id":"1994",
 "name":"Steve Blake",
 "season":2015,
-"similarity":4,
+"similarity":3,
 "seasons":[
 {
 "season":2015,
@@ -285,7 +285,7 @@
 "id":"1987",
 "name":"Dwyane Wade",
 "season":2018,
-"similarity":3,
+"similarity":2,
 "seasons":[
 {
 "season":2018,
@@ -499,7 +499,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -523,37 +523,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

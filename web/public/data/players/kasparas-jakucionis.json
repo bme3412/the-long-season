@@ -138,7 +138,7 @@
 "id":"4683678",
 "name":"Scoot Henderson",
 "season":2025,
-"similarity":39,
+"similarity":37,
 "seasons":[
 {
 "season":2024,
@@ -162,7 +162,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2023,
-"similarity":37,
+"similarity":35,
 "seasons":[
 {
 "season":2022,
@@ -190,7 +190,7 @@
 "id":"4433627",
 "name":"Keyonte George",
 "season":2025,
-"similarity":25,
+"similarity":24,
 "seasons":[
 {
 "season":2024,
@@ -214,7 +214,7 @@
 "id":"4845367",
 "name":"Stephon Castle",
 "season":2026,
-"similarity":19,
+"similarity":17,
 "seasons":[
 {
 "season":2025,
@@ -234,7 +234,7 @@
 "id":"4997536",
 "name":"Gui Santos",
 "season":2026,
-"similarity":18,
+"similarity":16,
 "seasons":[
 {
 "season":2025,
@@ -254,7 +254,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2017,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2016,
@@ -484,7 +484,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -508,37 +508,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

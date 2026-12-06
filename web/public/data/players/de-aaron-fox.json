@@ -183,7 +183,7 @@
 "id":"4299",
 "name":"Jeremy Lin",
 "season":2019,
-"similarity":61,
+"similarity":59,
 "seasons":[
 {
 "season":2018,
@@ -199,7 +199,7 @@
 "id":"4015",
 "name":"Jeff Teague",
 "season":2020,
-"similarity":59,
+"similarity":58,
 "seasons":[
 {
 "season":2019,
@@ -219,7 +219,7 @@
 "id":"3231",
 "name":"Ramon Sessions",
 "season":2016,
-"similarity":48,
+"similarity":46,
 "seasons":[
 {
 "season":2015,
@@ -243,7 +243,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2021,
-"similarity":40,
+"similarity":38,
 "seasons":[
 {
 "season":2020,
@@ -275,7 +275,7 @@
 "id":"4397040",
 "name":"Brandon Williams",
 "season":2026,
-"similarity":33,
+"similarity":31,
 "seasons":[
 {
 "season":2025,
@@ -295,7 +295,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2017,
-"similarity":28,
+"similarity":26,
 "seasons":[
 {
 "season":2016,
@@ -535,7 +535,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -559,37 +559,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

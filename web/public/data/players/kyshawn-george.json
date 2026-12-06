@@ -141,7 +141,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2020,
-"similarity":39,
+"similarity":37,
 "seasons":[
 {
 "season":2019,
@@ -173,7 +173,7 @@
 "id":"5105550",
 "name":"GG Jackson",
 "season":2026,
-"similarity":36,
+"similarity":34,
 "seasons":[
 {
 "season":2025,
@@ -193,7 +193,7 @@
 "id":"4711294",
 "name":"Matas Buzelis",
 "season":2026,
-"similarity":32,
+"similarity":30,
 "seasons":[
 {
 "season":2025,
@@ -213,7 +213,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2021,
-"similarity":32,
+"similarity":30,
 "seasons":[
 {
 "season":2020,
@@ -245,7 +245,7 @@
 "id":"2990962",
 "name":"Taurean Prince",
 "season":2018,
-"similarity":31,
+"similarity":29,
 "seasons":[
 {
 "season":2017,
@@ -277,7 +277,7 @@
 "id":"4903027",
 "name":"Cedric Coward",
 "season":2026,
-"similarity":29,
+"similarity":27,
 "seasons":[
 {
 "season":2026,
@@ -501,7 +501,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -525,37 +525,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

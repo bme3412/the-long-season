@@ -141,7 +141,7 @@
 "id":"4397688",
 "name":"Trey Murphy III",
 "season":2023,
-"similarity":65,
+"similarity":64,
 "seasons":[
 {
 "season":2022,
@@ -173,7 +173,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2022,
-"similarity":58,
+"similarity":56,
 "seasons":[
 {
 "season":2021,
@@ -205,7 +205,7 @@
 "id":"3147657",
 "name":"Mikal Bridges",
 "season":2021,
-"similarity":53,
+"similarity":51,
 "seasons":[
 {
 "season":2020,
@@ -237,7 +237,7 @@
 "id":"4395702",
 "name":"Isaiah Joe",
 "season":2023,
-"similarity":44,
+"similarity":42,
 "seasons":[
 {
 "season":2022,
@@ -269,7 +269,7 @@
 "id":"4592479",
 "name":"Julian Champagnie",
 "season":2026,
-"similarity":42,
+"similarity":40,
 "seasons":[
 {
 "season":2025,
@@ -289,7 +289,7 @@
 "id":"4066387",
 "name":"Amir Coffey",
 "season":2022,
-"similarity":40,
+"similarity":38,
 "seasons":[
 {
 "season":2021,
@@ -529,7 +529,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -553,37 +553,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

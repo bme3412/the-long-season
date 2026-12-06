@@ -204,7 +204,7 @@
 "id":"165",
 "name":"Jamal Crawford",
 "season":2015,
-"similarity":40,
+"similarity":38,
 "seasons":[
 {
 "season":2015,
@@ -232,7 +232,7 @@
 "id":"3456",
 "name":"Derrick Rose",
 "season":2021,
-"similarity":37,
+"similarity":35,
 "seasons":[
 {
 "season":2020,
@@ -260,7 +260,7 @@
 "id":"2753",
 "name":"Raymond Felton",
 "season":2018,
-"similarity":33,
+"similarity":31,
 "seasons":[
 {
 "season":2017,
@@ -280,7 +280,7 @@
 "id":"2382",
 "name":"Devin Harris",
 "season":2018,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2017,
@@ -300,7 +300,7 @@
 "id":"2448",
 "name":"Beno Udrih",
 "season":2015,
-"similarity":31,
+"similarity":29,
 "seasons":[
 {
 "season":2015,
@@ -320,7 +320,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2020,
-"similarity":30,
+"similarity":28,
 "seasons":[
 {
 "season":2019,
@@ -500,7 +500,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -524,37 +524,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

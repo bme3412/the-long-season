@@ -171,7 +171,7 @@
 "id":"4278049",
 "name":"Daniel Gafford",
 "season":2026,
-"similarity":60,
+"similarity":58,
 "seasons":[
 {
 "season":2025,
@@ -191,7 +191,7 @@
 "id":"3064559",
 "name":"Damian Jones",
 "season":2022,
-"similarity":42,
+"similarity":40,
 "seasons":[
 {
 "season":2021,
@@ -215,7 +215,7 @@
 "id":"4433249",
 "name":"Moussa Diabate",
 "season":2026,
-"similarity":30,
+"similarity":28,
 "seasons":[
 {
 "season":2025,
@@ -235,7 +235,7 @@
 "id":"2774",
 "name":"Ian Mahinmi",
 "season":2016,
-"similarity":29,
+"similarity":27,
 "seasons":[
 {
 "season":2015,
@@ -267,7 +267,7 @@
 "id":"3032976",
 "name":"Rudy Gobert",
 "season":2023,
-"similarity":28,
+"similarity":26,
 "seasons":[
 {
 "season":2022,
@@ -299,7 +299,7 @@
 "id":"4066328",
 "name":"Jarrett Allen",
 "season":2026,
-"similarity":24,
+"similarity":22,
 "seasons":[
 {
 "season":2025,
@@ -527,7 +527,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -551,37 +551,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

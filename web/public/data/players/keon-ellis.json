@@ -153,7 +153,7 @@
 "id":"6468",
 "name":"Iman Shumpert",
 "season":2019,
-"similarity":51,
+"similarity":49,
 "seasons":[
 {
 "season":2018,
@@ -177,7 +177,7 @@
 "id":"4397020",
 "name":"Luguentz Dort",
 "season":2026,
-"similarity":39,
+"similarity":37,
 "seasons":[
 {
 "season":2025,
@@ -197,7 +197,7 @@
 "id":"3062679",
 "name":"Josh Hart",
 "season":2019,
-"similarity":38,
+"similarity":36,
 "seasons":[
 {
 "season":2018,
@@ -229,7 +229,7 @@
 "id":"3988",
 "name":"Danny Green",
 "season":2017,
-"similarity":29,
+"similarity":28,
 "seasons":[
 {
 "season":2016,
@@ -261,7 +261,7 @@
 "id":"4065663",
 "name":"Josh Okogie",
 "season":2026,
-"similarity":29,
+"similarity":28,
 "seasons":[
 {
 "season":2025,
@@ -281,7 +281,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2019,
-"similarity":29,
+"similarity":28,
 "seasons":[
 {
 "season":2019,
@@ -517,7 +517,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -541,37 +541,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

@@ -177,7 +177,7 @@
 "id":"4023",
 "name":"Garrett Temple",
 "season":2018,
-"similarity":60,
+"similarity":58,
 "seasons":[
 {
 "season":2017,
@@ -209,7 +209,7 @@
 "id":"6460",
 "name":"E'Twaun Moore",
 "season":2020,
-"similarity":45,
+"similarity":43,
 "seasons":[
 {
 "season":2019,
@@ -229,7 +229,7 @@
 "id":"3999",
 "name":"James Johnson",
 "season":2019,
-"similarity":43,
+"similarity":41,
 "seasons":[
 {
 "season":2018,
@@ -261,7 +261,7 @@
 "id":"6468",
 "name":"Iman Shumpert",
 "season":2019,
-"similarity":43,
+"similarity":41,
 "seasons":[
 {
 "season":2018,
@@ -285,7 +285,7 @@
 "id":"3138160",
 "name":"Caleb Martin",
 "season":2024,
-"similarity":43,
+"similarity":41,
 "seasons":[
 {
 "season":2023,
@@ -313,7 +313,7 @@
 "id":"2528693",
 "name":"Torrey Craig",
 "season":2022,
-"similarity":42,
+"similarity":40,
 "seasons":[
 {
 "season":2021,
@@ -549,7 +549,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -573,37 +573,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

@@ -153,7 +153,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2017,
-"similarity":45,
+"similarity":43,
 "seasons":[
 {
 "season":2016,
@@ -185,7 +185,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2022,
-"similarity":35,
+"similarity":33,
 "seasons":[
 {
 "season":2021,
@@ -217,7 +217,7 @@
 "id":"3102532",
 "name":"Vasilije Micic",
 "season":2024,
-"similarity":35,
+"similarity":33,
 "seasons":[
 {
 "season":2024,
@@ -233,7 +233,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2025,
-"similarity":30,
+"similarity":28,
 "seasons":[
 {
 "season":2024,
@@ -257,7 +257,7 @@
 "id":"2489716",
 "name":"Matthew Dellavedova",
 "season":2017,
-"similarity":30,
+"similarity":28,
 "seasons":[
 {
 "season":2016,
@@ -289,7 +289,7 @@
 "id":"3415",
 "name":"D.J. Augustin",
 "season":2015,
-"similarity":29,
+"similarity":27,
 "seasons":[
 {
 "season":2015,
@@ -525,7 +525,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -549,37 +549,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

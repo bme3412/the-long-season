@@ -171,7 +171,7 @@
 "id":"3983",
 "name":"Tyreke Evans",
 "season":2018,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2017,
@@ -191,7 +191,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2020,
-"similarity":42,
+"similarity":40,
 "seasons":[
 {
 "season":2019,
@@ -223,7 +223,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2021,
-"similarity":42,
+"similarity":40,
 "seasons":[
 {
 "season":2020,
@@ -255,7 +255,7 @@
 "id":"6442",
 "name":"Kyrie Irving",
 "season":2022,
-"similarity":40,
+"similarity":38,
 "seasons":[
 {
 "season":2021,
@@ -283,7 +283,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2026,
-"similarity":38,
+"similarity":37,
 "seasons":[
 {
 "season":2025,
@@ -303,7 +303,7 @@
 "id":"3908809",
 "name":"Donovan Mitchell",
 "season":2022,
-"similarity":38,
+"similarity":36,
 "seasons":[
 {
 "season":2021,
@@ -523,7 +523,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -547,37 +547,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

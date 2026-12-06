@@ -128,7 +128,7 @@
 "id":"4683634",
 "name":"Bennedict Mathurin",
 "season":2026,
-"similarity":25,
+"similarity":23,
 "seasons":[
 {
 "season":2025,
@@ -148,7 +148,7 @@
 "id":"4432573",
 "name":"Paolo Banchero",
 "season":2023,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2023,
@@ -176,7 +176,7 @@
 "id":"4437244",
 "name":"Jalen Green",
 "season":2023,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2022,
@@ -208,7 +208,7 @@
 "id":"4845367",
 "name":"Stephon Castle",
 "season":2025,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2025,
@@ -228,7 +228,7 @@
 "id":"4433627",
 "name":"Keyonte George",
 "season":2025,
-"similarity":11,
+"similarity":10,
 "seasons":[
 {
 "season":2024,
@@ -252,7 +252,7 @@
 "id":"4433247",
 "name":"Jonathan Kuminga",
 "season":2025,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2024,
@@ -484,7 +484,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -508,37 +508,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

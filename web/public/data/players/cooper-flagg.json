@@ -135,7 +135,7 @@
 "id":"3032977",
 "name":"Giannis Antetokounmpo",
 "season":2017,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2016,
@@ -167,7 +167,7 @@
 "id":"3945274",
 "name":"Luka Doncic",
 "season":2025,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2024,
@@ -191,7 +191,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2016,
-"similarity":7,
+"similarity":6,
 "seasons":[
 {
 "season":2015,
@@ -223,7 +223,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2015,
-"similarity":7,
+"similarity":6,
 "seasons":[
 {
 "season":2015,
@@ -251,7 +251,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2023,
-"similarity":7,
+"similarity":6,
 "seasons":[
 {
 "season":2022,
@@ -515,7 +515,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -539,37 +539,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

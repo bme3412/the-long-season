@@ -147,7 +147,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2017,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2016,
@@ -179,7 +179,7 @@
 "id":"4397166",
 "name":"CJ Elleby",
 "season":2022,
-"similarity":32,
+"similarity":30,
 "seasons":[
 {
 "season":2021,
@@ -195,7 +195,7 @@
 "id":"5211176",
 "name":"Tidjane Salaun",
 "season":2025,
-"similarity":29,
+"similarity":27,
 "seasons":[
 {
 "season":2025,
@@ -215,7 +215,7 @@
 "id":"4594326",
 "name":"Kris Murray",
 "season":2025,
-"similarity":27,
+"similarity":25,
 "seasons":[
 {
 "season":2024,
@@ -239,7 +239,7 @@
 "id":"4278075",
 "name":"Kevin Knox II",
 "season":2020,
-"similarity":26,
+"similarity":24,
 "seasons":[
 {
 "season":2019,
@@ -271,7 +271,7 @@
 "id":"4066218",
 "name":"Grant Williams",
 "season":2020,
-"similarity":24,
+"similarity":22,
 "seasons":[
 {
 "season":2020,
@@ -507,7 +507,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -531,37 +531,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

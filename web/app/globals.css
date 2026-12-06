@@ -307,3 +307,43 @@ table.award-odds td.cell { text-align: center; font-family: var(--cond); font-we
 .inj-cost { font-family: var(--cond); font-size: 13.5px; margin: 2px 0 8px; color: var(--down); }
 .inj-cost b { font-weight: 600; }
 .pflag { display: inline-block; border-radius: 50%; object-fit: cover; flex: none; box-shadow: 0 0 0 1px var(--rule); background: var(--rule); }
+
+/* ---------- player pages on phones ---------- */
+.only-sm-flex { display: none; }
+.award-strip { gap: 4px; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; margin: 18px -14px 14px; padding: 0 14px 2px;
+  font-family: var(--cond); }
+.award-strip::-webkit-scrollbar { display: none; }
+.award-strip button { flex: none; padding: 6px 11px; border: 1px solid var(--rule); border-radius: 999px; font-size: 13px; font-weight: 600;
+  text-transform: uppercase; letter-spacing: .04em; color: var(--ink-2); background: var(--paper); white-space: nowrap; }
+.award-strip button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+@media (max-width: 720px) {
+  .only-sm-flex { display: flex; }
+  .award-nav .award-group { display: none; }
+  .award-nav { margin: 0 0 14px; }
+  .award-nav .player-search { width: 100%; }
+  .award-nav .player-search input { width: 100%; }
+  table.awards { min-width: 0; width: 100%; }
+  table.awards .team-cell { min-width: 0; }
+  table.awards td.team { max-width: 190px; }
+  table.awards .team-cell .nm { font-size: 14px; }
+  table.awards td.cell { width: 58px; min-width: 52px; }
+  .award-title { font-size: 22px; }
+  .player-head { gap: 12px; }
+  .player-head .pflag, .player-head .pbadge { width: 46px !important; height: 46px !important; }
+  .player .hed { font-size: 30px; line-height: 1.1; }
+  .stat-row b { font-size: 20px; }
+  ol.comps li { grid-template-columns: 1fr 76px; }
+  ol.comps .comp-sim { display: none; }
+  ol.comps li svg { width: 76px; }
+  table.award-odds th, table.award-odds td { padding: 6px 4px; }
+}
+@media (max-width: 520px) {
+  .masthead nav .nav-extra { display: none; }
+  .pctl-row { grid-template-columns: 112px 50px 1fr 24px; gap: 6px; }
+}
+@media (max-width: 720px) {
+  table.award-odds .hide-sm { display: none; }
+  .award-nav .player-search .lbl { display: none; }
+  .award-nav .player-search { align-items: stretch; }
+  .player .hed { font-size: 26px; }
+}

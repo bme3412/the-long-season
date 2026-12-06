@@ -165,7 +165,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2021,
-"similarity":58,
+"similarity":57,
 "seasons":[
 {
 "season":2020,
@@ -197,7 +197,7 @@
 "id":"4004",
 "name":"Patty Mills",
 "season":2019,
-"similarity":58,
+"similarity":57,
 "seasons":[
 {
 "season":2018,
@@ -229,7 +229,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2024,
-"similarity":48,
+"similarity":46,
 "seasons":[
 {
 "season":2023,
@@ -253,7 +253,7 @@
 "id":"3133601",
 "name":"Devonte' Graham",
 "season":2022,
-"similarity":46,
+"similarity":44,
 "seasons":[
 {
 "season":2021,
@@ -277,7 +277,7 @@
 "id":"3064230",
 "name":"Cameron Payne",
 "season":2024,
-"similarity":45,
+"similarity":43,
 "seasons":[
 {
 "season":2023,
@@ -301,7 +301,7 @@
 "id":"2566769",
 "name":"Malcolm Brogdon",
 "season":2021,
-"similarity":45,
+"similarity":43,
 "seasons":[
 {
 "season":2020,
@@ -541,7 +541,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -565,37 +565,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

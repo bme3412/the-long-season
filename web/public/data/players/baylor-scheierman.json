@@ -141,7 +141,7 @@
 "id":"2968436",
 "name":"Joe Ingles",
 "season":2016,
-"similarity":50,
+"similarity":49,
 "seasons":[
 {
 "season":2015,
@@ -173,7 +173,7 @@
 "id":"4431736",
 "name":"Toumani Camara",
 "season":2025,
-"similarity":47,
+"similarity":45,
 "seasons":[
 {
 "season":2024,
@@ -197,7 +197,7 @@
 "id":"3934673",
 "name":"Donte DiVincenzo",
 "season":2023,
-"similarity":47,
+"similarity":45,
 "seasons":[
 {
 "season":2022,
@@ -225,7 +225,7 @@
 "id":"4066372",
 "name":"Kevin Huerter",
 "season":2025,
-"similarity":44,
+"similarity":42,
 "seasons":[
 {
 "season":2024,
@@ -249,7 +249,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2017,
-"similarity":42,
+"similarity":41,
 "seasons":[
 {
 "season":2016,
@@ -277,7 +277,7 @@
 "id":"2580365",
 "name":"Larry Nance Jr.",
 "season":2021,
-"similarity":39,
+"similarity":37,
 "seasons":[
 {
 "season":2020,
@@ -517,7 +517,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -541,37 +541,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

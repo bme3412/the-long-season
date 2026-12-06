@@ -165,7 +165,7 @@
 "id":"4396971",
 "name":"Naz Reid",
 "season":2025,
-"similarity":69,
+"similarity":67,
 "seasons":[
 {
 "season":2024,
@@ -189,7 +189,7 @@
 "id":"4066268",
 "name":"Duop Reath",
 "season":2024,
-"similarity":68,
+"similarity":66,
 "seasons":[
 {
 "season":2024,
@@ -213,7 +213,7 @@
 "id":"4593125",
 "name":"Santi Aldama",
 "season":2026,
-"similarity":63,
+"similarity":62,
 "seasons":[
 {
 "season":2025,
@@ -233,7 +233,7 @@
 "id":"6590",
 "name":"Justin Hamilton",
 "season":2017,
-"similarity":62,
+"similarity":60,
 "seasons":[
 {
 "season":2017,
@@ -245,7 +245,7 @@
 "id":"4248",
 "name":"Al-Farouq Aminu",
 "season":2016,
-"similarity":56,
+"similarity":55,
 "seasons":[
 {
 "season":2015,
@@ -277,7 +277,7 @@
 "id":"3998",
 "name":"Jonas Jerebko",
 "season":2015,
-"similarity":51,
+"similarity":49,
 "seasons":[
 {
 "season":2015,
@@ -513,7 +513,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -537,37 +537,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

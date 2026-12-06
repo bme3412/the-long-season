@@ -159,7 +159,7 @@
 "id":"3134908",
 "name":"Jakob Poeltl",
 "season":2023,
-"similarity":28,
+"similarity":26,
 "seasons":[
 {
 "season":2022,
@@ -191,7 +191,7 @@
 "id":"4017837",
 "name":"Ivica Zubac",
 "season":2022,
-"similarity":24,
+"similarity":22,
 "seasons":[
 {
 "season":2021,
@@ -223,7 +223,7 @@
 "id":"6477",
 "name":"Jonas Valanciunas",
 "season":2019,
-"similarity":23,
+"similarity":21,
 "seasons":[
 {
 "season":2018,
@@ -255,7 +255,7 @@
 "id":"4277848",
 "name":"Marvin Bagley III",
 "season":2026,
-"similarity":22,
+"similarity":20,
 "seasons":[
 {
 "season":2025,
@@ -275,7 +275,7 @@
 "id":"3102529",
 "name":"Clint Capela",
 "season":2017,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2016,
@@ -307,7 +307,7 @@
 "id":"2993370",
 "name":"Richaun Holmes",
 "season":2021,
-"similarity":18,
+"similarity":16,
 "seasons":[
 {
 "season":2020,
@@ -537,7 +537,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -561,37 +561,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

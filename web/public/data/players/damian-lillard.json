@@ -198,7 +198,7 @@
 "id":"3975",
 "name":"Stephen Curry",
 "season":2024,
-"similarity":21,
+"similarity":19,
 "seasons":[
 {
 "season":2023,
@@ -226,7 +226,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2020,
-"similarity":16,
+"similarity":14,
 "seasons":[
 {
 "season":2019,
@@ -258,7 +258,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2026,
-"similarity":12,
+"similarity":11,
 "seasons":[
 {
 "season":2025,
@@ -278,7 +278,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2023,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2022,
@@ -302,7 +302,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2017,
-"similarity":9,
+"similarity":8,
 "seasons":[
 {
 "season":2016,
@@ -334,7 +334,7 @@
 "id":"3024",
 "name":"JJ Redick",
 "season":2018,
-"similarity":9,
+"similarity":8,
 "seasons":[
 {
 "season":2017,
@@ -570,7 +570,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -594,37 +594,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

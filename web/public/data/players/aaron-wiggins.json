@@ -159,7 +159,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2020,
-"similarity":73,
+"similarity":71,
 "seasons":[
 {
 "season":2019,
@@ -191,7 +191,7 @@
 "id":"3056247",
 "name":"Kendrick Nunn",
 "season":2021,
-"similarity":63,
+"similarity":61,
 "seasons":[
 {
 "season":2020,
@@ -211,7 +211,7 @@
 "id":"2990984",
 "name":"Buddy Hield",
 "season":2020,
-"similarity":61,
+"similarity":59,
 "seasons":[
 {
 "season":2019,
@@ -243,7 +243,7 @@
 "id":"6475",
 "name":"Klay Thompson",
 "season":2018,
-"similarity":58,
+"similarity":57,
 "seasons":[
 {
 "season":2017,
@@ -267,7 +267,7 @@
 "id":"6588",
 "name":"Evan Fournier",
 "season":2022,
-"similarity":57,
+"similarity":55,
 "seasons":[
 {
 "season":2021,
@@ -291,7 +291,7 @@
 "id":"4351851",
 "name":"Anfernee Simons",
 "season":2026,
-"similarity":55,
+"similarity":53,
 "seasons":[
 {
 "season":2025,
@@ -519,7 +519,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -543,37 +543,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

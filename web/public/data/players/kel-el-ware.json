@@ -141,7 +141,7 @@
 "id":"5160992",
 "name":"Alex Sarr",
 "season":2026,
-"similarity":34,
+"similarity":32,
 "seasons":[
 {
 "season":2025,
@@ -161,7 +161,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2016,
-"similarity":30,
+"similarity":28,
 "seasons":[
 {
 "season":2016,
@@ -189,7 +189,7 @@
 "id":"3133628",
 "name":"Myles Turner",
 "season":2018,
-"similarity":27,
+"similarity":26,
 "seasons":[
 {
 "season":2017,
@@ -221,7 +221,7 @@
 "id":"3102531",
 "name":"Kristaps Porzingis",
 "season":2016,
-"similarity":27,
+"similarity":26,
 "seasons":[
 {
 "season":2016,
@@ -245,7 +245,7 @@
 "id":"4432158",
 "name":"Evan Mobley",
 "season":2024,
-"similarity":27,
+"similarity":25,
 "seasons":[
 {
 "season":2023,
@@ -273,7 +273,7 @@
 "id":"4396971",
 "name":"Naz Reid",
 "season":2022,
-"similarity":25,
+"similarity":24,
 "seasons":[
 {
 "season":2021,
@@ -513,7 +513,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -537,37 +537,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

@@ -135,7 +135,7 @@
 "id":"5106258",
 "name":"Gradey Dick",
 "season":2024,
-"similarity":59,
+"similarity":58,
 "seasons":[
 {
 "season":2024,
@@ -159,7 +159,7 @@
 "id":"4432819",
 "name":"Tre Mann",
 "season":2022,
-"similarity":56,
+"similarity":54,
 "seasons":[
 {
 "season":2022,
@@ -187,7 +187,7 @@
 "id":"4683750",
 "name":"Jordan Hawkins",
 "season":2025,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2024,
@@ -211,7 +211,7 @@
 "id":"4351851",
 "name":"Anfernee Simons",
 "season":2020,
-"similarity":54,
+"similarity":52,
 "seasons":[
 {
 "season":2019,
@@ -243,7 +243,7 @@
 "id":"4565201",
 "name":"Malaki Branham",
 "season":2023,
-"similarity":50,
+"similarity":48,
 "seasons":[
 {
 "season":2023,
@@ -267,7 +267,7 @@
 "id":"4593041",
 "name":"David Roddy",
 "season":2023,
-"similarity":49,
+"similarity":47,
 "seasons":[
 {
 "season":2023,
@@ -499,7 +499,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -523,37 +523,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

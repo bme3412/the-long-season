@@ -147,7 +147,7 @@
 "id":"4433134",
 "name":"Scottie Barnes",
 "season":2026,
-"similarity":34,
+"similarity":32,
 "seasons":[
 {
 "season":2025,
@@ -167,7 +167,7 @@
 "id":"4684740",
 "name":"Amen Thompson",
 "season":2024,
-"similarity":27,
+"similarity":25,
 "seasons":[
 {
 "season":2024,
@@ -191,7 +191,7 @@
 "id":"3907387",
 "name":"Ben Simmons",
 "season":2018,
-"similarity":26,
+"similarity":24,
 "seasons":[
 {
 "season":2018,
@@ -215,7 +215,7 @@
 "id":"2580365",
 "name":"Larry Nance Jr.",
 "season":2019,
-"similarity":23,
+"similarity":21,
 "seasons":[
 {
 "season":2018,
@@ -247,7 +247,7 @@
 "id":"4701230",
 "name":"Jalen Johnson",
 "season":2025,
-"similarity":19,
+"similarity":17,
 "seasons":[
 {
 "season":2024,
@@ -271,7 +271,7 @@
 "id":"2993874",
 "name":"Kyle Anderson",
 "season":2016,
-"similarity":16,
+"similarity":14,
 "seasons":[
 {
 "season":2015,
@@ -511,7 +511,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -535,37 +535,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

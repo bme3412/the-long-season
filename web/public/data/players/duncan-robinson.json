@@ -177,7 +177,7 @@
 "id":"4032",
 "name":"Wesley Matthews",
 "season":2015,
-"similarity":18,
+"similarity":16,
 "seasons":[
 {
 "season":2015,
@@ -205,7 +205,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2023,
-"similarity":16,
+"similarity":14,
 "seasons":[
 {
 "season":2022,
@@ -229,7 +229,7 @@
 "id":"3135045",
 "name":"Grayson Allen",
 "season":2026,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2025,
@@ -249,7 +249,7 @@
 "id":"4004",
 "name":"Patty Mills",
 "season":2020,
-"similarity":13,
+"similarity":11,
 "seasons":[
 {
 "season":2019,
@@ -281,7 +281,7 @@
 "id":"3981",
 "name":"Wayne Ellington",
 "season":2019,
-"similarity":12,
+"similarity":11,
 "seasons":[
 {
 "season":2018,
@@ -309,7 +309,7 @@
 "id":"3438",
 "name":"George Hill",
 "season":2020,
-"similarity":12,
+"similarity":11,
 "seasons":[
 {
 "season":2019,
@@ -485,7 +485,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -509,37 +509,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

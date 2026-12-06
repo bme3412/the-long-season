@@ -165,7 +165,7 @@
 "id":"2534781",
 "name":"Gorgui Dieng",
 "season":2019,
-"similarity":60,
+"similarity":59,
 "seasons":[
 {
 "season":2018,
@@ -197,7 +197,7 @@
 "id":"4260",
 "name":"Greg Monroe",
 "season":2017,
-"similarity":38,
+"similarity":36,
 "seasons":[
 {
 "season":2016,
@@ -221,7 +221,7 @@
 "id":"3134908",
 "name":"Jakob Poeltl",
 "season":2025,
-"similarity":32,
+"similarity":30,
 "seasons":[
 {
 "season":2024,
@@ -245,7 +245,7 @@
 "id":"3999",
 "name":"James Johnson",
 "season":2015,
-"similarity":28,
+"similarity":26,
 "seasons":[
 {
 "season":2015,
@@ -273,7 +273,7 @@
 "id":"3015",
 "name":"Paul Millsap",
 "season":2015,
-"similarity":28,
+"similarity":26,
 "seasons":[
 {
 "season":2015,
@@ -301,7 +301,7 @@
 "id":"2991235",
 "name":"Steven Adams",
 "season":2019,
-"similarity":27,
+"similarity":26,
 "seasons":[
 {
 "season":2018,
@@ -541,7 +541,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -565,37 +565,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

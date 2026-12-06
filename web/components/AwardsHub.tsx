@@ -72,11 +72,16 @@ export default function AwardsHub() {
       <h1 className="hed">2026–27 NBA award predictions</h1>
       <p className="dek">
         {a.name} is the projected MVP favorite, with a <b>{Math.round((a.awards.mvp as number) * 100)} percent</b> chance, ahead of {b.name} ({Math.round((b.awards.mvp as number) * 100)} percent)
-        and {c.name} ({Math.round((c.awards.mvp as number) * 100)} percent). Award odds come from simulating every player&rsquo;s rest of season {run.n_sims.toLocaleString()} times,
-        inside the same simulated seasons as the team forecast.
+        and {c.name} ({Math.round((c.awards.mvp as number) * 100)} percent).<span className="only-lg"> Award odds come from simulating every player&rsquo;s rest of season {run.n_sims.toLocaleString()} times,
+        inside the same simulated seasons as the team forecast.</span>
       </p>
       <p className="meta">Updated <b>{fmtDate(run.forecast_ts, { month: "short", day: "numeric" })}, {fmtTime(run.forecast_ts)} ET</b></p>
 
+      <div className="award-strip only-sm-flex" role="tablist" aria-label="Award">
+        {GROUPS.flatMap(([, keys]) => keys).filter((k) => awards[k]).map((k) => (
+          <button key={k} role="tab" aria-pressed={award === k} onClick={() => setAward(k)}>{awards[k].short}</button>
+        ))}
+      </div>
       <div className="award-nav" role="tablist" aria-label="Award">
         {GROUPS.map(([g, keys]) => (
           <div key={g} className="award-group">
@@ -90,7 +95,7 @@ export default function AwardsHub() {
         ))}
         <div className="ctl player-search">
           <span className="lbl">Find a player</span>
-          <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Name…" aria-label="Find a player" />
+          <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Find a player…" aria-label="Find a player" />
           {matches.length > 0 && (
             <ul className="search-results">
               {matches.map((p) => <li key={p.id}><a href={`/players/${p.slug}/`}>{p.name} <span className="muted">{p.team_name}</span></a></li>)}
@@ -149,7 +154,7 @@ function AwardTable({ award, meta, rows }: { award: string; meta: AwardMeta; row
       <table className="matrix awards">
         <thead><tr>
           <th className="team">Player</th><th>Games</th>
-          {stats.map((c) => <th key={c.key} className={c.sm ? "hide-sm" : ""}>{c.label}</th>)}
+          {stats.map((c, i) => <th key={c.key} className={c.sm || i > 0 ? "hide-sm" : ""}>{c.label}</th>)}
           {probCols.map(([k, l]) => <th key={k} className={k === "win" || k === "any" ? "champ-h" : "hide-sm"}>{l}</th>)}
         </tr></thead>
         <tbody>
@@ -160,7 +165,7 @@ function AwardTable({ award, meta, rows }: { award: string; meta: AwardMeta; row
               <tr key={p.id} className="team-row">
                 <td className="team"><PlayerCell p={p} /></td>
                 <td className="rec"><Games p={p} g65={g65} /></td>
-                {stats.map((c) => <td key={c.key} className={c.sm ? "hide-sm" : ""}>{c.fmt(p)}</td>)}
+                {stats.map((c, i) => <td key={c.key} className={c.sm || i > 0 ? "hide-sm" : ""}>{c.fmt(p)}</td>)}
                 {probCols.map(([k]) => {
                   const x = typeof v === "number" ? v : ((v as TeamOdds)?.[k as keyof TeamOdds] ?? 0);
                   const main = k === "win" || k === "any";

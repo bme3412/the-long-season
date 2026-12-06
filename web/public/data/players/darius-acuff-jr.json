@@ -128,7 +128,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2018,
-"similarity":46,
+"similarity":45,
 "seasons":[
 {
 "season":2017,
@@ -160,7 +160,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2017,
-"similarity":35,
+"similarity":33,
 "seasons":[
 {
 "season":2016,
@@ -192,7 +192,7 @@
 "id":"4432809",
 "name":"Cole Anthony",
 "season":2022,
-"similarity":34,
+"similarity":33,
 "seasons":[
 {
 "season":2021,
@@ -224,7 +224,7 @@
 "id":"4396907",
 "name":"Darius Garland",
 "season":2021,
-"similarity":34,
+"similarity":32,
 "seasons":[
 {
 "season":2020,
@@ -256,7 +256,7 @@
 "id":"3892818",
 "name":"Emmanuel Mudiay",
 "season":2019,
-"similarity":33,
+"similarity":31,
 "seasons":[
 {
 "season":2018,
@@ -280,7 +280,7 @@
 "id":"4433627",
 "name":"Keyonte George",
 "season":2025,
-"similarity":30,
+"similarity":28,
 "seasons":[
 {
 "season":2024,
@@ -512,7 +512,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -536,37 +536,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }

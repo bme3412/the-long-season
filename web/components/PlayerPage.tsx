@@ -35,7 +35,7 @@ export default function PlayerPage({ slug }: { slug: string }) {
 
       <div className="stat-row">
         {[["Games", p.gp], ["Minutes", p.mpg.toFixed(1)], ["Points", p.ppg.toFixed(1)], ["Rebounds", p.rpg.toFixed(1)], ["Assists", p.apg.toFixed(1)],
-          ["True shooting", p.ts ? `${(p.ts * 100).toFixed(1)}%` : "–"], ["Impact", `${p.impact > 0 ? "+" : ""}${p.impact.toFixed(1)}`], ["WAR", p.war.toFixed(1)]]
+          ["TS%", p.ts ? `${(p.ts * 100).toFixed(1)}%` : "–"], ["Impact", `${p.impact > 0 ? "+" : ""}${p.impact.toFixed(1)}`], ["WAR", p.war.toFixed(1)]]
           .map(([k, v]) => <div key={k as string}><span className="label">{k}</span><b>{v}</b></div>)}
       </div>
 
@@ -187,7 +187,7 @@ function Comps({ p }: { p: PlayerDetail }) {
         return (
           <li key={c.id + c.season}>
             <span className="comp-name">{c.name} <span className="muted">{season(c.season)}</span></span>
-            <span className="muted comp-sim">similarity {c.similarity}</span>
+            <span className="muted comp-sim">{unique ? "" : `similarity ${c.similarity}`}</span>
             <svg width={W} height={H} aria-label={`${c.name} WAR in following seasons`}>
               <line x1={x(c.season)} x2={x(c.season)} y1={2} y2={H - 2} stroke="#E4DFD5" />
               <path d={line} fill="none" stroke={INK2} strokeWidth={1.5} />

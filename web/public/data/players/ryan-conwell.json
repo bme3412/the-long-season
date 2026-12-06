@@ -128,7 +128,7 @@
 "id":"4432171",
 "name":"Moses Moody",
 "season":2025,
-"similarity":49,
+"similarity":47,
 "seasons":[
 {
 "season":2024,
@@ -148,7 +148,7 @@
 "id":"4397014",
 "name":"Quentin Grimes",
 "season":2024,
-"similarity":43,
+"similarity":41,
 "seasons":[
 {
 "season":2023,
@@ -176,7 +176,7 @@
 "id":"3147657",
 "name":"Mikal Bridges",
 "season":2019,
-"similarity":39,
+"similarity":37,
 "seasons":[
 {
 "season":2019,
@@ -204,7 +204,7 @@
 "id":"4432582",
 "name":"Max Christie",
 "season":2025,
-"similarity":38,
+"similarity":36,
 "seasons":[
 {
 "season":2024,
@@ -228,7 +228,7 @@
 "id":"4684272",
 "name":"Ja'Kobe Walter",
 "season":2025,
-"similarity":36,
+"similarity":34,
 "seasons":[
 {
 "season":2025,
@@ -248,7 +248,7 @@
 "id":"4397020",
 "name":"Luguentz Dort",
 "season":2024,
-"similarity":36,
+"similarity":34,
 "seasons":[
 {
 "season":2023,
@@ -484,7 +484,7 @@
 },
 {
 "key":"usage100",
-"label":"Usage (per 100)",
+"label":"Usage /100",
 "group":"Scoring",
 "better":true
 },
@@ -508,37 +508,37 @@
 },
 {
 "key":"ast100",
-"label":"Assists per 100",
+"label":"Assists /100",
 "group":"Playmaking",
 "better":true
 },
 {
 "key":"tov100",
-"label":"Turnovers per 100",
+"label":"Turnovers /100",
 "group":"Playmaking",
 "better":false
 },
 {
 "key":"dreb100",
-"label":"Def. rebounds per 100",
+"label":"Def. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"oreb100",
-"label":"Off. rebounds per 100",
+"label":"Off. rebounds /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"blk100",
-"label":"Blocks per 100",
+"label":"Blocks /100",
 "group":"Defense and rebounding",
 "better":true
 },
 {
 "key":"stl100",
-"label":"Steals per 100",
+"label":"Steals /100",
 "group":"Defense and rebounding",
 "better":true
 }
