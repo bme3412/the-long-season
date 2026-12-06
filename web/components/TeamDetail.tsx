@@ -31,7 +31,7 @@ export default function TeamDetail({ team: t, snap, history, injuries }: { team:
           {t.pathways.map((r) => (
             <div className="rd" key={r.round}>
               <span style={{ color: "var(--ink-2)" }}>{r.round}</span>
-              <span>
+              <span className="ops">
                 {r.opponents.length === 0 ? <span className="note">—</span> : r.opponents.slice(0, 3).map((o) => (
                   <span className="o" key={o.abbr}>{byAbbr.get(o.abbr)?.name ?? o.abbr} <b>{pctLong(o.p)}</b></span>
                 ))}
