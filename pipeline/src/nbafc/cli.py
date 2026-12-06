@@ -211,6 +211,26 @@ def cmd_update(args) -> None:
             f.write(json.dumps({"stage": name, "status": "ok", "duration_s": round(time.time() - t, 2), "at": datetime.now(timezone.utc).isoformat()}) + "\n")
 
 
+def cmd_social(args) -> None:
+    """Draft social posts from the latest published forecast (no effect on the forecast)."""
+    from .social import run
+    doc = run(use_ai=not args.no_ai)
+    w = doc["writer"]
+    print(f"{len(doc['stories'])} stories · writer: {w['model'] or 'templates'}"
+          + (f" (error: {w['error']})" if w["error"] else "")
+          + (f" · rejected drafts: {sum(len(v) for v in w['rejected'].values())}" if w["rejected"] else ""))
+    if args.issue_body:
+        from pathlib import Path
+        from .social.issue import render
+        title, body = render()
+        Path(args.issue_body).write_text(body)
+        Path(args.issue_body + ".title").write_text(title)
+    for s in doc["stories"]:
+        print(f"\n[{s['kind']}] {s['angle']}")
+        for p in s["posts"]:
+            print(f"  ({p['style']}, {len(p['text'])}) {p['text']}")
+
+
 def cmd_fit(args) -> None:
     from . import calibrate
     from .backtest import compare_538, fit_elo, fit_model_b
@@ -233,6 +253,9 @@ def main() -> None:
     p.add_argument("--step", type=int, default=1); p.set_defaults(fn=cmd_backfill)
     sub.add_parser("publish").set_defaults(fn=cmd_publish)
     sub.add_parser("fit").set_defaults(fn=cmd_fit)
+    p = sub.add_parser("social"); p.add_argument("--no-ai", action="store_true")
+    p.add_argument("--issue-body", help="also write the daily GitHub issue body (markdown) to this path")
+    p.set_defaults(fn=cmd_social)
     p = sub.add_parser("update"); p.add_argument("--full", action="store_true")
     p.add_argument("--sims", type=int, default=LIVE_SIMS); p.add_argument("--step", type=int, default=1)
     p.set_defaults(fn=cmd_update)

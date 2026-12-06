@@ -228,3 +228,18 @@ table.data tr.best td { font-weight: 600; }
   padding: 5px 11px; background: var(--paper); transition: border-color 150ms, background 150ms; }
 .share-btn:hover { border-color: var(--ink-3); background: var(--hover); }
 .share-btn:disabled { opacity: 0.6; cursor: progress; }
+
+/* post drafts (unlisted) */
+.drafts .draft { border-top: 2px solid var(--rule-strong); padding: 18px 0 30px; margin-top: 18px; }
+.draft-head { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: baseline; }
+.draft-head .label { font-family: var(--cond); font-weight: 600; text-transform: uppercase; letter-spacing: .06em; font-size: 13px; }
+.draft-angle { font-size: 19px; margin: 6px 0 14px; }
+.draft-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 28px; }
+.draft-card { width: 100%; display: block; border: 1px solid var(--rule); aspect-ratio: 16 / 9; }
+.draft-card.ph { display: grid; place-items: center; color: var(--ink-3); font-family: var(--cond); }
+.draft-post { border-top: 1px solid var(--rule); padding: 10px 0 12px; }
+.draft-post p { margin: 4px 0 8px; font-size: 16px; line-height: 1.45; }
+.draft-post.reply p { font-family: var(--cond); font-size: 14px; color: var(--ink-2); }
+.draft-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+.draft-actions a.share-btn { text-decoration: none; }
+@media (max-width: 900px) { .draft-grid { grid-template-columns: 1fr; } }

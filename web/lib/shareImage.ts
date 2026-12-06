@@ -16,12 +16,12 @@ const COLS: { key: keyof Team; label: string; champ?: boolean }[] = [
   { key: "p_champ", label: "Win title", champ: true },
 ];
 
-function fontVar(name: string, fallback: string) {
+export function fontVar(name: string, fallback: string) {
   const v = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
   return v ? `${v}, ${fallback}` : fallback;
 }
 
-function loadImage(src: string): Promise<HTMLImageElement | null> {
+export function loadImage(src: string): Promise<HTMLImageElement | null> {
   return new Promise((resolve) => {
     const img = new Image();
     img.crossOrigin = "anonymous";

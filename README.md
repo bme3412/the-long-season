@@ -72,7 +72,7 @@ cd ../web && npm install && npm run build   # static site in web/out
 ```
 
 A GitHub Actions workflow runs `nbafc update` at 10:00 and 15:00 UTC and commits the new forecast, and Vercel redeploys
-the site. Raw ESPN responses are kept out of the repo (see "Where the data lives" in ARCHITECTURE.md).
+the site. It also drafts posts for X from the new numbers (see [SOCIAL.md](SOCIAL.md)). Raw ESPN responses are kept out of the repo (see "Where the data lives" in ARCHITECTURE.md).
 
 **Docs:** [RESEARCH.md](RESEARCH.md) · [DATA_SOURCES.md](DATA_SOURCES.md) · [ARCHITECTURE.md](ARCHITECTURE.md) ·
-[MODEL_METHODOLOGY.md](MODEL_METHODOLOGY.md) · [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md) · [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md)
+[MODEL_METHODOLOGY.md](MODEL_METHODOLOGY.md) · [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md) · [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md) · [SOCIAL.md](SOCIAL.md)
