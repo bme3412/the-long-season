@@ -4,7 +4,7 @@
  "model": "blend",
  "forecast_ts": "2026-12-06T02:32:52.191606+00:00",
  "n_sims": 50000,
- "generated_at": "2026-12-06T17:16:42.026846+00:00",
+ "generated_at": "2026-12-06T17:26:27.504565+00:00",
  "site_url": "https://the-long-season.vercel.app",
  "writer": {
   "model": null,
@@ -327,12 +327,12 @@
     "date": "Dec 6",
     "player1": "Luka Doncic",
     "player1_team": "Lakers",
-    "player1_mvp": "39%",
-    "player1_mvp_week_ago": "22%",
+    "player1_mvp": "38%",
+    "player1_mvp_week_ago": "23%",
     "player2": "Victor Wembanyama",
     "player2_team": "Spurs",
-    "player2_mvp": "32%",
-    "player2_mvp_week_ago": "37%",
+    "player2_mvp": "33%",
+    "player2_mvp_week_ago": "36%",
     "player3": "Shai Gilgeous-Alexander",
     "player3_team": "Thunder",
     "player3_mvp": "13%",
@@ -345,41 +345,41 @@
      {
       "name": "Luka Doncic",
       "abbr": "LAL",
-      "p": 0.3897,
-      "p_week": 0.2182
+      "p": 0.3795,
+      "p_week": 0.2293
      },
      {
       "name": "Victor Wembanyama",
       "abbr": "SAS",
-      "p": 0.3185,
-      "p_week": 0.3678
+      "p": 0.3339,
+      "p_week": 0.361
      },
      {
       "name": "Shai Gilgeous-Alexander",
       "abbr": "OKC",
-      "p": 0.1321,
-      "p_week": 0.0925
+      "p": 0.1311,
+      "p_week": 0.0902
      },
      {
       "name": "Nikola Jokic",
       "abbr": "DEN",
-      "p": 0.0668,
-      "p_week": 0.116
+      "p": 0.0718,
+      "p_week": 0.1215
      },
      {
-      "name": "Jayson Tatum",
-      "abbr": "BOS",
-      "p": 0.0111,
-      "p_week": 0.025
+      "name": "Tyrese Maxey",
+      "abbr": "PHI",
+      "p": 0.0105,
+      "p_week": 0.01
      }
     ]
    },
    "timing": "morning",
-   "alt": "MVP chances: Luka Doncic 39%, Victor Wembanyama 32%, Shai Gilgeous-Alexander 13%, Nikola Jokic 7%, Jayson Tatum 1%.",
+   "alt": "MVP chances: Luka Doncic 38%, Victor Wembanyama 33%, Shai Gilgeous-Alexander 13%, Nikola Jokic 7%, Tyrese Maxey 1%.",
    "posts": [
     {
      "style": "news",
-     "text": "MVP chances: Luka Doncic 39%, Victor Wembanyama 32%, Shai Gilgeous-Alexander 13%.",
+     "text": "MVP chances: Luka Doncic 38%, Victor Wembanyama 33%, Shai Gilgeous-Alexander 13%.",
      "source": "template"
     }
    ],

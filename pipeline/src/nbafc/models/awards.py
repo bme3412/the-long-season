@@ -44,10 +44,16 @@ AWARDS = {
                    "rules": ["rookie"], "pool_min": 300, "baseline": "ppg", "groups": [("all_rookie_1", 5), ("all_rookie_2", 5)]},
     "smoy": {"label": "Sixth Man of the Year", "short": "Sixth Man", "features": ["ppg", "war", "impact", "mpg"], "picks": 1,
              "l2": 0.5, "rules": ["g65", "bench"], "pool_min": 500, "baseline": "ppg", "confidence": "low", "groups": [("smoy", 1)]},
+    # All-Star: selections are made in late January, so training features are as of each season's cutoff
+    # date (point-in-time), and the features are rates rather than season totals. 24 spots are forecast;
+    # training uses the actual rosters (22-28 players, including injury replacements).
+    "all_star": {"label": "All-Star", "short": "All-Star", "features": ["ppg", "impact", "team_wpct", "mpg", "gp_frac", "prior_all_star"],
+                 "picks": 24, "l2": 0.5, "rules": [], "pool_min": 500, "baseline": "ppg", "cutoff": (1, 25),
+                 "groups": [("all_star", 24)]},
     "mip": {"label": "Most Improved Player", "short": "MIP", "features": ["d_ppg", "d_impact", "ppg", "war", "prior_all_nba"], "picks": 1, "l2": 0.5,
             "rules": ["g65", "returning"], "baseline": "d_ppg", "confidence": "low", "groups": [("mip", 1)]},
 }
-RAW_FEATURES = {"prior_all_nba", "prior_all_def"}   # counts, not standardized
+RAW_FEATURES = {"prior_all_nba", "prior_all_def", "prior_all_star"}   # counts, not standardized
 DYNAMIC = {"war", "ppg", "team_wpct", "impact", "mpg", "gp_frac"}  # come from the simulated worlds; the rest are fixed per player
 
 
@@ -124,10 +130,11 @@ def season_table(pg: pl.DataFrame, season: int, params, games: pl.DataFrame, awa
     t = (cur.join(rec, on="team", how="left").join(drtg, on="team", how="left")
          .join(prior_count("all_nba", "prior_all_nba"), on="player_id", how="left")
          .join(prior_count("all_def", "prior_all_def"), on="player_id", how="left")
+         .join(prior_count("all_star", "prior_all_star"), on="player_id", how="left")
          .join(prev, on="player_id", how="left").join(first, on="player_id", how="left")
          .join(draft, on="player_id", how="left"))
     t = t.with_columns(
-        pl.col("prior_all_nba").fill_null(0), pl.col("prior_all_def").fill_null(0),
+        pl.col("prior_all_nba").fill_null(0), pl.col("prior_all_def").fill_null(0), pl.col("prior_all_star").fill_null(0),
         team_wpct=pl.col("team_wins") / pl.col("team_gp"), ppg=pl.col("pts") / pl.col("gp"), mpg=pl.col("min") / pl.col("gp"),
         stocks_100=100 * (pl.col("stl") + pl.col("blk")) / pl.col("poss_on"), dreb_100=100 * pl.col("dreb") / pl.col("poss_on"),
         team_drtg_neg=-pl.col("team_drtg"), bench_share=1 - pl.col("gs") / pl.col("gp"),
@@ -137,6 +144,12 @@ def season_table(pg: pl.DataFrame, season: int, params, games: pl.DataFrame, awa
         returning=pl.col("prior_min").fill_null(0) >= 500, season=pl.lit(season))
     return t.with_columns(d_impact=(pl.col("impact_season") - pl.col("prior_impact")).fill_null(0.0),
                           d_ppg=(pl.col("ppg") - pl.col("prior_ppg")).fill_null(0.0))
+
+
+def selection_date(season: int, cut: tuple[int, int]):
+    """Point-in-time cutoff for mid-season selections; 2020-21 started late, so its All-Star vote ran a month later."""
+    from datetime import date
+    return date(season, 2, 20) if season == 2021 else date(season, *cut)
 
 
 def flags_of(t: pl.DataFrame) -> dict[str, np.ndarray]:
@@ -257,9 +270,11 @@ def fit_baseline(train, wi: int) -> float:
 
 def fit_all(pg, params, games, awards, seasons) -> dict:
     out = {}
-    tables = {s: season_table(pg, s, params, games, awards) for s in seasons}   # shared by every award
+    tables = {s: season_table(pg, s, params, games, awards) for s in seasons}   # season-end, shared
     for award in AWARDS:
-        data = build_training(award, pg, params, games, awards, seasons, tables)
+        cut = AWARDS[award].get("cutoff")
+        t_aw = tables if not cut else {s: season_table(pg, s, params, games, awards, upto=selection_date(s, cut)) for s in seasons}
+        data = build_training(award, pg, params, games, awards, seasons, t_aw)
         theta = fit(award, data)
         bt = backtest(award, data)
         out[award] = {"label": AWARDS[award]["label"], "short": AWARDS[award]["short"], "kind": "single" if AWARDS[award]["picks"] == 1 else "teams",

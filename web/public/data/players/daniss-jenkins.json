@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
+"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__63a20e2d47",
+"run_id":"2026-12-06__0d07f4017e__99add838cc",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -56,7 +56,7 @@
 "war":0.5,
 "proj_war":[
 -2.1,
-1.9,
+1.8,
 5.9
 ],
 "proj_gp":[
@@ -72,18 +72,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0004,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.0014,
-"team_2":0.0084,
-"team_3":0.0217,
-"any":0.0315
+"team_1":0.001,
+"team_2":0.0081,
+"team_3":0.0183,
+"any":0.0274
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0137,
-"team_2":0.0236,
-"any":0.0373
+"team_1":0.012,
+"team_2":0.0202,
+"any":0.0322
 },
 "roy":0.0,
 "all_rookie":{
@@ -92,7 +92,11 @@
 "any":0.0
 },
 "smoy":0.0,
-"mip":0.0141
+"all_star":{
+"team_1":0.0966,
+"any":0.0966
+},
+"mip":0.0125
 },
 "stocks100":1.7,
 "team_drtg":106.4,
@@ -195,7 +199,7 @@
 "id":"3074752",
 "name":"Terry Rozier",
 "season":2020,
-"similarity":63,
+"similarity":64,
 "seasons":[
 {
 "season":2019,
@@ -259,7 +263,7 @@
 "id":"6588",
 "name":"Evan Fournier",
 "season":2019,
-"similarity":61,
+"similarity":62,
 "seasons":[
 {
 "season":2018,

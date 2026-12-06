@@ -248,13 +248,17 @@ def cmd_social(args) -> None:
 def cmd_players_ingest(args) -> dict:
     """Box scores for newly final games, bios for this season's players, then player tables."""
     from . import normalize_players
-    from .ingest.espn import fetch_athletes, fetch_awards, fetch_boxscores, log_run
+    from .ingest.espn import fetch_allstar, fetch_athletes, fetch_awards, fetch_boxscores, log_run
     t = time.time()
     # Past seasons are committed as normalized partitions; only this season's box scores are fetched daily.
     g = pl.read_parquet(NORMALIZED / "games.parquet").filter((pl.col("status") == "final") & (pl.col("season") == SEASON))
     games = [(r["season"], r["game_id"]) for r in g.select("season", "game_id").iter_rows(named=True)]
     box = fetch_boxscores(games, progress_every=0)
     fetch_awards(list(range(2015, SEASON)))
+    try:
+        fetch_allstar()
+    except Exception as e:  # All-Star rosters are optional input; never block the player stage
+        print(f"all-star rosters skipped: {e}", file=sys.stderr)
     info = normalize_players.build(seasons=[SEASON])
     pg = normalize_players.load_player_games()
     ath = fetch_athletes(pg.filter(pl.col("season") == SEASON)["player_id"].unique().to_list())

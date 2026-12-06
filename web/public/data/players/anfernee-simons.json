@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
+"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__63a20e2d47",
+"run_id":"2026-12-06__0d07f4017e__99add838cc",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,8 +55,8 @@
 "impact_season":-0.7,
 "war":0.6,
 "proj_war":[
--0.6,
-2.1,
+-0.7,
+2.0,
 4.8
 ],
 "proj_gp":[
@@ -72,18 +72,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0006,
-"team_3":0.0015,
-"any":0.0022
+"team_1":0.0002,
+"team_2":0.001,
+"team_3":0.0017,
+"any":0.0029
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0005,
-"team_2":0.0005,
-"any":0.001
+"team_1":0.0007,
+"team_2":0.0006,
+"any":0.0013
 },
 "roy":0.0,
 "all_rookie":{
@@ -91,8 +91,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0018,
-"mip":0.0
+"smoy":0.0034,
+"all_star":{
+"team_1":0.0113,
+"any":0.0113
+},
+"mip":0.0002
 },
 "stocks100":1.2,
 "team_drtg":111.3,
@@ -171,7 +175,7 @@
 "id":"2489530",
 "name":"Troy Daniels",
 "season":2018,
-"similarity":71,
+"similarity":72,
 "seasons":[
 {
 "season":2017,
@@ -255,7 +259,7 @@
 "id":"2528779",
 "name":"Reggie Bullock Jr.",
 "season":2019,
-"similarity":67,
+"similarity":68,
 "seasons":[
 {
 "season":2018,
@@ -307,7 +311,7 @@
 "id":"2990969",
 "name":"Georges Niang",
 "season":2022,
-"similarity":64,
+"similarity":65,
 "seasons":[
 {
 "season":2021,

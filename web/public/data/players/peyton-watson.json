@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
+"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__63a20e2d47",
+"run_id":"2026-12-06__0d07f4017e__99add838cc",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -56,8 +56,8 @@
 "war":-0.0,
 "proj_war":[
 -3.2,
--0.1,
-2.8
+-0.2,
+2.9
 ],
 "proj_gp":[
 64,
@@ -74,16 +74,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0003,
-"team_3":0.0002,
-"any":0.0006
+"team_1":0.0,
+"team_2":0.0,
+"team_3":0.0003,
+"any":0.0003
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0077,
-"team_2":0.0115,
-"any":0.0192
+"team_1":0.0061,
+"team_2":0.0124,
+"any":0.0185
 },
 "roy":0.0,
 "all_rookie":{
@@ -92,7 +92,11 @@
 "any":0.0
 },
 "smoy":0.0,
-"mip":0.0002
+"all_star":{
+"team_1":0.0035,
+"any":0.0035
+},
+"mip":0.0
 },
 "stocks100":4.1,
 "team_drtg":114.9,
@@ -167,7 +171,7 @@
 "id":"4278078",
 "name":"P.J. Washington",
 "season":2021,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2020,
@@ -199,7 +203,7 @@
 "id":"4066218",
 "name":"Grant Williams",
 "season":2020,
-"similarity":20,
+"similarity":21,
 "seasons":[
 {
 "season":2020,
@@ -227,7 +231,7 @@
 "id":"3064517",
 "name":"Jarell Martin",
 "season":2018,
-"similarity":20,
+"similarity":21,
 "seasons":[
 {
 "season":2017,
@@ -267,7 +271,7 @@
 "id":"3907487",
 "name":"Marquese Chriss",
 "season":2018,
-"similarity":19,
+"similarity":20,
 "seasons":[
 {
 "season":2017,

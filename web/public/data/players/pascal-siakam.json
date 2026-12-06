@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
+"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__63a20e2d47",
+"run_id":"2026-12-06__0d07f4017e__99add838cc",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -57,7 +57,7 @@
 "proj_war":[
 0.7,
 4.2,
-8.0
+7.9
 ],
 "proj_gp":[
 74,
@@ -74,16 +74,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0015,
-"team_2":0.0098,
-"team_3":0.0203,
-"any":0.0316
+"team_1":0.0008,
+"team_2":0.0088,
+"team_3":0.0217,
+"any":0.0313
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.003,
+"team_1":0.0029,
 "team_2":0.0051,
-"any":0.0081
+"any":0.008
 },
 "roy":0.0,
 "all_rookie":{
@@ -92,7 +92,11 @@
 "any":0.0
 },
 "smoy":0.0,
-"mip":0.0006
+"all_star":{
+"team_1":0.1576,
+"any":0.1576
+},
+"mip":0.0004
 },
 "stocks100":1.5,
 "team_drtg":113.0,
@@ -211,7 +215,7 @@
 "id":"1975",
 "name":"Carmelo Anthony",
 "season":2017,
-"similarity":45,
+"similarity":46,
 "seasons":[
 {
 "season":2016,
@@ -275,7 +279,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2019,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2018,
@@ -307,7 +311,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2026,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2025,
@@ -327,7 +331,7 @@
 "id":"6440",
 "name":"Tobias Harris",
 "season":2024,
-"similarity":32,
+"similarity":33,
 "seasons":[
 {
 "season":2023,

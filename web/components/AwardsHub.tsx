@@ -13,7 +13,7 @@ const FIELD = "#DEDAD1";
 const INK = "#191817", INK2 = "#5B5853";
 
 const GROUPS: [string, string[]][] = [["Most valuable", ["mvp", "all_nba"]], ["Defense", ["dpoy", "all_def"]],
-  ["Rookies", ["roy", "all_rookie"]], ["Role and growth", ["smoy", "mip"]]];
+  ["Rookies", ["roy", "all_rookie"]], ["Role and growth", ["smoy", "mip"]], ["Midseason", ["all_star"]]];
 
 const DEK: Record<string, string> = {
   mvp: "Chance to be named Most Valuable Player. Voters reward value (WAR), team success and scoring.",
@@ -24,6 +24,7 @@ const DEK: Record<string, string> = {
   all_rookie: "Chance to make each All-Rookie team (10 players).",
   smoy: "Chance to win Sixth Man of the Year. Only players who come off the bench in most of their games qualify.",
   mip: "Chance to win Most Improved Player, measured against last season. Voters rarely pick players who were already stars.",
+  all_star: "Chance to make the All-Star roster (24 spots), selected in late January by fans, players, media and coaches. Past selections stand in for popularity. Once the rosters are announced, this shows the actual selections.",
 };
 
 type Col = { key: string; label: string; fmt: (p: PlayerRow) => string; sm?: boolean };
@@ -45,7 +46,7 @@ const COLS: Record<string, string[]> = {
   mvp: ["ppg", "rpg", "apg", "impact", "war"], all_nba: ["ppg", "impact", "war"],
   dpoy: ["stocks", "drtg", "impact", "war"], all_def: ["stocks", "drtg", "impact"],
   roy: ["ppg", "rpg", "apg", "mpg", "war"], all_rookie: ["ppg", "mpg", "war"],
-  smoy: ["ppg", "bench", "impact", "war"], mip: ["ppg", "dppg", "dimp", "war"],
+  smoy: ["ppg", "bench", "impact", "war"], mip: ["ppg", "dppg", "dimp", "war"], all_star: ["ppg", "rpg", "apg", "impact", "war"],
 };
 
 export default function AwardsHub() {
@@ -110,6 +111,7 @@ export default function AwardsHub() {
           <h2 className="section">How the {meta.short} race has moved</h2>
           <p className="section-dek">{meta.kind === "single"
             ? `Share of ${meta.short} chances, rebuilt day by day from the results known at the time. The bands add up to 100%.`
+            : meta.kind === "select" ? `Chance to make the ${meta.label} roster, day by day, for the leading candidates.`
             : `Chance to make an ${meta.label} team, day by day, for the leading candidates.`}</p>
           {meta.kind === "single"
             ? <StackedRace dates={history.data.dates} series={history.data.awards[award]} order={meta.ids} label={meta.short} />
@@ -140,7 +142,7 @@ function Games({ p, g65 }: { p: PlayerRow; g65: boolean }) {
 function AwardTable({ award, meta, rows }: { award: string; meta: AwardMeta; rows: PlayerRow[] }) {
   const g65 = meta.rules.includes("g65");
   const stats = (COLS[award] ?? ["ppg", "war"]).map((k) => STAT[k]);
-  const probCols: [string, string][] = meta.kind === "single" ? [["win", "Win"]]
+  const probCols: [string, string][] = meta.kind === "single" ? [["win", "Win"]] : meta.kind === "select" ? [["any", "Selected"]]
     : [...(["1st", "2nd", "3rd"].slice(0, meta.teams).map((l, i) => [`team_${i + 1}`, `${l} team`] as [string, string])), ["any", "Any team"]];
   return (
     <div className="matrix-wrap">

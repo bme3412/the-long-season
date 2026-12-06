@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
+"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__63a20e2d47",
+"run_id":"2026-12-06__0d07f4017e__99add838cc",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -56,7 +56,7 @@
 "war":-0.2,
 "proj_war":[
 -4.4,
--0.8,
+-0.7,
 2.8
 ],
 "proj_gp":[
@@ -75,15 +75,15 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0004,
-"team_3":0.0001,
-"any":0.0005
+"team_2":0.0,
+"team_3":0.0002,
+"any":0.0002
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.001,
+"team_1":0.0008,
 "team_2":0.0015,
-"any":0.0025
+"any":0.0023
 },
 "roy":0.0,
 "all_rookie":{
@@ -92,6 +92,10 @@
 "any":0.0
 },
 "smoy":0.0,
+"all_star":{
+"team_1":0.0023,
+"any":0.0023
+},
 "mip":0.0003
 },
 "stocks100":2.1,
@@ -207,7 +211,7 @@
 "id":"4278031",
 "name":"Oshae Brissett",
 "season":2023,
-"similarity":34,
+"similarity":35,
 "seasons":[
 {
 "season":2022,
@@ -231,7 +235,7 @@
 "id":"4396909",
 "name":"Aaron Nesmith",
 "season":2023,
-"similarity":32,
+"similarity":33,
 "seasons":[
 {
 "season":2022,
@@ -263,7 +267,7 @@
 "id":"2579321",
 "name":"James Ennis III",
 "season":2017,
-"similarity":31,
+"similarity":32,
 "seasons":[
 {
 "season":2016,
@@ -295,7 +299,7 @@
 "id":"3134881",
 "name":"Stanley Johnson",
 "season":2022,
-"similarity":30,
+"similarity":31,
 "seasons":[
 {
 "season":2021,

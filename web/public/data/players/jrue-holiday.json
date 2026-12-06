@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
+"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__63a20e2d47",
+"run_id":"2026-12-06__0d07f4017e__99add838cc",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -72,18 +72,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0001,
 "all_nba":{
 "team_1":0.0017,
-"team_2":0.012,
-"team_3":0.0278,
-"any":0.0415
+"team_2":0.0114,
+"team_3":0.0253,
+"any":0.0384
 },
-"dpoy":0.0002,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.03,
-"team_2":0.0517,
-"any":0.0817
+"team_1":0.0284,
+"team_2":0.0513,
+"any":0.0797
 },
 "roy":0.0,
 "all_rookie":{
@@ -91,8 +91,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.1045,
-"mip":0.0004
+"smoy":0.1009,
+"all_star":{
+"team_1":0.1045,
+"any":0.1045
+},
+"mip":0.0007
 },
 "stocks100":2.4,
 "team_drtg":107.8,
@@ -171,7 +175,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2022,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2021,
@@ -227,7 +231,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2022,
-"similarity":27,
+"similarity":28,
 "seasons":[
 {
 "season":2021,
@@ -279,7 +283,7 @@
 "id":"2382",
 "name":"Devin Harris",
 "season":2017,
-"similarity":19,
+"similarity":20,
 "seasons":[
 {
 "season":2016,

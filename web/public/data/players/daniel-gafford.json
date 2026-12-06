@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
+"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__63a20e2d47",
+"run_id":"2026-12-06__0d07f4017e__99add838cc",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,7 +55,7 @@
 "impact_season":0.9,
 "war":0.9,
 "proj_war":[
-0.2,
+0.3,
 3.3,
 6.5
 ],
@@ -72,18 +72,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
 "team_1":0.0001,
-"team_2":0.0004,
-"team_3":0.0015,
-"any":0.002
+"team_2":0.0002,
+"team_3":0.001,
+"any":0.0013
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0214,
-"team_2":0.0342,
-"any":0.0556
+"team_1":0.0183,
+"team_2":0.0312,
+"any":0.0495
 },
 "roy":0.0,
 "all_rookie":{
@@ -92,7 +92,11 @@
 "any":0.0
 },
 "smoy":0.0,
-"mip":0.0009
+"all_star":{
+"team_1":0.0093,
+"any":0.0093
+},
+"mip":0.0007
 },
 "stocks100":4.9,
 "team_drtg":111.9,
@@ -221,7 +225,7 @@
 "id":"3914285",
 "name":"Drew Eubanks",
 "season":2023,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2022,
@@ -249,7 +253,7 @@
 "id":"4397424",
 "name":"Neemias Queta",
 "season":2026,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2025,
@@ -269,7 +273,7 @@
 "id":"2991280",
 "name":"Nerlens Noel",
 "season":2020,
-"similarity":22,
+"similarity":23,
 "seasons":[
 {
 "season":2019,
@@ -297,7 +301,7 @@
 "id":"4348700",
 "name":"Goga Bitadze",
 "season":2025,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2024,

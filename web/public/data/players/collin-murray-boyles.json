@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
+"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__63a20e2d47",
+"run_id":"2026-12-06__0d07f4017e__99add838cc",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -57,7 +57,7 @@
 "proj_war":[
 -2.2,
 0.8,
-3.8
+3.9
 ],
 "proj_gp":[
 67,
@@ -72,18 +72,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
+"team_1":0.0002,
 "team_2":0.0002,
-"team_3":0.0004,
-"any":0.0007
+"team_3":0.0006,
+"any":0.001
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0214,
-"team_2":0.0426,
-"any":0.064
+"team_1":0.0222,
+"team_2":0.0358,
+"any":0.058
 },
 "roy":0.0,
 "all_rookie":{
@@ -91,8 +91,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0039,
-"mip":0.0009
+"smoy":0.0038,
+"all_star":{
+"team_1":0.0044,
+"any":0.0044
+},
+"mip":0.001
 },
 "stocks100":5.1,
 "team_drtg":112.4,
@@ -129,7 +133,7 @@
 "id":"2991280",
 "name":"Nerlens Noel",
 "season":2016,
-"similarity":38,
+"similarity":39,
 "seasons":[
 {
 "season":2015,
@@ -181,7 +185,7 @@
 "id":"4683771",
 "name":"Ronald Holland II",
 "season":2026,
-"similarity":22,
+"similarity":23,
 "seasons":[
 {
 "season":2025,
@@ -201,7 +205,7 @@
 "id":"4712849",
 "name":"Anthony Black",
 "season":2025,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2024,

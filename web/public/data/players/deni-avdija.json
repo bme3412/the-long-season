@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
+"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__63a20e2d47",
+"run_id":"2026-12-06__0d07f4017e__99add838cc",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,12 +55,12 @@
 "impact_season":3.9,
 "war":1.7,
 "proj_war":[
-2.6,
+2.5,
 6.1,
 9.9
 ],
 "proj_gp":[
-70,
+71,
 74,
 77
 ],
@@ -74,16 +74,16 @@
 "awards":{
 "mvp":0.0013,
 "all_nba":{
-"team_1":0.0178,
-"team_2":0.1171,
-"team_3":0.168,
+"team_1":0.0224,
+"team_2":0.1157,
+"team_3":0.1648,
 "any":0.3029
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0138,
-"team_2":0.0256,
-"any":0.0394
+"team_1":0.0172,
+"team_2":0.0276,
+"any":0.0448
 },
 "roy":0.0,
 "all_rookie":{
@@ -92,7 +92,11 @@
 "any":0.0
 },
 "smoy":0.0,
-"mip":0.001
+"all_star":{
+"team_1":0.4653,
+"any":0.4653
+},
+"mip":0.0006
 },
 "stocks100":2.2,
 "team_drtg":107.8,
@@ -191,7 +195,7 @@
 "id":"4065648",
 "name":"Jayson Tatum",
 "season":2023,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2022,
@@ -223,7 +227,7 @@
 "id":"4066457",
 "name":"Austin Reaves",
 "season":2026,
-"similarity":20,
+"similarity":21,
 "seasons":[
 {
 "season":2025,
@@ -275,7 +279,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2021,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2020,

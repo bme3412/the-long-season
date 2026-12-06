@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
+"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__63a20e2d47",
+"run_id":"2026-12-06__0d07f4017e__99add838cc",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,16 +55,16 @@
 "impact_season":4.9,
 "war":2.1,
 "proj_war":[
-4.5,
+4.6,
 8.0,
 11.7
 ],
 "proj_gp":[
-77,
+78,
 80,
 81
 ],
-"proj_ppg":11.5,
+"proj_ppg":11.6,
 "min":600,
 "games_left":60,
 "max_gp":82,
@@ -72,18 +72,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0005,
+"mvp":0.0011,
 "all_nba":{
-"team_1":0.0024,
-"team_2":0.018,
-"team_3":0.0348,
-"any":0.0552
+"team_1":0.0036,
+"team_2":0.0163,
+"team_3":0.0391,
+"any":0.059
 },
-"dpoy":0.0008,
+"dpoy":0.001,
 "all_def":{
-"team_1":0.083,
-"team_2":0.1362,
-"any":0.2192
+"team_1":0.0836,
+"team_2":0.1322,
+"any":0.2158
 },
 "roy":0.0,
 "all_rookie":{
@@ -92,7 +92,11 @@
 "any":0.0
 },
 "smoy":0.0,
-"mip":0.0008
+"all_star":{
+"team_1":0.1445,
+"any":0.1445
+},
+"mip":0.0017
 },
 "stocks100":4.9,
 "team_drtg":107.8,
@@ -135,7 +139,7 @@
 "id":"4433255",
 "name":"Chet Holmgren",
 "season":2024,
-"similarity":22,
+"similarity":23,
 "seasons":[
 {
 "season":2024,
@@ -159,7 +163,7 @@
 "id":"4433136",
 "name":"Walker Kessler",
 "season":2025,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2024,
@@ -183,7 +187,7 @@
 "id":"3102529",
 "name":"Clint Capela",
 "season":2018,
-"similarity":9,
+"similarity":10,
 "seasons":[
 {
 "season":2017,
@@ -215,7 +219,7 @@
 "id":"5105623",
 "name":"Kel'el Ware",
 "season":2026,
-"similarity":8,
+"similarity":9,
 "seasons":[
 {
 "season":2025,
@@ -235,7 +239,7 @@
 "id":"3133628",
 "name":"Myles Turner",
 "season":2019,
-"similarity":8,
+"similarity":9,
 "seasons":[
 {
 "season":2018,

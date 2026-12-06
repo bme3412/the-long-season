@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
+"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__63a20e2d47",
+"run_id":"2026-12-06__0d07f4017e__99add838cc",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -72,18 +72,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0006,
 "all_nba":{
-"team_1":0.0038,
-"team_2":0.0298,
-"team_3":0.0624,
-"any":0.096
+"team_1":0.004,
+"team_2":0.0299,
+"team_3":0.0674,
+"any":0.1013
 },
-"dpoy":0.0001,
+"dpoy":0.0003,
 "all_def":{
-"team_1":0.0284,
-"team_2":0.0514,
-"any":0.0798
+"team_1":0.0313,
+"team_2":0.0568,
+"any":0.0881
 },
 "roy":0.0,
 "all_rookie":{
@@ -92,7 +92,11 @@
 "any":0.0
 },
 "smoy":0.0,
-"mip":0.0
+"all_star":{
+"team_1":0.1223,
+"any":0.1223
+},
+"mip":0.0001
 },
 "stocks100":3.0,
 "team_drtg":104.2,
@@ -159,7 +163,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2026,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2025,
@@ -179,7 +183,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2019,
-"similarity":15,
+"similarity":16,
 "seasons":[
 {
 "season":2018,
@@ -211,7 +215,7 @@
 "id":"4591725",
 "name":"Ryan Rollins",
 "season":2026,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2025,
@@ -231,7 +235,7 @@
 "id":"6448",
 "name":"Brandon Knight",
 "season":2015,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2015,

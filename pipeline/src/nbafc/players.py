@@ -107,11 +107,20 @@ def run(season: int, as_of: date | None = None, team_wins: np.ndarray | None = N
     # Per-player features that don't vary across worlds, and non-games eligibility (rookie, bench, returning).
     t = tbl.join(pl.DataFrame({"player_id": sims.ids}).with_row_index("_i"), on="player_id", how="right").sort("_i")
     static = {c: t[c].fill_null(0.0).to_numpy().astype(float)
-              for c in ("prior_all_nba", "prior_all_def", "stocks_100", "dreb_100", "team_drtg_neg", "prior_ppg", "prior_impact")}
+              for c in ("prior_all_nba", "prior_all_def", "prior_all_star", "stocks_100", "dreb_100", "team_drtg_neg",
+                        "prior_ppg", "prior_impact")}
     flags = A.flags_of(t)
     res = {}
     for award, m in models.items():
         res[award] = A.simulate_award(award, np.array(m["theta"]), sims, season, static, flags)
+    # Once this season's All-Star rosters are known, the forecast becomes the record: named players 100%, others 0%.
+    named = set(awards.filter((pl.col("season") == season) & (pl.col("award") == "all_star"))["player_id"].to_list())
+    if named and "all_star" in res:
+        sel = np.array([1.0 if pid in named else 0.0 for pid in sims.ids])
+        k = len(named)
+        res["all_star"] = {"team_1": sel, "any": sel, "eligible_share": np.ones(len(sel))}
+        A.AWARDS["all_star"]["groups"] = [("all_star", k)]
+        A.AWARDS["all_star"]["picks"] = k
     extra_cols = {pid: {"stocks100": round(float(t["stocks_100"][i] or 0), 1), "team_drtg": round(float(-(t["team_drtg_neg"][i] or 0)), 1),
                         "d_ppg": round(float(t["d_ppg"][i] or 0), 1), "d_impact": round(float(t["d_impact"][i] or 0), 1),
                         "bench_share": round(float(t["bench_share"][i] or 0), 2), "rookie": bool(flags["rookie"][i]),

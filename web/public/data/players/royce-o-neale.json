@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
+"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__63a20e2d47",
+"run_id":"2026-12-06__0d07f4017e__99add838cc",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -56,7 +56,7 @@
 "war":0.5,
 "proj_war":[
 -0.6,
-1.9,
+2.0,
 4.6
 ],
 "proj_gp":[
@@ -81,9 +81,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0005,
-"team_2":0.0009,
-"any":0.0014
+"team_1":0.0004,
+"team_2":0.0004,
+"any":0.0008
 },
 "roy":0.0,
 "all_rookie":{
@@ -91,8 +91,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0003,
-"mip":0.0
+"smoy":0.0001,
+"all_star":{
+"team_1":0.001,
+"any":0.001
+},
+"mip":0.0001
 },
 "stocks100":1.6,
 "team_drtg":113.8,
@@ -177,7 +181,7 @@
 "id":"3033",
 "name":"P.J. Tucker",
 "season":2018,
-"similarity":51,
+"similarity":52,
 "seasons":[
 {
 "season":2017,
@@ -237,7 +241,7 @@
 "id":"2528779",
 "name":"Reggie Bullock Jr.",
 "season":2023,
-"similarity":47,
+"similarity":48,
 "seasons":[
 {
 "season":2022,
@@ -281,7 +285,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2024,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2023,
@@ -301,7 +305,7 @@
 "id":"2444",
 "name":"JR Smith",
 "season":2018,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2017,

@@ -159,6 +159,9 @@ def build_awards() -> pl.DataFrame:
             for w in a["winners"]:
                 if w["athlete"]:
                     rows.append({"season": int(d["season"]), "award": key, "player_id": w["athlete"]})
+    for f in (RAW / "espn" / "allstar").glob("*.json.gz"):
+        d = json.loads(gzip.decompress(f.read_bytes()))
+        rows += [{"season": int(d["season"]), "award": "all_star", "player_id": p["id"]} for p in d["players"]]
     return pl.DataFrame(rows) if rows else pl.DataFrame(schema={"season": pl.Int64, "award": pl.Utf8, "player_id": pl.Utf8})
 
 

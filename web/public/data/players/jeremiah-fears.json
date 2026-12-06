@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
+"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__63a20e2d47",
+"run_id":"2026-12-06__0d07f4017e__99add838cc",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,9 +55,9 @@
 "impact_season":-3.3,
 "war":-0.5,
 "proj_war":[
--5.6,
--1.7,
-2.2
+-5.7,
+-1.8,
+2.1
 ],
 "proj_gp":[
 78,
@@ -74,16 +74,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0002,
+"team_1":0.0003,
+"team_2":0.0006,
 "team_3":0.0014,
-"any":0.0016
+"any":0.0023
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0042,
-"team_2":0.0092,
-"any":0.0134
+"team_1":0.0044,
+"team_2":0.0069,
+"any":0.0113
 },
 "roy":0.0,
 "all_rookie":{
@@ -92,7 +92,11 @@
 "any":0.0
 },
 "smoy":0.0,
-"mip":0.0094
+"all_star":{
+"team_1":0.0183,
+"any":0.0183
+},
+"mip":0.0093
 },
 "stocks100":2.8,
 "team_drtg":116.2,
@@ -161,7 +165,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2016,
-"similarity":55,
+"similarity":56,
 "seasons":[
 {
 "season":2016,
@@ -189,7 +193,7 @@
 "id":"4683678",
 "name":"Scoot Henderson",
 "season":2025,
-"similarity":52,
+"similarity":53,
 "seasons":[
 {
 "season":2024,
@@ -241,7 +245,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2018,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2018,
@@ -269,7 +273,7 @@
 "id":"4396991",
 "name":"Talen Horton-Tucker",
 "season":2023,
-"similarity":43,
+"similarity":44,
 "seasons":[
 {
 "season":2022,

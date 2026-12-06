@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
+"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__63a20e2d47",
+"run_id":"2026-12-06__0d07f4017e__99add838cc",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -56,7 +56,7 @@
 "war":1.3,
 "proj_war":[
 1.0,
-4.6,
+4.5,
 8.3
 ],
 "proj_gp":[
@@ -72,18 +72,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0006,
+"mvp":0.0008,
 "all_nba":{
-"team_1":0.0044,
-"team_2":0.0386,
-"team_3":0.0734,
-"any":0.1164
+"team_1":0.0052,
+"team_2":0.0358,
+"team_3":0.0696,
+"any":0.1106
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0316,
-"team_2":0.0471,
-"any":0.0787
+"team_1":0.0283,
+"team_2":0.0513,
+"any":0.0796
 },
 "roy":0.0,
 "all_rookie":{
@@ -92,7 +92,11 @@
 "any":0.0
 },
 "smoy":0.0,
-"mip":0.0007
+"all_star":{
+"team_1":0.1945,
+"any":0.1945
+},
+"mip":0.0004
 },
 "stocks100":2.4,
 "team_drtg":110.7,
@@ -205,7 +209,7 @@
 "id":"2991055",
 "name":"Montrezl Harrell",
 "season":2018,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2017,
@@ -269,7 +273,7 @@
 "id":"4433247",
 "name":"Jonathan Kuminga",
 "season":2024,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2023,

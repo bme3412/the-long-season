@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
+"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__63a20e2d47",
+"run_id":"2026-12-06__0d07f4017e__99add838cc",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,8 +55,8 @@
 "impact_season":3.8,
 "war":1.7,
 "proj_war":[
-3.3,
-6.5,
+3.2,
+6.4,
 9.9
 ],
 "proj_gp":[
@@ -74,16 +74,16 @@
 "awards":{
 "mvp":0.0007,
 "all_nba":{
-"team_1":0.0066,
-"team_2":0.0469,
-"team_3":0.0906,
-"any":0.1441
+"team_1":0.0068,
+"team_2":0.0437,
+"team_3":0.0865,
+"any":0.137
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0047,
-"team_2":0.0084,
-"any":0.0131
+"team_1":0.0038,
+"team_2":0.008,
+"any":0.0118
 },
 "roy":0.0,
 "all_rookie":{
@@ -92,6 +92,10 @@
 "any":0.0
 },
 "smoy":0.0,
+"all_star":{
+"team_1":0.2656,
+"any":0.2656
+},
 "mip":0.0
 },
 "stocks100":1.4,
@@ -189,7 +193,7 @@
 "id":"3975",
 "name":"Stephen Curry",
 "season":2024,
-"similarity":22,
+"similarity":23,
 "seasons":[
 {
 "season":2023,
@@ -325,7 +329,7 @@
 "id":"3024",
 "name":"JJ Redick",
 "season":2018,
-"similarity":9,
+"similarity":10,
 "seasons":[
 {
 "season":2017,

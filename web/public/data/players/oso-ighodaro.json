@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
+"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__63a20e2d47",
+"run_id":"2026-12-06__0d07f4017e__99add838cc",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -75,15 +75,15 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0001,
-"team_3":0.0001,
-"any":0.0002
+"team_2":0.0,
+"team_3":0.0003,
+"any":0.0003
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0007,
-"team_2":0.0029,
-"any":0.0036
+"team_1":0.0012,
+"team_2":0.0037,
+"any":0.0049
 },
 "roy":0.0,
 "all_rookie":{
@@ -92,7 +92,11 @@
 "any":0.0
 },
 "smoy":0.0,
-"mip":0.0002
+"all_star":{
+"team_1":0.0016,
+"any":0.0016
+},
+"mip":0.0008
 },
 "stocks100":2.6,
 "team_drtg":113.5,
@@ -163,7 +167,7 @@
 "id":"2991235",
 "name":"Steven Adams",
 "season":2021,
-"similarity":15,
+"similarity":16,
 "seasons":[
 {
 "season":2020,
@@ -191,7 +195,7 @@
 "id":"4066261",
 "name":"Bam Adebayo",
 "season":2018,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2018,
@@ -219,7 +223,7 @@
 "id":"3032977",
 "name":"Giannis Antetokounmpo",
 "season":2015,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2015,
@@ -247,7 +251,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2017,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2016,
@@ -279,7 +283,7 @@
 "id":"4278067",
 "name":"Nic Claxton",
 "season":2026,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2025,

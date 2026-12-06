@@ -143,8 +143,8 @@ export default function Methodology() {
 const FEATURE_LABEL: Record<string, string> = { war: "WAR", team_wpct: "Team win %", ppg: "Points per game", impact: "Impact",
   prior_all_nba: "recent All-NBA selections", prior_all_def: "recent All-Defensive selections", stocks_100: "steals + blocks per 100",
   dreb_100: "defensive rebounds per 100", team_drtg_neg: "team defense", mpg: "minutes per game", gp_frac: "share of games played",
-  d_ppg: "change in scoring", d_impact: "change in Impact" };
-const PICKS: Record<string, number> = { all_nba: 15, all_def: 10, all_rookie: 10 };
+  d_ppg: "change in scoring", d_impact: "change in Impact", prior_all_star: "past All-Star selections" };
+const PICKS: Record<string, number> = { all_nba: 15, all_def: 10, all_rookie: 10, all_star: 24 };
 
 function PlayerMethod({ ev }: { ev: Eval }) {
   const pr = ev.player_rating!, aw = ev.awards!;
@@ -187,7 +187,8 @@ function PlayerMethod({ ev }: { ev: Eval }) {
       </table>
       <p className="note">Backtest: each season from {Math.min(...aw.mvp.seasons)} to {Math.max(...aw.mvp.seasons)} is predicted from its final numbers by a model fit on
         the other seasons, and compared with a one-number rule (WAR for MVP and All-NBA, steals plus blocks for the defensive awards,
-        scoring for the rookie awards and Sixth Man, change in scoring for Most Improved). Lower log loss is better. A few feature choices
+        scoring for the rookie awards, Sixth Man and All-Star, change in scoring for Most Improved). All-Star is tested on the numbers as of
+        each season&rsquo;s late-January selection date. Lower log loss is better. A few feature choices
         (MVP, the rookie awards, Most Improved) were made on this same backtest, so those margins are somewhat optimistic.</p>
     </>
   );

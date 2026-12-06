@@ -25,7 +25,7 @@ export type PlayerDetail = PlayerRow & {
   game_log: { date: string; opp: string; min: number; pts: number; reb: number; ast: number; pm: number; dnp: boolean }[];
 } & Record<string, unknown>;
 
-export type AwardMeta = { label: string; short: string; kind: "single" | "teams"; teams: number; rules: string[];
+export type AwardMeta = { label: string; short: string; kind: "single" | "teams" | "select"; teams: number; spots?: number; rules: string[];
   confidence: "normal" | "low"; ids: string[] };
 export type AwardsLatest = { run: PlayerRun; awards: Record<string, AwardMeta> };
 export type AwardHistory = { dates: string[]; awards: Record<string, Record<string, { name: string; team: string; values: (number | null)[] }>> };

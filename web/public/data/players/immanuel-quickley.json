@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
+"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__63a20e2d47",
+"run_id":"2026-12-06__0d07f4017e__99add838cc",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -72,18 +72,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0007,
 "all_nba":{
-"team_1":0.0027,
-"team_2":0.0285,
-"team_3":0.0531,
-"any":0.0843
+"team_1":0.0036,
+"team_2":0.0252,
+"team_3":0.0523,
+"any":0.0811
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0038,
+"team_1":0.0048,
 "team_2":0.0061,
-"any":0.0099
+"any":0.0109
 },
 "roy":0.0,
 "all_rookie":{
@@ -92,6 +92,10 @@
 "any":0.0
 },
 "smoy":0.0,
+"all_star":{
+"team_1":0.1681,
+"any":0.1681
+},
 "mip":0.0029
 },
 "stocks100":1.4,
@@ -179,7 +183,7 @@
 "id":"2991230",
 "name":"Fred VanVleet",
 "season":2024,
-"similarity":38,
+"similarity":39,
 "seasons":[
 {
 "season":2023,
@@ -231,7 +235,7 @@
 "id":"3135046",
 "name":"Tyus Jones",
 "season":2023,
-"similarity":32,
+"similarity":33,
 "seasons":[
 {
 "season":2022,
@@ -263,7 +267,7 @@
 "id":"3438",
 "name":"George Hill",
 "season":2015,
-"similarity":32,
+"similarity":33,
 "seasons":[
 {
 "season":2015,
@@ -291,7 +295,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2016,
-"similarity":30,
+"similarity":31,
 "seasons":[
 {
 "season":2015,

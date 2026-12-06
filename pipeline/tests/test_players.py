@@ -20,7 +20,7 @@ def _sims(P=40, S=3000, seed=0, gp=None):
 
 
 def _static(P=40, **over):
-    st = {k: np.zeros(P) for k in ("prior_all_nba", "prior_all_def", "stocks_100", "dreb_100", "team_drtg_neg", "prior_ppg", "prior_impact")}
+    st = {k: np.zeros(P) for k in ("prior_all_nba", "prior_all_def", "prior_all_star", "stocks_100", "dreb_100", "team_drtg_neg", "prior_ppg", "prior_impact")}
     fl = {"rookie": np.ones(P, bool), "bench": np.ones(P, bool), "returning": np.ones(P, bool)}
     for k, v in over.items():
         (fl if k in fl else st)[k] = v
@@ -63,6 +63,13 @@ def test_rookie_and_bench_rules():
     bench = np.zeros(40, bool); bench[:6] = True
     smoy = A.simulate_award("smoy", np.array([1.0, 0.5, 0.2, 0.2]), s, 2027, *_static(bench=bench))
     assert smoy["win"][6:].sum() == 0
+
+
+def test_all_star_fills_24_spots_without_games_rule():
+    gp = np.full((40, 3000), 30.0)          # nobody can reach 65 games: All-Star has no minimum
+    s = _sims(gp=gp)
+    out = A.simulate_award("all_star", np.array([1.0, 1.0, 0.5, 0.5, 0.5, 0.2]), s, 2027, *_static(prior_all_star=np.zeros(40)))
+    assert abs(out["any"].sum() - 24) < 1e-9 and out["any"].max() <= 1
 
 
 def test_conditional_logit_recovers_preference():

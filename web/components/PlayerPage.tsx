@@ -134,7 +134,7 @@ function WarChart({ p }: { p: PlayerDetail }) {
 
 const AWARD_ORDER: [string, string, boolean][] = [["mvp", "MVP", true], ["all_nba", "All-NBA", true], ["dpoy", "Defensive Player of the Year", true],
   ["all_def", "All-Defensive", true], ["roy", "Rookie of the Year", false], ["all_rookie", "All-Rookie", false],
-  ["smoy", "Sixth Man of the Year", true], ["mip", "Most Improved", true]];
+  ["smoy", "Sixth Man of the Year", true], ["mip", "Most Improved", true], ["all_star", "All-Star roster", false]];
 
 function AwardOdds({ p }: { p: PlayerDetail }) {
   const rows = AWARD_ORDER.filter(([k]) => p.awards[k] !== undefined).map(([k, label, g65]) => {
@@ -152,9 +152,10 @@ function AwardOdds({ p }: { p: PlayerDetail }) {
               const { bg, fg } = cellColor(r.any, "champ");
               return (
                 <tr key={r.k}>
-                  <td>{r.label}{r.team ? " (any team)" : ""}</td>
+                  <td>{r.label}{r.team && r.k !== "all_star" ? " (any team)" : ""}</td>
                   <td className="cell" style={{ background: bg, color: fg }}>{pct(r.any)}</td>
-                  {[r.team?.team_1, r.team?.team_2, r.team?.team_3].map((t, i) => <td key={i} className="hide-sm">{t === undefined ? "" : pct(t)}</td>)}
+                  {(r.k === "all_star" ? [] : [r.team?.team_1, r.team?.team_2, r.team?.team_3]).map((t, i) => <td key={i} className="hide-sm">{t === undefined ? "" : pct(t)}</td>)}
+                  {r.k === "all_star" && <><td className="hide-sm" /><td className="hide-sm" /><td className="hide-sm" /></>}
                 </tr>
               );
             })}
@@ -163,7 +164,7 @@ function AwardOdds({ p }: { p: PlayerDetail }) {
       )}
       <p className="note">
         {p.ineligible_65 ? "Can no longer reach the 65 games required for most awards (Rookie of the Year and All-Rookie are exempt)."
-          : `Has played ${p.gp} games and can miss ${p.can_miss} more of the team’s ${p.games_left} remaining and still reach 65.`}
+          : `Has played ${p.gp} games and can miss ${p.can_miss} more of the team’s ${p.games_left} remaining and still reach 65 (All-Star and the rookie awards have no games minimum).`}
       </p>
     </>
   );

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
+"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__63a20e2d47",
+"run_id":"2026-12-06__0d07f4017e__99add838cc",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -64,7 +64,7 @@
 77,
 79
 ],
-"proj_ppg":12.2,
+"proj_ppg":12.3,
 "min":624,
 "games_left":60,
 "max_gp":81,
@@ -72,18 +72,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0005,
+"mvp":0.0009,
 "all_nba":{
-"team_1":0.0021,
-"team_2":0.0138,
-"team_3":0.0383,
-"any":0.0542
+"team_1":0.003,
+"team_2":0.0166,
+"team_3":0.0348,
+"any":0.0544
 },
-"dpoy":0.0013,
+"dpoy":0.0015,
 "all_def":{
-"team_1":0.2276,
-"team_2":0.2763,
-"any":0.5039
+"team_1":0.2267,
+"team_2":0.2708,
+"any":0.4975
 },
 "roy":0.0,
 "all_rookie":{
@@ -92,6 +92,10 @@
 "any":0.0
 },
 "smoy":0.0,
+"all_star":{
+"team_1":0.1171,
+"any":0.1171
+},
 "mip":0.0001
 },
 "stocks100":2.8,
@@ -197,7 +201,7 @@
 "id":"2444",
 "name":"JR Smith",
 "season":2015,
-"similarity":37,
+"similarity":38,
 "seasons":[
 {
 "season":2015,
@@ -225,7 +229,7 @@
 "id":"2753",
 "name":"Raymond Felton",
 "season":2018,
-"similarity":35,
+"similarity":36,
 "seasons":[
 {
 "season":2017,
@@ -245,7 +249,7 @@
 "id":"2991043",
 "name":"Caris LeVert",
 "season":2024,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2023,
@@ -273,7 +277,7 @@
 "id":"2991230",
 "name":"Fred VanVleet",
 "season":2025,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2024,
@@ -293,7 +297,7 @@
 "id":"2382",
 "name":"Devin Harris",
 "season":2015,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2015,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
+"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__63a20e2d47",
+"run_id":"2026-12-06__0d07f4017e__99add838cc",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -72,18 +72,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0025,
-"team_3":0.0041,
-"any":0.0067
+"team_1":0.0005,
+"team_2":0.0016,
+"team_3":0.0045,
+"any":0.0066
 },
-"dpoy":0.0003,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0119,
-"team_2":0.0228,
-"any":0.0347
+"team_1":0.0125,
+"team_2":0.0201,
+"any":0.0326
 },
 "roy":0.0,
 "all_rookie":{
@@ -92,7 +92,11 @@
 "any":0.0
 },
 "smoy":0.0,
-"mip":0.0001
+"all_star":{
+"team_1":0.0194,
+"any":0.0194
+},
+"mip":0.0002
 },
 "stocks100":3.0,
 "team_drtg":104.9,
@@ -153,7 +157,7 @@
 "id":"4017837",
 "name":"Ivica Zubac",
 "season":2022,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2021,
@@ -209,7 +213,7 @@
 "id":"4298",
 "name":"Timofey Mozgov",
 "season":2015,
-"similarity":31,
+"similarity":32,
 "seasons":[
 {
 "season":2015,
@@ -233,7 +237,7 @@
 "id":"3914285",
 "name":"Drew Eubanks",
 "season":2022,
-"similarity":22,
+"similarity":23,
 "seasons":[
 {
 "season":2021,

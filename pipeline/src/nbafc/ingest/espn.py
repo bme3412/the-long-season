@@ -174,6 +174,49 @@ def fetch_awards(seasons: list[int]) -> dict:
     return {"seasons_fetched": got}
 
 
+NOT_ALL_STAR_TEAMS = {"Team Candace"}   # 2025: the Rising Stars winner joined the All-Star mini-tournament
+
+
+def fetch_allstar() -> dict:
+    """All-Star rosters per season from the All-Star game box scores (competition type ALLSTAR in the
+    February/March schedule). Every listed player counts as selected, including injured selections and
+    their replacements, which is how the league counts All-Stars. One file per season, written once."""
+    out_dir = RAW / "espn" / "allstar"
+    events: dict[int, list[str]] = {}
+    for f in sorted((RAW / "espn" / "scoreboard").glob("*.json.gz")):
+        if f.name[4:6] not in ("02", "03"):
+            continue
+        d = json.loads(gzip.decompress(f.read_bytes()))
+        for e in d.get("events", []):
+            c = e["competitions"][0]
+            if (c.get("type") or {}).get("abbreviation") == "ALLSTAR":
+                events.setdefault(int(f.name[:4]), []).append(e["id"])
+    got = 0
+    with httpx.Client(headers=HEADERS) as client:
+        for season, ids in events.items():
+            path = out_dir / f"{season}.json.gz"
+            if path.exists():
+                continue
+            roster: dict[str, dict] = {}
+            for gid in ids:
+                box = _get(client, f"{BASE}/summary", {"event": gid}).get("boxscore", {})
+                for side in box.get("players", []):
+                    tname = (side.get("team") or {}).get("displayName", "")
+                    if tname in NOT_ALL_STAR_TEAMS:
+                        continue
+                    for a in side["statistics"][0]["athletes"]:
+                        ath = a["athlete"]
+                        if "id" in ath:
+                            roster[str(ath["id"])] = {"id": str(ath["id"]), "name": ath.get("displayName"), "team": tname}
+                time.sleep(0.3)
+            if len(roster) < 15:   # game not played yet (or box score not posted): try again next run
+                continue
+            _write_gz(path, {"season": season, "events": ids, "players": list(roster.values()),
+                             "_fetched_at": datetime.now(timezone.utc).isoformat()})
+            got += 1
+    return {"seasons": sorted(events), "fetched": got}
+
+
 def log_run(kind: str, status: str, detail: dict, started: float) -> None:
     LOGS.mkdir(parents=True, exist_ok=True)
     rec = {

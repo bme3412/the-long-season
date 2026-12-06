@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
+"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__63a20e2d47",
+"run_id":"2026-12-06__0d07f4017e__99add838cc",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -56,7 +56,7 @@
 "war":0.2,
 "proj_war":[
 -2.4,
-0.9,
+0.8,
 4.1
 ],
 "proj_gp":[
@@ -75,15 +75,15 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0001,
-"team_2":0.0004,
-"team_3":0.0008,
-"any":0.0013
+"team_2":0.0003,
+"team_3":0.0017,
+"any":0.0021
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0074,
-"team_2":0.0137,
-"any":0.0211
+"team_1":0.0078,
+"team_2":0.013,
+"any":0.0208
 },
 "roy":0.0,
 "all_rookie":{
@@ -92,7 +92,11 @@
 "any":0.0
 },
 "smoy":0.0,
-"mip":0.0002
+"all_star":{
+"team_1":0.0089,
+"any":0.0089
+},
+"mip":0.0006
 },
 "stocks100":3.3,
 "team_drtg":110.5,
@@ -167,7 +171,7 @@
 "id":"6591",
 "name":"Maurice Harkless",
 "season":2020,
-"similarity":75,
+"similarity":76,
 "seasons":[
 {
 "season":2019,
@@ -191,7 +195,7 @@
 "id":"2578185",
 "name":"Dorian Finney-Smith",
 "season":2019,
-"similarity":63,
+"similarity":64,
 "seasons":[
 {
 "season":2018,
@@ -223,7 +227,7 @@
 "id":"3134881",
 "name":"Stanley Johnson",
 "season":2022,
-"similarity":62,
+"similarity":63,
 "seasons":[
 {
 "season":2021,
@@ -243,7 +247,7 @@
 "id":"3138161",
 "name":"Cody Martin",
 "season":2022,
-"similarity":60,
+"similarity":61,
 "seasons":[
 {
 "season":2021,
@@ -275,7 +279,7 @@
 "id":"4278077",
 "name":"Jarred Vanderbilt",
 "season":2026,
-"similarity":59,
+"similarity":60,
 "seasons":[
 {
 "season":2025,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
+"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__63a20e2d47",
+"run_id":"2026-12-06__0d07f4017e__99add838cc",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,13 +55,13 @@
 "impact_season":4.6,
 "war":2.6,
 "proj_war":[
-6.1,
+6.2,
 10.0,
-14.1
+14.0
 ],
 "proj_gp":[
 74,
-76,
+77,
 79
 ],
 "proj_ppg":22.4,
@@ -72,18 +72,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0109,
+"mvp":0.0091,
 "all_nba":{
-"team_1":0.1836,
-"team_2":0.4055,
-"team_3":0.2189,
-"any":0.808
+"team_1":0.1823,
+"team_2":0.4075,
+"team_3":0.2218,
+"any":0.8116
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.013,
+"team_1":0.0112,
 "team_2":0.02,
-"any":0.033
+"any":0.0312
 },
 "roy":0.0,
 "all_rookie":{
@@ -92,7 +92,11 @@
 "any":0.0
 },
 "smoy":0.0,
-"mip":0.0003
+"all_star":{
+"team_1":0.8525,
+"any":0.8525
+},
+"mip":0.0
 },
 "stocks100":2.9,
 "team_drtg":113.3,
@@ -227,7 +231,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2021,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2021,
@@ -255,7 +259,7 @@
 "id":"6583",
 "name":"Anthony Davis",
 "season":2023,
-"similarity":10,
+"similarity":11,
 "seasons":[
 {
 "season":2022,
@@ -287,7 +291,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2026,
-"similarity":9,
+"similarity":10,
 "seasons":[
 {
 "season":2025,
@@ -307,7 +311,7 @@
 "id":"1966",
 "name":"LeBron James",
 "season":2017,
-"similarity":6,
+"similarity":7,
 "seasons":[
 {
 "season":2016,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
+"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__63a20e2d47",
+"run_id":"2026-12-06__0d07f4017e__99add838cc",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -64,7 +64,7 @@
 80,
 81
 ],
-"proj_ppg":18.7,
+"proj_ppg":18.8,
 "min":706,
 "games_left":61,
 "max_gp":82,
@@ -74,16 +74,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0017,
-"team_3":0.0056,
-"any":0.0073
+"team_1":0.0001,
+"team_2":0.002,
+"team_3":0.0033,
+"any":0.0054
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0009,
-"team_2":0.0029,
-"any":0.0038
+"team_1":0.001,
+"team_2":0.0024,
+"any":0.0034
 },
 "roy":0.0,
 "all_rookie":{
@@ -92,6 +92,10 @@
 "any":0.0
 },
 "smoy":0.0,
+"all_star":{
+"team_1":0.0541,
+"any":0.0541
+},
 "mip":0.0007
 },
 "stocks100":1.6,
@@ -223,7 +227,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2023,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2022,
@@ -263,7 +267,7 @@
 "id":"3917376",
 "name":"Jaylen Brown",
 "season":2026,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2025,

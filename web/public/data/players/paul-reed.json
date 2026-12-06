@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
+"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__63a20e2d47",
+"run_id":"2026-12-06__0d07f4017e__99add838cc",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -57,11 +57,11 @@
 "proj_war":[
 1.4,
 4.6,
-7.9
+7.8
 ],
 "proj_gp":[
 74,
-76,
+77,
 79
 ],
 "proj_ppg":10.9,
@@ -72,18 +72,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0003,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.0005,
-"team_2":0.0052,
-"team_3":0.0116,
-"any":0.0173
+"team_1":0.0009,
+"team_2":0.0058,
+"team_3":0.0111,
+"any":0.0178
 },
-"dpoy":0.0003,
+"dpoy":0.0004,
 "all_def":{
-"team_1":0.0404,
+"team_1":0.0439,
 "team_2":0.0672,
-"any":0.1076
+"any":0.1111
 },
 "roy":0.0,
 "all_rookie":{
@@ -91,8 +91,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0169,
-"mip":0.0019
+"smoy":0.0191,
+"all_star":{
+"team_1":0.0428,
+"any":0.0428
+},
+"mip":0.0018
 },
 "stocks100":4.3,
 "team_drtg":106.4,
@@ -159,7 +163,7 @@
 "id":"2534781",
 "name":"Gorgui Dieng",
 "season":2019,
-"similarity":61,
+"similarity":62,
 "seasons":[
 {
 "season":2018,
@@ -191,7 +195,7 @@
 "id":"4260",
 "name":"Greg Monroe",
 "season":2017,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2016,
@@ -215,7 +219,7 @@
 "id":"3134908",
 "name":"Jakob Poeltl",
 "season":2025,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2024,
@@ -239,7 +243,7 @@
 "id":"3999",
 "name":"James Johnson",
 "season":2015,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2015,

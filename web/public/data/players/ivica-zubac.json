@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
+"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__63a20e2d47",
+"run_id":"2026-12-06__0d07f4017e__99add838cc",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,14 +55,14 @@
 "impact_season":-4.4,
 "war":0.1,
 "proj_war":[
--2.4,
-0.5,
-3.4
+-2.5,
+0.4,
+3.3
 ],
 "proj_gp":[
-60,
+61,
 65,
-68
+69
 ],
 "proj_ppg":10.4,
 "min":425,
@@ -81,9 +81,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0005,
-"team_2":0.0016,
-"any":0.0021
+"team_1":0.0008,
+"team_2":0.0009,
+"any":0.0017
 },
 "roy":0.0,
 "all_rookie":{
@@ -92,7 +92,11 @@
 "any":0.0
 },
 "smoy":0.0,
-"mip":0.0
+"all_star":{
+"team_1":0.001,
+"any":0.001
+},
+"mip":0.0001
 },
 "stocks100":1.2,
 "team_drtg":113.0,
@@ -183,7 +187,7 @@
 "id":"4278076",
 "name":"Nick Richards",
 "season":2025,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2024,
@@ -207,7 +211,7 @@
 "id":"2968439",
 "name":"Aron Baynes",
 "season":2015,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2015,
@@ -235,7 +239,7 @@
 "id":"6474",
 "name":"Tristan Thompson",
 "season":2021,
-"similarity":19,
+"similarity":20,
 "seasons":[
 {
 "season":2020,

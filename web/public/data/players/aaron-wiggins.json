@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
+"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__63a20e2d47",
+"run_id":"2026-12-06__0d07f4017e__99add838cc",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,16 +55,16 @@
 "impact_season":0.6,
 "war":0.7,
 "proj_war":[
--0.6,
+-0.5,
 2.6,
-5.9
+5.8
 ],
 "proj_gp":[
 78,
 80,
 81
 ],
-"proj_ppg":12.4,
+"proj_ppg":12.3,
 "min":562,
 "games_left":60,
 "max_gp":82,
@@ -74,16 +74,16 @@
 "awards":{
 "mvp":0.0001,
 "all_nba":{
-"team_1":0.0003,
-"team_2":0.0021,
-"team_3":0.0062,
-"any":0.0086
+"team_1":0.0004,
+"team_2":0.0028,
+"team_3":0.0065,
+"any":0.0097
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0038,
-"team_2":0.005,
-"any":0.0088
+"team_1":0.004,
+"team_2":0.0072,
+"any":0.0112
 },
 "roy":0.0,
 "all_rookie":{
@@ -91,8 +91,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0344,
-"mip":0.0066
+"smoy":0.035,
+"all_star":{
+"team_1":0.034,
+"any":0.034
+},
+"mip":0.0064
 },
 "stocks100":2.1,
 "team_drtg":107.9,
@@ -205,7 +209,7 @@
 "id":"2990984",
 "name":"Buddy Hield",
 "season":2020,
-"similarity":62,
+"similarity":63,
 "seasons":[
 {
 "season":2019,
@@ -237,7 +241,7 @@
 "id":"6475",
 "name":"Klay Thompson",
 "season":2018,
-"similarity":59,
+"similarity":60,
 "seasons":[
 {
 "season":2017,

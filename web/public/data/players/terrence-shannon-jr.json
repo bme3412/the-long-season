@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
+"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__63a20e2d47",
+"run_id":"2026-12-06__0d07f4017e__99add838cc",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -56,7 +56,7 @@
 "war":0.4,
 "proj_war":[
 -1.4,
-1.5,
+1.6,
 4.6
 ],
 "proj_gp":[
@@ -72,18 +72,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0026,
-"team_3":0.0082,
-"any":0.011
+"team_1":0.0003,
+"team_2":0.0022,
+"team_3":0.0068,
+"any":0.0093
 },
 "dpoy":0.0001,
 "all_def":{
-"team_1":0.0033,
-"team_2":0.0056,
-"any":0.0089
+"team_1":0.0022,
+"team_2":0.0051,
+"any":0.0073
 },
 "roy":0.0,
 "all_rookie":{
@@ -91,8 +91,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0253,
-"mip":0.0437
+"smoy":0.0242,
+"all_star":{
+"team_1":0.0231,
+"any":0.0231
+},
+"mip":0.0419
 },
 "stocks100":1.0,
 "team_drtg":104.2,
@@ -135,7 +139,7 @@
 "id":"4395625",
 "name":"RJ Barrett",
 "season":2026,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2025,
@@ -219,7 +223,7 @@
 "id":"4066457",
 "name":"Austin Reaves",
 "season":2025,
-"similarity":35,
+"similarity":36,
 "seasons":[
 {
 "season":2024,
@@ -275,7 +279,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2025,
-"similarity":32,
+"similarity":33,
 "seasons":[
 {
 "season":2024,

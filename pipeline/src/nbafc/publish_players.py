@@ -164,8 +164,9 @@ def publish(season: int) -> dict:
     for key, spec in AWARDS.items():
         if key not in fitted:
             continue
-        n = 20 if spec["picks"] == 1 else max(25, 2 * spec["picks"])
-        latest["awards"][key] = {"label": spec["label"], "short": spec["short"], "kind": "single" if spec["picks"] == 1 else "teams",
+        n = 20 if spec["picks"] == 1 else max(25, min(40, 2 * spec["picks"]))
+        kind = "single" if spec["picks"] == 1 else ("select" if len(spec["groups"]) == 1 else "teams")
+        latest["awards"][key] = {"label": spec["label"], "short": spec["short"], "kind": kind, "spots": spec["picks"],
                                  "teams": len(spec["groups"]) if spec["picks"] > 1 else 0, "rules": spec["rules"],
                                  "confidence": spec.get("confidence", "normal"),
                                  "ids": [x["id"] for x in sorted(index, key=lambda x: -odds(x, key))[:n]]}

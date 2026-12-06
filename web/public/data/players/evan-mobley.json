@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
+"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__63a20e2d47",
+"run_id":"2026-12-06__0d07f4017e__99add838cc",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -64,7 +64,7 @@
 50,
 54
 ],
-"proj_ppg":14.7,
+"proj_ppg":14.6,
 "min":385,
 "games_left":60,
 "max_gp":72,
@@ -92,6 +92,10 @@
 "any":0.0
 },
 "smoy":0.0,
+"all_star":{
+"team_1":0.0251,
+"any":0.0251
+},
 "mip":0.0
 },
 "stocks100":2.5,
@@ -185,7 +189,7 @@
 "id":"3908845",
 "name":"John Collins",
 "season":2022,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2021,
@@ -217,7 +221,7 @@
 "id":"3934723",
 "name":"Thomas Bryant",
 "season":2020,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2019,
@@ -269,7 +273,7 @@
 "id":"4277847",
 "name":"Wendell Carter Jr.",
 "season":2024,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2023,
@@ -297,7 +301,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2023,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2022,

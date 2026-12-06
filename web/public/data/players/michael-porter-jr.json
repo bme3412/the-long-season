@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
+"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__63a20e2d47",
+"run_id":"2026-12-06__0d07f4017e__99add838cc",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,7 +55,7 @@
 "impact_season":0.8,
 "war":1.2,
 "proj_war":[
-0.9,
+0.8,
 4.7,
 8.8
 ],
@@ -74,16 +74,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0006,
-"team_2":0.0053,
-"team_3":0.0102,
-"any":0.0161
+"team_1":0.0007,
+"team_2":0.0054,
+"team_3":0.0104,
+"any":0.0165
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.003,
-"team_2":0.0029,
-"any":0.0059
+"team_1":0.0025,
+"team_2":0.0051,
+"any":0.0076
 },
 "roy":0.0,
 "all_rookie":{
@@ -92,7 +92,11 @@
 "any":0.0
 },
 "smoy":0.0,
-"mip":0.0
+"all_star":{
+"team_1":0.075,
+"any":0.075
+},
+"mip":0.0001
 },
 "stocks100":2.0,
 "team_drtg":117.8,
@@ -221,7 +225,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2025,
-"similarity":38,
+"similarity":39,
 "seasons":[
 {
 "season":2024,
@@ -245,7 +249,7 @@
 "id":"3150844",
 "name":"Moritz Wagner",
 "season":2023,
-"similarity":35,
+"similarity":36,
 "seasons":[
 {
 "season":2022,
@@ -277,7 +281,7 @@
 "id":"3554",
 "name":"Omri Casspi",
 "season":2016,
-"similarity":34,
+"similarity":35,
 "seasons":[
 {
 "season":2015,

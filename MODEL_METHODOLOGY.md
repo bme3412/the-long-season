@@ -151,6 +151,12 @@ A player who cannot reach 65 games gets exactly zero. Results and backtests: `da
 | All-Rookie | same as ROY | 0.169 | 0.265 | 8.4 of 10 per season (rule: 7.4) |
 | Sixth Man (low confidence) | points, WAR, Impact, minutes; bench role required | 1.747 | 1.757 (points) | 5 of 11 (rule: 4) |
 | MIP (low confidence) | change in scoring and Impact, points, WAR; penalizes recent All-NBA | 2.107 | 2.717 (change in scoring) | 5 of 11 (rule: 5) |
+| All-Star (24 spots) | points, Impact, games played, minutes, team win %, past All-Star selections | 0.109 | 0.143 (points) | 18.4 of 24 per season (rule: 16.5) |
+
+All-Star is trained and tested on each season's numbers as of the late-January selection date (Feb 20 in the late-starting
+2020-21 season), using rates rather than totals so that the season-end simulated stats can stand in for the selection-date ones.
+Past selections are the popularity proxy for the fan vote. Rosters come from the All-Star game box scores, so the count per season
+(22-28) includes injury replacements. Conferences aren't modeled. Once this season's game is played, the page shows the actual roster.
 
 Eligibility: the 65-game rule (about 60% of team games before 2023-24) for every award except ROY and All-Rookie; rookies = first
 season in the data and drafted within four years (or undrafted); Sixth Man = more games off the bench than started; MIP = a prior

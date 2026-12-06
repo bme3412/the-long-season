@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
+"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__63a20e2d47",
+"run_id":"2026-12-06__0d07f4017e__99add838cc",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -74,16 +74,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
+"team_1":0.0,
 "team_2":0.0006,
-"team_3":0.0014,
-"any":0.0021
+"team_3":0.002,
+"any":0.0026
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0156,
-"team_2":0.0291,
-"any":0.0447
+"team_1":0.0143,
+"team_2":0.0249,
+"any":0.0392
 },
 "roy":0.0,
 "all_rookie":{
@@ -92,7 +92,11 @@
 "any":0.0
 },
 "smoy":0.0033,
-"mip":0.0009
+"all_star":{
+"team_1":0.0112,
+"any":0.0112
+},
+"mip":0.0013
 },
 "stocks100":2.7,
 "team_drtg":107.9,
@@ -165,7 +169,7 @@
 "id":"4065663",
 "name":"Josh Okogie",
 "season":2026,
-"similarity":68,
+"similarity":69,
 "seasons":[
 {
 "season":2025,
@@ -245,7 +249,7 @@
 "id":"2581018",
 "name":"Kentavious Caldwell-Pope",
 "season":2022,
-"similarity":48,
+"similarity":49,
 "seasons":[
 {
 "season":2021,
@@ -301,7 +305,7 @@
 "id":"4003",
 "name":"Jodie Meeks",
 "season":2015,
-"similarity":43,
+"similarity":44,
 "seasons":[
 {
 "season":2015,

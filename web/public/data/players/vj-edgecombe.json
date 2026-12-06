@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
+"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__63a20e2d47",
+"run_id":"2026-12-06__0d07f4017e__99add838cc",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -56,11 +56,11 @@
 "war":1.3,
 "proj_war":[
 1.0,
-4.6,
+4.5,
 8.3
 ],
 "proj_gp":[
-75,
+74,
 77,
 79
 ],
@@ -72,18 +72,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0004,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.0023,
-"team_2":0.0155,
-"team_3":0.0333,
-"any":0.0511
+"team_1":0.0013,
+"team_2":0.0151,
+"team_3":0.03,
+"any":0.0464
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.02,
-"team_2":0.0342,
-"any":0.0542
+"team_1":0.0176,
+"team_2":0.0336,
+"any":0.0512
 },
 "roy":0.0,
 "all_rookie":{
@@ -92,7 +92,11 @@
 "any":0.0
 },
 "smoy":0.0,
-"mip":0.0018
+"all_star":{
+"team_1":0.1587,
+"any":0.1587
+},
+"mip":0.0017
 },
 "stocks100":2.8,
 "team_drtg":111.3,
@@ -245,7 +249,7 @@
 "id":"4066372",
 "name":"Kevin Huerter",
 "season":2021,
-"similarity":45,
+"similarity":46,
 "seasons":[
 {
 "season":2020,
@@ -277,7 +281,7 @@
 "id":"2594922",
 "name":"Otto Porter Jr.",
 "season":2016,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2015,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
+"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__63a20e2d47",
+"run_id":"2026-12-06__0d07f4017e__99add838cc",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,8 +55,8 @@
 "impact_season":1.6,
 "war":1.1,
 "proj_war":[
-1.0,
-4.5,
+0.9,
+4.4,
 8.2
 ],
 "proj_gp":[
@@ -72,18 +72,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0015,
-"team_2":0.0091,
-"team_3":0.0123,
-"any":0.0229
+"team_1":0.0007,
+"team_2":0.0089,
+"team_3":0.015,
+"any":0.0246
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0197,
-"team_2":0.0257,
-"any":0.0454
+"team_1":0.0204,
+"team_2":0.0277,
+"any":0.0481
 },
 "roy":0.0,
 "all_rookie":{
@@ -92,7 +92,11 @@
 "any":0.0
 },
 "smoy":0.0,
-"mip":0.0071
+"all_star":{
+"team_1":0.264,
+"any":0.264
+},
+"mip":0.0064
 },
 "stocks100":4.0,
 "team_drtg":112.4,
@@ -153,7 +157,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2022,
-"similarity":27,
+"similarity":28,
 "seasons":[
 {
 "season":2021,
@@ -217,7 +221,7 @@
 "id":"4566434",
 "name":"Franz Wagner",
 "season":2025,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2024,
@@ -241,7 +245,7 @@
 "id":"4593803",
 "name":"Jalen Williams",
 "season":2025,
-"similarity":22,
+"similarity":23,
 "seasons":[
 {
 "season":2024,
@@ -297,7 +301,7 @@
 "id":"3149673",
 "name":"Pascal Siakam",
 "season":2022,
-"similarity":20,
+"similarity":21,
 "seasons":[
 {
 "season":2021,

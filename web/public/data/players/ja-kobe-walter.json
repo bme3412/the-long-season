@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
+"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__63a20e2d47",
+"run_id":"2026-12-06__0d07f4017e__99add838cc",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -55,7 +55,7 @@
 "impact_season":-0.5,
 "war":0.7,
 "proj_war":[
--1.2,
+-1.1,
 2.6,
 6.4
 ],
@@ -75,15 +75,15 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0001,
-"team_2":0.0013,
-"team_3":0.0039,
-"any":0.0053
+"team_2":0.0007,
+"team_3":0.0038,
+"any":0.0046
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0046,
-"team_2":0.0123,
-"any":0.0169
+"team_1":0.0056,
+"team_2":0.0107,
+"any":0.0163
 },
 "roy":0.0,
 "all_rookie":{
@@ -92,7 +92,11 @@
 "any":0.0
 },
 "smoy":0.0,
-"mip":0.007
+"all_star":{
+"team_1":0.0312,
+"any":0.0312
+},
+"mip":0.006
 },
 "stocks100":2.2,
 "team_drtg":112.4,
@@ -163,7 +167,7 @@
 "id":"4432171",
 "name":"Moses Moody",
 "season":2025,
-"similarity":64,
+"similarity":65,
 "seasons":[
 {
 "season":2024,
@@ -183,7 +187,7 @@
 "id":"3062679",
 "name":"Josh Hart",
 "season":2019,
-"similarity":54,
+"similarity":55,
 "seasons":[
 {
 "season":2018,
@@ -215,7 +219,7 @@
 "id":"4602025",
 "name":"Sion James",
 "season":2026,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2026,
@@ -231,7 +235,7 @@
 "id":"2581018",
 "name":"Kentavious Caldwell-Pope",
 "season":2017,
-"similarity":48,
+"similarity":49,
 "seasons":[
 {
 "season":2016,
@@ -263,7 +267,7 @@
 "id":"2991043",
 "name":"Caris LeVert",
 "season":2017,
-"similarity":47,
+"similarity":48,
 "seasons":[
 {
 "season":2017,

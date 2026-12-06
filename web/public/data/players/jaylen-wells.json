@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
+"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__63a20e2d47",
+"run_id":"2026-12-06__0d07f4017e__99add838cc",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -74,16 +74,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0004,
-"team_3":0.0022,
+"team_1":0.0001,
+"team_2":0.0006,
+"team_3":0.0019,
 "any":0.0026
 },
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0027,
-"team_2":0.0045,
-"any":0.0072
+"team_2":0.0028,
+"any":0.0055
 },
 "roy":0.0,
 "all_rookie":{
@@ -92,7 +92,11 @@
 "any":0.0
 },
 "smoy":0.0,
-"mip":0.0007
+"all_star":{
+"team_1":0.0164,
+"any":0.0164
+},
+"mip":0.0004
 },
 "stocks100":1.8,
 "team_drtg":109.2,
@@ -135,7 +139,7 @@
 "id":"4397688",
 "name":"Trey Murphy III",
 "season":2023,
-"similarity":66,
+"similarity":67,
 "seasons":[
 {
 "season":2022,
@@ -167,7 +171,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2022,
-"similarity":59,
+"similarity":60,
 "seasons":[
 {
 "season":2021,
@@ -199,7 +203,7 @@
 "id":"3147657",
 "name":"Mikal Bridges",
 "season":2021,
-"similarity":54,
+"similarity":55,
 "seasons":[
 {
 "season":2020,
@@ -231,7 +235,7 @@
 "id":"4395702",
 "name":"Isaiah Joe",
 "season":2023,
-"similarity":45,
+"similarity":46,
 "seasons":[
 {
 "season":2022,
@@ -283,7 +287,7 @@
 "id":"4066387",
 "name":"Amir Coffey",
 "season":2022,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2021,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T17:14:32.279143+00:00",
+"forecast_ts":"2026-12-06T17:24:43.228234+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,7 +13,7 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__abf4757470__63a20e2d47",
+"run_id":"2026-12-06__0d07f4017e__99add838cc",
 "team_run":"2026-12-06T0232Z__259a1639e0__a73dd75fab"
 },
 "player":{
@@ -57,7 +57,7 @@
 "proj_war":[
 1.0,
 4.8,
-8.8
+8.7
 ],
 "proj_gp":[
 78,
@@ -74,16 +74,16 @@
 "awards":{
 "mvp":0.0003,
 "all_nba":{
-"team_1":0.001,
-"team_2":0.0115,
-"team_3":0.0265,
-"any":0.039
+"team_1":0.0012,
+"team_2":0.0108,
+"team_3":0.0209,
+"any":0.0329
 },
 "dpoy":0.0001,
 "all_def":{
-"team_1":0.0221,
-"team_2":0.0369,
-"any":0.059
+"team_1":0.0189,
+"team_2":0.0332,
+"any":0.0521
 },
 "roy":0.0,
 "all_rookie":{
@@ -92,7 +92,11 @@
 "any":0.0
 },
 "smoy":0.0,
-"mip":0.0006
+"all_star":{
+"team_1":0.0975,
+"any":0.0975
+},
+"mip":0.0009
 },
 "stocks100":2.8,
 "team_drtg":107.9,
@@ -159,7 +163,7 @@
 "id":"4396971",
 "name":"Naz Reid",
 "season":2025,
-"similarity":69,
+"similarity":70,
 "seasons":[
 {
 "season":2024,
@@ -183,7 +187,7 @@
 "id":"4066268",
 "name":"Duop Reath",
 "season":2024,
-"similarity":68,
+"similarity":69,
 "seasons":[
 {
 "season":2024,
@@ -207,7 +211,7 @@
 "id":"4593125",
 "name":"Santi Aldama",
 "season":2026,
-"similarity":64,
+"similarity":65,
 "seasons":[
 {
 "season":2025,
@@ -239,7 +243,7 @@
 "id":"4248",
 "name":"Al-Farouq Aminu",
 "season":2016,
-"similarity":57,
+"similarity":58,
 "seasons":[
 {
 "season":2015,
@@ -271,7 +275,7 @@
 "id":"3998",
 "name":"Jonas Jerebko",
 "season":2015,
-"similarity":52,
+"similarity":53,
 "seasons":[
 {
 "season":2015,
