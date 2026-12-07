@@ -4,8 +4,10 @@ import { cellColor } from "@/lib/color";
 import { fmtDate, pct, pctLong } from "@/lib/format";
 import type { History, Injuries, Snapshot, Team } from "@/lib/types";
 import { useJSON } from "@/lib/data";
-import type { PlayerIndex } from "@/lib/playerTypes";
+import type { PlayerRow } from "@/lib/playerTypes";
 import PlayerBadge from "./PlayerBadge";
+
+type TopPlayer = Pick<PlayerRow, "id" | "slug" | "name" | "jersey" | "team_color" | "country" | "country_code" | "ppg" | "impact" | "war">;
 
 export default function TeamDetail({ team: t, snap, history, injuries }: { team: Team; snap: Snapshot; history: History | null; injuries: Injuries | null }) {
   const byAbbr = new Map(snap.teams.map((x) => [x.abbr, x]));
@@ -166,9 +168,8 @@ function ProbPanel({ label, dates, vals, top, ticks, color, showX }: {
 }
 
 function TopPlayers({ abbr }: { abbr: string }) {
-  const idx = useJSON<PlayerIndex>("players/index.json").data;
-  if (!idx) return null;
-  const top = idx.players.filter((p) => p.team === abbr).sort((a, b) => b.war - a.war).slice(0, 5);
+  const byTeam = useJSON<Record<string, TopPlayer[]>>("players/top-by-team.json").data;
+  const top = byTeam?.[abbr] ?? [];
   if (!top.length) return null;
   return (
     <>

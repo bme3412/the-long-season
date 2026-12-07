@@ -1,6 +1,7 @@
 """Publish the player forecast as static JSON for the web app.
 
 web/public/data/players/index.json        every player, key numbers + award odds
+web/public/data/players/top-by-team.json  each team's five best players by WAR (team panel)
 web/public/data/players/<slug>.json       detail: percentiles, season history, game log, comparables
 web/public/data/awards/latest.json        award tables (MVP, All-NBA)
 web/public/data/awards/history.json       daily award odds for the race charts (from replays)
@@ -154,6 +155,13 @@ def publish(season: int) -> dict:
                                              "can_miss", "ineligible_65", "injury", "games_left", "max_gp", "min", "stocks100",
                                              "team_drtg", "d_ppg", "d_impact", "bench_share", "rookie", "gs")})
     _write(OUT / "index.json", {"run": run["run"], "players": index})
+    # Each team's five best players by WAR, for the team panel (so it needn't load the whole index).
+    top: dict[str, list] = {}
+    for x in sorted(index, key=lambda x: -x["war"]):
+        if len(top.setdefault(x["team"], [])) < 5:
+            top[x["team"]].append({k: x[k] for k in ("id", "slug", "name", "jersey", "team_color", "country", "country_code",
+                                                     "ppg", "impact", "war")})
+    _write(OUT / "top-by-team.json", top)
 
     from .models.awards import AWARDS, load_models
     fitted = load_models()

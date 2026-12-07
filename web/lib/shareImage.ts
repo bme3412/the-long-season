@@ -127,20 +127,29 @@ export async function renderShareCard({ snap, rows, conf, replayDate }: {
   return new Promise((resolve, reject) => canvas.toBlob((b) => (b ? resolve(b) : reject(new Error("toBlob failed"))), "image/png"));
 }
 
-/** Copy to clipboard (desktop), share sheet (touch devices), or download as a last resort. */
-export async function shareOrCopy(make: () => Promise<Blob>, filename: string): Promise<"copied" | "shared" | "downloaded"> {
-  const touch = typeof matchMedia !== "undefined" && matchMedia("(pointer: coarse)").matches;
-  if (touch && navigator.canShare) {
-    const blob = await make();
-    const file = new File([blob], filename, { type: "image/png" });
-    if (navigator.canShare({ files: [file] })) {
-      try { await navigator.share({ files: [file] }); return "shared"; } catch (e) {
-        if ((e as Error).name === "AbortError") return "shared";
-      }
+export type ShareResult = "copied" | "shared" | "canceled" | "downloaded";
+
+/** Touch devices share through the system share sheet, which needs a fresh tap: rendering the
+ * image (fonts, up to 30 logos) takes longer than iOS keeps a tap's permission, so the caller
+ * renders on one tap and calls shareFile on the next. */
+export function usesShareSheet(): boolean {
+  return typeof matchMedia !== "undefined" && matchMedia("(pointer: coarse)").matches && typeof navigator.canShare === "function";
+}
+
+/** Open the share sheet for an already-rendered image; call it directly from a tap handler. */
+export async function shareFile(blob: Blob, filename: string): Promise<ShareResult> {
+  const file = new File([blob], filename, { type: "image/png" });
+  if (navigator.canShare?.({ files: [file] })) {
+    try { await navigator.share({ files: [file] }); return "shared"; } catch (e) {
+      if ((e as Error).name === "AbortError") return "canceled";
     }
-    download(blob, filename);
-    return "downloaded";
   }
+  download(blob, filename);
+  return "downloaded";
+}
+
+/** Desktop: copy to the clipboard, or download as a last resort. */
+export async function shareOrCopy(make: () => Promise<Blob>, filename: string): Promise<ShareResult> {
   const blobP = make();
   try {
     // Passing the promise (not the resolved blob) keeps Safari's user-gesture requirement satisfied.

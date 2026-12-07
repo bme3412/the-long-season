@@ -1,11 +1,11 @@
 "use client";
 import { track } from "@/lib/track";
-import { Fragment, useMemo, useState } from "react";
+import { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import { cellColor } from "@/lib/color";
 import { delta, pct, pctLong } from "@/lib/format";
 import type { History, Injuries, Snapshot, Team } from "@/lib/types";
 import TeamDetail from "./TeamDetail";
-import { renderShareCard, shareOrCopy } from "@/lib/shareImage";
+import { renderShareCard, shareFile, shareOrCopy, usesShareSheet } from "@/lib/shareImage";
 
 type ProbKey = "p_top6" | "p_playoffs" | "p_r2" | "p_cf" | "p_finals" | "p_champ";
 type SortKey = "name" | "record" | "rating" | "proj_w" | ProbKey;
@@ -80,20 +80,38 @@ export default function Matrix({
     });
   };
 
-  const [shareState, setShareState] = useState<"idle" | "busy" | "copied" | "shared" | "downloaded" | "error">("idle");
-  const onShare = async () => {
-    track("Copy image", { conference: conf });
-    setShareState("busy");
-    try {
-      const replayDate = snap.run.replay ? snap.run.as_of : null;
-      const res = await shareOrCopy(() => renderShareCard({ snap, rows, conf, replayDate }),
-        `nba-forecast-${replayDate ?? snap.run.last_completed_date}${conf === "all" ? "" : "-" + conf.toLowerCase()}.png`);
-      setShareState(res);
-      track("Copy image result", { result: res });
-    } catch { setShareState("error"); }
+  type ShareState = "idle" | "busy" | "ready" | "copied" | "shared" | "canceled" | "downloaded" | "error";
+  const [shareState, setShareState] = useState<ShareState>("idle");
+  const rendered = useRef<{ blob: Blob; name: string } | null>(null);
+  // A rendered image belongs to the table as it was: drop it when the table changes.
+  useEffect(() => { rendered.current = null; setShareState((s) => (s === "ready" ? "idle" : s)); }, [snap, rows, conf]);
+  const finish = (res: ShareState) => {
+    setShareState(res);
+    track("Copy image result", { result: res });
     setTimeout(() => setShareState("idle"), 2400);
   };
-  const shareLabel = { idle: "Copy image", busy: "Rendering…", copied: "Copied — paste it anywhere", shared: "Shared", downloaded: "Image downloaded", error: "Couldn’t create image" }[shareState];
+  const onShare = async () => {
+    if (rendered.current) {             // second tap on a phone: open the share sheet straight from the tap
+      const { blob, name } = rendered.current;
+      rendered.current = null;
+      finish(await shareFile(blob, name));
+      return;
+    }
+    track("Copy image", { conference: conf });
+    setShareState("busy");
+    const replayDate = snap.run.replay ? snap.run.as_of : null;
+    const name = `nba-forecast-${replayDate ?? snap.run.last_completed_date}${conf === "all" ? "" : "-" + conf.toLowerCase()}.png`;
+    const make = () => renderShareCard({ snap, rows, conf, replayDate });
+    try {
+      if (usesShareSheet()) {
+        rendered.current = { blob: await make(), name };
+        setShareState("ready");
+        return;
+      }
+      finish(await shareOrCopy(make, name));
+    } catch { finish("error"); }
+  };
+  const shareLabel = { idle: "Copy image", busy: "Rendering…", ready: "Tap to share", copied: "Copied — paste it anywhere", shared: "Shared", canceled: "Copy image", downloaded: "Image downloaded", error: "Couldn’t create image" }[shareState];
 
   // Divider after the 6th / 10th row when showing one conference sorted by default
   const showCuts = conf !== "all" && sort.dir === -1 && ["proj_w", "p_top6", "p_playoffs", "record"].includes(sort.key);

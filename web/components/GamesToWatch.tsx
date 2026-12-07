@@ -19,7 +19,7 @@ export default function GamesToWatch({ snap }: { snap: Snapshot }) {
               <span>Importance {(g.importance * 100).toFixed(0)}</span>
             </div>
             <div className="match">{a.name} at {h.name}</div>
-            <div style={{ display: "flex", height: 6, margin: "0 0 8px" }} aria-label={`${h.name} win probability ${pctLong(g.p_home)}`}>
+            <div style={{ display: "flex", height: 6, margin: "0 0 8px" }} role="img" aria-label={`${h.name} win probability ${pctLong(g.p_home)}`}>
               <span style={{ width: `${(1 - g.p_home) * 100}%`, background: a.color }} />
               <span style={{ width: `${g.p_home * 100}%`, background: h.color, opacity: 0.85 }} />
             </div>
