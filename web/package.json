@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "postbuild": "node -e \"require('fs').rmSync('out/data/social',{recursive:true,force:true})\"",
     "start": "npx serve out",
     "typecheck": "tsc --noEmit",
     "flags": "node scripts/copy-flags.mjs"
