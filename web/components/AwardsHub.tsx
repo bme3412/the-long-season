@@ -68,15 +68,16 @@ export default function AwardsHub() {
   const meta = awards[award];
   const rows = meta.ids.map((id) => byId.get(id)!).filter(Boolean);
   const mvp = awards.mvp.ids.map((id) => byId.get(id)!).filter(Boolean);
-  const [a, b, c] = mvp;
+  const mvpPct = (p: PlayerRow) => `${Math.round((p.awards.mvp as number) * 100)} percent`;
+  const [lead, ...chasers] = mvp.slice(0, 3);
   const matches = q.length >= 2 ? index.data.players.filter((p) => p.name.toLowerCase().includes(q.toLowerCase())).slice(0, 8) : [];
 
   return (
     <main className="page">
       <h1 className="hed">2026–27 NBA award predictions</h1>
       <p className="dek">
-        {a.name} is the projected MVP favorite, with a <b>{Math.round((a.awards.mvp as number) * 100)} percent</b> chance, ahead of {b.name} ({Math.round((b.awards.mvp as number) * 100)} percent)
-        and {c.name} ({Math.round((c.awards.mvp as number) * 100)} percent).<span className="only-lg"> Award odds come from simulating every player&rsquo;s rest of season {run.n_sims.toLocaleString()} times,
+        {lead && <>{lead.name} is the projected MVP favorite, with a <b>{mvpPct(lead)}</b> chance{chasers.length ? <>, ahead of {chasers.map((p, i) => (
+          <span key={p.id}>{i ? " and " : ""}{p.name} ({mvpPct(p)})</span>))}</> : null}.</>}<span className="only-lg"> Award odds come from simulating every player&rsquo;s rest of season {run.n_sims.toLocaleString()} times,
         inside the same simulated seasons as the team forecast.</span>
       </p>
       <p className="meta">Updated <b>{fmtDate(run.forecast_ts, { month: "short", day: "numeric" })}, {fmtTime(run.forecast_ts)} ET</b></p>
@@ -86,7 +87,7 @@ export default function AwardsHub() {
 
       <div className="award-strip only-sm-flex" role="tablist" aria-label="Award">
         {GROUPS.flatMap(([, keys]) => keys).filter((k) => awards[k]).map((k) => (
-          <button key={k} role="tab" aria-pressed={award === k} onClick={() => { setAward(k); track("Award tab", { award: k }); }}>{awards[k].short}</button>
+          <button key={k} role="tab" aria-selected={award === k} onClick={() => { setAward(k); track("Award tab", { award: k }); }}>{awards[k].short}</button>
         ))}
       </div>
       <div className="award-nav" role="tablist" aria-label="Award">
@@ -95,7 +96,7 @@ export default function AwardsHub() {
             <span className="lbl">{g}</span>
             <div className="seg">
               {keys.filter((k) => awards[k]).map((k) => (
-                <button key={k} role="tab" aria-pressed={award === k} onClick={() => { setAward(k); track("Award tab", { award: k }); }}>{awards[k].short}</button>
+                <button key={k} role="tab" aria-selected={award === k} onClick={() => { setAward(k); track("Award tab", { award: k }); }}>{awards[k].short}</button>
               ))}
             </div>
           </div>

@@ -77,7 +77,9 @@ def _fixed_tables(sch: Schedule):
     return h2h_g.astype(np.float64), conf_g, div_g, same_conf, same_div
 
 
-def simulate(base_rating: np.ndarray, sch: Schedule, cfg: SimConfig) -> SimResult:
+def simulate(base_rating: np.ndarray, sch: Schedule, cfg: SimConfig, play_in: bool = True) -> SimResult:
+    """play_in=False: seeds 7 and 8 go straight to the playoffs (the format before 2020-21).
+    Kept out of SimConfig so it doesn't enter the config hash of live and replay runs."""
     S = cfg.n_sims
     rng = np.random.default_rng(cfg.seed)
     h2h_g, conf_g, div_g, same_conf, same_div = _fixed_tables(sch)
@@ -172,11 +174,14 @@ def simulate(base_rating: np.ndarray, sch: Schedule, cfg: SimConfig) -> SimResul
     conf_champ = []
     for c in range(2):
         sd = seeds[:, c, :]
-        for k in range(6, 10):
-            playin[ar, sd[:, k]] = True
-        w78, l78 = single(sd[:, 6], sd[:, 7])
-        w910, _ = single(sd[:, 8], sd[:, 9])
-        w8, _ = single(l78, w910)
+        if play_in:
+            for k in range(6, 10):
+                playin[ar, sd[:, k]] = True
+            w78, l78 = single(sd[:, 6], sd[:, 7])
+            w910, _ = single(sd[:, 8], sd[:, 9])
+            w8, _ = single(l78, w910)
+        else:
+            w78, w8 = sd[:, 6], sd[:, 7]
         bracket = [sd[:, 0], w8, sd[:, 3], sd[:, 4], sd[:, 2], sd[:, 5], sd[:, 1], w78]  # 1-8,4-5,3-6,2-7
         for t in bracket:
             rounds[ar, t] = 1

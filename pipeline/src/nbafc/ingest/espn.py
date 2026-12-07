@@ -80,7 +80,7 @@ def fetch_injuries() -> dict:
     ts = datetime.now(timezone.utc)
     payload["_fetched_at"] = ts.isoformat()
     path = out_dir / f"{ts:%Y%m%dT%H%M%SZ}.json.gz"  # snapshots kept: injury status changes over time
-    path.write_bytes(gzip.compress(json.dumps(payload).encode()))
+    _write_gz(path, payload)   # atomic: readers take the newest file, never a half-written one
     return {"file": path.name, "teams": len(payload.get("injuries", []))}
 
 

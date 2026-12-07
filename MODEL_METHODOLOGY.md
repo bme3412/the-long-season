@@ -66,15 +66,16 @@ Run per forecast: **50,000 simulations** for live runs, 10,000 for historical re
      hot in a sim stays hot and uncertainty compounds over a long schedule.
    * Model B: one N(0, σ_team) shock per team per sim, held all season.
    * Both σ choices were **calibrated by season-level backtest**. We replayed 9 seasons from 5 checkpoints each (Nov 15 to
-     Mar 15) and scored final win totals:
+     Mar 15) and scored final win totals. Each season is simulated in its own playoff format: no play-in before 2020-21, so
+     in 2015-16 to 2018-19 seeds 7 and 8 go straight to the playoffs.
 
    | Configuration | Win MAE | CRPS | 80% interval coverage | Playoff Brier |
    |---|---|---|---|---|
    | Elo, static, σ=1.5 | 3.66 | 2.61 | 73% (too narrow) | 0.098 |
-   | **Elo, hot sims, σ=0** | 3.69 | 2.57 | 83% | **0.098** |
-   | Model B, σ=0 | 3.58 | 2.62 | 69% (too narrow) | 0.102 |
-   | **Model B, σ=2.25** | 3.59 | 2.53 | 78% | 0.099 |
-   | Model B, σ=4.5 | 3.62 | 2.55 | 92% (too wide) | 0.101 |
+   | **Elo, hot sims, σ=0** | 3.69 | 2.57 | 83% | **0.097** |
+   | Model B, σ=0 | 3.56 | 2.61 | 68% (too narrow) | 0.103 |
+   | **Model B, σ=2.25** | 3.57 | 2.51 | 78% | 0.099 |
+   | Model B, σ=4.5 | 3.59 | 2.53 | 92% (too wide) | 0.100 |
 
    Without a strength-uncertainty term, both models' intervals are too narrow, which shows exactly the overconfidence the brief warns
    about.
@@ -108,6 +109,10 @@ See `pipeline/tests/`.
 * **Injuries need a report to count.** Absences enter the team forecast only when a player is listed Out; rest days and load management announced on game day are missed.
 * Ratings are per game, not per possession.
 * The Model B logistic used in season backtests was trained on all seasons, so its calibration table above is mildly optimistic.
+  The same holds for the player-rating box-score weights (`player_rating.json`), which replays and the season calibration
+  reuse rather than refit for each season.
+* Replays rebuild the schedule as it stands today, so a replay dated before the NBA Cup knockouts already knows which teams
+  reached them (it doesn't know who won).
 * The "playoff-eligible" tiebreak criterion is approximated as top 10.
 * Unresolved NBA Cup slots use approximate pairings.
 

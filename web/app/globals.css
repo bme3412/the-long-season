@@ -49,7 +49,7 @@ p.section-dek { color: var(--ink-2); margin: 0 0 18px; max-width: 760px; }
 .ctl { display: flex; align-items: center; gap: 4px; }
 .ctl > .lbl { text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-3); margin-right: 6px; font-size: 11px; }
 .seg button { padding: 3px 6px; color: var(--ink-2); border-bottom: 2px solid transparent; text-transform: uppercase; letter-spacing: 0.05em; font-size: 12.5px; }
-.seg button[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--ink); font-weight: 600; }
+.seg button[aria-pressed="true"], .seg button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--ink); font-weight: 600; }
 .seg button:hover { color: var(--ink); }
 .controls select { font: inherit; font-size: 13px; background: transparent; border: 0; border-bottom: 1px solid var(--ink-3); padding: 2px 2px; color: var(--ink); }
 .controls select.date-select {
@@ -316,7 +316,7 @@ table.award-odds td.cell { text-align: center; font-family: var(--cond); font-we
 .award-strip::-webkit-scrollbar { display: none; }
 .award-strip button { flex: none; padding: 6px 11px; border: 1px solid var(--rule); border-radius: 999px; font-size: 13px; font-weight: 600;
   text-transform: uppercase; letter-spacing: .04em; color: var(--ink-2); background: var(--paper); white-space: nowrap; }
-.award-strip button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.award-strip button[aria-selected="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
 @media (max-width: 720px) {
   .only-sm-flex { display: flex; }
   .award-nav .award-group { display: none; }

@@ -18,6 +18,7 @@ from .state import build
 from .teams import ABBRS, INDEX
 
 SEASONS = [2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026]
+FIRST_PLAY_IN = 2021      # 2020-21 introduced the 7-10 play-in; before it, seeds 7 and 8 went straight in
 CHECKPOINTS = [(11, 15), (12, 15), (1, 15), (2, 15), (3, 15)]
 CONFIGS = [
     ("elo", 0.0, True), ("elo", 0.75, True), ("elo", 1.5, True), ("elo", 3.0, True), ("elo", 1.5, False),
@@ -62,7 +63,7 @@ def run(n_sims: int = 4000) -> dict:
                 v, sch = views[model]
                 cfg = SimConfig(n_sims=n_sims, seed=season * 100 + m, sigma_team=sig,
                                 dyn_k=v.dyn_k if dyn else 0.0, hca_playoff=v.hca_playoff, track_games=0)
-                r = simulate(v.rating, sch, cfg)
+                r = simulate(v.rating, sch, cfg, play_in=season >= FIRST_PLAY_IN)
                 w = r.wins.astype(float)
                 lo, hi = np.percentile(w, [10, 90], axis=0)
                 p_po = (r.round >= 1).mean(0)

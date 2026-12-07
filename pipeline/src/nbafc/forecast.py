@@ -13,6 +13,7 @@ import hashlib
 import json
 import time
 from datetime import date, datetime, timezone
+from zoneinfo import ZoneInfo
 
 import numpy as np
 import polars as pl
@@ -21,6 +22,8 @@ from .paths import FORECASTS
 from .simulate.engine import SimConfig, SimResult, simulate
 from .state import build
 from .teams import ABBRS, BY_ABBR, INDEX
+
+ET = ZoneInfo("America/New_York")
 
 PIPELINE_VERSION = "0.1.0"
 LOGO = "/logos/{}.png"   # served by the site (web/public/logos), 256px
@@ -162,7 +165,8 @@ def run_forecast(games: pl.DataFrame, season: int, as_of: date | None, model: st
             "run_id": run_id, "model": model, "model_label": view.label, "model_version": view.version,
             "pipeline_version": PIPELINE_VERSION,
             "forecast_ts": datetime.now(timezone.utc).isoformat(),
-            "data_cutoff": fetched_at if as_of is None else f"{as_of}T00:00:00-05:00",
+            # Replays know results through the previous day: the cutoff is midnight Eastern (EDT or EST).
+            "data_cutoff": fetched_at if as_of is None else datetime.combine(as_of, datetime.min.time(), ET).isoformat(),
             "as_of": str(as_of) if as_of else None, "replay": as_of is not None,
             "last_completed_date": meta["last_completed_date"],
             "season": season, "season_label": f"{season - 1}-{str(season)[2:]}",
@@ -205,6 +209,8 @@ def _validate(snap: dict, r: SimResult, meta) -> None:
     for c in range(2):
         if not ((r.round[:, CONF_OF == c] >= 4).sum(1) == 1).all():
             raise ForecastValidationError("not exactly one finalist per conference")
+        if not (r.playin[:, CONF_OF == c].sum(1) == 4).all():
+            raise ForecastValidationError("not exactly 4 play-in teams per conference")
     teams = snap["teams"]
     if abs(sum(t["p_champ"] for t in teams) - 1) > 1e-3:
         raise ForecastValidationError("championship probabilities do not sum to 1")
