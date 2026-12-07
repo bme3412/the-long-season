@@ -80,3 +80,29 @@ def test_better_team_wins_more():
     rating = np.zeros(30); rating[0] = 8.0
     r = simulate(rating, sch, SimConfig(n_sims=2000, seed=2, sigma_team=0))
     assert r.wins[:, 0].mean() > np.delete(r.wins.mean(0), 0).max()
+
+
+def test_pair_slots_never_self_pairs():
+    import random
+    from nbafc.state import pair_slots
+    from nbafc.teams import ABBRS
+    rng = random.Random(0)
+    for _ in range(500):
+        # NBA Cup shape: 8 quarterfinalists short 1 game, some other teams short 2
+        qf = rng.sample(ABBRS, 8)
+        rest = [t for t in ABBRS if t not in qf]
+        deficit = {t: 1 for t in qf} | {t: 2 for t in rng.sample(rest, rng.randint(0, len(rest)))}
+        slots = pair_slots(deficit)
+        assert all(a != b for a, b in slots)
+        used = {}
+        for a, b in slots:
+            used[a] = used.get(a, 0) + 1
+            used[b] = used.get(b, 0) + 1
+        assert all(used.get(t, 0) <= n for t, n in deficit.items())
+        if sum(deficit.values()) % 2 == 0:
+            assert used == {t: n for t, n in deficit.items() if n}
+
+
+def test_pair_slots_impossible_does_not_crash():
+    from nbafc.state import pair_slots
+    assert pair_slots({"UTA": 3, "BOS": 1}) == [("UTA", "BOS")]

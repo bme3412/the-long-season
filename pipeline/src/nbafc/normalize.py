@@ -112,11 +112,29 @@ def build() -> dict:
             rows.append(r)
     games = pl.DataFrame(rows, infer_schema_length=None).sort("start_utc", "game_id")
     validate(games)
+    _check_not_shrunk(games, NORMALIZED / "games.parquet")
     NORMALIZED.mkdir(parents=True, exist_ok=True)
     games.write_parquet(NORMALIZED / "games.parquet")
     pl.DataFrame([t.__dict__ for t in TEAMS]).write_parquet(NORMALIZED / "teams.parquet")
     latest_fetch = max(v for v in fetched_at.values() if v)
     return {"games": games.height, "latest_fetch": latest_fetch}
+
+
+def _check_not_shrunk(games: pl.DataFrame, prev_path) -> None:
+    """games.parquet is rebuilt from whatever raw files are on disk. If the raw cache was lost, that is
+    only the last few weeks, and writing it would replace years of history. Refuse instead."""
+    if not prev_path.exists():
+        return
+    prev = pl.read_parquet(prev_path, columns=["season"]).group_by("season").len()
+    new = dict(games.group_by("season").len().iter_rows())
+    cur = games["season"].max()
+    for season, n_prev in prev.iter_rows():
+        n_new = new.get(season, 0)
+        limit = 0.95 * n_prev if season >= cur else n_prev   # the current schedule can lose a few TBD games
+        if n_new < limit:
+            raise NormalizationError(
+                f"season {season}: {n_new} games, was {n_prev}. Raw data looks incomplete; "
+                "run `nbafc ingest --full` to re-download it before normalizing.")
 
 
 def validate(games: pl.DataFrame) -> None:

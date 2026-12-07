@@ -23,6 +23,34 @@ from .teams import ABBRS, INDEX
 SEASON_LENGTH = {2020: None, 2021: 72}
 
 
+def pair_slots(deficit: dict[str, int]) -> list[tuple[str, str]]:
+    """Pair teams that are short of a full schedule into placeholder games.
+
+    Always takes the team with the most missing games first, so a team is never left needing
+    to play itself while any other team still has an open slot. Partners prefer the same
+    conference, then the larger deficit. Deterministic. Slots that cannot be paired (one team
+    short more games than everyone else combined) are dropped rather than crashing the run."""
+    d = {t: n for t, n in deficit.items() if n > 0}
+    slots = []
+    while len(d) >= 2:
+        t = max(d, key=lambda x: (d[x], x))
+        conf = CONF_OF[INDEX[t]]
+        o = max((x for x in d if x != t), key=lambda x: (d[x], CONF_OF[INDEX[x]] == conf, x))
+        if any(CONF_OF[INDEX[x]] == conf for x in d if x != t) and CONF_OF[INDEX[o]] != conf:
+            # same-conference partner available; only take it if that keeps the rest pairable
+            same = max((x for x in d if x != t and CONF_OF[INDEX[x]] == conf), key=lambda x: (d[x], x))
+            rest = sum(d.values()) - 2
+            biggest = max([d[x] - (x in (t, same)) for x in d])
+            if biggest <= rest - biggest:
+                o = same
+        slots.append((t, o))
+        for x in (t, o):
+            d[x] -= 1
+            if d[x] == 0:
+                del d[x]
+    return slots
+
+
 @dataclass
 class ModelView:
     key: str                  # "elo" | "blend"
@@ -146,14 +174,7 @@ def build(games: pl.DataFrame, season: int, as_of: date | None, sigma_game: floa
     slots = []
     if target:
         deficit = {t: target - counts[INDEX[t]] for t in ABBRS if counts[INDEX[t]] < target}
-        pool = [t for t, d in deficit.items() for _ in range(d)]
-        pool.sort(key=lambda t: (CONF_OF[INDEX[t]], t))
-        while len(pool) >= 2:
-            t = pool.pop(0)
-            j = next((i for i, o in enumerate(pool) if o != t and CONF_OF[INDEX[o]] == CONF_OF[INDEX[t]]), None)
-            if j is None:
-                j = next(i for i, o in enumerate(pool) if o != t)
-            slots.append((t, pool.pop(j)))
+        slots = pair_slots(deficit)
         if counts.max() > target:
             raise ValueError(f"team scheduled for more than {target} games")
 
