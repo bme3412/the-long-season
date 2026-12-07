@@ -59,6 +59,7 @@ def walk_forward(games: pl.DataFrame, preseason_net: dict[int, np.ndarray], p: A
 
     preseason_net[season] -> array(30) of prior net rating in points."""
     out = []
+    prev_mu = 112.0
     for season, g in games.sort("start_utc").group_by("season", maintain_order=True):
         season = season[0]
         g = g.with_row_index("_i")
@@ -70,7 +71,10 @@ def walk_forward(games: pl.DataFrame, preseason_net: dict[int, np.ndarray], p: A
         fas = fin["away_score"].to_numpy().astype(float)
         fneu = fin["neutral"].to_numpy()
         prior = preseason_net.get(season, np.zeros(30))
-        mu0 = float(np.mean(np.concatenate([fhs, fas]))) if len(fhs) else 112.0
+        # Scoring-level prior from the previous season: this season's average isn't known yet.
+        mu0 = prev_mu
+        if len(fhs):
+            prev_mu = float(np.mean(np.concatenate([fhs, fas])))
         dates = g["game_date"].unique().sort().to_list()
         margin = np.zeros(g.height)
         off_h = np.zeros(g.height); def_h = np.zeros(g.height)

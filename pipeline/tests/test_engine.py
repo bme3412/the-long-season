@@ -106,3 +106,14 @@ def test_pair_slots_never_self_pairs():
 def test_pair_slots_impossible_does_not_crash():
     from nbafc.state import pair_slots
     assert pair_slots({"UTA": 3, "BOS": 1}) == [("UTA", "BOS")]
+
+
+def test_no_play_in_seeds_7_and_8_go_straight_in():
+    sch = _schedule(seed=3)
+    r = simulate(np.linspace(-6, 6, 30), sch, SimConfig(n_sims=2000, seed=11, sigma_team=1.5), play_in=False)
+    assert not r.playin.any()
+    for c in range(2):
+        conf = np.flatnonzero(CONF_OF == c)
+        made = r.round[:, conf] >= 1
+        seed = r.seed[:, conf]
+        assert (made == (seed <= 8)).all()      # exactly seeds 1-8 make it; 9 and 10 never do
