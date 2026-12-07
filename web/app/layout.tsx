@@ -21,7 +21,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <a href="/">Teams</a>
             <a href="/players/">Players</a>
             <a href="/methodology/">Methodology</a>
-            <a href="/directions/" className="nav-extra">Design directions</a>
+            {process.env.NODE_ENV === "development" && <a href="/directions/" className="nav-extra">Design directions</a>}
           </nav>
         </header>
         {children}
