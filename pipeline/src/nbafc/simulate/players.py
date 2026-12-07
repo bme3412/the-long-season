@@ -1,8 +1,10 @@
 """Rest-of-season player simulation, coupled to the team simulation.
 
 For every player and every simulated world s:
-  games played   = games so far + Binomial(available team games left, availability rate)
-                   (players listed Out with a return date miss every team game before it)
+  games played   = games so far + Binomial(available team games left, rest-of-season share), where the share
+                   is drawn per world from what similar players actually played after the same date in past
+                   seasons. Injuries come in spells, so this has the long absences a per-game coin flip misses.
+                   (Players listed Out also miss every team game before their return date.)
   minutes        = recent minutes per game × a per-world multiplier
   Impact (rest)  = rating + talent uncertainty + sampling noise for the possessions they play
   WAR, points    = accumulated from the simulated rest of season
@@ -33,9 +35,52 @@ class PlayerSims:
     g65: np.ndarray | None = None  # [P, S] final games counting toward the 65-game rule
 
 
+NO_HISTORY = {2020, 2021}          # bubble and shortened seasons: availability isn't comparable
+
+
+def _bucket(share_so_far: float, mpg: float) -> tuple[int, int]:
+    a = 0 if share_so_far < 0.5 else 1 if share_so_far < 0.8 else 2 if share_so_far < 0.95 else 3
+    m = 0 if mpg < 20 else 1 if mpg < 28 else 2
+    return a, m
+
+
+def availability_history(pg: pl.DataFrame, season: int, today: date) -> dict[tuple[int, int], np.ndarray]:
+    """Share of their team's remaining games that players went on to play, from the same calendar date
+    in earlier seasons, pooled by (share of games played so far, minutes per game). Only seasons before
+    `season`, so replays never see their own future. pg: regular-season player box scores."""
+    out: dict[tuple[int, int], list[float]] = {}
+    for s in sorted(set(pg["season"].unique().to_list())):
+        if s >= season or s in NO_HISTORY:
+            continue
+        cut = date(s - 1 if today.month >= 9 else s, today.month, min(today.day, 28))
+        sp = pg.filter(pl.col("season") == s)
+        before, after = sp.filter(pl.col("game_date") < cut), sp.filter(pl.col("game_date") >= cut)
+        if not before.height or not after.height:
+            continue
+        tg = (before.group_by("team").agg(pl.col("game_id").n_unique().alias("n_before"))
+              .join(after.group_by("team").agg(pl.col("game_id").n_unique().alias("n_after")), on="team"))
+        played = pl.col("min") > 0
+        pb = before.filter(played).group_by("player_id").agg(
+            gp=pl.len(), mins=pl.col("min").sum(), team=pl.col("team").sort_by("game_date").last())
+        pa = after.filter(played).group_by("player_id").agg(gp_after=pl.len())
+        d = pb.join(tg, on="team").join(pa, on="player_id", how="left").with_columns(pl.col("gp_after").fill_null(0))
+        for gp, mins, nb, na, ga in d.select("gp", "mins", "n_before", "n_after", "gp_after").iter_rows():
+            out.setdefault(_bucket(gp / nb, mins / gp), []).append(min(1.0, ga / na))
+    return {k: np.array(v) for k, v in out.items()}
+
+
+def _pool(hist: dict[tuple[int, int], np.ndarray], key: tuple[int, int]) -> np.ndarray | None:
+    """The player's bucket, or every minutes band at the same availability when it's thin."""
+    if len(hist.get(key, ())) >= 40:
+        return hist[key]
+    merged = [v for (a, _m), v in hist.items() if a == key[0]]
+    return np.concatenate(merged) if merged and sum(map(len, merged)) >= 40 else None
+
+
 def simulate(cur: pl.DataFrame, recent_mpg: dict[str, float], team_state: dict[str, dict],
              team_wins: np.ndarray, team_order: list[str], out_until: dict[str, int],
-             pts_per_win: float, n: int = 10000, seed: int = 20262027) -> PlayerSims:
+             pts_per_win: float, n: int = 10000, seed: int = 20262027,
+             availability: dict[tuple[int, int], np.ndarray] | None = None, healthy: bool = False) -> PlayerSims:
     """
     cur          point-in-time ratings (models.players.current)
     recent_mpg   player_id -> minutes per game over recent games
@@ -58,10 +103,18 @@ def simulate(cur: pl.DataFrame, recent_mpg: dict[str, float], team_state: dict[s
         left = ts["left"]
         team_games[i] = ts["gp"] + left
         avail_games = max(0, left - out_until.get(r["player_id"], 0))
-        # availability: share of team games played so far, shrunk toward a typical 0.85
-        p_play = np.clip((r["gp"] + 0.85 * 8) / (ts["gp"] + 8), 0.05, 0.98)
-        gp_f = rng.binomial(avail_games, p_play, size=n)
         mpg_season = r["min"] / max(1, r["gp"])
+        pool = _pool(availability, _bucket(r["gp"] / max(1, ts["gp"]), mpg_season)) if availability else None
+        if healthy and mpg_season >= 20:
+            # "if everyone stays healthy": rotation players play every game they aren't already ruled out of
+            p_play = 1.0
+        elif pool is not None:
+            # rest-of-season share from similar players in past seasons, one draw per world
+            p_play = rng.choice(pool, size=n)
+        else:
+            # no history: share of team games played so far, shrunk toward a typical 0.85
+            p_play = np.clip((r["gp"] + 0.85 * 8) / (ts["gp"] + 8), 0.05, 0.98)
+        gp_f = rng.binomial(avail_games, p_play, size=n)
         mpg0 = 0.6 * recent_mpg.get(r["player_id"], mpg_season) + 0.4 * mpg_season
         mpg_f = mpg0 * np.exp(rng.normal(0, 0.10, size=n))
         min_f = gp_f * mpg_f

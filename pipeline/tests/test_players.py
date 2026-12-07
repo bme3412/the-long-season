@@ -170,3 +170,34 @@ def test_65_game_rule_counts_20_minute_games():
     assert c["g65"][0] == 62
     assert not eligible(np.array([66.0]), np.array([82.0]), 2027, np.array([62.0]))[0]
     assert eligible(np.array([66.0]), np.array([82.0]), 2027)[0]       # no minutes data: falls back to appearances
+
+
+def test_availability_history_uses_only_earlier_seasons_and_shapes_absences():
+    from datetime import date, timedelta
+    from nbafc.simulate.players import availability_history
+    rows = []
+    d0 = date(2024, 10, 22)
+    for season in (2025, 2027):          # 2027 = the season being forecast: must never be read
+        start = date(season - 1, 10, 22)
+        for g in range(80):
+            day = start + timedelta(days=2 * g)
+            for pid in range(12):
+                # in 2025, player 0 gets hurt after Dec 7 and misses the rest of the season
+                hurt = season == 2025 and pid == 0 and day >= date(season - 1, 12, 7)
+                rows.append({"season": season, "team": "BOS", "player_id": str(pid), "game_id": f"{season}-{g}",
+                             "game_date": day, "min": 0.0 if hurt else 30.0})
+    pg = pl.DataFrame(rows)
+    h = availability_history(pg, 2027, date(2026, 12, 7))
+    pooled = np.concatenate(list(h.values()))
+    assert len(pooled) == 12                 # one season of history (2025), twelve players
+    assert pooled.min() == 0.0 and np.isclose(np.sort(pooled)[1:], 1.0).all()
+
+
+def test_healthy_mode_plays_every_available_game():
+    cur = pl.DataFrame([{"player_id": "1", "team": "BOS", "gp": 15, "min": 525.0, "pts": 400.0, "poss_on": 1100.0,
+                         "impact": 4.0, "impact_season": 4.5, "impact_sd": 2.0, "war": 2.0}])
+    ts = {"BOS": {"gp": 20, "left": 62, "poss_pg": 99.0}}
+    tw = np.random.default_rng(0).integers(30, 60, size=(300, 30)).astype(np.int16)
+    order = ["ATL", "BOS"] + [f"T{i}" for i in range(28)]
+    out = simulate(cur, {"1": 35.0}, ts, tw, order, {"1": 5}, 30.0, n=300, seed=3, healthy=True)
+    assert (out.gp == 15 + 62 - 5).all()    # misses only the 5 games he's already ruled out of

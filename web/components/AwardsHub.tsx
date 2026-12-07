@@ -1,11 +1,11 @@
 "use client";
 import { track } from "@/lib/track";
 import * as d3 from "d3";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { cellColor } from "@/lib/color";
 import { useJSON } from "@/lib/data";
 import { fmtDate, fmtTime, pct } from "@/lib/format";
-import type { AwardHistory, AwardMeta, AwardsLatest, PlayerIndex, PlayerRow, TeamOdds } from "@/lib/playerTypes";
+import type { AwardHistory, AwardMeta, AwardOdds, AwardsHealthy, AwardsLatest, PlayerIndex, PlayerRow, TeamOdds } from "@/lib/playerTypes";
 import type { Status } from "@/lib/types";
 import { useWidth } from "@/lib/useWidth";
 import PlayerBadge from "./PlayerBadge";
@@ -14,8 +14,16 @@ const SERIES = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#6a4ce2"
 const FIELD = "#DEDAD1";
 const INK = "#191817", INK2 = "#5B5853";
 
-const GROUPS: [string, string[]][] = [["Most valuable", ["mvp", "all_nba"]], ["Defense", ["dpoy", "all_def"]],
-  ["Rookies", ["roy", "all_rookie"]], ["Role and growth", ["smoy", "mip"]], ["Midseason", ["all_star"]]];
+/** One table per view: an individual award and its team honors side by side, like the team forecast's rounds. */
+type View = { key: string; tab: string; title: string; single?: string; team?: string; stats: string[] };
+const VIEWS: View[] = [
+  { key: "mvp", tab: "MVP · All-NBA", title: "MVP and All-NBA", single: "mvp", team: "all_nba", stats: ["ppg", "rpg", "apg", "impact", "war"] },
+  { key: "defense", tab: "DPOY · All-Defense", title: "Defensive Player of the Year and All-Defensive", single: "dpoy", team: "all_def", stats: ["stocks", "drtg", "impact", "war"] },
+  { key: "rookies", tab: "ROY · All-Rookie", title: "Rookie of the Year and All-Rookie", single: "roy", team: "all_rookie", stats: ["ppg", "rpg", "apg", "mpg", "war"] },
+  { key: "smoy", tab: "Sixth Man", title: "Sixth Man of the Year", single: "smoy", stats: ["ppg", "bench", "impact", "war"] },
+  { key: "mip", tab: "Most Improved", title: "Most Improved Player", single: "mip", stats: ["ppg", "dppg", "dimp", "war"] },
+  { key: "all_star", tab: "All-Star", title: "All-Star", team: "all_star", stats: ["ppg", "rpg", "apg", "impact", "war"] },
+];
 
 const DEK: Record<string, string> = {
   mvp: "Chance to be named Most Valuable Player. Voters reward value (WAR), team success and scoring.",
@@ -44,20 +52,19 @@ const STAT: Record<string, Col> = {
   dppg: { key: "d_ppg", label: "Δ PPG", fmt: (p) => sign(p.d_ppg) },
   dimp: { key: "d_impact", label: "Δ Impact", fmt: (p) => sign(p.d_impact), sm: true },
 };
-const COLS: Record<string, string[]> = {
-  mvp: ["ppg", "rpg", "apg", "impact", "war"], all_nba: ["ppg", "impact", "war"],
-  dpoy: ["stocks", "drtg", "impact", "war"], all_def: ["stocks", "drtg", "impact"],
-  roy: ["ppg", "rpg", "apg", "mpg", "war"], all_rookie: ["ppg", "mpg", "war"],
-  smoy: ["ppg", "bench", "impact", "war"], mip: ["ppg", "dppg", "dimp", "war"], all_star: ["ppg", "rpg", "apg", "impact", "war"],
-};
 
 export default function AwardsHub() {
   const index = useJSON<PlayerIndex>("players/index.json");
   const latest = useJSON<AwardsLatest>("awards/latest.json");
   const history = useJSON<AwardHistory>("awards/history.json");
   const status = useJSON<Status>("status.json");
+  const healthyData = useJSON<AwardsHealthy>("awards/healthy.json");
+  const [injuries, setInjuries] = useState(true);
+  // Only offer the toggle when the healthy odds belong to the same run as the table.
+  const healthy = healthyData.data && latest.data && healthyData.data.run.forecast_ts === latest.data.run.forecast_ts
+    ? healthyData.data.players : null;
   const playerWarning = status.data?.warnings?.some((w) => w.stage.startsWith("players"));
-  const [award, setAward] = useState("mvp");
+  const [viewKey, setViewKey] = useState("mvp");
   const [q, setQ] = useState("");
   const byId = useMemo(() => new Map(index.data?.players.map((p) => [p.id, p]) ?? []), [index.data]);
 
@@ -65,8 +72,10 @@ export default function AwardsHub() {
   if (!index.data || !latest.data) return <main className="page"><p className="note">Loading…</p></main>;
   const run = latest.data.run;
   const awards = latest.data.awards;
-  const meta = awards[award];
-  const rows = meta.ids.map((id) => byId.get(id)!).filter(Boolean);
+  const view = VIEWS.find((v) => v.key === viewKey) ?? VIEWS[0];
+  const views = VIEWS.filter((v) => (v.single && awards[v.single]) || (v.team && awards[v.team]));
+  const metas = [view.single, view.team].filter((k): k is string => !!k && !!awards[k]).map((k) => ({ key: k, meta: awards[k] }));
+  const pickView = (k: string) => { setViewKey(k); track("Award tab", { award: k }); };
   const mvp = awards.mvp.ids.map((id) => byId.get(id)!).filter(Boolean);
   const mvpPct = (p: PlayerRow) => `${Math.round((p.awards.mvp as number) * 100)} percent`;
   const [lead, ...chasers] = mvp.slice(0, 3);
@@ -86,21 +95,25 @@ export default function AwardsHub() {
       )}
 
       <div className="award-strip only-sm-flex" role="tablist" aria-label="Award">
-        {GROUPS.flatMap(([, keys]) => keys).filter((k) => awards[k]).map((k) => (
-          <button key={k} role="tab" aria-selected={award === k} onClick={() => { setAward(k); track("Award tab", { award: k }); }}>{awards[k].short}</button>
-        ))}
+        {views.map((v) => <button key={v.key} role="tab" aria-selected={view.key === v.key} onClick={() => pickView(v.key)}>{v.tab}</button>)}
       </div>
       <div className="award-nav" role="tablist" aria-label="Award">
-        {GROUPS.map(([g, keys]) => (
-          <div key={g} className="award-group">
-            <span className="lbl">{g}</span>
-            <div className="seg">
-              {keys.filter((k) => awards[k]).map((k) => (
-                <button key={k} role="tab" aria-selected={award === k} onClick={() => { setAward(k); track("Award tab", { award: k }); }}>{awards[k].short}</button>
+        {healthy && (
+          <div className="award-group">
+            <span className="lbl">Injury risk</span>
+            <div className="seg" role="group" aria-label="Injury risk">
+              {([[true, "Included"], [false, "Ignored"]] as const).map(([v, l]) => (
+                <button key={l} type="button" aria-pressed={injuries === v} onClick={() => { setInjuries(v); track("Injury risk toggled", { included: v }); }}>{l}</button>
               ))}
             </div>
           </div>
-        ))}
+        )}
+        <div className="award-group">
+          <span className="lbl">Award</span>
+          <div className="seg">
+            {views.map((v) => <button key={v.key} role="tab" aria-selected={view.key === v.key} onClick={() => pickView(v.key)}>{v.tab}</button>)}
+          </div>
+        </div>
         <div className="ctl player-search">
           <span className="lbl">Find a player</span>
           <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Find a player…" aria-label="Find a player" />
@@ -112,25 +125,35 @@ export default function AwardsHub() {
         </div>
       </div>
 
-      <h2 className="award-title">{meta.label}{meta.confidence === "low" && <span className="low-conf" title="Backtest edge over the simple rule is small">Low confidence</span>}</h2>
-      <p className="note" style={{ margin: "0 0 10px", maxWidth: 760 }}>{DEK[award]}{meta.rules.includes("g65") ? " Players must appear in 65 games to be eligible." : ""}</p>
-      <AwardTable award={award} meta={meta} rows={rows} />
+      <h2 className="award-title">{view.title}{metas.some(({ meta }) => meta.confidence === "low") && <span className="low-conf" title="Backtest edge over the simple rule is small">Low confidence</span>}</h2>
+      <p className="note" style={{ margin: "0 0 10px", maxWidth: 760 }}>
+        {metas.map(({ key }) => DEK[key]).join(" ")}
+        {metas.some(({ meta }) => meta.rules.includes("g65")) ? " Players need 65 games of 20+ minutes (two of 15–20 count) to be eligible; Reach 65 is the chance they get there." : ""}
+      </p>
+      {healthy && (
+        <p className="note" style={{ margin: "0 0 10px", maxWidth: 760 }}>
+          {injuries
+            ? <>Odds include the chance of future injuries, drawn from how much similar players went on to play after this date in past seasons. Only this season counts: a player&rsquo;s injury history from earlier years is never held against him.</>
+            : <><b>Injury risk ignored:</b> every rotation player plays all his remaining games, except games he&rsquo;s already ruled out of. Use it to see who leads on merit alone.</>}
+        </p>
+      )}
+      <AwardMatrix view={view} awards={awards} byId={byId} healthy={injuries ? null : healthy} />
       <p className="note" style={{ marginTop: 8 }}>
-        Impact: points per 100 possessions better than an average player, from box scores adjusted to team results. WAR: wins above a replacement-level player.
+        Shading = probability, as on the team forecast. Impact: points per 100 possessions better than an average player, from box scores adjusted to team results. WAR: wins above a replacement-level player.
       </p>
 
-      {history.data && history.data.dates.length > 2 && history.data.awards[award] && (
-        <section>
+      {history.data && history.data.dates.length > 2 && metas.filter(({ key }) => history.data!.awards[key]).map(({ key, meta }) => (
+        <section key={key}>
           <h2 className="section">How the {meta.short} race has moved</h2>
           <p className="section-dek">{meta.kind === "single"
             ? `Share of ${meta.short} chances, rebuilt day by day from the results known at the time. The bands add up to 100%.`
             : meta.kind === "select" ? `Chance to make the ${meta.label} roster, day by day, for the leading candidates.`
             : `Chance to make an ${meta.label} team, day by day, for the leading candidates.`}</p>
           {meta.kind === "single"
-            ? <StackedRace dates={history.data.dates} series={history.data.awards[award]} order={meta.ids} label={meta.short} />
-            : <TeamLines dates={history.data.dates} series={history.data.awards[award]} order={meta.ids} byId={byId} label={meta.label} />}
+            ? <StackedRace dates={history.data!.dates} series={history.data!.awards[key]} order={meta.ids} label={meta.short} />
+            : <TeamLines dates={history.data!.dates} series={history.data!.awards[key]} order={meta.ids} byId={byId} label={meta.label} />}
         </section>
-      )}
+      ))}
     </main>
   );
 }
@@ -152,33 +175,110 @@ function Games({ p, g65 }: { p: PlayerRow; g65: boolean }) {
     {p.gp} <span className="sub">can miss {p.can_miss}</span></span>;
 }
 
-function AwardTable({ award, meta, rows }: { award: string; meta: AwardMeta; rows: PlayerRow[] }) {
-  const g65 = meta.rules.includes("g65");
-  const stats = (COLS[award] ?? ["ppg", "war"]).map((k) => STAT[k]);
-  const probCols: [string, string][] = meta.kind === "single" ? [["win", "Win"]] : meta.kind === "select" ? [["any", "Selected"]]
-    : [...(["1st", "2nd", "3rd"].slice(0, meta.teams).map((l, i) => [`team_${i + 1}`, `${l} team`] as [string, string])), ["any", "Any team"]];
+type ProbCol = { key: string; label: string; group?: string; get: (p: PlayerRow) => number; kind: "prob" | "champ"; sm?: boolean; tip: string };
+
+const odds = (src: AwardOdds, award: string, k: string): number => {
+  const v = src[award];
+  return typeof v === "number" ? v : ((v as TeamOdds | undefined)?.[k as keyof TeamOdds] ?? 0);
+};
+
+function AwardMatrix({ view, awards, byId, healthy }: {
+  view: View; awards: Record<string, AwardMeta>; byId: Map<string, PlayerRow>; healthy: AwardsHealthy["players"] | null;
+}) {
+  // With injury risk ignored, every number comes from the stays-healthy simulation.
+  const src = (p: PlayerRow): AwardOdds => healthy?.[p.id]?.awards ?? p.awards;
+  const single = view.single ? awards[view.single] : undefined;
+  const team = view.team ? awards[view.team] : undefined;
+  const g65 = !!(single?.rules.includes("g65") || team?.rules.includes("g65"));
+  const stats = view.stats.map((k) => STAT[k]);
+
+  // Probability columns, widest honor first and the headline award last (like Make playoffs … Win title).
+  const cols: ProbCol[] = [];
+  if (g65) cols.push({ key: "p65", label: "Reach 65", get: (p) => (healthy?.[p.id]?.p65 ?? p.p65) ?? (p.ineligible_65 ? 0 : 1), kind: "prob", sm: true,
+    tip: "Chance to finish with the 65 qualifying games needed to be eligible" });
+  if (team && view.team) {
+    const t = view.team;
+    const grp = team.kind === "teams" ? team.label : undefined;
+    cols.push({ key: `${t}:any`, label: team.kind === "select" ? "Selected" : "Any team", group: grp, get: (p) => odds(src(p), t, "any"),
+      kind: single ? "prob" : "champ", tip: team.kind === "select" ? `Chance to make the ${team.label} roster` : `Chance to make any ${team.label} team` });
+    if (team.kind === "teams") {
+      ["1st", "2nd", "3rd"].slice(0, team.teams).forEach((l, i) => cols.push({
+        key: `${t}:team_${i + 1}`, label: l, group: grp, get: (p) => odds(src(p), t, `team_${i + 1}`), kind: "prob", sm: i > 0,
+        tip: `Chance to make the ${team.label} ${l} team` }));
+    }
+  }
+  if (single && view.single) {
+    const s = view.single;
+    cols.push({ key: s, label: single.short, get: (p) => odds(src(p), s, "win"), kind: "champ", tip: `Chance to win ${single.label}` });
+  }
+  const headline = cols[cols.length - 1];
+
+  const rows = useMemo(() => {
+    const ids = [...new Set([...(single?.ids ?? []), ...(team?.ids ?? [])])];
+    return ids.map((id) => byId.get(id)).filter((p): p is PlayerRow => !!p);
+  }, [single, team, byId]);
+
+  type Sort = { key: string; dir: 1 | -1 };
+  const [sort, setSort] = useState<Sort>({ key: headline.key, dir: -1 });
+  useEffect(() => setSort({ key: headline.key, dir: -1 }), [view.key, headline.key]);
+  const valueOf = (p: PlayerRow, key: string): number => {
+    const c = cols.find((x) => x.key === key);
+    if (c) return c.get(p);
+    if (key === "games") return p.can_miss;
+    const st = stats.find((x) => x.key === key);
+    return st ? Number((p as unknown as Record<string, number>)[st.key] ?? 0) : 0;
+  };
+  // Ties (e.g. many players at 0%) fall back to the widest honor, then WAR.
+  const sorted = [...rows].sort((a, b) => sort.dir * (valueOf(a, sort.key) - valueOf(b, sort.key))
+    || headline.get(b) - headline.get(a) || (cols[g65 ? 1 : 0]?.get(b) ?? 0) - (cols[g65 ? 1 : 0]?.get(a) ?? 0) || b.war - a.war);
+
+  const head = (key: string, label: React.ReactNode, cls = "", tip?: string) => (
+    <th key={key} className={cls} aria-sort={sort.key === key ? (sort.dir === -1 ? "descending" : "ascending") : undefined} title={tip}>
+      <button type="button" onClick={() => { setSort((s) => ({ key, dir: s.key === key ? (-s.dir as 1 | -1) : -1 })); track("Award table sorted", { column: key }); }}>
+        {label}{sort.key === key && <span className="arrow">{sort.dir === -1 ? " ▼" : " ▲"}</span>}
+      </button>
+    </th>
+  );
+  const groups = cols.reduce<{ label?: string; span: number; sm: boolean }[]>((acc, c) => {
+    const last = acc[acc.length - 1];
+    if (last && last.label === c.group && c.group) { last.span += 1; return acc; }
+    acc.push({ label: c.group, span: 1, sm: !!c.sm });
+    return acc;
+  }, []);
+  const anyGroup = cols.some((c) => c.group);
+
   return (
     <div className="matrix-wrap">
       <table className="matrix awards">
-        <thead><tr>
-          <th className="team">Player</th><th>Games</th>
-          {stats.map((c, i) => <th key={c.key} className={c.sm || i > 0 ? "hide-sm" : ""}>{c.label}</th>)}
-          {probCols.map(([k, l]) => <th key={k} className={k === "win" || k === "any" ? "champ-h" : "hide-sm"}>{l}</th>)}
-        </tr></thead>
+        <thead>
+          {anyGroup && (
+            <tr className="grp-row">
+              <th className="team" /><th />
+              {stats.map((c, i) => <th key={c.key} className={c.sm || i > 0 ? "hide-sm" : ""} />)}
+              {groups.map((g, i) => <th key={i} colSpan={g.span} className={`grp${g.label ? " grp-line" : ""}`}>{g.label ?? ""}</th>)}
+            </tr>
+          )}
+          <tr>
+            <th className="team">Player</th>
+            {head("games", "Games", "", g65 ? "Games played; how many more they can miss and stay eligible" : "Games played")}
+            {stats.map((c, i) => head(c.key, c.label, c.sm || i > 0 ? "hide-sm" : ""))}
+            {cols.map((c) => head(c.key, c.label, `${c.kind === "champ" ? "champ-h" : ""}${c.sm ? " hide-sm" : ""}`, c.tip))}
+          </tr>
+        </thead>
         <tbody>
-          {rows.map((p) => {
-            const v = p.awards[award];
+          {sorted.map((p) => {
             const inel = g65 && p.ineligible_65;
             return (
               <tr key={p.id} className="team-row">
                 <td className="team"><PlayerCell p={p} /></td>
                 <td className="rec"><Games p={p} g65={g65} /></td>
                 {stats.map((c, i) => <td key={c.key} className={c.sm || i > 0 ? "hide-sm" : ""}>{c.fmt(p)}</td>)}
-                {probCols.map(([k]) => {
-                  const x = typeof v === "number" ? v : ((v as TeamOdds)?.[k as keyof TeamOdds] ?? 0);
-                  const main = k === "win" || k === "any";
-                  const { bg, fg } = cellColor(x, main ? "champ" : "prob");
-                  return <td key={k} className={`cell${main ? " champ" : " hide-sm"}`} style={{ background: bg, color: fg }}>{inel ? "—" : pct(x)}</td>;
+                {cols.map((c) => {
+                  const x = c.get(p);
+                  const { bg, fg } = cellColor(x, c.kind);
+                  const dash = inel && c.key !== "p65";
+                  return <td key={c.key} className={`cell${c.kind === "champ" ? " champ" : ""}${c.sm ? " hide-sm" : ""}`}
+                    style={dash ? undefined : { background: bg, color: fg }} title={`${p.name}: ${c.tip.toLowerCase()}`}>{dash ? "—" : pct(x)}</td>;
                 })}
               </tr>
             );
