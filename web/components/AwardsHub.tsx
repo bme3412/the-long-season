@@ -26,15 +26,15 @@ const VIEWS: View[] = [
 ];
 
 const DEK: Record<string, string> = {
-  mvp: "Chance to be named Most Valuable Player. Voters reward value (WAR), team success and scoring.",
-  all_nba: "Chance to make each All-NBA team (15 players, no positions).",
-  dpoy: "Chance to win Defensive Player of the Year. Box scores see defense only through steals, blocks, defensive rebounds and team defense, so treat it with care.",
-  all_def: "Chance to make each All-Defensive team (10 players).",
-  roy: "Chance to win Rookie of the Year. No 65-game rule, but voters reward rookies who play most of the season.",
-  all_rookie: "Chance to make each All-Rookie team (10 players).",
-  smoy: "Chance to win Sixth Man of the Year. Only players who come off the bench in most of their games qualify.",
-  mip: "Chance to win Most Improved Player, measured against last season. Voters rarely pick players who were already stars.",
-  all_star: "Chance to make the All-Star roster (24 spots), selected in late January by fans, players, media and coaches. Past selections stand in for popularity. Once the rosters are announced, this shows the actual selections.",
+  mvp: "Voters weigh WAR, team success and scoring.",
+  all_nba: "All-NBA: 15 players, no positions.",
+  dpoy: "Box scores only see steals, blocks, rebounds and team defense, so treat with care.",
+  all_def: "All-Defense: 10 players.",
+  roy: "Voters favor rookies who play most of the season.",
+  all_rookie: "All-Rookie: 10 players.",
+  smoy: "Only players who mostly come off the bench qualify.",
+  mip: "Measured against last season; established stars rarely win.",
+  all_star: "24 spots, picked in late January. Past selections stand in for popularity; actual rosters replace odds once announced.",
 };
 
 type Col = { key: string; label: string; fmt: (p: PlayerRow) => string; sm?: boolean };
@@ -128,15 +128,11 @@ export default function AwardsHub() {
       <h2 className="award-title">{view.title}{metas.some(({ meta }) => meta.confidence === "low") && <span className="low-conf" title="Backtest edge over the simple rule is small">Low confidence</span>}</h2>
       <p className="note" style={{ margin: "0 0 10px", maxWidth: 760 }}>
         {metas.map(({ key }) => DEK[key]).join(" ")}
-        {metas.some(({ meta }) => meta.rules.includes("g65")) ? " Players need 65 games of 20+ minutes (two of 15–20 count) to be eligible; Reach 65 is the chance they get there." : ""}
+        {metas.some(({ meta }) => meta.rules.includes("g65")) && <> <span title="65 games of 20+ minutes; two games of 15–20 minutes also count.">Reach 65 = chance of playing the 65 games needed to be eligible.</span></>}
+        {healthy && (injuries
+          ? <> <span title="Drawn from how much similar players went on to play after this date in past seasons. Injury history from earlier years is never held against a player.">Includes future injury risk, judged on this season only.</span></>
+          : <> <b>Injury risk ignored:</b> everyone plays out the season, minus games already ruled out.</>)}
       </p>
-      {healthy && (
-        <p className="note" style={{ margin: "0 0 10px", maxWidth: 760 }}>
-          {injuries
-            ? <>Odds include the chance of future injuries, drawn from how much similar players went on to play after this date in past seasons. Only this season counts: a player&rsquo;s injury history from earlier years is never held against him.</>
-            : <><b>Injury risk ignored:</b> every rotation player plays all his remaining games, except games he&rsquo;s already ruled out of. Use it to see who leads on merit alone.</>}
-        </p>
-      )}
       <AwardMatrix view={view} awards={awards} byId={byId} healthy={injuries ? null : healthy} />
       <p className="note" style={{ marginTop: 8 }}>
         Shading = probability, as on the team forecast. Impact: points per 100 possessions better than an average player, from box scores adjusted to team results. WAR: wins above a replacement-level player.
