@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
+"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__cd36dc338a__99add838cc",
-"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__7c9869139e__6a2507ece9",
+"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4065648",
@@ -58,35 +58,36 @@
 "impact_season":4.6,
 "war":2.7,
 "proj_war":[
-6.0,
-9.6,
-13.6
+4.7,
+8.5,
+12.8
 ],
 "proj_gp":[
-71,
-74,
-77
+48,
+70,
+78
 ],
-"proj_ppg":21.6,
+"proj_ppg":21.9,
 "min":729,
 "games_left":59,
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
+"p65":0.6787,
 "injury":null,
 "awards":{
-"mvp":0.0136,
+"mvp":0.0178,
 "all_nba":{
-"team_1":0.1906,
-"team_2":0.4192,
-"team_3":0.2334,
-"any":0.8432
+"team_1":0.2331,
+"team_2":0.282,
+"team_3":0.1105,
+"any":0.6256
 },
-"dpoy":0.0003,
+"dpoy":0.0047,
 "all_def":{
-"team_1":0.0508,
-"team_2":0.1005,
-"any":0.1513
+"team_1":0.0576,
+"team_2":0.0905,
+"any":0.1481
 },
 "roy":0.0,
 "all_rookie":{
@@ -96,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.865,
-"any":0.865
+"team_1":0.8099,
+"any":0.8099
 },
-"mip":0.0006
+"mip":0.001
 },
 "stocks100":2.3,
 "team_drtg":105.0,
@@ -184,7 +185,7 @@
 "id":"1966",
 "name":"LeBron James",
 "season":2016,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2015,
@@ -216,7 +217,7 @@
 "id":"3983",
 "name":"Tyreke Evans",
 "season":2018,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2017,
@@ -236,7 +237,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2024,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2023,
@@ -296,7 +297,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2019,
-"similarity":15,
+"similarity":16,
 "seasons":[
 {
 "season":2018,
@@ -324,7 +325,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2019,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2018,

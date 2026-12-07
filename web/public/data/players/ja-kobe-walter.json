@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
+"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__cd36dc338a__99add838cc",
-"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__7c9869139e__6a2507ece9",
+"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4684272",
@@ -58,14 +58,14 @@
 "impact_season":-0.5,
 "war":0.7,
 "proj_war":[
--1.1,
-2.6,
-6.5
+-0.8,
+2.2,
+5.9
 ],
 "proj_gp":[
-77,
-80,
-81
+56,
+75,
+82
 ],
 "proj_ppg":11.9,
 "min":653,
@@ -73,20 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
+"p65":0.7961,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0013,
-"team_3":0.0043,
-"any":0.0057
+"team_1":0.0,
+"team_2":0.0015,
+"team_3":0.0045,
+"any":0.006
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0063,
-"team_2":0.0119,
-"any":0.0182
+"team_1":0.0059,
+"team_2":0.0126,
+"any":0.0185
 },
 "roy":0.0,
 "all_rookie":{
@@ -96,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.032,
-"any":0.032
+"team_1":0.0268,
+"any":0.0268
 },
-"mip":0.0058
+"mip":0.006
 },
 "stocks100":2.2,
 "team_drtg":112.4,
@@ -142,7 +143,7 @@
 "id":"4397014",
 "name":"Quentin Grimes",
 "season":2024,
-"similarity":66,
+"similarity":67,
 "seasons":[
 {
 "season":2023,
@@ -170,7 +171,7 @@
 "id":"4432171",
 "name":"Moses Moody",
 "season":2025,
-"similarity":62,
+"similarity":63,
 "seasons":[
 {
 "season":2024,
@@ -190,7 +191,7 @@
 "id":"3062679",
 "name":"Josh Hart",
 "season":2019,
-"similarity":51,
+"similarity":52,
 "seasons":[
 {
 "season":2018,
@@ -222,7 +223,7 @@
 "id":"4602025",
 "name":"Sion James",
 "season":2026,
-"similarity":46,
+"similarity":47,
 "seasons":[
 {
 "season":2026,
@@ -238,7 +239,7 @@
 "id":"2581018",
 "name":"Kentavious Caldwell-Pope",
 "season":2017,
-"similarity":45,
+"similarity":46,
 "seasons":[
 {
 "season":2016,

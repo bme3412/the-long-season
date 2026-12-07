@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
+"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__cd36dc338a__99add838cc",
-"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__7c9869139e__6a2507ece9",
+"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4278355",
@@ -58,21 +58,22 @@
 "impact_season":-0.1,
 "war":0.7,
 "proj_war":[
--0.0,
-2.4,
-4.8
+0.2,
+2.0,
+4.5
 ],
 "proj_gp":[
+43,
 67,
-71,
-74
+77
 ],
-"proj_ppg":9.3,
+"proj_ppg":9.4,
 "min":381,
 "games_left":60,
 "max_gp":72,
 "can_miss":7,
 "ineligible_65":false,
+"p65":0.0,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -96,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0016,
-"any":0.0016
+"team_1":0.0023,
+"any":0.0023
 },
 "mip":0.0
 },
@@ -166,7 +167,7 @@
 "id":"4278104",
 "name":"Michael Porter Jr.",
 "season":2025,
-"similarity":52,
+"similarity":53,
 "seasons":[
 {
 "season":2024,
@@ -190,7 +191,7 @@
 "id":"6462",
 "name":"Marcus Morris Sr.",
 "season":2019,
-"similarity":47,
+"similarity":48,
 "seasons":[
 {
 "season":2018,
@@ -222,7 +223,7 @@
 "id":"2528588",
 "name":"Doug McDermott",
 "season":2021,
-"similarity":46,
+"similarity":47,
 "seasons":[
 {
 "season":2020,
@@ -254,7 +255,7 @@
 "id":"3412",
 "name":"Ryan Anderson",
 "season":2017,
-"similarity":44,
+"similarity":45,
 "seasons":[
 {
 "season":2017,
@@ -278,7 +279,7 @@
 "id":"4280151",
 "name":"Corey Kispert",
 "season":2026,
-"similarity":38,
+"similarity":39,
 "seasons":[
 {
 "season":2025,
@@ -298,7 +299,7 @@
 "id":"2528794",
 "name":"Joe Harris",
 "season":2020,
-"similarity":37,
+"similarity":38,
 "seasons":[
 {
 "season":2019,

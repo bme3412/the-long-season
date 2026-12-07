@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
+"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__cd36dc338a__99add838cc",
-"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__7c9869139e__6a2507ece9",
+"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"5081727",
@@ -58,35 +58,36 @@
 "impact_season":0.3,
 "war":0.2,
 "proj_war":[
--2.5,
-0.6,
-3.9
+-2.3,
+0.5,
+3.5
 ],
 "proj_gp":[
-78,
-80,
-81
+58,
+76,
+82
 ],
-"proj_ppg":9.0,
+"proj_ppg":8.9,
 "min":586,
 "games_left":59,
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
+"p65":0.6609,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0004,
-"team_3":0.0008,
-"any":0.0012
+"team_2":0.0006,
+"team_3":0.0013,
+"any":0.0019
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0046,
-"team_2":0.0096,
-"any":0.0142
+"team_1":0.0045,
+"team_2":0.0084,
+"any":0.0129
 },
 "roy":0.0,
 "all_rookie":{
@@ -96,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0112,
-"any":0.0112
+"team_1":0.0113,
+"any":0.0113
 },
-"mip":0.0049
+"mip":0.005
 },
 "stocks100":2.0,
 "team_drtg":107.9,
@@ -148,7 +149,7 @@
 "id":"4602025",
 "name":"Sion James",
 "season":2026,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2026,
@@ -164,7 +165,7 @@
 "id":"3062679",
 "name":"Josh Hart",
 "season":2018,
-"similarity":48,
+"similarity":49,
 "seasons":[
 {
 "season":2018,
@@ -192,7 +193,7 @@
 "id":"4066457",
 "name":"Austin Reaves",
 "season":2022,
-"similarity":47,
+"similarity":48,
 "seasons":[
 {
 "season":2022,
@@ -220,7 +221,7 @@
 "id":"4592479",
 "name":"Julian Champagnie",
 "season":2024,
-"similarity":45,
+"similarity":46,
 "seasons":[
 {
 "season":2023,
@@ -248,7 +249,7 @@
 "id":"4017839",
 "name":"Juancho Hernangomez",
 "season":2019,
-"similarity":44,
+"similarity":45,
 "seasons":[
 {
 "season":2018,
@@ -280,7 +281,7 @@
 "id":"4432171",
 "name":"Moses Moody",
 "season":2025,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2024,

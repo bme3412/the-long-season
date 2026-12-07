@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
+"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__cd36dc338a__99add838cc",
-"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__7c9869139e__6a2507ece9",
+"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4593841",
@@ -58,14 +58,14 @@
 "impact_season":0.3,
 "war":0.6,
 "proj_war":[
--0.4,
-1.8,
-4.0
+-0.2,
+1.5,
+3.5
 ],
 "proj_gp":[
-78,
-80,
-81
+50,
+73,
+82
 ],
 "proj_ppg":6.0,
 "min":425,
@@ -73,6 +73,7 @@
 "max_gp":68,
 "can_miss":3,
 "ineligible_65":false,
+"p65":0.0,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -96,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0042,
-"any":0.0042
+"team_1":0.0031,
+"any":0.0031
 },
 "mip":0.0
 },
@@ -142,7 +143,7 @@
 "id":"4431736",
 "name":"Toumani Camara",
 "season":2025,
-"similarity":46,
+"similarity":47,
 "seasons":[
 {
 "season":2024,
@@ -166,7 +167,7 @@
 "id":"3934673",
 "name":"Donte DiVincenzo",
 "season":2021,
-"similarity":44,
+"similarity":45,
 "seasons":[
 {
 "season":2020,
@@ -198,7 +199,7 @@
 "id":"2488958",
 "name":"Solomon Hill",
 "season":2020,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2019,
@@ -222,7 +223,7 @@
 "id":"2968436",
 "name":"Joe Ingles",
 "season":2016,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2015,
@@ -254,7 +255,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2017,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2016,
@@ -282,7 +283,7 @@
 "id":"3062679",
 "name":"Josh Hart",
 "season":2020,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2019,

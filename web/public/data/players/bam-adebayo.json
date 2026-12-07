@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
+"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__cd36dc338a__99add838cc",
-"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__7c9869139e__6a2507ece9",
+"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4066261",
@@ -58,35 +58,36 @@
 "impact_season":4.4,
 "war":2.3,
 "proj_war":[
-4.6,
-8.6,
-12.9
+3.9,
+7.7,
+12.0
 ],
 "proj_gp":[
-77,
-80,
-81
+56,
+75,
+82
 ],
-"proj_ppg":19.3,
+"proj_ppg":19.2,
 "min":703,
 "games_left":61,
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
+"p65":0.7721,
 "injury":null,
 "awards":{
-"mvp":0.0039,
+"mvp":0.0051,
 "all_nba":{
-"team_1":0.0352,
-"team_2":0.1585,
-"team_3":0.205,
-"any":0.3987
+"team_1":0.0596,
+"team_2":0.1659,
+"team_3":0.1714,
+"any":0.3969
 },
-"dpoy":0.0003,
+"dpoy":0.0012,
 "all_def":{
-"team_1":0.1864,
-"team_2":0.2356,
-"any":0.422
+"team_1":0.1985,
+"team_2":0.2209,
+"any":0.4194
 },
 "roy":0.0,
 "all_rookie":{
@@ -96,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.601,
-"any":0.601
+"team_1":0.5308,
+"any":0.5308
 },
-"mip":0.0073
+"mip":0.0092
 },
 "stocks100":3.4,
 "team_drtg":113.3,
@@ -184,7 +185,7 @@
 "id":"6430",
 "name":"Jimmy Butler III",
 "season":2018,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2018,
@@ -240,7 +241,7 @@
 "id":"6450",
 "name":"Kawhi Leonard",
 "season":2019,
-"similarity":7,
+"similarity":8,
 "seasons":[
 {
 "season":2018,
@@ -300,7 +301,7 @@
 "id":"2993874",
 "name":"Kyle Anderson",
 "season":2021,
-"similarity":6,
+"similarity":7,
 "seasons":[
 {
 "season":2020,
@@ -332,7 +333,7 @@
 "id":"4066328",
 "name":"Jarrett Allen",
 "season":2026,
-"similarity":5,
+"similarity":6,
 "seasons":[
 {
 "season":2025,

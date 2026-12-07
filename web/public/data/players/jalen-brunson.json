@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
+"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__cd36dc338a__99add838cc",
-"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__7c9869139e__6a2507ece9",
+"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"3934672",
@@ -58,14 +58,14 @@
 "impact_season":2.2,
 "war":2.1,
 "proj_war":[
-3.6,
-7.3,
-11.2
+3.1,
+6.5,
+10.5
 ],
 "proj_gp":[
-78,
-80,
-81
+57,
+76,
+82
 ],
 "proj_ppg":26.3,
 "min":800,
@@ -73,20 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
+"p65":0.809,
 "injury":null,
 "awards":{
-"mvp":0.0065,
+"mvp":0.0104,
 "all_nba":{
-"team_1":0.2449,
-"team_2":0.4321,
-"team_3":0.1925,
-"any":0.8695
+"team_1":0.3013,
+"team_2":0.3334,
+"team_3":0.1131,
+"any":0.7478
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0126,
-"team_2":0.0231,
-"any":0.0357
+"team_1":0.017,
+"team_2":0.0285,
+"any":0.0455
 },
 "roy":0.0,
 "all_rookie":{
@@ -96,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.9239,
-"any":0.9239
+"team_1":0.8677,
+"any":0.8677
 },
-"mip":0.0014
+"mip":0.0013
 },
 "stocks100":1.5,
 "team_drtg":108.9,
@@ -178,7 +179,7 @@
 "id":"3074752",
 "name":"Terry Rozier",
 "season":2024,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2023,
@@ -198,7 +199,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2022,
-"similarity":38,
+"similarity":39,
 "seasons":[
 {
 "season":2021,
@@ -226,7 +227,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2019,
-"similarity":37,
+"similarity":38,
 "seasons":[
 {
 "season":2018,
@@ -258,7 +259,7 @@
 "id":"2566769",
 "name":"Malcolm Brogdon",
 "season":2022,
-"similarity":35,
+"similarity":36,
 "seasons":[
 {
 "season":2021,
@@ -318,7 +319,7 @@
 "id":"3456",
 "name":"Derrick Rose",
 "season":2019,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2018,

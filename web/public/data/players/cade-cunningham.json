@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
+"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__cd36dc338a__99add838cc",
-"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__7c9869139e__6a2507ece9",
+"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4432166",
@@ -58,38 +58,39 @@
 "impact_season":3.7,
 "war":1.5,
 "proj_war":[
-2.6,
-5.9,
-9.4
+2.1,
+5.8,
+10.0
 ],
 "proj_gp":[
-54,
-59,
-63
+40,
+62,
+73
 ],
-"proj_ppg":19.5,
+"proj_ppg":19.7,
 "min":524,
 "games_left":60,
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
+"p65":0.4228,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-10"
 },
 "awards":{
-"mvp":0.0,
+"mvp":0.0034,
 "all_nba":{
-"team_1":0.0013,
-"team_2":0.0061,
-"team_3":0.0079,
-"any":0.0153
+"team_1":0.0414,
+"team_2":0.1059,
+"team_3":0.101,
+"any":0.2483
 },
-"dpoy":0.0,
+"dpoy":0.0008,
 "all_def":{
-"team_1":0.003,
-"team_2":0.0053,
-"any":0.0083
+"team_1":0.0463,
+"team_2":0.0677,
+"any":0.114
 },
 "roy":0.0,
 "all_rookie":{
@@ -99,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.3476,
-"any":0.3476
+"team_1":0.4479,
+"any":0.4479
 },
 "mip":0.0
 },
@@ -163,7 +164,7 @@
 "id":"3983",
 "name":"Tyreke Evans",
 "season":2018,
-"similarity":26,
+"similarity":27,
 "seasons":[
 {
 "season":2017,
@@ -183,7 +184,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2024,
-"similarity":25,
+"similarity":26,
 "seasons":[
 {
 "season":2023,
@@ -211,7 +212,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2016,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2015,
@@ -243,7 +244,7 @@
 "id":"4279888",
 "name":"Ja Morant",
 "season":2023,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2022,
@@ -275,7 +276,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2022,
-"similarity":22,
+"similarity":23,
 "seasons":[
 {
 "season":2021,

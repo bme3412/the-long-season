@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
+"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__cd36dc338a__99add838cc",
-"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__7c9869139e__6a2507ece9",
+"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"3978",
@@ -58,21 +58,22 @@
 "impact_season":-4.3,
 "war":0.2,
 "proj_war":[
--1.9,
-0.7,
-3.3
+-1.5,
+0.6,
+3.0
 ],
 "proj_gp":[
-70,
-73,
-76
+43,
+68,
+78
 ],
-"proj_ppg":8.9,
+"proj_ppg":9.0,
 "min":415,
 "games_left":61,
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
+"p65":0.0145,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -96,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0024,
-"any":0.0024
+"team_1":0.0018,
+"any":0.0018
 },
 "mip":0.0
 },
@@ -202,7 +203,7 @@
 "id":"165",
 "name":"Jamal Crawford",
 "season":2017,
-"similarity":16,
+"similarity":17,
 "seasons":[
 {
 "season":2016,
@@ -230,7 +231,7 @@
 "id":"4249",
 "name":"Gordon Hayward",
 "season":2024,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2023,
@@ -246,7 +247,7 @@
 "id":"3209",
 "name":"Jeff Green",
 "season":2023,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2022,
@@ -274,7 +275,7 @@
 "id":"2394",
 "name":"Kevin Martin",
 "season":2016,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2015,
@@ -290,7 +291,7 @@
 "id":"6609",
 "name":"Khris Middleton",
 "season":2026,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2025,

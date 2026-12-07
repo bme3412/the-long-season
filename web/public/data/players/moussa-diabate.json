@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
+"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__cd36dc338a__99add838cc",
-"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__7c9869139e__6a2507ece9",
+"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4433249",
@@ -58,14 +58,14 @@
 "impact_season":-0.0,
 "war":0.7,
 "proj_war":[
--0.7,
-2.7,
-6.3
+-0.5,
+2.3,
+5.9
 ],
 "proj_gp":[
-66,
-70,
-73
+45,
+68,
+77
 ],
 "proj_ppg":10.6,
 "min":519,
@@ -73,20 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
+"p65":0.6292,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0003,
-"team_3":0.0004,
-"any":0.0007
+"team_1":0.0001,
+"team_2":0.0005,
+"team_3":0.0003,
+"any":0.0009
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0135,
-"team_2":0.0267,
-"any":0.0402
+"team_1":0.0127,
+"team_2":0.0245,
+"any":0.0372
 },
 "roy":0.0,
 "all_rookie":{
@@ -96,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0064,
-"any":0.0064
+"team_1":0.0077,
+"any":0.0077
 },
-"mip":0.0015
+"mip":0.0028
 },
 "stocks100":3.6,
 "team_drtg":113.8,
@@ -154,7 +155,7 @@
 "id":"2991235",
 "name":"Steven Adams",
 "season":2018,
-"similarity":32,
+"similarity":33,
 "seasons":[
 {
 "season":2017,
@@ -186,7 +187,7 @@
 "id":"4066261",
 "name":"Bam Adebayo",
 "season":2019,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2018,
@@ -218,7 +219,7 @@
 "id":"4222252",
 "name":"Isaiah Hartenstein",
 "season":2024,
-"similarity":27,
+"similarity":28,
 "seasons":[
 {
 "season":2023,
@@ -278,7 +279,7 @@
 "id":"4701232",
 "name":"Mark Williams",
 "season":2026,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2025,

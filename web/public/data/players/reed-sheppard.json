@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
+"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__cd36dc338a__99add838cc",
-"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__7c9869139e__6a2507ece9",
+"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4711272",
@@ -58,21 +58,22 @@
 "impact_season":4.9,
 "war":1.4,
 "proj_war":[
-2.4,
-4.7,
-7.2
+2.0,
+4.0,
+6.6
 ],
 "proj_gp":[
-68,
-71,
-74
+45,
+63,
+77
 ],
-"proj_ppg":8.5,
+"proj_ppg":8.6,
 "min":396,
 "games_left":59,
 "max_gp":70,
 "can_miss":5,
 "ineligible_65":false,
+"p65":0.0,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -96,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0243,
-"any":0.0243
+"team_1":0.0215,
+"any":0.0215
 },
 "mip":0.0
 },
@@ -166,7 +167,7 @@
 "id":"2991230",
 "name":"Fred VanVleet",
 "season":2018,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2017,
@@ -198,7 +199,7 @@
 "id":"4278585",
 "name":"Collin Gillespie",
 "season":2026,
-"similarity":15,
+"similarity":16,
 "seasons":[
 {
 "season":2025,
@@ -218,7 +219,7 @@
 "id":"4066421",
 "name":"Lonzo Ball",
 "season":2021,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2020,
@@ -242,7 +243,7 @@
 "id":"4277869",
 "name":"Jose Alvarado",
 "season":2024,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2023,

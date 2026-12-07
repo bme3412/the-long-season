@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
+"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__cd36dc338a__99add838cc",
-"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__7c9869139e__6a2507ece9",
+"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"3064560",
@@ -58,21 +58,22 @@
 "impact_season":-0.9,
 "war":0.6,
 "proj_war":[
-0.0,
-2.1,
-4.2
+0.2,
+1.7,
+3.6
 ],
 "proj_gp":[
-78,
-80,
+51,
+73,
 82
 ],
-"proj_ppg":4.8,
+"proj_ppg":4.7,
 "min":361,
 "games_left":58,
 "max_gp":62,
 "can_miss":-3,
 "ineligible_65":true,
+"p65":0.0,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -96,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0038,
-"any":0.0038
+"team_1":0.0029,
+"any":0.0029
 },
 "mip":0.0
 },
@@ -184,7 +185,7 @@
 "id":"2745",
 "name":"Brandon Bass",
 "season":2016,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2015,
@@ -252,7 +253,7 @@
 "id":"2488653",
 "name":"Mason Plumlee",
 "season":2025,
-"similarity":7,
+"similarity":8,
 "seasons":[
 {
 "season":2024,
@@ -276,7 +277,7 @@
 "id":"3032976",
 "name":"Rudy Gobert",
 "season":2025,
-"similarity":7,
+"similarity":8,
 "seasons":[
 {
 "season":2024,

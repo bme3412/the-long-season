@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
+"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__cd36dc338a__99add838cc",
-"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__7c9869139e__6a2507ece9",
+"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4896372",
@@ -58,14 +58,14 @@
 "impact_season":-2.2,
 "war":-0.2,
 "proj_war":[
--3.0,
--0.7,
-1.6
+-2.6,
+-0.5,
+1.4
 ],
 "proj_gp":[
-74,
-77,
-79
+50,
+72,
+81
 ],
 "proj_ppg":6.8,
 "min":364,
@@ -73,6 +73,7 @@
 "max_gp":71,
 "can_miss":6,
 "ineligible_65":false,
+"p65":0.0,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -96,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0009,
-"any":0.0009
+"team_1":0.0004,
+"any":0.0004
 },
 "mip":0.0
 },
@@ -136,7 +137,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2022,
-"similarity":54,
+"similarity":55,
 "seasons":[
 {
 "season":2021,
@@ -164,7 +165,7 @@
 "id":"4432107",
 "name":"Marcus Sasser",
 "season":2024,
-"similarity":35,
+"similarity":36,
 "seasons":[
 {
 "season":2024,
@@ -188,7 +189,7 @@
 "id":"4683678",
 "name":"Scoot Henderson",
 "season":2025,
-"similarity":34,
+"similarity":35,
 "seasons":[
 {
 "season":2024,
@@ -212,7 +213,7 @@
 "id":"4395695",
 "name":"Jared Butler",
 "season":2025,
-"similarity":34,
+"similarity":35,
 "seasons":[
 {
 "season":2024,
@@ -228,7 +229,7 @@
 "id":"4395712",
 "name":"Andrew Nembhard",
 "season":2025,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2024,
@@ -252,7 +253,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2024,
-"similarity":31,
+"similarity":32,
 "seasons":[
 {
 "season":2023,

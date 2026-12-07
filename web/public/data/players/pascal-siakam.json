@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
+"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__cd36dc338a__99add838cc",
-"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__7c9869139e__6a2507ece9",
+"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"3149673",
@@ -58,35 +58,36 @@
 "impact_season":1.4,
 "war":1.2,
 "proj_war":[
-0.6,
-4.3,
-8.0
+0.7,
+3.7,
+7.5
 ],
 "proj_gp":[
+55,
 74,
-77,
-79
+81
 ],
-"proj_ppg":18.9,
+"proj_ppg":19.1,
 "min":673,
 "games_left":60,
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
+"p65":0.7793,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0007,
-"team_2":0.0086,
-"team_3":0.0207,
-"any":0.03
+"team_1":0.0032,
+"team_2":0.0133,
+"team_3":0.0319,
+"any":0.0484
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0041,
-"team_2":0.006,
-"any":0.0101
+"team_1":0.0038,
+"team_2":0.0076,
+"any":0.0114
 },
 "roy":0.0,
 "all_rookie":{
@@ -96,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1508,
-"any":0.1508
+"team_1":0.1506,
+"any":0.1506
 },
-"mip":0.0002
+"mip":0.0008
 },
 "stocks100":1.5,
 "team_drtg":113.0,
@@ -190,7 +191,7 @@
 "id":"4249",
 "name":"Gordon Hayward",
 "season":2021,
-"similarity":53,
+"similarity":54,
 "seasons":[
 {
 "season":2020,
@@ -218,7 +219,7 @@
 "id":"1975",
 "name":"Carmelo Anthony",
 "season":2017,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2016,
@@ -250,7 +251,7 @@
 "id":"3978",
 "name":"DeMar DeRozan",
 "season":2022,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2021,
@@ -282,7 +283,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2019,
-"similarity":30,
+"similarity":31,
 "seasons":[
 {
 "season":2018,
@@ -314,7 +315,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2026,
-"similarity":30,
+"similarity":31,
 "seasons":[
 {
 "season":2025,
@@ -334,7 +335,7 @@
 "id":"6440",
 "name":"Tobias Harris",
 "season":2024,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2023,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
+"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__cd36dc338a__99add838cc",
-"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__7c9869139e__6a2507ece9",
+"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"3995",
@@ -59,13 +59,13 @@
 "war":1.3,
 "proj_war":[
 1.2,
-4.6,
-8.1
+4.1,
+7.6
 ],
 "proj_gp":[
+55,
 74,
-77,
-79
+81
 ],
 "proj_ppg":13.1,
 "min":618,
@@ -73,23 +73,24 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
+"p65":0.7846,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2026-12-10"
 },
 "awards":{
-"mvp":0.0003,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.0009,
-"team_2":0.0078,
-"team_3":0.0179,
-"any":0.0266
+"team_1":0.0013,
+"team_2":0.0105,
+"team_3":0.026,
+"any":0.0378
 },
-"dpoy":0.0001,
+"dpoy":0.0011,
 "all_def":{
-"team_1":0.0356,
-"team_2":0.0642,
-"any":0.0998
+"team_1":0.0378,
+"team_2":0.0664,
+"any":0.1042
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +98,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.1233,
+"smoy":0.1246,
 "all_star":{
-"team_1":0.0791,
-"any":0.0791
+"team_1":0.0745,
+"any":0.0745
 },
 "mip":0.0004
 },
@@ -181,7 +182,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2022,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2021,
@@ -213,7 +214,7 @@
 "id":"272",
 "name":"Manu Ginobili",
 "season":2016,
-"similarity":27,
+"similarity":28,
 "seasons":[
 {
 "season":2015,
@@ -269,7 +270,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2026,
-"similarity":22,
+"similarity":23,
 "seasons":[
 {
 "season":2025,
@@ -289,7 +290,7 @@
 "id":"2382",
 "name":"Devin Harris",
 "season":2017,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2016,
@@ -313,7 +314,7 @@
 "id":"6442",
 "name":"Kyrie Irving",
 "season":2025,
-"similarity":15,
+"similarity":16,
 "seasons":[
 {
 "season":2024,

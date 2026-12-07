@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
+"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__cd36dc338a__99add838cc",
-"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__7c9869139e__6a2507ece9",
+"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"5279130",
@@ -58,21 +58,22 @@
 "impact_season":0.8,
 "war":-0.3,
 "proj_war":[
--2.3,
--0.8,
-0.6
+-2.4,
+-0.7,
+0.7
 ],
 "proj_gp":[
-36,
-39,
-43
+27,
+41,
+48
 ],
-"proj_ppg":11.2,
+"proj_ppg":11.3,
 "min":312,
 "games_left":61,
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
+"p65":0.0,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-27"
@@ -99,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0005,
-"any":0.0005
+"team_1":0.0003,
+"any":0.0003
 },
 "mip":0.0
 },
@@ -139,7 +140,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2024,
-"similarity":47,
+"similarity":48,
 "seasons":[
 {
 "season":2023,
@@ -167,7 +168,7 @@
 "id":"4594268",
 "name":"Anthony Edwards",
 "season":2022,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2021,
@@ -199,7 +200,7 @@
 "id":"4900671",
 "name":"Ajay Mitchell",
 "season":2026,
-"similarity":38,
+"similarity":39,
 "seasons":[
 {
 "season":2025,
@@ -219,7 +220,7 @@
 "id":"2999547",
 "name":"Gary Harris",
 "season":2018,
-"similarity":38,
+"similarity":39,
 "seasons":[
 {
 "season":2017,
@@ -251,7 +252,7 @@
 "id":"4593803",
 "name":"Jalen Williams",
 "season":2023,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2023,

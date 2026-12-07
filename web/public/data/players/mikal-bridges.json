@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
+"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__cd36dc338a__99add838cc",
-"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__7c9869139e__6a2507ece9",
+"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"3147657",
@@ -58,14 +58,14 @@
 "impact_season":-1.4,
 "war":0.7,
 "proj_war":[
--0.9,
-2.6,
-6.2
+-0.6,
+2.3,
+5.8
 ],
 "proj_gp":[
-78,
-80,
-81
+56,
+76,
+82
 ],
 "proj_ppg":10.6,
 "min":652,
@@ -73,20 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
+"p65":0.5422,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0004,
-"team_2":0.0008,
-"team_3":0.0045,
-"any":0.0057
+"team_1":0.0001,
+"team_2":0.0014,
+"team_3":0.005,
+"any":0.0065
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0152,
-"team_2":0.0278,
-"any":0.043
+"team_1":0.0108,
+"team_2":0.0204,
+"any":0.0312
 },
 "roy":0.0,
 "all_rookie":{
@@ -96,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0282,
-"any":0.0282
+"team_1":0.0277,
+"any":0.0277
 },
 "mip":0.0
 },
@@ -178,7 +179,7 @@
 "id":"4023",
 "name":"Garrett Temple",
 "season":2018,
-"similarity":59,
+"similarity":60,
 "seasons":[
 {
 "season":2017,
@@ -210,7 +211,7 @@
 "id":"4032",
 "name":"Wesley Matthews",
 "season":2018,
-"similarity":44,
+"similarity":45,
 "seasons":[
 {
 "season":2017,
@@ -242,7 +243,7 @@
 "id":"6468",
 "name":"Iman Shumpert",
 "season":2019,
-"similarity":43,
+"similarity":44,
 "seasons":[
 {
 "season":2018,
@@ -266,7 +267,7 @@
 "id":"6460",
 "name":"E'Twaun Moore",
 "season":2020,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2019,
@@ -286,7 +287,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2019,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2019,
@@ -314,7 +315,7 @@
 "id":"3999",
 "name":"James Johnson",
 "season":2019,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2018,

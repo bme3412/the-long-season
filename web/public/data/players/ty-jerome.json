@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
+"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__cd36dc338a__99add838cc",
-"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__7c9869139e__6a2507ece9",
+"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4065733",
@@ -58,35 +58,36 @@
 "impact_season":2.7,
 "war":1.7,
 "proj_war":[
-2.9,
-5.7,
-8.7
+2.4,
+5.2,
+8.6
 ],
 "proj_gp":[
-62,
-66,
-70
+43,
+65,
+75
 ],
-"proj_ppg":17.3,
+"proj_ppg":17.6,
 "min":554,
 "games_left":58,
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
+"p65":0.5037,
 "injury":null,
 "awards":{
-"mvp":0.0003,
+"mvp":0.0011,
 "all_nba":{
-"team_1":0.0028,
-"team_2":0.016,
-"team_3":0.0402,
-"any":0.059
+"team_1":0.0056,
+"team_2":0.0299,
+"team_3":0.0541,
+"any":0.0896
 },
-"dpoy":0.0,
+"dpoy":0.0002,
 "all_def":{
-"team_1":0.0049,
-"team_2":0.0096,
-"any":0.0145
+"team_1":0.0066,
+"team_2":0.009,
+"any":0.0156
 },
 "roy":0.0,
 "all_rookie":{
@@ -96,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.112,
-"any":0.112
+"team_1":0.1326,
+"any":0.1326
 },
 "mip":0.0
 },
@@ -172,7 +173,7 @@
 "id":"3983",
 "name":"Tyreke Evans",
 "season":2018,
-"similarity":51,
+"similarity":52,
 "seasons":[
 {
 "season":2017,
@@ -192,7 +193,7 @@
 "id":"6442",
 "name":"Kyrie Irving",
 "season":2022,
-"similarity":43,
+"similarity":44,
 "seasons":[
 {
 "season":2021,
@@ -240,7 +241,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2020,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2019,
@@ -272,7 +273,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2019,
-"similarity":37,
+"similarity":38,
 "seasons":[
 {
 "season":2018,
@@ -304,7 +305,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2021,
-"similarity":37,
+"similarity":38,
 "seasons":[
 {
 "season":2020,

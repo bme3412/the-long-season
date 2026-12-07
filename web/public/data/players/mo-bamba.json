@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
+"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__cd36dc338a__99add838cc",
-"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__7c9869139e__6a2507ece9",
+"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4277919",
@@ -58,14 +58,14 @@
 "impact_season":2.2,
 "war":0.4,
 "proj_war":[
--0.6,
-1.6,
-3.8
+-0.3,
+1.2,
+3.5
 ],
 "proj_gp":[
-56,
-60,
-64
+30,
+53,
+71
 ],
 "proj_ppg":7.8,
 "min":330,
@@ -73,6 +73,7 @@
 "max_gp":68,
 "can_miss":3,
 "ineligible_65":false,
+"p65":0.0,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -96,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0004,
-"any":0.0004
+"team_1":0.0,
+"any":0.0
 },
 "mip":0.0
 },
@@ -178,7 +179,7 @@
 "id":"4278049",
 "name":"Daniel Gafford",
 "season":2024,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2023,
@@ -206,7 +207,7 @@
 "id":"4257",
 "name":"Derrick Favors",
 "season":2021,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2020,
@@ -258,7 +259,7 @@
 "id":"3064560",
 "name":"Luke Kornet",
 "season":2025,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2024,
@@ -282,7 +283,7 @@
 "id":"4433136",
 "name":"Walker Kessler",
 "season":2025,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2024,
@@ -306,7 +307,7 @@
 "id":"4397424",
 "name":"Neemias Queta",
 "season":2026,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2025,

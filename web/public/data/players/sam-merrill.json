@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
+"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__cd36dc338a__99add838cc",
-"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__7c9869139e__6a2507ece9",
+"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4066757",
@@ -58,35 +58,36 @@
 "impact_season":1.5,
 "war":0.8,
 "proj_war":[
-0.5,
-3.0,
-5.6
+0.6,
+2.7,
+5.7
 ],
 "proj_gp":[
-58,
-62,
-66
+39,
+63,
+74
 ],
-"proj_ppg":8.7,
+"proj_ppg":8.6,
 "min":403,
 "games_left":59,
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
+"p65":0.2496,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0,
-"team_3":0.0,
-"any":0.0
+"team_1":0.0001,
+"team_2":0.0002,
+"team_3":0.0004,
+"any":0.0007
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0,
-"team_2":0.0,
-"any":0.0
+"team_1":0.0005,
+"team_2":0.0005,
+"any":0.001
 },
 "roy":0.0,
 "all_rookie":{
@@ -94,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0,
+"smoy":0.001,
 "all_star":{
-"team_1":0.0017,
-"any":0.0017
+"team_1":0.0051,
+"any":0.0051
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":2.5,
 "team_drtg":115.2,
@@ -166,7 +167,7 @@
 "id":"2999547",
 "name":"Gary Harris",
 "season":2024,
-"similarity":53,
+"similarity":54,
 "seasons":[
 {
 "season":2023,
@@ -190,7 +191,7 @@
 "id":"3981",
 "name":"Wayne Ellington",
 "season":2019,
-"similarity":47,
+"similarity":48,
 "seasons":[
 {
 "season":2018,
@@ -218,7 +219,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2020,
-"similarity":45,
+"similarity":46,
 "seasons":[
 {
 "season":2019,
@@ -250,7 +251,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2021,
-"similarity":43,
+"similarity":44,
 "seasons":[
 {
 "season":2020,
@@ -282,7 +283,7 @@
 "id":"2581018",
 "name":"Kentavious Caldwell-Pope",
 "season":2025,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2024,

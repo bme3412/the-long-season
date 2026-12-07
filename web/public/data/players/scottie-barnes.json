@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
+"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__cd36dc338a__99add838cc",
-"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__7c9869139e__6a2507ece9",
+"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4433134",
@@ -58,35 +58,36 @@
 "impact_season":1.6,
 "war":1.1,
 "proj_war":[
-1.0,
-4.4,
-8.1
+0.9,
+4.1,
+8.4
 ],
 "proj_gp":[
-56,
-61,
-65
+40,
+63,
+74
 ],
-"proj_ppg":21.6,
+"proj_ppg":21.8,
 "min":524,
 "games_left":61,
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
+"p65":0.4498,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0004,
 "all_nba":{
-"team_1":0.0008,
-"team_2":0.0062,
-"team_3":0.0128,
-"any":0.0198
+"team_1":0.0122,
+"team_2":0.0461,
+"team_3":0.0657,
+"any":0.124
 },
-"dpoy":0.0,
+"dpoy":0.0003,
 "all_def":{
-"team_1":0.0234,
-"team_2":0.0293,
-"any":0.0527
+"team_1":0.1088,
+"team_2":0.1256,
+"any":0.2344
 },
 "roy":0.0,
 "all_rookie":{
@@ -96,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2442,
-"any":0.2442
+"team_1":0.3132,
+"any":0.3132
 },
-"mip":0.005
+"mip":0.0237
 },
 "stocks100":4.0,
 "team_drtg":112.4,
@@ -160,7 +161,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2022,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2021,
@@ -192,7 +193,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2017,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2016,
@@ -224,7 +225,7 @@
 "id":"4566434",
 "name":"Franz Wagner",
 "season":2025,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2024,
@@ -248,7 +249,7 @@
 "id":"4593803",
 "name":"Jalen Williams",
 "season":2025,
-"similarity":19,
+"similarity":20,
 "seasons":[
 {
 "season":2024,
@@ -272,7 +273,7 @@
 "id":"3917376",
 "name":"Jaylen Brown",
 "season":2021,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2020,
@@ -304,7 +305,7 @@
 "id":"3149673",
 "name":"Pascal Siakam",
 "season":2022,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2021,

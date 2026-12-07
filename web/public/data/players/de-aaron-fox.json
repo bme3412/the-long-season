@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
+"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__cd36dc338a__99add838cc",
-"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__7c9869139e__6a2507ece9",
+"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4066259",
@@ -58,14 +58,14 @@
 "impact_season":-1.0,
 "war":0.9,
 "proj_war":[
--0.2,
-2.9,
-6.1
+0.0,
+2.5,
+5.7
 ],
 "proj_gp":[
-68,
-71,
-75
+47,
+69,
+77
 ],
 "proj_ppg":12.2,
 "min":621,
@@ -73,20 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
+"p65":0.6044,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0003,
 "all_nba":{
-"team_1":0.0008,
-"team_2":0.0066,
-"team_3":0.0214,
-"any":0.0288
+"team_1":0.0016,
+"team_2":0.0095,
+"team_3":0.0262,
+"any":0.0373
 },
-"dpoy":0.0,
+"dpoy":0.0003,
 "all_def":{
-"team_1":0.0124,
-"team_2":0.0218,
-"any":0.0342
+"team_1":0.0096,
+"team_2":0.0195,
+"any":0.0291
 },
 "roy":0.0,
 "all_rookie":{
@@ -96,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0592,
-"any":0.0592
+"team_1":0.0628,
+"any":0.0628
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":2.2,
 "team_drtg":106.9,
@@ -184,7 +185,7 @@
 "id":"4299",
 "name":"Jeremy Lin",
 "season":2019,
-"similarity":59,
+"similarity":60,
 "seasons":[
 {
 "season":2018,
@@ -220,7 +221,7 @@
 "id":"3231",
 "name":"Ramon Sessions",
 "season":2016,
-"similarity":46,
+"similarity":47,
 "seasons":[
 {
 "season":2015,
@@ -244,7 +245,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2021,
-"similarity":38,
+"similarity":39,
 "seasons":[
 {
 "season":2020,
@@ -276,7 +277,7 @@
 "id":"4397040",
 "name":"Brandon Williams",
 "season":2026,
-"similarity":31,
+"similarity":32,
 "seasons":[
 {
 "season":2025,

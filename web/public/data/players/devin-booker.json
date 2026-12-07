@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
+"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__cd36dc338a__99add838cc",
-"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__7c9869139e__6a2507ece9",
+"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"3136193",
@@ -58,14 +58,14 @@
 "impact_season":0.6,
 "war":1.1,
 "proj_war":[
-0.2,
-4.2,
-8.3
+0.4,
+3.6,
+7.7
 ],
 "proj_gp":[
-78,
-80,
-81
+56,
+76,
+82
 ],
 "proj_ppg":25.6,
 "min":766,
@@ -73,20 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
+"p65":0.8005,
 "injury":null,
 "awards":{
-"mvp":0.0013,
+"mvp":0.0015,
 "all_nba":{
-"team_1":0.0302,
-"team_2":0.1399,
-"team_3":0.183,
-"any":0.3531
+"team_1":0.0547,
+"team_2":0.1612,
+"team_3":0.1632,
+"any":0.3791
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0068,
-"team_2":0.0122,
-"any":0.019
+"team_1":0.0091,
+"team_2":0.0161,
+"any":0.0252
 },
 "roy":0.0,
 "all_rookie":{
@@ -96,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.6441,
-"any":0.6441
+"team_1":0.5735,
+"any":0.5735
 },
-"mip":0.0072
+"mip":0.0105
 },
 "stocks100":1.8,
 "team_drtg":113.9,
@@ -196,7 +197,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2018,
-"similarity":57,
+"similarity":58,
 "seasons":[
 {
 "season":2017,
@@ -228,7 +229,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2017,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2016,
@@ -292,7 +293,7 @@
 "id":"3978",
 "name":"DeMar DeRozan",
 "season":2018,
-"similarity":44,
+"similarity":45,
 "seasons":[
 {
 "season":2017,
@@ -324,7 +325,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2021,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2020,
@@ -356,7 +357,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2023,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2022,

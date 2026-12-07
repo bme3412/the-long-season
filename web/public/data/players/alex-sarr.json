@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
+"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__cd36dc338a__99add838cc",
-"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__7c9869139e__6a2507ece9",
+"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"5160992",
@@ -58,14 +58,14 @@
 "impact_season":-0.2,
 "war":0.5,
 "proj_war":[
--1.2,
-1.8,
-4.8
+-1.0,
+1.6,
+4.4
 ],
 "proj_gp":[
-74,
-77,
-79
+56,
+75,
+81
 ],
 "proj_ppg":9.9,
 "min":576,
@@ -73,20 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
+"p65":0.7718,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0,
-"team_3":0.0001,
-"any":0.0001
+"team_1":0.0001,
+"team_2":0.0002,
+"team_3":0.0005,
+"any":0.0008
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0039,
-"team_2":0.0066,
-"any":0.0105
+"team_1":0.0035,
+"team_2":0.0074,
+"any":0.0109
 },
 "roy":0.0,
 "all_rookie":{
@@ -96,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0031,
-"any":0.0031
+"team_1":0.0037,
+"any":0.0037
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":3.4,
 "team_drtg":115.8,
@@ -142,7 +143,7 @@
 "id":"4593125",
 "name":"Santi Aldama",
 "season":2023,
-"similarity":57,
+"similarity":58,
 "seasons":[
 {
 "season":2022,
@@ -174,7 +175,7 @@
 "id":"4432639",
 "name":"Jabari Smith Jr.",
 "season":2024,
-"similarity":47,
+"similarity":48,
 "seasons":[
 {
 "season":2023,
@@ -202,7 +203,7 @@
 "id":"4065654",
 "name":"Jonathan Isaac",
 "season":2019,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2018,
@@ -226,7 +227,7 @@
 "id":"4396971",
 "name":"Naz Reid",
 "season":2021,
-"similarity":31,
+"similarity":32,
 "seasons":[
 {
 "season":2020,
@@ -258,7 +259,7 @@
 "id":"2490089",
 "name":"Mike Muscala",
 "season":2017,
-"similarity":31,
+"similarity":32,
 "seasons":[
 {
 "season":2016,
@@ -290,7 +291,7 @@
 "id":"4277964",
 "name":"Xavier Tillman",
 "season":2021,
-"similarity":28,
+"similarity":29,
 "seasons":[
 {
 "season":2021,
