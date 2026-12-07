@@ -145,10 +145,10 @@ export default function Matrix({
                 <tr
                   className={`team-row${isOpen ? " open" : ""}${cut ? " divider" : ""}`}
                   onClick={() => { if (!isOpen) track("Team expanded", { team: t.abbr }); setOpen(isOpen ? null : t.abbr); }}
-                  aria-expanded={isOpen}
                 >
                   <td className="team">
-                    <div className="team-cell">
+                    {/* A real button so the row opens from the keyboard; its click bubbles to the row handler. */}
+                    <button type="button" className="team-cell" aria-expanded={isOpen}>
                       <span className="tick" style={{ background: t.color }} />
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img src={t.logo} alt="" loading="lazy" />
@@ -157,7 +157,7 @@ export default function Matrix({
                         {conf === "all" && <span className="cf">{t.conf}</span>}
                       </span>
                       <span className="chev" aria-hidden>▶</span>
-                    </div>
+                    </button>
                   </td>
                   <td className="rec">{t.w}–{t.l}</td>
                   <td className="rating hide-sm">{isElo ? Math.round(t.rating) : (t.rating > 0 ? "+" : "") + t.rating.toFixed(1)}</td>

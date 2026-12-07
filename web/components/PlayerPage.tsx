@@ -47,7 +47,7 @@ export default function PlayerPage({ slug }: { slug: string }) {
         </section>
         <section>
           <h4>Wins above replacement by season</h4>
-          <WarChart p={p} />
+          <WarChart p={p} season={data.run.season} />
           <p className="note">This season: wins so far (dot), projected season total (●) and the middle 80% of outcomes (bar).</p>
           <h4 style={{ marginTop: 22 }}>Award chances</h4>
           <AwardOdds p={p} />
@@ -87,10 +87,10 @@ function Percentiles({ p }: { p: PlayerDetail }) {
           {p.profile.filter((r) => r.group === g).map((r) => {
             const v = p.percentiles[r.key];
             return (
-              <div key={r.key} className="pctl-row" title={v !== undefined ? `${v}th percentile` : "Not enough minutes"}>
+              <div key={r.key} className="pctl-row" title={v !== undefined ? `${ordinal(v)} percentile` : "Not enough minutes"}>
                 <span className="pctl-label">{r.label}</span>
                 <span className="pctl-val">{fmt(r.key, p[r.key])}</span>
-                <svg viewBox="0 0 200 18" className="pctl-track" preserveAspectRatio="none" aria-label={`${r.label}: ${v ?? "n/a"} percentile`}>
+                <svg viewBox="0 0 200 18" className="pctl-track" preserveAspectRatio="none" aria-label={`${r.label}: ${v !== undefined ? `${ordinal(v)} percentile` : "not enough minutes"}`}>
                   {[0, 25, 50, 75, 100].map((t) => <line key={t} x1={t * 2} x2={t * 2} y1={t === 50 ? 1 : 5} y2={t === 50 ? 17 : 13} stroke={t === 50 ? "#C9C3B8" : "#E4DFD5"} />)}
                   <line x1={0} x2={200} y1={9} y2={9} stroke="#E4DFD5" />
                   {v !== undefined && <circle cx={Math.max(5, Math.min(195, v * 2))} cy={9} r={5.5} fill={dotColor(v, r.better)} stroke="#FAF8F3" strokeWidth={1.5} />}
@@ -105,9 +105,9 @@ function Percentiles({ p }: { p: PlayerDetail }) {
   );
 }
 
-function WarChart({ p }: { p: PlayerDetail }) {
+function WarChart({ p, season }: { p: PlayerDetail; season: number }) {
   const [box, w] = useWidth<HTMLDivElement>(560);
-  const cur = p.history.length ? Math.max(...p.history.map((h) => h.season)) + 1 : 2027;
+  const cur = season;
   const pts = [...p.history.map((h) => ({ s: h.season, v: h.war })), { s: cur, v: p.proj_war[1] }];
   const W = Math.max(280, w), H = 200, m = { l: 30, r: 36, t: 14, b: 24 };
   const xs = d3.scalePoint<number>().domain(pts.map((d) => d.s)).range([m.l + 10, W - m.r - 10]);
@@ -219,4 +219,11 @@ function GameLog({ p }: { p: PlayerDetail }) {
       </table>
     </div>
   );
+}
+
+/** 1st, 2nd, 3rd, 4th … 11th, 12th, 13th … 21st, 22nd … */
+function ordinal(n: number): string {
+  const t = n % 100;
+  if (t >= 11 && t <= 13) return `${n}th`;
+  return `${n}${["th", "st", "nd", "rd"][n % 10] ?? "th"}`;
 }

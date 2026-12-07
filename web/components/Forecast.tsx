@@ -29,7 +29,11 @@ export default function Forecast() {
   const timeline = useMemo(() => (liveDate ? [...dates.filter((d) => d < liveDate), liveDate] : dates), [dates, liveDate]);
   const selDate = date && date !== liveDate ? date : null;
   const replay = useJSON<Snapshot>(selDate ? `snapshots/${model}/${selDate}.json` : null);
-  const snap = selDate ? replay.data : latest.data;
+  // The replay on screen: the requested date once it has loaded, else the previously shown one while
+  // the next loads. With nothing loaded yet (or a failed fetch) the live forecast stays up, labelled as such.
+  const shownDate = selDate && replay.data ? replay.data.run.as_of : null;
+  const snap = shownDate ? replay.data : latest.data;
+  const replayPending = selDate !== null && shownDate !== selDate;
 
   const refDate = useMemo(() => {
     if (compare === "none" || !liveDate) return null;
@@ -55,19 +59,26 @@ export default function Forecast() {
     <main className="page" onMouseLeave={() => setTip(null)}>
       <h1 className="hed">2026–27 NBA predictions</h1>
       <p className="dek">
-        {selDate ? <>As of the morning of {fmtDate(selDate, { month: "long", day: "numeric" })}, the </> : <>The </>}
-        {a.location} {a.name} {selDate ? "were" : "are"} the projected favorites, with a <b>{Math.round(a.p_champ * 100)} percent</b> chance to win the title,
+        {shownDate ? <>As of the morning of {fmtDate(shownDate, { month: "long", day: "numeric" })}, the </> : <>The </>}
+        {a.location} {a.name} {shownDate ? "were" : "are"} the projected favorites, with a <b>{Math.round(a.p_champ * 100)} percent</b> chance to win the title,
         ahead of the {b.location} {b.name} ({Math.round(b.p_champ * 100)} percent) and {c.location} {c.name} ({Math.round(c.p_champ * 100)} percent).
         Every team&rsquo;s odds below are projections, based on simulating the rest of the season {r.n_sims.toLocaleString()} times.
       </p>
       <p className="meta">
-        {selDate ? <span className="replay-flag">Replay</span> : null}
-        {selDate
-          ? <>Forecast reconstructed with results through <b>{fmtDate(addDays(selDate, -1), { month: "long", day: "numeric" })}</b> only</>
+        {shownDate ? <span className="replay-flag">Replay</span> : null}
+        {shownDate
+          ? <>Forecast reconstructed with results through <b>{fmtDate(addDays(shownDate, -1), { month: "long", day: "numeric" })}</b> only</>
           : <>Updated <b>{fmtDate(r.forecast_ts, { month: "short", day: "numeric" })}, {fmtTime(r.forecast_ts)} ET</b> · results through <b>{fmtDate(r.last_completed_date, { month: "short", day: "numeric" })}</b></>}
         {" "}· {r.completed_games} of {r.completed_games + r.remaining_games + r.unresolved_slots.length} games played · {r.n_sims.toLocaleString()} simulations · {MODEL_LABEL[model]} model
       </p>
-      {(err || ageH > 36) && !selDate && (
+      {replayPending && selDate && (
+        <p className={replay.error ? "stale" : "meta"} role="status">
+          {replay.error
+            ? <>The forecast for {fmtDate(selDate, { month: "long", day: "numeric" })} could not be loaded. Showing {shownDate ? <>{fmtDate(shownDate, { month: "long", day: "numeric" })}</> : "the latest forecast"} instead.</>
+            : <>Loading the forecast for {fmtDate(selDate, { month: "long", day: "numeric" })}…</>}
+        </p>
+      )}
+      {(err || ageH > 36) && !shownDate && (
         <p className="stale">
           {err ? <>The latest update failed during <b>{err.stage}</b> ({fmtDate(err.at)}, {fmtTime(err.at)} ET). </> : null}
           Showing the last valid forecast, from {fmtDate(latest.data.run.forecast_ts, { month: "long", day: "numeric" })} at {fmtTime(latest.data.run.forecast_ts)} ET.

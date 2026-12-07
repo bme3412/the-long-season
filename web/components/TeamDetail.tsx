@@ -1,7 +1,7 @@
 "use client";
 import * as d3 from "d3";
 import { cellColor } from "@/lib/color";
-import { fmtDate, pctLong } from "@/lib/format";
+import { fmtDate, pct, pctLong } from "@/lib/format";
 import type { History, Injuries, Snapshot, Team } from "@/lib/types";
 import { useJSON } from "@/lib/data";
 import type { PlayerIndex } from "@/lib/playerTypes";
@@ -150,17 +150,16 @@ function ProbPanel({ label, dates, vals, top, ticks, color, showX }: {
   const line = d3.line<number>().x((_, i) => x(dates[i])).y((v) => y(v)).curve(d3.curveMonotoneX);
   const area = d3.area<number>().x((_, i) => x(dates[i])).y0(y(0)).y1((v) => y(v)).curve(d3.curveMonotoneX);
   const last = vals.length - 1;
-  const fmt = (v: number) => { const p = v * 100; return p === 0 ? "0%" : p < 1 ? "<1%" : p > 99 && p < 100 ? ">99%" : `${Math.round(p)}%`; };
   const tick = (v: number) => `${+(v * 100).toFixed(top < 0.05 ? 1 : 0)}%`;
   return (
-    <svg className="chart" viewBox={`0 0 ${W} ${H}`} width="100%" role="img" aria-label={`${label} probability over time, now ${fmt(vals[last])}`}>
+    <svg className="chart" viewBox={`0 0 ${W} ${H}`} width="100%" role="img" aria-label={`${label} probability over time, now ${pct(vals[last])}`}>
       <text x={m.l} y={11} style={{ fill: color, fontWeight: 600 }}>{label.toUpperCase()}</text>
       <g className="grid">{ticks.map((v) => <line key={v} x1={m.l} x2={W - m.r} y1={y(v)} y2={y(v)} />)}</g>
       {ticks.map((v) => <text key={v} x={m.l - 6} y={y(v) + 4} textAnchor="end">{tick(v)}</text>)}
       <path d={area(vals) ?? ""} fill={color} opacity={0.1} />
       <path d={line(vals) ?? ""} fill="none" stroke={color} strokeWidth={2} />
       <circle cx={x(dates[last])} cy={y(vals[last])} r={3} fill={color} />
-      <text x={x(dates[last]) + 6} y={y(vals[last]) + 4} style={{ fill: color, fontWeight: 600 }}>{fmt(vals[last])}</text>
+      <text x={x(dates[last]) + 6} y={y(vals[last]) + 4} style={{ fill: color, fontWeight: 600 }}>{pct(vals[last])}</text>
       {showX && x.ticks(4).map((d) => <text key={+d} x={x(d)} y={H - 4} textAnchor="middle">{d3.timeFormat("%b %-d")(d)}</text>)}
     </svg>
   );

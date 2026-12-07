@@ -6,6 +6,7 @@ import { cellColor } from "@/lib/color";
 import { useJSON } from "@/lib/data";
 import { fmtDate, fmtTime, pct } from "@/lib/format";
 import type { AwardHistory, AwardMeta, AwardsLatest, PlayerIndex, PlayerRow, TeamOdds } from "@/lib/playerTypes";
+import type { Status } from "@/lib/types";
 import { useWidth } from "@/lib/useWidth";
 import PlayerBadge from "./PlayerBadge";
 
@@ -54,6 +55,8 @@ export default function AwardsHub() {
   const index = useJSON<PlayerIndex>("players/index.json");
   const latest = useJSON<AwardsLatest>("awards/latest.json");
   const history = useJSON<AwardHistory>("awards/history.json");
+  const status = useJSON<Status>("status.json");
+  const playerWarning = status.data?.warnings?.some((w) => w.stage.startsWith("players"));
   const [award, setAward] = useState("mvp");
   const [q, setQ] = useState("");
   const byId = useMemo(() => new Map(index.data?.players.map((p) => [p.id, p]) ?? []), [index.data]);
@@ -77,6 +80,9 @@ export default function AwardsHub() {
         inside the same simulated seasons as the team forecast.</span>
       </p>
       <p className="meta">Updated <b>{fmtDate(run.forecast_ts, { month: "short", day: "numeric" })}, {fmtTime(run.forecast_ts)} ET</b></p>
+      {playerWarning && (
+        <p className="stale">The latest update could not refresh all player data. These predictions are from the time shown above.</p>
+      )}
 
       <div className="award-strip only-sm-flex" role="tablist" aria-label="Award">
         {GROUPS.flatMap(([, keys]) => keys).filter((k) => awards[k]).map((k) => (

@@ -84,6 +84,7 @@ table.matrix { border-collapse: separate; border-spacing: 0; width: 100%; min-wi
 .matrix td.team, .matrix th.team { position: sticky; left: 0; z-index: 2; background: var(--paper); text-align: left; }
 .matrix thead th.team { z-index: 4; }
 .team-cell { display: flex; align-items: center; gap: 8px; min-width: 176px; }
+button.team-cell { width: 100%; padding: 0; border: 0; background: none; font: inherit; color: inherit; text-align: left; cursor: pointer; }
 .team-cell img { width: 22px; height: 22px; object-fit: contain; }
 .team-cell .tick { width: 3px; height: 22px; }
 .team-cell .nm { font-size: 15.5px; font-weight: 600; color: var(--ink); }

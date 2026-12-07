@@ -2,7 +2,7 @@
 import { track } from "@/lib/track";
 import * as d3 from "d3";
 import { useMemo, useState } from "react";
-import { fmtDate, pctLong } from "@/lib/format";
+import { fmtDate, pct, pctLong } from "@/lib/format";
 import type { History, Snapshot, Team } from "@/lib/types";
 import { useWidth } from "@/lib/useWidth";
 
@@ -146,7 +146,6 @@ function PlayoffMultiples({ history, snap }: { history: History; snap: Snapshot 
     const px = ((e.clientX - r.left) / r.width) * W;
     setHoverI(d3.bisector((d: Date) => d).center(dates, x.invert(px)));
   };
-  const fmt = (p: number) => (p >= 0.995 && p < 1 ? ">99%" : p > 0 && p < 0.005 ? "<1%" : `${Math.round(p * 100)}%`);
 
   return (
     <>
@@ -166,10 +165,10 @@ function PlayoffMultiples({ history, snap }: { history: History; snap: Snapshot 
                   <div key={t.abbr} className="mcell">
                     <div className="mhead">
                       <span><span className="mrank">{rank + 1}</span>{t.name}</span>
-                      <b>{fmt(s[hi])}</b>
+                      <b>{pct(s[hi])}</b>
                     </div>
                     <svg viewBox={`0 0 ${W} ${H}`} width="100%" role="img" onMouseMove={onMove} onMouseLeave={() => setHoverI(null)}
-                      aria-label={`${t.name} playoff odds: ${fmt(s[0])} on opening night, ${fmt(s[last])} today`}>
+                      aria-label={`${t.name} playoff odds: ${pct(s[0])} on opening night, ${pct(s[last])} today`}>
                       <line x1={m.l} x2={W - m.r} y1={y(0.5)} y2={y(0.5)} stroke="#C9C3B8" strokeDasharray="2 2" />
                       <line x1={m.l} x2={W - m.r} y1={y(0)} y2={y(0)} stroke={RULE} />
                       <line x1={m.l} x2={W - m.r} y1={y(1)} y2={y(1)} stroke={RULE} />
