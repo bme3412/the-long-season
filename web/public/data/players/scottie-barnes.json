@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4433134",
@@ -32,6 +32,7 @@
 "country":"USA",
 "country_code":"us",
 "gp":15,
+"gp65":15,
 "gs":15,
 "mpg":34.9,
 "ppg":27.5,
@@ -59,14 +60,14 @@
 "proj_war":[
 0.9,
 4.4,
-8.1
+8.2
 ],
 "proj_gp":[
 57,
 61,
 65
 ],
-"proj_ppg":21.6,
+"proj_ppg":21.7,
 "min":524,
 "games_left":61,
 "max_gp":76,
@@ -74,18 +75,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.001,
-"team_2":0.0072,
-"team_3":0.0123,
-"any":0.0205
+"team_1":0.0011,
+"team_2":0.0058,
+"team_3":0.0134,
+"any":0.0203
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.018,
-"team_2":0.0272,
-"any":0.0452
+"team_1":0.0219,
+"team_2":0.0313,
+"any":0.0532
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +96,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2524,
-"any":0.2524
+"team_1":0.244,
+"any":0.244
 },
-"mip":0.0052
+"mip":0.0051
 },
 "stocks100":4.0,
 "team_drtg":112.4,
@@ -108,17 +109,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":43,
+"ts":44,
 "usage100":98,
 "ft_pct":37,
 "fg3a_rate":13,
 "fta_rate":56,
-"ast100":79,
+"ast100":78,
 "tov100":86,
-"dreb100":58,
+"dreb100":59,
 "oreb100":71,
-"blk100":85,
-"stl100":84
+"blk100":84,
+"stl100":85
 },
 "team_name":"Raptors",
 "team_color":"#CE1141",
@@ -159,7 +160,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2022,
-"similarity":23,
+"similarity":26,
 "seasons":[
 {
 "season":2021,
@@ -191,7 +192,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2017,
-"similarity":22,
+"similarity":24,
 "seasons":[
 {
 "season":2016,
@@ -223,7 +224,7 @@
 "id":"4566434",
 "name":"Franz Wagner",
 "season":2025,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2024,
@@ -239,7 +240,7 @@
 },
 {
 "season":2027,
-"war":1.2
+"war":1.5
 }
 ]
 },
@@ -247,7 +248,7 @@
 "id":"4593803",
 "name":"Jalen Williams",
 "season":2025,
-"similarity":18,
+"similarity":21,
 "seasons":[
 {
 "season":2024,
@@ -271,7 +272,7 @@
 "id":"3917376",
 "name":"Jaylen Brown",
 "season":2021,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2020,
@@ -303,7 +304,7 @@
 "id":"3149673",
 "name":"Pascal Siakam",
 "season":2022,
-"similarity":16,
+"similarity":19,
 "seasons":[
 {
 "season":2021,

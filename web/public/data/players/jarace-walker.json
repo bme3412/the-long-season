@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"5106060",
@@ -32,6 +32,7 @@
 "country":"USA",
 "country_code":"us",
 "gp":19,
+"gp65":8,
 "gs":2,
 "mpg":17.6,
 "ppg":5.6,
@@ -69,8 +70,8 @@
 "proj_ppg":5.3,
 "min":335,
 "games_left":60,
-"max_gp":79,
-"can_miss":14,
+"max_gp":68,
+"can_miss":3,
 "ineligible_65":false,
 "injury":null,
 "awards":{
@@ -78,14 +79,14 @@
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0001,
-"any":0.0001
+"team_3":0.0,
+"any":0.0
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0003,
-"team_2":0.0003,
-"any":0.0006
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +94,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0001,
+"smoy":0.0,
 "all_star":{
-"team_1":0.0002,
-"any":0.0002
+"team_1":0.0001,
+"any":0.0001
 },
 "mip":0.0
 },
@@ -109,16 +110,16 @@
 "returning":true,
 "percentiles":{
 "ts":2,
-"usage100":38,
+"usage100":39,
 "ft_pct":16,
 "fg3a_rate":66,
-"fta_rate":58,
+"fta_rate":59,
 "ast100":53,
-"tov100":53,
+"tov100":54,
 "dreb100":87,
-"oreb100":70,
-"blk100":64,
-"stl100":11
+"oreb100":68,
+"blk100":63,
+"stl100":12
 },
 "team_name":"Pacers",
 "team_color":"#002D62",
@@ -147,7 +148,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2017,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2016,
@@ -179,7 +180,7 @@
 "id":"4397166",
 "name":"CJ Elleby",
 "season":2022,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2021,
@@ -195,7 +196,7 @@
 "id":"5211176",
 "name":"Tidjane Salaun",
 "season":2025,
-"similarity":26,
+"similarity":28,
 "seasons":[
 {
 "season":2025,
@@ -215,7 +216,7 @@
 "id":"4594326",
 "name":"Kris Murray",
 "season":2025,
-"similarity":24,
+"similarity":27,
 "seasons":[
 {
 "season":2024,
@@ -239,7 +240,7 @@
 "id":"4278075",
 "name":"Kevin Knox II",
 "season":2020,
-"similarity":23,
+"similarity":26,
 "seasons":[
 {
 "season":2019,
@@ -271,7 +272,7 @@
 "id":"4066218",
 "name":"Grant Williams",
 "season":2020,
-"similarity":21,
+"similarity":24,
 "seasons":[
 {
 "season":2020,

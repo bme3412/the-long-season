@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"5214989",
@@ -32,6 +32,7 @@
 "country":null,
 "country_code":null,
 "gp":3,
+"gp65":0,
 "gs":0,
 "mpg":4.3,
 "ppg":0.7,
@@ -54,7 +55,7 @@
 "fg3a_rate":0.0,
 "fta_rate":0.0,
 "impact":-1.5,
-"impact_season":-0.3,
+"impact_season":-0.4,
 "war":0.0,
 "proj_war":[
 -0.2,
@@ -62,15 +63,15 @@
 0.3
 ],
 "proj_gp":[
-17,
-22,
-26
+16,
+21,
+25
 ],
 "proj_ppg":1.5,
 "min":13,
-"games_left":59,
-"max_gp":62,
-"can_miss":-3,
+"games_left":58,
+"max_gp":58,
+"can_miss":-7,
 "ineligible_65":true,
 "injury":null,
 "awards":{
@@ -101,7 +102,7 @@
 "mip":0.0
 },
 "stocks100":0.0,
-"team_drtg":117.3,
+"team_drtg":118.0,
 "d_ppg":0.0,
 "d_impact":0.0,
 "bench_share":1.0,

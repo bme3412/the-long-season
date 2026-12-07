@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"5124612",
@@ -32,6 +32,7 @@
 "country":"Bahamas",
 "country_code":"bs",
 "gp":23,
+"gp65":23,
 "gs":23,
 "mpg":34.1,
 "ppg":14.1,
@@ -59,10 +60,10 @@
 "proj_war":[
 0.9,
 4.5,
-8.3
+8.2
 ],
 "proj_gp":[
-74,
+75,
 77,
 79
 ],
@@ -74,18 +75,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0005,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.002,
-"team_2":0.0149,
-"team_3":0.0315,
-"any":0.0484
+"team_1":0.0024,
+"team_2":0.0112,
+"team_3":0.0272,
+"any":0.0408
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0182,
-"team_2":0.0325,
-"any":0.0507
+"team_1":0.0256,
+"team_2":0.0401,
+"any":0.0657
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +96,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1544,
-"any":0.1544
+"team_1":0.148,
+"any":0.148
 },
-"mip":0.0015
+"mip":0.0011
 },
 "stocks100":2.8,
 "team_drtg":111.3,
@@ -108,16 +109,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":35,
+"ts":34,
 "usage100":41,
 "ft_pct":61,
 "fg3a_rate":37,
 "fta_rate":20,
 "ast100":72,
 "tov100":18,
-"dreb100":64,
+"dreb100":63,
 "oreb100":47,
-"blk100":38,
+"blk100":37,
 "stl100":80
 },
 "team_name":"76ers",
@@ -135,7 +136,7 @@
 "id":"4709138",
 "name":"Brandin Podziemski",
 "season":2025,
-"similarity":76,
+"similarity":78,
 "seasons":[
 {
 "season":2024,
@@ -159,7 +160,7 @@
 "id":"3934673",
 "name":"Donte DiVincenzo",
 "season":2020,
-"similarity":53,
+"similarity":55,
 "seasons":[
 {
 "season":2019,
@@ -191,7 +192,7 @@
 "id":"4395630",
 "name":"Devin Vassell",
 "season":2022,
-"similarity":42,
+"similarity":45,
 "seasons":[
 {
 "season":2021,
@@ -223,7 +224,7 @@
 "id":"4396993",
 "name":"Tyrese Haliburton",
 "season":2021,
-"similarity":41,
+"similarity":44,
 "seasons":[
 {
 "season":2021,
@@ -251,7 +252,7 @@
 "id":"4066372",
 "name":"Kevin Huerter",
 "season":2021,
-"similarity":41,
+"similarity":44,
 "seasons":[
 {
 "season":2020,
@@ -283,7 +284,7 @@
 "id":"2594922",
 "name":"Otto Porter Jr.",
 "season":2016,
-"similarity":37,
+"similarity":40,
 "seasons":[
 {
 "season":2015,

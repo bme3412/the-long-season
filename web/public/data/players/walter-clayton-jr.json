@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4896372",
@@ -32,6 +32,7 @@
 "country":"USA",
 "country_code":"us",
 "gp":21,
+"gp65":11,
 "gs":0,
 "mpg":17.3,
 "ppg":6.8,
@@ -57,8 +58,8 @@
 "impact_season":-2.2,
 "war":-0.2,
 "proj_war":[
--3.0,
--0.7,
+-3.1,
+-0.6,
 1.7
 ],
 "proj_gp":[
@@ -69,23 +70,23 @@
 "proj_ppg":6.8,
 "min":364,
 "games_left":60,
-"max_gp":81,
-"can_miss":16,
+"max_gp":71,
+"can_miss":6,
 "ineligible_65":false,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0001,
-"team_3":0.0001,
-"any":0.0002
+"team_2":0.0,
+"team_3":0.0,
+"any":0.0
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0006,
-"team_2":0.001,
-"any":0.0016
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +96,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0011,
-"any":0.0011
+"team_1":0.0005,
+"any":0.0005
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":2.0,
 "team_drtg":111.9,
@@ -108,16 +109,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":38,
-"usage100":47,
-"ft_pct":45,
-"fg3a_rate":71,
-"fta_rate":38,
+"ts":39,
+"usage100":48,
+"ft_pct":46,
+"fg3a_rate":72,
+"fta_rate":40,
 "ast100":87,
 "tov100":84,
 "dreb100":48,
 "oreb100":19,
-"blk100":14,
+"blk100":13,
 "stl100":55
 },
 "team_name":"Mavericks",
@@ -135,7 +136,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2022,
-"similarity":53,
+"similarity":55,
 "seasons":[
 {
 "season":2021,
@@ -163,7 +164,7 @@
 "id":"4432107",
 "name":"Marcus Sasser",
 "season":2024,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2024,
@@ -187,7 +188,7 @@
 "id":"4683678",
 "name":"Scoot Henderson",
 "season":2025,
-"similarity":33,
+"similarity":36,
 "seasons":[
 {
 "season":2024,
@@ -211,7 +212,7 @@
 "id":"4395695",
 "name":"Jared Butler",
 "season":2025,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2024,
@@ -227,7 +228,7 @@
 "id":"4395712",
 "name":"Andrew Nembhard",
 "season":2025,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2024,
@@ -251,7 +252,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2024,
-"similarity":30,
+"similarity":33,
 "seasons":[
 {
 "season":2023,

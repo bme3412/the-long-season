@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4431678",
@@ -32,6 +32,7 @@
 "country":"USA",
 "country_code":"us",
 "gp":23,
+"gp65":23,
 "gs":23,
 "mpg":35.5,
 "ppg":24.7,
@@ -57,12 +58,12 @@
 "impact_season":3.4,
 "war":2.8,
 "proj_war":[
-5.6,
+5.5,
 9.2,
 13.0
 ],
 "proj_gp":[
-74,
+75,
 77,
 79
 ],
@@ -74,18 +75,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0121,
+"mvp":0.0088,
 "all_nba":{
-"team_1":0.2485,
-"team_2":0.4286,
-"team_3":0.1903,
-"any":0.8674
+"team_1":0.1934,
+"team_2":0.421,
+"team_3":0.2248,
+"any":0.8392
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0155,
-"team_2":0.0275,
-"any":0.043
+"team_1":0.0171,
+"team_2":0.0283,
+"any":0.0454
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +96,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.9147,
-"any":0.9147
+"team_1":0.8939,
+"any":0.8939
 },
-"mip":0.0008
+"mip":0.001
 },
 "stocks100":2.2,
 "team_drtg":111.3,
@@ -112,9 +113,9 @@
 "usage100":89,
 "ft_pct":90,
 "fg3a_rate":31,
-"fta_rate":83,
+"fta_rate":82,
 "ast100":82,
-"tov100":48,
+"tov100":49,
 "dreb100":18,
 "oreb100":6,
 "blk100":30,
@@ -165,7 +166,7 @@
 "id":"3934672",
 "name":"Jalen Brunson",
 "season":2023,
-"similarity":62,
+"similarity":64,
 "seasons":[
 {
 "season":2022,
@@ -189,7 +190,7 @@
 },
 {
 "season":2027,
-"war":1.8
+"war":2.0
 }
 ]
 },
@@ -197,7 +198,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2018,
-"similarity":58,
+"similarity":60,
 "seasons":[
 {
 "season":2017,
@@ -229,7 +230,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2023,
-"similarity":55,
+"similarity":57,
 "seasons":[
 {
 "season":2022,
@@ -261,7 +262,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2017,
-"similarity":44,
+"similarity":47,
 "seasons":[
 {
 "season":2016,
@@ -293,7 +294,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2024,
-"similarity":36,
+"similarity":38,
 "seasons":[
 {
 "season":2023,
@@ -321,7 +322,7 @@
 "id":"4066457",
 "name":"Austin Reaves",
 "season":2025,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2024,
@@ -337,7 +338,7 @@
 },
 {
 "season":2027,
-"war":0.4
+"war":0.6
 }
 ]
 }

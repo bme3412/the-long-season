@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4683678",
@@ -32,6 +32,7 @@
 "country":"USA",
 "country_code":"us",
 "gp":23,
+"gp65":21,
 "gs":5,
 "mpg":25.1,
 "ppg":11.7,
@@ -57,7 +58,7 @@
 "impact_season":-4.8,
 "war":-0.6,
 "proj_war":[
--5.6,
+-5.7,
 -2.3,
 1.0
 ],
@@ -69,23 +70,23 @@
 "proj_ppg":11.6,
 "min":578,
 "games_left":59,
-"max_gp":82,
-"can_miss":17,
+"max_gp":80,
+"can_miss":15,
 "ineligible_65":false,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0005,
-"team_3":0.0014,
-"any":0.002
+"team_1":0.0,
+"team_2":0.0004,
+"team_3":0.0009,
+"any":0.0013
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0026,
-"team_2":0.0061,
-"any":0.0087
+"team_1":0.0034,
+"team_2":0.0049,
+"any":0.0083
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,12 +94,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.008,
+"smoy":0.0084,
 "all_star":{
-"team_1":0.0093,
-"any":0.0093
+"team_1":0.0095,
+"any":0.0095
 },
-"mip":0.0002
+"mip":0.0
 },
 "stocks100":1.6,
 "team_drtg":107.9,
@@ -109,15 +110,15 @@
 "returning":true,
 "percentiles":{
 "ts":11,
-"usage100":73,
+"usage100":74,
 "ft_pct":54,
-"fg3a_rate":54,
-"fta_rate":71,
+"fg3a_rate":55,
+"fta_rate":70,
 "ast100":35,
 "tov100":73,
 "dreb100":21,
 "oreb100":10,
-"blk100":38,
+"blk100":37,
 "stl100":16
 },
 "team_name":"Trail Blazers",
@@ -147,7 +148,7 @@
 "id":"4914336",
 "name":"Shaedon Sharpe",
 "season":2024,
-"similarity":44,
+"similarity":47,
 "seasons":[
 {
 "season":2023,
@@ -171,7 +172,7 @@
 "id":"4433218",
 "name":"Jaden Ivey",
 "season":2024,
-"similarity":44,
+"similarity":47,
 "seasons":[
 {
 "season":2023,
@@ -195,7 +196,7 @@
 "id":"3102528",
 "name":"Dante Exum",
 "season":2017,
-"similarity":44,
+"similarity":46,
 "seasons":[
 {
 "season":2017,
@@ -223,7 +224,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2016,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2016,
@@ -251,7 +252,7 @@
 "id":"2578213",
 "name":"Ben McLemore",
 "season":2016,
-"similarity":37,
+"similarity":40,
 "seasons":[
 {
 "season":2015,
@@ -283,7 +284,7 @@
 "id":"3893019",
 "name":"Timothe Luwawu-Cabarrot",
 "season":2017,
-"similarity":35,
+"similarity":38,
 "seasons":[
 {
 "season":2017,

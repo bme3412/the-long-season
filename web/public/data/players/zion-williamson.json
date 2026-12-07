@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4395628",
@@ -32,6 +32,7 @@
 "country":"USA",
 "country_code":"us",
 "gp":20,
+"gp65":20,
 "gs":20,
 "mpg":33.1,
 "ppg":22.4,
@@ -57,12 +58,12 @@
 "impact_season":1.9,
 "war":1.2,
 "proj_war":[
-0.7,
+0.8,
 4.2,
 7.9
 ],
 "proj_gp":[
-67,
+68,
 71,
 74
 ],
@@ -74,18 +75,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0013,
-"team_2":0.0069,
-"team_3":0.0149,
-"any":0.0231
+"team_1":0.0007,
+"team_2":0.0056,
+"team_3":0.0137,
+"any":0.02
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.011,
-"team_2":0.0186,
-"any":0.0296
+"team_1":0.0135,
+"team_2":0.0234,
+"any":0.0369
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +96,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0742,
-"any":0.0742
+"team_1":0.0729,
+"any":0.0729
 },
-"mip":0.0031
+"mip":0.0028
 },
 "stocks100":3.4,
 "team_drtg":116.2,
@@ -110,15 +111,15 @@
 "percentiles":{
 "ts":91,
 "usage100":79,
-"ft_pct":35,
+"ft_pct":34,
 "fg3a_rate":8,
 "fta_rate":96,
 "ast100":48,
-"tov100":57,
+"tov100":56,
 "dreb100":36,
-"oreb100":75,
-"blk100":64,
-"stl100":84
+"oreb100":74,
+"blk100":63,
+"stl100":85
 },
 "team_name":"Pelicans",
 "team_color":"#0C2340",
@@ -165,7 +166,7 @@
 "id":"4066328",
 "name":"Jarrett Allen",
 "season":2026,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2025,
@@ -177,7 +178,7 @@
 },
 {
 "season":2027,
-"war":1.0
+"war":1.1
 }
 ]
 },
@@ -185,7 +186,7 @@
 "id":"2991055",
 "name":"Montrezl Harrell",
 "season":2019,
-"similarity":12,
+"similarity":14,
 "seasons":[
 {
 "season":2018,
@@ -217,7 +218,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2023,
-"similarity":10,
+"similarity":11,
 "seasons":[
 {
 "season":2022,
@@ -241,7 +242,7 @@
 },
 {
 "season":2027,
-"war":2.9
+"war":3.1
 }
 ]
 },
@@ -249,7 +250,7 @@
 "id":"4066261",
 "name":"Bam Adebayo",
 "season":2022,
-"similarity":10,
+"similarity":11,
 "seasons":[
 {
 "season":2021,
@@ -281,7 +282,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2023,
-"similarity":8,
+"similarity":9,
 "seasons":[
 {
 "season":2022,
@@ -313,7 +314,7 @@
 "id":"6430",
 "name":"Jimmy Butler III",
 "season":2018,
-"similarity":8,
+"similarity":9,
 "seasons":[
 {
 "season":2018,

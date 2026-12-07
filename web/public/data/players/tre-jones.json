@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4395626",
@@ -32,6 +32,7 @@
 "country":"USA",
 "country_code":"us",
 "gp":21,
+"gp65":12,
 "gs":1,
 "mpg":20.2,
 "ppg":11.8,
@@ -57,9 +58,9 @@
 "impact_season":2.9,
 "war":1.1,
 "proj_war":[
-1.3,
+1.4,
 4.3,
-7.4
+7.3
 ],
 "proj_gp":[
 77,
@@ -69,23 +70,23 @@
 "proj_ppg":10.5,
 "min":424,
 "games_left":61,
-"max_gp":82,
-"can_miss":17,
+"max_gp":73,
+"can_miss":8,
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0004,
-"team_3":0.0008,
-"any":0.0014
+"team_1":0.0,
+"team_2":0.0,
+"team_3":0.0,
+"any":0.0
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0015,
-"team_2":0.0018,
-"any":0.0033
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,12 +94,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0089,
+"smoy":0.0,
 "all_star":{
-"team_1":0.0119,
-"any":0.0119
+"team_1":0.011,
+"any":0.011
 },
-"mip":0.0003
+"mip":0.0
 },
 "stocks100":2.9,
 "team_drtg":116.0,
@@ -108,17 +109,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":48,
+"ts":49,
 "usage100":77,
 "ft_pct":75,
-"fg3a_rate":13,
+"fg3a_rate":14,
 "fta_rate":90,
 "ast100":94,
-"tov100":57,
+"tov100":56,
 "dreb100":15,
 "oreb100":37,
 "blk100":30,
-"stl100":84
+"stl100":85
 },
 "team_name":"Bulls",
 "team_color":"#CE1141",
@@ -165,7 +166,7 @@
 "id":"4015",
 "name":"Jeff Teague",
 "season":2017,
-"similarity":34,
+"similarity":37,
 "seasons":[
 {
 "season":2016,
@@ -197,7 +198,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2016,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2015,
@@ -229,7 +230,7 @@
 "id":"3973",
 "name":"Darren Collison",
 "season":2015,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2015,
@@ -257,7 +258,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2015,
-"similarity":28,
+"similarity":31,
 "seasons":[
 {
 "season":2015,
@@ -285,7 +286,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2015,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2015,
@@ -313,7 +314,7 @@
 "id":"4238",
 "name":"Eric Bledsoe",
 "season":2017,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2016,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4395630",
@@ -32,6 +32,7 @@
 "country":"USA",
 "country_code":"us",
 "gp":22,
+"gp65":22,
 "gs":22,
 "mpg":31.0,
 "ppg":11.7,
@@ -58,7 +59,7 @@
 "war":1.6,
 "proj_war":[
 2.2,
-5.6,
+5.5,
 9.0
 ],
 "proj_gp":[
@@ -74,18 +75,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0004,
+"mvp":0.0005,
 "all_nba":{
-"team_1":0.0016,
-"team_2":0.0193,
-"team_3":0.0424,
-"any":0.0633
+"team_1":0.0023,
+"team_2":0.0182,
+"team_3":0.0419,
+"any":0.0624
 },
 "dpoy":0.0001,
 "all_def":{
-"team_1":0.0469,
-"team_2":0.0786,
-"any":0.1255
+"team_1":0.0535,
+"team_2":0.0885,
+"any":0.142
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +96,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1362,
-"any":0.1362
+"team_1":0.1344,
+"any":0.1344
 },
-"mip":0.0002
+"mip":0.0007
 },
 "stocks100":3.4,
 "team_drtg":106.9,
@@ -111,14 +112,14 @@
 "ts":24,
 "usage100":27,
 "ft_pct":89,
-"fg3a_rate":62,
-"fta_rate":39,
-"ast100":54,
+"fg3a_rate":63,
+"fta_rate":40,
+"ast100":55,
 "tov100":5,
 "dreb100":38,
 "oreb100":10,
-"blk100":53,
-"stl100":91
+"blk100":52,
+"stl100":90
 },
 "team_name":"Spurs",
 "team_color":"#2F3B45",
@@ -165,7 +166,7 @@
 "id":"4066436",
 "name":"De'Anthony Melton",
 "season":2024,
-"similarity":53,
+"similarity":55,
 "seasons":[
 {
 "season":2023,
@@ -193,7 +194,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2016,
-"similarity":41,
+"similarity":44,
 "seasons":[
 {
 "season":2015,
@@ -225,7 +226,7 @@
 "id":"2990992",
 "name":"Marcus Smart",
 "season":2020,
-"similarity":33,
+"similarity":36,
 "seasons":[
 {
 "season":2019,
@@ -257,7 +258,7 @@
 "id":"3064447",
 "name":"Delon Wright",
 "season":2019,
-"similarity":33,
+"similarity":36,
 "seasons":[
 {
 "season":2018,
@@ -289,7 +290,7 @@
 "id":"2581018",
 "name":"Kentavious Caldwell-Pope",
 "season":2018,
-"similarity":32,
+"similarity":34,
 "seasons":[
 {
 "season":2017,
@@ -321,7 +322,7 @@
 "id":"2490620",
 "name":"Robert Covington",
 "season":2018,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2017,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4593841",
@@ -32,6 +32,7 @@
 "country":"USA",
 "country_code":"us",
 "gp":23,
+"gp65":9,
 "gs":3,
 "mpg":18.5,
 "ppg":6.0,
@@ -57,35 +58,35 @@
 "impact_season":0.3,
 "war":0.6,
 "proj_war":[
--0.4,
+-0.3,
 1.8,
 4.0
 ],
 "proj_gp":[
 78,
 80,
-82
+81
 ],
 "proj_ppg":6.0,
 "min":425,
 "games_left":59,
-"max_gp":82,
-"can_miss":17,
+"max_gp":68,
+"can_miss":3,
 "ineligible_65":false,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0005,
-"team_3":0.0006,
-"any":0.0011
+"team_2":0.0,
+"team_3":0.0,
+"any":0.0
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0021,
-"team_2":0.0058,
-"any":0.0079
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,12 +94,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0001,
+"smoy":0.0,
 "all_star":{
-"team_1":0.0056,
-"any":0.0056
+"team_1":0.0045,
+"any":0.0045
 },
-"mip":0.0002
+"mip":0.0
 },
 "stocks100":2.3,
 "team_drtg":105.0,
@@ -108,14 +109,14 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":37,
-"usage100":22,
-"ft_pct":97,
+"ts":36,
+"usage100":21,
+"ft_pct":98,
 "fg3a_rate":83,
-"fta_rate":21,
+"fta_rate":20,
 "ast100":35,
-"tov100":36,
-"dreb100":62,
+"tov100":37,
+"dreb100":61,
 "oreb100":76,
 "blk100":1,
 "stl100":80
@@ -141,7 +142,7 @@
 "id":"4431736",
 "name":"Toumani Camara",
 "season":2025,
-"similarity":45,
+"similarity":48,
 "seasons":[
 {
 "season":2024,
@@ -165,7 +166,7 @@
 "id":"3934673",
 "name":"Donte DiVincenzo",
 "season":2021,
-"similarity":43,
+"similarity":45,
 "seasons":[
 {
 "season":2020,
@@ -197,7 +198,7 @@
 "id":"2488958",
 "name":"Solomon Hill",
 "season":2020,
-"similarity":41,
+"similarity":44,
 "seasons":[
 {
 "season":2019,
@@ -221,7 +222,7 @@
 "id":"2968436",
 "name":"Joe Ingles",
 "season":2016,
-"similarity":40,
+"similarity":43,
 "seasons":[
 {
 "season":2015,
@@ -253,7 +254,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2017,
-"similarity":40,
+"similarity":43,
 "seasons":[
 {
 "season":2016,
@@ -281,7 +282,7 @@
 "id":"3062679",
 "name":"Josh Hart",
 "season":2020,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2019,

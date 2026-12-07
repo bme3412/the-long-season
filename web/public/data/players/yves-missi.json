@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"5061589",
@@ -32,6 +32,7 @@
 "country":"Cameroon",
 "country_code":"cm",
 "gp":11,
+"gp65":9,
 "gs":11,
 "mpg":21.9,
 "ppg":5.0,
@@ -69,8 +70,8 @@
 "proj_ppg":6.9,
 "min":241,
 "games_left":59,
-"max_gp":70,
-"can_miss":5,
+"max_gp":68,
+"can_miss":3,
 "ineligible_65":false,
 "injury":null,
 "awards":{
@@ -115,7 +116,7 @@
 "fta_rate":72,
 "ast100":20,
 "tov100":23,
-"dreb100":90,
+"dreb100":91,
 "oreb100":100,
 "blk100":95,
 "stl100":36

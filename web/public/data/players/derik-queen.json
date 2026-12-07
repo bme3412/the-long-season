@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4869780",
@@ -32,6 +32,7 @@
 "country":"USA",
 "country_code":"us",
 "gp":23,
+"gp65":18,
 "gs":1,
 "mpg":22.0,
 "ppg":12.2,
@@ -59,7 +60,7 @@
 "proj_war":[
 -3.3,
 -0.4,
-2.5
+2.4
 ],
 "proj_gp":[
 78,
@@ -69,23 +70,23 @@
 "proj_ppg":10.9,
 "min":507,
 "games_left":59,
-"max_gp":82,
-"can_miss":17,
+"max_gp":77,
+"can_miss":12,
 "ineligible_65":false,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0001,
-"team_3":0.0001,
-"any":0.0002
+"team_2":0.0,
+"team_3":0.0,
+"any":0.0
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0031,
-"team_2":0.0045,
-"any":0.0076
+"team_1":0.0001,
+"team_2":0.0001,
+"any":0.0002
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,12 +94,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0044,
+"smoy":0.0004,
 "all_star":{
-"team_1":0.0015,
-"any":0.0015
+"team_1":0.002,
+"any":0.002
 },
-"mip":0.0005
+"mip":0.0
 },
 "stocks100":4.1,
 "team_drtg":116.2,
@@ -109,16 +110,16 @@
 "returning":true,
 "percentiles":{
 "ts":60,
-"usage100":80,
+"usage100":81,
 "ft_pct":47,
-"fg3a_rate":12,
+"fg3a_rate":13,
 "fta_rate":94,
 "ast100":48,
 "tov100":98,
 "dreb100":97,
-"oreb100":80,
+"oreb100":79,
 "blk100":90,
-"stl100":68
+"stl100":69
 },
 "team_name":"Pelicans",
 "team_color":"#0C2340",
@@ -135,7 +136,7 @@
 "id":"4871144",
 "name":"Alperen Sengun",
 "season":2022,
-"similarity":27,
+"similarity":30,
 "seasons":[
 {
 "season":2022,
@@ -163,7 +164,7 @@
 "id":"3102530",
 "name":"Jusuf Nurkic",
 "season":2017,
-"similarity":26,
+"similarity":29,
 "seasons":[
 {
 "season":2016,
@@ -195,7 +196,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2018,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2017,
@@ -227,7 +228,7 @@
 "id":"4066261",
 "name":"Bam Adebayo",
 "season":2020,
-"similarity":9,
+"similarity":11,
 "seasons":[
 {
 "season":2019,
@@ -259,7 +260,7 @@
 "id":"4258",
 "name":"DeMarcus Cousins",
 "season":2015,
-"similarity":9,
+"similarity":10,
 "seasons":[
 {
 "season":2015,
@@ -283,7 +284,7 @@
 "id":"3907487",
 "name":"Marquese Chriss",
 "season":2020,
-"similarity":7,
+"similarity":9,
 "seasons":[
 {
 "season":2019,

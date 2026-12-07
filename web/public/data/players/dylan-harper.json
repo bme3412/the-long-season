@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"5037871",
@@ -32,6 +32,7 @@
 "country":"USA",
 "country_code":"us",
 "gp":19,
+"gp65":19,
 "gs":17,
 "mpg":31.2,
 "ppg":19.6,
@@ -57,7 +58,7 @@
 "impact_season":1.8,
 "war":1.1,
 "proj_war":[
-0.5,
+0.6,
 3.6,
 6.7
 ],
@@ -74,12 +75,12 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0006,
+"mvp":0.001,
 "all_nba":{
-"team_1":0.0034,
-"team_2":0.0256,
-"team_3":0.0494,
-"any":0.0784
+"team_1":0.0039,
+"team_2":0.0224,
+"team_3":0.0537,
+"any":0.08
 },
 "dpoy":0.0,
 "all_def":{
@@ -95,10 +96,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1321,
-"any":0.1321
+"team_1":0.1376,
+"any":0.1376
 },
-"mip":0.0196
+"mip":0.0173
 },
 "stocks100":1.4,
 "team_drtg":106.9,
@@ -108,17 +109,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":69,
+"ts":70,
 "usage100":82,
-"ft_pct":79,
-"fg3a_rate":16,
+"ft_pct":78,
+"fg3a_rate":17,
 "fta_rate":43,
-"ast100":75,
+"ast100":76,
 "tov100":45,
-"dreb100":53,
+"dreb100":54,
 "oreb100":37,
 "blk100":6,
-"stl100":20
+"stl100":22
 },
 "team_name":"Spurs",
 "team_color":"#2F3B45",
@@ -135,7 +136,7 @@
 "id":"4593803",
 "name":"Jalen Williams",
 "season":2024,
-"similarity":45,
+"similarity":48,
 "seasons":[
 {
 "season":2023,
@@ -163,7 +164,7 @@
 "id":"4431678",
 "name":"Tyrese Maxey",
 "season":2023,
-"similarity":33,
+"similarity":36,
 "seasons":[
 {
 "season":2022,
@@ -195,7 +196,7 @@
 "id":"4395630",
 "name":"Devin Vassell",
 "season":2024,
-"similarity":30,
+"similarity":33,
 "seasons":[
 {
 "season":2023,
@@ -223,7 +224,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2020,
-"similarity":30,
+"similarity":33,
 "seasons":[
 {
 "season":2019,
@@ -251,7 +252,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2023,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2022,
@@ -275,7 +276,7 @@
 },
 {
 "season":2027,
-"war":1.1
+"war":1.2
 }
 ]
 },
@@ -283,7 +284,7 @@
 "id":"5061575",
 "name":"Kon Knueppel",
 "season":2026,
-"similarity":28,
+"similarity":31,
 "seasons":[
 {
 "season":2026,

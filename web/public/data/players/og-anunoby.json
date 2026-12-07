@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"3934719",
@@ -32,6 +32,7 @@
 "country":"England",
 "country_code":"gb-eng",
 "gp":18,
+"gp65":18,
 "gs":18,
 "mpg":34.1,
 "ppg":16.2,
@@ -58,37 +59,37 @@
 "war":1.0,
 "proj_war":[
 0.1,
-3.6,
-7.1
+3.5,
+7.0
 ],
 "proj_gp":[
-63,
-67,
-70
+61,
+65,
+69
 ],
 "proj_ppg":15.0,
 "min":614,
-"games_left":60,
-"max_gp":78,
-"can_miss":13,
+"games_left":59,
+"max_gp":77,
+"can_miss":12,
 "ineligible_65":false,
 "injury":{
-"status":"Out",
+"status":"Day-To-Day",
 "return_date":"2026-12-10"
 },
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0006,
-"team_2":0.0057,
-"team_3":0.0144,
-"any":0.0207
+"team_1":0.0004,
+"team_2":0.0052,
+"team_3":0.0127,
+"any":0.0183
 },
-"dpoy":0.0002,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.121,
-"team_2":0.1653,
-"any":0.2863
+"team_1":0.0934,
+"team_2":0.1343,
+"any":0.2277
 },
 "roy":0.0,
 "all_rookie":{
@@ -98,13 +99,13 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.066,
-"any":0.066
+"team_1":0.0603,
+"any":0.0603
 },
 "mip":0.0004
 },
 "stocks100":3.5,
-"team_drtg":108.5,
+"team_drtg":108.9,
 "d_ppg":-0.5,
 "d_impact":-0.9,
 "bench_share":0.0,
@@ -114,14 +115,14 @@
 "ts":46,
 "usage100":63,
 "ft_pct":81,
-"fg3a_rate":57,
+"fg3a_rate":59,
 "fta_rate":92,
 "ast100":24,
-"tov100":48,
+"tov100":49,
 "dreb100":50,
 "oreb100":55,
 "blk100":77,
-"stl100":72
+"stl100":73
 },
 "team_name":"Knicks",
 "team_color":"#006BB6",
@@ -186,7 +187,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2025,
-"similarity":33,
+"similarity":36,
 "seasons":[
 {
 "season":2024,
@@ -210,7 +211,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2022,
-"similarity":28,
+"similarity":31,
 "seasons":[
 {
 "season":2021,
@@ -242,7 +243,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2020,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2019,
@@ -274,7 +275,7 @@
 "id":"3015",
 "name":"Paul Millsap",
 "season":2017,
-"similarity":21,
+"similarity":24,
 "seasons":[
 {
 "season":2016,
@@ -306,7 +307,7 @@
 "id":"3133603",
 "name":"Kelly Oubre Jr.",
 "season":2026,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2025,
@@ -326,7 +327,7 @@
 "id":"3970",
 "name":"DeMarre Carroll",
 "season":2018,
-"similarity":18,
+"similarity":21,
 "seasons":[
 {
 "season":2017,

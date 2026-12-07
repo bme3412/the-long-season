@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4351852",
@@ -32,6 +32,7 @@
 "country":"USA",
 "country_code":"us",
 "gp":17,
+"gp65":7,
 "gs":5,
 "mpg":17.9,
 "ppg":4.9,
@@ -57,9 +58,9 @@
 "impact_season":-0.6,
 "war":0.6,
 "proj_war":[
-0.3,
+0.2,
 2.1,
-4.1
+4.2
 ],
 "proj_gp":[
 58,
@@ -69,8 +70,8 @@
 "proj_ppg":5.7,
 "min":305,
 "games_left":59,
-"max_gp":76,
-"can_miss":11,
+"max_gp":66,
+"can_miss":1,
 "ineligible_65":false,
 "injury":null,
 "awards":{
@@ -83,9 +84,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0019,
-"team_2":0.0042,
-"any":0.0061
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,8 +96,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0009,
-"any":0.0009
+"team_1":0.0014,
+"any":0.0014
 },
 "mip":0.0
 },
@@ -108,15 +109,15 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":68,
+"ts":69,
 "usage100":6,
 "ft_pct":0,
 "fg3a_rate":0,
 "fta_rate":98,
 "ast100":7,
-"tov100":33,
+"tov100":34,
 "dreb100":83,
-"oreb100":96,
+"oreb100":95,
 "blk100":92,
 "stl100":63
 },
@@ -177,7 +178,7 @@
 "id":"2774",
 "name":"Ian Mahinmi",
 "season":2016,
-"similarity":55,
+"similarity":58,
 "seasons":[
 {
 "season":2015,
@@ -209,7 +210,7 @@
 "id":"2991235",
 "name":"Steven Adams",
 "season":2021,
-"similarity":30,
+"similarity":33,
 "seasons":[
 {
 "season":2020,
@@ -237,7 +238,7 @@
 "id":"2488653",
 "name":"Mason Plumlee",
 "season":2018,
-"similarity":24,
+"similarity":26,
 "seasons":[
 {
 "season":2017,
@@ -269,7 +270,7 @@
 "id":"4278049",
 "name":"Daniel Gafford",
 "season":2026,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2025,
@@ -289,7 +290,7 @@
 "id":"2534781",
 "name":"Gorgui Dieng",
 "season":2016,
-"similarity":22,
+"similarity":25,
 "seasons":[
 {
 "season":2015,
@@ -321,7 +322,7 @@
 "id":"2579258",
 "name":"Cody Zeller",
 "season":2019,
-"similarity":21,
+"similarity":24,
 "seasons":[
 {
 "season":2018,

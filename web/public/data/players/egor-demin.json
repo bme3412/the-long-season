@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"5175643",
@@ -32,6 +32,7 @@
 "country":"Russia",
 "country_code":"ru",
 "gp":15,
+"gp65":13,
 "gs":8,
 "mpg":22.8,
 "ppg":10.7,
@@ -57,9 +58,9 @@
 "impact_season":-5.0,
 "war":-0.1,
 "proj_war":[
--2.7,
+-2.8,
 -0.2,
-2.3
+2.4
 ],
 "proj_gp":[
 56,
@@ -69,8 +70,8 @@
 "proj_ppg":9.8,
 "min":342,
 "games_left":61,
-"max_gp":76,
-"can_miss":11,
+"max_gp":74,
+"can_miss":9,
 "ineligible_65":false,
 "injury":{
 "status":"Day-To-Day",
@@ -87,8 +88,8 @@
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0,
-"team_2":0.0002,
-"any":0.0002
+"team_2":0.0,
+"any":0.0
 },
 "roy":0.0,
 "all_rookie":{
@@ -98,8 +99,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0006,
-"any":0.0006
+"team_1":0.0002,
+"any":0.0002
 },
 "mip":0.0
 },
@@ -111,17 +112,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":12,
-"usage100":79,
-"ft_pct":69,
-"fg3a_rate":84,
+"ts":11,
+"usage100":80,
+"ft_pct":68,
+"fg3a_rate":86,
 "fta_rate":65,
 "ast100":70,
 "tov100":95,
-"dreb100":10,
+"dreb100":11,
 "oreb100":19,
-"blk100":38,
-"stl100":72
+"blk100":37,
+"stl100":73
 },
 "team_name":"Nets",
 "team_color":"#000000",
@@ -138,7 +139,7 @@
 "id":"4845367",
 "name":"Stephon Castle",
 "season":2025,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2025,
@@ -158,7 +159,7 @@
 "id":"4683027",
 "name":"Theo Maledon",
 "season":2021,
-"similarity":17,
+"similarity":20,
 "seasons":[
 {
 "season":2021,
@@ -182,7 +183,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2020,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2020,
@@ -206,7 +207,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2022,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2022,
@@ -234,7 +235,7 @@
 "id":"4432168",
 "name":"Josh Christopher",
 "season":2022,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2022,
@@ -254,7 +255,7 @@
 "id":"4432166",
 "name":"Cade Cunningham",
 "season":2022,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2022,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"6589",
@@ -32,6 +32,7 @@
 "country":"USA",
 "country_code":"us",
 "gp":18,
+"gp65":18,
 "gs":18,
 "mpg":25.7,
 "ppg":4.0,
@@ -78,14 +79,14 @@
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0001,
-"any":0.0001
+"team_3":0.0,
+"any":0.0
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0105,
-"team_2":0.0217,
-"any":0.0322
+"team_1":0.0096,
+"team_2":0.0166,
+"any":0.0262
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,8 +96,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0005,
-"any":0.0005
+"team_1":0.0007,
+"any":0.0007
 },
 "mip":0.0
 },
@@ -109,14 +110,14 @@
 "returning":true,
 "percentiles":{
 "ts":5,
-"usage100":3,
-"ft_pct":16,
+"usage100":2,
+"ft_pct":17,
 "fg3a_rate":65,
-"fta_rate":24,
-"ast100":97,
-"tov100":92,
-"dreb100":53,
-"oreb100":58,
+"fta_rate":25,
+"ast100":96,
+"tov100":91,
+"dreb100":54,
+"oreb100":57,
 "blk100":77,
 "stl100":55
 },
@@ -201,7 +202,7 @@
 "id":"165",
 "name":"Jamal Crawford",
 "season":2019,
-"similarity":6,
+"similarity":7,
 "seasons":[
 {
 "season":2018,
@@ -221,7 +222,7 @@
 "id":"1765",
 "name":"Matt Barnes",
 "season":2017,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2016,
@@ -237,7 +238,7 @@
 "id":"2768",
 "name":"Jarrett Jack",
 "season":2018,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2018,
@@ -249,7 +250,7 @@
 "id":"3468",
 "name":"Russell Westbrook",
 "season":2025,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2024,
@@ -269,7 +270,7 @@
 "id":"1994",
 "name":"Steve Blake",
 "season":2015,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2015,
@@ -285,7 +286,7 @@
 "id":"1987",
 "name":"Dwyane Wade",
 "season":2018,
-"similarity":2,
+"similarity":3,
 "seasons":[
 {
 "season":2018,

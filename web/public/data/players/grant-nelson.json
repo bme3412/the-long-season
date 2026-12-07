@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4702670",
@@ -32,6 +32,7 @@
 "country":"USA",
 "country_code":"us",
 "gp":6,
+"gp65":3,
 "gs":0,
 "mpg":15.3,
 "ppg":1.8,
@@ -57,7 +58,7 @@
 "impact_season":-1.8,
 "war":0.0,
 "proj_war":[
--0.9,
+-1.0,
 0.3,
 1.5
 ],
@@ -69,9 +70,9 @@
 "proj_ppg":4.7,
 "min":92,
 "games_left":61,
-"max_gp":67,
-"can_miss":2,
-"ineligible_65":false,
+"max_gp":64,
+"can_miss":-1,
+"ineligible_65":true,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -108,7 +109,7 @@
 "rookie":false,
 "returning":false,
 "percentiles":{
-"ts":4,
+"ts":5,
 "usage100":0,
 "ft_pct":1,
 "fg3a_rate":15,
@@ -116,7 +117,7 @@
 "ast100":64,
 "tov100":15,
 "dreb100":45,
-"oreb100":97,
+"oreb100":96,
 "blk100":95,
 "stl100":16
 },

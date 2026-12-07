@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"5107157",
@@ -32,6 +32,7 @@
 "country":"USA",
 "country_code":"us",
 "gp":19,
+"gp65":12,
 "gs":0,
 "mpg":19.3,
 "ppg":7.5,
@@ -58,8 +59,8 @@
 "war":0.2,
 "proj_war":[
 -2.4,
-0.7,
-3.7
+0.6,
+3.8
 ],
 "proj_gp":[
 70,
@@ -69,34 +70,34 @@
 "proj_ppg":8.6,
 "min":367,
 "games_left":61,
-"max_gp":80,
-"can_miss":15,
+"max_gp":73,
+"can_miss":8,
 "ineligible_65":false,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0003,
-"team_3":0.0006,
-"any":0.001
+"team_1":0.0,
+"team_2":0.0,
+"team_3":0.0,
+"any":0.0
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.001,
-"team_2":0.0018,
-"any":0.0028
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
 },
-"roy":0.0031,
+"roy":0.0027,
 "all_rookie":{
-"team_1":0.0992,
-"team_2":0.278,
-"any":0.3772
+"team_1":0.108,
+"team_2":0.2784,
+"any":0.3864
 },
-"smoy":0.0013,
+"smoy":0.0,
 "all_star":{
-"team_1":0.0044,
-"any":0.0044
+"team_1":0.0045,
+"any":0.0045
 },
 "mip":0.0
 },
@@ -108,17 +109,17 @@
 "rookie":true,
 "returning":false,
 "percentiles":{
-"ts":34,
+"ts":33,
 "usage100":29,
 "ft_pct":82,
-"fg3a_rate":94,
+"fg3a_rate":95,
 "fta_rate":56,
 "ast100":35,
 "tov100":18,
 "dreb100":4,
-"oreb100":52,
-"blk100":20,
-"stl100":72
+"oreb100":53,
+"blk100":21,
+"stl100":73
 },
 "team_name":"Heat",
 "team_color":"#98002E",
@@ -128,7 +129,7 @@
 "id":"4432171",
 "name":"Moses Moody",
 "season":2025,
-"similarity":46,
+"similarity":49,
 "seasons":[
 {
 "season":2024,
@@ -148,7 +149,7 @@
 "id":"4397014",
 "name":"Quentin Grimes",
 "season":2024,
-"similarity":40,
+"similarity":43,
 "seasons":[
 {
 "season":2023,
@@ -176,7 +177,7 @@
 "id":"3147657",
 "name":"Mikal Bridges",
 "season":2019,
-"similarity":36,
+"similarity":39,
 "seasons":[
 {
 "season":2019,
@@ -204,7 +205,7 @@
 "id":"4432582",
 "name":"Max Christie",
 "season":2025,
-"similarity":35,
+"similarity":38,
 "seasons":[
 {
 "season":2024,
@@ -228,7 +229,7 @@
 "id":"4684272",
 "name":"Ja'Kobe Walter",
 "season":2025,
-"similarity":33,
+"similarity":36,
 "seasons":[
 {
 "season":2025,
@@ -248,7 +249,7 @@
 "id":"4397020",
 "name":"Luguentz Dort",
 "season":2024,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2023,

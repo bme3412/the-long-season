@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"5099752",
@@ -32,6 +32,7 @@
 "country":"France",
 "country_code":"fr",
 "gp":4,
+"gp65":1,
 "gs":0,
 "mpg":9.8,
 "ppg":3.0,
@@ -58,8 +59,8 @@
 "war":-0.0,
 "proj_war":[
 -0.8,
--0.1,
-0.5
+-0.2,
+0.4
 ],
 "proj_gp":[
 19,
@@ -69,8 +70,8 @@
 "proj_ppg":3.5,
 "min":39,
 "games_left":58,
-"max_gp":62,
-"can_miss":-3,
+"max_gp":59,
+"can_miss":-6,
 "ineligible_65":true,
 "injury":null,
 "awards":{
@@ -111,14 +112,14 @@
 "ts":1,
 "usage100":45,
 "ft_pct":1,
-"fg3a_rate":80,
+"fg3a_rate":81,
 "fta_rate":20,
 "ast100":40,
 "tov100":45,
 "dreb100":96,
-"oreb100":92,
+"oreb100":91,
 "blk100":0,
-"stl100":91
+"stl100":90
 },
 "team_name":"76ers",
 "team_color":"#006BB6",

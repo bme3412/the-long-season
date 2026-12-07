@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4277956",
@@ -32,6 +32,7 @@
 "country":"USA",
 "country_code":"us",
 "gp":17,
+"gp65":13,
 "gs":0,
 "mpg":22.4,
 "ppg":12.9,
@@ -57,7 +58,7 @@
 "impact_season":1.5,
 "war":0.3,
 "proj_war":[
--1.4,
+-1.3,
 1.2,
 3.8
 ],
@@ -69,8 +70,8 @@
 "proj_ppg":11.4,
 "min":381,
 "games_left":59,
-"max_gp":76,
-"can_miss":11,
+"max_gp":72,
+"can_miss":7,
 "ineligible_65":false,
 "injury":null,
 "awards":{
@@ -78,14 +79,14 @@
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0001,
-"any":0.0001
+"team_3":0.0,
+"any":0.0
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0001,
-"team_2":0.0002,
-"any":0.0003
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,12 +94,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0029,
+"smoy":0.0,
 "all_star":{
-"team_1":0.0019,
-"any":0.0019
+"team_1":0.0013,
+"any":0.0013
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":2.0,
 "team_drtg":116.2,
@@ -109,14 +110,14 @@
 "returning":true,
 "percentiles":{
 "ts":86,
-"usage100":66,
+"usage100":67,
 "ft_pct":95,
 "fg3a_rate":76,
 "fta_rate":99,
-"ast100":68,
+"ast100":67,
 "tov100":45,
 "dreb100":1,
-"oreb100":16,
+"oreb100":17,
 "blk100":30,
 "stl100":42
 },
@@ -171,7 +172,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2016,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2015,
@@ -203,7 +204,7 @@
 "id":"4066457",
 "name":"Austin Reaves",
 "season":2026,
-"similarity":20,
+"similarity":23,
 "seasons":[
 {
 "season":2025,
@@ -215,7 +216,7 @@
 },
 {
 "season":2027,
-"war":0.4
+"war":0.6
 }
 ]
 },
@@ -223,7 +224,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2023,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2022,
@@ -247,7 +248,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2023,
-"similarity":11,
+"similarity":13,
 "seasons":[
 {
 "season":2022,
@@ -279,7 +280,7 @@
 "id":"4396818",
 "name":"Jordan Miller",
 "season":2026,
-"similarity":11,
+"similarity":13,
 "seasons":[
 {
 "season":2025,
@@ -295,7 +296,7 @@
 "id":"6578",
 "name":"Harrison Barnes",
 "season":2022,
-"similarity":9,
+"similarity":10,
 "seasons":[
 {
 "season":2021,

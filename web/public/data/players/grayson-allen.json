@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"3135045",
@@ -32,6 +32,7 @@
 "country":"USA",
 "country_code":"us",
 "gp":16,
+"gp65":16,
 "gs":5,
 "mpg":27.0,
 "ppg":14.4,
@@ -57,9 +58,9 @@
 "impact_season":0.3,
 "war":0.8,
 "proj_war":[
-0.2,
+0.3,
 3.3,
-6.5
+6.4
 ],
 "proj_gp":[
 62,
@@ -77,15 +78,15 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0002,
-"team_3":0.0001,
-"any":0.0003
+"team_2":0.0004,
+"team_3":0.0004,
+"any":0.0008
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0007,
-"team_2":0.0015,
-"any":0.0022
+"team_1":0.0006,
+"team_2":0.0019,
+"any":0.0025
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +94,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0297,
+"smoy":0.0266,
 "all_star":{
-"team_1":0.0048,
-"any":0.0048
+"team_1":0.0067,
+"any":0.0067
 },
 "mip":0.0001
 },
@@ -108,17 +109,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":93,
+"ts":94,
 "usage100":69,
 "ft_pct":96,
 "fg3a_rate":97,
-"fta_rate":66,
-"ast100":67,
+"fta_rate":65,
+"ast100":66,
 "tov100":89,
 "dreb100":24,
-"oreb100":40,
+"oreb100":41,
 "blk100":30,
-"stl100":26
+"stl100":25
 },
 "team_name":"Hornets",
 "team_color":"#1D1160",
@@ -177,7 +178,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2025,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2024,
@@ -201,7 +202,7 @@
 "id":"3415",
 "name":"D.J. Augustin",
 "season":2018,
-"similarity":12,
+"similarity":14,
 "seasons":[
 {
 "season":2017,
@@ -233,7 +234,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2020,
-"similarity":8,
+"similarity":10,
 "seasons":[
 {
 "season":2019,
@@ -261,7 +262,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2026,
-"similarity":8,
+"similarity":9,
 "seasons":[
 {
 "season":2025,
@@ -281,7 +282,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2021,
-"similarity":7,
+"similarity":8,
 "seasons":[
 {
 "season":2020,
@@ -313,7 +314,7 @@
 "id":"2990984",
 "name":"Buddy Hield",
 "season":2023,
-"similarity":7,
+"similarity":8,
 "seasons":[
 {
 "season":2022,

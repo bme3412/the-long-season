@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4594326",
@@ -32,6 +32,7 @@
 "country":"USA",
 "country_code":"us",
 "gp":20,
+"gp65":10,
 "gs":7,
 "mpg":17.3,
 "ppg":4.0,
@@ -66,26 +67,26 @@
 69,
 72
 ],
-"proj_ppg":6.1,
+"proj_ppg":6.2,
 "min":346,
 "games_left":58,
-"max_gp":78,
-"can_miss":13,
+"max_gp":68,
+"can_miss":3,
 "ineligible_65":false,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0001,
-"team_3":0.0005,
-"any":0.0006
+"team_2":0.0,
+"team_3":0.0,
+"any":0.0
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0128,
-"team_2":0.0252,
-"any":0.038
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,12 +94,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0001,
+"smoy":0.0,
 "all_star":{
-"team_1":0.003,
-"any":0.003
+"team_1":0.0026,
+"any":0.0026
 },
-"mip":0.0005
+"mip":0.0
 },
 "stocks100":4.7,
 "team_drtg":108.6,
@@ -108,10 +109,10 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":6,
+"ts":7,
 "usage100":4,
 "ft_pct":4,
-"fg3a_rate":74,
+"fg3a_rate":75,
 "fta_rate":11,
 "ast100":29,
 "tov100":4,
@@ -147,7 +148,7 @@
 "id":"4278052",
 "name":"Chuma Okeke",
 "season":2022,
-"similarity":31,
+"similarity":34,
 "seasons":[
 {
 "season":2021,
@@ -175,7 +176,7 @@
 "id":"3907498",
 "name":"Matisse Thybulle",
 "season":2024,
-"similarity":27,
+"similarity":30,
 "seasons":[
 {
 "season":2023,
@@ -195,7 +196,7 @@
 },
 {
 "season":2027,
-"war":1.6
+"war":1.5
 }
 ]
 },
@@ -203,7 +204,7 @@
 "id":"4247",
 "name":"Wesley Johnson",
 "season":2016,
-"similarity":24,
+"similarity":26,
 "seasons":[
 {
 "season":2015,
@@ -231,7 +232,7 @@
 "id":"3134932",
 "name":"John Konchar",
 "season":2023,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2022,
@@ -259,7 +260,7 @@
 "id":"2490620",
 "name":"Robert Covington",
 "season":2018,
-"similarity":12,
+"similarity":15,
 "seasons":[
 {
 "season":2017,
@@ -291,7 +292,7 @@
 "id":"3988",
 "name":"Danny Green",
 "season":2016,
-"similarity":12,
+"similarity":14,
 "seasons":[
 {
 "season":2015,

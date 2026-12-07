@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"5175737",
@@ -32,6 +32,7 @@
 "country":"USA",
 "country_code":"us",
 "gp":21,
+"gp65":21,
 "gs":21,
 "mpg":32.0,
 "ppg":19.4,
@@ -57,8 +58,8 @@
 "impact_season":-1.9,
 "war":0.1,
 "proj_war":[
--3.5,
-0.4,
+-3.2,
+0.5,
 4.3
 ],
 "proj_gp":[
@@ -74,29 +75,29 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
 "team_1":0.0006,
-"team_2":0.0036,
-"team_3":0.0091,
-"any":0.0133
+"team_2":0.0013,
+"team_3":0.0062,
+"any":0.0081
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0128,
-"team_2":0.0213,
-"any":0.0341
+"team_1":0.0126,
+"team_2":0.0234,
+"any":0.036
 },
-"roy":0.1101,
+"roy":0.1149,
 "all_rookie":{
-"team_1":0.7448,
-"team_2":0.2073,
-"any":0.9521
+"team_1":0.7615,
+"team_2":0.199,
+"any":0.9605
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0594,
-"any":0.0594
+"team_1":0.0527,
+"any":0.0527
 },
 "mip":0.0
 },
@@ -108,16 +109,16 @@
 "rookie":true,
 "returning":false,
 "percentiles":{
-"ts":47,
+"ts":48,
 "usage100":89,
-"ft_pct":40,
-"fg3a_rate":29,
-"fta_rate":81,
-"ast100":62,
+"ft_pct":41,
+"fg3a_rate":30,
+"fta_rate":80,
+"ast100":61,
 "tov100":94,
-"dreb100":67,
+"dreb100":66,
 "oreb100":86,
-"blk100":64,
+"blk100":63,
 "stl100":49
 },
 "team_name":"Warriors",
@@ -128,7 +129,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2020,
-"similarity":33,
+"similarity":36,
 "seasons":[
 {
 "season":2019,
@@ -160,7 +161,7 @@
 "id":"4683021",
 "name":"Deni Avdija",
 "season":2025,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2024,
@@ -184,7 +185,7 @@
 "id":"4066650",
 "name":"Zach Collins",
 "season":2023,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2022,
@@ -216,7 +217,7 @@
 "id":"3056600",
 "name":"Jabari Parker",
 "season":2019,
-"similarity":26,
+"similarity":29,
 "seasons":[
 {
 "season":2018,
@@ -244,7 +245,7 @@
 "id":"3913176",
 "name":"Brandon Ingram",
 "season":2020,
-"similarity":26,
+"similarity":29,
 "seasons":[
 {
 "season":2019,
@@ -276,7 +277,7 @@
 "id":"5174563",
 "name":"Kyshawn George",
 "season":2026,
-"similarity":24,
+"similarity":27,
 "seasons":[
 {
 "season":2025,
@@ -288,7 +289,7 @@
 },
 {
 "season":2027,
-"war":0.0
+"war":0.1
 }
 ]
 }

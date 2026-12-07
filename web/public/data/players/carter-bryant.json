@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"5061568",
@@ -32,6 +32,7 @@
 "country":"USA",
 "country_code":"us",
 "gp":23,
+"gp65":6,
 "gs":0,
 "mpg":13.3,
 "ppg":4.0,
@@ -57,7 +58,7 @@
 "impact_season":-2.0,
 "war":0.1,
 "proj_war":[
--1.7,
+-1.8,
 0.3,
 2.3
 ],
@@ -69,23 +70,23 @@
 "proj_ppg":5.0,
 "min":305,
 "games_left":58,
-"max_gp":81,
-"can_miss":16,
-"ineligible_65":false,
+"max_gp":64,
+"can_miss":-1,
+"ineligible_65":true,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0002,
-"team_3":0.0003,
-"any":0.0005
+"team_2":0.0,
+"team_3":0.0,
+"any":0.0
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0007,
-"team_2":0.0007,
-"any":0.0014
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +96,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0012,
-"any":0.0012
+"team_1":0.0019,
+"any":0.0019
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":2.2,
 "team_drtg":106.9,
@@ -110,14 +111,14 @@
 "percentiles":{
 "ts":10,
 "usage100":14,
-"ft_pct":40,
+"ft_pct":41,
 "fg3a_rate":98,
 "fta_rate":6,
 "ast100":18,
 "tov100":10,
 "dreb100":39,
-"oreb100":58,
-"blk100":64,
+"oreb100":57,
+"blk100":63,
 "stl100":16
 },
 "team_name":"Spurs",
@@ -135,7 +136,7 @@
 "id":"4888725",
 "name":"Ryan Dunn",
 "season":2025,
-"similarity":39,
+"similarity":42,
 "seasons":[
 {
 "season":2025,
@@ -155,7 +156,7 @@
 "id":"4433076",
 "name":"Ben Sheppard",
 "season":2025,
-"similarity":34,
+"similarity":37,
 "seasons":[
 {
 "season":2024,
@@ -179,7 +180,7 @@
 "id":"4683021",
 "name":"Deni Avdija",
 "season":2021,
-"similarity":33,
+"similarity":36,
 "seasons":[
 {
 "season":2021,
@@ -207,7 +208,7 @@
 "id":"2594816",
 "name":"P.J. Hairston",
 "season":2016,
-"similarity":31,
+"similarity":34,
 "seasons":[
 {
 "season":2015,
@@ -223,7 +224,7 @@
 "id":"4277957",
 "name":"Isaiah Livers",
 "season":2023,
-"similarity":31,
+"similarity":34,
 "seasons":[
 {
 "season":2022,
@@ -247,7 +248,7 @@
 "id":"4702382",
 "name":"Tristan da Silva",
 "season":2025,
-"similarity":30,
+"similarity":33,
 "seasons":[
 {
 "season":2025,

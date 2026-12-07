@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4873153",
@@ -32,6 +32,7 @@
 "country":"USA",
 "country_code":"us",
 "gp":21,
+"gp65":7,
 "gs":0,
 "mpg":17.8,
 "ppg":6.5,
@@ -57,7 +58,7 @@
 "impact_season":-6.0,
 "war":-0.2,
 "proj_war":[
--3.3,
+-3.4,
 -0.9,
 1.6
 ],
@@ -69,34 +70,34 @@
 "proj_ppg":6.8,
 "min":374,
 "games_left":60,
-"max_gp":81,
-"can_miss":16,
+"max_gp":67,
+"can_miss":2,
 "ineligible_65":false,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0001,
-"team_3":0.0002,
-"any":0.0003
+"team_2":0.0,
+"team_3":0.0,
+"any":0.0
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0004,
-"team_2":0.0009,
-"any":0.0013
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
 },
-"roy":0.0006,
+"roy":0.0003,
 "all_rookie":{
-"team_1":0.0251,
-"team_2":0.105,
-"any":0.1301
+"team_1":0.0278,
+"team_2":0.1094,
+"any":0.1372
 },
-"smoy":0.0002,
+"smoy":0.0,
 "all_star":{
-"team_1":0.001,
-"any":0.001
+"team_1":0.0006,
+"any":0.0006
 },
 "mip":0.0
 },
@@ -108,16 +109,16 @@
 "rookie":true,
 "returning":false,
 "percentiles":{
-"ts":13,
+"ts":12,
 "usage100":45,
-"ft_pct":44,
+"ft_pct":45,
 "fg3a_rate":14,
-"fta_rate":59,
-"ast100":41,
+"fta_rate":60,
+"ast100":42,
 "tov100":73,
 "dreb100":73,
-"oreb100":90,
-"blk100":20,
+"oreb100":89,
+"blk100":21,
 "stl100":55
 },
 "team_name":"Mavericks",
@@ -128,7 +129,7 @@
 "id":"4610139",
 "name":"Jeremy Sochan",
 "season":2023,
-"similarity":44,
+"similarity":46,
 "seasons":[
 {
 "season":2023,
@@ -152,7 +153,7 @@
 "id":"4066297",
 "name":"Josh Jackson",
 "season":2019,
-"similarity":32,
+"similarity":34,
 "seasons":[
 {
 "season":2018,
@@ -180,7 +181,7 @@
 "id":"4066392",
 "name":"Isaiah Roby",
 "season":2021,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2020,
@@ -204,7 +205,7 @@
 "id":"4395625",
 "name":"RJ Barrett",
 "season":2020,
-"similarity":22,
+"similarity":25,
 "seasons":[
 {
 "season":2020,
@@ -232,7 +233,7 @@
 "id":"5104155",
 "name":"Bilal Coulibaly",
 "season":2025,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2024,
@@ -256,7 +257,7 @@
 "id":"4423545",
 "name":"Darius Bazley",
 "season":2021,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2020,

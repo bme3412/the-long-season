@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4903027",
@@ -32,6 +32,7 @@
 "country":"USA",
 "country_code":"us",
 "gp":23,
+"gp65":23,
 "gs":23,
 "mpg":28.9,
 "ppg":15.6,
@@ -62,7 +63,7 @@
 7.8
 ],
 "proj_gp":[
-75,
+74,
 77,
 79
 ],
@@ -76,16 +77,16 @@
 "awards":{
 "mvp":0.0002,
 "all_nba":{
-"team_1":0.0023,
-"team_2":0.0083,
-"team_3":0.0224,
-"any":0.033
+"team_1":0.0007,
+"team_2":0.0052,
+"team_3":0.0147,
+"any":0.0206
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0144,
-"team_2":0.0253,
-"any":0.0397
+"team_1":0.0187,
+"team_2":0.0316,
+"any":0.0503
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +96,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1187,
-"any":0.1187
+"team_1":0.091,
+"any":0.091
 },
-"mip":0.0043
+"mip":0.004
 },
 "stocks100":3.1,
 "team_drtg":108.6,
@@ -108,17 +109,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":57,
+"ts":59,
 "usage100":74,
 "ft_pct":65,
-"fg3a_rate":51,
+"fg3a_rate":50,
 "fta_rate":37,
-"ast100":62,
+"ast100":61,
 "tov100":72,
 "dreb100":93,
-"oreb100":67,
-"blk100":53,
-"stl100":84
+"oreb100":66,
+"blk100":52,
+"stl100":85
 },
 "team_name":"Grizzlies",
 "team_color":"#5D76A9",
@@ -135,7 +136,7 @@
 "id":"4593803",
 "name":"Jalen Williams",
 "season":2025,
-"similarity":24,
+"similarity":27,
 "seasons":[
 {
 "season":2024,
@@ -159,7 +160,7 @@
 "id":"4065648",
 "name":"Jayson Tatum",
 "season":2020,
-"similarity":24,
+"similarity":27,
 "seasons":[
 {
 "season":2019,
@@ -191,7 +192,7 @@
 "id":"4397688",
 "name":"Trey Murphy III",
 "season":2026,
-"similarity":18,
+"similarity":21,
 "seasons":[
 {
 "season":2025,
@@ -211,7 +212,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2022,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2021,
@@ -243,7 +244,7 @@
 "id":"3934673",
 "name":"Donte DiVincenzo",
 "season":2020,
-"similarity":17,
+"similarity":20,
 "seasons":[
 {
 "season":2019,
@@ -275,7 +276,7 @@
 "id":"6589",
 "name":"Draymond Green",
 "season":2015,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2015,

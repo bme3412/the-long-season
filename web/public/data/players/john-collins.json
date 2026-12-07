@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"3908845",
@@ -32,6 +32,7 @@
 "country":"USA",
 "country_code":"us",
 "gp":22,
+"gp65":22,
 "gs":22,
 "mpg":25.7,
 "ppg":11.9,
@@ -77,15 +78,15 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0001,
-"team_2":0.0014,
-"team_3":0.0031,
-"any":0.0046
+"team_2":0.001,
+"team_3":0.0022,
+"any":0.0033
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.008,
-"team_2":0.0122,
-"any":0.0202
+"team_1":0.0072,
+"team_2":0.0145,
+"any":0.0217
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,8 +96,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0171,
-"any":0.0171
+"team_1":0.0153,
+"any":0.0153
 },
 "mip":0.0001
 },
@@ -112,11 +113,11 @@
 "usage100":50,
 "ft_pct":24,
 "fg3a_rate":39,
-"fta_rate":50,
+"fta_rate":49,
 "ast100":1,
-"tov100":36,
-"dreb100":72,
-"oreb100":70,
+"tov100":37,
+"dreb100":71,
+"oreb100":68,
 "blk100":81,
 "stl100":16
 },
@@ -183,7 +184,7 @@
 "id":"2327577",
 "name":"JaMychal Green",
 "season":2021,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2020,
@@ -207,7 +208,7 @@
 "id":"3146557",
 "name":"Jock Landale",
 "season":2026,
-"similarity":43,
+"similarity":46,
 "seasons":[
 {
 "season":2025,
@@ -227,7 +228,7 @@
 "id":"6462",
 "name":"Marcus Morris Sr.",
 "season":2020,
-"similarity":39,
+"similarity":42,
 "seasons":[
 {
 "season":2019,
@@ -259,7 +260,7 @@
 "id":"6461",
 "name":"Markieff Morris",
 "season":2018,
-"similarity":38,
+"similarity":41,
 "seasons":[
 {
 "season":2017,
@@ -291,7 +292,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2023,
-"similarity":38,
+"similarity":40,
 "seasons":[
 {
 "season":2022,
@@ -311,7 +312,7 @@
 },
 {
 "season":2027,
-"war":1.3
+"war":1.4
 }
 ]
 },
@@ -319,7 +320,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2022,
-"similarity":35,
+"similarity":38,
 "seasons":[
 {
 "season":2021,

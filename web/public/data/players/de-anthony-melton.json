@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4066436",
@@ -32,6 +32,7 @@
 "country":"USA",
 "country_code":"us",
 "gp":21,
+"gp65":18,
 "gs":9,
 "mpg":23.2,
 "ppg":9.8,
@@ -59,7 +60,7 @@
 "proj_war":[
 -0.9,
 2.2,
-5.3
+5.4
 ],
 "proj_gp":[
 77,
@@ -69,23 +70,23 @@
 "proj_ppg":9.6,
 "min":487,
 "games_left":61,
-"max_gp":82,
-"can_miss":17,
+"max_gp":79,
+"can_miss":14,
 "ineligible_65":false,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0003,
-"team_3":0.0007,
-"any":0.001
+"team_2":0.0002,
+"team_3":0.0001,
+"any":0.0003
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0083,
-"team_2":0.0148,
-"any":0.0231
+"team_1":0.0065,
+"team_2":0.01,
+"any":0.0165
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,12 +94,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0029,
+"smoy":0.0026,
 "all_star":{
-"team_1":0.0072,
-"any":0.0072
+"team_1":0.0071,
+"any":0.0071
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":4.2,
 "team_drtg":111.5,
@@ -108,16 +109,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":27,
-"usage100":58,
-"ft_pct":75,
+"ts":28,
+"usage100":59,
+"ft_pct":74,
 "fg3a_rate":89,
-"fta_rate":30,
-"ast100":73,
+"fta_rate":31,
+"ast100":74,
 "tov100":80,
-"dreb100":53,
+"dreb100":54,
 "oreb100":47,
-"blk100":64,
+"blk100":63,
 "stl100":97
 },
 "team_name":"Warriors",
@@ -177,7 +178,7 @@
 "id":"2990992",
 "name":"Marcus Smart",
 "season":2022,
-"similarity":27,
+"similarity":30,
 "seasons":[
 {
 "season":2021,
@@ -209,7 +210,7 @@
 "id":"4277869",
 "name":"Jose Alvarado",
 "season":2025,
-"similarity":22,
+"similarity":25,
 "seasons":[
 {
 "season":2024,
@@ -225,7 +226,7 @@
 },
 {
 "season":2027,
-"war":0.1
+"war":-0.0
 }
 ]
 },
@@ -233,7 +234,7 @@
 "id":"6637",
 "name":"Kent Bazemore",
 "season":2018,
-"similarity":21,
+"similarity":24,
 "seasons":[
 {
 "season":2017,
@@ -265,7 +266,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2026,
-"similarity":21,
+"similarity":24,
 "seasons":[
 {
 "season":2025,
@@ -277,7 +278,7 @@
 },
 {
 "season":2027,
-"war":-0.6
+"war":-0.5
 }
 ]
 },
@@ -285,7 +286,7 @@
 "id":"4066421",
 "name":"Lonzo Ball",
 "season":2022,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2021,
@@ -309,7 +310,7 @@
 "id":"2991350",
 "name":"Alex Caruso",
 "season":2026,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2025,
@@ -321,7 +322,7 @@
 },
 {
 "season":2027,
-"war":1.5
+"war":1.3
 }
 ]
 }

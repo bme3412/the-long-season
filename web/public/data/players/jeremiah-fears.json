@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"5144091",
@@ -32,6 +32,7 @@
 "country":"USA",
 "country_code":"us",
 "gp":23,
+"gp65":23,
 "gs":23,
 "mpg":31.3,
 "ppg":16.1,
@@ -77,15 +78,15 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0001,
-"team_2":0.0001,
-"team_3":0.0016,
-"any":0.0018
+"team_2":0.0003,
+"team_3":0.0008,
+"any":0.0012
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0049,
-"team_2":0.0071,
-"any":0.012
+"team_1":0.0055,
+"team_2":0.0106,
+"any":0.0161
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +96,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0207,
-"any":0.0207
+"team_1":0.0212,
+"any":0.0212
 },
-"mip":0.0084
+"mip":0.0094
 },
 "stocks100":2.8,
 "team_drtg":116.2,
@@ -110,13 +111,13 @@
 "percentiles":{
 "ts":8,
 "usage100":84,
-"ft_pct":59,
+"ft_pct":60,
 "fg3a_rate":20,
 "fta_rate":54,
-"ast100":88,
+"ast100":87,
 "tov100":90,
 "dreb100":42,
-"oreb100":40,
+"oreb100":41,
 "blk100":44,
 "stl100":80
 },
@@ -135,7 +136,7 @@
 "id":"4065697",
 "name":"Dennis Smith Jr.",
 "season":2019,
-"similarity":68,
+"similarity":70,
 "seasons":[
 {
 "season":2018,
@@ -167,7 +168,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2016,
-"similarity":51,
+"similarity":54,
 "seasons":[
 {
 "season":2016,
@@ -195,7 +196,7 @@
 "id":"4683678",
 "name":"Scoot Henderson",
 "season":2025,
-"similarity":48,
+"similarity":51,
 "seasons":[
 {
 "season":2024,
@@ -219,7 +220,7 @@
 "id":"3892818",
 "name":"Emmanuel Mudiay",
 "season":2018,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2017,
@@ -247,7 +248,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2018,
-"similarity":45,
+"similarity":48,
 "seasons":[
 {
 "season":2018,
@@ -275,7 +276,7 @@
 "id":"4396991",
 "name":"Talen Horton-Tucker",
 "season":2023,
-"similarity":39,
+"similarity":42,
 "seasons":[
 {
 "season":2022,

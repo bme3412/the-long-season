@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4395724",
@@ -32,6 +32,7 @@
 "country":"USA",
 "country_code":"us",
 "gp":18,
+"gp65":18,
 "gs":18,
 "mpg":32.5,
 "ppg":17.7,
@@ -57,9 +58,9 @@
 "impact_season":4.9,
 "war":2.1,
 "proj_war":[
-4.8,
-8.4,
-12.3
+4.7,
+8.3,
+12.1
 ],
 "proj_gp":[
 67,
@@ -74,18 +75,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0006,
+"mvp":0.0011,
 "all_nba":{
-"team_1":0.0041,
-"team_2":0.0256,
-"team_3":0.0483,
-"any":0.078
+"team_1":0.0034,
+"team_2":0.0228,
+"team_3":0.0453,
+"any":0.0715
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0046,
-"team_2":0.0075,
-"any":0.0121
+"team_1":0.0057,
+"team_2":0.006,
+"any":0.0117
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +96,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1649,
-"any":0.1649
+"team_1":0.1631,
+"any":0.1631
 },
-"mip":0.0029
+"mip":0.003
 },
 "stocks100":1.4,
 "team_drtg":112.4,
@@ -108,17 +109,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":37,
-"usage100":75,
+"ts":36,
+"usage100":76,
 "ft_pct":60,
 "fg3a_rate":65,
-"fta_rate":44,
+"fta_rate":45,
 "ast100":96,
 "tov100":27,
 "dreb100":24,
 "oreb100":19,
 "blk100":1,
-"stl100":26
+"stl100":25
 },
 "team_name":"Raptors",
 "team_color":"#CE1141",
@@ -165,7 +166,7 @@
 "id":"4066354",
 "name":"Payton Pritchard",
 "season":2026,
-"similarity":34,
+"similarity":37,
 "seasons":[
 {
 "season":2025,
@@ -185,7 +186,7 @@
 "id":"2991230",
 "name":"Fred VanVleet",
 "season":2024,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2023,
@@ -201,7 +202,7 @@
 },
 {
 "season":2027,
-"war":2.6
+"war":2.8
 }
 ]
 },
@@ -209,7 +210,7 @@
 "id":"3133601",
 "name":"Devonte' Graham",
 "season":2021,
-"similarity":31,
+"similarity":33,
 "seasons":[
 {
 "season":2020,
@@ -237,7 +238,7 @@
 "id":"3135046",
 "name":"Tyus Jones",
 "season":2023,
-"similarity":28,
+"similarity":31,
 "seasons":[
 {
 "season":2022,
@@ -269,7 +270,7 @@
 "id":"3438",
 "name":"George Hill",
 "season":2015,
-"similarity":28,
+"similarity":31,
 "seasons":[
 {
 "season":2015,
@@ -297,7 +298,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2016,
-"similarity":26,
+"similarity":29,
 "seasons":[
 {
 "season":2015,

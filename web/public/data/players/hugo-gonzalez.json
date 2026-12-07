@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"5175647",
@@ -32,6 +32,7 @@
 "country":"Spain",
 "country_code":"es",
 "gp":23,
+"gp65":5,
 "gs":7,
 "mpg":14.0,
 "ppg":3.8,
@@ -69,23 +70,23 @@
 "proj_ppg":4.6,
 "min":321,
 "games_left":59,
-"max_gp":82,
-"can_miss":17,
-"ineligible_65":false,
+"max_gp":64,
+"can_miss":-1,
+"ineligible_65":true,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
+"team_1":0.0,
 "team_2":0.0,
-"team_3":0.0006,
-"any":0.0007
+"team_3":0.0,
+"any":0.0
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0021,
-"team_2":0.0036,
-"any":0.0057
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,12 +94,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0001,
+"smoy":0.0,
 "all_star":{
-"team_1":0.0017,
-"any":0.0017
+"team_1":0.0013,
+"any":0.0013
 },
-"mip":0.0004
+"mip":0.0
 },
 "stocks100":3.1,
 "team_drtg":105.0,
@@ -114,10 +115,10 @@
 "fg3a_rate":81,
 "fta_rate":42,
 "ast100":16,
-"tov100":48,
+"tov100":49,
 "dreb100":52,
-"oreb100":75,
-"blk100":68,
+"oreb100":74,
+"blk100":67,
 "stl100":63
 },
 "team_name":"Celtics",
@@ -135,7 +136,7 @@
 "id":"5174563",
 "name":"Kyshawn George",
 "season":2025,
-"similarity":55,
+"similarity":58,
 "seasons":[
 {
 "season":2025,
@@ -147,7 +148,7 @@
 },
 {
 "season":2027,
-"war":0.0
+"war":0.1
 }
 ]
 },
@@ -155,7 +156,7 @@
 "id":"5081727",
 "name":"Sidy Cissoko",
 "season":2026,
-"similarity":44,
+"similarity":47,
 "seasons":[
 {
 "season":2025,
@@ -175,7 +176,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2019,
-"similarity":42,
+"similarity":45,
 "seasons":[
 {
 "season":2018,
@@ -207,7 +208,7 @@
 "id":"4683021",
 "name":"Deni Avdija",
 "season":2022,
-"similarity":37,
+"similarity":40,
 "seasons":[
 {
 "season":2021,
@@ -239,7 +240,7 @@
 "id":"4278078",
 "name":"P.J. Washington",
 "season":2020,
-"similarity":36,
+"similarity":39,
 "seasons":[
 {
 "season":2020,
@@ -267,7 +268,7 @@
 "id":"4888725",
 "name":"Ryan Dunn",
 "season":2026,
-"similarity":36,
+"similarity":38,
 "seasons":[
 {
 "season":2025,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"3064482",
@@ -32,6 +32,7 @@
 "country":"USA",
 "country_code":"us",
 "gp":21,
+"gp65":10,
 "gs":2,
 "mpg":18.9,
 "ppg":7.3,
@@ -58,7 +59,7 @@
 "war":0.6,
 "proj_war":[
 -0.3,
-2.2,
+2.1,
 4.7
 ],
 "proj_gp":[
@@ -69,23 +70,23 @@
 "proj_ppg":7.1,
 "min":397,
 "games_left":61,
-"max_gp":82,
-"can_miss":17,
+"max_gp":71,
+"can_miss":6,
 "ineligible_65":false,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0001,
-"team_3":0.0008,
-"any":0.0009
+"team_2":0.0,
+"team_3":0.0,
+"any":0.0
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0009,
-"team_2":0.0009,
-"any":0.0018
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +94,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0002,
+"smoy":0.0,
 "all_star":{
-"team_1":0.0044,
-"any":0.0044
+"team_1":0.0046,
+"any":0.0046
 },
 "mip":0.0
 },
@@ -108,17 +109,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":5,
-"usage100":46,
-"ft_pct":58,
+"ts":6,
+"usage100":47,
+"ft_pct":59,
 "fg3a_rate":69,
 "fta_rate":7,
 "ast100":26,
 "tov100":27,
 "dreb100":96,
-"oreb100":58,
-"blk100":53,
-"stl100":68
+"oreb100":57,
+"blk100":52,
+"stl100":69
 },
 "team_name":"Heat",
 "team_color":"#98002E",
@@ -183,7 +184,7 @@
 "id":"2429",
 "name":"Luol Deng",
 "season":2017,
-"similarity":35,
+"similarity":38,
 "seasons":[
 {
 "season":2016,
@@ -207,7 +208,7 @@
 "id":"4269",
 "name":"Nemanja Bjelica",
 "season":2017,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2016,
@@ -239,7 +240,7 @@
 "id":"6461",
 "name":"Markieff Morris",
 "season":2021,
-"similarity":24,
+"similarity":27,
 "seasons":[
 {
 "season":2020,
@@ -271,7 +272,7 @@
 "id":"3138161",
 "name":"Cody Martin",
 "season":2025,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2024,
@@ -291,7 +292,7 @@
 "id":"1765",
 "name":"Matt Barnes",
 "season":2016,
-"similarity":20,
+"similarity":23,
 "seasons":[
 {
 "season":2015,
@@ -311,7 +312,7 @@
 "id":"4248",
 "name":"Al-Farouq Aminu",
 "season":2018,
-"similarity":19,
+"similarity":22,
 "seasons":[
 {
 "season":2017,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4395723",
@@ -32,6 +32,7 @@
 "country":"USA",
 "country_code":"us",
 "gp":24,
+"gp65":21,
 "gs":0,
 "mpg":23.6,
 "ppg":8.4,
@@ -57,7 +58,7 @@
 "impact_season":-2.5,
 "war":0.3,
 "proj_war":[
--1.8,
+-1.7,
 1.0,
 3.7
 ],
@@ -69,23 +70,23 @@
 "proj_ppg":8.5,
 "min":566,
 "games_left":58,
-"max_gp":82,
-"can_miss":17,
+"max_gp":79,
+"can_miss":14,
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0009,
-"team_3":0.0028,
-"any":0.0038
+"team_1":0.0002,
+"team_2":0.0007,
+"team_3":0.0019,
+"any":0.0028
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0014,
-"team_2":0.0023,
-"any":0.0037
+"team_1":0.0015,
+"team_2":0.003,
+"any":0.0045
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +94,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.001,
+"smoy":0.0008,
 "all_star":{
-"team_1":0.0118,
-"any":0.0118
+"team_1":0.0108,
+"any":0.0108
 },
 "mip":0.0
 },
@@ -110,13 +111,13 @@
 "percentiles":{
 "ts":25,
 "usage100":29,
-"ft_pct":46,
-"fg3a_rate":19,
+"ft_pct":47,
+"fg3a_rate":20,
 "fta_rate":79,
 "ast100":53,
-"tov100":36,
-"dreb100":67,
-"oreb100":83,
+"tov100":37,
+"dreb100":66,
+"oreb100":82,
 "blk100":1,
 "stl100":36
 },
@@ -171,7 +172,7 @@
 "id":"4065670",
 "name":"Bruce Brown",
 "season":2024,
-"similarity":41,
+"similarity":44,
 "seasons":[
 {
 "season":2023,
@@ -195,7 +196,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2019,
-"similarity":38,
+"similarity":41,
 "seasons":[
 {
 "season":2018,
@@ -227,7 +228,7 @@
 "id":"4278594",
 "name":"Naji Marshall",
 "season":2023,
-"similarity":37,
+"similarity":40,
 "seasons":[
 {
 "season":2022,
@@ -259,7 +260,7 @@
 "id":"2579466",
 "name":"Jonathon Simmons",
 "season":2017,
-"similarity":35,
+"similarity":38,
 "seasons":[
 {
 "season":2016,
@@ -283,7 +284,7 @@
 "id":"6462",
 "name":"Marcus Morris Sr.",
 "season":2016,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2015,
@@ -315,7 +316,7 @@
 "id":"6576",
 "name":"Quincy Acy",
 "season":2015,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2015,

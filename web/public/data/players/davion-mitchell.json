@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4278053",
@@ -32,6 +32,7 @@
 "country":"USA",
 "country_code":"us",
 "gp":21,
+"gp65":21,
 "gs":21,
 "mpg":35.9,
 "ppg":16.7,
@@ -58,7 +59,7 @@
 "war":1.1,
 "proj_war":[
 -0.1,
-4.1,
+4.0,
 8.3
 ],
 "proj_gp":[
@@ -74,18 +75,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0011,
+"mvp":0.0003,
 "all_nba":{
-"team_1":0.0056,
-"team_2":0.0307,
-"team_3":0.0612,
-"any":0.0975
+"team_1":0.0038,
+"team_2":0.0251,
+"team_3":0.0552,
+"any":0.0841
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0111,
-"team_2":0.0206,
-"any":0.0317
+"team_1":0.0138,
+"team_2":0.0261,
+"any":0.0399
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +96,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.272,
-"any":0.272
+"team_1":0.2537,
+"any":0.2537
 },
-"mip":0.1279
+"mip":0.1184
 },
 "stocks100":2.4,
 "team_drtg":113.3,
@@ -108,10 +109,10 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":84,
+"ts":85,
 "usage100":43,
 "ft_pct":28,
-"fg3a_rate":43,
+"fg3a_rate":45,
 "fta_rate":47,
 "ast100":98,
 "tov100":73,
@@ -159,7 +160,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2023,
-"similarity":31,
+"similarity":34,
 "seasons":[
 {
 "season":2022,
@@ -187,7 +188,7 @@
 "id":"3415",
 "name":"D.J. Augustin",
 "season":2018,
-"similarity":23,
+"similarity":26,
 "seasons":[
 {
 "season":2017,
@@ -219,7 +220,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2026,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2025,
@@ -239,7 +240,7 @@
 "id":"3064230",
 "name":"Cameron Payne",
 "season":2021,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2020,
@@ -271,7 +272,7 @@
 "id":"4433083",
 "name":"Cam Spencer",
 "season":2026,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2025,
@@ -291,7 +292,7 @@
 "id":"3973",
 "name":"Darren Collison",
 "season":2016,
-"similarity":15,
+"similarity":18,
 "seasons":[
 {
 "season":2015,

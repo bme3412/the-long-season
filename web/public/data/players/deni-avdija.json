@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4683021",
@@ -32,6 +32,7 @@
 "country":"Israel",
 "country_code":"il",
 "gp":21,
+"gp65":21,
 "gs":21,
 "mpg":32.6,
 "ppg":23.9,
@@ -76,16 +77,16 @@
 "awards":{
 "mvp":0.0022,
 "all_nba":{
-"team_1":0.0207,
-"team_2":0.1129,
-"team_3":0.1573,
-"any":0.2909
+"team_1":0.0171,
+"team_2":0.0899,
+"team_3":0.1513,
+"any":0.2583
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0146,
-"team_2":0.0273,
-"any":0.0419
+"team_1":0.0183,
+"team_2":0.0344,
+"any":0.0527
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +96,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.4668,
-"any":0.4668
+"team_1":0.4413,
+"any":0.4413
 },
-"mip":0.0018
+"mip":0.0008
 },
 "stocks100":2.2,
 "team_drtg":107.9,
@@ -108,14 +109,14 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":73,
+"ts":74,
 "usage100":94,
 "ft_pct":23,
-"fg3a_rate":27,
-"fta_rate":97,
+"fg3a_rate":28,
+"fta_rate":96,
 "ast100":89,
 "tov100":95,
-"dreb100":85,
+"dreb100":84,
 "oreb100":37,
 "blk100":44,
 "stl100":42
@@ -165,7 +166,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2016,
-"similarity":23,
+"similarity":26,
 "seasons":[
 {
 "season":2015,
@@ -197,7 +198,7 @@
 "id":"4065648",
 "name":"Jayson Tatum",
 "season":2023,
-"similarity":21,
+"similarity":24,
 "seasons":[
 {
 "season":2022,
@@ -229,7 +230,7 @@
 "id":"4066457",
 "name":"Austin Reaves",
 "season":2026,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2025,
@@ -241,7 +242,7 @@
 },
 {
 "season":2027,
-"war":0.4
+"war":0.6
 }
 ]
 },
@@ -249,7 +250,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2021,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2020,
@@ -281,7 +282,7 @@
 "id":"3032977",
 "name":"Giannis Antetokounmpo",
 "season":2021,
-"similarity":12,
+"similarity":14,
 "seasons":[
 {
 "season":2020,
@@ -313,7 +314,7 @@
 "id":"4701230",
 "name":"Jalen Johnson",
 "season":2026,
-"similarity":12,
+"similarity":14,
 "seasons":[
 {
 "season":2025,

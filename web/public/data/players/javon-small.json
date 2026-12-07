@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4781746",
@@ -32,6 +32,7 @@
 "country":"USA",
 "country_code":"us",
 "gp":16,
+"gp65":9,
 "gs":0,
 "mpg":19.2,
 "ppg":8.2,
@@ -69,8 +70,8 @@
 "proj_ppg":7.6,
 "min":307,
 "games_left":58,
-"max_gp":74,
-"can_miss":9,
+"max_gp":67,
+"can_miss":2,
 "ineligible_65":false,
 "injury":null,
 "awards":{
@@ -95,8 +96,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0024,
-"any":0.0024
+"team_1":0.0019,
+"any":0.0019
 },
 "mip":0.0
 },
@@ -108,16 +109,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":18,
-"usage100":59,
-"ft_pct":72,
-"fg3a_rate":42,
-"fta_rate":42,
+"ts":17,
+"usage100":60,
+"ft_pct":71,
+"fg3a_rate":43,
+"fta_rate":43,
 "ast100":95,
-"tov100":62,
+"tov100":60,
 "dreb100":45,
-"oreb100":40,
-"blk100":14,
+"oreb100":41,
+"blk100":13,
 "stl100":36
 },
 "team_name":"Grizzlies",
@@ -135,7 +136,7 @@
 "id":"2991230",
 "name":"Fred VanVleet",
 "season":2019,
-"similarity":47,
+"similarity":50,
 "seasons":[
 {
 "season":2018,
@@ -167,7 +168,7 @@
 "id":"2580782",
 "name":"Spencer Dinwiddie",
 "season":2018,
-"similarity":42,
+"similarity":45,
 "seasons":[
 {
 "season":2017,
@@ -199,7 +200,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2022,
-"similarity":40,
+"similarity":43,
 "seasons":[
 {
 "season":2021,
@@ -231,7 +232,7 @@
 "id":"4395724",
 "name":"Immanuel Quickley",
 "season":2022,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2021,
@@ -263,7 +264,7 @@
 "id":"3997",
 "name":"Brandon Jennings",
 "season":2015,
-"similarity":37,
+"similarity":40,
 "seasons":[
 {
 "season":2015,
@@ -287,7 +288,7 @@
 "id":"4303",
 "name":"Donald Sloan",
 "season":2015,
-"similarity":36,
+"similarity":39,
 "seasons":[
 {
 "season":2015,

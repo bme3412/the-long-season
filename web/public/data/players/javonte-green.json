@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"2596112",
@@ -32,6 +32,7 @@
 "country":"USA",
 "country_code":"us",
 "gp":22,
+"gp65":12,
 "gs":3,
 "mpg":18.5,
 "ppg":7.0,
@@ -59,7 +60,7 @@
 "proj_war":[
 1.0,
 3.6,
-6.2
+6.3
 ],
 "proj_gp":[
 78,
@@ -69,26 +70,26 @@
 "proj_ppg":7.3,
 "min":406,
 "games_left":60,
-"max_gp":82,
-"can_miss":17,
+"max_gp":72,
+"can_miss":7,
 "ineligible_65":false,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2026-12-10"
 },
 "awards":{
-"mvp":0.0002,
+"mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0009,
-"team_3":0.0014,
-"any":0.0023
+"team_2":0.0,
+"team_3":0.0,
+"any":0.0
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0036,
-"team_2":0.0083,
-"any":0.0119
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
 },
 "roy":0.0,
 "all_rookie":{
@@ -96,12 +97,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0008,
+"smoy":0.0,
 "all_star":{
-"team_1":0.0123,
-"any":0.0123
+"team_1":0.0119,
+"any":0.0119
 },
-"mip":0.0003
+"mip":0.0
 },
 "stocks100":3.1,
 "team_drtg":107.1,
@@ -115,13 +116,13 @@
 "usage100":20,
 "ft_pct":91,
 "fg3a_rate":90,
-"fta_rate":51,
+"fta_rate":50,
 "ast100":1,
 "tov100":0,
-"dreb100":53,
+"dreb100":54,
 "oreb100":37,
-"blk100":38,
-"stl100":89
+"blk100":37,
+"stl100":88
 },
 "team_name":"Pistons",
 "team_color":"#C8102E",
@@ -174,7 +175,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2022,
-"similarity":37,
+"similarity":40,
 "seasons":[
 {
 "season":2021,
@@ -202,7 +203,7 @@
 "id":"2426",
 "name":"Trevor Ariza",
 "season":2017,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2016,
@@ -234,7 +235,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2020,
-"similarity":31,
+"similarity":34,
 "seasons":[
 {
 "season":2019,
@@ -266,7 +267,7 @@
 "id":"3970",
 "name":"DeMarre Carroll",
 "season":2017,
-"similarity":22,
+"similarity":25,
 "seasons":[
 {
 "season":2016,
@@ -294,7 +295,7 @@
 "id":"3988",
 "name":"Danny Green",
 "season":2020,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2019,
@@ -326,7 +327,7 @@
 "id":"3981",
 "name":"Wayne Ellington",
 "season":2019,
-"similarity":17,
+"similarity":20,
 "seasons":[
 {
 "season":2018,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4576060",
@@ -32,6 +32,7 @@
 "country":"USA",
 "country_code":"us",
 "gp":19,
+"gp65":6,
 "gs":3,
 "mpg":17.9,
 "ppg":4.7,
@@ -58,7 +59,7 @@
 "war":0.4,
 "proj_war":[
 -0.7,
-1.7,
+1.8,
 4.3
 ],
 "proj_gp":[
@@ -69,8 +70,8 @@
 "proj_ppg":5.9,
 "min":341,
 "games_left":62,
-"max_gp":81,
-"can_miss":16,
+"max_gp":68,
+"can_miss":3,
 "ineligible_65":false,
 "injury":null,
 "awards":{
@@ -78,14 +79,14 @@
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0001,
-"any":0.0001
+"team_3":0.0,
+"any":0.0
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0038,
-"team_2":0.0047,
-"any":0.0085
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
 },
 "roy":0.0,
 "all_rookie":{
@@ -93,10 +94,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0002,
+"smoy":0.0,
 "all_star":{
-"team_1":0.0006,
-"any":0.0006
+"team_1":0.0011,
+"any":0.0011
 },
 "mip":0.0
 },
@@ -110,15 +111,15 @@
 "percentiles":{
 "ts":100,
 "usage100":1,
-"ft_pct":94,
+"ft_pct":93,
 "fg3a_rate":0,
-"fta_rate":88,
+"fta_rate":87,
 "ast100":38,
-"tov100":39,
+"tov100":40,
 "dreb100":48,
 "oreb100":99,
-"blk100":95,
-"stl100":26
+"blk100":96,
+"stl100":25
 },
 "team_name":"Hornets",
 "team_color":"#1D1160",
@@ -135,7 +136,7 @@
 "id":"4397077",
 "name":"Jaxson Hayes",
 "season":2025,
-"similarity":49,
+"similarity":52,
 "seasons":[
 {
 "season":2024,
@@ -151,7 +152,7 @@
 },
 {
 "season":2027,
-"war":0.7
+"war":0.9
 }
 ]
 },
@@ -159,7 +160,7 @@
 "id":"4278049",
 "name":"Daniel Gafford",
 "season":2023,
-"similarity":38,
+"similarity":41,
 "seasons":[
 {
 "season":2022,
@@ -191,7 +192,7 @@
 "id":"3914285",
 "name":"Drew Eubanks",
 "season":2023,
-"similarity":26,
+"similarity":29,
 "seasons":[
 {
 "season":2022,
@@ -219,7 +220,7 @@
 "id":"4431680",
 "name":"Onyeka Okongwu",
 "season":2023,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2022,
@@ -251,7 +252,7 @@
 "id":"4017837",
 "name":"Ivica Zubac",
 "season":2021,
-"similarity":19,
+"similarity":22,
 "seasons":[
 {
 "season":2020,
@@ -283,7 +284,7 @@
 "id":"4351852",
 "name":"Mitchell Robinson",
 "season":2022,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2021,

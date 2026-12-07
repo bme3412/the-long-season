@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4432582",
@@ -32,6 +32,7 @@
 "country":"USA",
 "country_code":"us",
 "gp":19,
+"gp65":10,
 "gs":8,
 "mpg":17.5,
 "ppg":6.5,
@@ -58,7 +59,7 @@
 "war":0.0,
 "proj_war":[
 -1.9,
-0.1,
+0.0,
 2.0
 ],
 "proj_gp":[
@@ -69,8 +70,8 @@
 "proj_ppg":6.0,
 "min":332,
 "games_left":60,
-"max_gp":79,
-"can_miss":14,
+"max_gp":70,
+"can_miss":5,
 "ineligible_65":false,
 "injury":null,
 "awards":{
@@ -83,9 +84,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0001,
-"team_2":0.0008,
-"any":0.0009
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
 },
 "roy":0.0,
 "all_rookie":{
@@ -108,17 +109,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":44,
-"usage100":33,
-"ft_pct":97,
-"fg3a_rate":95,
+"ts":45,
+"usage100":34,
+"ft_pct":98,
+"fg3a_rate":96,
 "fta_rate":11,
-"ast100":14,
-"tov100":48,
-"dreb100":62,
-"oreb100":2,
-"blk100":68,
-"stl100":26
+"ast100":15,
+"tov100":49,
+"dreb100":61,
+"oreb100":1,
+"blk100":67,
+"stl100":25
 },
 "team_name":"Mavericks",
 "team_color":"#00538C",
@@ -153,7 +154,7 @@
 "id":"2528794",
 "name":"Joe Harris",
 "season":2017,
-"similarity":49,
+"similarity":52,
 "seasons":[
 {
 "season":2016,
@@ -185,7 +186,7 @@
 "id":"4396909",
 "name":"Aaron Nesmith",
 "season":2023,
-"similarity":41,
+"similarity":44,
 "seasons":[
 {
 "season":2022,
@@ -217,7 +218,7 @@
 "id":"4432181",
 "name":"Julian Strawther",
 "season":2025,
-"similarity":40,
+"similarity":43,
 "seasons":[
 {
 "season":2024,
@@ -233,7 +234,7 @@
 },
 {
 "season":2027,
-"war":0.1
+"war":0.2
 }
 ]
 },
@@ -241,7 +242,7 @@
 "id":"4592479",
 "name":"Julian Champagnie",
 "season":2025,
-"similarity":39,
+"similarity":42,
 "seasons":[
 {
 "season":2024,
@@ -265,7 +266,7 @@
 "id":"4397179",
 "name":"Tyrese Martin",
 "season":2025,
-"similarity":38,
+"similarity":41,
 "seasons":[
 {
 "season":2025,
@@ -281,7 +282,7 @@
 "id":"2990962",
 "name":"Taurean Prince",
 "season":2019,
-"similarity":37,
+"similarity":40,
 "seasons":[
 {
 "season":2018,

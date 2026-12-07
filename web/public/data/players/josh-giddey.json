@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4871145",
@@ -32,6 +32,7 @@
 "country":null,
 "country_code":null,
 "gp":20,
+"gp65":20,
 "gs":20,
 "mpg":28.6,
 "ppg":10.3,
@@ -57,13 +58,13 @@
 "impact_season":-1.8,
 "war":0.5,
 "proj_war":[
--1.6,
-2.0,
+-1.5,
+2.1,
 5.7
 ],
 "proj_gp":[
 74,
-77,
+76,
 79
 ],
 "proj_ppg":10.9,
@@ -74,18 +75,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0003,
-"team_3":0.0009,
-"any":0.0014
+"team_1":0.0,
+"team_2":0.0002,
+"team_3":0.001,
+"any":0.0012
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0009,
-"team_2":0.0016,
-"any":0.0025
+"team_1":0.0015,
+"team_2":0.0021,
+"any":0.0036
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +96,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0074,
-"any":0.0074
+"team_1":0.0071,
+"any":0.0071
 },
-"mip":0.0002
+"mip":0.0
 },
 "stocks100":1.7,
 "team_drtg":116.0,
@@ -110,14 +111,14 @@
 "percentiles":{
 "ts":6,
 "usage100":57,
-"ft_pct":13,
-"fg3a_rate":32,
-"fta_rate":29,
+"ft_pct":14,
+"fg3a_rate":33,
+"fta_rate":30,
 "ast100":100,
 "tov100":98,
-"dreb100":80,
+"dreb100":81,
 "oreb100":47,
-"blk100":64,
+"blk100":63,
 "stl100":3
 },
 "team_name":"Bulls",
@@ -159,7 +160,7 @@
 "id":"2583639",
 "name":"Elfrid Payton",
 "season":2019,
-"similarity":8,
+"similarity":9,
 "seasons":[
 {
 "season":2018,
@@ -187,7 +188,7 @@
 "id":"3416",
 "name":"Nicolas Batum",
 "season":2016,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2015,
@@ -219,7 +220,7 @@
 "id":"4396991",
 "name":"Talen Horton-Tucker",
 "season":2023,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2022,
@@ -271,7 +272,7 @@
 "id":"3064230",
 "name":"Cameron Payne",
 "season":2022,
-"similarity":2,
+"similarity":3,
 "seasons":[
 {
 "season":2021,
@@ -303,7 +304,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2022,
-"similarity":2,
+"similarity":3,
 "seasons":[
 {
 "season":2021,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4709138",
@@ -32,6 +32,7 @@
 "country":"USA",
 "country_code":"us",
 "gp":19,
+"gp65":19,
 "gs":19,
 "mpg":32.8,
 "ppg":16.5,
@@ -57,9 +58,9 @@
 "impact_season":1.7,
 "war":1.2,
 "proj_war":[
-0.9,
+1.0,
 4.6,
-8.4
+8.5
 ],
 "proj_gp":[
 70,
@@ -74,18 +75,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0012,
-"team_2":0.0048,
-"team_3":0.0147,
-"any":0.0207
+"team_1":0.0007,
+"team_2":0.006,
+"team_3":0.0134,
+"any":0.0201
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.008,
-"team_2":0.0164,
-"any":0.0244
+"team_1":0.0097,
+"team_2":0.0166,
+"any":0.0263
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +96,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0711,
-"any":0.0711
+"team_1":0.0639,
+"any":0.0639
 },
-"mip":0.0054
+"mip":0.0045
 },
 "stocks100":2.2,
 "team_drtg":111.5,
@@ -109,12 +110,12 @@
 "returning":true,
 "percentiles":{
 "ts":62,
-"usage100":61,
-"ft_pct":19,
+"usage100":60,
+"ft_pct":20,
 "fg3a_rate":75,
-"fta_rate":59,
-"ast100":62,
-"tov100":39,
+"fta_rate":60,
+"ast100":61,
+"tov100":40,
 "dreb100":36,
 "oreb100":37,
 "blk100":44,
@@ -147,7 +148,7 @@
 "id":"4395724",
 "name":"Immanuel Quickley",
 "season":2023,
-"similarity":58,
+"similarity":60,
 "seasons":[
 {
 "season":2022,
@@ -179,7 +180,7 @@
 "id":"2528210",
 "name":"Tim Hardaway Jr.",
 "season":2017,
-"similarity":55,
+"similarity":58,
 "seasons":[
 {
 "season":2016,
@@ -211,7 +212,7 @@
 "id":"4395630",
 "name":"Devin Vassell",
 "season":2024,
-"similarity":54,
+"similarity":57,
 "seasons":[
 {
 "season":2023,
@@ -239,7 +240,7 @@
 "id":"4066372",
 "name":"Kevin Huerter",
 "season":2023,
-"similarity":48,
+"similarity":51,
 "seasons":[
 {
 "season":2022,
@@ -271,7 +272,7 @@
 "id":"4592492",
 "name":"Bones Hyland",
 "season":2022,
-"similarity":45,
+"similarity":48,
 "seasons":[
 {
 "season":2022,
@@ -299,7 +300,7 @@
 "id":"4397688",
 "name":"Trey Murphy III",
 "season":2025,
-"similarity":45,
+"similarity":47,
 "seasons":[
 {
 "season":2024,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"5105565",
@@ -32,6 +32,7 @@
 "country":"USA",
 "country_code":"us",
 "gp":23,
+"gp65":23,
 "gs":23,
 "mpg":27.3,
 "ppg":11.6,
@@ -57,9 +58,9 @@
 "impact_season":5.0,
 "war":2.3,
 "proj_war":[
-4.7,
+4.8,
 8.2,
-11.8
+11.9
 ],
 "proj_gp":[
 78,
@@ -74,18 +75,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0008,
+"mvp":0.0012,
 "all_nba":{
-"team_1":0.0022,
-"team_2":0.0204,
-"team_3":0.0373,
-"any":0.0599
+"team_1":0.0019,
+"team_2":0.0156,
+"team_3":0.0343,
+"any":0.0518
 },
-"dpoy":0.0007,
+"dpoy":0.0012,
 "all_def":{
-"team_1":0.0872,
-"team_2":0.1361,
-"any":0.2233
+"team_1":0.0939,
+"team_2":0.1605,
+"any":0.2544
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +96,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1498,
-"any":0.1498
+"team_1":0.1348,
+"any":0.1348
 },
-"mip":0.0007
+"mip":0.0012
 },
 "stocks100":4.8,
 "team_drtg":107.9,
@@ -108,17 +109,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":78,
+"ts":79,
 "usage100":31,
 "ft_pct":5,
-"fg3a_rate":22,
-"fta_rate":50,
-"ast100":33,
-"tov100":33,
+"fg3a_rate":23,
+"fta_rate":49,
+"ast100":34,
+"tov100":34,
 "dreb100":98,
 "oreb100":97,
 "blk100":99,
-"stl100":11
+"stl100":12
 },
 "team_name":"Trail Blazers",
 "team_color":"#E03A3E",
@@ -141,7 +142,7 @@
 "id":"4433255",
 "name":"Chet Holmgren",
 "season":2024,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2024,
@@ -165,7 +166,7 @@
 "id":"4433136",
 "name":"Walker Kessler",
 "season":2025,
-"similarity":10,
+"similarity":12,
 "seasons":[
 {
 "season":2024,
@@ -181,7 +182,7 @@
 },
 {
 "season":2027,
-"war":1.8
+"war":1.7
 }
 ]
 },
@@ -189,7 +190,7 @@
 "id":"5105623",
 "name":"Kel'el Ware",
 "season":2026,
-"similarity":8,
+"similarity":9,
 "seasons":[
 {
 "season":2025,
@@ -201,7 +202,7 @@
 },
 {
 "season":2027,
-"war":0.9
+"war":1.0
 }
 ]
 },
@@ -209,7 +210,7 @@
 "id":"3102529",
 "name":"Clint Capela",
 "season":2018,
-"similarity":7,
+"similarity":8,
 "seasons":[
 {
 "season":2017,
@@ -241,7 +242,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2018,
-"similarity":6,
+"similarity":7,
 "seasons":[
 {
 "season":2017,
@@ -273,7 +274,7 @@
 "id":"3133628",
 "name":"Myles Turner",
 "season":2019,
-"similarity":6,
+"similarity":7,
 "seasons":[
 {
 "season":2018,

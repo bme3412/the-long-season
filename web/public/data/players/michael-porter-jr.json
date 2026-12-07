@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-06T22:31:10.589534+00:00",
+"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-06__44bb46821f__99add838cc",
-"team_run":"2026-12-06T2220Z__54ce9af49a__8d38fdd9d5"
+"run_id":"2026-12-07__8fcae8d50c__99add838cc",
+"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4278104",
@@ -32,6 +32,7 @@
 "country":"USA",
 "country_code":"us",
 "gp":20,
+"gp65":20,
 "gs":20,
 "mpg":33.5,
 "ppg":20.2,
@@ -59,11 +60,11 @@
 "proj_war":[
 0.8,
 4.7,
-8.8
+8.7
 ],
 "proj_gp":[
 74,
-76,
+77,
 79
 ],
 "proj_ppg":17.6,
@@ -74,18 +75,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.001,
-"team_2":0.0063,
-"team_3":0.0141,
-"any":0.0214
+"team_1":0.0005,
+"team_2":0.0035,
+"team_3":0.0115,
+"any":0.0155
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0014,
-"team_2":0.0056,
-"any":0.007
+"team_1":0.0018,
+"team_2":0.0067,
+"any":0.0085
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,8 +96,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0798,
-"any":0.0798
+"team_1":0.071,
+"any":0.071
 },
 "mip":0.0
 },
@@ -108,16 +109,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":73,
+"ts":74,
 "usage100":78,
-"ft_pct":45,
+"ft_pct":46,
 "fg3a_rate":76,
 "fta_rate":73,
 "ast100":16,
-"tov100":66,
+"tov100":65,
 "dreb100":83,
-"oreb100":16,
-"blk100":20,
+"oreb100":17,
+"blk100":21,
 "stl100":49
 },
 "team_name":"Nets",
@@ -171,7 +172,7 @@
 "id":"2489663",
 "name":"Kelly Olynyk",
 "season":2019,
-"similarity":41,
+"similarity":44,
 "seasons":[
 {
 "season":2018,
@@ -203,7 +204,7 @@
 "id":"4065732",
 "name":"De'Andre Hunter",
 "season":2025,
-"similarity":39,
+"similarity":42,
 "seasons":[
 {
 "season":2024,
@@ -219,7 +220,7 @@
 },
 {
 "season":2027,
-"war":-0.7
+"war":-0.4
 }
 ]
 },
@@ -227,7 +228,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2025,
-"similarity":34,
+"similarity":37,
 "seasons":[
 {
 "season":2024,
@@ -251,7 +252,7 @@
 "id":"3150844",
 "name":"Moritz Wagner",
 "season":2023,
-"similarity":31,
+"similarity":34,
 "seasons":[
 {
 "season":2022,
@@ -283,7 +284,7 @@
 "id":"3554",
 "name":"Omri Casspi",
 "season":2016,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2015,
@@ -311,7 +312,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2019,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2018,
