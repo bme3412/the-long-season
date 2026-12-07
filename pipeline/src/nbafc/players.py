@@ -11,7 +11,7 @@ import json
 import os
 import re
 import unicodedata
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 
 import numpy as np
 import polars as pl
@@ -102,8 +102,9 @@ def run(season: int, as_of: date | None = None, team_wins: np.ndarray | None = N
     out_until = {}
     for i in inj:
         if i["status"] in ("Out", "Suspension") and i["player_id"] and i["team"]:
-            rd = date.fromisoformat(i["return_date"]) if i.get("return_date") else None
-            out_until[i["player_id"]] = remaining_out_games(left_df, i["team"], rd, today) if rd else team_state[i["team"]]["left"] // 2
+            # No return date: assume a week, the same as the team model (state.py).
+            rd = date.fromisoformat(i["return_date"]) if i.get("return_date") else today + timedelta(days=7)
+            out_until[i["player_id"]] = remaining_out_games(left_df, i["team"], rd, today)
 
     sims = simulate(cur, recent_mpg, team_state, team_wins, ORDER, out_until, params.pts_per_win, n=n, seed=SEED)
     # Per-player features that don't vary across worlds, and non-games eligibility (rookie, bench, returning).
