@@ -17,16 +17,16 @@ jobs:
     outputs:
       run: ${{ steps.check.outputs.run }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with: { ref: main }
-      - uses: astral-sh/setup-uv@v3
+      - uses: astral-sh/setup-uv@caf0cab7a618c569241d31dcd442f54681755d39 # v3.2.4
         with: { enable-cache: true }
       - name: Any new finals?
         id: check
         # Manual runs and the daily run always update.
         if: github.event_name == 'schedule' && github.event.schedule != '7 14 * * *'
         working-directory: pipeline
-        run: uv run nbafc check
+        run: uv run --locked nbafc check
 
   update:
     needs: check
@@ -39,9 +39,9 @@ jobs:
     steps:
       # The branch head at start time, not the commit that triggered the schedule: an update
       # that queued behind another must build on what that one pushed.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with: { ref: main }
-      - uses: astral-sh/setup-uv@v3
+      - uses: astral-sh/setup-uv@caf0cab7a618c569241d31dcd442f54681755d39 # v3.2.4
         with: { enable-cache: true }
       - name: Configure git
         run: |
@@ -52,7 +52,7 @@ jobs:
       # When the cache is new or evicted, ingest re-downloads every season (normalize also
       # refuses to replace games.parquet with fewer games than it had).
       - name: Restore raw data cache
-        uses: actions/cache@v4
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
         with:
           path: data/raw
           key: espn-raw-${{ github.run_id }}
@@ -61,11 +61,11 @@ jobs:
       # publish a status.json from a run that never got committed.
       - name: Tests
         working-directory: pipeline
-        run: uv run pytest -q
+        run: uv run --locked pytest -q
       - name: Run pipeline (ingest → normalize → forecast → backfill → publish)
         id: pipeline
         working-directory: pipeline
-        run: uv run nbafc update
+        run: uv run --locked nbafc update
       - name: Commit new snapshots
         run: |
           git add data/forecasts data/normalized web/public/data data/logs
