@@ -15,26 +15,34 @@ export default function SeedMatrix({ snap, conf }: { snap: Snapshot; conf: "E" |
       </h3>
       <div className="seeds-wrap"><table className="seeds">
         <thead>
-          <tr><th /> {Array.from({ length: 15 }, (_, i) => <th key={i}>{i + 1}</th>)}<th style={{ textAlign: "right" }}>Avg.</th></tr>
+          <tr><th /> {Array.from({ length: 15 }, (_, i) => <th key={i} className={i >= 10 ? "lg-col" : ""}>{i + 1}</th>)}
+            <th className="sm-col">Out</th><th className="lg-col" style={{ textAlign: "right" }}>Avg.</th></tr>
         </thead>
         <tbody>
           {teams.map(({ t, exp }) => (
             <tr key={t.abbr}>
-              <td className="tm">{t.name}</td>
+              <td className="tm"><span className="tm-name">{t.name}</span><span className="tm-abbr">{t.abbr}</span></td>
               {t.seed_probs.map((p, i) => {
                 const { bg, fg } = cellColor(p);
                 return (
-                  <td key={i} className={i === 6 || i === 10 ? "cut" : ""} style={{ background: bg, color: fg }} title={`${t.name}, seed ${i + 1}: ${pctLong(p)}`}>
+                  <td key={i} className={`${i === 6 || i === 10 ? "cut" : ""}${i >= 10 ? " lg-col" : ""}`} style={{ background: bg, color: fg }} title={`${t.name}, seed ${i + 1}: ${pctLong(p)}`}>
                     {p >= 0.01 ? Math.round(p * 100) : p > 0 ? "·" : ""}
                   </td>
                 );
               })}
-              <td style={{ textAlign: "right", paddingLeft: 6, color: "var(--ink-2)" }}>{exp.toFixed(1)}</td>
+              {(() => {
+                // Phones fold seeds 11–15 (no postseason) into one column.
+                const out = t.seed_probs.slice(10).reduce((a, b) => a + b, 0);
+                const { bg, fg } = cellColor(out);
+                return <td className="sm-col cut" style={{ background: bg, color: fg }} title={`${t.name}, seed 11–15: ${pctLong(out)}`}>
+                  {out >= 0.01 ? Math.round(out * 100) : out > 0 ? "·" : ""}</td>;
+              })()}
+              <td className="lg-col" style={{ textAlign: "right", paddingLeft: 6, color: "var(--ink-2)" }}>{exp.toFixed(1)}</td>
             </tr>
           ))}
         </tbody>
       </table></div>
-      <p className="note" style={{ marginTop: 6 }}>Heavy rules after seeds 6 and 10: top six go straight to the playoffs; 7–10 enter the play-in. “·” = under 1%.</p>
+      <p className="note" style={{ marginTop: 6 }}>Heavy rules after seeds 6 and 10: top six go straight to the playoffs; 7–10 enter the play-in.<span className="only-sm"> Out = seeds 11–15.</span> “·” = under 1%.</p>
     </div>
   );
 }
