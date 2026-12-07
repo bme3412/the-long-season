@@ -4,6 +4,7 @@ web/public/data/players/index.json        every player, key numbers + award odds
 web/public/data/players/top-by-team.json  each team's five best players by WAR (team panel)
 web/public/data/players/<slug>.json       detail: percentiles, season history, game log, comparables
 web/public/data/awards/latest.json        award tables (MVP, All-NBA)
+web/public/data/awards/healthy.json       the same odds if every player stays healthy from here (injury toggle)
 web/public/data/awards/history.json       daily award odds for the race charts (from replays)
 """
 from __future__ import annotations
@@ -150,7 +151,7 @@ def publish(season: int) -> dict:
                   "profile": [{"key": k, "label": lbl, "group": g, "better": b} for k, lbl, g, b in PROFILE]}
         _write(OUT / f"{x['slug']}.json", {"run": run["run"], "player": detail})
         index.append({k: x.get(k) for k in ("id", "slug", "name", "team", "team_name", "team_color", "pos", "jersey", "country",
-                                             "country_code", "gp",
+                                             "country_code", "gp", "gp65", "p65",
                                              "mpg", "ppg", "rpg", "apg", "spg", "bpg", "ts", "impact", "war", "proj_war", "awards",
                                              "can_miss", "ineligible_65", "injury", "games_left", "max_gp", "min", "stocks100",
                                              "team_drtg", "d_ppg", "d_impact", "bench_share", "rookie", "gs")})
@@ -169,6 +170,8 @@ def publish(season: int) -> dict:
     def odds(x, key):
         v = x["awards"].get(key, 0)
         return v["any"] if isinstance(v, dict) else v
+    healthy = run.get("healthy") or {}
+    h_odds = lambda x, key: (lambda v: v["any"] if isinstance(v, dict) else v)(healthy.get(x["id"], {}).get("awards", {}).get(key, 0))
     latest = {"run": run["run"], "awards": {}}
     for key, spec in AWARDS.items():
         if key not in fitted:
@@ -178,8 +181,14 @@ def publish(season: int) -> dict:
         latest["awards"][key] = {"label": spec["label"], "short": spec["short"], "kind": kind, "spots": spec["picks"],
                                  "teams": len(spec["groups"]) if spec["picks"] > 1 else 0, "rules": spec["rules"],
                                  "confidence": spec.get("confidence", "normal"),
-                                 "ids": [x["id"] for x in sorted(index, key=lambda x: -odds(x, key))[:n]]}
+                                 # leading candidates, plus anyone who'd lead if everyone stayed healthy
+                                 "ids": list(dict.fromkeys([x["id"] for x in sorted(index, key=lambda x: -odds(x, key))[:n]]
+                                                           + ([x["id"] for x in sorted(index, key=lambda x: -h_odds(x, key))[:n]]
+                                                              if healthy else [])))}
     _write(AW / "latest.json", latest)
+    # The injury toggle's "everyone stays healthy" odds, for the players the award tables show.
+    shown = {i for a in latest["awards"].values() for i in a["ids"]}
+    _write(AW / "healthy.json", {"run": run["run"], "players": {i: healthy[i] for i in shown if i in healthy}})
     _write(AW / "history.json", award_history())
     return {"players": len(index), "files": len(index) + 3}
 

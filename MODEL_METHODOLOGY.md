@@ -134,9 +134,19 @@ current results as possessions accrue (prior worth `prior_poss` possessions). **
 points per win, with points per win fit from team seasons. All fitted values live in `data/models/player_rating.json`.
 
 **Player simulation** (`simulate/players.py`), 10,000 worlds per run, each tied to a world of the team simulation:
-games played = games so far + Binomial(team games left, availability), where players listed Out miss every
-game before their return date (a week when none is given, as in the team model); minutes per game from recent rotation share; rest-of-season Impact = rating + talent uncertainty + sampling noise.
-Final team win % comes from the same world of the team forecast, so award odds move with team records.
+games played = games so far + Binomial(team games left, share), where each world draws the share from what similar
+players actually played after the same calendar date in earlier seasons (similar = same band of games played so far
+this season and minutes per game). Injuries come in spells, and a per-game coin flip almost never produces one: before
+this change the model gave healthy stars ~0% chance of missing the 65-game cut, against 27% historically (22% since
+the rule began). Now it simulates 24%. Only this season's availability is used, so a player's injury history from
+earlier seasons never counts against him. Players listed Out also miss every game before their return date (a week
+when none is given, as in the team model); minutes per game from recent rotation share; rest-of-season Impact =
+rating + talent uncertainty + sampling noise. Final team win % comes from the same world of the team forecast, so
+award odds move with team records.
+
+Live runs also simulate "everyone stays healthy from here" (rotation players play every remaining game they aren't
+already ruled out of) for the awards page's injury toggle. The 65-game rule counts games of 20+ minutes, with up to
+two of 15–20 minutes; *Reach 65* is the share of worlds where a player gets there.
 
 **Award voting models** (`models/awards.py`): a conditional logit per award, fit on each season's actual winners from 2015-16 to
 2025-26. Features are standardized within the season's candidate pool (players with 1,000+ minutes). Team awards (All-NBA) use the

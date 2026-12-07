@@ -8,6 +8,8 @@ export type PlayerRow = {
   ineligible_65: boolean; injury: { status: string; return_date: string | null } | null; games_left: number; max_gp: number; min: number;
   spg?: number; bpg?: number; gs?: number; stocks100?: number; team_drtg?: number; d_ppg?: number; d_impact?: number;
   bench_share?: number; rookie?: boolean;
+  /** Games so far that count for the 65-game rule, and the chance of finishing with 65. */
+  gp65?: number; p65?: number | null;
 };
 
 export type PlayerRun = { season: number; as_of: string | null; forecast_ts: string; n_sims: number; run_id?: string;
@@ -28,4 +30,6 @@ export type PlayerDetail = PlayerRow & {
 export type AwardMeta = { label: string; short: string; kind: "single" | "teams" | "select"; teams: number; spots?: number; rules: string[];
   confidence: "normal" | "low"; ids: string[] };
 export type AwardsLatest = { run: PlayerRun; awards: Record<string, AwardMeta> };
+/** Odds if every player stays healthy from here (players already ruled out still miss those games). */
+export type AwardsHealthy = { run: PlayerRun; players: Record<string, { awards: AwardOdds; p65: number }> };
 export type AwardHistory = { dates: string[]; awards: Record<string, Record<string, { name: string; team: string; values: (number | null)[] }>> };

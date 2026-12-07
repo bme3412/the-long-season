@@ -5,7 +5,8 @@ import { track as vercelTrack } from "@vercel/analytics";
  *  Kept to a small, fixed vocabulary so the dashboard stays readable. */
 export type EventName =
   | "Team expanded" | "Model switched" | "Conference filtered" | "Comparison set" | "Forecast date changed"
-  | "Season chart view" | "Copy image" | "Award tab" | "Player search result" | "Copy image result";
+  | "Season chart view" | "Copy image" | "Award tab" | "Player search result" | "Copy image result"
+  | "Award table sorted" | "Injury risk toggled";
 
 export function track(name: EventName, props?: Record<string, string | number | boolean | null>) {
   try {

@@ -106,24 +106,34 @@ def run(season: int, as_of: date | None = None, team_wins: np.ndarray | None = N
             rd = date.fromisoformat(i["return_date"]) if i.get("return_date") else today + timedelta(days=7)
             out_until[i["player_id"]] = remaining_out_games(left_df, i["team"], rd, today)
 
-    sims = simulate(cur, recent_mpg, team_state, team_wins, ORDER, out_until, params.pts_per_win, n=n, seed=SEED)
+    from .simulate.players import availability_history
+    avail = availability_history(pg, season, today)
+    sims = simulate(cur, recent_mpg, team_state, team_wins, ORDER, out_until, params.pts_per_win, n=n, seed=SEED,
+                    availability=avail)
+    # Live runs also answer "what if everyone stays healthy from here" for the injury toggle. It ignores future
+    # injury risk only; players already ruled out still miss those games, and nobody's past seasons count against them.
+    sims_h = (simulate(cur, recent_mpg, team_state, team_wins, ORDER, out_until, params.pts_per_win, n=n, seed=SEED,
+                       healthy=True) if as_of is None else None)
     # Per-player features that don't vary across worlds, and non-games eligibility (rookie, bench, returning).
     t = tbl.join(pl.DataFrame({"player_id": sims.ids}).with_row_index("_i"), on="player_id", how="right").sort("_i")
     static = {c: t[c].fill_null(0.0).to_numpy().astype(float)
               for c in ("prior_all_nba", "prior_all_def", "prior_all_star", "stocks_100", "dreb_100", "team_drtg_neg",
                         "prior_ppg", "prior_impact")}
     flags = A.flags_of(t)
-    res = {}
-    for award, m in models.items():
-        res[award] = A.simulate_award(award, np.array(m["theta"]), sims, season, static, flags)
-    # Once this season's All-Star rosters are known, the forecast becomes the record: named players 100%, others 0%.
     named = set(awards.filter((pl.col("season") == season) & (pl.col("award") == "all_star"))["player_id"].to_list())
-    if named and "all_star" in res:
-        sel = np.array([1.0 if pid in named else 0.0 for pid in sims.ids])
-        k = len(named)
-        res["all_star"] = {"team_1": sel, "any": sel, "eligible_share": np.ones(len(sel))}
-        A.AWARDS["all_star"]["groups"] = [("all_star", k)]
-        A.AWARDS["all_star"]["picks"] = k
+
+    def award_odds(s):
+        out = {award: A.simulate_award(award, np.array(m["theta"]), s, season, static, flags) for award, m in models.items()}
+        # Once this season's All-Star rosters are known, the forecast becomes the record: named players 100%, others 0%.
+        if named and "all_star" in out:
+            sel = np.array([1.0 if pid in named else 0.0 for pid in s.ids])
+            out["all_star"] = {"team_1": sel, "any": sel, "eligible_share": np.ones(len(sel))}
+            A.AWARDS["all_star"]["groups"] = [("all_star", len(named))]
+            A.AWARDS["all_star"]["picks"] = len(named)
+        return out
+
+    res = award_odds(sims)
+    res_h = award_odds(sims_h) if sims_h is not None else None
     extra_cols = {pid: {"stocks100": round(float(t["stocks_100"][i] or 0), 1), "team_drtg": round(float(-(t["team_drtg_neg"][i] or 0)), 1),
                         "d_ppg": round(float(t["d_ppg"][i] or 0), 1), "d_impact": round(float(t["d_impact"][i] or 0), 1),
                         "bench_share": round(float(t["bench_share"][i] or 0), 2), "rookie": bool(flags["rookie"][i]),
@@ -131,6 +141,8 @@ def run(season: int, as_of: date | None = None, team_wins: np.ndarray | None = N
                   for i, pid in enumerate(sims.ids)}
 
     doc = assemble(season, cur, sims, res, team_state, bios, inj, pg, params, today, as_of)
+    if res_h is not None:
+        doc["healthy"] = _healthy(doc, sims_h, res_h)
     for p in doc["players"]:
         p.update(extra_cols.get(p["id"], {}))
     validate(doc)
@@ -152,7 +164,7 @@ def run(season: int, as_of: date | None = None, team_wins: np.ndarray | None = N
 
 def config_hash(models: dict, params, n: int) -> str:
     """Identifies the model configuration; a replay is reused only if it was made with the same one."""
-    return hashlib.sha1(json.dumps([models, params.lam, params.k_pm, params.prior_poss, n, SEED, "team-sims-v1"]).encode()).hexdigest()[:10]
+    return hashlib.sha1(json.dumps([models, params.lam, params.k_pm, params.prior_poss, n, SEED, "team-sims-v1", "availability-v2"]).encode()).hexdigest()[:10]
 
 
 def team_sims_for(season: int, as_of: date, n: int = 4000) -> np.ndarray:
@@ -170,6 +182,22 @@ def team_sims_for(season: int, as_of: date, n: int = 4000) -> np.ndarray:
 
 def _q(a, q):
     return float(np.quantile(a, q))
+
+
+def _odds(res: dict, i: int) -> dict:
+    """One player's award odds: a number for single awards, {team_k, any} for team honors."""
+    out = {}
+    for award, o in res.items():
+        out[award] = (round(float(o["win"][i]), 4) if "win" in o
+                      else {k: round(float(v[i]), 4) for k, v in o.items() if k.startswith("team_") or k == "any"})
+    return out
+
+
+def _healthy(doc: dict, sims_h, res_h) -> dict:
+    """Odds and 65-game chance if every player stays healthy from here, keyed by player id."""
+    idx = {pid: i for i, pid in enumerate(sims_h.ids)}
+    return {p["id"]: {"awards": _odds(res_h, idx[p["id"]]), "p65": round(float((sims_h.g65[idx[p["id"]]] >= 65).mean()), 4)}
+            for p in doc["players"]}
 
 
 def assemble(season, cur, sims, res, team_state, bios, inj, pg, params, today, as_of) -> dict:
@@ -207,14 +235,12 @@ def assemble(season, cur, sims, res, team_state, bios, inj, pg, params, today, a
             "min": round(r["min"]),
             "games_left": t["left"], "max_gp": int(max_gp),
             "can_miss": int(max_gp - 65), "ineligible_65": bool(max_gp < 65) if season >= A.RULE_65_FROM else False,
+            # chance of finishing with 65 qualifying games (20+ minutes, two 15-20 minute games allowed)
+            "p65": round(float((sims.g65[i] >= 65).mean()), 4) if season >= A.RULE_65_FROM and sims.g65 is not None else None,
             "injury": {k: inj_by[r["player_id"]][k] for k in ("status", "return_date")} if r["player_id"] in inj_by else None,
             "awards": {},
         }
-        for award, out in res.items():
-            if "win" in out:
-                p["awards"][award] = round(float(out["win"][i]), 4)
-            else:
-                p["awards"][award] = {k: round(float(v[i]), 4) for k, v in out.items() if k.startswith("team_") or k == "any"}
+        p["awards"] = _odds(res, i)
         players.append(p)
     # Unique slugs (two players can share a name).
     seen = {}
