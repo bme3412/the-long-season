@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
+"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__8fcae8d50c__99add838cc",
-"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__cd36dc338a__99add838cc",
+"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"5144091",
@@ -65,9 +65,9 @@
 "proj_gp":[
 78,
 80,
-81
+82
 ],
-"proj_ppg":17.1,
+"proj_ppg":17.0,
 "min":721,
 "games_left":59,
 "max_gp":82,
@@ -77,16 +77,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0003,
-"team_3":0.0008,
-"any":0.0012
+"team_1":0.0002,
+"team_2":0.0002,
+"team_3":0.001,
+"any":0.0014
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0055,
-"team_2":0.0106,
-"any":0.0161
+"team_1":0.0065,
+"team_2":0.0098,
+"any":0.0163
 },
 "roy":0.0,
 "all_rookie":{
@@ -96,10 +96,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0212,
-"any":0.0212
+"team_1":0.0193,
+"any":0.0193
 },
-"mip":0.0094
+"mip":0.0079
 },
 "stocks100":2.8,
 "team_drtg":116.2,
@@ -136,7 +136,7 @@
 "id":"4065697",
 "name":"Dennis Smith Jr.",
 "season":2019,
-"similarity":70,
+"similarity":69,
 "seasons":[
 {
 "season":2018,
@@ -168,7 +168,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2016,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2016,
@@ -196,7 +196,7 @@
 "id":"4683678",
 "name":"Scoot Henderson",
 "season":2025,
-"similarity":51,
+"similarity":49,
 "seasons":[
 {
 "season":2024,
@@ -220,7 +220,7 @@
 "id":"3892818",
 "name":"Emmanuel Mudiay",
 "season":2018,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2017,
@@ -248,7 +248,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2018,
-"similarity":48,
+"similarity":46,
 "seasons":[
 {
 "season":2018,
@@ -276,7 +276,7 @@
 "id":"4396991",
 "name":"Talen Horton-Tucker",
 "season":2023,
-"similarity":42,
+"similarity":40,
 "seasons":[
 {
 "season":2022,

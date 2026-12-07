@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
+"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__8fcae8d50c__99add838cc",
-"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__cd36dc338a__99add838cc",
+"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4433247",
@@ -58,12 +58,12 @@
 "impact_season":-0.1,
 "war":0.4,
 "proj_war":[
--2.0,
+-2.1,
 1.5,
-5.1
+5.0
 ],
 "proj_gp":[
-74,
+75,
 77,
 79
 ],
@@ -78,15 +78,15 @@
 "mvp":0.0003,
 "all_nba":{
 "team_1":0.001,
-"team_2":0.0063,
-"team_3":0.0191,
-"any":0.0264
+"team_2":0.0069,
+"team_3":0.0182,
+"any":0.0261
 },
-"dpoy":0.0002,
+"dpoy":0.0005,
 "all_def":{
-"team_1":0.0408,
-"team_2":0.0742,
-"any":0.115
+"team_1":0.041,
+"team_2":0.0744,
+"any":0.1154
 },
 "roy":0.0,
 "all_rookie":{
@@ -96,10 +96,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0972,
-"any":0.0972
+"team_1":0.0967,
+"any":0.0967
 },
-"mip":0.0087
+"mip":0.0093
 },
 "stocks100":2.5,
 "team_drtg":104.2,
@@ -160,7 +160,7 @@
 "id":"6579",
 "name":"Will Barton",
 "season":2016,
-"similarity":66,
+"similarity":64,
 "seasons":[
 {
 "season":2015,
@@ -192,7 +192,7 @@
 "id":"2583632",
 "name":"Royce O'Neale",
 "season":2018,
-"similarity":62,
+"similarity":61,
 "seasons":[
 {
 "season":2018,
@@ -220,7 +220,7 @@
 "id":"4278594",
 "name":"Naji Marshall",
 "season":2023,
-"similarity":62,
+"similarity":61,
 "seasons":[
 {
 "season":2022,
@@ -252,7 +252,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2020,
-"similarity":60,
+"similarity":59,
 "seasons":[
 {
 "season":2019,
@@ -284,7 +284,7 @@
 "id":"2982340",
 "name":"Justin Anderson",
 "season":2017,
-"similarity":59,
+"similarity":58,
 "seasons":[
 {
 "season":2016,
@@ -312,7 +312,7 @@
 "id":"3133603",
 "name":"Kelly Oubre Jr.",
 "season":2020,
-"similarity":56,
+"similarity":55,
 "seasons":[
 {
 "season":2019,

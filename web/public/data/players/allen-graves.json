@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
+"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__8fcae8d50c__99add838cc",
-"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__cd36dc338a__99add838cc",
+"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"5149115",
@@ -58,9 +58,9 @@
 "impact_season":1.5,
 "war":0.4,
 "proj_war":[
--1.4,
+-1.5,
 1.7,
-4.8
+4.9
 ],
 "proj_gp":[
 77,
@@ -88,16 +88,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.004,
+"roy":0.0053,
 "all_rookie":{
-"team_1":0.2024,
-"team_2":0.3841,
-"any":0.5865
+"team_1":0.2066,
+"team_2":0.3805,
+"any":0.5871
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0053,
-"any":0.0053
+"team_1":0.0063,
+"any":0.0063
 },
 "mip":0.0
 },
@@ -129,7 +129,7 @@
 "id":"4683689",
 "name":"Jordan Walsh",
 "season":2026,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2025,
@@ -149,7 +149,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2020,
-"similarity":47,
+"similarity":45,
 "seasons":[
 {
 "season":2019,
@@ -181,7 +181,7 @@
 "id":"2594922",
 "name":"Otto Porter Jr.",
 "season":2016,
-"similarity":46,
+"similarity":45,
 "seasons":[
 {
 "season":2015,
@@ -213,7 +213,7 @@
 "id":"3936099",
 "name":"Derrick Jones Jr.",
 "season":2020,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2019,
@@ -245,7 +245,7 @@
 "id":"3062679",
 "name":"Josh Hart",
 "season":2018,
-"similarity":37,
+"similarity":35,
 "seasons":[
 {
 "season":2018,
@@ -273,7 +273,7 @@
 "id":"4684272",
 "name":"Ja'Kobe Walter",
 "season":2026,
-"similarity":34,
+"similarity":32,
 "seasons":[
 {
 "season":2025,

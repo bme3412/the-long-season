@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
+"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__8fcae8d50c__99add838cc",
-"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__cd36dc338a__99add838cc",
+"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4395651",
@@ -67,7 +67,7 @@
 57,
 61
 ],
-"proj_ppg":13.2,
+"proj_ppg":13.1,
 "min":307,
 "games_left":62,
 "max_gp":74,
@@ -175,7 +175,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2020,
-"similarity":53,
+"similarity":51,
 "seasons":[
 {
 "season":2019,
@@ -207,7 +207,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2020,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2019,
@@ -239,7 +239,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2020,
-"similarity":42,
+"similarity":40,
 "seasons":[
 {
 "season":2019,
@@ -271,7 +271,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2025,
-"similarity":36,
+"similarity":34,
 "seasons":[
 {
 "season":2024,
@@ -295,7 +295,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2024,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2023,
@@ -323,7 +323,7 @@
 "id":"4279888",
 "name":"Ja Morant",
 "season":2025,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2024,

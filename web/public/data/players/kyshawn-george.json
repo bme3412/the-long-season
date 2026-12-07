@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
+"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__8fcae8d50c__99add838cc",
-"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__cd36dc338a__99add838cc",
+"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"5174563",
@@ -58,7 +58,7 @@
 "impact_season":-1.8,
 "war":-0.0,
 "proj_war":[
--3.9,
+-4.0,
 -0.1,
 3.7
 ],
@@ -77,16 +77,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0012,
-"team_3":0.0037,
-"any":0.005
+"team_1":0.0,
+"team_2":0.0015,
+"team_3":0.0032,
+"any":0.0047
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0065,
-"team_2":0.0137,
-"any":0.0202
+"team_1":0.007,
+"team_2":0.0136,
+"any":0.0206
 },
 "roy":0.0,
 "all_rookie":{
@@ -96,10 +96,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0508,
-"any":0.0508
+"team_1":0.0498,
+"any":0.0498
 },
-"mip":0.0235
+"mip":0.0231
 },
 "stocks100":2.6,
 "team_drtg":115.8,
@@ -142,7 +142,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2020,
-"similarity":38,
+"similarity":36,
 "seasons":[
 {
 "season":2019,
@@ -174,7 +174,7 @@
 "id":"5105550",
 "name":"GG Jackson",
 "season":2026,
-"similarity":35,
+"similarity":34,
 "seasons":[
 {
 "season":2025,
@@ -194,7 +194,7 @@
 "id":"4711294",
 "name":"Matas Buzelis",
 "season":2026,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2025,
@@ -214,7 +214,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2021,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2020,
@@ -246,7 +246,7 @@
 "id":"2990962",
 "name":"Taurean Prince",
 "season":2018,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2017,
@@ -278,7 +278,7 @@
 "id":"4903027",
 "name":"Cedric Coward",
 "season":2026,
-"similarity":30,
+"similarity":28,
 "seasons":[
 {
 "season":2026,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
+"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__8fcae8d50c__99add838cc",
-"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__cd36dc338a__99add838cc",
+"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4871144",
@@ -58,8 +58,8 @@
 "impact_season":5.4,
 "war":2.2,
 "proj_war":[
-4.1,
-7.5,
+4.0,
+7.4,
 11.0
 ],
 "proj_gp":[
@@ -75,18 +75,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0031,
+"mvp":0.0037,
 "all_nba":{
-"team_1":0.024,
-"team_2":0.1466,
-"team_3":0.2263,
-"any":0.3969
+"team_1":0.0291,
+"team_2":0.1504,
+"team_3":0.2237,
+"any":0.4032
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0127,
-"team_2":0.0259,
-"any":0.0386
+"team_1":0.0166,
+"team_2":0.0291,
+"any":0.0457
 },
 "roy":0.0,
 "all_rookie":{
@@ -96,10 +96,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.6571,
-"any":0.6571
+"team_1":0.6576,
+"any":0.6576
 },
-"mip":0.0037
+"mip":0.0049
 },
 "stocks100":2.5,
 "team_drtg":110.8,
@@ -160,7 +160,7 @@
 "id":"3112335",
 "name":"Nikola Jokic",
 "season":2020,
-"similarity":28,
+"similarity":27,
 "seasons":[
 {
 "season":2019,
@@ -192,7 +192,7 @@
 "id":"3032977",
 "name":"Giannis Antetokounmpo",
 "season":2021,
-"similarity":23,
+"similarity":21,
 "seasons":[
 {
 "season":2020,
@@ -224,7 +224,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2020,
-"similarity":18,
+"similarity":17,
 "seasons":[
 {
 "season":2019,
@@ -256,7 +256,7 @@
 "id":"4065648",
 "name":"Jayson Tatum",
 "season":2024,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2023,
@@ -284,7 +284,7 @@
 "id":"3155942",
 "name":"Domantas Sabonis",
 "season":2023,
-"similarity":15,
+"similarity":14,
 "seasons":[
 {
 "season":2022,
@@ -316,7 +316,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2016,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2015,

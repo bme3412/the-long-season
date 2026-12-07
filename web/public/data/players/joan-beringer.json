@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
+"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__8fcae8d50c__99add838cc",
-"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__cd36dc338a__99add838cc",
+"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"5279133",
@@ -96,8 +96,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0116,
-"any":0.0116
+"team_1":0.0115,
+"any":0.0115
 },
 "mip":0.0
 },
@@ -136,7 +136,7 @@
 "id":"3032976",
 "name":"Rudy Gobert",
 "season":2015,
-"similarity":33,
+"similarity":31,
 "seasons":[
 {
 "season":2015,
@@ -164,7 +164,7 @@
 "id":"4351852",
 "name":"Mitchell Robinson",
 "season":2022,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2021,
@@ -196,7 +196,7 @@
 "id":"4066328",
 "name":"Jarrett Allen",
 "season":2020,
-"similarity":11,
+"similarity":10,
 "seasons":[
 {
 "season":2019,
@@ -228,7 +228,7 @@
 "id":"4278067",
 "name":"Nic Claxton",
 "season":2023,
-"similarity":7,
+"similarity":6,
 "seasons":[
 {
 "season":2022,

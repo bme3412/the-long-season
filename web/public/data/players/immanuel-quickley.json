@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
+"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__8fcae8d50c__99add838cc",
-"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__cd36dc338a__99add838cc",
+"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4395724",
@@ -67,7 +67,7 @@
 70,
 74
 ],
-"proj_ppg":15.7,
+"proj_ppg":15.6,
 "min":585,
 "games_left":61,
 "max_gp":79,
@@ -75,17 +75,17 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0011,
+"mvp":0.0007,
 "all_nba":{
-"team_1":0.0034,
-"team_2":0.0228,
-"team_3":0.0453,
+"team_1":0.0027,
+"team_2":0.0216,
+"team_3":0.0472,
 "any":0.0715
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0057,
-"team_2":0.006,
+"team_1":0.0042,
+"team_2":0.0075,
 "any":0.0117
 },
 "roy":0.0,
@@ -96,10 +96,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1631,
-"any":0.1631
+"team_1":0.1606,
+"any":0.1606
 },
-"mip":0.003
+"mip":0.002
 },
 "stocks100":1.4,
 "team_drtg":112.4,
@@ -166,7 +166,7 @@
 "id":"4066354",
 "name":"Payton Pritchard",
 "season":2026,
-"similarity":37,
+"similarity":36,
 "seasons":[
 {
 "season":2025,
@@ -186,7 +186,7 @@
 "id":"2991230",
 "name":"Fred VanVleet",
 "season":2024,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2023,
@@ -210,7 +210,7 @@
 "id":"3133601",
 "name":"Devonte' Graham",
 "season":2021,
-"similarity":33,
+"similarity":32,
 "seasons":[
 {
 "season":2020,
@@ -238,7 +238,7 @@
 "id":"3135046",
 "name":"Tyus Jones",
 "season":2023,
-"similarity":31,
+"similarity":29,
 "seasons":[
 {
 "season":2022,
@@ -270,7 +270,7 @@
 "id":"3438",
 "name":"George Hill",
 "season":2015,
-"similarity":31,
+"similarity":29,
 "seasons":[
 {
 "season":2015,
@@ -298,7 +298,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2016,
-"similarity":29,
+"similarity":27,
 "seasons":[
 {
 "season":2015,

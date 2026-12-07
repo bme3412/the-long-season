@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
+"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__8fcae8d50c__99add838cc",
-"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__cd36dc338a__99add838cc",
+"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"3934719",
@@ -58,9 +58,9 @@
 "impact_season":0.4,
 "war":1.0,
 "proj_war":[
-0.1,
+0.2,
 3.5,
-7.0
+6.9
 ],
 "proj_gp":[
 61,
@@ -78,18 +78,18 @@
 "return_date":"2026-12-10"
 },
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0004,
-"team_2":0.0052,
-"team_3":0.0127,
-"any":0.0183
+"team_1":0.0005,
+"team_2":0.0054,
+"team_3":0.0129,
+"any":0.0188
 },
-"dpoy":0.0,
+"dpoy":0.0003,
 "all_def":{
-"team_1":0.0934,
-"team_2":0.1343,
-"any":0.2277
+"team_1":0.0964,
+"team_2":0.129,
+"any":0.2254
 },
 "roy":0.0,
 "all_rookie":{
@@ -99,10 +99,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0603,
-"any":0.0603
+"team_1":0.0642,
+"any":0.0642
 },
-"mip":0.0004
+"mip":0.0002
 },
 "stocks100":3.5,
 "team_drtg":108.9,
@@ -187,7 +187,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2025,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2024,
@@ -211,7 +211,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2022,
-"similarity":31,
+"similarity":29,
 "seasons":[
 {
 "season":2021,
@@ -243,7 +243,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2020,
-"similarity":25,
+"similarity":24,
 "seasons":[
 {
 "season":2019,
@@ -275,7 +275,7 @@
 "id":"3015",
 "name":"Paul Millsap",
 "season":2017,
-"similarity":24,
+"similarity":23,
 "seasons":[
 {
 "season":2016,
@@ -307,7 +307,7 @@
 "id":"3133603",
 "name":"Kelly Oubre Jr.",
 "season":2026,
-"similarity":22,
+"similarity":21,
 "seasons":[
 {
 "season":2025,
@@ -327,7 +327,7 @@
 "id":"3970",
 "name":"DeMarre Carroll",
 "season":2018,
-"similarity":21,
+"similarity":20,
 "seasons":[
 {
 "season":2017,

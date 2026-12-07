@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
+"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__8fcae8d50c__99add838cc",
-"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__cd36dc338a__99add838cc",
+"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4698719",
@@ -59,8 +59,8 @@
 "war":0.1,
 "proj_war":[
 -1.8,
-0.5,
-2.7
+0.4,
+2.6
 ],
 "proj_gp":[
 77,
@@ -88,11 +88,11 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0001,
+"roy":0.0006,
 "all_rookie":{
-"team_1":0.0263,
-"team_2":0.1213,
-"any":0.1476
+"team_1":0.0237,
+"team_2":0.1186,
+"any":0.1423
 },
 "smoy":0.0,
 "all_star":{
@@ -129,7 +129,7 @@
 "id":"3908845",
 "name":"John Collins",
 "season":2023,
-"similarity":33,
+"similarity":32,
 "seasons":[
 {
 "season":2022,
@@ -161,7 +161,7 @@
 "id":"4066218",
 "name":"Grant Williams",
 "season":2022,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2021,
@@ -193,7 +193,7 @@
 "id":"4431680",
 "name":"Onyeka Okongwu",
 "season":2024,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2023,
@@ -221,7 +221,7 @@
 "id":"2960236",
 "name":"Maxi Kleber",
 "season":2018,
-"similarity":29,
+"similarity":28,
 "seasons":[
 {
 "season":2018,
@@ -249,7 +249,7 @@
 "id":"4432810",
 "name":"Isaiah Stewart",
 "season":2024,
-"similarity":25,
+"similarity":24,
 "seasons":[
 {
 "season":2023,
@@ -277,7 +277,7 @@
 "id":"2982268",
 "name":"Jake Layman",
 "season":2019,
-"similarity":24,
+"similarity":22,
 "seasons":[
 {
 "season":2018,

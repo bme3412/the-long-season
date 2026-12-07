@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
+"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__8fcae8d50c__99add838cc",
-"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__cd36dc338a__99add838cc",
+"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"5082206",
@@ -60,7 +60,7 @@
 "proj_war":[
 -1.9,
 1.1,
-4.1
+4.0
 ],
 "proj_gp":[
 78,
@@ -85,19 +85,19 @@
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0,
-"team_2":0.0,
-"any":0.0
+"team_2":0.0001,
+"any":0.0001
 },
-"roy":0.0065,
+"roy":0.0082,
 "all_rookie":{
-"team_1":0.2974,
-"team_2":0.4278,
-"any":0.7252
+"team_1":0.2995,
+"team_2":0.4253,
+"any":0.7248
 },
-"smoy":0.0002,
+"smoy":0.0004,
 "all_star":{
-"team_1":0.0031,
-"any":0.0031
+"team_1":0.004,
+"any":0.004
 },
 "mip":0.0
 },
@@ -129,7 +129,7 @@
 "id":"4709138",
 "name":"Brandin Podziemski",
 "season":2026,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2025,
@@ -149,7 +149,7 @@
 "id":"3917376",
 "name":"Jaylen Brown",
 "season":2018,
-"similarity":47,
+"similarity":45,
 "seasons":[
 {
 "season":2017,
@@ -181,7 +181,7 @@
 "id":"4903027",
 "name":"Cedric Coward",
 "season":2026,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2026,
@@ -197,7 +197,7 @@
 "id":"2982340",
 "name":"Justin Anderson",
 "season":2017,
-"similarity":43,
+"similarity":42,
 "seasons":[
 {
 "season":2016,
@@ -225,7 +225,7 @@
 "id":"4432809",
 "name":"Cole Anthony",
 "season":2024,
-"similarity":42,
+"similarity":40,
 "seasons":[
 {
 "season":2023,
@@ -249,7 +249,7 @@
 "id":"6579",
 "name":"Will Barton",
 "season":2016,
-"similarity":38,
+"similarity":37,
 "seasons":[
 {
 "season":2015,

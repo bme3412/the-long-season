@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
+"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__8fcae8d50c__99add838cc",
-"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__cd36dc338a__99add838cc",
+"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"3995",
@@ -58,9 +58,9 @@
 "impact_season":2.2,
 "war":1.3,
 "proj_war":[
-1.1,
+1.2,
 4.6,
-8.0
+8.1
 ],
 "proj_gp":[
 74,
@@ -78,18 +78,18 @@
 "return_date":"2026-12-10"
 },
 "awards":{
-"mvp":0.0002,
+"mvp":0.0003,
 "all_nba":{
-"team_1":0.0007,
-"team_2":0.0082,
-"team_3":0.0171,
-"any":0.026
+"team_1":0.0009,
+"team_2":0.0078,
+"team_3":0.0179,
+"any":0.0266
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0359,
-"team_2":0.0611,
-"any":0.097
+"team_1":0.0356,
+"team_2":0.0642,
+"any":0.0998
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,12 +97,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.1184,
+"smoy":0.1233,
 "all_star":{
-"team_1":0.0784,
-"any":0.0784
+"team_1":0.0791,
+"any":0.0791
 },
-"mip":0.0002
+"mip":0.0004
 },
 "stocks100":2.4,
 "team_drtg":107.9,
@@ -181,7 +181,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2022,
-"similarity":37,
+"similarity":36,
 "seasons":[
 {
 "season":2021,
@@ -213,7 +213,7 @@
 "id":"272",
 "name":"Manu Ginobili",
 "season":2016,
-"similarity":29,
+"similarity":27,
 "seasons":[
 {
 "season":2015,
@@ -237,7 +237,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2022,
-"similarity":26,
+"similarity":25,
 "seasons":[
 {
 "season":2021,
@@ -269,7 +269,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2026,
-"similarity":23,
+"similarity":22,
 "seasons":[
 {
 "season":2025,
@@ -289,7 +289,7 @@
 "id":"2382",
 "name":"Devin Harris",
 "season":2017,
-"similarity":18,
+"similarity":17,
 "seasons":[
 {
 "season":2016,
@@ -313,7 +313,7 @@
 "id":"6442",
 "name":"Kyrie Irving",
 "season":2025,
-"similarity":17,
+"similarity":15,
 "seasons":[
 {
 "season":2024,

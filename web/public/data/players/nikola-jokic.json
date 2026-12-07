@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
+"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__8fcae8d50c__99add838cc",
-"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__cd36dc338a__99add838cc",
+"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"3112335",
@@ -60,7 +60,7 @@
 "proj_war":[
 11.6,
 16.0,
-20.8
+20.6
 ],
 "proj_gp":[
 77,
@@ -75,18 +75,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0738,
+"mvp":0.0686,
 "all_nba":{
-"team_1":0.7023,
-"team_2":0.2434,
-"team_3":0.0414,
-"any":0.9871
+"team_1":0.6976,
+"team_2":0.247,
+"team_3":0.0447,
+"any":0.9893
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0349,
-"team_2":0.0632,
-"any":0.0981
+"team_1":0.0321,
+"team_2":0.0592,
+"any":0.0913
 },
 "roy":0.0,
 "all_rookie":{
@@ -96,10 +96,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.985,
-"any":0.985
+"team_1":0.9858,
+"any":0.9858
 },
-"mip":0.0001
+"mip":0.0005
 },
 "stocks100":3.1,
 "team_drtg":114.0,
@@ -196,7 +196,7 @@
 "id":"1966",
 "name":"LeBron James",
 "season":2016,
-"similarity":39,
+"similarity":37,
 "seasons":[
 {
 "season":2015,
@@ -228,7 +228,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2022,
-"similarity":8,
+"similarity":7,
 "seasons":[
 {
 "season":2021,
@@ -260,7 +260,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2021,
-"similarity":6,
+"similarity":5,
 "seasons":[
 {
 "season":2020,
@@ -324,7 +324,7 @@
 "id":"3155942",
 "name":"Domantas Sabonis",
 "season":2024,
-"similarity":5,
+"similarity":4,
 "seasons":[
 {
 "season":2023,
@@ -352,7 +352,7 @@
 "id":"3983",
 "name":"Tyreke Evans",
 "season":2018,
-"similarity":5,
+"similarity":4,
 "seasons":[
 {
 "season":2017,

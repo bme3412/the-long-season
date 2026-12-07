@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
+"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__8fcae8d50c__99add838cc",
-"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__cd36dc338a__99add838cc",
+"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4395712",
@@ -77,16 +77,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
+"team_1":0.0001,
 "team_2":0.0003,
-"team_3":0.0005,
-"any":0.0008
+"team_3":0.001,
+"any":0.0014
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0018,
-"team_2":0.0035,
-"any":0.0053
+"team_1":0.0027,
+"team_2":0.0052,
+"any":0.0079
 },
 "roy":0.0,
 "all_rookie":{
@@ -96,10 +96,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0076,
-"any":0.0076
+"team_1":0.0096,
+"any":0.0096
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":1.4,
 "team_drtg":113.0,
@@ -154,7 +154,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2017,
-"similarity":44,
+"similarity":43,
 "seasons":[
 {
 "season":2016,
@@ -186,7 +186,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2022,
-"similarity":35,
+"similarity":33,
 "seasons":[
 {
 "season":2021,
@@ -218,7 +218,7 @@
 "id":"3102532",
 "name":"Vasilije Micic",
 "season":2024,
-"similarity":35,
+"similarity":33,
 "seasons":[
 {
 "season":2024,
@@ -234,7 +234,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2025,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2024,
@@ -258,7 +258,7 @@
 "id":"2489716",
 "name":"Matthew Dellavedova",
 "season":2017,
-"similarity":29,
+"similarity":28,
 "seasons":[
 {
 "season":2016,
@@ -290,7 +290,7 @@
 "id":"3415",
 "name":"D.J. Augustin",
 "season":2015,
-"similarity":28,
+"similarity":27,
 "seasons":[
 {
 "season":2015,

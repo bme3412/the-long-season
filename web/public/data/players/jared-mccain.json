@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
+"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__8fcae8d50c__99add838cc",
-"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__cd36dc338a__99add838cc",
+"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4683778",
@@ -65,7 +65,7 @@
 "proj_gp":[
 78,
 80,
-81
+82
 ],
 "proj_ppg":13.3,
 "min":647,
@@ -77,15 +77,15 @@
 "awards":{
 "mvp":0.0001,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0008,
-"team_3":0.0026,
-"any":0.0036
+"team_1":0.0001,
+"team_2":0.001,
+"team_3":0.0041,
+"any":0.0052
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0039,
-"team_2":0.0071,
+"team_1":0.0042,
+"team_2":0.0068,
 "any":0.011
 },
 "roy":0.0,
@@ -96,10 +96,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0236,
-"any":0.0236
+"team_1":0.0256,
+"any":0.0256
 },
-"mip":0.0118
+"mip":0.012
 },
 "stocks100":1.8,
 "team_drtg":110.5,
@@ -142,7 +142,7 @@
 "id":"3907822",
 "name":"Malik Beasley",
 "season":2020,
-"similarity":78,
+"similarity":77,
 "seasons":[
 {
 "season":2019,
@@ -174,7 +174,7 @@
 "id":"4397020",
 "name":"Luguentz Dort",
 "season":2022,
-"similarity":73,
+"similarity":72,
 "seasons":[
 {
 "season":2021,
@@ -206,7 +206,7 @@
 "id":"4277890",
 "name":"Lonnie Walker IV",
 "season":2022,
-"similarity":68,
+"similarity":67,
 "seasons":[
 {
 "season":2021,
@@ -234,7 +234,7 @@
 "id":"4065651",
 "name":"Frank Jackson",
 "season":2022,
-"similarity":67,
+"similarity":66,
 "seasons":[
 {
 "season":2021,
@@ -254,7 +254,7 @@
 "id":"2578213",
 "name":"Ben McLemore",
 "season":2015,
-"similarity":64,
+"similarity":63,
 "seasons":[
 {
 "season":2015,
@@ -282,7 +282,7 @@
 "id":"4432174",
 "name":"Cam Thomas",
 "season":2022,
-"similarity":56,
+"similarity":55,
 "seasons":[
 {
 "season":2022,

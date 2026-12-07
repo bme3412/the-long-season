@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
+"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__8fcae8d50c__99add838cc",
-"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__cd36dc338a__99add838cc",
+"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4397136",
@@ -58,9 +58,9 @@
 "impact_season":1.6,
 "war":1.5,
 "proj_war":[
-1.5,
+1.6,
 5.4,
-9.4
+9.3
 ],
 "proj_gp":[
 78,
@@ -77,16 +77,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0021,
-"team_3":0.0065,
-"any":0.0088
+"team_1":0.0005,
+"team_2":0.002,
+"team_3":0.0071,
+"any":0.0096
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.002,
-"team_2":0.0036,
-"any":0.0056
+"team_1":0.0024,
+"team_2":0.0042,
+"any":0.0066
 },
 "roy":0.0,
 "all_rookie":{
@@ -94,12 +94,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.4168,
+"smoy":0.4099,
 "all_star":{
-"team_1":0.0495,
-"any":0.0495
+"team_1":0.0502,
+"any":0.0502
 },
-"mip":0.0003
+"mip":0.0006
 },
 "stocks100":1.6,
 "team_drtg":116.2,
@@ -160,7 +160,7 @@
 "id":"6466",
 "name":"Chandler Parsons",
 "season":2015,
-"similarity":57,
+"similarity":56,
 "seasons":[
 {
 "season":2015,
@@ -188,7 +188,7 @@
 "id":"6622",
 "name":"Mike Scott",
 "season":2015,
-"similarity":57,
+"similarity":55,
 "seasons":[
 {
 "season":2015,
@@ -216,7 +216,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2024,
-"similarity":53,
+"similarity":52,
 "seasons":[
 {
 "season":2023,
@@ -244,7 +244,7 @@
 "id":"3893016",
 "name":"Cedi Osman",
 "season":2023,
-"similarity":52,
+"similarity":51,
 "seasons":[
 {
 "season":2022,
@@ -264,7 +264,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2019,
-"similarity":52,
+"similarity":51,
 "seasons":[
 {
 "season":2018,
@@ -296,7 +296,7 @@
 "id":"2528210",
 "name":"Tim Hardaway Jr.",
 "season":2022,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2021,

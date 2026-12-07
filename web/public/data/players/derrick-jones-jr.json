@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
+"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__8fcae8d50c__99add838cc",
-"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__cd36dc338a__99add838cc",
+"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"3936099",
@@ -78,15 +78,15 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0005,
+"team_2":0.0001,
 "team_3":0.0006,
-"any":0.0011
+"any":0.0007
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0066,
-"team_2":0.0133,
-"any":0.0199
+"team_1":0.0068,
+"team_2":0.0123,
+"any":0.0191
 },
 "roy":0.0,
 "all_rookie":{
@@ -99,7 +99,7 @@
 "team_1":0.0064,
 "any":0.0064
 },
-"mip":0.0016
+"mip":0.0007
 },
 "stocks100":3.4,
 "team_drtg":114.3,
@@ -190,7 +190,7 @@
 "id":"2596112",
 "name":"Javonte Green",
 "season":2022,
-"similarity":42,
+"similarity":40,
 "seasons":[
 {
 "season":2021,
@@ -222,7 +222,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2026,
-"similarity":39,
+"similarity":38,
 "seasons":[
 {
 "season":2025,
@@ -242,7 +242,7 @@
 "id":"4277813",
 "name":"Herbert Jones",
 "season":2024,
-"similarity":37,
+"similarity":35,
 "seasons":[
 {
 "season":2023,
@@ -270,7 +270,7 @@
 "id":"3138160",
 "name":"Caleb Martin",
 "season":2022,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2021,
@@ -302,7 +302,7 @@
 "id":"2990962",
 "name":"Taurean Prince",
 "season":2022,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2021,
@@ -334,7 +334,7 @@
 "id":"3451",
 "name":"Luc Mbah a Moute",
 "season":2018,
-"similarity":32,
+"similarity":30,
 "seasons":[
 {
 "season":2017,

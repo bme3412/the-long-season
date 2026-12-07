@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
+"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__8fcae8d50c__99add838cc",
-"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__cd36dc338a__99add838cc",
+"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"6606",
@@ -58,9 +58,9 @@
 "impact_season":3.8,
 "war":1.7,
 "proj_war":[
-3.2,
+3.1,
 6.2,
-9.5
+9.4
 ],
 "proj_gp":[
 61,
@@ -78,18 +78,18 @@
 "return_date":"2026-12-10"
 },
 "awards":{
-"mvp":0.0009,
+"mvp":0.0003,
 "all_nba":{
-"team_1":0.0023,
-"team_2":0.0196,
-"team_3":0.0503,
-"any":0.0722
+"team_1":0.0028,
+"team_2":0.0209,
+"team_3":0.042,
+"any":0.0657
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0038,
-"team_2":0.007,
-"any":0.0108
+"team_1":0.0033,
+"team_2":0.0053,
+"any":0.0086
 },
 "roy":0.0,
 "all_rookie":{
@@ -99,8 +99,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2059,
-"any":0.2059
+"team_1":0.1952,
+"any":0.1952
 },
 "mip":0.0
 },
@@ -199,7 +199,7 @@
 "id":"3975",
 "name":"Stephen Curry",
 "season":2024,
-"similarity":21,
+"similarity":19,
 "seasons":[
 {
 "season":2023,
@@ -227,7 +227,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2020,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2019,
@@ -259,7 +259,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2026,
-"similarity":12,
+"similarity":11,
 "seasons":[
 {
 "season":2025,
@@ -279,7 +279,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2023,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2022,
@@ -303,7 +303,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2017,
-"similarity":9,
+"similarity":8,
 "seasons":[
 {
 "season":2016,
@@ -335,7 +335,7 @@
 "id":"3024",
 "name":"JJ Redick",
 "season":2018,
-"similarity":9,
+"similarity":8,
 "seasons":[
 {
 "season":2017,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
+"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__8fcae8d50c__99add838cc",
-"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__cd36dc338a__99add838cc",
+"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"3136193",
@@ -60,7 +60,7 @@
 "proj_war":[
 0.2,
 4.2,
-8.2
+8.3
 ],
 "proj_gp":[
 78,
@@ -75,18 +75,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.001,
+"mvp":0.0013,
 "all_nba":{
-"team_1":0.0345,
-"team_2":0.1415,
-"team_3":0.176,
-"any":0.352
+"team_1":0.0302,
+"team_2":0.1399,
+"team_3":0.183,
+"any":0.3531
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0066,
-"team_2":0.0149,
-"any":0.0215
+"team_1":0.0068,
+"team_2":0.0122,
+"any":0.019
 },
 "roy":0.0,
 "all_rookie":{
@@ -96,10 +96,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.6526,
-"any":0.6526
+"team_1":0.6441,
+"any":0.6441
 },
-"mip":0.0087
+"mip":0.0072
 },
 "stocks100":1.8,
 "team_drtg":113.9,
@@ -196,7 +196,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2018,
-"similarity":59,
+"similarity":57,
 "seasons":[
 {
 "season":2017,
@@ -228,7 +228,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2017,
-"similarity":51,
+"similarity":49,
 "seasons":[
 {
 "season":2016,
@@ -260,7 +260,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2023,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2022,
@@ -292,7 +292,7 @@
 "id":"3978",
 "name":"DeMar DeRozan",
 "season":2018,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2017,
@@ -324,7 +324,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2021,
-"similarity":44,
+"similarity":42,
 "seasons":[
 {
 "season":2020,
@@ -356,7 +356,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2023,
-"similarity":40,
+"similarity":39,
 "seasons":[
 {
 "season":2022,

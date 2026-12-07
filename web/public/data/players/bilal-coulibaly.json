@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
+"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__8fcae8d50c__99add838cc",
-"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__cd36dc338a__99add838cc",
+"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"5104155",
@@ -58,9 +58,9 @@
 "impact_season":-2.3,
 "war":-0.1,
 "proj_war":[
--3.2,
+-3.1,
 -0.3,
-2.5
+2.6
 ],
 "proj_gp":[
 74,
@@ -79,14 +79,14 @@
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0001,
-"any":0.0001
+"team_3":0.0,
+"any":0.0
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0019,
-"team_2":0.0064,
-"any":0.0083
+"team_1":0.0017,
+"team_2":0.0039,
+"any":0.0056
 },
 "roy":0.0,
 "all_rookie":{
@@ -94,10 +94,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0006,
+"smoy":0.0004,
 "all_star":{
-"team_1":0.0007,
-"any":0.0007
+"team_1":0.0006,
+"any":0.0006
 },
 "mip":0.0
 },
@@ -148,7 +148,7 @@
 "id":"3936099",
 "name":"Derrick Jones Jr.",
 "season":2021,
-"similarity":77,
+"similarity":76,
 "seasons":[
 {
 "season":2020,
@@ -180,7 +180,7 @@
 "id":"5105553",
 "name":"Julian Phillips",
 "season":2025,
-"similarity":53,
+"similarity":51,
 "seasons":[
 {
 "season":2024,
@@ -200,7 +200,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2023,
-"similarity":46,
+"similarity":45,
 "seasons":[
 {
 "season":2022,
@@ -232,7 +232,7 @@
 "id":"4592479",
 "name":"Julian Champagnie",
 "season":2024,
-"similarity":44,
+"similarity":42,
 "seasons":[
 {
 "season":2023,
@@ -260,7 +260,7 @@
 "id":"4576087",
 "name":"Peyton Watson",
 "season":2025,
-"similarity":44,
+"similarity":42,
 "seasons":[
 {
 "season":2024,
@@ -284,7 +284,7 @@
 "id":"4431671",
 "name":"Jaden McDaniels",
 "season":2022,
-"similarity":41,
+"similarity":39,
 "seasons":[
 {
 "season":2021,

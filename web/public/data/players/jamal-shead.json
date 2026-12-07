@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
+"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__8fcae8d50c__99add838cc",
-"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__cd36dc338a__99add838cc",
+"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4432241",
@@ -60,14 +60,14 @@
 "proj_war":[
 -1.5,
 1.5,
-4.5
+4.4
 ],
 "proj_gp":[
 77,
 80,
 81
 ],
-"proj_ppg":8.5,
+"proj_ppg":8.4,
 "min":492,
 "games_left":61,
 "max_gp":80,
@@ -77,16 +77,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0001,
-"team_3":0.0001,
-"any":0.0002
+"team_1":0.0001,
+"team_2":0.0,
+"team_3":0.0003,
+"any":0.0004
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0009,
-"team_2":0.0032,
-"any":0.0041
+"team_1":0.0012,
+"team_2":0.0027,
+"any":0.0039
 },
 "roy":0.0,
 "all_rookie":{
@@ -94,12 +94,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0008,
+"smoy":0.0014,
 "all_star":{
-"team_1":0.0042,
-"any":0.0042
+"team_1":0.0044,
+"any":0.0044
 },
-"mip":0.0002
+"mip":0.0004
 },
 "stocks100":2.6,
 "team_drtg":112.4,
@@ -142,7 +142,7 @@
 "id":"3997",
 "name":"Brandon Jennings",
 "season":2017,
-"similarity":45,
+"similarity":43,
 "seasons":[
 {
 "season":2016,
@@ -162,7 +162,7 @@
 "id":"2583639",
 "name":"Elfrid Payton",
 "season":2019,
-"similarity":33,
+"similarity":32,
 "seasons":[
 {
 "season":2018,
@@ -190,7 +190,7 @@
 "id":"5107199",
 "name":"Daniss Jenkins",
 "season":2026,
-"similarity":30,
+"similarity":28,
 "seasons":[
 {
 "season":2025,
@@ -210,7 +210,7 @@
 "id":"4395695",
 "name":"Jared Butler",
 "season":2025,
-"similarity":28,
+"similarity":27,
 "seasons":[
 {
 "season":2024,
@@ -226,7 +226,7 @@
 "id":"2990992",
 "name":"Marcus Smart",
 "season":2018,
-"similarity":26,
+"similarity":24,
 "seasons":[
 {
 "season":2017,
@@ -258,7 +258,7 @@
 "id":"6454",
 "name":"Shelvin Mack",
 "season":2018,
-"similarity":23,
+"similarity":22,
 "seasons":[
 {
 "season":2017,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
+"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__8fcae8d50c__99add838cc",
-"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__cd36dc338a__99add838cc",
+"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4432822",
@@ -85,8 +85,8 @@
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0,
-"team_2":0.0001,
-"any":0.0001
+"team_2":0.0,
+"any":0.0
 },
 "roy":0.0,
 "all_rookie":{
@@ -96,8 +96,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0027,
-"any":0.0027
+"team_1":0.0031,
+"any":0.0031
 },
 "mip":0.0
 },
@@ -166,7 +166,7 @@
 "id":"3074797",
 "name":"Wes Iwundu",
 "season":2019,
-"similarity":37,
+"similarity":35,
 "seasons":[
 {
 "season":2018,
@@ -194,7 +194,7 @@
 "id":"4431714",
 "name":"Jalen Wilson",
 "season":2025,
-"similarity":33,
+"similarity":32,
 "seasons":[
 {
 "season":2024,
@@ -214,7 +214,7 @@
 "id":"4278031",
 "name":"Oshae Brissett",
 "season":2023,
-"similarity":33,
+"similarity":31,
 "seasons":[
 {
 "season":2022,
@@ -238,7 +238,7 @@
 "id":"4396909",
 "name":"Aaron Nesmith",
 "season":2023,
-"similarity":31,
+"similarity":29,
 "seasons":[
 {
 "season":2022,
@@ -270,7 +270,7 @@
 "id":"2579321",
 "name":"James Ennis III",
 "season":2017,
-"similarity":30,
+"similarity":28,
 "seasons":[
 {
 "season":2016,
@@ -302,7 +302,7 @@
 "id":"3134881",
 "name":"Stanley Johnson",
 "season":2022,
-"similarity":28,
+"similarity":27,
 "seasons":[
 {
 "season":2021,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
+"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__8fcae8d50c__99add838cc",
-"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__cd36dc338a__99add838cc",
+"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4432185",
@@ -58,7 +58,7 @@
 "impact_season":-3.2,
 "war":-0.1,
 "proj_war":[
--2.5,
+-2.4,
 -0.4,
 1.6
 ],
@@ -96,8 +96,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0001,
-"any":0.0001
+"team_1":0.0003,
+"any":0.0003
 },
 "mip":0.0
 },
@@ -136,7 +136,7 @@
 "id":"2578185",
 "name":"Dorian Finney-Smith",
 "season":2017,
-"similarity":26,
+"similarity":25,
 "seasons":[
 {
 "season":2017,
@@ -164,7 +164,7 @@
 "id":"4594326",
 "name":"Kris Murray",
 "season":2025,
-"similarity":18,
+"similarity":17,
 "seasons":[
 {
 "season":2024,
@@ -188,7 +188,7 @@
 "id":"2594816",
 "name":"P.J. Hairston",
 "season":2016,
-"similarity":14,
+"similarity":12,
 "seasons":[
 {
 "season":2015,
@@ -204,7 +204,7 @@
 "id":"4065670",
 "name":"Bruce Brown",
 "season":2019,
-"similarity":8,
+"similarity":7,
 "seasons":[
 {
 "season":2019,
@@ -232,7 +232,7 @@
 "id":"3133626",
 "name":"Kenrich Williams",
 "season":2019,
-"similarity":8,
+"similarity":7,
 "seasons":[
 {
 "season":2019,
@@ -260,7 +260,7 @@
 "id":"3056602",
 "name":"Semi Ojeleye",
 "season":2018,
-"similarity":8,
+"similarity":7,
 "seasons":[
 {
 "season":2018,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
+"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__8fcae8d50c__99add838cc",
-"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__cd36dc338a__99add838cc",
+"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4683689",
@@ -60,7 +60,7 @@
 "proj_war":[
 -0.6,
 1.2,
-3.0
+3.1
 ],
 "proj_gp":[
 71,
@@ -96,8 +96,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0019,
-"any":0.0019
+"team_1":0.0021,
+"any":0.0021
 },
 "mip":0.0
 },
@@ -148,7 +148,7 @@
 "id":"2594922",
 "name":"Otto Porter Jr.",
 "season":2016,
-"similarity":57,
+"similarity":55,
 "seasons":[
 {
 "season":2015,
@@ -180,7 +180,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2020,
-"similarity":52,
+"similarity":51,
 "seasons":[
 {
 "season":2019,
@@ -212,7 +212,7 @@
 "id":"4431736",
 "name":"Toumani Camara",
 "season":2025,
-"similarity":42,
+"similarity":40,
 "seasons":[
 {
 "season":2024,
@@ -236,7 +236,7 @@
 "id":"4395630",
 "name":"Devin Vassell",
 "season":2022,
-"similarity":39,
+"similarity":38,
 "seasons":[
 {
 "season":2021,
@@ -268,7 +268,7 @@
 "id":"4432907",
 "name":"Justin Champagnie",
 "season":2025,
-"similarity":37,
+"similarity":36,
 "seasons":[
 {
 "season":2024,
@@ -292,7 +292,7 @@
 "id":"4702382",
 "name":"Tristan da Silva",
 "season":2026,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2025,

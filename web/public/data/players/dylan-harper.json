@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
+"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__8fcae8d50c__99add838cc",
-"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__cd36dc338a__99add838cc",
+"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"5037871",
@@ -75,18 +75,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.001,
+"mvp":0.0005,
 "all_nba":{
-"team_1":0.0039,
-"team_2":0.0224,
-"team_3":0.0537,
-"any":0.08
+"team_1":0.003,
+"team_2":0.0232,
+"team_3":0.0498,
+"any":0.076
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0047,
-"team_2":0.0084,
-"any":0.0131
+"team_1":0.0049,
+"team_2":0.0092,
+"any":0.0141
 },
 "roy":0.0,
 "all_rookie":{
@@ -96,10 +96,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1376,
-"any":0.1376
+"team_1":0.1336,
+"any":0.1336
 },
-"mip":0.0173
+"mip":0.0172
 },
 "stocks100":1.4,
 "team_drtg":106.9,
@@ -136,7 +136,7 @@
 "id":"4593803",
 "name":"Jalen Williams",
 "season":2024,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2023,
@@ -164,7 +164,7 @@
 "id":"4431678",
 "name":"Tyrese Maxey",
 "season":2023,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2022,
@@ -196,7 +196,7 @@
 "id":"4395630",
 "name":"Devin Vassell",
 "season":2024,
-"similarity":33,
+"similarity":31,
 "seasons":[
 {
 "season":2023,
@@ -224,7 +224,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2020,
-"similarity":33,
+"similarity":31,
 "seasons":[
 {
 "season":2019,
@@ -252,7 +252,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2023,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2022,
@@ -284,7 +284,7 @@
 "id":"5061575",
 "name":"Kon Knueppel",
 "season":2026,
-"similarity":31,
+"similarity":29,
 "seasons":[
 {
 "season":2026,

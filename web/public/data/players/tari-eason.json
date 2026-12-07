@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
+"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__8fcae8d50c__99add838cc",
-"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__cd36dc338a__99add838cc",
+"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4433192",
@@ -58,9 +58,9 @@
 "impact_season":-0.1,
 "war":0.8,
 "proj_war":[
--0.1,
-2.6,
-5.4
+-0.2,
+2.7,
+5.5
 ],
 "proj_gp":[
 78,
@@ -77,16 +77,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0003,
-"team_3":0.0011,
-"any":0.0014
+"team_1":0.0001,
+"team_2":0.0004,
+"team_3":0.0017,
+"any":0.0022
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0012,
-"team_2":0.0028,
-"any":0.004
+"team_1":0.0018,
+"team_2":0.0034,
+"any":0.0052
 },
 "roy":0.0,
 "all_rookie":{
@@ -94,10 +94,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0005,
+"smoy":0.0016,
 "all_star":{
-"team_1":0.02,
-"any":0.02
+"team_1":0.0262,
+"any":0.0262
 },
 "mip":0.0
 },
@@ -154,7 +154,7 @@
 "id":"4396971",
 "name":"Naz Reid",
 "season":2026,
-"similarity":58,
+"similarity":56,
 "seasons":[
 {
 "season":2025,
@@ -174,7 +174,7 @@
 "id":"3914283",
 "name":"Chimezie Metu",
 "season":2022,
-"similarity":56,
+"similarity":55,
 "seasons":[
 {
 "season":2021,
@@ -198,7 +198,7 @@
 "id":"4431680",
 "name":"Onyeka Okongwu",
 "season":2026,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2025,
@@ -218,7 +218,7 @@
 "id":"4278078",
 "name":"P.J. Washington",
 "season":2021,
-"similarity":50,
+"similarity":48,
 "seasons":[
 {
 "season":2020,
@@ -250,7 +250,7 @@
 "id":"4248",
 "name":"Al-Farouq Aminu",
 "season":2016,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2015,
@@ -282,7 +282,7 @@
 "id":"6452",
 "name":"Jon Leuer",
 "season":2016,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2015,

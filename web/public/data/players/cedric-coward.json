@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
+"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__8fcae8d50c__99add838cc",
-"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__cd36dc338a__99add838cc",
+"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"4903027",
@@ -75,18 +75,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0007,
-"team_2":0.0052,
-"team_3":0.0147,
-"any":0.0206
+"team_1":0.0006,
+"team_2":0.0067,
+"team_3":0.0155,
+"any":0.0228
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0187,
-"team_2":0.0316,
-"any":0.0503
+"team_1":0.0192,
+"team_2":0.0335,
+"any":0.0527
 },
 "roy":0.0,
 "all_rookie":{
@@ -96,10 +96,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.091,
-"any":0.091
+"team_1":0.0934,
+"any":0.0934
 },
-"mip":0.004
+"mip":0.0062
 },
 "stocks100":3.1,
 "team_drtg":108.6,
@@ -136,7 +136,7 @@
 "id":"4593803",
 "name":"Jalen Williams",
 "season":2025,
-"similarity":27,
+"similarity":25,
 "seasons":[
 {
 "season":2024,
@@ -160,7 +160,7 @@
 "id":"4065648",
 "name":"Jayson Tatum",
 "season":2020,
-"similarity":27,
+"similarity":25,
 "seasons":[
 {
 "season":2019,
@@ -192,7 +192,7 @@
 "id":"4397688",
 "name":"Trey Murphy III",
 "season":2026,
-"similarity":21,
+"similarity":19,
 "seasons":[
 {
 "season":2025,
@@ -212,7 +212,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2022,
-"similarity":20,
+"similarity":19,
 "seasons":[
 {
 "season":2021,
@@ -244,7 +244,7 @@
 "id":"3934673",
 "name":"Donte DiVincenzo",
 "season":2020,
-"similarity":20,
+"similarity":18,
 "seasons":[
 {
 "season":2019,
@@ -276,7 +276,7 @@
 "id":"6589",
 "name":"Draymond Green",
 "season":2015,
-"similarity":18,
+"similarity":17,
 "seasons":[
 {
 "season":2015,

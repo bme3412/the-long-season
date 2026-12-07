@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
+"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__8fcae8d50c__99add838cc",
-"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__cd36dc338a__99add838cc",
+"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"6583",
@@ -58,12 +58,12 @@
 "impact_season":3.1,
 "war":2.1,
 "proj_war":[
-4.1,
+4.0,
 7.7,
 11.6
 ],
 "proj_gp":[
-67,
+68,
 71,
 74
 ],
@@ -75,18 +75,18 @@
 "ineligible_65":false,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0006,
 "all_nba":{
-"team_1":0.0098,
-"team_2":0.0463,
-"team_3":0.0947,
-"any":0.1508
+"team_1":0.0076,
+"team_2":0.0503,
+"team_3":0.0955,
+"any":0.1534
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0517,
-"team_2":0.0948,
-"any":0.1465
+"team_1":0.0539,
+"team_2":0.0965,
+"any":0.1504
 },
 "roy":0.0,
 "all_rookie":{
@@ -96,10 +96,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.3244,
-"any":0.3244
+"team_1":0.3293,
+"any":0.3293
 },
-"mip":0.0101
+"mip":0.0098
 },
 "stocks100":3.4,
 "team_drtg":115.8,
@@ -178,7 +178,7 @@
 "id":"2983",
 "name":"LaMarcus Aldridge",
 "season":2018,
-"similarity":42,
+"similarity":41,
 "seasons":[
 {
 "season":2017,
@@ -210,7 +210,7 @@
 "id":"1977",
 "name":"Chris Bosh",
 "season":2016,
-"similarity":20,
+"similarity":19,
 "seasons":[
 {
 "season":2015,
@@ -226,7 +226,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2025,
-"similarity":15,
+"similarity":14,
 "seasons":[
 {
 "season":2024,
@@ -250,7 +250,7 @@
 "id":"3206",
 "name":"Marc Gasol",
 "season":2017,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2016,
@@ -282,7 +282,7 @@
 "id":"996",
 "name":"Pau Gasol",
 "season":2017,
-"similarity":11,
+"similarity":10,
 "seasons":[
 {
 "season":2016,
@@ -306,7 +306,7 @@
 "id":"3015",
 "name":"Paul Millsap",
 "season":2019,
-"similarity":11,
+"similarity":10,
 "seasons":[
 {
 "season":2018,

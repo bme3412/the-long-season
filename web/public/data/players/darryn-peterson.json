@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T14:39:31.172984+00:00",
+"forecast_ts":"2026-12-07T15:07:51.556162+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__8fcae8d50c__99add838cc",
-"team_run":"2026-12-07T1436Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-07__cd36dc338a__99add838cc",
+"team_run":"2026-12-07T1505Z__9014052d23__8d38fdd9d5"
 },
 "player":{
 "id":"5041955",
@@ -58,8 +58,8 @@
 "impact_season":0.4,
 "war":0.7,
 "proj_war":[
--1.1,
-2.3,
+-1.2,
+2.2,
 5.7
 ],
 "proj_gp":[
@@ -78,26 +78,26 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0001,
-"team_2":0.0013,
-"team_3":0.0036,
-"any":0.005
+"team_2":0.0011,
+"team_3":0.0046,
+"any":0.0058
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0121,
-"team_2":0.0234,
-"any":0.0355
+"team_1":0.0136,
+"team_2":0.021,
+"any":0.0346
 },
-"roy":0.1636,
+"roy":0.149,
 "all_rookie":{
-"team_1":0.8796,
-"team_2":0.1072,
-"any":0.9868
+"team_1":0.8683,
+"team_2":0.1191,
+"any":0.9874
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0401,
-"any":0.0401
+"team_1":0.0429,
+"any":0.0429
 },
 "mip":0.0
 },
@@ -129,7 +129,7 @@
 "id":"4712849",
 "name":"Anthony Black",
 "season":2026,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2025,
@@ -149,7 +149,7 @@
 "id":"4594268",
 "name":"Anthony Edwards",
 "season":2022,
-"similarity":51,
+"similarity":49,
 "seasons":[
 {
 "season":2021,
@@ -181,7 +181,7 @@
 "id":"5124612",
 "name":"VJ Edgecombe",
 "season":2026,
-"similarity":41,
+"similarity":39,
 "seasons":[
 {
 "season":2026,
@@ -197,7 +197,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2020,
-"similarity":40,
+"similarity":39,
 "seasons":[
 {
 "season":2019,
@@ -229,7 +229,7 @@
 "id":"5041939",
 "name":"Cooper Flagg",
 "season":2026,
-"similarity":37,
+"similarity":35,
 "seasons":[
 {
 "season":2026,
@@ -245,7 +245,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2018,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2017,
