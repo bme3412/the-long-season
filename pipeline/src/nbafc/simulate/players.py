@@ -30,6 +30,7 @@ class PlayerSims:
     team_wpct: np.ndarray  # [P, S] final team win %
     team_games: np.ndarray  # [P] team games in the season (82)
     min_total: np.ndarray  # [P, S]
+    g65: np.ndarray | None = None  # [P, S] final games counting toward the 65-game rule
 
 
 def simulate(cur: pl.DataFrame, recent_mpg: dict[str, float], team_state: dict[str, dict],
@@ -49,7 +50,7 @@ def simulate(cur: pl.DataFrame, recent_mpg: dict[str, float], team_state: dict[s
     tidx = {t: i for i, t in enumerate(team_order)}
     rows = cur.to_dicts()
     P = len(rows)
-    out = {k: np.zeros((P, n)) for k in ("gp", "war", "ppg", "impact", "mpg", "team_wpct", "min_total")}
+    out = {k: np.zeros((P, n)) for k in ("gp", "g65", "war", "ppg", "impact", "mpg", "team_wpct", "min_total")}
     team_games = np.zeros(P)
     z_form = rng.standard_normal((P, n))
     for i, r in enumerate(rows):
@@ -73,6 +74,14 @@ def simulate(cur: pl.DataFrame, recent_mpg: dict[str, float], team_state: dict[s
         pts_f = prior_pts100 * np.exp(rng.normal(0, 0.08, size=n) + 0.02 * z_form[i]) * poss_f / 100
         gp_tot = r["gp"] + gp_f
         out["gp"][i] = gp_tot
+        # Future games that count for the 65-game rule: this season's 20+ minute share, shrunk toward
+        # what the projected minutes imply; up to two 15-20 minute games also count.
+        q0 = float(np.clip((mpg0 - 14) / 10, 0, 1))
+        n20, n15 = r.get("n20", r["gp"]), r.get("n15", 0)
+        q20 = (n20 + 4 * q0) / (r["gp"] + 4)
+        q20_f = rng.binomial(gp_f, q20)
+        n15_f = rng.binomial(gp_f - q20_f, 0.5)
+        out["g65"][i] = n20 + q20_f + np.minimum(n15 + n15_f, 2)
         out["min_total"][i] = r["min"] + min_f
         out["mpg"][i] = (r["min"] + min_f) / np.maximum(gp_tot, 1)
         out["ppg"][i] = (r["pts"] + pts_f) / np.maximum(gp_tot, 1)

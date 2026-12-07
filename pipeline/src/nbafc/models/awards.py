@@ -57,9 +57,11 @@ RAW_FEATURES = {"prior_all_nba", "prior_all_def", "prior_all_star"}   # counts, 
 DYNAMIC = {"war", "ppg", "team_wpct", "impact", "mpg", "gp_frac"}  # come from the simulated worlds; the rest are fixed per player
 
 
-def eligible(gp: np.ndarray, team_games: np.ndarray, season: int) -> np.ndarray:
+def eligible(gp: np.ndarray, team_games: np.ndarray, season: int, g65: np.ndarray | None = None) -> np.ndarray:
+    """g65: games that count toward the 65-game rule (20+ minutes, plus at most two of 15-20).
+    Falls back to all appearances when minutes aren't available."""
     if season >= RULE_65_FROM:
-        return gp >= 65
+        return (gp if g65 is None else g65) >= 65
     return gp >= 0.6 * team_games          # pre-rule: voters effectively required ~50 games
 
 
@@ -162,7 +164,8 @@ def _season_arrays(t: pl.DataFrame, spec: dict, season: int, team_games=82):
     pool = (t["min"].to_numpy() >= spec.get("pool_min", POOL_MIN_MINUTES)) & static_mask(spec["rules"], flags_of(t))
     elig = pool.copy()
     if "g65" in spec["rules"]:
-        elig &= eligible(gp, np.full(len(gp), team_games), season)
+        g65 = t["g65"].to_numpy().astype(float) if "g65" in t.columns else None
+        elig &= eligible(gp, np.full(len(gp), team_games), season, g65)
     X = standardize({f: t[f].fill_null(0.0).to_numpy() for f in spec["features"]}, pool, spec["features"])
     return X, elig
 
@@ -305,7 +308,7 @@ def simulate_award(award: str, theta: np.ndarray, sims, season: int, static: dic
     pool = (sims.min_total >= spec.get("pool_min", POOL_MIN_MINUTES)) & smask
     elig = pool.copy()
     if "g65" in spec["rules"]:
-        elig &= eligible(sims.gp, sims.team_games[:, None], season)
+        elig &= eligible(sims.gp, sims.team_games[:, None], season, sims.g65)
     Z = standardize(X, pool, spec["features"])                       # [P, S, k]
     score = np.where(elig, Z @ theta, -np.inf)
     rng = np.random.default_rng(seed)

@@ -154,3 +154,19 @@ def test_injury_athlete_id_from_links():
     assert injury_athlete_id({"links": [{"href": "https://example.com/nba/player/_/id/4397020/some-name"}]}) == "4397020"
     assert injury_athlete_id({"id": 7}) == "7"
     assert injury_athlete_id({"links": []}) is None
+
+
+def test_65_game_rule_counts_20_minute_games():
+    import polars as pl
+    from datetime import date
+    from nbafc.models.awards import eligible
+    from nbafc.models.players import _combine_player
+    # 66 appearances: 60 at 30 min, 3 at 17 min, 3 at 5 min -> 60 + 2 = 62 qualifying games
+    mins = [30.0] * 60 + [17.0] * 3 + [5.0] * 3
+    rows = pl.DataFrame({"player_id": "1", "season": 2027, "impact_season": 0.0, "poss_on": 100.0,
+                         "min": [sum(mins)], "gp": [len(mins)],
+                         "n20": [sum(m >= 20 for m in mins)], "n15": [sum(15 <= m < 20 for m in mins)]})
+    c = _combine_player(rows)
+    assert c["g65"][0] == 62
+    assert not eligible(np.array([66.0]), np.array([82.0]), 2027, np.array([62.0]))[0]
+    assert eligible(np.array([66.0]), np.array([82.0]), 2027)[0]       # no minutes data: falls back to appearances

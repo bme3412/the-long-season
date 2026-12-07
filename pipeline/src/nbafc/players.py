@@ -179,7 +179,8 @@ def assemble(season, cur, sims, res, team_state, bios, inj, pg, params, today, a
     for r in cur.to_dicts():
         i = idx[r["player_id"]]
         t = team_state[r["team"]]
-        max_gp = r["gp"] + t["left"]
+        g65 = int(r.get("g65", r["gp"]))
+        max_gp = g65 + t["left"]
         b = bio.get(r["player_id"], {})
         poss = max(1.0, r["poss_on"])
         tsa = 2 * (r["fga"] + 0.44 * r["fta"])
@@ -189,7 +190,7 @@ def assemble(season, cur, sims, res, team_state, bios, inj, pg, params, today, a
             "weight_lb": b.get("weight_lb"), "draft_year": b.get("draft_year"), "draft_pick": b.get("draft_pick"),
             "experience": b.get("experience"),
             "country": b.get("birth_country"), "country_code": country_code(b.get("birth_country")),
-            "gp": int(r["gp"]), "gs": int(r["gs"]), "mpg": round(r["min"] / r["gp"], 1),
+            "gp": int(r["gp"]), "gp65": g65, "gs": int(r["gs"]), "mpg": round(r["min"] / r["gp"], 1),
             "ppg": round(r["pts"] / r["gp"], 1), "rpg": round(r["reb"] / r["gp"], 1), "apg": round(r["ast"] / r["gp"], 1),
             "spg": round(r["stl"] / r["gp"], 1), "bpg": round(r["blk"] / r["gp"], 1),
             "ts": round(r["pts"] / tsa, 3) if tsa else None, "fg3_pct": round(r["fg3m"] / r["fg3a"], 3) if r["fg3a"] else None,

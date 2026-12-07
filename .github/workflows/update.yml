@@ -13,31 +13,41 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v3
+      - name: Configure git
+        run: |
+          git config user.name "forecast-bot"
+          git config user.email "forecast-bot@users.noreply.github.com"
       # Raw ESPN payloads are not committed (vendor data stays private). Keep them in the
       # repo's private Actions cache so completed months aren't re-fetched every run.
-      # On a cache miss, ingest rebuilds them from ESPN (slower, same result).
+      # When the cache is new or evicted, ingest re-downloads every season (normalize also
+      # refuses to replace games.parquet with fewer games than it had).
       - name: Restore raw data cache
         uses: actions/cache@v4
         with:
           path: data/raw
           key: espn-raw-${{ github.run_id }}
           restore-keys: espn-raw-
-      - name: Run pipeline (ingest → normalize → forecast → backfill → publish)
-        working-directory: pipeline
-        run: uv run nbafc update
+      # Code tests first: they don't read pipeline output, and a failure here must not
+      # publish a status.json from a run that never got committed.
       - name: Tests
         working-directory: pipeline
         run: uv run pytest -q
+      - name: Run pipeline (ingest → normalize → forecast → backfill → publish)
+        id: pipeline
+        working-directory: pipeline
+        run: uv run nbafc update
       - name: Commit new snapshots
-        if: success()
         run: |
-          git config user.name "forecast-bot"
-          git config user.email "forecast-bot@users.noreply.github.com"
           git add data/forecasts data/normalized web/public/data data/logs
           git diff --cached --quiet || git commit -m "Forecast update $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase --autostash
           git push
+      # The pipeline records the error in status.json and leaves the published forecast in
+      # place, so the site keeps serving the last good run with a stale-data banner.
       - name: Publish failure status
-        if: failure()
+        if: failure() && steps.pipeline.outcome == 'failure'
         run: |
           git add web/public/data/status.json data/logs || true
-          git diff --cached --quiet || (git commit -m "Forecast update failed" && git push)
+          git diff --cached --quiet || git commit -m "Forecast update failed"
+          git pull --rebase --autostash
+          git push

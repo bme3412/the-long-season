@@ -65,6 +65,8 @@ def player_seasons(pg: pl.DataFrame, upto=None) -> pl.DataFrame:
     agg = played.group_by("player_id", "season", "team").agg(
         [pl.col(c).sum() for c in RATE_COLS + ["min", "pm", "reb", "fgm", "fg3m", "ftm"]]
         + [pl.col("poss_on").sum(), pl.len().alias("gp"), pl.col("starter").sum().alias("gs"),
+           # 65-game rule: a game counts at 20+ minutes; up to two games of 15-20 minutes also count
+           (pl.col("min") >= 20).sum().alias("n20"), pl.col("min").is_between(15, 20, closed="left").sum().alias("n15"),
            pl.col("name").last(), pl.col("game_date").max().alias("last_game")])
     team = tg.group_by("season", "team").agg(
         net=100 * (pl.col("pts").sum() - pl.col("opp_pts").sum()) / pl.col("poss").sum(),
@@ -125,7 +127,8 @@ def _combine_player(ps_imp: pl.DataFrame) -> pl.DataFrame:
     """Collapse multi-team seasons into one row per player-season (possession-weighted)."""
     return ps_imp.group_by("player_id", "season").agg(
         impact_season=(pl.col("impact_season") * pl.col("poss_on")).sum() / pl.col("poss_on").sum(),
-        poss_on=pl.col("poss_on").sum(), min=pl.col("min").sum(), gp=pl.col("gp").sum())
+        poss_on=pl.col("poss_on").sum(), min=pl.col("min").sum(), gp=pl.col("gp").sum(),
+        g65=pl.col("n20").sum() + pl.min_horizontal(pl.col("n15").sum(), pl.lit(2)))
 
 
 def prior_from_history(hist: pl.DataFrame, season: int) -> pl.DataFrame:
@@ -194,10 +197,11 @@ def current(pg: pl.DataFrame, season: int, p: RatingParams, upto=None) -> pl.Dat
     cur_ps = player_seasons(pg.filter(pl.col("season") == season), upto=upto)
     cur = impact_raw(cur_ps, p)
     tot = cur.group_by("player_id").agg(
-        [pl.col(c).sum() for c in RATE_COLS + ["min", "pm", "reb", "fgm", "fg3m", "ftm", "poss_on", "gp", "gs"]]
+        [pl.col(c).sum() for c in RATE_COLS + ["min", "pm", "reb", "fgm", "fg3m", "ftm", "poss_on", "gp", "gs", "n20", "n15"]]
         + [(pl.col("impact_season") * pl.col("poss_on")).sum().alias("_ip"), pl.col("name").last(),
            pl.col("team").sort_by("last_game").last().alias("team"), pl.col("last_game").max()])
-    tot = tot.with_columns(impact_season=pl.col("_ip") / pl.col("poss_on")).drop("_ip")
+    tot = tot.with_columns(impact_season=pl.col("_ip") / pl.col("poss_on"),
+                           g65=pl.col("n20") + pl.min_horizontal(pl.col("n15"), pl.lit(2))).drop("_ip")
     pr = prior_from_history(hist, season) if hist.height else pl.DataFrame(schema={"player_id": pl.Utf8, "prior": pl.Float64, "prior_wt": pl.Float64})
     tot = tot.join(pr, on="player_id", how="left").with_columns(pl.col("prior").fill_null(-1.5), pl.col("prior_wt").fill_null(0.0))
     tot = tot.with_columns(

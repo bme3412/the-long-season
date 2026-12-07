@@ -33,7 +33,11 @@ def cmd_ingest(args) -> dict:
     from .ingest.espn import fetch_injuries, fetch_scoreboards, log_run
     t = time.time()
     today = date.today()
-    start = date(2014, 10, 1) if args.full else date(today.year, today.month, 1) - timedelta(days=40)
+    # normalize rebuilds games.parquet from every raw month on disk, so all of history must be there.
+    # CI keeps raw data in a cache; when that cache is new or evicted, download every season again.
+    have_history = (RAW / "espn" / "scoreboard" / "201410.json.gz").exists()
+    full = args.full or not have_history
+    start = date(2014, 10, 1) if full else date(today.year, today.month, 1) - timedelta(days=40)
     r = fetch_scoreboards(start, date(SEASON, 6, 30), refresh_all=False)
     try:
         inj = fetch_injuries()
@@ -198,7 +202,9 @@ def cmd_update(args) -> None:
     # (name, function, required). Player stages are optional: on failure the team forecast still runs and
     # publishes (Model C then falls back to the box scores already on disk, or to Model B).
     stages = [("ingest", cmd_ingest, True), ("normalize", cmd_normalize, True), ("players_ingest", cmd_players_ingest, False),
-              ("forecast", cmd_forecast, True), ("backfill", cmd_backfill, True), ("publish", cmd_publish, True),
+              # Replays always run at REPLAY_SIMS: --sims sets the live run only. The sim count is part of a
+              # snapshot's id, so passing the live count here re-simulates every past date.
+              ("forecast", cmd_forecast, True), ("backfill", lambda a: cmd_backfill(argparse.Namespace(**{**vars(a), "sims": REPLAY_SIMS})), True), ("publish", cmd_publish, True),
               ("players", cmd_players, False)]
     LOGS.mkdir(parents=True, exist_ok=True)
     for name, fn, required in stages:
