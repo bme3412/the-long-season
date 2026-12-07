@@ -244,22 +244,67 @@ def cmd_update(args) -> None:
               ("forecast", cmd_forecast, True), ("backfill", lambda a: cmd_backfill(argparse.Namespace(**{**vars(a), "sims": REPLAY_SIMS})), True), ("publish", cmd_publish, True),
               ("players", cmd_players, False)]
     LOGS.mkdir(parents=True, exist_ok=True)
+    warnings = []
     for name, fn, required in stages:
         t = time.time()
         try:
-            fn(args)
+            out = fn(args)
             status, err = "ok", None
+            if isinstance(out, dict) and out.get("warning"):
+                warnings.append({"stage": name, "message": out["warning"]})
         except Exception:
             err = traceback.format_exc()
             print(err, file=sys.stderr)
             status = "error"
             if required:
                 _record_failure(name, err)
+            else:   # optional stage: the forecast still publishes, but say so
+                warnings.append({"stage": name, "message": err.strip().splitlines()[-1][:300]})
         with open(LOGS / "pipeline.jsonl", "a") as f:
             f.write(json.dumps({"stage": name, "status": status, "required": required, "error": err[-2000:] if err else None,
                                 "duration_s": round(time.time() - t, 2), "at": datetime.now(timezone.utc).isoformat()}) + "\n")
         if status == "error" and required:
             raise SystemExit(1)
+    _record_warnings(warnings)
+    pruned = prune_live_runs()
+    if pruned:
+        print(f"pruned {pruned} superseded live runs")
+
+
+def _record_warnings(warnings: list[dict]) -> None:
+    """Optional-stage problems: listed in status.json for the site and annotated on the Actions run."""
+    for w in warnings:
+        print(f"::warning title=nbafc {w['stage']}::{w['message']}")
+    sp = WEB_DATA / "status.json"
+    if sp.exists():
+        status = json.loads(sp.read_text())
+        status["warnings"] = [{**w, "at": datetime.now(timezone.utc).isoformat()} for w in warnings]
+        sp.write_text(json.dumps(status, indent=1))
+
+
+def prune_live_runs() -> int:
+    """Delete live runs superseded later the same day (UTC). Nothing reads them: publish uses the
+    newest live run, and the history charts use replays plus the newest run of each day."""
+    removed = 0
+    for model in (*MODELS, "players"):
+        name = "players.json" if model == "players" else "forecast.json"
+        newest: dict[str, tuple[str, Path]] = {}
+        stale = []
+        for f in (FORECASTS / model).glob(f"*/{name}"):
+            run = json.loads(f.read_text())["run"]
+            if run.get("replay"):
+                continue
+            day, ts = run["forecast_ts"][:10], run["forecast_ts"]
+            if day in newest and newest[day][0] >= ts:
+                stale.append(f.parent)
+                continue
+            if day in newest:
+                stale.append(newest[day][1])
+            newest[day] = (ts, f.parent)
+        for d in stale:
+            shutil.rmtree(d)
+            removed += 1
+    return removed
 
 
 def cmd_social(args) -> None:
@@ -290,7 +335,11 @@ def cmd_players_ingest(args) -> dict:
     # Past seasons are committed as normalized partitions; only this season's box scores are fetched daily.
     g = pl.read_parquet(NORMALIZED / "games.parquet").filter((pl.col("status") == "final") & (pl.col("season") == SEASON))
     games = [(r["season"], r["game_id"]) for r in g.select("season", "game_id").iter_rows(named=True)]
-    box = fetch_boxscores(games, progress_every=0)
+    # Games from the last two days get one more fetch 12 hours after tip-off, after overnight stat corrections.
+    recent = g.filter(pl.col("game_date") >= date.today() - timedelta(days=2))
+    refresh = {r["game_id"]: r["start_utc"].replace(tzinfo=timezone.utc) + timedelta(hours=12)
+               for r in recent.select("game_id", "start_utc").iter_rows(named=True)}
+    box = fetch_boxscores(games, progress_every=0, refresh_after=refresh)
     fetch_awards(list(range(2015, SEASON)))
     try:
         fetch_allstar()
@@ -302,6 +351,8 @@ def cmd_players_ingest(args) -> dict:
     info = normalize_players.build(seasons=[SEASON]) if ath["fetched"] else info
     log_run("players_ingest", "ok" if not box["failed"] else "partial", {"boxscores": {k: v for k, v in box.items() if k != "failures"},
                                                                          "athletes": ath["fetched"]}, t)
+    if box["failed"]:
+        info["warning"] = f"{len(box['failed'])} box scores failed to download (retried next run), e.g. {box['failed'][0]}"
     return info
 
 

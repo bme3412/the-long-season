@@ -96,13 +96,28 @@ def _write_gz(path, payload: dict) -> None:
 
 
 def fetch_boxscores(games: list[tuple[int, str]], workers: int = 3, pause: float = 0.6,
-                    progress_every: int = 500) -> dict:
-    """Player box scores for final games, one file per game (immutable once written).
-    `games` is [(season, game_id)]. Resumable: existing files are skipped."""
+                    progress_every: int = 500, refresh_after: dict[str, datetime] | None = None) -> dict:
+    """Player box scores for final games, one file per game.
+    `games` is [(season, game_id)]. Resumable: existing files are skipped, except games in
+    `refresh_after` (game_id -> time) whose file was fetched before that time: the league
+    corrects stats overnight, so a box score fetched right after the final is fetched once more."""
     from concurrent.futures import ThreadPoolExecutor, as_completed
 
     out_dir = RAW / "espn" / "summary"
-    todo = [(s, g) for s, g in games if not (out_dir / str(s) / f"{g}.json.gz").exists()]
+    refresh_after = refresh_after or {}
+    now = datetime.now(timezone.utc)
+
+    def stale(s, g) -> bool:
+        p = out_dir / str(s) / f"{g}.json.gz"
+        if not p.exists():
+            return True
+        due = refresh_after.get(g)
+        if due is None or now < due:
+            return False
+        fetched = json.loads(gzip.decompress(p.read_bytes())).get("_fetched_at")
+        return fetched is None or datetime.fromisoformat(fetched) < due
+
+    todo = [(s, g) for s, g in games if stale(s, g)]
     done, failed = 0, []
 
     def one(client, season, gid):

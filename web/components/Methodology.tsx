@@ -205,7 +205,7 @@ function ModelCMethod({ ev }: { ev: Eval }) {
         Before every game, each team&rsquo;s strength is also rebuilt from its players: every player&rsquo;s rating (see below), weighted by the
         minutes he has been playing lately, plus whatever the team&rsquo;s results say beyond its players&rsquo; box scores. That adds two inputs to
         the adjusted-strength model: how strong the players are, and how much the expected lineup changes when someone is ruled out. Players
-        listed Out are removed until their return date, and their minutes go to the rest of the rotation.
+        listed Out are removed until their return date (for a week when none is given), and their minutes go to the rest of the rotation.
       </p>
       <table className="data">
         <thead><tr><th>Season-by-season test, 2022-23 to 2025-26</th><th>Log loss</th><th>Brier</th><th>Accuracy</th></tr></thead>

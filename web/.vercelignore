@@ -1,0 +1,3 @@
+# Post drafts are private (see ../.gitignore). Never upload them, even from a local CLI deploy.
+public/data/social/
+out/data/social/

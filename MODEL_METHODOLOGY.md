@@ -129,8 +129,8 @@ current results as possessions accrue (prior worth `prior_poss` possessions). **
 points per win, with points per win fit from team seasons. All fitted values live in `data/models/player_rating.json`.
 
 **Player simulation** (`simulate/players.py`), 10,000 worlds per run, each tied to a world of the team simulation:
-games played = games so far + Binomial(team games left, availability), where players listed Out with a return date miss every
-game before it; minutes per game from recent rotation share; rest-of-season Impact = rating + talent uncertainty + sampling noise.
+games played = games so far + Binomial(team games left, availability), where players listed Out miss every
+game before their return date (a week when none is given, as in the team model); minutes per game from recent rotation share; rest-of-season Impact = rating + talent uncertainty + sampling noise.
 Final team win % comes from the same world of the team forecast, so award odds move with team records.
 
 **Award voting models** (`models/awards.py`): a conditional logit per award, fit on each season's actual winners from 2015-16 to

@@ -32,6 +32,8 @@ export type History = {
 
 export type Status = {
   published_at: string; last_error: null | { stage: string; at: string; error: string };
+  /** Optional stages (player data) that failed or were incomplete in the latest run. */
+  warnings?: { stage: string; message: string; at: string }[];
   models: Record<string, { run_id: string; forecast_ts: string; data_cutoff: string; snapshots: string[] }>;
 };
 
