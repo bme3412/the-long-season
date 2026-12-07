@@ -99,7 +99,7 @@ export default function AwardsHub() {
       </div>
       <div className="award-nav" role="tablist" aria-label="Award">
         {healthy && (
-          <div className="award-group">
+          <div className="award-group injury-group">
             <span className="lbl">Injury risk</span>
             <div className="seg" role="group" aria-label="Injury risk">
               {([[true, "Included"], [false, "Ignored"]] as const).map(([v, l]) => (
@@ -128,7 +128,7 @@ export default function AwardsHub() {
       <h2 className="award-title">{view.title}{metas.some(({ meta }) => meta.confidence === "low") && <span className="low-conf" title="Backtest edge over the simple rule is small">Low confidence</span>}</h2>
       <p className="note" style={{ margin: "0 0 10px", maxWidth: 760 }}>
         {metas.map(({ key }) => DEK[key]).join(" ")}
-        {metas.some(({ meta }) => meta.rules.includes("g65")) && <> <span title="65 games of 20+ minutes; two games of 15–20 minutes also count.">Reach 65 = chance of playing the 65 games needed to be eligible.</span></>}
+        {metas.some(({ meta }) => meta.rules.includes("g65")) && <> <span className="only-lg" title="65 games of 20+ minutes; two games of 15–20 minutes also count.">Reach 65 = chance of playing the 65 games needed to be eligible.</span></>}
         {healthy && (injuries
           ? <> <span title="Drawn from how much similar players went on to play after this date in past seasons. Injury history from earlier years is never held against a player.">Includes future injury risk, judged on this season only.</span></>
           : <> <b>Injury risk ignored:</b> everyone plays out the season, minus games already ruled out.</>)}
@@ -235,6 +235,8 @@ function AwardMatrix({ view, awards, byId, healthy }: {
       </button>
     </th>
   );
+  // Phones show the first stat only when the odds leave room for it.
+  const statCls = (i: number) => (i === 0 && cols.filter((c) => !c.sm).length <= 2 ? "" : "hide-sm");
   const groups = cols.reduce<{ label?: string; span: number; sm: boolean }[]>((acc, c) => {
     const last = acc[acc.length - 1];
     if (last && last.label === c.group && c.group) { last.span += 1; return acc; }
@@ -250,14 +252,14 @@ function AwardMatrix({ view, awards, byId, healthy }: {
           {anyGroup && (
             <tr className="grp-row">
               <th className="team" /><th />
-              {stats.map((c, i) => <th key={c.key} className={c.sm || i > 0 ? "hide-sm" : ""} />)}
+              {stats.map((c, i) => <th key={c.key} className={statCls(i)} />)}
               {groups.map((g, i) => <th key={i} colSpan={g.span} className={`grp${g.label ? " grp-line" : ""}`}>{g.label ?? ""}</th>)}
             </tr>
           )}
           <tr>
             <th className="team">Player</th>
             {head("games", "Games", "", g65 ? "Games played; how many more they can miss and stay eligible" : "Games played")}
-            {stats.map((c, i) => head(c.key, c.label, c.sm || i > 0 ? "hide-sm" : ""))}
+            {stats.map((c, i) => head(c.key, c.label, statCls(i)))}
             {cols.map((c) => head(c.key, c.label, `${c.kind === "champ" ? "champ-h" : ""}${c.sm ? " hide-sm" : ""}`, c.tip))}
           </tr>
         </thead>
@@ -268,7 +270,7 @@ function AwardMatrix({ view, awards, byId, healthy }: {
               <tr key={p.id} className="team-row">
                 <td className="team"><PlayerCell p={p} /></td>
                 <td className="rec"><Games p={p} g65={g65} /></td>
-                {stats.map((c, i) => <td key={c.key} className={c.sm || i > 0 ? "hide-sm" : ""}>{c.fmt(p)}</td>)}
+                {stats.map((c, i) => <td key={c.key} className={statCls(i)}>{c.fmt(p)}</td>)}
                 {cols.map((c) => {
                   const x = c.get(p);
                   const { bg, fg } = cellColor(x, c.kind);
