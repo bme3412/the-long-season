@@ -1,18 +1,48 @@
 name: Update forecast
 on:
   schedule:
-    - cron: "0 10 * * *"   # after West Coast games go final
-    - cron: "0 15 * * *"   # catch late stat corrections
+    # Every 20 minutes while games can finish: noon-ET weekend/holiday tips end ~19:00 UTC,
+    # 10:30pm-ET West Coast tips end ~06:00 UTC. Off the top of the hour, when Actions is busiest.
+    # A cheap check decides whether anything went final; most of these runs stop there.
+    - cron: "7,27,47 18-23 * * *"
+    - cron: "7,27,47 0-7 * * *"
+    # Daily full run regardless of new games: overnight stat corrections, injury report,
+    # player bios, award data.
+    - cron: "7 14 * * *"
   workflow_dispatch:
-concurrency: { group: forecast-update, cancel-in-progress: false }
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: astral-sh/setup-uv@v3
+        with: { enable-cache: true }
+      - name: Any new finals?
+        id: check
+        # Manual runs and the daily run always update.
+        if: github.event_name == 'schedule' && github.event.schedule != '7 14 * * *'
+        working-directory: pipeline
+        run: uv run nbafc check
+
   update:
+    needs: check
+    if: needs.check.outputs.run != 'false'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     permissions: { contents: write }
+    # One update at a time; a queued one waits rather than cancelling a run mid-commit.
+    concurrency: { group: forecast-update, cancel-in-progress: false }
     steps:
+      # The branch head at start time, not the commit that triggered the schedule: an update
+      # that queued behind another must build on what that one pushed.
       - uses: actions/checkout@v4
+        with: { ref: main }
       - uses: astral-sh/setup-uv@v3
+        with: { enable-cache: true }
       - name: Configure git
         run: |
           git config user.name "forecast-bot"

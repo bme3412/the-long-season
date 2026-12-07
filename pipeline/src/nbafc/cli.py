@@ -195,6 +195,43 @@ def _record_failure(stage: str, err: str) -> None:
     sp.write_text(json.dumps(status, indent=1))
 
 
+WAVE_GAP_MIN = 90   # while games are still in progress, publish at most this often
+
+
+def cmd_check(args) -> bool:
+    """Is there anything new to forecast? Two scoreboard requests (yesterday and today, ET).
+
+    Runs the update when a game has gone final that games.parquet doesn't have yet. While other
+    games are still being played, it waits until either they finish or WAVE_GAP_MIN minutes have
+    passed since the last publish, so a full slate gives an update per wave of finals, not per game.
+    Prints `run=true|false` (appended to $GITHUB_OUTPUT when set)."""
+    import os
+    from zoneinfo import ZoneInfo
+
+    import httpx
+
+    from .ingest.espn import BASE, HEADERS, _get
+    from .normalize import STATUS
+    today_et = datetime.now(ZoneInfo("America/New_York")).date()
+    events = []
+    with httpx.Client(headers=HEADERS) as client:
+        for d in (today_et - timedelta(days=1), today_et):
+            events += _get(client, f"{BASE}/scoreboard", {"dates": f"{d:%Y%m%d}"}).get("events", [])
+    status = {ev["id"]: STATUS.get(ev["competitions"][0]["status"]["type"]["name"]) for ev in events}
+    known = set(pl.read_parquet(NORMALIZED / "games.parquet").filter(pl.col("status") == "final")["game_id"].cast(pl.Utf8))
+    new_finals = [g for g, s in status.items() if s == "final" and g not in known]
+    playing = [g for g, s in status.items() if s == "in_progress"]
+    sp = WEB_DATA / "status.json"
+    published = datetime.fromisoformat(json.loads(sp.read_text())["published_at"]) if sp.exists() else None
+    since = (datetime.now(timezone.utc) - published).total_seconds() / 60 if published else float("inf")
+    run = bool(new_finals) and (not playing or since >= WAVE_GAP_MIN)
+    print(f"new finals {len(new_finals)}, in progress {len(playing)}, last publish {since:.0f} min ago -> run={str(run).lower()}")
+    if os.environ.get("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+            f.write(f"run={str(run).lower()}\n")
+    return run
+
+
 def cmd_update(args) -> None:
     """Full pipeline. On failure the previously published files are left untouched
     and status.json records the error, so the site keeps serving the last valid
@@ -327,6 +364,7 @@ def main() -> None:
     sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("ingest"); p.add_argument("--full", action="store_true"); p.set_defaults(fn=cmd_ingest)
     sub.add_parser("normalize").set_defaults(fn=cmd_normalize)
+    sub.add_parser("check").set_defaults(fn=cmd_check)
     p = sub.add_parser("forecast"); p.add_argument("--sims", type=int, default=LIVE_SIMS); p.set_defaults(fn=cmd_forecast)
     p = sub.add_parser("backfill-history"); p.add_argument("--sims", type=int, default=REPLAY_SIMS)
     p.add_argument("--step", type=int, default=1); p.set_defaults(fn=cmd_backfill)
