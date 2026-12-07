@@ -141,6 +141,16 @@ table.seeds th { font-size: 11px; color: var(--ink-2); font-weight: 600; padding
 table.seeds td { font-size: 12px; text-align: center; height: 24px; padding: 0; border: 1px solid var(--paper); min-width: 24px; }
 table.seeds td.tm { text-align: left; padding-right: 8px; font-weight: 600; white-space: nowrap; border: 0; font-size: 13px; }
 table.seeds td.cut { border-left: 2px solid var(--ink); }
+table.seeds .sm-col, table.seeds .tm-abbr { display: none; }
+@media (max-width: 720px) {
+  table.seeds .lg-col { display: none; }
+  table.seeds .sm-col { display: table-cell; min-width: 30px; }
+  table.seeds td { min-width: 22px; }
+}
+@media (max-width: 380px) {
+  table.seeds .tm-name { display: none; }
+  table.seeds .tm-abbr { display: inline; }
+}
 
 /* games */
 .games { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 0 32px; }
@@ -342,6 +352,7 @@ table.award-odds td.cell { text-align: center; font-family: var(--cond); font-we
   table.award-odds th, table.award-odds td { padding: 6px 4px; }
 }
 @media (max-width: 400px) {
+  .matrix td { padding: 0 3px; }
   table.awards td.team { max-width: 120px; }
   table.awards td.cell { width: 44px; min-width: 42px; }
 }
