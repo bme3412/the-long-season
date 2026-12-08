@@ -6,6 +6,7 @@ web/public/data/players/<slug>.json       detail: percentiles, season history, g
 web/public/data/awards/latest.json        award tables (MVP, All-NBA)
 web/public/data/awards/healthy.json       the same odds if every player stays healthy from here (injury toggle)
 web/public/data/awards/history.json       daily award odds for the race charts (from replays)
+web/public/data/awards/snapshots/<date>.json  the award tables as of each earlier morning (date picker, change since)
 """
 from __future__ import annotations
 
@@ -167,42 +168,86 @@ def publish(season: int) -> dict:
     from .models.awards import AWARDS, load_models
     fitted = load_models()
 
-    def odds(x, key):
-        v = x["awards"].get(key, 0)
-        return v["any"] if isinstance(v, dict) else v
     healthy = run.get("healthy") or {}
-    h_odds = lambda x, key: (lambda v: v["any"] if isinstance(v, dict) else v)(healthy.get(x["id"], {}).get("awards", {}).get(key, 0))
-    latest = {"run": run["run"], "awards": {}}
-    for key, spec in AWARDS.items():
-        if key not in fitted:
-            continue
-        n = 20 if spec["picks"] == 1 else max(25, min(40, 2 * spec["picks"]))
-        kind = "single" if spec["picks"] == 1 else ("select" if len(spec["groups"]) == 1 else "teams")
-        latest["awards"][key] = {"label": spec["label"], "short": spec["short"], "kind": kind, "spots": spec["picks"],
-                                 "teams": len(spec["groups"]) if spec["picks"] > 1 else 0, "rules": spec["rules"],
-                                 "confidence": spec.get("confidence", "normal"),
-                                 # leading candidates, plus anyone who'd lead if everyone stayed healthy
-                                 "ids": list(dict.fromkeys([x["id"] for x in sorted(index, key=lambda x: -odds(x, key))[:n]]
-                                                           + ([x["id"] for x in sorted(index, key=lambda x: -h_odds(x, key))[:n]]
-                                                              if healthy else [])))}
+    today = run["run"]["as_of"] or str(date.fromisoformat(run["run"]["forecast_ts"][:10]))
+    snaps = award_snapshots(fitted, AWARDS, before=today)
+    latest = {"run": run["run"], "date": today, "awards": _award_meta(index, fitted, AWARDS, healthy), "snapshots": snaps}
     _write(AW / "latest.json", latest)
     # The injury toggle's "everyone stays healthy" odds, for the players the award tables show.
     shown = {i for a in latest["awards"].values() for i in a["ids"]}
     _write(AW / "healthy.json", {"run": run["run"], "players": {i: healthy[i] for i in shown if i in healthy}})
     _write(AW / "history.json", award_history())
-    return {"players": len(index), "files": len(index) + 3}
+    return {"players": len(index), "files": len(index) + 4 + len(snaps)}
 
 
-def award_history() -> dict:
-    """Daily odds per award (replays, with the latest live run as today) for the race charts.
-    Team awards store the chance of making any team."""
-    days = {}
+def _odds(v) -> float:
+    return v["any"] if isinstance(v, dict) else v
+
+
+def _award_meta(players: list, fitted: dict, awards: dict, healthy: dict | None = None) -> dict:
+    """Each award's table: its labels and rules, and the ids of the leading candidates."""
+    out = {}
+    for key, spec in awards.items():
+        if key not in fitted:
+            continue
+        n = 20 if spec["picks"] == 1 else max(25, min(40, 2 * spec["picks"]))
+        kind = "single" if spec["picks"] == 1 else ("select" if len(spec["groups"]) == 1 else "teams")
+        top = lambda src: [x["id"] for x in sorted(players, key=lambda x: -_odds(src(x).get(key, 0)))[:n]]
+        ids = top(lambda x: x["awards"])
+        if healthy:   # plus anyone who'd lead if everyone stayed healthy
+            ids += top(lambda x: healthy.get(x["id"], {}).get("awards", {}))
+        out[key] = {"label": spec["label"], "short": spec["short"], "kind": kind, "spots": spec["picks"],
+                    "teams": len(spec["groups"]) if spec["picks"] > 1 else 0, "rules": spec["rules"],
+                    "confidence": spec.get("confidence", "normal"), "ids": list(dict.fromkeys(ids))}
+    return out
+
+
+# The fields the award tables read, for the dated snapshots (the full index row is much larger).
+SNAP_FIELDS = ("id", "slug", "name", "team", "team_name", "team_color", "jersey", "country", "country_code", "gp", "gp65", "p65",
+               "mpg", "ppg", "rpg", "apg", "impact", "war", "awards", "can_miss", "ineligible_65", "games_left", "stocks100",
+               "team_drtg", "d_ppg", "d_impact", "bench_share")
+
+
+def _daily_runs() -> dict[str, dict]:
+    """One player run per day (the newest), keyed by the morning it forecasts from. The live run counts as today."""
+    days: dict[str, dict] = {}
     for f in (FORECASTS / "players").glob("*/players.json"):
         doc = json.loads(f.read_text())
         d = doc["run"]["as_of"] or str(date.fromisoformat(doc["run"]["forecast_ts"][:10]))
         if d in days and days[d]["run"]["forecast_ts"] >= doc["run"]["forecast_ts"]:
             continue
         days[d] = doc
+    return days
+
+
+def award_snapshots(fitted: dict, awards: dict, before: str) -> list[str]:
+    """awards/snapshots/<date>.json: the award tables as they stood each earlier morning (from replays),
+    for the date picker and "change since" arrows. Mornings from `before` on are the live table's. Returns the dates written."""
+    days = _daily_runs()
+    out = AW / "snapshots"
+    dates = sorted(d for d, doc in days.items() if doc["run"]["replay"] and d < before)
+    for d in dates:
+        doc = days[d]
+        meta = _award_meta(doc["players"], fitted, awards)
+        shown = {i for a in meta.values() for i in a["ids"]}
+        rows = []
+        for x in doc["players"]:
+            if x["id"] not in shown:
+                continue
+            team = BY_ABBR[x["team"]]
+            rows.append({k: x.get(k) for k in SNAP_FIELDS} | {"team_name": team.name, "team_color": team.color})
+        _write(out / f"{d}.json", {"run": doc["run"], "awards": meta, "players": rows})
+    if out.exists():
+        for f in out.glob("*.json"):
+            if f.stem not in dates:
+                f.unlink()
+    return dates
+
+
+def award_history() -> dict:
+    """Daily odds per award (replays, with the latest live run as today) for the race charts.
+    Team awards store the chance of making any team."""
+    days = _daily_runs()
     dates = sorted(days)
     val = lambda v: v["any"] if isinstance(v, dict) else v
     keys = sorted({k for doc in days.values() for x in doc["players"] for k in x["awards"]})

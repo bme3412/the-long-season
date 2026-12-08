@@ -29,7 +29,10 @@ export type PlayerDetail = PlayerRow & {
 
 export type AwardMeta = { label: string; short: string; kind: "single" | "teams" | "select"; teams: number; spots?: number; rules: string[];
   confidence: "normal" | "low"; ids: string[] };
-export type AwardsLatest = { run: PlayerRun; awards: Record<string, AwardMeta> };
+/** `date`: the morning the live table forecasts from; `snapshots`: earlier mornings with a stored table. */
+export type AwardsLatest = { run: PlayerRun; awards: Record<string, AwardMeta>; date?: string; snapshots?: string[] };
+/** The award tables as they stood on an earlier morning, with the rows they show. */
+export type AwardsSnapshot = { run: PlayerRun; awards: Record<string, AwardMeta>; players: PlayerRow[] };
 /** Odds if every player stays healthy from here (players already ruled out still miss those games). */
 export type AwardsHealthy = { run: PlayerRun; players: Record<string, { awards: AwardOdds; p65: number }> };
 export type AwardHistory = { dates: string[]; awards: Record<string, Record<string, { name: string; team: string; values: (number | null)[] }>> };
