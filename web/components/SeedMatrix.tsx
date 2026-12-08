@@ -15,7 +15,7 @@ export default function SeedMatrix({ snap, conf }: { snap: Snapshot; conf: "E" |
       </h3>
       <div className="seeds-wrap"><table className="seeds">
         <thead>
-          <tr><th /> {Array.from({ length: 15 }, (_, i) => <th key={i} className={i >= 10 ? "lg-col" : ""}>{i + 1}</th>)}
+          <tr><th />{Array.from({ length: 15 }, (_, i) => <th key={i} className={i >= 10 ? "lg-col" : ""}>{i + 1}</th>)}
             <th className="sm-col">Out</th><th className="lg-col" style={{ textAlign: "right" }}>Avg.</th></tr>
         </thead>
         <tbody>

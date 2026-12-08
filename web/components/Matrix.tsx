@@ -56,7 +56,7 @@ export default function Matrix({
   const header = (key: SortKey, label: React.ReactNode, cls = "", title?: string) => {
     const active = sort.key === key;
     return (
-      <th className={cls} aria-sort={active ? (sort.dir === 1 ? "ascending" : "descending") : undefined} title={title}>
+      <th key={key} className={cls} aria-sort={active ? (sort.dir === 1 ? "ascending" : "descending") : undefined} title={title}>
         <button onClick={() => setSort({ key, dir: active ? (-sort.dir as 1 | -1) : key === "name" ? 1 : -1 })}>
           {label}{active && <span className="arrow">{sort.dir === 1 ? "▲" : "▼"}</span>}
         </button>
