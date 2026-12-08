@@ -1,11 +1,12 @@
 "use client";
 import { track } from "@/lib/track";
-import { Fragment, useEffect, useMemo, useRef, useState } from "react";
+import { Fragment, useMemo, useState } from "react";
 import { cellColor } from "@/lib/color";
 import { delta, pct, pctLong } from "@/lib/format";
 import type { History, Injuries, Snapshot, Team } from "@/lib/types";
 import TeamDetail from "./TeamDetail";
-import { renderShareCard, shareFile, shareOrCopy, usesShareSheet } from "@/lib/shareImage";
+import { renderShareCard } from "@/lib/shareImage";
+import { ShareButton } from "./ShareButton";
 
 type ProbKey = "p_top6" | "p_playoffs" | "p_r2" | "p_cf" | "p_finals" | "p_champ";
 type SortKey = "name" | "record" | "rating" | "proj_w" | ProbKey;
@@ -32,6 +33,7 @@ export default function Matrix({
   const prev = useMemo(() => new Map(compare?.teams.map((t) => [t.abbr, t]) ?? []), [compare]);
   const isElo = snap.run.model === "elo";
   const nSims = snap.run.n_sims;
+  const replayDate = snap.run.replay ? snap.run.as_of : null;
 
   const rows = useMemo(() => {
     const val = (t: Team): number | string => {
@@ -80,51 +82,14 @@ export default function Matrix({
     });
   };
 
-  type ShareState = "idle" | "busy" | "ready" | "copied" | "shared" | "canceled" | "downloaded" | "error";
-  const [shareState, setShareState] = useState<ShareState>("idle");
-  const rendered = useRef<{ blob: Blob; name: string } | null>(null);
-  // A rendered image belongs to the table as it was: drop it when the table changes.
-  useEffect(() => { rendered.current = null; setShareState((s) => (s === "ready" ? "idle" : s)); }, [snap, rows, conf]);
-  const finish = (res: ShareState) => {
-    setShareState(res);
-    track("Copy image result", { result: res });
-    setTimeout(() => setShareState("idle"), 2400);
-  };
-  const onShare = async () => {
-    if (rendered.current) {             // second tap on a phone: open the share sheet straight from the tap
-      const { blob, name } = rendered.current;
-      rendered.current = null;
-      finish(await shareFile(blob, name));
-      return;
-    }
-    track("Copy image", { conference: conf });
-    setShareState("busy");
-    const replayDate = snap.run.replay ? snap.run.as_of : null;
-    const name = `nba-forecast-${replayDate ?? snap.run.last_completed_date}${conf === "all" ? "" : "-" + conf.toLowerCase()}.png`;
-    const make = () => renderShareCard({ snap, rows, conf, replayDate });
-    try {
-      if (usesShareSheet()) {
-        rendered.current = { blob: await make(), name };
-        setShareState("ready");
-        return;
-      }
-      finish(await shareOrCopy(make, name));
-    } catch { finish("error"); }
-  };
-  const shareLabel = { idle: "Copy image", busy: "Rendering…", ready: "Tap to share", copied: "Copied — paste it anywhere", shared: "Shared", canceled: "Copy image", downloaded: "Image downloaded", error: "Couldn’t create image" }[shareState];
-
   // Divider after the 6th / 10th row when showing one conference sorted by default
   const showCuts = conf !== "all" && sort.dir === -1 && ["proj_w", "p_top6", "p_playoffs", "record"].includes(sort.key);
 
   return (
     <>
-    <div className="matrix-tools">
-      <button className="share-btn" onClick={onShare} disabled={shareState === "busy"} aria-live="polite"
-        title="Copy the table as an image, ready to paste into a post">
-        <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden><rect x="5" y="5" width="9" height="9" rx="1.5" fill="none" stroke="currentColor" strokeWidth="1.5" /><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2h-6A1.5 1.5 0 0 0 2 3.5v6A1.5 1.5 0 0 0 3.5 11H5" fill="none" stroke="currentColor" strokeWidth="1.5" /></svg>
-        {shareLabel}
-      </button>
-    </div>
+    <ShareButton deps={[snap, rows, conf]} trackProps={{ conference: conf }}
+      name={`nba-forecast-${replayDate ?? snap.run.last_completed_date}${conf === "all" ? "" : "-" + conf.toLowerCase()}.png`}
+      make={() => renderShareCard({ snap, rows, conf, replayDate })} />
     <div className="matrix-wrap">
       <table className="matrix">
         <thead>

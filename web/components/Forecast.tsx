@@ -9,9 +9,7 @@ import ChampionshipRace from "./ChampionshipRace";
 import GamesToWatch from "./GamesToWatch";
 import Matrix, { type Tip } from "./Matrix";
 import SeedMatrix from "./SeedMatrix";
-
-type Compare = "none" | "1" | "7" | "30" | "open";
-const COMPARE_LABEL: Record<Compare, string> = { none: "Off", "1": "1 day", "7": "7 days", "30": "30 days", open: "Opening night" };
+import DateControls, { compareDate, type Compare } from "./DateControls";
 
 export default function Forecast() {
   const [model, setModel] = useState<ModelKey>("blend");
@@ -26,7 +24,6 @@ export default function Forecast() {
   const injuries = useJSON<Injuries>("injuries.json");
   const dates = status.data?.models[model]?.snapshots ?? [];
   const liveDate = latest.data ? addDays(latest.data.run.last_completed_date, 1) : null;
-  const timeline = useMemo(() => (liveDate ? [...dates.filter((d) => d < liveDate), liveDate] : dates), [dates, liveDate]);
   const selDate = date && date !== liveDate ? date : null;
   const replay = useJSON<Snapshot>(selDate ? `snapshots/${model}/${selDate}.json` : null);
   // The replay on screen: the requested date once it has loaded, else the previously shown one while
@@ -35,13 +32,7 @@ export default function Forecast() {
   const snap = shownDate ? replay.data : latest.data;
   const replayPending = selDate !== null && shownDate !== selDate;
 
-  const refDate = useMemo(() => {
-    if (compare === "none" || !liveDate) return null;
-    const base = selDate ?? liveDate;
-    const target = compare === "open" ? dates[0] : addDays(base, -Number(compare));
-    const cands = dates.filter((d) => d <= target);
-    return cands.length ? cands[cands.length - 1] : dates[0] ?? null;
-  }, [compare, selDate, liveDate, dates]);
+  const refDate = useMemo(() => compareDate(compare, shownDate ?? liveDate, dates), [compare, shownDate, liveDate, dates]);
   const cmp = useJSON<Snapshot>(refDate ? `snapshots/${model}/${refDate}.json` : null);
   const cmpSnap = compare !== "none" && cmp.data?.run.as_of === refDate ? cmp.data : null;
 
@@ -53,7 +44,6 @@ export default function Forecast() {
   const [a, b, c] = ranked;
   const ageH = (Date.now() - new Date(latest.data.run.forecast_ts).getTime()) / 36e5;
   const err = status.data?.last_error;
-  const tIdx = timeline.indexOf(selDate ?? liveDate ?? "");
 
   return (
     <main className="page" onMouseLeave={() => setTip(null)}>
@@ -98,26 +88,7 @@ export default function Forecast() {
             <button key={k} aria-pressed={model === k} onClick={() => { setModel(k); track("Model switched", { model: k }); }}>{MODEL_LABEL[k]}</button>
           ))}
         </div>
-        <div className="ctl">
-          <span className="lbl">Change since</span>
-          <select className="date-select" value={compare} onChange={(e) => { setCompare(e.target.value as Compare); track("Comparison set", { since: e.target.value }); }} aria-label="Compare with an earlier forecast">
-            {(Object.keys(COMPARE_LABEL) as Compare[]).map((k) => <option key={k} value={k}>{COMPARE_LABEL[k]}</option>)}
-          </select>
-        </div>
-        <div className="ctl scrub">
-          <span className="lbl">Forecast date</span>
-          <input type="range" min={0} max={Math.max(0, timeline.length - 1)} value={tIdx < 0 ? timeline.length - 1 : tIdx}
-            onChange={(e) => { const d = timeline[Number(e.target.value)]; setDate(d === liveDate ? null : d); track("Forecast date changed", { via: "slider" }); }}
-            aria-label="Scrub through forecast history" />
-          <select className="date-select" value={selDate ?? "latest"} onChange={(e) => { setDate(e.target.value === "latest" ? null : e.target.value); track("Forecast date changed", { via: "menu" }); }} aria-label="Forecast date">
-            <option value="latest">Latest{liveDate ? ` · ${fmtDate(liveDate, { month: "short", day: "numeric" })}` : ""}</option>
-            {d3group([...dates].filter((d) => !liveDate || d < liveDate).reverse()).map(([month, ds]) => (
-              <optgroup key={month} label={month}>
-                {ds.map((d) => <option key={d} value={d}>{fmtDate(d, { weekday: "short", month: "short", day: "numeric" })}</option>)}
-              </optgroup>
-            ))}
-          </select>
-        </div>
+        <DateControls dates={dates} liveDate={liveDate} selDate={selDate} onDate={setDate} compare={compare} onCompare={setCompare} />
       </div>
 
       <Matrix snap={snap} compare={cmpSnap} compareLabel={refDate ? `Forecast on ${fmtDate(refDate, { month: "long", day: "numeric" })}` : ""}
@@ -171,15 +142,4 @@ export default function Forecast() {
       )}
     </main>
   );
-}
-
-/** Group ISO dates (already ordered) by month label, preserving order. */
-function d3group(ds: string[]): [string, string[]][] {
-  const out: [string, string[]][] = [];
-  for (const d of ds) {
-    const m = fmtDate(d, { month: "long", year: "numeric" });
-    if (!out.length || out[out.length - 1][0] !== m) out.push([m, []]);
-    out[out.length - 1][1].push(d);
-  }
-  return out;
 }
