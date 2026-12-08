@@ -311,6 +311,8 @@ table.gamelog { width: 100%; max-width: 640px; }
 .award-group .lbl, .award-nav .player-search .lbl { text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-3); font-size: 10.5px; }
 .award-nav .player-search { display: flex; flex-direction: column; gap: 4px; margin-left: auto; }
 .controls.award-dates { margin: -4px 0 18px; }
+/* Only "Change since" shares this row, so the date slider would stretch across the page: size it as on the team forecast. */
+@media (min-width: 721px) { .award-dates .scrub { flex: 0 1 400px; } }
 .award-title { font-size: 26px; margin: 6px 0 4px; display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
 .low-conf { font-family: var(--cond); font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; color: var(--down); border: 1px solid currentColor; border-radius: 3px; padding: 1px 6px; }
 table.award-odds { width: 100%; }
