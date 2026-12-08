@@ -32,7 +32,11 @@ export type AwardMeta = { label: string; short: string; kind: "single" | "teams"
 /** `date`: the morning the live table forecasts from; `snapshots`: earlier mornings with a stored table. */
 export type AwardsLatest = { run: PlayerRun; awards: Record<string, AwardMeta>; date?: string; snapshots?: string[] };
 /** The award tables as they stood on an earlier morning, with the rows they show. */
-export type AwardsSnapshot = { run: PlayerRun; awards: Record<string, AwardMeta>; players: PlayerRow[] };
+export type SnapshotRow = Pick<PlayerRow, "id" | "slug" | "name" | "team" | "team_name" | "team_color" | "jersey" | "country" | "country_code"
+  | "gp" | "gp65" | "p65" | "mpg" | "ppg" | "rpg" | "apg" | "impact" | "war" | "awards" | "can_miss" | "ineligible_65" | "games_left"
+  | "stocks100" | "team_drtg" | "d_ppg" | "d_impact" | "bench_share">;
+/** `players`: the rows the tables show that morning; `odds`: everyone else's award odds (missing = under 0.1%). */
+export type AwardsSnapshot = { run: PlayerRun; awards: Record<string, AwardMeta>; players: SnapshotRow[]; odds?: Record<string, Partial<AwardOdds>> };
 /** Odds if every player stays healthy from here (players already ruled out still miss those games). */
 export type AwardsHealthy = { run: PlayerRun; players: Record<string, { awards: AwardOdds; p65: number }> };
 export type AwardHistory = { dates: string[]; awards: Record<string, Record<string, { name: string; team: string; values: (number | null)[] }>> };

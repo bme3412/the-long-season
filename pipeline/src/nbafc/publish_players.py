@@ -12,7 +12,8 @@ from __future__ import annotations
 
 import json
 import os
-from datetime import date
+from datetime import date, datetime
+from zoneinfo import ZoneInfo
 
 import numpy as np
 import polars as pl
@@ -169,7 +170,7 @@ def publish(season: int) -> dict:
     fitted = load_models()
 
     healthy = run.get("healthy") or {}
-    today = run["run"]["as_of"] or str(date.fromisoformat(run["run"]["forecast_ts"][:10]))
+    today = _morning(run["run"])
     snaps = award_snapshots(fitted, AWARDS, before=today)
     latest = {"run": run["run"], "date": today, "awards": _award_meta(index, fitted, AWARDS, healthy), "snapshots": snaps}
     _write(AW / "latest.json", latest)
@@ -177,7 +178,7 @@ def publish(season: int) -> dict:
     shown = {i for a in latest["awards"].values() for i in a["ids"]}
     _write(AW / "healthy.json", {"run": run["run"], "players": {i: healthy[i] for i in shown if i in healthy}})
     _write(AW / "history.json", award_history())
-    return {"players": len(index), "files": len(index) + 4 + len(snaps)}
+    return {"players": len(index), "files": len(index) + 5 + len(snaps)}
 
 
 def _odds(v) -> float:
@@ -208,12 +209,22 @@ SNAP_FIELDS = ("id", "slug", "name", "team", "team_name", "team_color", "jersey"
                "team_drtg", "d_ppg", "d_impact", "bench_share")
 
 
-def _daily_runs() -> dict[str, dict]:
+def _morning(run: dict) -> str:
+    """The morning a run forecasts from: a replay's as_of, else the ET date the live run was made
+    (a late-evening run is still that day's, not tomorrow's as its UTC date would say)."""
+    if run["as_of"]:
+        return run["as_of"]
+    return str(datetime.fromisoformat(run["forecast_ts"]).astimezone(ZoneInfo("America/New_York")).date())
+
+
+def _daily_runs(replays_only: bool = False) -> dict[str, dict]:
     """One player run per day (the newest), keyed by the morning it forecasts from. The live run counts as today."""
     days: dict[str, dict] = {}
     for f in (FORECASTS / "players").glob("*/players.json"):
         doc = json.loads(f.read_text())
-        d = doc["run"]["as_of"] or str(date.fromisoformat(doc["run"]["forecast_ts"][:10]))
+        if replays_only and not doc["run"]["replay"]:
+            continue
+        d = _morning(doc["run"])
         if d in days and days[d]["run"]["forecast_ts"] >= doc["run"]["forecast_ts"]:
             continue
         days[d] = doc
@@ -223,9 +234,9 @@ def _daily_runs() -> dict[str, dict]:
 def award_snapshots(fitted: dict, awards: dict, before: str) -> list[str]:
     """awards/snapshots/<date>.json: the award tables as they stood each earlier morning (from replays),
     for the date picker and "change since" arrows. Mornings from `before` on are the live table's. Returns the dates written."""
-    days = _daily_runs()
+    days = _daily_runs(replays_only=True)
     out = AW / "snapshots"
-    dates = sorted(d for d, doc in days.items() if doc["run"]["replay"] and d < before)
+    dates = sorted(d for d in days if d < before)
     for d in dates:
         doc = days[d]
         meta = _award_meta(doc["players"], fitted, awards)
@@ -236,7 +247,12 @@ def award_snapshots(fitted: dict, awards: dict, before: str) -> list[str]:
                 continue
             team = BY_ABBR[x["team"]]
             rows.append({k: x.get(k) for k in SNAP_FIELDS} | {"team_name": team.name, "team_color": team.color})
-        _write(out / f"{d}.json", {"run": doc["run"], "awards": meta, "players": rows})
+        # Everyone else with a real chance at anything: a later riser's "change since" needs where he started.
+        rnd = lambda v: {k: round(z, 4) for k, z in v.items()} if isinstance(v, dict) else round(v, 4)
+        # (awards he had under a 0.1% chance at are left out and read as 0)
+        odds = {x["id"]: {k: rnd(v) for k, v in x["awards"].items() if _odds(v) >= 0.001} for x in doc["players"] if x["id"] not in shown}
+        odds = {i: o for i, o in odds.items() if o}
+        _write(out / f"{d}.json", {"run": doc["run"], "awards": meta, "players": rows, "odds": odds})
     if out.exists():
         for f in out.glob("*.json"):
             if f.stem not in dates:

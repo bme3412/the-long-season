@@ -10,7 +10,8 @@ export function compareDate(compare: Compare, base: string | null, dates: string
   if (compare === "none" || !base) return null;
   const target = compare === "open" ? dates[0] : addDays(base, -Number(compare));
   const cands = dates.filter((d) => d <= target);
-  return cands.length ? cands[cands.length - 1] : dates[0] ?? null;
+  const ref = cands.length ? cands[cands.length - 1] : dates[0] ?? null;
+  return ref !== null && ref < base ? ref : null;   // nothing earlier to compare with: no arrows, not a table against itself
 }
 
 /** "Change since" and "Forecast date" controls, shared by the team and award forecasts.

@@ -32,7 +32,7 @@ export default function Forecast() {
   const snap = shownDate ? replay.data : latest.data;
   const replayPending = selDate !== null && shownDate !== selDate;
 
-  const refDate = useMemo(() => compareDate(compare, selDate ?? liveDate, dates), [compare, selDate, liveDate, dates]);
+  const refDate = useMemo(() => compareDate(compare, shownDate ?? liveDate, dates), [compare, shownDate, liveDate, dates]);
   const cmp = useJSON<Snapshot>(refDate ? `snapshots/${model}/${refDate}.json` : null);
   const cmpSnap = compare !== "none" && cmp.data?.run.as_of === refDate ? cmp.data : null;
 

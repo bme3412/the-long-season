@@ -6,7 +6,7 @@ import { cellColor } from "@/lib/color";
 import { useJSON } from "@/lib/data";
 import { renderAwardCard } from "@/lib/awardShareImage";
 import { addDays, delta, fmtDate, fmtTime, pct } from "@/lib/format";
-import type { AwardHistory, AwardMeta, AwardOdds, AwardsHealthy, AwardsLatest, AwardsSnapshot, PlayerIndex, PlayerRow, PlayerRun, TeamOdds } from "@/lib/playerTypes";
+import type { AwardHistory, AwardMeta, AwardOdds, AwardsHealthy, AwardsLatest, AwardsSnapshot, PlayerIndex, PlayerRow, PlayerRun, SnapshotRow, TeamOdds } from "@/lib/playerTypes";
 import type { Status } from "@/lib/types";
 import { useWidth } from "@/lib/useWidth";
 import DateControls, { compareDate, type Compare } from "./DateControls";
@@ -72,10 +72,10 @@ export default function AwardsHub() {
   // As on the team forecast: the requested morning once loaded, else the one already on screen.
   const shownDate = selDate && replay.data ? replay.data.run.as_of : null;
   const replayPending = selDate !== null && shownDate !== selDate;
-  const refDate = useMemo(() => compareDate(compare, selDate ?? liveDate, dates), [compare, selDate, liveDate, dates]);
+  const refDate = useMemo(() => compareDate(compare, shownDate ?? liveDate, dates), [compare, shownDate, liveDate, dates]);
   const cmp = useJSON<AwardsSnapshot>(refDate ? `awards/snapshots/${refDate}.json` : null);
   const cmpSnap = compare !== "none" && cmp.data?.run.as_of === refDate ? cmp.data : null;
-  const prevById = useMemo(() => (cmpSnap ? new Map(cmpSnap.players.map((p) => [p.id, p])) : null), [cmpSnap]);
+  const prev = useMemo<Prev | null>(() => (cmpSnap ? { rows: new Map(cmpSnap.players.map((p) => [p.id, p])), odds: cmpSnap.odds ?? {}, nSims: cmpSnap.run.n_sims } : null), [cmpSnap]);
   // Only offer the toggle when the healthy odds belong to the same run as the table (replays have none).
   const healthy = !shownDate && healthyData.data && latest.data && healthyData.data.run.forecast_ts === latest.data.run.forecast_ts
     ? healthyData.data.players : null;
@@ -83,7 +83,8 @@ export default function AwardsHub() {
   const [viewKey, setViewKey] = useState("mvp");
   const [q, setQ] = useState("");
   const liveById = useMemo(() => new Map(index.data?.players.map((p) => [p.id, p]) ?? []), [index.data]);
-  const replayById = useMemo(() => new Map(replay.data?.players.map((p) => [p.id, p]) ?? []), [replay.data]);
+  // Snapshot rows carry every field the award tables read.
+  const replayById = useMemo(() => new Map(replay.data?.players.map((p) => [p.id, p as PlayerRow]) ?? []), [replay.data]);
   const byId = shownDate ? replayById : liveById;
 
   if (index.error || latest.error) return <main className="page"><p className="note">Player forecasts are not available yet.</p></main>;
@@ -172,12 +173,12 @@ export default function AwardsHub() {
           : <> <b>Injury risk ignored:</b> everyone plays out the season, minus games already ruled out.</>)}
       </p>
       <AwardMatrix view={view} awards={awards} byId={byId} healthy={ignoring ? healthy : null} run={run} replayDate={shownDate}
-        prev={ignoring ? null : prevById} compareLabel={compareLabel} />
+        prev={ignoring ? null : prev} compareLabel={compareLabel} />
       <p className="note" style={{ marginTop: 8 }}>
         Shading = probability, as on the team forecast.
         {cmpSnap && (ignoring
           ? <> Change arrows are off while injury risk is ignored.</>
-          : <> ▲▼ = change in percentage points since {fmtDate(refDate!, { month: "long", day: "numeric" })} (shade still shows the current chance).</>)} Impact: points per 100 possessions better than an average player, from box scores adjusted to team results. WAR: wins above a replacement-level player.
+          : <> ▲▼ = change in percentage points since {fmtDate(refDate!, { month: "long", day: "numeric" })} (shade still shows the current chance; changes within simulation noise are left out).</>)} Impact: points per 100 possessions better than an average player, from box scores adjusted to team results. WAR: wins above a replacement-level player.
       </p>
 
       {history.data && history.data.dates.length > 2 && metas.filter(({ key }) => history.data!.awards[key]).map(({ key, meta }) => (
@@ -213,6 +214,9 @@ function Games({ p, g65 }: { p: PlayerRow; g65: boolean }) {
     {p.gp} <span className="sub">can miss {p.can_miss}</span></span>;
 }
 
+/** The table to compare against: its rows, everyone else's odds, and how many simulations it ran. */
+type Prev = { rows: Map<string, SnapshotRow>; odds: Record<string, Partial<AwardOdds>>; nSims: number };
+
 type ProbCol = { key: string; label: string; group?: string; get: (p: PlayerRow) => number; kind: "prob" | "champ"; sm?: boolean; tip: string };
 
 const odds = (src: AwardOdds, award: string, k: string): number => {
@@ -222,7 +226,7 @@ const odds = (src: AwardOdds, award: string, k: string): number => {
 
 function AwardMatrix({ view, awards, byId, healthy, run, replayDate, prev, compareLabel }: {
   view: View; awards: Record<string, AwardMeta>; byId: Map<string, PlayerRow>; healthy: AwardsHealthy["players"] | null;
-  run: PlayerRun; replayDate: string | null; prev: Map<string, PlayerRow> | null; compareLabel: string;
+  run: PlayerRun; replayDate: string | null; prev: Prev | null; compareLabel: string;
 }) {
   // With injury risk ignored, every number comes from the stays-healthy simulation.
   const src = (p: PlayerRow): AwardOdds => healthy?.[p.id]?.awards ?? p.awards;
@@ -344,9 +348,10 @@ function AwardMatrix({ view, awards, byId, healthy, run, replayDate, prev, compa
                   const x = c.get(p);
                   const { bg, fg } = cellColor(x, c.kind);
                   const dash = inel && c.key !== "p65";
-                  const was = prev?.get(p.id);
-                  const before = was ? c.get(was) : undefined;
-                  const d = before !== undefined ? delta(x - before) : null;
+                  const before = prevValue(prev, p, c);
+                  // Only arrows for changes beyond simulation noise (the two tables may use different sim counts).
+                  const se = before !== undefined && prev ? Math.sqrt((x * (1 - x)) / run.n_sims + (before * (1 - before)) / prev.nSims) : 0;
+                  const d = before !== undefined && Math.abs(x - before) > 2 * se ? delta(x - before) : null;
                   return <td key={c.key} className={`cell${c.kind === "champ" ? " champ" : ""}${c.sm ? " hide-sm" : ""}${fg !== INK ? " on-dark" : ""}`}
                     style={dash ? undefined : { background: bg, color: fg }}
                     title={`${p.name}: ${c.tip.toLowerCase()}${before !== undefined ? ` · ${compareLabel}: ${pct(before)}` : ""}`}>
@@ -360,6 +365,16 @@ function AwardMatrix({ view, awards, byId, healthy, run, replayDate, prev, compa
     </div>
     </>
   );
+}
+
+/** A column's value in the earlier table. Players outside that day's table had under-the-radar odds (missing = 0);
+ *  their games-to-65 chance wasn't stored, so that column gets no arrow. */
+function prevValue(prev: Prev | null, p: PlayerRow, c: ProbCol): number | undefined {
+  if (!prev) return undefined;
+  const row = prev.rows.get(p.id);
+  if (row) return c.get(row as PlayerRow);
+  if (c.key === "p65") return undefined;
+  return c.get({ ...p, awards: (prev.odds[p.id] ?? {}) as AwardOdds });
 }
 
 type Series = Record<string, { name: string; team: string; values: (number | null)[] }>;
