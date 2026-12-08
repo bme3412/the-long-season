@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"3138160",
@@ -58,12 +58,12 @@
 "impact_season":2.5,
 "war":0.2,
 "proj_war":[
--1.6,
+-1.7,
 0.7,
 3.4
 ],
 "proj_gp":[
-38,
+37,
 61,
 73
 ],
@@ -73,7 +73,7 @@
 "max_gp":72,
 "can_miss":7,
 "ineligible_65":false,
-"p65":0.0001,
+"p65":0.0002,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-10"
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0011,
-"any":0.0011
+"team_1":0.0023,
+"any":0.0023
 },
 "mip":0.0
 },
@@ -114,11 +114,11 @@
 "returning":true,
 "percentiles":{
 "ts":90,
-"usage100":4,
+"usage100":3,
 "ft_pct":98,
-"fg3a_rate":71,
+"fg3a_rate":72,
 "fta_rate":2,
-"ast100":65,
+"ast100":66,
 "tov100":15,
 "dreb100":38,
 "oreb100":66,
@@ -176,7 +176,7 @@
 "id":"2968436",
 "name":"Joe Ingles",
 "season":2017,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2016,
@@ -208,7 +208,7 @@
 "id":"2991350",
 "name":"Alex Caruso",
 "season":2024,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2023,
@@ -236,7 +236,7 @@
 "id":"3064447",
 "name":"Delon Wright",
 "season":2022,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2021,
@@ -264,7 +264,7 @@
 "id":"3416",
 "name":"Nicolas Batum",
 "season":2021,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2020,
@@ -296,7 +296,7 @@
 "id":"3201",
 "name":"Jared Dudley",
 "season":2015,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2015,
@@ -324,7 +324,7 @@
 "id":"3134903",
 "name":"Gary Payton II",
 "season":2026,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2025,

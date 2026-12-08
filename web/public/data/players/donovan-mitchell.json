@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"3908809",
@@ -63,8 +63,8 @@
 11.2
 ],
 "proj_gp":[
-56,
-75,
+54,
+74,
 81
 ],
 "proj_ppg":25.9,
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.7865,
+"p65":0.7813,
 "injury":null,
 "awards":{
-"mvp":0.0048,
+"mvp":0.006,
 "all_nba":{
-"team_1":0.1714,
-"team_2":0.2888,
-"team_3":0.1703,
-"any":0.6305
+"team_1":0.1766,
+"team_2":0.2816,
+"team_3":0.1671,
+"any":0.6253
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.014,
-"team_2":0.025,
-"any":0.039
+"team_1":0.013,
+"team_2":0.0261,
+"any":0.0391
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.7442,
-"any":0.7442
+"team_1":0.7301,
+"any":0.7301
 },
-"mip":0.0012
+"mip":0.0015
 },
 "stocks100":2.9,
 "team_drtg":115.2,
@@ -112,7 +112,7 @@
 "percentiles":{
 "ts":62,
 "usage100":95,
-"ft_pct":58,
+"ft_pct":59,
 "fg3a_rate":31,
 "fta_rate":67,
 "ast100":81,
@@ -185,7 +185,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2018,
-"similarity":51,
+"similarity":53,
 "seasons":[
 {
 "season":2017,
@@ -217,7 +217,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2017,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2016,
@@ -249,7 +249,7 @@
 "id":"6442",
 "name":"Kyrie Irving",
 "season":2025,
-"similarity":38,
+"similarity":41,
 "seasons":[
 {
 "season":2024,
@@ -269,7 +269,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2019,
-"similarity":38,
+"similarity":40,
 "seasons":[
 {
 "season":2018,
@@ -301,7 +301,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2026,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2025,
@@ -321,7 +321,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2020,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2019,

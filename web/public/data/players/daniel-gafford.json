@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"4278049",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 56,
-75,
+76,
 82
 ],
 "proj_ppg":9.6,
@@ -73,7 +73,7 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.0071,
+"p65":0.0058,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -85,8 +85,8 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0001,
-"team_2":0.0004,
+"team_1":0.0004,
+"team_2":0.0001,
 "any":0.0005
 },
 "roy":0.0,
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0094,
-"any":0.0094
+"team_1":0.0107,
+"any":0.0107
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":4.9,
 "team_drtg":111.9,
@@ -112,15 +112,15 @@
 "percentiles":{
 "ts":98,
 "usage100":21,
-"ft_pct":10,
+"ft_pct":12,
 "fg3a_rate":7,
 "fta_rate":89,
-"ast100":50,
+"ast100":51,
 "tov100":49,
-"dreb100":74,
+"dreb100":73,
 "oreb100":83,
-"blk100":97,
-"stl100":63
+"blk100":96,
+"stl100":62
 },
 "team_name":"Mavericks",
 "team_color":"#00538C",
@@ -173,7 +173,7 @@
 "id":"2993370",
 "name":"Richaun Holmes",
 "season":2019,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2018,
@@ -205,7 +205,7 @@
 "id":"3064559",
 "name":"Damian Jones",
 "season":2022,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2021,
@@ -229,7 +229,7 @@
 "id":"3914285",
 "name":"Drew Eubanks",
 "season":2023,
-"similarity":27,
+"similarity":29,
 "seasons":[
 {
 "season":2022,
@@ -257,7 +257,7 @@
 "id":"4397424",
 "name":"Neemias Queta",
 "season":2026,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2025,
@@ -277,7 +277,7 @@
 "id":"2991280",
 "name":"Nerlens Noel",
 "season":2020,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2019,
@@ -305,7 +305,7 @@
 "id":"4348700",
 "name":"Goga Bitadze",
 "season":2025,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2024,

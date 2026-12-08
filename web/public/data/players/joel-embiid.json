@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"3059318",
@@ -59,12 +59,12 @@
 "war":0.8,
 "proj_war":[
 -0.0,
-2.7,
-6.1
+2.6,
+6.0
 ],
 "proj_gp":[
-42,
-63,
+40,
+62,
 73
 ],
 "proj_ppg":16.7,
@@ -73,21 +73,21 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.4391,
+"p65":0.4291,
 "injury":null,
 "awards":{
-"mvp":0.0005,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0024,
-"team_2":0.0131,
-"team_3":0.0304,
-"any":0.0459
+"team_1":0.0016,
+"team_2":0.0139,
+"team_3":0.0267,
+"any":0.0422
 },
-"dpoy":0.0003,
+"dpoy":0.0002,
 "all_def":{
-"team_1":0.0133,
-"team_2":0.0195,
-"any":0.0328
+"team_1":0.0107,
+"team_2":0.022,
+"any":0.0327
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0741,
-"any":0.0741
+"team_1":0.0688,
+"any":0.0688
 },
 "mip":0.0
 },
@@ -117,8 +117,8 @@
 "fta_rate":96,
 "ast100":76,
 "tov100":84,
-"dreb100":92,
-"oreb100":72,
+"dreb100":91,
+"oreb100":73,
 "blk100":84,
 "stl100":42
 },
@@ -191,7 +191,7 @@
 "id":"3206",
 "name":"Marc Gasol",
 "season":2018,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2017,
@@ -219,7 +219,7 @@
 "id":"1713",
 "name":"Nene ",
 "season":2016,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2015,
@@ -247,7 +247,7 @@
 "id":"3102530",
 "name":"Jusuf Nurkic",
 "season":2023,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2022,
@@ -279,7 +279,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2026,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2025,
@@ -291,7 +291,7 @@
 },
 {
 "season":2027,
-"war":-0.2
+"war":-0.1
 }
 ]
 },
@@ -299,7 +299,7 @@
 "id":"2488653",
 "name":"Mason Plumlee",
 "season":2020,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2019,
@@ -331,7 +331,7 @@
 "id":"3015",
 "name":"Paul Millsap",
 "season":2018,
-"similarity":9,
+"similarity":11,
 "seasons":[
 {
 "season":2017,

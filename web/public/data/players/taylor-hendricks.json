@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"4684806",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 32,
-54,
+55,
 73
 ],
 "proj_ppg":8.5,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0021,
-"any":0.0021
+"team_1":0.0019,
+"any":0.0019
 },
 "mip":0.0
 },
@@ -111,16 +111,16 @@
 "returning":true,
 "percentiles":{
 "ts":89,
-"usage100":48,
-"ft_pct":30,
+"usage100":49,
+"ft_pct":29,
 "fg3a_rate":47,
 "fta_rate":80,
 "ast100":10,
 "tov100":45,
-"dreb100":76,
-"oreb100":57,
+"dreb100":75,
+"oreb100":56,
 "blk100":44,
-"stl100":49
+"stl100":48
 },
 "team_name":"Grizzlies",
 "team_color":"#5D76A9",
@@ -149,7 +149,7 @@
 "id":"3150844",
 "name":"Moritz Wagner",
 "season":2023,
-"similarity":52,
+"similarity":54,
 "seasons":[
 {
 "season":2022,
@@ -181,7 +181,7 @@
 "id":"4277847",
 "name":"Wendell Carter Jr.",
 "season":2024,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2023,
@@ -209,7 +209,7 @@
 "id":"3149673",
 "name":"Pascal Siakam",
 "season":2019,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2018,
@@ -241,7 +241,7 @@
 "id":"4278355",
 "name":"Obi Toppin",
 "season":2022,
-"similarity":32,
+"similarity":34,
 "seasons":[
 {
 "season":2021,
@@ -273,7 +273,7 @@
 "id":"4277951",
 "name":"Luka Garza",
 "season":2026,
-"similarity":25,
+"similarity":28,
 "seasons":[
 {
 "season":2025,
@@ -293,7 +293,7 @@
 "id":"4397688",
 "name":"Trey Murphy III",
 "season":2025,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2024,

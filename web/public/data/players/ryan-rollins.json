@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"4591725",
@@ -63,7 +63,7 @@
 3.4
 ],
 "proj_gp":[
-45,
+46,
 69,
 79
 ],
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.2644,
+"p65":0.2691,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
+"team_2":0.0002,
 "team_3":0.0001,
-"any":0.0001
+"any":0.0003
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0003,
-"team_2":0.0008,
-"any":0.0011
+"team_1":0.0005,
+"team_2":0.0011,
+"any":0.0016
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.002,
-"any":0.002
+"team_1":0.0021,
+"any":0.0021
 },
 "mip":0.0
 },
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":7,
-"usage100":75,
+"ts":8,
+"usage100":76,
 "ft_pct":35,
-"fg3a_rate":52,
-"fta_rate":17,
-"ast100":84,
+"fg3a_rate":53,
+"fta_rate":18,
+"ast100":85,
 "tov100":86,
-"dreb100":63,
-"oreb100":37,
+"dreb100":62,
+"oreb100":36,
 "blk100":37,
-"stl100":77
+"stl100":78
 },
 "team_name":"Bucks",
 "team_color":"#00471B",
@@ -155,7 +155,7 @@
 "id":"2968361",
 "name":"Raul Neto",
 "season":2016,
-"similarity":38,
+"similarity":40,
 "seasons":[
 {
 "season":2016,
@@ -183,7 +183,7 @@
 "id":"6454",
 "name":"Shelvin Mack",
 "season":2017,
-"similarity":38,
+"similarity":40,
 "seasons":[
 {
 "season":2016,
@@ -207,7 +207,7 @@
 "id":"2990992",
 "name":"Marcus Smart",
 "season":2018,
-"similarity":37,
+"similarity":40,
 "seasons":[
 {
 "season":2017,
@@ -239,7 +239,7 @@
 "id":"4432809",
 "name":"Cole Anthony",
 "season":2025,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2024,
@@ -259,7 +259,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2024,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2023,
@@ -279,7 +279,7 @@
 },
 {
 "season":2027,
-"war":0.8
+"war":0.9
 }
 ]
 },
@@ -287,7 +287,7 @@
 "id":"4432241",
 "name":"Jamal Shead",
 "season":2025,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2025,
@@ -299,7 +299,7 @@
 },
 {
 "season":2027,
-"war":0.5
+"war":0.6
 }
 ]
 }

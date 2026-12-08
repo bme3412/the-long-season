@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"5211175",
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.1541,
+"p65":0.1498,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
-"team_3":0.0001,
+"team_2":0.0001,
+"team_3":0.0,
 "any":0.0001
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0016,
-"team_2":0.0026,
-"any":0.0042
+"team_1":0.0014,
+"team_2":0.0029,
+"any":0.0043
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0002,
+"smoy":0.0001,
 "all_star":{
-"team_1":0.0055,
-"any":0.0055
+"team_1":0.0047,
+"any":0.0047
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":3.8,
 "team_drtg":111.9,
@@ -111,16 +111,16 @@
 "returning":true,
 "percentiles":{
 "ts":15,
-"usage100":31,
-"ft_pct":6,
+"usage100":32,
+"ft_pct":7,
 "fg3a_rate":43,
 "fta_rate":19,
 "ast100":10,
 "tov100":23,
-"dreb100":54,
-"oreb100":76,
+"dreb100":55,
+"oreb100":75,
 "blk100":84,
-"stl100":77
+"stl100":78
 },
 "team_name":"Mavericks",
 "team_color":"#00538C",
@@ -143,7 +143,7 @@
 "id":"4888725",
 "name":"Ryan Dunn",
 "season":2026,
-"similarity":63,
+"similarity":65,
 "seasons":[
 {
 "season":2025,
@@ -163,7 +163,7 @@
 "id":"4684806",
 "name":"Taylor Hendricks",
 "season":2026,
-"similarity":56,
+"similarity":58,
 "seasons":[
 {
 "season":2025,
@@ -183,7 +183,7 @@
 "id":"4278052",
 "name":"Chuma Okeke",
 "season":2021,
-"similarity":48,
+"similarity":50,
 "seasons":[
 {
 "season":2021,
@@ -211,7 +211,7 @@
 "id":"4423545",
 "name":"Darius Bazley",
 "season":2022,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2021,
@@ -235,7 +235,7 @@
 "id":"4066383",
 "name":"Miles Bridges",
 "season":2019,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2019,
@@ -259,7 +259,7 @@
 "id":"4684742",
 "name":"Ausar Thompson",
 "season":2024,
-"similarity":44,
+"similarity":46,
 "seasons":[
 {
 "season":2024,

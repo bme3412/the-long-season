@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"4683747",
@@ -60,12 +60,12 @@
 "proj_war":[
 -3.5,
 -0.6,
-1.9
+1.8
 ],
 "proj_gp":[
-36,
-60,
-72
+34,
+59,
+71
 ],
 "proj_ppg":8.5,
 "min":340,
@@ -73,21 +73,21 @@
 "max_gp":72,
 "can_miss":7,
 "ineligible_65":false,
-"p65":0.125,
+"p65":0.1196,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0003,
-"team_3":0.0,
-"any":0.0003
+"team_2":0.0,
+"team_3":0.0001,
+"any":0.0001
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0001,
-"team_2":0.0005,
-"any":0.0006
+"team_1":0.0003,
+"team_2":0.0001,
+"any":0.0004
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0007,
+"smoy":0.0006,
 "all_star":{
-"team_1":0.0006,
-"any":0.0006
+"team_1":0.0008,
+"any":0.0008
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":1.8,
 "team_drtg":115.2,
@@ -111,14 +111,14 @@
 "returning":true,
 "percentiles":{
 "ts":3,
-"usage100":31,
-"ft_pct":64,
+"usage100":32,
+"ft_pct":63,
 "fg3a_rate":80,
 "fta_rate":9,
-"ast100":52,
-"tov100":56,
-"dreb100":41,
-"oreb100":35,
+"ast100":53,
+"tov100":55,
+"dreb100":42,
+"oreb100":34,
 "blk100":37,
 "stl100":25
 },
@@ -143,7 +143,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2026,
-"similarity":49,
+"similarity":51,
 "seasons":[
 {
 "season":2025,
@@ -155,7 +155,7 @@
 },
 {
 "season":2027,
-"war":-0.3
+"war":-0.5
 }
 ]
 },
@@ -163,7 +163,7 @@
 "id":"3059316",
 "name":"Wayne Selden",
 "season":2019,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2018,
@@ -179,7 +179,7 @@
 "id":"4702384",
 "name":"Nique Clifford",
 "season":2026,
-"similarity":36,
+"similarity":38,
 "seasons":[
 {
 "season":2026,
@@ -195,7 +195,7 @@
 "id":"4593041",
 "name":"David Roddy",
 "season":2024,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2023,
@@ -219,7 +219,7 @@
 "id":"4397018",
 "name":"Ochai Agbaji",
 "season":2024,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2023,
@@ -243,7 +243,7 @@
 "id":"3102528",
 "name":"Dante Exum",
 "season":2015,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2015,

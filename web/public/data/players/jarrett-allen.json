@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"4066328",
@@ -63,7 +63,7 @@
 7.8
 ],
 "proj_gp":[
-46,
+48,
 69,
 77
 ],
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.4977,
+"p65":0.4982,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0006,
-"team_2":0.0035,
-"team_3":0.008,
-"any":0.0121
+"team_1":0.0011,
+"team_2":0.003,
+"team_3":0.0075,
+"any":0.0116
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0064,
-"team_2":0.0127,
-"any":0.0191
+"team_1":0.007,
+"team_2":0.0105,
+"any":0.0175
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0316,
-"any":0.0316
+"team_1":0.0321,
+"any":0.0321
 },
-"mip":0.0005
+"mip":0.0004
 },
 "stocks100":3.5,
 "team_drtg":115.2,
@@ -112,14 +112,14 @@
 "percentiles":{
 "ts":96,
 "usage100":35,
-"ft_pct":29,
-"fg3a_rate":6,
-"fta_rate":94,
+"ft_pct":28,
+"fg3a_rate":7,
+"fta_rate":93,
 "ast100":24,
-"tov100":34,
+"tov100":33,
 "dreb100":88,
 "oreb100":91,
-"blk100":91,
+"blk100":90,
 "stl100":25
 },
 "team_name":"Cavaliers",
@@ -185,7 +185,7 @@
 "id":"4278049",
 "name":"Daniel Gafford",
 "season":2026,
-"similarity":65,
+"similarity":66,
 "seasons":[
 {
 "season":2025,
@@ -205,7 +205,7 @@
 "id":"3906665",
 "name":"Brandon Clarke",
 "season":2023,
-"similarity":57,
+"similarity":59,
 "seasons":[
 {
 "season":2022,
@@ -233,7 +233,7 @@
 "id":"2993370",
 "name":"Richaun Holmes",
 "season":2020,
-"similarity":45,
+"similarity":47,
 "seasons":[
 {
 "season":2019,
@@ -265,7 +265,7 @@
 "id":"3064559",
 "name":"Damian Jones",
 "season":2022,
-"similarity":43,
+"similarity":45,
 "seasons":[
 {
 "season":2021,
@@ -289,7 +289,7 @@
 "id":"4277848",
 "name":"Marvin Bagley III",
 "season":2026,
-"similarity":37,
+"similarity":39,
 "seasons":[
 {
 "season":2025,
@@ -309,7 +309,7 @@
 "id":"2991055",
 "name":"Montrezl Harrell",
 "season":2022,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2021,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"4397014",
@@ -58,9 +58,9 @@
 "impact_season":-0.9,
 "war":0.4,
 "proj_war":[
--1.6,
-1.0,
-4.1
+-1.7,
+1.1,
+4.2
 ],
 "proj_gp":[
 48,
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6442,
+"p65":0.6392,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.003,
-"team_3":0.0085,
-"any":0.0116
+"team_1":0.0003,
+"team_2":0.0037,
+"team_3":0.0088,
+"any":0.0128
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0032,
-"team_2":0.0061,
-"any":0.0093
+"team_1":0.0039,
+"team_2":0.0065,
+"any":0.0104
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0246,
+"smoy":0.0253,
 "all_star":{
-"team_1":0.029,
-"any":0.029
+"team_1":0.0278,
+"any":0.0278
 },
-"mip":0.0001
+"mip":0.0006
 },
 "stocks100":1.6,
 "team_drtg":110.6,
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":77,
+"ts":75,
 "usage100":37,
-"ft_pct":52,
-"fg3a_rate":67,
+"ft_pct":53,
+"fg3a_rate":68,
 "fta_rate":83,
-"ast100":57,
+"ast100":58,
 "tov100":49,
 "dreb100":12,
 "oreb100":26,
-"blk100":30,
-"stl100":16
+"blk100":31,
+"stl100":15
 },
 "team_name":"Lakers",
 "team_color":"#552583",
@@ -161,7 +161,7 @@
 "id":"4601025",
 "name":"Pelle Larsson",
 "season":2026,
-"similarity":47,
+"similarity":50,
 "seasons":[
 {
 "season":2025,
@@ -173,7 +173,7 @@
 },
 {
 "season":2027,
-"war":-0.5
+"war":-0.4
 }
 ]
 },
@@ -181,7 +181,7 @@
 "id":"4066457",
 "name":"Austin Reaves",
 "season":2024,
-"similarity":37,
+"similarity":39,
 "seasons":[
 {
 "season":2023,
@@ -209,7 +209,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2022,
-"similarity":35,
+"similarity":38,
 "seasons":[
 {
 "season":2021,
@@ -241,7 +241,7 @@
 "id":"4396818",
 "name":"Jordan Miller",
 "season":2026,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2025,
@@ -257,7 +257,7 @@
 "id":"4280151",
 "name":"Corey Kispert",
 "season":2026,
-"similarity":33,
+"similarity":36,
 "seasons":[
 {
 "season":2025,
@@ -277,7 +277,7 @@
 "id":"3907823",
 "name":"Terance Mann",
 "season":2023,
-"similarity":31,
+"similarity":33,
 "seasons":[
 {
 "season":2022,
@@ -301,7 +301,7 @@
 },
 {
 "season":2027,
-"war":-0.2
+"war":-0.1
 }
 ]
 }

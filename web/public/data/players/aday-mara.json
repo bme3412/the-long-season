@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"5174983",
@@ -60,12 +60,12 @@
 "proj_war":[
 -2.3,
 0.1,
-2.7
+2.6
 ],
 "proj_gp":[
-40,
+39,
 64,
-75
+76
 ],
 "proj_ppg":10.0,
 "min":406,
@@ -73,32 +73,32 @@
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.0682,
+"p65":0.069,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0001,
-"team_3":0.0,
+"team_2":0.0,
+"team_3":0.0001,
 "any":0.0001
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0014,
-"team_2":0.0017,
-"any":0.0031
+"team_1":0.0011,
+"team_2":0.0016,
+"any":0.0027
 },
-"roy":0.004,
+"roy":0.0028,
 "all_rookie":{
-"team_1":0.1036,
+"team_1":0.1015,
 "team_2":0.2695,
-"any":0.3731
+"any":0.371
 },
-"smoy":0.0006,
+"smoy":0.0005,
 "all_star":{
-"team_1":0.0024,
-"any":0.0024
+"team_1":0.0023,
+"any":0.0023
 },
 "mip":0.0
 },
@@ -111,10 +111,10 @@
 "returning":false,
 "percentiles":{
 "ts":80,
-"usage100":48,
-"ft_pct":3,
+"usage100":49,
+"ft_pct":4,
 "fg3a_rate":4,
-"fta_rate":64,
+"fta_rate":62,
 "ast100":40,
 "tov100":73,
 "dreb100":84,
@@ -130,7 +130,7 @@
 "id":"4017837",
 "name":"Ivica Zubac",
 "season":2019,
-"similarity":31,
+"similarity":33,
 "seasons":[
 {
 "season":2018,
@@ -162,7 +162,7 @@
 "id":"4600663",
 "name":"Zach Edey",
 "season":2025,
-"similarity":22,
+"similarity":24,
 "seasons":[
 {
 "season":2025,
@@ -182,7 +182,7 @@
 "id":"4397102",
 "name":"Bol Bol",
 "season":2023,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2022,
@@ -206,7 +206,7 @@
 "id":"3134908",
 "name":"Jakob Poeltl",
 "season":2018,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2017,
@@ -238,7 +238,7 @@
 "id":"3447",
 "name":"Robin Lopez",
 "season":2016,
-"similarity":11,
+"similarity":13,
 "seasons":[
 {
 "season":2015,
@@ -262,7 +262,7 @@
 "id":"4066328",
 "name":"Jarrett Allen",
 "season":2018,
-"similarity":9,
+"similarity":11,
 "seasons":[
 {
 "season":2018,

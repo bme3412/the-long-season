@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"3992",
@@ -58,8 +58,8 @@
 "impact_season":-0.2,
 "war":1.4,
 "proj_war":[
-1.4,
-4.3,
+1.5,
+4.4,
 8.3
 ],
 "proj_gp":[
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6687,
+"p65":0.6728,
 "injury":null,
 "awards":{
-"mvp":0.0007,
+"mvp":0.0003,
 "all_nba":{
-"team_1":0.0049,
-"team_2":0.0293,
-"team_3":0.0515,
-"any":0.0857
+"team_1":0.0053,
+"team_2":0.0279,
+"team_3":0.0479,
+"any":0.0811
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0037,
-"team_2":0.0081,
-"any":0.0118
+"team_1":0.0044,
+"team_2":0.0069,
+"any":0.0113
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1292,
-"any":0.1292
+"team_1":0.1235,
+"any":0.1235
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":1.7,
 "team_drtg":115.2,
@@ -112,15 +112,15 @@
 "percentiles":{
 "ts":58,
 "usage100":78,
-"ft_pct":86,
+"ft_pct":85,
 "fg3a_rate":70,
 "fta_rate":90,
 "ast100":89,
 "tov100":86,
-"dreb100":52,
+"dreb100":53,
 "oreb100":3,
 "blk100":37,
-"stl100":16
+"stl100":15
 },
 "team_name":"Cavaliers",
 "team_color":"#860038",
@@ -203,7 +203,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2020,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2019,
@@ -231,7 +231,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2020,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2019,
@@ -255,7 +255,7 @@
 "id":"272",
 "name":"Manu Ginobili",
 "season":2015,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2015,
@@ -279,7 +279,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2021,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2020,
@@ -311,7 +311,7 @@
 "id":"2382",
 "name":"Devin Harris",
 "season":2018,
-"similarity":9,
+"similarity":10,
 "seasons":[
 {
 "season":2017,
@@ -331,7 +331,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2024,
-"similarity":8,
+"similarity":9,
 "seasons":[
 {
 "season":2023,

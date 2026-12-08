@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"4277811",
@@ -58,16 +58,16 @@
 "impact_season":-2.8,
 "war":0.1,
 "proj_war":[
--1.8,
+-1.7,
 0.2,
 2.2
 ],
 "proj_gp":[
-50,
+51,
 72,
 81
 ],
-"proj_ppg":8.6,
+"proj_ppg":8.5,
 "min":386,
 "games_left":59,
 "max_gp":69,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0037,
-"any":0.0037
+"team_1":0.0033,
+"any":0.0033
 },
 "mip":0.0
 },
@@ -111,16 +111,16 @@
 "returning":true,
 "percentiles":{
 "ts":23,
-"usage100":84,
-"ft_pct":29,
+"usage100":85,
+"ft_pct":28,
 "fg3a_rate":35,
 "fta_rate":71,
 "ast100":69,
-"tov100":82,
-"dreb100":8,
+"tov100":83,
+"dreb100":9,
 "oreb100":41,
 "blk100":44,
-"stl100":49
+"stl100":48
 },
 "team_name":"Lakers",
 "team_color":"#552583",
@@ -179,7 +179,7 @@
 "id":"4299",
 "name":"Jeremy Lin",
 "season":2016,
-"similarity":61,
+"similarity":63,
 "seasons":[
 {
 "season":2015,
@@ -207,7 +207,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2022,
-"similarity":49,
+"similarity":51,
 "seasons":[
 {
 "season":2021,
@@ -239,7 +239,7 @@
 "id":"2488689",
 "name":"Sean Kilpatrick",
 "season":2017,
-"similarity":46,
+"similarity":48,
 "seasons":[
 {
 "season":2016,
@@ -259,7 +259,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2022,
-"similarity":39,
+"similarity":42,
 "seasons":[
 {
 "season":2021,
@@ -291,7 +291,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2024,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2023,
@@ -311,7 +311,7 @@
 },
 {
 "season":2027,
-"war":0.8
+"war":0.9
 }
 ]
 },
@@ -319,7 +319,7 @@
 "id":"2527963",
 "name":"Victor Oladipo",
 "season":2021,
-"similarity":38,
+"similarity":40,
 "seasons":[
 {
 "season":2020,

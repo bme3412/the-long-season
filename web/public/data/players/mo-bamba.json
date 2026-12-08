@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"4277919",
@@ -60,7 +60,7 @@
 "proj_war":[
 -0.3,
 1.2,
-3.5
+3.4
 ],
 "proj_gp":[
 30,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0,
-"any":0.0
+"team_1":0.0008,
+"any":0.0008
 },
 "mip":0.0
 },
@@ -112,15 +112,15 @@
 "percentiles":{
 "ts":99,
 "usage100":12,
-"ft_pct":4,
+"ft_pct":5,
 "fg3a_rate":13,
-"fta_rate":62,
+"fta_rate":61,
 "ast100":10,
-"tov100":27,
+"tov100":28,
 "dreb100":91,
 "oreb100":89,
 "blk100":98,
-"stl100":4
+"stl100":5
 },
 "team_name":"Jazz",
 "team_color":"#002B5C",
@@ -179,7 +179,7 @@
 "id":"4278049",
 "name":"Daniel Gafford",
 "season":2024,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2023,
@@ -207,7 +207,7 @@
 "id":"4257",
 "name":"Derrick Favors",
 "season":2021,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2020,
@@ -227,7 +227,7 @@
 "id":"3452",
 "name":"JaVale McGee",
 "season":2020,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2019,
@@ -259,7 +259,7 @@
 "id":"3064560",
 "name":"Luke Kornet",
 "season":2025,
-"similarity":15,
+"similarity":16,
 "seasons":[
 {
 "season":2024,
@@ -283,7 +283,7 @@
 "id":"4433136",
 "name":"Walker Kessler",
 "season":2025,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2024,
@@ -307,7 +307,7 @@
 "id":"4397424",
 "name":"Neemias Queta",
 "season":2026,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2025,

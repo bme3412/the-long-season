@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"5106058",
@@ -60,10 +60,10 @@
 "proj_war":[
 -2.4,
 -0.3,
-1.6
+1.7
 ],
 "proj_gp":[
-50,
+52,
 73,
 82
 ],
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0006,
+"roy":0.0004,
 "all_rookie":{
-"team_1":0.0215,
-"team_2":0.1077,
-"any":0.1292
+"team_1":0.023,
+"team_2":0.1114,
+"any":0.1344
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0,
-"any":0.0
+"team_1":0.0001,
+"any":0.0001
 },
 "mip":0.0
 },
@@ -111,15 +111,15 @@
 "returning":false,
 "percentiles":{
 "ts":20,
-"usage100":14,
-"ft_pct":77,
+"usage100":15,
+"ft_pct":76,
 "fg3a_rate":93,
 "fta_rate":3,
 "ast100":12,
 "tov100":23,
 "dreb100":5,
 "oreb100":6,
-"blk100":30,
+"blk100":31,
 "stl100":80
 },
 "team_name":"Kings",
@@ -130,7 +130,7 @@
 "id":"4432811",
 "name":"Josh Green",
 "season":2025,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2024,
@@ -154,7 +154,7 @@
 "id":"4711297",
 "name":"Justin Edwards",
 "season":2025,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2025,
@@ -174,7 +174,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2026,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2025,
@@ -186,7 +186,7 @@
 },
 {
 "season":2027,
-"war":-0.3
+"war":-0.5
 }
 ]
 },
@@ -194,7 +194,7 @@
 "id":"5081727",
 "name":"Sidy Cissoko",
 "season":2026,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2025,
@@ -214,7 +214,7 @@
 "id":"3137259",
 "name":"Gabe Vincent",
 "season":2023,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2022,
@@ -246,7 +246,7 @@
 "id":"4432819",
 "name":"Tre Mann",
 "season":2022,
-"similarity":16,
+"similarity":17,
 "seasons":[
 {
 "season":2022,

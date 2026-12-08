@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"4592691",
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.4877,
+"p65":0.4913,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0005,
-"team_3":0.001,
-"any":0.0015
+"team_2":0.0007,
+"team_3":0.0012,
+"any":0.0019
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0052,
-"team_2":0.0095,
-"any":0.0147
+"team_1":0.0057,
+"team_2":0.0103,
+"any":0.016
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.01,
-"any":0.01
+"team_1":0.0095,
+"any":0.0095
 },
-"mip":0.0003
+"mip":0.0001
 },
 "stocks100":3.1,
 "team_drtg":110.6,
@@ -111,16 +111,16 @@
 "returning":true,
 "percentiles":{
 "ts":35,
-"usage100":4,
-"ft_pct":6,
-"fg3a_rate":51,
-"fta_rate":40,
+"usage100":3,
+"ft_pct":7,
+"fg3a_rate":50,
+"fta_rate":39,
 "ast100":32,
-"tov100":21,
+"tov100":20,
 "dreb100":30,
 "oreb100":79,
-"blk100":63,
-"stl100":73
+"blk100":64,
+"stl100":74
 },
 "team_name":"Lakers",
 "team_color":"#552583",
@@ -155,7 +155,7 @@
 "id":"4594326",
 "name":"Kris Murray",
 "season":2026,
-"similarity":81,
+"similarity":82,
 "seasons":[
 {
 "season":2025,
@@ -175,7 +175,7 @@
 "id":"6591",
 "name":"Maurice Harkless",
 "season":2020,
-"similarity":76,
+"similarity":77,
 "seasons":[
 {
 "season":2019,
@@ -199,7 +199,7 @@
 "id":"2578185",
 "name":"Dorian Finney-Smith",
 "season":2019,
-"similarity":68,
+"similarity":69,
 "seasons":[
 {
 "season":2018,
@@ -231,7 +231,7 @@
 "id":"3134881",
 "name":"Stanley Johnson",
 "season":2022,
-"similarity":66,
+"similarity":68,
 "seasons":[
 {
 "season":2021,
@@ -251,7 +251,7 @@
 "id":"4431736",
 "name":"Toumani Camara",
 "season":2025,
-"similarity":60,
+"similarity":62,
 "seasons":[
 {
 "season":2024,
@@ -275,7 +275,7 @@
 "id":"3138161",
 "name":"Cody Martin",
 "season":2022,
-"similarity":59,
+"similarity":61,
 "seasons":[
 {
 "season":2021,

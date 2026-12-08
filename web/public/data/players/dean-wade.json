@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"3912848",
@@ -60,11 +60,11 @@
 "proj_war":[
 -0.5,
 1.9,
-4.9
+4.8
 ],
 "proj_gp":[
-37,
-60,
+36,
+59,
 71
 ],
 "proj_ppg":7.1,
@@ -73,7 +73,7 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.1377,
+"p65":0.1347,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-10"
@@ -81,16 +81,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
+"team_1":0.0,
 "team_2":0.0002,
-"team_3":0.0,
-"any":0.0003
+"team_3":0.0002,
+"any":0.0004
 },
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0011,
-"team_2":0.0017,
-"any":0.0028
+"team_2":0.0021,
+"any":0.0032
 },
 "roy":0.0,
 "all_rookie":{
@@ -98,12 +98,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0003,
+"smoy":0.0001,
 "all_star":{
-"team_1":0.0031,
-"any":0.0031
+"team_1":0.0039,
+"any":0.0039
 },
-"mip":0.0002
+"mip":0.0
 },
 "stocks100":2.9,
 "team_drtg":111.3,
@@ -113,17 +113,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":26,
+"ts":27,
 "usage100":0,
-"ft_pct":8,
-"fg3a_rate":87,
-"fta_rate":41,
-"ast100":23,
+"ft_pct":9,
+"fg3a_rate":88,
+"fta_rate":40,
+"ast100":22,
 "tov100":0,
 "dreb100":39,
 "oreb100":71,
 "blk100":61,
-"stl100":69
+"stl100":68
 },
 "team_name":"76ers",
 "team_color":"#006BB6",
@@ -176,7 +176,7 @@
 "id":"4264",
 "name":"Patrick Patterson",
 "season":2018,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2017,
@@ -204,7 +204,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2025,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2024,
@@ -224,7 +224,7 @@
 "id":"2490620",
 "name":"Robert Covington",
 "season":2021,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2020,
@@ -252,7 +252,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2021,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2020,
@@ -280,7 +280,7 @@
 "id":"3033",
 "name":"P.J. Tucker",
 "season":2019,
-"similarity":27,
+"similarity":29,
 "seasons":[
 {
 "season":2018,
@@ -312,7 +312,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2024,
-"similarity":26,
+"similarity":29,
 "seasons":[
 {
 "season":2023,

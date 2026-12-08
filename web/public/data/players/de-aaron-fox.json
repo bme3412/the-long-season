@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"4066259",
@@ -59,8 +59,8 @@
 "war":0.9,
 "proj_war":[
 0.0,
-2.5,
-5.7
+2.6,
+5.8
 ],
 "proj_gp":[
 47,
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6044,
+"p65":0.6258,
 "injury":null,
 "awards":{
-"mvp":0.0003,
+"mvp":0.0004,
 "all_nba":{
-"team_1":0.0016,
-"team_2":0.0095,
-"team_3":0.0262,
-"any":0.0373
+"team_1":0.0018,
+"team_2":0.0119,
+"team_3":0.0264,
+"any":0.0401
 },
-"dpoy":0.0003,
+"dpoy":0.0002,
 "all_def":{
-"team_1":0.0096,
-"team_2":0.0195,
-"any":0.0291
+"team_1":0.0106,
+"team_2":0.0209,
+"any":0.0315
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0628,
-"any":0.0628
+"team_1":0.0632,
+"any":0.0632
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":2.2,
 "team_drtg":106.9,
@@ -111,13 +111,13 @@
 "returning":true,
 "percentiles":{
 "ts":55,
-"usage100":55,
+"usage100":54,
 "ft_pct":66,
 "fg3a_rate":29,
-"fta_rate":88,
-"ast100":90,
-"tov100":82,
-"dreb100":47,
+"fta_rate":87,
+"ast100":91,
+"tov100":83,
+"dreb100":48,
 "oreb100":10,
 "blk100":44,
 "stl100":42
@@ -185,7 +185,7 @@
 "id":"4299",
 "name":"Jeremy Lin",
 "season":2019,
-"similarity":60,
+"similarity":62,
 "seasons":[
 {
 "season":2018,
@@ -201,7 +201,7 @@
 "id":"4015",
 "name":"Jeff Teague",
 "season":2020,
-"similarity":58,
+"similarity":60,
 "seasons":[
 {
 "season":2019,
@@ -221,7 +221,7 @@
 "id":"3231",
 "name":"Ramon Sessions",
 "season":2016,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2015,
@@ -245,7 +245,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2021,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2020,
@@ -277,7 +277,7 @@
 "id":"4397040",
 "name":"Brandon Williams",
 "season":2026,
-"similarity":32,
+"similarity":34,
 "seasons":[
 {
 "season":2025,
@@ -289,7 +289,7 @@
 },
 {
 "season":2027,
-"war":0.1
+"war":0.2
 }
 ]
 },
@@ -297,7 +297,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2017,
-"similarity":27,
+"similarity":30,
 "seasons":[
 {
 "season":2016,

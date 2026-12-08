@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"5203685",
@@ -58,12 +58,12 @@
 "impact_season":-2.2,
 "war":0.0,
 "proj_war":[
--1.9,
+-2.0,
 0.1,
 2.3
 ],
 "proj_gp":[
-50,
+52,
 73,
 82
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0013,
-"any":0.0013
+"team_1":0.0014,
+"any":0.0014
 },
 "mip":0.0
 },
@@ -112,14 +112,14 @@
 "percentiles":{
 "ts":96,
 "usage100":26,
-"ft_pct":47,
+"ft_pct":48,
 "fg3a_rate":9,
 "fta_rate":88,
 "ast100":8,
-"tov100":60,
-"dreb100":92,
+"tov100":59,
+"dreb100":91,
 "oreb100":89,
-"blk100":92,
+"blk100":91,
 "stl100":6
 },
 "team_name":"Suns",
@@ -137,7 +137,7 @@
 "id":"4017837",
 "name":"Ivica Zubac",
 "season":2021,
-"similarity":35,
+"similarity":38,
 "seasons":[
 {
 "season":2020,
@@ -169,7 +169,7 @@
 "id":"4433621",
 "name":"Jalen Duren",
 "season":2023,
-"similarity":30,
+"similarity":33,
 "seasons":[
 {
 "season":2023,
@@ -197,7 +197,7 @@
 "id":"4066328",
 "name":"Jarrett Allen",
 "season":2018,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2018,
@@ -225,7 +225,7 @@
 "id":"4432808",
 "name":"James Wiseman",
 "season":2024,
-"similarity":22,
+"similarity":24,
 "seasons":[
 {
 "season":2023,
@@ -253,7 +253,7 @@
 "id":"4600663",
 "name":"Zach Edey",
 "season":2025,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2025,
@@ -273,7 +273,7 @@
 "id":"4397077",
 "name":"Jaxson Hayes",
 "season":2022,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2021,

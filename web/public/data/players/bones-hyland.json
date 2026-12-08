@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"4592492",
@@ -60,10 +60,10 @@
 "proj_war":[
 2.1,
 4.4,
-7.1
+7.0
 ],
 "proj_gp":[
-51,
+52,
 73,
 82
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.049,
-"any":0.049
+"team_1":0.0483,
+"any":0.0483
 },
 "mip":0.0
 },
@@ -116,9 +116,9 @@
 "fg3a_rate":81,
 "fta_rate":34,
 "ast100":91,
-"tov100":78,
-"dreb100":19,
-"oreb100":23,
+"tov100":79,
+"dreb100":20,
+"oreb100":22,
 "blk100":57,
 "stl100":87
 },
@@ -161,7 +161,7 @@
 "id":"3975",
 "name":"Stephen Curry",
 "season":2017,
-"similarity":46,
+"similarity":48,
 "seasons":[
 {
 "season":2016,
@@ -193,7 +193,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2017,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2016,
@@ -225,7 +225,7 @@
 "id":"3908809",
 "name":"Donovan Mitchell",
 "season":2024,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2023,
@@ -253,7 +253,7 @@
 "id":"4431678",
 "name":"Tyrese Maxey",
 "season":2026,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2025,
@@ -273,7 +273,7 @@
 "id":"4396993",
 "name":"Tyrese Haliburton",
 "season":2025,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2024,
@@ -285,7 +285,7 @@
 },
 {
 "season":2027,
-"war":1.1
+"war":1.4
 }
 ]
 },
@@ -293,7 +293,7 @@
 "id":"6442",
 "name":"Kyrie Irving",
 "season":2019,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2018,

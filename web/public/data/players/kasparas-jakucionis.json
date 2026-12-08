@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"5214640",
@@ -60,7 +60,7 @@
 "proj_war":[
 -0.9,
 0.4,
-1.8
+1.9
 ],
 "proj_gp":[
 32,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0003,
-"any":0.0003
+"team_1":0.0,
+"any":0.0
 },
 "mip":0.0
 },
@@ -112,15 +112,15 @@
 "percentiles":{
 "ts":62,
 "usage100":66,
-"ft_pct":76,
+"ft_pct":75,
 "fg3a_rate":71,
 "fta_rate":87,
-"ast100":87,
+"ast100":88,
 "tov100":89,
-"dreb100":27,
-"oreb100":57,
+"dreb100":26,
+"oreb100":56,
 "blk100":1,
-"stl100":69
+"stl100":68
 },
 "team_name":"Bucks",
 "team_color":"#00471B",
@@ -137,7 +137,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2023,
-"similarity":31,
+"similarity":34,
 "seasons":[
 {
 "season":2022,
@@ -165,7 +165,7 @@
 "id":"4683678",
 "name":"Scoot Henderson",
 "season":2025,
-"similarity":31,
+"similarity":33,
 "seasons":[
 {
 "season":2024,
@@ -189,7 +189,7 @@
 "id":"4845367",
 "name":"Stephon Castle",
 "season":2026,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2025,
@@ -209,7 +209,7 @@
 "id":"4433627",
 "name":"Keyonte George",
 "season":2025,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2024,
@@ -233,7 +233,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2023,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2022,
@@ -257,7 +257,7 @@
 },
 {
 "season":2027,
-"war":0.8
+"war":0.9
 }
 ]
 },
@@ -265,7 +265,7 @@
 "id":"4683766",
 "name":"Isaiah Collier",
 "season":2026,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2025,

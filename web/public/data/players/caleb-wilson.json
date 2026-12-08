@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"5095151",
@@ -58,22 +58,22 @@
 "impact_season":-2.4,
 "war":0.0,
 "proj_war":[
--2.5,
+-2.6,
 0.0,
-3.2
+3.0
 ],
 "proj_gp":[
-16,
-49,
+17,
+48,
 64
 ],
-"proj_ppg":15.7,
+"proj_ppg":15.6,
 "min":307,
-"games_left":61,
-"max_gp":71,
-"can_miss":6,
+"games_left":60,
+"max_gp":70,
+"can_miss":5,
 "ineligible_65":false,
-"p65":0.0338,
+"p65":0.0312,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-13"
@@ -81,32 +81,32 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
+"team_1":0.0001,
 "team_2":0.0001,
-"team_3":0.0002,
-"any":0.0003
+"team_3":0.0,
+"any":0.0002
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0011,
+"team_1":0.0005,
 "team_2":0.001,
-"any":0.0021
+"any":0.0015
 },
 "roy":0.0219,
 "all_rookie":{
-"team_1":0.2271,
-"team_2":0.3356,
-"any":0.5627
+"team_1":0.229,
+"team_2":0.3321,
+"any":0.5611
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0049,
-"any":0.0049
+"team_1":0.0045,
+"any":0.0045
 },
 "mip":0.0
 },
 "stocks100":4.0,
-"team_drtg":116.0,
+"team_drtg":116.3,
 "d_ppg":0.0,
 "d_impact":0.0,
 "bench_share":0.0,
@@ -116,14 +116,14 @@
 "ts":16,
 "usage100":88,
 "ft_pct":34,
-"fg3a_rate":42,
+"fg3a_rate":43,
 "fta_rate":51,
 "ast100":18,
-"tov100":82,
-"dreb100":61,
+"tov100":83,
+"dreb100":60,
 "oreb100":65,
 "blk100":72,
-"stl100":90
+"stl100":91
 },
 "team_name":"Bulls",
 "team_color":"#CE1141",
@@ -133,7 +133,7 @@
 "id":"4683771",
 "name":"Ronald Holland II",
 "season":2026,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2025,
@@ -153,7 +153,7 @@
 "id":"4395627",
 "name":"Cam Reddish",
 "season":2022,
-"similarity":24,
+"similarity":26,
 "seasons":[
 {
 "season":2021,
@@ -181,7 +181,7 @@
 "id":"4712849",
 "name":"Anthony Black",
 "season":2026,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2025,
@@ -201,7 +201,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2023,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2022,
@@ -233,7 +233,7 @@
 "id":"4433192",
 "name":"Tari Eason",
 "season":2023,
-"similarity":19,
+"similarity":20,
 "seasons":[
 {
 "season":2023,
@@ -261,7 +261,7 @@
 "id":"3907487",
 "name":"Marquese Chriss",
 "season":2017,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2017,

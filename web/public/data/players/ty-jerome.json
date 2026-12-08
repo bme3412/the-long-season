@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"4065733",
@@ -58,9 +58,9 @@
 "impact_season":2.7,
 "war":1.7,
 "proj_war":[
-2.4,
+2.3,
 5.2,
-8.6
+8.7
 ],
 "proj_gp":[
 43,
@@ -73,21 +73,24 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.5037,
-"injury":null,
-"awards":{
-"mvp":0.0011,
-"all_nba":{
-"team_1":0.0056,
-"team_2":0.0299,
-"team_3":0.0541,
-"any":0.0896
+"p65":0.5061,
+"injury":{
+"status":"Day-To-Day",
+"return_date":"2026-12-08"
 },
-"dpoy":0.0002,
+"awards":{
+"mvp":0.0004,
+"all_nba":{
+"team_1":0.0057,
+"team_2":0.0311,
+"team_3":0.0564,
+"any":0.0932
+},
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0066,
-"team_2":0.009,
-"any":0.0156
+"team_1":0.0055,
+"team_2":0.0097,
+"any":0.0152
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1326,
-"any":0.1326
+"team_1":0.1306,
+"any":0.1306
 },
 "mip":0.0
 },
@@ -110,17 +113,17 @@
 "rookie":false,
 "returning":false,
 "percentiles":{
-"ts":45,
+"ts":46,
 "usage100":96,
 "ft_pct":93,
-"fg3a_rate":35,
+"fg3a_rate":36,
 "fta_rate":42,
-"ast100":84,
+"ast100":85,
 "tov100":86,
-"dreb100":27,
+"dreb100":26,
 "oreb100":19,
 "blk100":13,
-"stl100":55
+"stl100":57
 },
 "team_name":"Grizzlies",
 "team_color":"#5D76A9",
@@ -173,7 +176,7 @@
 "id":"3983",
 "name":"Tyreke Evans",
 "season":2018,
-"similarity":52,
+"similarity":54,
 "seasons":[
 {
 "season":2017,
@@ -193,7 +196,7 @@
 "id":"6442",
 "name":"Kyrie Irving",
 "season":2022,
-"similarity":44,
+"similarity":46,
 "seasons":[
 {
 "season":2021,
@@ -221,7 +224,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2026,
-"similarity":41,
+"similarity":44,
 "seasons":[
 {
 "season":2025,
@@ -241,7 +244,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2020,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2019,
@@ -273,7 +276,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2019,
-"similarity":38,
+"similarity":41,
 "seasons":[
 {
 "season":2018,
@@ -305,7 +308,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2021,
-"similarity":38,
+"similarity":40,
 "seasons":[
 {
 "season":2020,

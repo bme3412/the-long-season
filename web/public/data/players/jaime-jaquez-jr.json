@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"4432848",
@@ -59,35 +59,35 @@
 "war":-0.1,
 "proj_war":[
 -2.7,
--0.1,
+-0.2,
 2.4
 ],
 "proj_gp":[
-45,
+46,
 69,
 79
 ],
-"proj_ppg":12.9,
+"proj_ppg":12.8,
 "min":602,
 "games_left":58,
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6299,
+"p65":0.6351,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
-"team_3":0.0005,
-"any":0.0005
+"team_2":0.0002,
+"team_3":0.0002,
+"any":0.0004
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0005,
-"team_2":0.0001,
-"any":0.0006
+"team_1":0.0003,
+"team_2":0.0008,
+"any":0.0011
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0026,
-"any":0.0026
+"team_1":0.0033,
+"any":0.0033
 },
-"mip":0.0002
+"mip":0.0001
 },
 "stocks100":1.3,
 "team_drtg":118.0,
@@ -111,16 +111,16 @@
 "returning":true,
 "percentiles":{
 "ts":44,
-"usage100":70,
+"usage100":71,
 "ft_pct":38,
 "fg3a_rate":33,
 "fta_rate":55,
-"ast100":57,
-"tov100":63,
-"dreb100":54,
+"ast100":58,
+"tov100":62,
+"dreb100":55,
 "oreb100":68,
 "blk100":6,
-"stl100":16
+"stl100":15
 },
 "team_name":"Bucks",
 "team_color":"#00471B",
@@ -149,7 +149,7 @@
 "id":"2488689",
 "name":"Sean Kilpatrick",
 "season":2017,
-"similarity":65,
+"similarity":66,
 "seasons":[
 {
 "season":2016,
@@ -169,7 +169,7 @@
 "id":"4395723",
 "name":"Keldon Johnson",
 "season":2024,
-"similarity":60,
+"similarity":62,
 "seasons":[
 {
 "season":2023,
@@ -197,7 +197,7 @@
 "id":"6588",
 "name":"Evan Fournier",
 "season":2017,
-"similarity":58,
+"similarity":60,
 "seasons":[
 {
 "season":2016,
@@ -229,7 +229,7 @@
 "id":"4277883",
 "name":"Jordan Nwora",
 "season":2023,
-"similarity":53,
+"similarity":55,
 "seasons":[
 {
 "season":2022,
@@ -249,7 +249,7 @@
 "id":"3915195",
 "name":"Shake Milton",
 "season":2021,
-"similarity":49,
+"similarity":51,
 "seasons":[
 {
 "season":2020,
@@ -281,7 +281,7 @@
 "id":"4065732",
 "name":"De'Andre Hunter",
 "season":2026,
-"similarity":48,
+"similarity":50,
 "seasons":[
 {
 "season":2025,

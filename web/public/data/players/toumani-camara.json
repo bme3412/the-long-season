@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"4431736",
@@ -58,13 +58,13 @@
 "impact_season":-0.1,
 "war":0.7,
 "proj_war":[
--0.9,
+-0.8,
 2.2,
-5.7
+5.6
 ],
 "proj_gp":[
-57,
-76,
+56,
+75,
 82
 ],
 "proj_ppg":12.9,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8012,
+"p65":0.8033,
 "injury":null,
 "awards":{
-"mvp":0.0004,
+"mvp":0.0001,
 "all_nba":{
 "team_1":0.0008,
-"team_2":0.0057,
-"team_3":0.0133,
-"any":0.0198
+"team_2":0.0046,
+"team_3":0.0157,
+"any":0.0211
 },
 "dpoy":0.0012,
 "all_def":{
-"team_1":0.0541,
-"team_2":0.0929,
-"any":0.147
+"team_1":0.0581,
+"team_2":0.0951,
+"any":0.1532
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0573,
-"any":0.0573
+"team_1":0.0593,
+"any":0.0593
 },
-"mip":0.0007
+"mip":0.001
 },
 "stocks100":2.3,
 "team_drtg":107.9,
@@ -114,11 +114,11 @@
 "usage100":28,
 "ft_pct":52,
 "fg3a_rate":89,
-"fta_rate":17,
+"fta_rate":18,
 "ast100":10,
 "tov100":23,
 "dreb100":30,
-"oreb100":53,
+"oreb100":51,
 "blk100":57,
 "stl100":42
 },
@@ -149,7 +149,7 @@
 "id":"2991155",
 "name":"Danuel House Jr.",
 "season":2020,
-"similarity":74,
+"similarity":75,
 "seasons":[
 {
 "season":2019,
@@ -181,7 +181,7 @@
 "id":"3899664",
 "name":"Simone Fontecchio",
 "season":2024,
-"similarity":68,
+"similarity":70,
 "seasons":[
 {
 "season":2023,
@@ -209,7 +209,7 @@
 "id":"2990962",
 "name":"Taurean Prince",
 "season":2022,
-"similarity":67,
+"similarity":69,
 "seasons":[
 {
 "season":2021,
@@ -241,7 +241,7 @@
 "id":"2578185",
 "name":"Dorian Finney-Smith",
 "season":2022,
-"similarity":66,
+"similarity":68,
 "seasons":[
 {
 "season":2021,
@@ -273,7 +273,7 @@
 "id":"4592479",
 "name":"Julian Champagnie",
 "season":2025,
-"similarity":64,
+"similarity":66,
 "seasons":[
 {
 "season":2024,
@@ -297,7 +297,7 @@
 "id":"4578893",
 "name":"Vit Krejci",
 "season":2026,
-"similarity":63,
+"similarity":65,
 "seasons":[
 {
 "season":2025,

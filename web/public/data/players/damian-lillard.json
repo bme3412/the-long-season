@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"6606",
@@ -58,12 +58,12 @@
 "impact_season":3.8,
 "war":1.7,
 "proj_war":[
-2.5,
-5.6,
-9.3
+2.6,
+5.7,
+9.5
 ],
 "proj_gp":[
-42,
+43,
 64,
 75
 ],
@@ -73,24 +73,24 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.4973,
+"p65":0.4987,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-10"
 },
 "awards":{
-"mvp":0.002,
+"mvp":0.0013,
 "all_nba":{
-"team_1":0.0094,
-"team_2":0.0391,
-"team_3":0.0698,
-"any":0.1183
+"team_1":0.0095,
+"team_2":0.0414,
+"team_3":0.0714,
+"any":0.1223
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0054,
-"team_2":0.007,
-"any":0.0124
+"team_1":0.0042,
+"team_2":0.0078,
+"any":0.012
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2359,
-"any":0.2359
+"team_1":0.2421,
+"any":0.2421
 },
 "mip":0.0
 },
@@ -119,11 +119,11 @@
 "fg3a_rate":79,
 "fta_rate":88,
 "ast100":74,
-"tov100":69,
+"tov100":68,
 "dreb100":24,
 "oreb100":6,
 "blk100":13,
-"stl100":16
+"stl100":15
 },
 "team_name":"Trail Blazers",
 "team_color":"#E03A3E",
@@ -200,7 +200,7 @@
 "id":"3975",
 "name":"Stephen Curry",
 "season":2024,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2023,
@@ -220,7 +220,7 @@
 },
 {
 "season":2027,
-"war":2.4
+"war":2.8
 }
 ]
 },
@@ -228,7 +228,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2020,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2019,
@@ -260,7 +260,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2026,
-"similarity":11,
+"similarity":13,
 "seasons":[
 {
 "season":2025,
@@ -280,7 +280,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2023,
-"similarity":10,
+"similarity":11,
 "seasons":[
 {
 "season":2022,
@@ -304,7 +304,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2017,
-"similarity":9,
+"similarity":10,
 "seasons":[
 {
 "season":2016,
@@ -336,7 +336,7 @@
 "id":"3024",
 "name":"JJ Redick",
 "season":2018,
-"similarity":8,
+"similarity":10,
 "seasons":[
 {
 "season":2017,

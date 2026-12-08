@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"5241364",
@@ -63,7 +63,7 @@
 4.2
 ],
 "proj_gp":[
-51,
+52,
 73,
 82
 ],
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0029,
+"roy":0.0035,
 "all_rookie":{
-"team_1":0.1469,
-"team_2":0.3479,
-"any":0.4948
+"team_1":0.1455,
+"team_2":0.3406,
+"any":0.4861
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0048,
-"any":0.0048
+"team_1":0.0066,
+"any":0.0066
 },
 "mip":0.0
 },
@@ -112,15 +112,15 @@
 "percentiles":{
 "ts":78,
 "usage100":24,
-"ft_pct":88,
+"ft_pct":87,
 "fg3a_rate":89,
 "fta_rate":14,
-"ast100":35,
+"ast100":36,
 "tov100":5,
 "dreb100":14,
-"oreb100":1,
-"blk100":21,
-"stl100":69
+"oreb100":0,
+"blk100":20,
+"stl100":68
 },
 "team_name":"Thunder",
 "team_color":"#007AC1",
@@ -130,7 +130,7 @@
 "id":"4395702",
 "name":"Isaiah Joe",
 "season":2023,
-"similarity":64,
+"similarity":66,
 "seasons":[
 {
 "season":2022,
@@ -162,7 +162,7 @@
 "id":"4431823",
 "name":"Miles McBride",
 "season":2024,
-"similarity":64,
+"similarity":66,
 "seasons":[
 {
 "season":2023,
@@ -190,7 +190,7 @@
 "id":"4066372",
 "name":"Kevin Huerter",
 "season":2023,
-"similarity":41,
+"similarity":44,
 "seasons":[
 {
 "season":2022,
@@ -222,7 +222,7 @@
 "id":"3907822",
 "name":"Malik Beasley",
 "season":2019,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2018,
@@ -254,7 +254,7 @@
 "id":"4397688",
 "name":"Trey Murphy III",
 "season":2023,
-"similarity":33,
+"similarity":36,
 "seasons":[
 {
 "season":2022,
@@ -286,7 +286,7 @@
 "id":"4277843",
 "name":"Gary Trent Jr.",
 "season":2025,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2024,

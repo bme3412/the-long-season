@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"5160992",
@@ -59,11 +59,11 @@
 "war":0.5,
 "proj_war":[
 -1.0,
-1.6,
+1.5,
 4.4
 ],
 "proj_gp":[
-56,
+55,
 75,
 81
 ],
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.7718,
+"p65":0.7764,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0002,
-"team_3":0.0005,
-"any":0.0008
+"team_1":0.0,
+"team_2":0.0003,
+"team_3":0.0002,
+"any":0.0005
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0035,
+"team_1":0.0034,
 "team_2":0.0074,
-"any":0.0109
+"any":0.0108
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0037,
-"any":0.0037
+"team_1":0.0041,
+"any":0.0041
 },
-"mip":0.0001
+"mip":0.0002
 },
 "stocks100":3.4,
 "team_drtg":115.8,
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":69,
+"ts":68,
 "usage100":24,
-"ft_pct":18,
+"ft_pct":19,
 "fg3a_rate":41,
-"fta_rate":47,
+"fta_rate":46,
 "ast100":18,
-"tov100":27,
-"dreb100":83,
+"tov100":28,
+"dreb100":82,
 "oreb100":68,
-"blk100":90,
-"stl100":36
+"blk100":89,
+"stl100":37
 },
 "team_name":"Wizards",
 "team_color":"#002B5C",
@@ -143,7 +143,7 @@
 "id":"4593125",
 "name":"Santi Aldama",
 "season":2023,
-"similarity":58,
+"similarity":60,
 "seasons":[
 {
 "season":2022,
@@ -175,7 +175,7 @@
 "id":"4432639",
 "name":"Jabari Smith Jr.",
 "season":2024,
-"similarity":48,
+"similarity":50,
 "seasons":[
 {
 "season":2023,
@@ -203,7 +203,7 @@
 "id":"4065654",
 "name":"Jonathan Isaac",
 "season":2019,
-"similarity":42,
+"similarity":44,
 "seasons":[
 {
 "season":2018,
@@ -227,7 +227,7 @@
 "id":"4396971",
 "name":"Naz Reid",
 "season":2021,
-"similarity":32,
+"similarity":34,
 "seasons":[
 {
 "season":2020,
@@ -259,7 +259,7 @@
 "id":"2490089",
 "name":"Mike Muscala",
 "season":2017,
-"similarity":32,
+"similarity":34,
 "seasons":[
 {
 "season":2016,
@@ -291,7 +291,7 @@
 "id":"4277964",
 "name":"Xavier Tillman",
 "season":2021,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2021,

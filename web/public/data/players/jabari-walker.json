@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"4432446",
@@ -59,11 +59,11 @@
 "war":0.2,
 "proj_war":[
 -0.9,
-0.7,
-2.6
+0.6,
+2.5
 ],
 "proj_gp":[
-44,
+43,
 62,
 76
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.001,
-"any":0.001
+"team_1":0.0014,
+"any":0.0014
 },
 "mip":0.0
 },
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":46,
-"usage100":36,
-"ft_pct":14,
-"fg3a_rate":31,
+"ts":47,
+"usage100":37,
+"ft_pct":16,
+"fg3a_rate":32,
 "fta_rate":67,
 "ast100":18,
 "tov100":10,
-"dreb100":90,
-"oreb100":87,
+"dreb100":89,
+"oreb100":86,
 "blk100":6,
-"stl100":22
+"stl100":21
 },
 "team_name":"76ers",
 "team_color":"#006BB6",
@@ -155,7 +155,7 @@
 "id":"3062679",
 "name":"Josh Hart",
 "season":2021,
-"similarity":43,
+"similarity":45,
 "seasons":[
 {
 "season":2020,
@@ -187,7 +187,7 @@
 "id":"6578",
 "name":"Harrison Barnes",
 "season":2015,
-"similarity":42,
+"similarity":45,
 "seasons":[
 {
 "season":2015,
@@ -215,7 +215,7 @@
 "id":"4278031",
 "name":"Oshae Brissett",
 "season":2022,
-"similarity":42,
+"similarity":44,
 "seasons":[
 {
 "season":2021,
@@ -243,7 +243,7 @@
 "id":"4397136",
 "name":"Saddiq Bey",
 "season":2024,
-"similarity":40,
+"similarity":43,
 "seasons":[
 {
 "season":2023,
@@ -259,7 +259,7 @@
 },
 {
 "season":2027,
-"war":1.6
+"war":1.5
 }
 ]
 },
@@ -267,7 +267,7 @@
 "id":"3907823",
 "name":"Terance Mann",
 "season":2021,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2020,
@@ -299,7 +299,7 @@
 "id":"6440",
 "name":"Tobias Harris",
 "season":2016,
-"similarity":36,
+"similarity":38,
 "seasons":[
 {
 "season":2015,

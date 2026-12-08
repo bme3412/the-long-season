@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"4397183",
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.7895,
+"p65":0.7962,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0003,
-"team_2":0.004,
-"team_3":0.0087,
-"any":0.013
+"team_1":0.0007,
+"team_2":0.0032,
+"team_3":0.0088,
+"any":0.0127
 },
 "dpoy":0.0001,
 "all_def":{
-"team_1":0.0064,
-"team_2":0.0105,
-"any":0.0169
+"team_1":0.0055,
+"team_2":0.0095,
+"any":0.015
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0506,
+"smoy":0.0415,
 "all_star":{
-"team_1":0.0315,
-"any":0.0315
+"team_1":0.0298,
+"any":0.0298
 },
-"mip":0.0076
+"mip":0.0083
 },
 "stocks100":2.1,
 "team_drtg":107.9,
@@ -111,16 +111,16 @@
 "returning":true,
 "percentiles":{
 "ts":55,
-"usage100":71,
-"ft_pct":12,
+"usage100":72,
+"ft_pct":14,
 "fg3a_rate":74,
 "fta_rate":5,
 "ast100":47,
 "tov100":49,
-"dreb100":41,
+"dreb100":42,
 "oreb100":19,
-"blk100":30,
-"stl100":49
+"blk100":31,
+"stl100":48
 },
 "team_name":"Hawks",
 "team_color":"#C8102E",
@@ -161,7 +161,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2020,
-"similarity":72,
+"similarity":74,
 "seasons":[
 {
 "season":2019,
@@ -193,7 +193,7 @@
 "id":"3056247",
 "name":"Kendrick Nunn",
 "season":2021,
-"similarity":62,
+"similarity":64,
 "seasons":[
 {
 "season":2020,
@@ -213,7 +213,7 @@
 "id":"2990984",
 "name":"Buddy Hield",
 "season":2020,
-"similarity":60,
+"similarity":62,
 "seasons":[
 {
 "season":2019,
@@ -245,7 +245,7 @@
 "id":"6475",
 "name":"Klay Thompson",
 "season":2018,
-"similarity":57,
+"similarity":59,
 "seasons":[
 {
 "season":2017,
@@ -269,7 +269,7 @@
 "id":"6588",
 "name":"Evan Fournier",
 "season":2022,
-"similarity":56,
+"similarity":58,
 "seasons":[
 {
 "season":2021,
@@ -293,7 +293,7 @@
 "id":"4351851",
 "name":"Anfernee Simons",
 "season":2026,
-"similarity":54,
+"similarity":56,
 "seasons":[
 {
 "season":2025,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"3062679",
@@ -58,13 +58,13 @@
 "impact_season":0.8,
 "war":1.1,
 "proj_war":[
-0.8,
+0.7,
 3.4,
 7.0
 ],
 "proj_gp":[
 42,
-64,
+65,
 75
 ],
 "proj_ppg":9.5,
@@ -73,21 +73,21 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.4953,
+"p65":0.5017,
 "injury":null,
 "awards":{
 "mvp":0.0001,
 "all_nba":{
-"team_1":0.0007,
-"team_2":0.0026,
-"team_3":0.0052,
-"any":0.0085
+"team_1":0.0001,
+"team_2":0.0019,
+"team_3":0.0049,
+"any":0.0069
 },
-"dpoy":0.0005,
+"dpoy":0.0002,
 "all_def":{
-"team_1":0.0151,
-"team_2":0.0214,
-"any":0.0365
+"team_1":0.0118,
+"team_2":0.0255,
+"any":0.0373
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0245,
-"any":0.0245
+"team_1":0.0207,
+"any":0.0207
 },
-"mip":0.0003
+"mip":0.0001
 },
 "stocks100":2.6,
 "team_drtg":108.9,
@@ -111,15 +111,15 @@
 "returning":true,
 "percentiles":{
 "ts":5,
-"usage100":14,
-"ft_pct":6,
+"usage100":15,
+"ft_pct":7,
 "fg3a_rate":75,
 "fta_rate":17,
 "ast100":78,
-"tov100":34,
+"tov100":33,
 "dreb100":86,
 "oreb100":30,
-"blk100":21,
+"blk100":20,
 "stl100":80
 },
 "team_name":"Knicks",
@@ -185,7 +185,7 @@
 "id":"3033",
 "name":"P.J. Tucker",
 "season":2016,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2015,
@@ -217,7 +217,7 @@
 "id":"3138161",
 "name":"Cody Martin",
 "season":2025,
-"similarity":24,
+"similarity":26,
 "seasons":[
 {
 "season":2024,
@@ -237,7 +237,7 @@
 "id":"2426",
 "name":"Trevor Ariza",
 "season":2019,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2018,
@@ -265,7 +265,7 @@
 "id":"3964",
 "name":"Patrick Beverley",
 "season":2020,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2019,
@@ -297,7 +297,7 @@
 "id":"2386",
 "name":"Andre Iguodala",
 "season":2016,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2015,
@@ -329,7 +329,7 @@
 "id":"6446",
 "name":"Cory Joseph",
 "season":2019,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2018,

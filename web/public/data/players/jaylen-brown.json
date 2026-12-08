@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"3917376",
@@ -60,11 +60,11 @@
 "proj_war":[
 -1.1,
 1.6,
-4.9
+5.0
 ],
 "proj_gp":[
 40,
-62,
+61,
 72
 ],
 "proj_ppg":17.4,
@@ -73,24 +73,24 @@
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.333,
+"p65":0.3321,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-10"
 },
 "awards":{
-"mvp":0.0003,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0021,
-"team_2":0.0114,
-"team_3":0.0222,
+"team_1":0.002,
+"team_2":0.0117,
+"team_3":0.022,
 "any":0.0357
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0057,
-"team_2":0.0101,
-"any":0.0158
+"team_1":0.0052,
+"team_2":0.0084,
+"any":0.0136
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1186,
-"any":0.1186
+"team_1":0.1194,
+"any":0.1194
 },
 "mip":0.0
 },
@@ -115,15 +115,15 @@
 "percentiles":{
 "ts":53,
 "usage100":85,
-"ft_pct":24,
+"ft_pct":25,
 "fg3a_rate":20,
 "fta_rate":71,
-"ast100":57,
+"ast100":58,
 "tov100":65,
-"dreb100":59,
+"dreb100":58,
 "oreb100":55,
 "blk100":37,
-"stl100":63
+"stl100":62
 },
 "team_name":"76ers",
 "team_color":"#006BB6",
@@ -194,7 +194,7 @@
 "id":"3149673",
 "name":"Pascal Siakam",
 "season":2026,
-"similarity":71,
+"similarity":73,
 "seasons":[
 {
 "season":2025,
@@ -206,7 +206,7 @@
 },
 {
 "season":2027,
-"war":1.4
+"war":1.6
 }
 ]
 },
@@ -214,7 +214,7 @@
 "id":"4249",
 "name":"Gordon Hayward",
 "season":2021,
-"similarity":64,
+"similarity":66,
 "seasons":[
 {
 "season":2020,
@@ -242,7 +242,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2025,
-"similarity":51,
+"similarity":53,
 "seasons":[
 {
 "season":2024,
@@ -266,7 +266,7 @@
 "id":"1975",
 "name":"Carmelo Anthony",
 "season":2017,
-"similarity":45,
+"similarity":47,
 "seasons":[
 {
 "season":2016,
@@ -298,7 +298,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2024,
-"similarity":44,
+"similarity":46,
 "seasons":[
 {
 "season":2023,
@@ -326,7 +326,7 @@
 "id":"3005",
 "name":"Rudy Gay",
 "season":2015,
-"similarity":43,
+"similarity":45,
 "seasons":[
 {
 "season":2015,

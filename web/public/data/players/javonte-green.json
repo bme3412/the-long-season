@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"2596112",
@@ -59,15 +59,15 @@
 "war":0.9,
 "proj_war":[
 0.9,
-2.9,
-5.6
+3.0,
+5.7
 ],
 "proj_gp":[
-50,
+53,
 73,
 82
 ],
-"proj_ppg":7.2,
+"proj_ppg":7.3,
 "min":406,
 "games_left":60,
 "max_gp":72,
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0101,
-"any":0.0101
+"team_1":0.0105,
+"any":0.0105
 },
 "mip":0.0
 },
@@ -113,15 +113,15 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":53,
+"ts":54,
 "usage100":20,
 "ft_pct":91,
 "fg3a_rate":90,
 "fta_rate":50,
 "ast100":1,
 "tov100":0,
-"dreb100":54,
-"oreb100":37,
+"dreb100":55,
+"oreb100":36,
 "blk100":37,
 "stl100":88
 },
@@ -176,7 +176,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2022,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2021,
@@ -204,7 +204,7 @@
 "id":"2426",
 "name":"Trevor Ariza",
 "season":2017,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2016,
@@ -236,7 +236,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2020,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2019,
@@ -268,7 +268,7 @@
 "id":"3970",
 "name":"DeMarre Carroll",
 "season":2017,
-"similarity":24,
+"similarity":26,
 "seasons":[
 {
 "season":2016,
@@ -296,7 +296,7 @@
 "id":"3988",
 "name":"Danny Green",
 "season":2020,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2019,
@@ -328,7 +328,7 @@
 "id":"3981",
 "name":"Wayne Ellington",
 "season":2019,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2018,

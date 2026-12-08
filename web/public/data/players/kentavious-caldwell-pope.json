@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"2581018",
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.4163,
+"p65":0.4309,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0003,
-"team_3":0.0007,
-"any":0.001
+"team_2":0.0002,
+"team_3":0.0004,
+"any":0.0006
 },
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0012,
-"team_2":0.0034,
-"any":0.0046
+"team_2":0.003,
+"any":0.0042
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0006,
+"smoy":0.0002,
 "all_star":{
-"team_1":0.0055,
-"any":0.0055
+"team_1":0.0065,
+"any":0.0065
 },
-"mip":0.0002
+"mip":0.0001
 },
 "stocks100":2.2,
 "team_drtg":111.3,
@@ -110,15 +110,15 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":74,
+"ts":73,
 "usage100":1,
-"ft_pct":71,
+"ft_pct":72,
 "fg3a_rate":87,
-"fta_rate":10,
+"fta_rate":11,
 "ast100":24,
 "tov100":4,
-"dreb100":19,
-"oreb100":23,
+"dreb100":20,
+"oreb100":22,
 "blk100":44,
 "stl100":42
 },
@@ -203,7 +203,7 @@
 "id":"2578185",
 "name":"Dorian Finney-Smith",
 "season":2025,
-"similarity":64,
+"similarity":66,
 "seasons":[
 {
 "season":2024,
@@ -227,7 +227,7 @@
 "id":"2990962",
 "name":"Taurean Prince",
 "season":2025,
-"similarity":51,
+"similarity":53,
 "seasons":[
 {
 "season":2024,
@@ -251,7 +251,7 @@
 "id":"3201",
 "name":"Jared Dudley",
 "season":2019,
-"similarity":50,
+"similarity":52,
 "seasons":[
 {
 "season":2018,
@@ -275,7 +275,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2024,
-"similarity":50,
+"similarity":52,
 "seasons":[
 {
 "season":2023,
@@ -295,7 +295,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2021,
-"similarity":49,
+"similarity":51,
 "seasons":[
 {
 "season":2020,
@@ -323,7 +323,7 @@
 "id":"3416",
 "name":"Nicolas Batum",
 "season":2024,
-"similarity":48,
+"similarity":51,
 "seasons":[
 {
 "season":2023,

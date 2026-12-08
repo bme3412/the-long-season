@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"4066320",
@@ -60,11 +60,11 @@
 "proj_war":[
 0.9,
 4.1,
-8.1
+8.2
 ],
 "proj_gp":[
-55,
-75,
+54,
+74,
 81
 ],
 "proj_ppg":16.7,
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.7766,
+"p65":0.7687,
 "injury":null,
 "awards":{
-"mvp":0.0009,
+"mvp":0.0007,
 "all_nba":{
-"team_1":0.0044,
-"team_2":0.0258,
-"team_3":0.0457,
-"any":0.0759
+"team_1":0.0069,
+"team_2":0.0257,
+"team_3":0.0453,
+"any":0.0779
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0156,
-"team_2":0.0274,
-"any":0.043
+"team_1":0.015,
+"team_2":0.0302,
+"any":0.0452
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1563,
-"any":0.1563
+"team_1":0.1566,
+"any":0.1566
 },
-"mip":0.0008
+"mip":0.0012
 },
 "stocks100":2.2,
 "team_drtg":111.5,
@@ -112,15 +112,15 @@
 "percentiles":{
 "ts":65,
 "usage100":73,
-"ft_pct":78,
+"ft_pct":79,
 "fg3a_rate":87,
 "fta_rate":25,
-"ast100":48,
-"tov100":54,
+"ast100":49,
+"tov100":53,
 "dreb100":23,
 "oreb100":17,
 "blk100":37,
-"stl100":49
+"stl100":48
 },
 "team_name":"Magic",
 "team_color":"#0077C0",
@@ -167,7 +167,7 @@
 "id":"6588",
 "name":"Evan Fournier",
 "season":2021,
-"similarity":66,
+"similarity":68,
 "seasons":[
 {
 "season":2020,
@@ -195,7 +195,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2020,
-"similarity":65,
+"similarity":66,
 "seasons":[
 {
 "season":2019,
@@ -227,7 +227,7 @@
 "id":"4278039",
 "name":"Nickeil Alexander-Walker",
 "season":2026,
-"similarity":60,
+"similarity":62,
 "seasons":[
 {
 "season":2025,
@@ -247,7 +247,7 @@
 "id":"2990984",
 "name":"Buddy Hield",
 "season":2023,
-"similarity":60,
+"similarity":62,
 "seasons":[
 {
 "season":2022,
@@ -279,7 +279,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2020,
-"similarity":54,
+"similarity":56,
 "seasons":[
 {
 "season":2019,
@@ -311,7 +311,7 @@
 "id":"3157465",
 "name":"Duncan Robinson",
 "season":2024,
-"similarity":52,
+"similarity":54,
 "seasons":[
 {
 "season":2023,

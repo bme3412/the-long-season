@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"3138196",
@@ -58,12 +58,12 @@
 "impact_season":-1.0,
 "war":0.6,
 "proj_war":[
--0.8,
+-0.9,
 2.0,
 5.4
 ],
 "proj_gp":[
-45,
+47,
 69,
 77
 ],
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.4589,
+"p65":0.4657,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0004,
-"team_2":0.0021,
-"team_3":0.0034,
-"any":0.0059
+"team_1":0.0,
+"team_2":0.0019,
+"team_3":0.0049,
+"any":0.0068
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0029,
-"team_2":0.0048,
-"any":0.0077
+"team_1":0.0025,
+"team_2":0.0056,
+"any":0.0081
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0193,
-"any":0.0193
+"team_1":0.016,
+"any":0.016
 },
-"mip":0.0008
+"mip":0.0007
 },
 "stocks100":2.3,
 "team_drtg":114.0,
@@ -111,16 +111,16 @@
 "returning":true,
 "percentiles":{
 "ts":41,
-"usage100":45,
-"ft_pct":54,
-"fg3a_rate":72,
-"fta_rate":28,
-"ast100":42,
-"tov100":34,
+"usage100":46,
+"ft_pct":55,
+"fg3a_rate":73,
+"fta_rate":27,
+"ast100":43,
+"tov100":33,
 "dreb100":24,
-"oreb100":23,
+"oreb100":22,
 "blk100":6,
-"stl100":77
+"stl100":78
 },
 "team_name":"Nuggets",
 "team_color":"#0E2240",
@@ -173,7 +173,7 @@
 "id":"2581190",
 "name":"Josh Richardson",
 "season":2023,
-"similarity":58,
+"similarity":60,
 "seasons":[
 {
 "season":2022,
@@ -197,7 +197,7 @@
 "id":"4032",
 "name":"Wesley Matthews",
 "season":2018,
-"similarity":57,
+"similarity":59,
 "seasons":[
 {
 "season":2017,
@@ -229,7 +229,7 @@
 "id":"3133603",
 "name":"Kelly Oubre Jr.",
 "season":2026,
-"similarity":54,
+"similarity":56,
 "seasons":[
 {
 "season":2025,
@@ -241,7 +241,7 @@
 },
 {
 "season":2027,
-"war":0.9
+"war":1.0
 }
 ]
 },
@@ -249,7 +249,7 @@
 "id":"2581018",
 "name":"Kentavious Caldwell-Pope",
 "season":2022,
-"similarity":49,
+"similarity":52,
 "seasons":[
 {
 "season":2021,
@@ -281,7 +281,7 @@
 "id":"6588",
 "name":"Evan Fournier",
 "season":2022,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2021,
@@ -305,7 +305,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2019,
-"similarity":46,
+"similarity":48,
 "seasons":[
 {
 "season":2019,

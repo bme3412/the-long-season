@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"3147657",
@@ -59,12 +59,12 @@
 "war":0.7,
 "proj_war":[
 -0.6,
-2.3,
-5.8
+2.2,
+5.6
 ],
 "proj_gp":[
-56,
-76,
+57,
+75,
 82
 ],
 "proj_ppg":10.6,
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.5422,
+"p65":0.5288,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
 "team_1":0.0001,
-"team_2":0.0014,
-"team_3":0.005,
-"any":0.0065
+"team_2":0.002,
+"team_3":0.0043,
+"any":0.0064
 },
-"dpoy":0.0,
+"dpoy":0.0004,
 "all_def":{
-"team_1":0.0108,
-"team_2":0.0204,
-"any":0.0312
+"team_1":0.0116,
+"team_2":0.0208,
+"any":0.0324
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0277,
-"any":0.0277
+"team_1":0.0239,
+"any":0.0239
 },
 "mip":0.0
 },
@@ -116,11 +116,11 @@
 "fg3a_rate":43,
 "fta_rate":1,
 "ast100":56,
-"tov100":34,
-"dreb100":27,
+"tov100":33,
+"dreb100":26,
 "oreb100":41,
 "blk100":61,
-"stl100":63
+"stl100":62
 },
 "team_name":"Knicks",
 "team_color":"#006BB6",
@@ -179,7 +179,7 @@
 "id":"4023",
 "name":"Garrett Temple",
 "season":2018,
-"similarity":60,
+"similarity":62,
 "seasons":[
 {
 "season":2017,
@@ -211,7 +211,7 @@
 "id":"4032",
 "name":"Wesley Matthews",
 "season":2018,
-"similarity":45,
+"similarity":47,
 "seasons":[
 {
 "season":2017,
@@ -243,7 +243,7 @@
 "id":"6468",
 "name":"Iman Shumpert",
 "season":2019,
-"similarity":44,
+"similarity":46,
 "seasons":[
 {
 "season":2018,
@@ -267,7 +267,7 @@
 "id":"6460",
 "name":"E'Twaun Moore",
 "season":2020,
-"similarity":43,
+"similarity":45,
 "seasons":[
 {
 "season":2019,
@@ -287,7 +287,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2019,
-"similarity":42,
+"similarity":44,
 "seasons":[
 {
 "season":2019,
@@ -315,7 +315,7 @@
 "id":"3999",
 "name":"James Johnson",
 "season":2019,
-"similarity":41,
+"similarity":43,
 "seasons":[
 {
 "season":2018,

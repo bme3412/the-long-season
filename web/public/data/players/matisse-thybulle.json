@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"3907498",
@@ -63,7 +63,7 @@
 7.6
 ],
 "proj_gp":[
-56,
+57,
 76,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.7258,
+"p65":0.7365,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0003,
-"team_2":0.002,
-"team_3":0.0052,
-"any":0.0075
+"team_1":0.0005,
+"team_2":0.0038,
+"team_3":0.0087,
+"any":0.013
 },
-"dpoy":0.001,
+"dpoy":0.0013,
 "all_def":{
-"team_1":0.0827,
-"team_2":0.1329,
-"any":0.2156
+"team_1":0.0889,
+"team_2":0.1337,
+"any":0.2226
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0228,
-"any":0.0228
+"team_1":0.0305,
+"any":0.0305
 },
 "mip":0.0
 },
@@ -110,16 +110,16 @@
 "rookie":false,
 "returning":false,
 "percentiles":{
-"ts":69,
+"ts":68,
 "usage100":7,
-"ft_pct":71,
+"ft_pct":72,
 "fg3a_rate":95,
 "fta_rate":8,
 "ast100":3,
-"tov100":27,
+"tov100":28,
 "dreb100":14,
 "oreb100":19,
-"blk100":87,
+"blk100":86,
 "stl100":100
 },
 "team_name":"Lakers",
@@ -173,7 +173,7 @@
 "id":"2991350",
 "name":"Alex Caruso",
 "season":2025,
-"similarity":8,
+"similarity":9,
 "seasons":[
 {
 "season":2024,
@@ -197,7 +197,7 @@
 "id":"3134932",
 "name":"John Konchar",
 "season":2026,
-"similarity":6,
+"similarity":7,
 "seasons":[
 {
 "season":2025,
@@ -245,7 +245,7 @@
 "id":"2596112",
 "name":"Javonte Green",
 "season":2026,
-"similarity":4,
+"similarity":5,
 "seasons":[
 {
 "season":2025,
@@ -265,7 +265,7 @@
 "id":"2991139",
 "name":"Kris Dunn",
 "season":2025,
-"similarity":4,
+"similarity":5,
 "seasons":[
 {
 "season":2024,
@@ -289,7 +289,7 @@
 "id":"4702177",
 "name":"Keon Ellis",
 "season":2025,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2024,
@@ -305,7 +305,7 @@
 },
 {
 "season":2027,
-"war":0.3
+"war":0.4
 }
 ]
 }

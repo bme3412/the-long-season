@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"6583",
@@ -58,9 +58,9 @@
 "impact_season":3.1,
 "war":2.1,
 "proj_war":[
-3.4,
+3.3,
 6.9,
-11.1
+11.2
 ],
 "proj_gp":[
 47,
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6387,
+"p65":0.6514,
 "injury":null,
 "awards":{
-"mvp":0.0007,
+"mvp":0.0011,
 "all_nba":{
-"team_1":0.0153,
-"team_2":0.0641,
-"team_3":0.0982,
-"any":0.1776
+"team_1":0.0184,
+"team_2":0.0731,
+"team_3":0.0959,
+"any":0.1874
 },
-"dpoy":0.0,
+"dpoy":0.0002,
 "all_def":{
-"team_1":0.0537,
-"team_2":0.0874,
-"any":0.1411
+"team_1":0.057,
+"team_2":0.0873,
+"any":0.1443
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.3328,
-"any":0.3328
+"team_1":0.331,
+"any":0.331
 },
-"mip":0.0093
+"mip":0.0112
 },
 "stocks100":3.4,
 "team_drtg":115.8,
@@ -112,15 +112,15 @@
 "percentiles":{
 "ts":66,
 "usage100":92,
-"ft_pct":62,
+"ft_pct":61,
 "fg3a_rate":11,
 "fta_rate":78,
-"ast100":29,
+"ast100":30,
 "tov100":45,
 "dreb100":94,
 "oreb100":81,
-"blk100":87,
-"stl100":49
+"blk100":86,
+"stl100":48
 },
 "team_name":"Wizards",
 "team_color":"#002B5C",
@@ -179,7 +179,7 @@
 "id":"2983",
 "name":"LaMarcus Aldridge",
 "season":2018,
-"similarity":42,
+"similarity":44,
 "seasons":[
 {
 "season":2017,
@@ -211,7 +211,7 @@
 "id":"1977",
 "name":"Chris Bosh",
 "season":2016,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2015,
@@ -227,7 +227,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2025,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2024,
@@ -251,7 +251,7 @@
 "id":"3206",
 "name":"Marc Gasol",
 "season":2017,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2016,
@@ -283,7 +283,7 @@
 "id":"996",
 "name":"Pau Gasol",
 "season":2017,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2016,
@@ -307,7 +307,7 @@
 "id":"3015",
 "name":"Paul Millsap",
 "season":2019,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2018,

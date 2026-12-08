@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"4431823",
@@ -63,7 +63,7 @@
 4.2
 ],
 "proj_gp":[
-45,
+44,
 63,
 77
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0025,
-"any":0.0025
+"team_1":0.0041,
+"any":0.0041
 },
 "mip":0.0
 },
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":48,
+"ts":49,
 "usage100":26,
 "ft_pct":51,
 "fg3a_rate":98,
 "fta_rate":5,
-"ast100":23,
-"tov100":3,
+"ast100":22,
+"tov100":2,
 "dreb100":7,
 "oreb100":26,
 "blk100":44,
-"stl100":55
+"stl100":57
 },
 "team_name":"Knicks",
 "team_color":"#006BB6",
@@ -161,7 +161,7 @@
 "id":"4066757",
 "name":"Sam Merrill",
 "season":2025,
-"similarity":61,
+"similarity":63,
 "seasons":[
 {
 "season":2024,
@@ -185,7 +185,7 @@
 "id":"4395702",
 "name":"Isaiah Joe",
 "season":2025,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2024,
@@ -209,7 +209,7 @@
 "id":"3135045",
 "name":"Grayson Allen",
 "season":2022,
-"similarity":45,
+"similarity":47,
 "seasons":[
 {
 "season":2021,
@@ -241,7 +241,7 @@
 "id":"4397020",
 "name":"Luguentz Dort",
 "season":2025,
-"similarity":41,
+"similarity":44,
 "seasons":[
 {
 "season":2024,
@@ -265,7 +265,7 @@
 "id":"3907822",
 "name":"Malik Beasley",
 "season":2022,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2021,
@@ -293,7 +293,7 @@
 "id":"2530572",
 "name":"Langston Galloway",
 "season":2020,
-"similarity":37,
+"similarity":39,
 "seasons":[
 {
 "season":2019,

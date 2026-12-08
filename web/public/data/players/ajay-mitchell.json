@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"4900671",
@@ -59,8 +59,8 @@
 "war":0.9,
 "proj_war":[
 0.2,
-2.9,
-6.3
+2.8,
+6.1
 ],
 "proj_gp":[
 48,
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6769,
+"p65":0.6714,
 "injury":null,
 "awards":{
 "mvp":0.0001,
 "all_nba":{
-"team_1":0.0009,
-"team_2":0.0084,
-"team_3":0.0189,
-"any":0.0282
+"team_1":0.0015,
+"team_2":0.0092,
+"team_3":0.0179,
+"any":0.0286
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0082,
-"team_2":0.0147,
-"any":0.0229
+"team_1":0.0094,
+"team_2":0.0146,
+"any":0.024
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0564,
-"any":0.0564
+"team_1":0.0543,
+"any":0.0543
 },
-"mip":0.0032
+"mip":0.0041
 },
 "stocks100":2.3,
 "team_drtg":110.5,
@@ -111,16 +111,16 @@
 "returning":true,
 "percentiles":{
 "ts":40,
-"usage100":82,
-"ft_pct":64,
-"fg3a_rate":16,
-"fta_rate":42,
+"usage100":83,
+"ft_pct":63,
+"fg3a_rate":15,
+"fta_rate":41,
 "ast100":72,
 "tov100":45,
 "dreb100":33,
 "oreb100":17,
-"blk100":30,
-"stl100":63
+"blk100":31,
+"stl100":62
 },
 "team_name":"Thunder",
 "team_color":"#007AC1",
@@ -143,7 +143,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2020,
-"similarity":63,
+"similarity":65,
 "seasons":[
 {
 "season":2019,
@@ -171,7 +171,7 @@
 "id":"2490149",
 "name":"CJ McCollum",
 "season":2016,
-"similarity":60,
+"similarity":62,
 "seasons":[
 {
 "season":2015,
@@ -203,7 +203,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2018,
-"similarity":60,
+"similarity":61,
 "seasons":[
 {
 "season":2017,
@@ -235,7 +235,7 @@
 "id":"4395630",
 "name":"Devin Vassell",
 "season":2024,
-"similarity":56,
+"similarity":58,
 "seasons":[
 {
 "season":2023,
@@ -263,7 +263,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2018,
-"similarity":54,
+"similarity":56,
 "seasons":[
 {
 "season":2017,
@@ -295,7 +295,7 @@
 "id":"3907497",
 "name":"Dejounte Murray",
 "season":2023,
-"similarity":52,
+"similarity":54,
 "seasons":[
 {
 "season":2022,
@@ -319,7 +319,7 @@
 },
 {
 "season":2027,
-"war":0.0
+"war":-0.0
 }
 ]
 }

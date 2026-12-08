@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"4278078",
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6321,
+"p65":0.6236,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0001,
-"team_2":0.0007,
-"team_3":0.002,
-"any":0.0028
+"team_2":0.0001,
+"team_3":0.0014,
+"any":0.0016
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0053,
-"team_2":0.0094,
-"any":0.0147
+"team_1":0.0048,
+"team_2":0.0087,
+"any":0.0135
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0122,
-"any":0.0122
+"team_1":0.0121,
+"any":0.0121
 },
-"mip":0.0006
+"mip":0.0001
 },
 "stocks100":2.4,
 "team_drtg":111.9,
@@ -116,11 +116,11 @@
 "fg3a_rate":75,
 "fta_rate":53,
 "ast100":3,
-"tov100":34,
-"dreb100":76,
+"tov100":33,
+"dreb100":75,
 "oreb100":65,
 "blk100":72,
-"stl100":16
+"stl100":15
 },
 "team_name":"Mavericks",
 "team_color":"#00538C",
@@ -173,7 +173,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2023,
-"similarity":56,
+"similarity":58,
 "seasons":[
 {
 "season":2022,
@@ -201,7 +201,7 @@
 "id":"6462",
 "name":"Marcus Morris Sr.",
 "season":2019,
-"similarity":56,
+"similarity":58,
 "seasons":[
 {
 "season":2018,
@@ -233,7 +233,7 @@
 "id":"2579321",
 "name":"James Ennis III",
 "season":2020,
-"similarity":53,
+"similarity":54,
 "seasons":[
 {
 "season":2019,
@@ -257,7 +257,7 @@
 "id":"2327577",
 "name":"JaMychal Green",
 "season":2021,
-"similarity":50,
+"similarity":52,
 "seasons":[
 {
 "season":2020,
@@ -281,7 +281,7 @@
 "id":"4066268",
 "name":"Duop Reath",
 "season":2024,
-"similarity":46,
+"similarity":48,
 "seasons":[
 {
 "season":2024,
@@ -305,7 +305,7 @@
 "id":"3899664",
 "name":"Simone Fontecchio",
 "season":2025,
-"similarity":45,
+"similarity":47,
 "seasons":[
 {
 "season":2024,

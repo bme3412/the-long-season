@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"4432158",
@@ -60,37 +60,37 @@
 "proj_war":[
 1.0,
 4.3,
-8.5
+8.4
 ],
 "proj_gp":[
 36,
 58,
 69
 ],
-"proj_ppg":14.6,
+"proj_ppg":14.7,
 "min":385,
 "games_left":59,
 "max_gp":71,
 "can_miss":6,
 "ineligible_65":false,
-"p65":0.2756,
+"p65":0.284,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-10"
 },
 "awards":{
-"mvp":0.0003,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0008,
-"team_2":0.005,
-"team_3":0.0114,
-"any":0.0172
+"team_1":0.0013,
+"team_2":0.0063,
+"team_3":0.012,
+"any":0.0196
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0065,
-"team_2":0.0096,
-"any":0.0161
+"team_1":0.0071,
+"team_2":0.0126,
+"any":0.0197
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0517,
-"any":0.0517
+"team_1":0.0558,
+"any":0.0558
 },
-"mip":0.0
+"mip":0.0003
 },
 "stocks100":2.5,
 "team_drtg":115.2,
@@ -113,14 +113,14 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":87,
+"ts":86,
 "usage100":53,
-"ft_pct":10,
+"ft_pct":11,
 "fg3a_rate":27,
 "fta_rate":72,
-"ast100":60,
+"ast100":61,
 "tov100":31,
-"dreb100":75,
+"dreb100":74,
 "oreb100":74,
 "blk100":81,
 "stl100":9
@@ -164,7 +164,7 @@
 "id":"4278355",
 "name":"Obi Toppin",
 "season":2022,
-"similarity":42,
+"similarity":44,
 "seasons":[
 {
 "season":2021,
@@ -196,7 +196,7 @@
 "id":"3908845",
 "name":"John Collins",
 "season":2022,
-"similarity":38,
+"similarity":40,
 "seasons":[
 {
 "season":2021,
@@ -228,7 +228,7 @@
 "id":"3934723",
 "name":"Thomas Bryant",
 "season":2020,
-"similarity":38,
+"similarity":40,
 "seasons":[
 {
 "season":2019,
@@ -260,7 +260,7 @@
 "id":"4277951",
 "name":"Luka Garza",
 "season":2026,
-"similarity":37,
+"similarity":40,
 "seasons":[
 {
 "season":2025,
@@ -280,7 +280,7 @@
 "id":"4277847",
 "name":"Wendell Carter Jr.",
 "season":2024,
-"similarity":37,
+"similarity":39,
 "seasons":[
 {
 "season":2023,
@@ -308,7 +308,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2023,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2022,

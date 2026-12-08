@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"4066757",
@@ -65,7 +65,7 @@
 "proj_gp":[
 39,
 63,
-74
+75
 ],
 "proj_ppg":8.6,
 "min":403,
@@ -73,20 +73,20 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.2496,
+"p65":0.2511,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0002,
-"team_3":0.0004,
-"any":0.0007
+"team_1":0.0,
+"team_2":0.0001,
+"team_3":0.0002,
+"any":0.0003
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0005,
-"team_2":0.0005,
+"team_1":0.0001,
+"team_2":0.0009,
 "any":0.001
 },
 "roy":0.0,
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.001,
+"smoy":0.0008,
 "all_star":{
-"team_1":0.0051,
-"any":0.0051
+"team_1":0.0048,
+"any":0.0048
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":2.5,
 "team_drtg":115.2,
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":53,
+"ts":54,
 "usage100":10,
 "ft_pct":80,
 "fg3a_rate":96,
@@ -118,9 +118,9 @@
 "ast100":45,
 "tov100":1,
 "dreb100":16,
-"oreb100":37,
-"blk100":30,
-"stl100":73
+"oreb100":36,
+"blk100":31,
+"stl100":74
 },
 "team_name":"Cavaliers",
 "team_color":"#860038",
@@ -167,7 +167,7 @@
 "id":"2999547",
 "name":"Gary Harris",
 "season":2024,
-"similarity":54,
+"similarity":56,
 "seasons":[
 {
 "season":2023,
@@ -191,7 +191,7 @@
 "id":"3981",
 "name":"Wayne Ellington",
 "season":2019,
-"similarity":48,
+"similarity":50,
 "seasons":[
 {
 "season":2018,
@@ -219,7 +219,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2020,
-"similarity":46,
+"similarity":48,
 "seasons":[
 {
 "season":2019,
@@ -251,7 +251,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2021,
-"similarity":44,
+"similarity":46,
 "seasons":[
 {
 "season":2020,
@@ -283,7 +283,7 @@
 "id":"2581018",
 "name":"Kentavious Caldwell-Pope",
 "season":2025,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2024,
@@ -307,7 +307,7 @@
 "id":"2426",
 "name":"Trevor Ariza",
 "season":2018,
-"similarity":37,
+"similarity":40,
 "seasons":[
 {
 "season":2017,

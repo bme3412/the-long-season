@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"4433083",
@@ -58,9 +58,9 @@
 "impact_season":6.6,
 "war":2.2,
 "proj_war":[
-4.0,
-6.9,
-10.3
+4.1,
+7.0,
+10.4
 ],
 "proj_gp":[
 57,
@@ -73,21 +73,21 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.0901,
+"p65":0.0858,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0003,
-"team_2":0.0015,
-"team_3":0.004,
-"any":0.0058
+"team_1":0.0006,
+"team_2":0.0018,
+"team_3":0.0042,
+"any":0.0066
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0005,
-"team_2":0.0005,
-"any":0.001
+"team_1":0.0007,
+"team_2":0.0011,
+"any":0.0018
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0113,
+"smoy":0.011,
 "all_star":{
-"team_1":0.1141,
-"any":0.1141
+"team_1":0.1146,
+"any":0.1146
 },
-"mip":0.0007
+"mip":0.0004
 },
 "stocks100":1.8,
 "team_drtg":108.6,
@@ -111,14 +111,14 @@
 "returning":true,
 "percentiles":{
 "ts":98,
-"usage100":55,
+"usage100":56,
 "ft_pct":96,
 "fg3a_rate":58,
-"fta_rate":46,
+"fta_rate":45,
 "ast100":97,
-"tov100":69,
+"tov100":68,
 "dreb100":35,
-"oreb100":35,
+"oreb100":34,
 "blk100":13,
 "stl100":42
 },
@@ -143,7 +143,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2026,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2025,
@@ -163,7 +163,7 @@
 "id":"4396993",
 "name":"Tyrese Haliburton",
 "season":2025,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2024,
@@ -175,7 +175,7 @@
 },
 {
 "season":2027,
-"war":1.1
+"war":1.4
 }
 ]
 },
@@ -183,7 +183,7 @@
 "id":"3438",
 "name":"George Hill",
 "season":2015,
-"similarity":9,
+"similarity":11,
 "seasons":[
 {
 "season":2015,
@@ -211,7 +211,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2020,
-"similarity":9,
+"similarity":10,
 "seasons":[
 {
 "season":2019,
@@ -243,7 +243,7 @@
 "id":"6442",
 "name":"Kyrie Irving",
 "season":2018,
-"similarity":8,
+"similarity":9,
 "seasons":[
 {
 "season":2017,
@@ -275,7 +275,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2017,
-"similarity":8,
+"similarity":9,
 "seasons":[
 {
 "season":2016,

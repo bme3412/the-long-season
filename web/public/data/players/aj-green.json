@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"4397475",
@@ -63,7 +63,7 @@
 1.8
 ],
 "proj_gp":[
-46,
+45,
 64,
 78
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0003,
-"any":0.0003
+"team_1":0.0,
+"any":0.0
 },
 "mip":0.0
 },
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":92,
+"ts":91,
 "usage100":18,
 "ft_pct":98,
 "fg3a_rate":99,
@@ -155,7 +155,7 @@
 "id":"3157465",
 "name":"Duncan Robinson",
 "season":2021,
-"similarity":31,
+"similarity":33,
 "seasons":[
 {
 "season":2020,
@@ -187,7 +187,7 @@
 "id":"2489530",
 "name":"Troy Daniels",
 "season":2018,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2017,
@@ -211,7 +211,7 @@
 "id":"2994526",
 "name":"Bryn Forbes",
 "season":2021,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2020,
@@ -235,7 +235,7 @@
 "id":"2990969",
 "name":"Georges Niang",
 "season":2022,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2021,
@@ -263,7 +263,7 @@
 "id":"3133602",
 "name":"Svi Mykhailiuk",
 "season":2026,
-"similarity":22,
+"similarity":24,
 "seasons":[
 {
 "season":2025,
@@ -283,7 +283,7 @@
 "id":"4280151",
 "name":"Corey Kispert",
 "season":2023,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2022,

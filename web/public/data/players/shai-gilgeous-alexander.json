@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"4278073",
@@ -59,11 +59,11 @@
 "war":3.8,
 "proj_war":[
 8.2,
-12.7,
-17.4
+12.6,
+17.3
 ],
 "proj_gp":[
-55,
+56,
 75,
 81
 ],
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.7863,
+"p65":0.792,
 "injury":null,
 "awards":{
-"mvp":0.1405,
+"mvp":0.1347,
 "all_nba":{
-"team_1":0.7403,
-"team_2":0.0438,
-"team_3":0.0018,
-"any":0.7859
+"team_1":0.7474,
+"team_2":0.0419,
+"team_3":0.0024,
+"any":0.7917
 },
-"dpoy":0.0003,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.029,
-"team_2":0.0504,
-"any":0.0794
+"team_1":0.0307,
+"team_2":0.0503,
+"any":0.081
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.988,
-"any":0.988
+"team_1":0.9884,
+"any":0.9884
 },
-"mip":0.0091
+"mip":0.0088
 },
 "stocks100":2.3,
 "team_drtg":110.5,
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":49,
+"ts":51,
 "usage100":99,
 "ft_pct":66,
 "fg3a_rate":19,
 "fta_rate":71,
 "ast100":81,
-"tov100":56,
+"tov100":55,
 "dreb100":33,
 "oreb100":13,
 "blk100":67,
-"stl100":16
+"stl100":15
 },
 "team_name":"Thunder",
 "team_color":"#007AC1",
@@ -179,7 +179,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2024,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2023,
@@ -207,7 +207,7 @@
 "id":"3934672",
 "name":"Jalen Brunson",
 "season":2024,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2023,
@@ -235,7 +235,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2026,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2025,
@@ -255,7 +255,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2017,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2016,
@@ -287,7 +287,7 @@
 "id":"4249",
 "name":"Gordon Hayward",
 "season":2017,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2016,
@@ -319,7 +319,7 @@
 "id":"6442",
 "name":"Kyrie Irving",
 "season":2023,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2022,

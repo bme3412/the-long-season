@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"5041955",
@@ -58,7 +58,7 @@
 "impact_season":0.4,
 "war":0.7,
 "proj_war":[
--0.8,
+-0.9,
 1.9,
 5.2
 ],
@@ -73,32 +73,32 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.7824,
+"p65":0.7818,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
 "team_1":0.0003,
 "team_2":0.0024,
-"team_3":0.0039,
-"any":0.0066
+"team_3":0.0042,
+"any":0.0069
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0144,
-"team_2":0.0259,
-"any":0.0403
+"team_1":0.0151,
+"team_2":0.0225,
+"any":0.0376
 },
-"roy":0.1553,
+"roy":0.1592,
 "all_rookie":{
-"team_1":0.8119,
-"team_2":0.159,
-"any":0.9709
+"team_1":0.8105,
+"team_2":0.1626,
+"any":0.9731
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0355,
-"any":0.0355
+"team_1":0.0334,
+"any":0.0334
 },
 "mip":0.0
 },
@@ -111,16 +111,16 @@
 "returning":false,
 "percentiles":{
 "ts":23,
-"usage100":79,
-"ft_pct":56,
-"fg3a_rate":38,
+"usage100":80,
+"ft_pct":57,
+"fg3a_rate":39,
 "fta_rate":64,
-"ast100":67,
-"tov100":60,
+"ast100":68,
+"tov100":59,
 "dreb100":30,
-"oreb100":47,
+"oreb100":46,
 "blk100":75,
-"stl100":63
+"stl100":62
 },
 "team_name":"Jazz",
 "team_color":"#002B5C",
@@ -130,7 +130,7 @@
 "id":"4712849",
 "name":"Anthony Black",
 "season":2026,
-"similarity":50,
+"similarity":52,
 "seasons":[
 {
 "season":2025,
@@ -150,7 +150,7 @@
 "id":"4594268",
 "name":"Anthony Edwards",
 "season":2022,
-"similarity":50,
+"similarity":52,
 "seasons":[
 {
 "season":2021,
@@ -182,7 +182,7 @@
 "id":"5124612",
 "name":"VJ Edgecombe",
 "season":2026,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2026,
@@ -198,7 +198,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2020,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2019,
@@ -230,7 +230,7 @@
 "id":"5041939",
 "name":"Cooper Flagg",
 "season":2026,
-"similarity":36,
+"similarity":38,
 "seasons":[
 {
 "season":2026,
@@ -246,7 +246,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2018,
-"similarity":36,
+"similarity":38,
 "seasons":[
 {
 "season":2017,

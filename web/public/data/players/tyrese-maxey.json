@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"4431678",
@@ -60,34 +60,34 @@
 "proj_war":[
 4.8,
 8.4,
-12.4
+12.5
 ],
 "proj_gp":[
-56,
-75,
+55,
+74,
 81
 ],
-"proj_ppg":24.5,
+"proj_ppg":24.6,
 "min":816,
 "games_left":58,
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.7936,
+"p65":0.785,
 "injury":null,
 "awards":{
-"mvp":0.0202,
+"mvp":0.0172,
 "all_nba":{
-"team_1":0.2726,
-"team_2":0.318,
-"team_3":0.1326,
-"any":0.7232
+"team_1":0.2778,
+"team_2":0.3143,
+"team_3":0.1229,
+"any":0.715
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.022,
-"team_2":0.0354,
-"any":0.0574
+"team_1":0.0208,
+"team_2":0.0352,
+"any":0.056
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.8531,
-"any":0.8531
+"team_1":0.8441,
+"any":0.8441
 },
-"mip":0.0014
+"mip":0.0011
 },
 "stocks100":2.2,
 "team_drtg":111.3,
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":65,
+"ts":66,
 "usage100":89,
-"ft_pct":90,
+"ft_pct":91,
 "fg3a_rate":31,
 "fta_rate":82,
 "ast100":82,
 "tov100":49,
-"dreb100":18,
+"dreb100":17,
 "oreb100":6,
-"blk100":30,
-"stl100":55
+"blk100":31,
+"stl100":57
 },
 "team_name":"76ers",
 "team_color":"#006BB6",
@@ -167,7 +167,7 @@
 "id":"3934672",
 "name":"Jalen Brunson",
 "season":2023,
-"similarity":63,
+"similarity":65,
 "seasons":[
 {
 "season":2022,
@@ -199,7 +199,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2018,
-"similarity":60,
+"similarity":62,
 "seasons":[
 {
 "season":2017,
@@ -231,7 +231,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2023,
-"similarity":57,
+"similarity":58,
 "seasons":[
 {
 "season":2022,
@@ -263,7 +263,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2017,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2016,
@@ -295,7 +295,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2024,
-"similarity":38,
+"similarity":40,
 "seasons":[
 {
 "season":2023,
@@ -323,7 +323,7 @@
 "id":"4066457",
 "name":"Austin Reaves",
 "season":2025,
-"similarity":36,
+"similarity":38,
 "seasons":[
 {
 "season":2024,

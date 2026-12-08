@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"4712849",
@@ -59,12 +59,12 @@
 "war":0.3,
 "proj_war":[
 -2.3,
-0.8,
-4.3
+0.9,
+4.4
 ],
 "proj_gp":[
 45,
-67,
+68,
 76
 ],
 "proj_ppg":13.4,
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.5392,
+"p65":0.5451,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
 "team_1":0.0002,
-"team_2":0.0018,
-"team_3":0.0039,
-"any":0.0059
+"team_2":0.0009,
+"team_3":0.0052,
+"any":0.0063
 },
-"dpoy":0.0001,
+"dpoy":0.0002,
 "all_def":{
-"team_1":0.0233,
-"team_2":0.0442,
-"any":0.0675
+"team_1":0.0275,
+"team_2":0.0458,
+"any":0.0733
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0206,
-"any":0.0206
+"team_1":0.0234,
+"any":0.0234
 },
 "mip":0.0003
 },
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":28,
-"usage100":71,
+"ts":29,
+"usage100":72,
 "ft_pct":34,
 "fg3a_rate":33,
-"fta_rate":83,
-"ast100":84,
+"fta_rate":82,
+"ast100":85,
 "tov100":93,
 "dreb100":50,
 "oreb100":55,
 "blk100":67,
-"stl100":90
+"stl100":91
 },
 "team_name":"Magic",
 "team_color":"#0077C0",
@@ -149,7 +149,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2025,
-"similarity":31,
+"similarity":33,
 "seasons":[
 {
 "season":2025,
@@ -169,7 +169,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2023,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2022,
@@ -201,7 +201,7 @@
 "id":"2991043",
 "name":"Caris LeVert",
 "season":2018,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2017,
@@ -233,7 +233,7 @@
 "id":"4396991",
 "name":"Talen Horton-Tucker",
 "season":2021,
-"similarity":26,
+"similarity":28,
 "seasons":[
 {
 "season":2020,
@@ -265,7 +265,7 @@
 "id":"4432848",
 "name":"Jaime Jaquez Jr.",
 "season":2025,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2024,
@@ -289,7 +289,7 @@
 "id":"4299",
 "name":"Jeremy Lin",
 "season":2015,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2015,

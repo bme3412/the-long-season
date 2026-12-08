@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"3936299",
@@ -59,12 +59,12 @@
 "war":2.6,
 "proj_war":[
 4.9,
-9.1,
+9.0,
 13.6
 ],
 "proj_gp":[
-55,
-75,
+54,
+74,
 81
 ],
 "proj_ppg":26.5,
@@ -73,21 +73,24 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.7802,
-"injury":null,
+"p65":0.7696,
+"injury":{
+"status":"Day-To-Day",
+"return_date":"2026-12-10"
+},
 "awards":{
-"mvp":0.0212,
+"mvp":0.0233,
 "all_nba":{
-"team_1":0.3226,
-"team_2":0.2847,
-"team_3":0.1112,
-"any":0.7185
+"team_1":0.3279,
+"team_2":0.2782,
+"team_3":0.1046,
+"any":0.7107
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0287,
-"team_2":0.0473,
-"any":0.076
+"team_1":0.0286,
+"team_2":0.0507,
+"any":0.0793
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.8661,
-"any":0.8661
+"team_1":0.8598,
+"any":0.8598
 },
-"mip":0.0212
+"mip":0.0228
 },
 "stocks100":2.9,
 "team_drtg":114.0,
@@ -112,15 +115,15 @@
 "percentiles":{
 "ts":89,
 "usage100":85,
-"ft_pct":89,
-"fg3a_rate":38,
-"fta_rate":77,
-"ast100":77,
+"ft_pct":88,
+"fg3a_rate":39,
+"fta_rate":76,
+"ast100":78,
 "tov100":65,
-"dreb100":42,
+"dreb100":44,
 "oreb100":8,
 "blk100":72,
-"stl100":55
+"stl100":57
 },
 "team_name":"Nuggets",
 "team_color":"#0E2240",
@@ -185,7 +188,7 @@
 "id":"6442",
 "name":"Kyrie Irving",
 "season":2023,
-"similarity":45,
+"similarity":47,
 "seasons":[
 {
 "season":2022,
@@ -213,7 +216,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2024,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2023,
@@ -241,7 +244,7 @@
 "id":"3908809",
 "name":"Donovan Mitchell",
 "season":2026,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2025,
@@ -261,7 +264,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2019,
-"similarity":27,
+"similarity":29,
 "seasons":[
 {
 "season":2018,
@@ -293,7 +296,7 @@
 "id":"3438",
 "name":"George Hill",
 "season":2017,
-"similarity":26,
+"similarity":29,
 "seasons":[
 {
 "season":2016,
@@ -325,7 +328,7 @@
 "id":"6450",
 "name":"Kawhi Leonard",
 "season":2023,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2023,

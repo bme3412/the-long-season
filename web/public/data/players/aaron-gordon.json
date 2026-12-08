@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-07T15:42:38.192837+00:00",
+"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-07__7c9869139e__6a2507ece9",
-"team_run":"2026-12-07T1541Z__9014052d23__8d38fdd9d5"
+"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
+"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"3064290",
@@ -58,12 +58,12 @@
 "impact_season":-2.0,
 "war":0.5,
 "proj_war":[
--1.2,
+-1.1,
 1.8,
-5.1
+5.2
 ],
 "proj_gp":[
-55,
+54,
 74,
 81
 ],
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.7714,
+"p65":0.7806,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0009,
-"team_3":0.0035,
-"any":0.0045
+"team_1":0.0002,
+"team_2":0.0022,
+"team_3":0.004,
+"any":0.0064
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0029,
-"team_2":0.0066,
-"any":0.0095
+"team_1":0.0028,
+"team_2":0.0064,
+"any":0.0092
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0166,
-"any":0.0166
+"team_1":0.0148,
+"any":0.0148
 },
 "mip":0.0
 },
@@ -112,7 +112,7 @@
 "percentiles":{
 "ts":21,
 "usage100":35,
-"ft_pct":43,
+"ft_pct":44,
 "fg3a_rate":40,
 "fta_rate":76,
 "ast100":38,
@@ -203,7 +203,7 @@
 "id":"3209",
 "name":"Jeff Green",
 "season":2016,
-"similarity":51,
+"similarity":53,
 "seasons":[
 {
 "season":2015,
@@ -235,7 +235,7 @@
 "id":"2579321",
 "name":"James Ennis III",
 "season":2020,
-"similarity":50,
+"similarity":52,
 "seasons":[
 {
 "season":2019,
@@ -259,7 +259,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2025,
-"similarity":48,
+"similarity":50,
 "seasons":[
 {
 "season":2024,
@@ -283,7 +283,7 @@
 "id":"3194",
 "name":"Wilson Chandler",
 "season":2018,
-"similarity":45,
+"similarity":47,
 "seasons":[
 {
 "season":2017,
@@ -307,7 +307,7 @@
 "id":"6461",
 "name":"Markieff Morris",
 "season":2019,
-"similarity":44,
+"similarity":46,
 "seasons":[
 {
 "season":2018,
@@ -339,7 +339,7 @@
 "id":"3993",
 "name":"Gerald Henderson",
 "season":2017,
-"similarity":42,
+"similarity":45,
 "seasons":[
 {
 "season":2016,
