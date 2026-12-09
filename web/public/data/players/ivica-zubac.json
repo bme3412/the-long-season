@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
+"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
-"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
+"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"4017837",
@@ -58,14 +58,14 @@
 "impact_season":-3.6,
 "war":0.2,
 "proj_war":[
--1.9,
-0.5,
-3.2
+-1.8,
+0.6,
+3.3
 ],
 "proj_gp":[
-39,
+40,
 64,
-75
+76
 ],
 "proj_ppg":10.5,
 "min":449,
@@ -73,21 +73,21 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.0665,
+"p65":0.0718,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0001,
+"team_2":0.0,
 "team_3":0.0,
-"any":0.0001
+"any":0.0
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0002,
-"team_2":0.0006,
-"any":0.0008
+"team_1":0.0,
+"team_2":0.0004,
+"any":0.0004
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0021,
-"any":0.0021
+"team_1":0.0019,
+"any":0.0019
 },
 "mip":0.0
 },
@@ -191,7 +191,7 @@
 "id":"4278076",
 "name":"Nick Richards",
 "season":2025,
-"similarity":35,
+"similarity":34,
 "seasons":[
 {
 "season":2024,
@@ -271,7 +271,7 @@
 "id":"6474",
 "name":"Tristan Thompson",
 "season":2021,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2020,

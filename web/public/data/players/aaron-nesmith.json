@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
+"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
-"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
+"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"4396909",
@@ -60,12 +60,12 @@
 "proj_war":[
 -3.9,
 -0.8,
-2.0
+2.1
 ],
 "proj_gp":[
 47,
 69,
-77
+78
 ],
 "proj_ppg":11.6,
 "min":565,
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6116,
+"p65":0.5908,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0004,
-"team_3":0.0006,
-"any":0.001
+"team_1":0.0002,
+"team_2":0.0001,
+"team_3":0.0004,
+"any":0.0007
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0033,
-"team_2":0.0045,
-"any":0.0078
+"team_1":0.0026,
+"team_2":0.0039,
+"any":0.0065
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,7 +100,7 @@
 "team_1":0.0047,
 "any":0.0047
 },
-"mip":0.0002
+"mip":0.0004
 },
 "stocks100":1.9,
 "team_drtg":112.9,
@@ -199,7 +199,7 @@
 "id":"4065732",
 "name":"De'Andre Hunter",
 "season":2026,
-"similarity":50,
+"similarity":49,
 "seasons":[
 {
 "season":2025,
@@ -271,7 +271,7 @@
 "id":"3190",
 "name":"Marco Belinelli",
 "season":2016,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2015,

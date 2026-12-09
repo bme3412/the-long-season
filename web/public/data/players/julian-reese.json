@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-08T06:06:42.513593+00:00",
+"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-08__d99aafd8bf__6a2507ece9",
-"team_run":"2026-12-08T0605Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
+"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
 },
 "player":{
 "id":"4683742",
