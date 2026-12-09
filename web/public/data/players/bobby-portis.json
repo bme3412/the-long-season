@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
+"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
-"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
+"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
+"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"3064482",
@@ -58,9 +58,9 @@
 "impact_season":-0.3,
 "war":0.6,
 "proj_war":[
--0.0,
-1.9,
-4.2
+-0.1,
+1.8,
+4.1
 ],
 "proj_gp":[
 52,
@@ -112,14 +112,14 @@
 "percentiles":{
 "ts":7,
 "usage100":51,
-"ft_pct":64,
+"ft_pct":65,
 "fg3a_rate":67,
 "fta_rate":9,
 "ast100":22,
 "tov100":23,
 "dreb100":96,
 "oreb100":56,
-"blk100":57,
+"blk100":56,
 "stl100":62
 },
 "team_name":"Heat",
@@ -185,7 +185,7 @@
 "id":"2429",
 "name":"Luol Deng",
 "season":2017,
-"similarity":38,
+"similarity":40,
 "seasons":[
 {
 "season":2016,
@@ -209,7 +209,7 @@
 "id":"4269",
 "name":"Nemanja Bjelica",
 "season":2017,
-"similarity":32,
+"similarity":34,
 "seasons":[
 {
 "season":2016,
@@ -241,7 +241,7 @@
 "id":"6461",
 "name":"Markieff Morris",
 "season":2021,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2020,
@@ -273,7 +273,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2025,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2024,
@@ -293,7 +293,7 @@
 "id":"2767",
 "name":"Ersan Ilyasova",
 "season":2018,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2017,
@@ -321,7 +321,7 @@
 "id":"4248",
 "name":"Al-Farouq Aminu",
 "season":2018,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2017,

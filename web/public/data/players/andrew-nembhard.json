@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
+"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
-"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
+"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
+"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"4395712",
@@ -58,12 +58,12 @@
 "impact_season":-1.8,
 "war":0.2,
 "proj_war":[
--2.2,
+-2.3,
 0.7,
-4.0
+3.9
 ],
 "proj_gp":[
-45,
+46,
 68,
 77
 ],
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.6053,
+"p65":0.6004,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0002,
+"team_1":0.0001,
 "team_2":0.0005,
-"team_3":0.0023,
-"any":0.003
+"team_3":0.002,
+"any":0.0026
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0029,
-"team_2":0.0048,
-"any":0.0077
+"team_1":0.0037,
+"team_2":0.0064,
+"any":0.0101
 },
 "roy":0.0,
 "all_rookie":{
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":24,
+"ts":25,
 "usage100":61,
 "ft_pct":59,
 "fg3a_rate":48,
@@ -155,7 +155,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2017,
-"similarity":41,
+"similarity":43,
 "seasons":[
 {
 "season":2016,
@@ -187,7 +187,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2022,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2021,
@@ -219,7 +219,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2025,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2024,
@@ -243,7 +243,7 @@
 "id":"2489716",
 "name":"Matthew Dellavedova",
 "season":2016,
-"similarity":31,
+"similarity":32,
 "seasons":[
 {
 "season":2015,
@@ -275,7 +275,7 @@
 "id":"3415",
 "name":"D.J. Augustin",
 "season":2015,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2015,
@@ -303,7 +303,7 @@
 "id":"3102532",
 "name":"Vasilije Micic",
 "season":2024,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2024,

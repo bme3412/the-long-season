@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
+"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
-"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
+"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
+"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"4433192",
@@ -59,11 +59,11 @@
 "war":0.8,
 "proj_war":[
 0.0,
-2.3,
+2.4,
 5.0
 ],
 "proj_gp":[
-56,
+57,
 76,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.1464,
+"p65":0.1491,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0005,
+"team_1":0.0001,
+"team_2":0.0006,
 "team_3":0.0015,
 "any":0.0022
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
 "team_1":0.0018,
-"team_2":0.0023,
-"any":0.0041
+"team_2":0.0017,
+"any":0.0035
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0009,
 "all_star":{
-"team_1":0.0209,
-"any":0.0209
+"team_1":0.0216,
+"any":0.0216
 },
-"mip":0.0002
+"mip":0.0001
 },
 "stocks100":3.6,
 "team_drtg":110.8,
@@ -155,7 +155,7 @@
 "id":"4396971",
 "name":"Naz Reid",
 "season":2026,
-"similarity":56,
+"similarity":58,
 "seasons":[
 {
 "season":2025,
@@ -175,7 +175,7 @@
 "id":"3914283",
 "name":"Chimezie Metu",
 "season":2022,
-"similarity":55,
+"similarity":56,
 "seasons":[
 {
 "season":2021,
@@ -199,7 +199,7 @@
 "id":"4431680",
 "name":"Onyeka Okongwu",
 "season":2026,
-"similarity":52,
+"similarity":54,
 "seasons":[
 {
 "season":2025,
@@ -219,7 +219,7 @@
 "id":"4278078",
 "name":"P.J. Washington",
 "season":2021,
-"similarity":48,
+"similarity":50,
 "seasons":[
 {
 "season":2020,
@@ -251,7 +251,7 @@
 "id":"4248",
 "name":"Al-Farouq Aminu",
 "season":2016,
-"similarity":46,
+"similarity":48,
 "seasons":[
 {
 "season":2015,
@@ -283,7 +283,7 @@
 "id":"6452",
 "name":"Jon Leuer",
 "season":2016,
-"similarity":44,
+"similarity":45,
 "seasons":[
 {
 "season":2015,

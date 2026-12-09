@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
+"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
-"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
+"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
+"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"4431679",
@@ -58,9 +58,9 @@
 "impact_season":-1.1,
 "war":0.3,
 "proj_war":[
--1.2,
-0.8,
-3.2
+-1.4,
+0.7,
+3.1
 ],
 "proj_gp":[
 44,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0004,
-"any":0.0004
+"team_1":0.0007,
+"any":0.0007
 },
 "mip":0.0
 },
@@ -115,12 +115,12 @@
 "ft_pct":6,
 "fg3a_rate":11,
 "fta_rate":73,
-"ast100":12,
+"ast100":11,
 "tov100":23,
 "dreb100":72,
 "oreb100":78,
 "blk100":78,
-"stl100":80
+"stl100":81
 },
 "team_name":"Kings",
 "team_color":"#5A2D81",
@@ -167,7 +167,7 @@
 "id":"2578240",
 "name":"Khem Birch",
 "season":2021,
-"similarity":48,
+"similarity":50,
 "seasons":[
 {
 "season":2020,
@@ -191,7 +191,7 @@
 "id":"2534781",
 "name":"Gorgui Dieng",
 "season":2018,
-"similarity":48,
+"similarity":49,
 "seasons":[
 {
 "season":2017,
@@ -223,7 +223,7 @@
 "id":"6461",
 "name":"Markieff Morris",
 "season":2017,
-"similarity":44,
+"similarity":46,
 "seasons":[
 {
 "season":2016,
@@ -255,7 +255,7 @@
 "id":"4270",
 "name":"Trevor Booker",
 "season":2016,
-"similarity":44,
+"similarity":46,
 "seasons":[
 {
 "season":2015,
@@ -279,7 +279,7 @@
 "id":"2991235",
 "name":"Steven Adams",
 "season":2019,
-"similarity":43,
+"similarity":45,
 "seasons":[
 {
 "season":2018,
@@ -311,7 +311,7 @@
 "id":"3005",
 "name":"Rudy Gay",
 "season":2016,
-"similarity":42,
+"similarity":44,
 "seasons":[
 {
 "season":2015,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
+"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
-"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
+"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
+"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"2595516",
@@ -60,20 +60,20 @@
 "proj_war":[
 -0.6,
 2.2,
-5.9
+6.0
 ],
 "proj_gp":[
 37,
 60,
 71
 ],
-"proj_ppg":16.4,
+"proj_ppg":16.5,
 "min":384,
 "games_left":60,
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.3454,
+"p65":0.3562,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-10"
@@ -81,16 +81,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0016,
-"team_3":0.0023,
-"any":0.0041
+"team_1":0.0,
+"team_2":0.0014,
+"team_3":0.0039,
+"any":0.0053
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0012,
-"team_2":0.0024,
-"any":0.0036
+"team_1":0.0013,
+"team_2":0.0019,
+"any":0.0032
 },
 "roy":0.0,
 "all_rookie":{
@@ -103,7 +103,7 @@
 "team_1":0.0177,
 "any":0.0177
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":2.4,
 "team_drtg":116.3,
@@ -200,7 +200,7 @@
 "id":"165",
 "name":"Jamal Crawford",
 "season":2015,
-"similarity":26,
+"similarity":28,
 "seasons":[
 {
 "season":2015,
@@ -228,7 +228,7 @@
 "id":"2382",
 "name":"Devin Harris",
 "season":2018,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2017,
@@ -248,7 +248,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2026,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2025,
@@ -268,7 +268,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2017,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2016,
@@ -300,7 +300,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2023,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2022,
@@ -324,7 +324,7 @@
 "id":"2394",
 "name":"Kevin Martin",
 "season":2015,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2015,

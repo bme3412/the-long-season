@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
+"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
-"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
+"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
+"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"5142620",
@@ -60,10 +60,10 @@
 "proj_war":[
 -3.8,
 -0.3,
-3.3
+3.2
 ],
 "proj_gp":[
-56,
+57,
 76,
 82
 ],
@@ -73,32 +73,32 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.7971,
+"p65":0.804,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0008,
-"team_2":0.0051,
-"team_3":0.0116,
-"any":0.0175
+"team_1":0.001,
+"team_2":0.0053,
+"team_3":0.012,
+"any":0.0183
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0029,
-"team_2":0.0048,
-"any":0.0077
+"team_1":0.0033,
+"team_2":0.0045,
+"any":0.0078
 },
-"roy":0.5805,
+"roy":0.5803,
 "all_rookie":{
-"team_1":0.9457,
-"team_2":0.0531,
-"any":0.9988
+"team_1":0.9485,
+"team_2":0.0494,
+"any":0.9979
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0926,
-"any":0.0926
+"team_1":0.0989,
+"any":0.0989
 },
 "mip":0.0
 },
@@ -130,7 +130,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2018,
-"similarity":42,
+"similarity":44,
 "seasons":[
 {
 "season":2017,
@@ -162,7 +162,7 @@
 "id":"3892818",
 "name":"Emmanuel Mudiay",
 "season":2019,
-"similarity":32,
+"similarity":33,
 "seasons":[
 {
 "season":2018,
@@ -186,7 +186,7 @@
 "id":"4432809",
 "name":"Cole Anthony",
 "season":2022,
-"similarity":32,
+"similarity":33,
 "seasons":[
 {
 "season":2021,
@@ -218,7 +218,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2017,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2016,
@@ -250,7 +250,7 @@
 "id":"4396907",
 "name":"Darius Garland",
 "season":2021,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2020,
@@ -282,7 +282,7 @@
 "id":"4433627",
 "name":"Keyonte George",
 "season":2025,
-"similarity":26,
+"similarity":28,
 "seasons":[
 {
 "season":2024,

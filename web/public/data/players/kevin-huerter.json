@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
+"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
-"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
+"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
+"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"4066372",
@@ -58,36 +58,36 @@
 "impact_season":-1.8,
 "war":0.5,
 "proj_war":[
--1.4,
-1.6,
-4.9
+-1.3,
+1.7,
+5.1
 ],
 "proj_gp":[
 55,
 75,
 81
 ],
-"proj_ppg":10.7,
+"proj_ppg":10.8,
 "min":571,
 "games_left":60,
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6059,
+"p65":0.5948,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0028,
-"team_3":0.0047,
-"any":0.0077
+"team_1":0.0003,
+"team_2":0.0034,
+"team_3":0.0056,
+"any":0.0093
 },
-"dpoy":0.0004,
+"dpoy":0.0007,
 "all_def":{
-"team_1":0.0177,
-"team_2":0.0284,
-"any":0.0461
+"team_1":0.0164,
+"team_2":0.028,
+"any":0.0444
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0109,
+"smoy":0.0111,
 "all_star":{
-"team_1":0.0248,
-"any":0.0248
+"team_1":0.0256,
+"any":0.0256
 },
-"mip":0.0006
+"mip":0.0002
 },
 "stocks100":2.8,
 "team_drtg":107.1,
@@ -110,9 +110,9 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":17,
+"ts":18,
 "usage100":40,
-"ft_pct":28,
+"ft_pct":29,
 "fg3a_rate":59,
 "fta_rate":21,
 "ast100":62,
@@ -179,7 +179,7 @@
 "id":"6579",
 "name":"Will Barton",
 "season":2021,
-"similarity":60,
+"similarity":61,
 "seasons":[
 {
 "season":2020,
@@ -203,7 +203,7 @@
 "id":"3138160",
 "name":"Caleb Martin",
 "season":2024,
-"similarity":56,
+"similarity":58,
 "seasons":[
 {
 "season":2023,
@@ -231,7 +231,7 @@
 "id":"3999",
 "name":"James Johnson",
 "season":2019,
-"similarity":54,
+"similarity":56,
 "seasons":[
 {
 "season":2018,
@@ -263,7 +263,7 @@
 "id":"2581190",
 "name":"Josh Richardson",
 "season":2020,
-"similarity":52,
+"similarity":53,
 "seasons":[
 {
 "season":2019,
@@ -295,7 +295,7 @@
 "id":"4247",
 "name":"Wesley Johnson",
 "season":2015,
-"similarity":48,
+"similarity":50,
 "seasons":[
 {
 "season":2015,
@@ -323,7 +323,7 @@
 "id":"2583632",
 "name":"Royce O'Neale",
 "season":2023,
-"similarity":45,
+"similarity":47,
 "seasons":[
 {
 "season":2022,

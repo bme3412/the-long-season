@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
+"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
-"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
+"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
+"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"5023693",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0031,
-"any":0.0031
+"team_1":0.0028,
+"any":0.0028
 },
 "mip":0.0
 },
@@ -137,7 +137,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2022,
-"similarity":79,
+"similarity":80,
 "seasons":[
 {
 "season":2021,
@@ -169,7 +169,7 @@
 "id":"3913174",
 "name":"Luke Kennard",
 "season":2019,
-"similarity":70,
+"similarity":72,
 "seasons":[
 {
 "season":2018,
@@ -201,7 +201,7 @@
 "id":"3057187",
 "name":"Sterling Brown",
 "season":2019,
-"similarity":60,
+"similarity":61,
 "seasons":[
 {
 "season":2018,
@@ -233,7 +233,7 @@
 "id":"4351851",
 "name":"Anfernee Simons",
 "season":2021,
-"similarity":59,
+"similarity":61,
 "seasons":[
 {
 "season":2020,
@@ -265,7 +265,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2021,
-"similarity":55,
+"similarity":56,
 "seasons":[
 {
 "season":2021,
@@ -293,7 +293,7 @@
 "id":"4432582",
 "name":"Max Christie",
 "season":2026,
-"similarity":53,
+"similarity":55,
 "seasons":[
 {
 "season":2025,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
+"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
-"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
+"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
+"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"4395651",
@@ -60,7 +60,7 @@
 "proj_war":[
 -1.8,
 0.7,
-3.6
+3.7
 ],
 "proj_gp":[
 37,
@@ -73,7 +73,7 @@
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.0549,
+"p65":0.0587,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -86,8 +86,8 @@
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0001,
-"team_2":0.0002,
-"any":0.0003
+"team_2":0.0004,
+"any":0.0005
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.005,
-"any":0.005
+"team_1":0.0041,
+"any":0.0041
 },
 "mip":0.0
 },
@@ -114,7 +114,7 @@
 "usage100":98,
 "ft_pct":91,
 "fg3a_rate":55,
-"fta_rate":47,
+"fta_rate":46,
 "ast100":84,
 "tov100":99,
 "dreb100":17,
@@ -173,7 +173,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2020,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2019,
@@ -205,7 +205,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2023,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2022,
@@ -237,7 +237,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2022,
-"similarity":32,
+"similarity":33,
 "seasons":[
 {
 "season":2021,
@@ -269,7 +269,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2020,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2019,
@@ -301,7 +301,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2021,
-"similarity":27,
+"similarity":29,
 "seasons":[
 {
 "season":2020,
@@ -333,7 +333,7 @@
 "id":"6448",
 "name":"Brandon Knight",
 "season":2016,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2015,

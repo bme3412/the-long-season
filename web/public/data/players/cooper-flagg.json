@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
+"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
-"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
+"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
+"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"5041939",
@@ -58,36 +58,36 @@
 "impact_season":5.1,
 "war":2.0,
 "proj_war":[
-3.2,
-6.8,
-10.9
+3.1,
+6.7,
+11.0
 ],
 "proj_gp":[
 55,
-75,
+74,
 81
 ],
-"proj_ppg":25.8,
+"proj_ppg":25.7,
 "min":720,
 "games_left":60,
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.7621,
+"p65":0.7554,
 "injury":null,
 "awards":{
-"mvp":0.0041,
+"mvp":0.0032,
 "all_nba":{
-"team_1":0.0942,
-"team_2":0.2323,
-"team_3":0.1701,
-"any":0.4966
+"team_1":0.0909,
+"team_2":0.2137,
+"team_3":0.1705,
+"any":0.4751
 },
-"dpoy":0.0002,
+"dpoy":0.0007,
 "all_def":{
-"team_1":0.0911,
-"team_2":0.136,
-"any":0.2271
+"team_1":0.0921,
+"team_2":0.1312,
+"any":0.2233
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.6749,
-"any":0.6749
+"team_1":0.6615,
+"any":0.6615
 },
-"mip":0.2363
+"mip":0.1618
 },
 "stocks100":4.3,
 "team_drtg":111.9,
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":59,
+"ts":60,
 "usage100":95,
 "ft_pct":81,
 "fg3a_rate":19,
@@ -118,7 +118,7 @@
 "ast100":92,
 "tov100":88,
 "dreb100":70,
-"oreb100":42,
+"oreb100":41,
 "blk100":71,
 "stl100":94
 },
@@ -137,7 +137,7 @@
 "id":"3032977",
 "name":"Giannis Antetokounmpo",
 "season":2017,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2016,
@@ -169,7 +169,7 @@
 "id":"3945274",
 "name":"Luka Doncic",
 "season":2025,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2024,
@@ -193,7 +193,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2016,
-"similarity":6,
+"similarity":7,
 "seasons":[
 {
 "season":2015,
@@ -225,7 +225,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2015,
-"similarity":6,
+"similarity":7,
 "seasons":[
 {
 "season":2015,
@@ -253,7 +253,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2023,
-"similarity":6,
+"similarity":7,
 "seasons":[
 {
 "season":2022,

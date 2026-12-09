@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
+"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
-"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
+"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
+"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"4066436",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 56,
-75,
+76,
 82
 ],
 "proj_ppg":9.5,
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.3227,
+"p65":0.3292,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0003,
+"team_2":0.0001,
 "team_3":0.0005,
-"any":0.0008
+"any":0.0006
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0053,
-"team_2":0.0093,
-"any":0.0146
+"team_1":0.0057,
+"team_2":0.0104,
+"any":0.0161
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0016,
+"smoy":0.0014,
 "all_star":{
-"team_1":0.0071,
-"any":0.0071
+"team_1":0.0068,
+"any":0.0068
 },
 "mip":0.0
 },
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":21,
+"ts":22,
 "usage100":59,
 "ft_pct":74,
 "fg3a_rate":87,
@@ -118,7 +118,7 @@
 "ast100":74,
 "tov100":81,
 "dreb100":53,
-"oreb100":51,
+"oreb100":52,
 "blk100":61,
 "stl100":98
 },
@@ -179,7 +179,7 @@
 "id":"2990992",
 "name":"Marcus Smart",
 "season":2022,
-"similarity":25,
+"similarity":26,
 "seasons":[
 {
 "season":2021,
@@ -211,7 +211,7 @@
 "id":"4277869",
 "name":"Jose Alvarado",
 "season":2025,
-"similarity":22,
+"similarity":24,
 "seasons":[
 {
 "season":2024,
@@ -235,7 +235,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2026,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2025,
@@ -255,7 +255,7 @@
 "id":"6637",
 "name":"Kent Bazemore",
 "season":2018,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2017,
@@ -287,7 +287,7 @@
 "id":"2991350",
 "name":"Alex Caruso",
 "season":2026,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2025,
@@ -307,7 +307,7 @@
 "id":"4065697",
 "name":"Dennis Smith Jr.",
 "season":2024,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2023,

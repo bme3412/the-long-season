@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
+"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
-"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
+"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
+"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"3936299",
@@ -63,7 +63,7 @@
 13.7
 ],
 "proj_gp":[
-54,
+55,
 74,
 81
 ],
@@ -73,24 +73,24 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.7759,
+"p65":0.7812,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2026-12-10"
 },
 "awards":{
-"mvp":0.0239,
+"mvp":0.0173,
 "all_nba":{
-"team_1":0.3082,
-"team_2":0.2959,
-"team_3":0.1077,
-"any":0.7118
+"team_1":0.2983,
+"team_2":0.3045,
+"team_3":0.1129,
+"any":0.7157
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0286,
-"team_2":0.0543,
-"any":0.0829
+"team_1":0.0274,
+"team_2":0.0501,
+"any":0.0775
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.8504,
-"any":0.8504
+"team_1":0.8529,
+"any":0.8529
 },
-"mip":0.0208
+"mip":0.0152
 },
 "stocks100":2.9,
 "team_drtg":114.0,
@@ -113,9 +113,9 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":88,
+"ts":89,
 "usage100":85,
-"ft_pct":88,
+"ft_pct":89,
 "fg3a_rate":38,
 "fta_rate":77,
 "ast100":78,
@@ -188,7 +188,7 @@
 "id":"6442",
 "name":"Kyrie Irving",
 "season":2023,
-"similarity":44,
+"similarity":46,
 "seasons":[
 {
 "season":2022,
@@ -216,7 +216,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2024,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2023,
@@ -244,7 +244,7 @@
 "id":"3908809",
 "name":"Donovan Mitchell",
 "season":2026,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2025,
@@ -264,7 +264,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2019,
-"similarity":26,
+"similarity":28,
 "seasons":[
 {
 "season":2018,
@@ -296,7 +296,7 @@
 "id":"3438",
 "name":"George Hill",
 "season":2017,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2016,
@@ -328,7 +328,7 @@
 "id":"6450",
 "name":"Kawhi Leonard",
 "season":2023,
-"similarity":24,
+"similarity":26,
 "seasons":[
 {
 "season":2023,

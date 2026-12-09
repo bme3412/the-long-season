@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
+"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
-"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
+"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
+"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"5104155",
@@ -58,12 +58,12 @@
 "impact_season":-2.3,
 "war":-0.1,
 "proj_war":[
--2.8,
+-2.9,
 -0.2,
 2.3
 ],
 "proj_gp":[
-55,
+56,
 75,
 81
 ],
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.6982,
+"p65":0.7044,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0002,
-"team_3":0.0002,
-"any":0.0004
+"team_2":0.0,
+"team_3":0.0001,
+"any":0.0001
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0021,
-"team_2":0.0048,
-"any":0.0069
+"team_1":0.0027,
+"team_2":0.0047,
+"any":0.0074
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0011,
+"smoy":0.0007,
 "all_star":{
-"team_1":0.0016,
-"any":0.0016
+"team_1":0.001,
+"any":0.001
 },
-"mip":0.0002
+"mip":0.0
 },
 "stocks100":3.5,
 "team_drtg":115.8,
@@ -118,7 +118,7 @@
 "ast100":2,
 "tov100":8,
 "dreb100":52,
-"oreb100":46,
+"oreb100":45,
 "blk100":88,
 "stl100":48
 },
@@ -149,7 +149,7 @@
 "id":"3936099",
 "name":"Derrick Jones Jr.",
 "season":2021,
-"similarity":76,
+"similarity":77,
 "seasons":[
 {
 "season":2020,
@@ -181,7 +181,7 @@
 "id":"5105553",
 "name":"Julian Phillips",
 "season":2025,
-"similarity":51,
+"similarity":53,
 "seasons":[
 {
 "season":2024,
@@ -201,7 +201,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2023,
-"similarity":44,
+"similarity":46,
 "seasons":[
 {
 "season":2022,
@@ -233,7 +233,7 @@
 "id":"4592479",
 "name":"Julian Champagnie",
 "season":2024,
-"similarity":42,
+"similarity":44,
 "seasons":[
 {
 "season":2023,
@@ -253,7 +253,7 @@
 },
 {
 "season":2027,
-"war":1.7
+"war":1.8
 }
 ]
 },
@@ -261,7 +261,7 @@
 "id":"4576087",
 "name":"Peyton Watson",
 "season":2025,
-"similarity":42,
+"similarity":44,
 "seasons":[
 {
 "season":2024,
@@ -285,7 +285,7 @@
 "id":"4431671",
 "name":"Jaden McDaniels",
 "season":2022,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2021,

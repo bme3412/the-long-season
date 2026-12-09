@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
+"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
-"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
+"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
+"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"4432847",
@@ -59,11 +59,11 @@
 "war":0.5,
 "proj_war":[
 -0.9,
-1.4,
-4.2
+1.5,
+4.3
 ],
 "proj_gp":[
-45,
+46,
 68,
 77
 ],
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.4733,
+"p65":0.47,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0004,
-"team_2":0.0026,
-"team_3":0.005,
-"any":0.008
+"team_1":0.0005,
+"team_2":0.0022,
+"team_3":0.0065,
+"any":0.0092
 },
-"dpoy":0.0002,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.002,
-"team_2":0.0049,
-"any":0.0069
+"team_1":0.0021,
+"team_2":0.0055,
+"any":0.0076
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0223,
+"smoy":0.0217,
 "all_star":{
-"team_1":0.0231,
-"any":0.0231
+"team_1":0.0252,
+"any":0.0252
 },
-"mip":0.029
+"mip":0.0182
 },
 "stocks100":1.2,
 "team_drtg":104.2,
@@ -117,7 +117,7 @@
 "fta_rate":89,
 "ast100":66,
 "tov100":62,
-"dreb100":38,
+"dreb100":39,
 "oreb100":17,
 "blk100":1,
 "stl100":15
@@ -143,7 +143,7 @@
 "id":"4395625",
 "name":"RJ Barrett",
 "season":2026,
-"similarity":43,
+"similarity":45,
 "seasons":[
 {
 "season":2025,
@@ -163,7 +163,7 @@
 "id":"4066457",
 "name":"Austin Reaves",
 "season":2025,
-"similarity":42,
+"similarity":44,
 "seasons":[
 {
 "season":2024,
@@ -187,7 +187,7 @@
 "id":"2580782",
 "name":"Spencer Dinwiddie",
 "season":2019,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2018,
@@ -219,7 +219,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2023,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2022,
@@ -251,7 +251,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2026,
-"similarity":36,
+"similarity":38,
 "seasons":[
 {
 "season":2025,
@@ -271,7 +271,7 @@
 "id":"4396818",
 "name":"Jordan Miller",
 "season":2026,
-"similarity":35,
+"similarity":36,
 "seasons":[
 {
 "season":2025,

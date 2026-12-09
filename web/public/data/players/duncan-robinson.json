@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
+"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
-"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
+"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
+"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"3157465",
@@ -60,7 +60,7 @@
 "proj_war":[
 1.0,
 3.8,
-7.5
+7.4
 ],
 "proj_gp":[
 39,
@@ -73,21 +73,21 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.3496,
+"p65":0.3549,
 "injury":null,
 "awards":{
-"mvp":0.0003,
+"mvp":0.0005,
 "all_nba":{
-"team_1":0.0017,
+"team_1":0.0015,
 "team_2":0.0084,
-"team_3":0.0179,
-"any":0.028
+"team_3":0.0151,
+"any":0.025
 },
-"dpoy":0.0001,
+"dpoy":0.0002,
 "all_def":{
-"team_1":0.011,
-"team_2":0.0155,
-"any":0.0265
+"team_1":0.0083,
+"team_2":0.015,
+"any":0.0233
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0691,
-"any":0.0691
+"team_1":0.0615,
+"any":0.0615
 },
-"mip":0.0023
+"mip":0.0014
 },
 "stocks100":2.5,
 "team_drtg":107.1,
@@ -120,7 +120,7 @@
 "dreb100":1,
 "oreb100":0,
 "blk100":13,
-"stl100":80
+"stl100":81
 },
 "team_name":"Pistons",
 "team_color":"#C8102E",
@@ -179,7 +179,7 @@
 "id":"4032",
 "name":"Wesley Matthews",
 "season":2015,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2015,
@@ -207,7 +207,7 @@
 "id":"4004",
 "name":"Patty Mills",
 "season":2020,
-"similarity":15,
+"similarity":16,
 "seasons":[
 {
 "season":2019,
@@ -239,7 +239,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2023,
-"similarity":15,
+"similarity":16,
 "seasons":[
 {
 "season":2022,
@@ -263,7 +263,7 @@
 "id":"3981",
 "name":"Wayne Ellington",
 "season":2019,
-"similarity":15,
+"similarity":16,
 "seasons":[
 {
 "season":2018,
@@ -291,7 +291,7 @@
 "id":"3135045",
 "name":"Grayson Allen",
 "season":2026,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2025,
@@ -311,7 +311,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2025,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2024,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
+"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
-"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
+"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
+"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"2990984",
@@ -58,13 +58,13 @@
 "impact_season":1.8,
 "war":0.6,
 "proj_war":[
--0.2,
+-0.1,
 1.9,
-4.7
+4.6
 ],
 "proj_gp":[
 43,
-63,
+62,
 78
 ],
 "proj_ppg":10.6,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0032,
-"any":0.0032
+"team_1":0.0027,
+"any":0.0027
 },
 "mip":0.0
 },
@@ -111,14 +111,14 @@
 "returning":true,
 "percentiles":{
 "ts":95,
-"usage100":54,
+"usage100":55,
 "ft_pct":25,
 "fg3a_rate":92,
 "fta_rate":1,
 "ast100":56,
 "tov100":53,
 "dreb100":42,
-"oreb100":51,
+"oreb100":52,
 "blk100":20,
 "stl100":62
 },
@@ -191,7 +191,7 @@
 "id":"2011",
 "name":"Kyle Korver",
 "season":2015,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2015,
@@ -219,7 +219,7 @@
 "id":"2583632",
 "name":"Royce O'Neale",
 "season":2026,
-"similarity":16,
+"similarity":17,
 "seasons":[
 {
 "season":2025,
@@ -239,7 +239,7 @@
 "id":"2968436",
 "name":"Joe Ingles",
 "season":2021,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2020,
@@ -271,7 +271,7 @@
 "id":"3988",
 "name":"Danny Green",
 "season":2019,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2018,
@@ -303,7 +303,7 @@
 "id":"3981",
 "name":"Wayne Ellington",
 "season":2021,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2020,
@@ -323,7 +323,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2023,
-"similarity":9,
+"similarity":10,
 "seasons":[
 {
 "season":2022,

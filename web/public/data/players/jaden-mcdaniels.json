@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
+"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
-"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
+"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
+"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"4431671",
@@ -58,7 +58,7 @@
 "impact_season":2.3,
 "war":1.3,
 "proj_war":[
-0.9,
+1.0,
 3.9,
 7.6
 ],
@@ -73,24 +73,24 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.7971,
+"p65":0.8018,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2026-12-10"
 },
 "awards":{
-"mvp":0.0015,
+"mvp":0.0011,
 "all_nba":{
-"team_1":0.0156,
-"team_2":0.0743,
-"team_3":0.1286,
-"any":0.2185
+"team_1":0.0178,
+"team_2":0.0813,
+"team_3":0.1191,
+"any":0.2182
 },
-"dpoy":0.031,
+"dpoy":0.0314,
 "all_def":{
-"team_1":0.2666,
-"team_2":0.2571,
-"any":0.5237
+"team_1":0.2684,
+"team_2":0.2555,
+"any":0.5239
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.3268,
-"any":0.3268
+"team_1":0.3241,
+"any":0.3241
 },
-"mip":0.0369
+"mip":0.0291
 },
 "stocks100":3.1,
 "team_drtg":104.2,
@@ -113,10 +113,10 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":76,
+"ts":77,
 "usage100":65,
 "ft_pct":75,
-"fg3a_rate":24,
+"fg3a_rate":25,
 "fta_rate":21,
 "ast100":60,
 "tov100":65,
@@ -170,7 +170,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2025,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2024,
@@ -194,7 +194,7 @@
 "id":"6440",
 "name":"Tobias Harris",
 "season":2021,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2020,
@@ -226,7 +226,7 @@
 "id":"6466",
 "name":"Chandler Parsons",
 "season":2016,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2015,
@@ -258,7 +258,7 @@
 "id":"4431680",
 "name":"Onyeka Okongwu",
 "season":2026,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2025,
@@ -278,7 +278,7 @@
 "id":"4278355",
 "name":"Obi Toppin",
 "season":2025,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2024,
@@ -302,7 +302,7 @@
 "id":"4396971",
 "name":"Naz Reid",
 "season":2026,
-"similarity":34,
+"similarity":35,
 "seasons":[
 {
 "season":2025,

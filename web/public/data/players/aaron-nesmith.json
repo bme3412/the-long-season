@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
+"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
-"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
+"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
+"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"4396909",
@@ -58,12 +58,12 @@
 "impact_season":-3.7,
 "war":-0.2,
 "proj_war":[
--3.8,
+-3.9,
 -0.8,
 2.1
 ],
 "proj_gp":[
-47,
+46,
 69,
 78
 ],
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.5974,
+"p65":0.5991,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
-"team_3":0.0009,
-"any":0.0009
+"team_2":0.0001,
+"team_3":0.0002,
+"any":0.0003
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0035,
-"team_2":0.0052,
-"any":0.0087
+"team_1":0.0023,
+"team_2":0.0043,
+"any":0.0066
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,7 +100,7 @@
 "team_1":0.0044,
 "any":0.0044
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":1.9,
 "team_drtg":112.9,
@@ -112,7 +112,7 @@
 "percentiles":{
 "ts":11,
 "usage100":47,
-"ft_pct":66,
+"ft_pct":67,
 "fg3a_rate":66,
 "fta_rate":65,
 "ast100":39,
@@ -167,7 +167,7 @@
 "id":"2999547",
 "name":"Gary Harris",
 "season":2021,
-"similarity":53,
+"similarity":55,
 "seasons":[
 {
 "season":2020,
@@ -199,7 +199,7 @@
 "id":"4065732",
 "name":"De'Andre Hunter",
 "season":2026,
-"similarity":47,
+"similarity":48,
 "seasons":[
 {
 "season":2025,
@@ -219,7 +219,7 @@
 "id":"2581190",
 "name":"Josh Richardson",
 "season":2020,
-"similarity":45,
+"similarity":46,
 "seasons":[
 {
 "season":2019,
@@ -251,7 +251,7 @@
 "id":"6619",
 "name":"Terrence Ross",
 "season":2022,
-"similarity":44,
+"similarity":45,
 "seasons":[
 {
 "season":2021,
@@ -271,7 +271,7 @@
 "id":"3190",
 "name":"Marco Belinelli",
 "season":2016,
-"similarity":43,
+"similarity":45,
 "seasons":[
 {
 "season":2015,
@@ -303,7 +303,7 @@
 "id":"3155526",
 "name":"Dillon Brooks",
 "season":2024,
-"similarity":41,
+"similarity":43,
 "seasons":[
 {
 "season":2023,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
+"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
-"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
+"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
+"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"4683778",
@@ -67,27 +67,27 @@
 76,
 82
 ],
-"proj_ppg":13.4,
+"proj_ppg":13.3,
 "min":647,
 "games_left":59,
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.791,
+"p65":0.7987,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0022,
-"team_3":0.0047,
-"any":0.0071
+"team_1":0.0004,
+"team_2":0.0021,
+"team_3":0.0039,
+"any":0.0064
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0044,
-"team_2":0.0082,
-"any":0.0126
+"team_1":0.0053,
+"team_2":0.0067,
+"any":0.012
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0234,
-"any":0.0234
+"team_1":0.0218,
+"any":0.0218
 },
-"mip":0.0123
+"mip":0.0074
 },
 "stocks100":1.8,
 "team_drtg":110.5,
@@ -115,7 +115,7 @@
 "ft_pct":57,
 "fg3a_rate":71,
 "fta_rate":24,
-"ast100":16,
+"ast100":15,
 "tov100":33,
 "dreb100":27,
 "oreb100":13,
@@ -143,7 +143,7 @@
 "id":"3907822",
 "name":"Malik Beasley",
 "season":2020,
-"similarity":77,
+"similarity":78,
 "seasons":[
 {
 "season":2019,
@@ -175,7 +175,7 @@
 "id":"4397020",
 "name":"Luguentz Dort",
 "season":2022,
-"similarity":72,
+"similarity":73,
 "seasons":[
 {
 "season":2021,
@@ -207,7 +207,7 @@
 "id":"4277890",
 "name":"Lonnie Walker IV",
 "season":2022,
-"similarity":67,
+"similarity":68,
 "seasons":[
 {
 "season":2021,
@@ -235,7 +235,7 @@
 "id":"4065651",
 "name":"Frank Jackson",
 "season":2022,
-"similarity":66,
+"similarity":67,
 "seasons":[
 {
 "season":2021,
@@ -255,7 +255,7 @@
 "id":"2578213",
 "name":"Ben McLemore",
 "season":2015,
-"similarity":63,
+"similarity":64,
 "seasons":[
 {
 "season":2015,
@@ -283,7 +283,7 @@
 "id":"4432174",
 "name":"Cam Thomas",
 "season":2022,
-"similarity":55,
+"similarity":56,
 "seasons":[
 {
 "season":2022,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
+"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
-"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
+"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
+"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"2991139",
@@ -58,9 +58,9 @@
 "impact_season":0.5,
 "war":0.7,
 "proj_war":[
--0.3,
+-0.2,
 2.2,
-5.0
+5.1
 ],
 "proj_gp":[
 56,
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.6309,
+"p65":0.6335,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0,
+"team_1":0.0,
+"team_2":0.0001,
 "team_3":0.0001,
 "any":0.0002
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0075,
-"team_2":0.0119,
-"any":0.0194
+"team_1":0.008,
+"team_2":0.0098,
+"any":0.0178
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0038,
-"any":0.0038
+"team_1":0.0028,
+"any":0.0028
 },
-"mip":0.0007
+"mip":0.0002
 },
 "stocks100":4.2,
 "team_drtg":114.3,
@@ -114,12 +114,12 @@
 "usage100":9,
 "ft_pct":69,
 "fg3a_rate":31,
-"fta_rate":35,
+"fta_rate":36,
 "ast100":80,
 "tov100":59,
 "dreb100":46,
 "oreb100":62,
-"blk100":57,
+"blk100":56,
 "stl100":98
 },
 "team_name":"Clippers",
@@ -185,7 +185,7 @@
 "id":"2991350",
 "name":"Alex Caruso",
 "season":2026,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2025,
@@ -205,7 +205,7 @@
 "id":"2807",
 "name":"Ronnie Price",
 "season":2016,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2015,
@@ -225,7 +225,7 @@
 "id":"2751",
 "name":"Monta Ellis",
 "season":2016,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2015,
@@ -245,7 +245,7 @@
 "id":"3064447",
 "name":"Delon Wright",
 "season":2022,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2021,
@@ -273,7 +273,7 @@
 "id":"4023",
 "name":"Garrett Temple",
 "season":2017,
-"similarity":16,
+"similarity":17,
 "seasons":[
 {
 "season":2016,
@@ -305,7 +305,7 @@
 "id":"6637",
 "name":"Kent Bazemore",
 "season":2021,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2020,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
+"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
-"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
+"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
+"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"4277811",
@@ -58,9 +58,9 @@
 "impact_season":-2.8,
 "war":0.1,
 "proj_war":[
--1.8,
+-1.7,
 0.2,
-2.2
+2.3
 ],
 "proj_gp":[
 52,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.003,
-"any":0.003
+"team_1":0.0018,
+"any":0.0018
 },
 "mip":0.0
 },
@@ -112,13 +112,13 @@
 "percentiles":{
 "ts":23,
 "usage100":85,
-"ft_pct":28,
+"ft_pct":29,
 "fg3a_rate":35,
 "fta_rate":71,
 "ast100":69,
 "tov100":83,
 "dreb100":8,
-"oreb100":42,
+"oreb100":41,
 "blk100":44,
 "stl100":48
 },
@@ -179,7 +179,7 @@
 "id":"4299",
 "name":"Jeremy Lin",
 "season":2016,
-"similarity":60,
+"similarity":61,
 "seasons":[
 {
 "season":2015,
@@ -207,7 +207,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2022,
-"similarity":48,
+"similarity":49,
 "seasons":[
 {
 "season":2021,
@@ -239,7 +239,7 @@
 "id":"2488689",
 "name":"Sean Kilpatrick",
 "season":2017,
-"similarity":45,
+"similarity":46,
 "seasons":[
 {
 "season":2016,
@@ -259,7 +259,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2022,
-"similarity":38,
+"similarity":40,
 "seasons":[
 {
 "season":2021,
@@ -291,7 +291,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2024,
-"similarity":38,
+"similarity":39,
 "seasons":[
 {
 "season":2023,
@@ -319,7 +319,7 @@
 "id":"2527963",
 "name":"Victor Oladipo",
 "season":2021,
-"similarity":37,
+"similarity":39,
 "seasons":[
 {
 "season":2020,

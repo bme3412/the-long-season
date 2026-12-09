@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
+"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
-"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
+"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
+"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"3936099",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 55,
-74,
+75,
 81
 ],
 "proj_ppg":10.8,
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.7809,
+"p65":0.7824,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
+"team_1":0.0,
 "team_2":0.0004,
-"team_3":0.001,
-"any":0.0015
+"team_3":0.0006,
+"any":0.001
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0085,
-"team_2":0.0131,
-"any":0.0216
+"team_1":0.0072,
+"team_2":0.0164,
+"any":0.0236
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0072,
-"any":0.0072
+"team_1":0.0076,
+"any":0.0076
 },
-"mip":0.0013
+"mip":0.0009
 },
 "stocks100":3.4,
 "team_drtg":114.3,
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":88,
+"ts":89,
 "usage100":18,
 "ft_pct":16,
 "fg3a_rate":53,
@@ -191,7 +191,7 @@
 "id":"2596112",
 "name":"Javonte Green",
 "season":2022,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2021,
@@ -223,7 +223,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2026,
-"similarity":37,
+"similarity":39,
 "seasons":[
 {
 "season":2025,
@@ -243,7 +243,7 @@
 "id":"4277813",
 "name":"Herbert Jones",
 "season":2024,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2023,
@@ -271,7 +271,7 @@
 "id":"3138160",
 "name":"Caleb Martin",
 "season":2022,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2021,
@@ -303,7 +303,7 @@
 "id":"2990962",
 "name":"Taurean Prince",
 "season":2022,
-"similarity":31,
+"similarity":32,
 "seasons":[
 {
 "season":2021,
@@ -335,7 +335,7 @@
 "id":"3451",
 "name":"Luc Mbah a Moute",
 "season":2018,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2017,

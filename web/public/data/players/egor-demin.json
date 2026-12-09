@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
+"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
-"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
+"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
+"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"5175643",
@@ -58,22 +58,22 @@
 "impact_season":-5.0,
 "war":-0.1,
 "proj_war":[
--2.6,
--0.2,
-2.1
+-2.7,
+-0.3,
+2.0
 ],
 "proj_gp":[
-38,
-62,
-74
+39,
+63,
+75
 ],
-"proj_ppg":9.6,
+"proj_ppg":9.5,
 "min":362,
 "games_left":60,
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.011,
+"p65":0.009,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0006,
-"any":0.0006
+"team_1":0.0007,
+"any":0.0007
 },
 "mip":0.0
 },
@@ -137,7 +137,7 @@
 "id":"4845367",
 "name":"Stephon Castle",
 "season":2025,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2025,
@@ -149,7 +149,7 @@
 },
 {
 "season":2027,
-"war":1.8
+"war":2.0
 }
 ]
 },
@@ -157,7 +157,7 @@
 "id":"4683027",
 "name":"Theo Maledon",
 "season":2021,
-"similarity":20,
+"similarity":21,
 "seasons":[
 {
 "season":2021,
@@ -181,7 +181,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2020,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2020,
@@ -205,7 +205,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2022,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2022,
@@ -233,7 +233,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2015,
-"similarity":16,
+"similarity":17,
 "seasons":[
 {
 "season":2015,
@@ -257,7 +257,7 @@
 "id":"4066297",
 "name":"Josh Jackson",
 "season":2021,
-"similarity":15,
+"similarity":16,
 "seasons":[
 {
 "season":2020,

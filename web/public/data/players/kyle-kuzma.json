@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
+"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
-"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
+"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
+"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"3134907",
@@ -60,11 +60,11 @@
 "proj_war":[
 -3.3,
 -0.6,
-2.0
+1.9
 ],
 "proj_gp":[
 47,
-69,
+68,
 78
 ],
 "proj_ppg":12.2,
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.5172,
+"p65":0.5076,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0002,
-"team_3":0.0,
-"any":0.0002
+"team_2":0.0,
+"team_3":0.0004,
+"any":0.0004
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0006,
-"team_2":0.0019,
-"any":0.0025
+"team_1":0.0005,
+"team_2":0.0008,
+"any":0.0013
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0021,
-"any":0.0021
+"team_1":0.0016,
+"any":0.0016
 },
-"mip":0.0002
+"mip":0.0004
 },
 "stocks100":2.0,
 "team_drtg":118.0,
@@ -111,14 +111,14 @@
 "returning":true,
 "percentiles":{
 "ts":28,
-"usage100":63,
+"usage100":62,
 "ft_pct":4,
 "fg3a_rate":60,
 "fta_rate":46,
 "ast100":42,
 "tov100":49,
 "dreb100":67,
-"oreb100":46,
+"oreb100":45,
 "blk100":53,
 "stl100":25
 },
@@ -185,7 +185,7 @@
 "id":"6461",
 "name":"Markieff Morris",
 "season":2020,
-"similarity":78,
+"similarity":79,
 "seasons":[
 {
 "season":2019,
@@ -217,7 +217,7 @@
 "id":"4249",
 "name":"Gordon Hayward",
 "season":2022,
-"similarity":55,
+"similarity":56,
 "seasons":[
 {
 "season":2021,
@@ -241,7 +241,7 @@
 "id":"3005",
 "name":"Rudy Gay",
 "season":2020,
-"similarity":55,
+"similarity":56,
 "seasons":[
 {
 "season":2019,
@@ -269,7 +269,7 @@
 "id":"3999",
 "name":"James Johnson",
 "season":2019,
-"similarity":52,
+"similarity":53,
 "seasons":[
 {
 "season":2018,
@@ -301,7 +301,7 @@
 "id":"6462",
 "name":"Marcus Morris Sr.",
 "season":2020,
-"similarity":52,
+"similarity":53,
 "seasons":[
 {
 "season":2019,
@@ -333,7 +333,7 @@
 "id":"3989",
 "name":"Blake Griffin",
 "season":2021,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2020,
