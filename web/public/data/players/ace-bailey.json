@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
+"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
-"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
+"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
 },
 "player":{
 "id":"4873138",
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8108,
+"p65":0.807,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0003,
+"team_1":0.0001,
+"team_2":0.0002,
 "team_3":0.0006,
 "any":0.0009
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0136,
-"team_2":0.0265,
-"any":0.0401
+"team_1":0.0132,
+"team_2":0.0236,
+"any":0.0368
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0091,
-"any":0.0091
+"team_1":0.0095,
+"any":0.0095
 },
-"mip":0.0024
+"mip":0.0029
 },
 "stocks100":3.2,
 "team_drtg":112.9,
@@ -137,7 +137,7 @@
 "id":"4278078",
 "name":"P.J. Washington",
 "season":2021,
-"similarity":56,
+"similarity":53,
 "seasons":[
 {
 "season":2020,
@@ -169,7 +169,7 @@
 "id":"5211175",
 "name":"Zaccharie Risacher",
 "season":2026,
-"similarity":54,
+"similarity":51,
 "seasons":[
 {
 "season":2025,
@@ -189,7 +189,7 @@
 "id":"4065648",
 "name":"Jayson Tatum",
 "season":2019,
-"similarity":52,
+"similarity":49,
 "seasons":[
 {
 "season":2018,
@@ -221,7 +221,7 @@
 "id":"4230548",
 "name":"Rodions Kurucs",
 "season":2019,
-"similarity":44,
+"similarity":41,
 "seasons":[
 {
 "season":2019,
@@ -241,7 +241,7 @@
 "id":"4683021",
 "name":"Deni Avdija",
 "season":2022,
-"similarity":43,
+"similarity":40,
 "seasons":[
 {
 "season":2021,
@@ -273,7 +273,7 @@
 "id":"4684806",
 "name":"Taylor Hendricks",
 "season":2026,
-"similarity":42,
+"similarity":39,
 "seasons":[
 {
 "season":2025,

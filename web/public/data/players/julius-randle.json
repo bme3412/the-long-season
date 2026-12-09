@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
+"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
-"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
+"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
 },
 "player":{
 "id":"3064514",
@@ -59,12 +59,12 @@
 "war":0.3,
 "proj_war":[
 -2.3,
-1.0,
+0.9,
 4.5
 ],
 "proj_gp":[
 56,
-76,
+75,
 82
 ],
 "proj_ppg":22.4,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.802,
+"p65":0.7983,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.0023,
-"team_2":0.0126,
-"team_3":0.0243,
-"any":0.0392
+"team_1":0.0017,
+"team_2":0.0117,
+"team_3":0.0246,
+"any":0.038
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0027,
-"team_2":0.0065,
-"any":0.0092
+"team_1":0.0031,
+"team_2":0.0042,
+"any":0.0073
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1031,
-"any":0.1031
+"team_1":0.1033,
+"any":0.1033
 },
-"mip":0.0135
+"mip":0.0128
 },
 "stocks100":1.7,
 "team_drtg":116.8,
@@ -203,7 +203,7 @@
 "id":"3917376",
 "name":"Jaylen Brown",
 "season":2026,
-"similarity":15,
+"similarity":13,
 "seasons":[
 {
 "season":2025,
@@ -223,7 +223,7 @@
 "id":"3149673",
 "name":"Pascal Siakam",
 "season":2026,
-"similarity":14,
+"similarity":12,
 "seasons":[
 {
 "season":2025,
@@ -243,7 +243,7 @@
 "id":"2489663",
 "name":"Kelly Olynyk",
 "season":2023,
-"similarity":14,
+"similarity":12,
 "seasons":[
 {
 "season":2022,
@@ -271,7 +271,7 @@
 "id":"6609",
 "name":"Khris Middleton",
 "season":2022,
-"similarity":13,
+"similarity":11,
 "seasons":[
 {
 "season":2021,
@@ -303,7 +303,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2026,
-"similarity":12,
+"similarity":10,
 "seasons":[
 {
 "season":2025,
@@ -323,7 +323,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2023,
-"similarity":12,
+"similarity":10,
 "seasons":[
 {
 "season":2022,

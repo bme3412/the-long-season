@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
+"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
-"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
+"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
 },
 "player":{
 "id":"5105623",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0057,
-"any":0.0057
+"team_1":0.0056,
+"any":0.0056
 },
 "mip":0.0
 },
@@ -112,10 +112,10 @@
 "percentiles":{
 "ts":47,
 "usage100":64,
-"ft_pct":48,
+"ft_pct":47,
 "fg3a_rate":24,
-"fta_rate":44,
-"ast100":15,
+"fta_rate":43,
+"ast100":16,
 "tov100":45,
 "dreb100":92,
 "oreb100":95,
@@ -143,7 +143,7 @@
 "id":"5160992",
 "name":"Alex Sarr",
 "season":2026,
-"similarity":31,
+"similarity":28,
 "seasons":[
 {
 "season":2025,
@@ -163,7 +163,7 @@
 "id":"4278562",
 "name":"Paul Reed",
 "season":2024,
-"similarity":29,
+"similarity":26,
 "seasons":[
 {
 "season":2023,
@@ -191,7 +191,7 @@
 "id":"4277919",
 "name":"Mo Bamba",
 "season":2022,
-"similarity":27,
+"similarity":24,
 "seasons":[
 {
 "season":2021,
@@ -223,7 +223,7 @@
 "id":"3102531",
 "name":"Kristaps Porzingis",
 "season":2016,
-"similarity":27,
+"similarity":24,
 "seasons":[
 {
 "season":2016,
@@ -247,7 +247,7 @@
 "id":"3133628",
 "name":"Myles Turner",
 "season":2018,
-"similarity":26,
+"similarity":23,
 "seasons":[
 {
 "season":2017,
@@ -279,7 +279,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2016,
-"similarity":25,
+"similarity":22,
 "seasons":[
 {
 "season":2016,

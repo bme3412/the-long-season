@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
+"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
-"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
+"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
 },
 "player":{
 "id":"4278053",
@@ -58,13 +58,13 @@
 "impact_season":0.8,
 "war":0.9,
 "proj_war":[
--0.3,
+-0.4,
 2.9,
-7.0
+6.8
 ],
 "proj_gp":[
-56,
-75,
+57,
+76,
 82
 ],
 "proj_ppg":16.5,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8015,
+"p65":0.8046,
 "injury":null,
 "awards":{
 "mvp":0.0003,
 "all_nba":{
-"team_1":0.004,
-"team_2":0.0204,
-"team_3":0.0449,
-"any":0.0693
+"team_1":0.0036,
+"team_2":0.0185,
+"team_3":0.0411,
+"any":0.0632
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0115,
-"team_2":0.0222,
-"any":0.0337
+"team_1":0.0107,
+"team_2":0.0212,
+"any":0.0319
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1677,
-"any":0.1677
+"team_1":0.1609,
+"any":0.1609
 },
-"mip":0.0851
+"mip":0.0747
 },
 "stocks100":2.3,
 "team_drtg":114.4,
@@ -114,7 +114,7 @@
 "usage100":45,
 "ft_pct":24,
 "fg3a_rate":42,
-"fta_rate":52,
+"fta_rate":51,
 "ast100":98,
 "tov100":73,
 "dreb100":1,
@@ -161,7 +161,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2023,
-"similarity":39,
+"similarity":35,
 "seasons":[
 {
 "season":2022,
@@ -189,7 +189,7 @@
 "id":"3415",
 "name":"D.J. Augustin",
 "season":2018,
-"similarity":34,
+"similarity":31,
 "seasons":[
 {
 "season":2017,
@@ -221,7 +221,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2026,
-"similarity":23,
+"similarity":21,
 "seasons":[
 {
 "season":2025,
@@ -241,7 +241,7 @@
 "id":"3973",
 "name":"Darren Collison",
 "season":2017,
-"similarity":23,
+"similarity":20,
 "seasons":[
 {
 "season":2016,
@@ -265,7 +265,7 @@
 "id":"4238",
 "name":"Eric Bledsoe",
 "season":2020,
-"similarity":23,
+"similarity":20,
 "seasons":[
 {
 "season":2019,
@@ -289,7 +289,7 @@
 "id":"4015",
 "name":"Jeff Teague",
 "season":2018,
-"similarity":21,
+"similarity":18,
 "seasons":[
 {
 "season":2017,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
+"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
-"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
+"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
 },
 "player":{
 "id":"6583",
@@ -58,12 +58,12 @@
 "impact_season":3.1,
 "war":2.1,
 "proj_war":[
-3.3,
+3.4,
 6.9,
 11.2
 ],
 "proj_gp":[
-46,
+47,
 69,
 78
 ],
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6353,
+"p65":0.6362,
 "injury":null,
 "awards":{
-"mvp":0.0008,
+"mvp":0.0004,
 "all_nba":{
-"team_1":0.0171,
-"team_2":0.0727,
-"team_3":0.0901,
-"any":0.1799
+"team_1":0.0167,
+"team_2":0.0647,
+"team_3":0.095,
+"any":0.1764
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0529,
-"team_2":0.0856,
-"any":0.1385
+"team_1":0.0552,
+"team_2":0.0877,
+"any":0.1429
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.3244,
-"any":0.3244
+"team_1":0.3192,
+"any":0.3192
 },
-"mip":0.0104
+"mip":0.0097
 },
 "stocks100":3.4,
 "team_drtg":115.8,
@@ -179,7 +179,7 @@
 "id":"2983",
 "name":"LaMarcus Aldridge",
 "season":2018,
-"similarity":44,
+"similarity":41,
 "seasons":[
 {
 "season":2017,
@@ -211,7 +211,7 @@
 "id":"1977",
 "name":"Chris Bosh",
 "season":2016,
-"similarity":22,
+"similarity":19,
 "seasons":[
 {
 "season":2015,
@@ -227,7 +227,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2025,
-"similarity":16,
+"similarity":14,
 "seasons":[
 {
 "season":2024,
@@ -251,7 +251,7 @@
 "id":"3206",
 "name":"Marc Gasol",
 "season":2017,
-"similarity":15,
+"similarity":12,
 "seasons":[
 {
 "season":2016,
@@ -283,7 +283,7 @@
 "id":"996",
 "name":"Pau Gasol",
 "season":2017,
-"similarity":12,
+"similarity":10,
 "seasons":[
 {
 "season":2016,
@@ -307,7 +307,7 @@
 "id":"3015",
 "name":"Paul Millsap",
 "season":2019,
-"similarity":12,
+"similarity":10,
 "seasons":[
 {
 "season":2018,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
+"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
-"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
+"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
 },
 "player":{
 "id":"3032976",
@@ -58,12 +58,12 @@
 "impact_season":0.2,
 "war":1.0,
 "proj_war":[
-0.5,
+0.4,
 3.0,
 6.3
 ],
 "proj_gp":[
-48,
+49,
 70,
 79
 ],
@@ -73,20 +73,20 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6652,
+"p65":0.667,
 "injury":null,
 "awards":{
-"mvp":0.0003,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0006,
-"team_2":0.0037,
-"team_3":0.0102,
-"any":0.0145
+"team_1":0.0003,
+"team_2":0.0044,
+"team_3":0.0106,
+"any":0.0153
 },
-"dpoy":0.1363,
+"dpoy":0.1409,
 "all_def":{
-"team_1":0.3683,
-"team_2":0.208,
+"team_1":0.3715,
+"team_2":0.2048,
 "any":0.5763
 },
 "roy":0.0,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0295,
-"any":0.0295
+"team_1":0.0311,
+"any":0.0311
 },
 "mip":0.0002
 },
@@ -111,7 +111,7 @@
 "returning":true,
 "percentiles":{
 "ts":12,
-"usage100":13,
+"usage100":12,
 "ft_pct":1,
 "fg3a_rate":6,
 "fta_rate":100,
@@ -203,7 +203,7 @@
 "id":"2016",
 "name":"Zaza Pachulia",
 "season":2016,
-"similarity":5,
+"similarity":4,
 "seasons":[
 {
 "season":2015,
@@ -231,7 +231,7 @@
 "id":"984",
 "name":"Tyson Chandler",
 "season":2016,
-"similarity":5,
+"similarity":4,
 "seasons":[
 {
 "season":2015,
@@ -263,7 +263,7 @@
 "id":"2488653",
 "name":"Mason Plumlee",
 "season":2025,
-"similarity":4,
+"similarity":3,
 "seasons":[
 {
 "season":2024,
@@ -287,7 +287,7 @@
 "id":"3991",
 "name":"Tyler Hansbrough",
 "season":2015,
-"similarity":3,
+"similarity":2,
 "seasons":[
 {
 "season":2015,
@@ -303,7 +303,7 @@
 "id":"2384",
 "name":"Dwight Howard",
 "season":2016,
-"similarity":3,
+"similarity":2,
 "seasons":[
 {
 "season":2015,

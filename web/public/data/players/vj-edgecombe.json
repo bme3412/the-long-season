@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
+"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
-"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
+"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
 },
 "player":{
 "id":"5124612",
@@ -59,11 +59,11 @@
 "war":1.3,
 "proj_war":[
 1.0,
-4.1,
-7.7
+4.0,
+7.8
 ],
 "proj_gp":[
-57,
+56,
 75,
 81
 ],
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.7998,
+"p65":0.798,
 "injury":null,
 "awards":{
-"mvp":0.0003,
+"mvp":0.0005,
 "all_nba":{
-"team_1":0.0037,
-"team_2":0.02,
-"team_3":0.0392,
-"any":0.0629
+"team_1":0.0036,
+"team_2":0.0212,
+"team_3":0.0404,
+"any":0.0652
 },
-"dpoy":0.0001,
+"dpoy":0.0003,
 "all_def":{
-"team_1":0.0291,
-"team_2":0.0467,
-"any":0.0758
+"team_1":0.0268,
+"team_2":0.0458,
+"any":0.0726
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1473,
-"any":0.1473
+"team_1":0.1428,
+"any":0.1428
 },
-"mip":0.0019
+"mip":0.0014
 },
 "stocks100":2.8,
 "team_drtg":111.3,
@@ -137,7 +137,7 @@
 "id":"4709138",
 "name":"Brandin Podziemski",
 "season":2025,
-"similarity":79,
+"similarity":77,
 "seasons":[
 {
 "season":2024,
@@ -161,7 +161,7 @@
 "id":"3934673",
 "name":"Donte DiVincenzo",
 "season":2020,
-"similarity":57,
+"similarity":54,
 "seasons":[
 {
 "season":2019,
@@ -193,7 +193,7 @@
 "id":"4395630",
 "name":"Devin Vassell",
 "season":2022,
-"similarity":46,
+"similarity":43,
 "seasons":[
 {
 "season":2021,
@@ -225,7 +225,7 @@
 "id":"4396993",
 "name":"Tyrese Haliburton",
 "season":2021,
-"similarity":45,
+"similarity":42,
 "seasons":[
 {
 "season":2021,
@@ -253,7 +253,7 @@
 "id":"4066372",
 "name":"Kevin Huerter",
 "season":2021,
-"similarity":45,
+"similarity":42,
 "seasons":[
 {
 "season":2020,
@@ -285,7 +285,7 @@
 "id":"2594922",
 "name":"Otto Porter Jr.",
 "season":2016,
-"similarity":41,
+"similarity":38,
 "seasons":[
 {
 "season":2015,

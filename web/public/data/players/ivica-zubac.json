@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
+"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
-"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
+"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
 },
 "player":{
 "id":"4017837",
@@ -58,13 +58,13 @@
 "impact_season":-3.6,
 "war":0.2,
 "proj_war":[
--1.8,
+-1.9,
 0.6,
-3.3
+3.2
 ],
 "proj_gp":[
 40,
-64,
+63,
 76
 ],
 "proj_ppg":10.5,
@@ -73,7 +73,7 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.0718,
+"p65":0.0707,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -85,9 +85,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0,
-"team_2":0.0004,
-"any":0.0004
+"team_1":0.0001,
+"team_2":0.0002,
+"any":0.0003
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0019,
-"any":0.0019
+"team_1":0.0026,
+"any":0.0026
 },
 "mip":0.0
 },
@@ -115,7 +115,7 @@
 "ft_pct":45,
 "fg3a_rate":0,
 "fta_rate":81,
-"ast100":38,
+"ast100":37,
 "tov100":68,
 "dreb100":95,
 "oreb100":98,
@@ -191,7 +191,7 @@
 "id":"4278076",
 "name":"Nick Richards",
 "season":2025,
-"similarity":34,
+"similarity":31,
 "seasons":[
 {
 "season":2024,
@@ -215,7 +215,7 @@
 "id":"2968439",
 "name":"Aron Baynes",
 "season":2015,
-"similarity":30,
+"similarity":27,
 "seasons":[
 {
 "season":2015,
@@ -243,7 +243,7 @@
 "id":"6477",
 "name":"Jonas Valanciunas",
 "season":2023,
-"similarity":22,
+"similarity":20,
 "seasons":[
 {
 "season":2022,
@@ -271,7 +271,7 @@
 "id":"6474",
 "name":"Tristan Thompson",
 "season":2021,
-"similarity":15,
+"similarity":13,
 "seasons":[
 {
 "season":2020,
@@ -299,7 +299,7 @@
 "id":"4298",
 "name":"Timofey Mozgov",
 "season":2015,
-"similarity":12,
+"similarity":10,
 "seasons":[
 {
 "season":2015,
@@ -323,7 +323,7 @@
 "id":"6447",
 "name":"Enes Freedom",
 "season":2019,
-"similarity":11,
+"similarity":9,
 "seasons":[
 {
 "season":2018,

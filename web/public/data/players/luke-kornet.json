@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
+"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
-"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
+"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
 },
 "player":{
 "id":"3064560",
@@ -63,7 +63,7 @@
 3.7
 ],
 "proj_gp":[
-54,
+53,
 73,
 82
 ],
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0025,
-"any":0.0025
+"team_1":0.0018,
+"any":0.0018
 },
 "mip":0.0
 },
@@ -118,7 +118,7 @@
 "ft_pct":65,
 "fg3a_rate":0,
 "fta_rate":92,
-"ast100":43,
+"ast100":42,
 "tov100":2,
 "dreb100":56,
 "oreb100":93,
@@ -188,7 +188,7 @@
 "id":"2745",
 "name":"Brandon Bass",
 "season":2016,
-"similarity":13,
+"similarity":11,
 "seasons":[
 {
 "season":2015,
@@ -208,7 +208,7 @@
 "id":"984",
 "name":"Tyson Chandler",
 "season":2018,
-"similarity":11,
+"similarity":9,
 "seasons":[
 {
 "season":2017,
@@ -232,7 +232,7 @@
 "id":"2758",
 "name":"Marcin Gortat",
 "season":2017,
-"similarity":9,
+"similarity":8,
 "seasons":[
 {
 "season":2016,
@@ -256,7 +256,7 @@
 "id":"2488653",
 "name":"Mason Plumlee",
 "season":2025,
-"similarity":9,
+"similarity":7,
 "seasons":[
 {
 "season":2024,
@@ -280,7 +280,7 @@
 "id":"3032976",
 "name":"Rudy Gobert",
 "season":2025,
-"similarity":9,
+"similarity":7,
 "seasons":[
 {
 "season":2024,
@@ -304,7 +304,7 @@
 "id":"6474",
 "name":"Tristan Thompson",
 "season":2017,
-"similarity":8,
+"similarity":7,
 "seasons":[
 {
 "season":2016,

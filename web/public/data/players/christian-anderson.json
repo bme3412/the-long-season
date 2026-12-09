@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
+"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
-"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
+"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
 },
 "player":{
 "id":"5060701",
@@ -58,12 +58,12 @@
 "impact_season":-2.4,
 "war":0.0,
 "proj_war":[
--1.9,
-0.1,
+-2.0,
+0.2,
 2.3
 ],
 "proj_gp":[
-52,
+51,
 72,
 81
 ],
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0008,
+"roy":0.0005,
 "all_rookie":{
-"team_1":0.0362,
-"team_2":0.1467,
-"any":0.1829
+"team_1":0.0344,
+"team_2":0.1491,
+"any":0.1835
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0007,
-"any":0.0007
+"team_1":0.0004,
+"any":0.0004
 },
 "mip":0.0
 },
@@ -130,7 +130,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2022,
-"similarity":27,
+"similarity":24,
 "seasons":[
 {
 "season":2021,
@@ -158,7 +158,7 @@
 "id":"4396907",
 "name":"Darius Garland",
 "season":2021,
-"similarity":27,
+"similarity":24,
 "seasons":[
 {
 "season":2020,
@@ -190,7 +190,7 @@
 "id":"4845374",
 "name":"Bub Carrington",
 "season":2026,
-"similarity":25,
+"similarity":22,
 "seasons":[
 {
 "season":2025,
@@ -210,7 +210,7 @@
 "id":"4432107",
 "name":"Marcus Sasser",
 "season":2024,
-"similarity":23,
+"similarity":20,
 "seasons":[
 {
 "season":2024,
@@ -234,7 +234,7 @@
 "id":"4683678",
 "name":"Scoot Henderson",
 "season":2025,
-"similarity":20,
+"similarity":18,
 "seasons":[
 {
 "season":2024,
@@ -258,7 +258,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2021,
-"similarity":19,
+"similarity":17,
 "seasons":[
 {
 "season":2020,

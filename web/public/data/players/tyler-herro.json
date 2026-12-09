@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
+"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
-"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
+"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
 },
 "player":{
 "id":"4395725",
@@ -59,35 +59,35 @@
 "war":1.2,
 "proj_war":[
 0.9,
-3.5,
-7.0
+3.6,
+6.9
 ],
 "proj_gp":[
-47,
+48,
 70,
 79
 ],
-"proj_ppg":18.8,
+"proj_ppg":18.7,
 "min":697,
 "games_left":58,
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6563,
+"p65":0.6608,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0006,
-"team_2":0.0049,
-"team_3":0.0122,
-"any":0.0177
+"team_1":0.0008,
+"team_2":0.0036,
+"team_3":0.0102,
+"any":0.0146
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0018,
-"team_2":0.0027,
-"any":0.0045
+"team_1":0.0016,
+"team_2":0.0031,
+"any":0.0047
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0575,
-"any":0.0575
+"team_1":0.0544,
+"any":0.0544
 },
-"mip":0.0016
+"mip":0.0009
 },
 "stocks100":1.8,
 "team_drtg":118.0,
@@ -120,7 +120,7 @@
 "dreb100":35,
 "oreb100":36,
 "blk100":13,
-"stl100":37
+"stl100":36
 },
 "team_name":"Bucks",
 "team_color":"#00471B",
@@ -173,7 +173,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2024,
-"similarity":73,
+"similarity":71,
 "seasons":[
 {
 "season":2023,
@@ -201,7 +201,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2023,
-"similarity":72,
+"similarity":70,
 "seasons":[
 {
 "season":2022,
@@ -233,7 +233,7 @@
 "id":"3917376",
 "name":"Jaylen Brown",
 "season":2022,
-"similarity":65,
+"similarity":63,
 "seasons":[
 {
 "season":2021,
@@ -265,7 +265,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2018,
-"similarity":63,
+"similarity":60,
 "seasons":[
 {
 "season":2017,
@@ -297,7 +297,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2023,
-"similarity":62,
+"similarity":59,
 "seasons":[
 {
 "season":2022,
@@ -329,7 +329,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2025,
-"similarity":58,
+"similarity":56,
 "seasons":[
 {
 "season":2024,

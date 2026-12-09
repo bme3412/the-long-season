@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
+"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
-"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
+"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
 },
 "player":{
 "id":"6589",
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.4342,
+"p65":0.4483,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
-"team_3":0.0002,
-"any":0.0002
+"team_2":0.0001,
+"team_3":0.0,
+"any":0.0001
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0072,
-"team_2":0.0122,
-"any":0.0194
+"team_1":0.0076,
+"team_2":0.014,
+"any":0.0216
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.001,
-"any":0.001
+"team_1":0.0013,
+"any":0.0013
 },
 "mip":0.0
 },
@@ -113,13 +113,13 @@
 "ts":5,
 "usage100":3,
 "ft_pct":5,
-"fg3a_rate":58,
+"fg3a_rate":57,
 "fta_rate":39,
 "ast100":97,
 "tov100":93,
 "dreb100":62,
 "oreb100":60,
-"blk100":75,
+"blk100":76,
 "stl100":48
 },
 "team_name":"Warriors",
@@ -203,7 +203,7 @@
 "id":"165",
 "name":"Jamal Crawford",
 "season":2019,
-"similarity":8,
+"similarity":7,
 "seasons":[
 {
 "season":2018,
@@ -223,7 +223,7 @@
 "id":"2768",
 "name":"Jarrett Jack",
 "season":2018,
-"similarity":5,
+"similarity":4,
 "seasons":[
 {
 "season":2018,
@@ -235,7 +235,7 @@
 "id":"3468",
 "name":"Russell Westbrook",
 "season":2025,
-"similarity":5,
+"similarity":4,
 "seasons":[
 {
 "season":2024,
@@ -255,7 +255,7 @@
 "id":"1765",
 "name":"Matt Barnes",
 "season":2017,
-"similarity":4,
+"similarity":3,
 "seasons":[
 {
 "season":2016,
@@ -271,7 +271,7 @@
 "id":"1987",
 "name":"Dwyane Wade",
 "season":2018,
-"similarity":4,
+"similarity":3,
 "seasons":[
 {
 "season":2018,
@@ -287,7 +287,7 @@
 "id":"1994",
 "name":"Steve Blake",
 "season":2015,
-"similarity":3,
+"similarity":2,
 "seasons":[
 {
 "season":2015,

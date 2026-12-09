@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
+"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
-"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
+"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
 },
 "player":{
 "id":"4278580",
@@ -73,15 +73,15 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.0078,
+"p65":0.0098,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0,
-"any":0.0
+"team_3":0.0001,
+"any":0.0001
 },
 "dpoy":0.0,
 "all_def":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0131,
-"any":0.0131
+"team_1":0.0135,
+"any":0.0135
 },
 "mip":0.0
 },
@@ -113,13 +113,13 @@
 "ts":31,
 "usage100":38,
 "ft_pct":55,
-"fg3a_rate":61,
+"fg3a_rate":60,
 "fta_rate":33,
 "ast100":30,
 "tov100":20,
 "dreb100":68,
 "oreb100":62,
-"blk100":72,
+"blk100":71,
 "stl100":48
 },
 "team_name":"Lakers",
@@ -161,7 +161,7 @@
 "id":"2797",
 "name":"Marvin Williams",
 "season":2015,
-"similarity":71,
+"similarity":69,
 "seasons":[
 {
 "season":2015,
@@ -189,7 +189,7 @@
 "id":"4248",
 "name":"Al-Farouq Aminu",
 "season":2016,
-"similarity":71,
+"similarity":69,
 "seasons":[
 {
 "season":2015,
@@ -221,7 +221,7 @@
 "id":"3998",
 "name":"Jonas Jerebko",
 "season":2015,
-"similarity":67,
+"similarity":65,
 "seasons":[
 {
 "season":2015,
@@ -249,7 +249,7 @@
 "id":"4341",
 "name":"Nicolo Melli",
 "season":2020,
-"similarity":66,
+"similarity":64,
 "seasons":[
 {
 "season":2020,
@@ -265,7 +265,7 @@
 "id":"2767",
 "name":"Ersan Ilyasova",
 "season":2016,
-"similarity":64,
+"similarity":62,
 "seasons":[
 {
 "season":2015,
@@ -297,7 +297,7 @@
 "id":"4066268",
 "name":"Duop Reath",
 "season":2024,
-"similarity":63,
+"similarity":61,
 "seasons":[
 {
 "season":2024,

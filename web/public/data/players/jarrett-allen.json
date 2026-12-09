@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
+"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
-"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
+"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
 },
 "player":{
 "id":"4066328",
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.4997,
+"p65":0.4987,
 "injury":null,
 "awards":{
-"mvp":0.0003,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0005,
-"team_2":0.0038,
-"team_3":0.0095,
-"any":0.0138
+"team_1":0.0004,
+"team_2":0.0029,
+"team_3":0.0092,
+"any":0.0125
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0074,
-"team_2":0.0113,
-"any":0.0187
+"team_1":0.0069,
+"team_2":0.0106,
+"any":0.0175
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0345,
-"any":0.0345
+"team_1":0.0322,
+"any":0.0322
 },
-"mip":0.0003
+"mip":0.0002
 },
 "stocks100":3.5,
 "team_drtg":115.2,
@@ -117,7 +117,7 @@
 "fta_rate":93,
 "ast100":24,
 "tov100":33,
-"dreb100":88,
+"dreb100":87,
 "oreb100":91,
 "blk100":90,
 "stl100":25
@@ -185,7 +185,7 @@
 "id":"4278049",
 "name":"Daniel Gafford",
 "season":2026,
-"similarity":66,
+"similarity":64,
 "seasons":[
 {
 "season":2025,
@@ -205,7 +205,7 @@
 "id":"3906665",
 "name":"Brandon Clarke",
 "season":2023,
-"similarity":59,
+"similarity":56,
 "seasons":[
 {
 "season":2022,
@@ -233,7 +233,7 @@
 "id":"2993370",
 "name":"Richaun Holmes",
 "season":2020,
-"similarity":47,
+"similarity":44,
 "seasons":[
 {
 "season":2019,
@@ -265,7 +265,7 @@
 "id":"3064559",
 "name":"Damian Jones",
 "season":2022,
-"similarity":45,
+"similarity":42,
 "seasons":[
 {
 "season":2021,
@@ -289,7 +289,7 @@
 "id":"4277848",
 "name":"Marvin Bagley III",
 "season":2026,
-"similarity":39,
+"similarity":36,
 "seasons":[
 {
 "season":2025,
@@ -309,7 +309,7 @@
 "id":"2991055",
 "name":"Montrezl Harrell",
 "season":2022,
-"similarity":34,
+"similarity":31,
 "seasons":[
 {
 "season":2021,

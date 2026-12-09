@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
+"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
-"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
+"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
 },
 "player":{
 "id":"2991070",
@@ -58,9 +58,9 @@
 "impact_season":-0.2,
 "war":0.3,
 "proj_war":[
--1.1,
+-1.0,
 1.0,
-3.4
+3.5
 ],
 "proj_gp":[
 37,
@@ -73,24 +73,24 @@
 "max_gp":72,
 "can_miss":7,
 "ineligible_65":false,
-"p65":0.1791,
+"p65":0.1759,
 "injury":{
 "status":"Out",
-"return_date":"2026-12-08"
+"return_date":"2026-12-11"
 },
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0001,
-"team_3":0.0009,
-"any":0.001
+"team_2":0.0004,
+"team_3":0.0,
+"any":0.0004
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0019,
-"team_2":0.0019,
-"any":0.0038
+"team_1":0.0008,
+"team_2":0.001,
+"any":0.0018
 },
 "roy":0.0,
 "all_rookie":{
@@ -98,10 +98,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0003,
+"smoy":0.0004,
 "all_star":{
-"team_1":0.0039,
-"any":0.0039
+"team_1":0.0027,
+"any":0.0027
 },
 "mip":0.0
 },
@@ -117,8 +117,8 @@
 "usage100":51,
 "ft_pct":48,
 "fg3a_rate":54,
-"fta_rate":52,
-"ast100":38,
+"fta_rate":51,
+"ast100":37,
 "tov100":45,
 "dreb100":0,
 "oreb100":30,
@@ -206,7 +206,7 @@
 "id":"3209",
 "name":"Jeff Green",
 "season":2019,
-"similarity":40,
+"similarity":37,
 "seasons":[
 {
 "season":2018,
@@ -238,7 +238,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2026,
-"similarity":35,
+"similarity":32,
 "seasons":[
 {
 "season":2025,
@@ -258,7 +258,7 @@
 "id":"6462",
 "name":"Marcus Morris Sr.",
 "season":2020,
-"similarity":25,
+"similarity":22,
 "seasons":[
 {
 "season":2019,
@@ -290,7 +290,7 @@
 "id":"4249",
 "name":"Gordon Hayward",
 "season":2022,
-"similarity":25,
+"similarity":22,
 "seasons":[
 {
 "season":2021,
@@ -314,7 +314,7 @@
 "id":"3431",
 "name":"Eric Gordon",
 "season":2023,
-"similarity":22,
+"similarity":19,
 "seasons":[
 {
 "season":2022,
@@ -342,7 +342,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2024,
-"similarity":21,
+"similarity":18,
 "seasons":[
 {
 "season":2023,

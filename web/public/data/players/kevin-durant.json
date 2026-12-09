@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
+"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
-"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
+"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
 },
 "player":{
 "id":"3202",
@@ -60,34 +60,34 @@
 "proj_war":[
 1.2,
 4.1,
-7.7
+7.6
 ],
 "proj_gp":[
 57,
 76,
 82
 ],
-"proj_ppg":20.5,
+"proj_ppg":20.6,
 "min":763,
 "games_left":59,
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8157,
+"p65":0.8133,
 "injury":null,
 "awards":{
-"mvp":0.0031,
+"mvp":0.0025,
 "all_nba":{
-"team_1":0.0843,
-"team_2":0.2312,
-"team_3":0.2082,
-"any":0.5237
+"team_1":0.0719,
+"team_2":0.2334,
+"team_3":0.209,
+"any":0.5143
 },
-"dpoy":0.0002,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0093,
-"team_2":0.017,
-"any":0.0263
+"team_1":0.0073,
+"team_2":0.0151,
+"any":0.0224
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.5921,
-"any":0.5921
+"team_1":0.5869,
+"any":0.5869
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":1.8,
 "team_drtg":110.8,
@@ -197,7 +197,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2023,
-"similarity":6,
+"similarity":4,
 "seasons":[
 {
 "season":2022,
@@ -217,7 +217,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2026,
-"similarity":3,
+"similarity":2,
 "seasons":[
 {
 "season":2025,
@@ -237,7 +237,7 @@
 "id":"3059318",
 "name":"Joel Embiid",
 "season":2026,
-"similarity":3,
+"similarity":2,
 "seasons":[
 {
 "season":2025,

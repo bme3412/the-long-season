@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
+"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
-"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
+"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
 },
 "player":{
 "id":"4591725",
@@ -73,7 +73,7 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.2529,
+"p65":0.2601,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -85,9 +85,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0005,
-"team_2":0.001,
-"any":0.0015
+"team_1":0.0006,
+"team_2":0.0012,
+"any":0.0018
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0021,
-"any":0.0021
+"team_1":0.0023,
+"any":0.0023
 },
 "mip":0.0
 },
@@ -114,7 +114,7 @@
 "usage100":76,
 "ft_pct":35,
 "fg3a_rate":53,
-"fta_rate":18,
+"fta_rate":17,
 "ast100":85,
 "tov100":86,
 "dreb100":62,
@@ -155,7 +155,7 @@
 "id":"2968361",
 "name":"Raul Neto",
 "season":2016,
-"similarity":40,
+"similarity":37,
 "seasons":[
 {
 "season":2016,
@@ -183,7 +183,7 @@
 "id":"6454",
 "name":"Shelvin Mack",
 "season":2017,
-"similarity":40,
+"similarity":37,
 "seasons":[
 {
 "season":2016,
@@ -207,7 +207,7 @@
 "id":"2990992",
 "name":"Marcus Smart",
 "season":2018,
-"similarity":39,
+"similarity":36,
 "seasons":[
 {
 "season":2017,
@@ -239,7 +239,7 @@
 "id":"4432809",
 "name":"Cole Anthony",
 "season":2025,
-"similarity":37,
+"similarity":34,
 "seasons":[
 {
 "season":2024,
@@ -259,7 +259,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2024,
-"similarity":36,
+"similarity":33,
 "seasons":[
 {
 "season":2023,
@@ -287,7 +287,7 @@
 "id":"4432241",
 "name":"Jamal Shead",
 "season":2025,
-"similarity":36,
+"similarity":33,
 "seasons":[
 {
 "season":2025,

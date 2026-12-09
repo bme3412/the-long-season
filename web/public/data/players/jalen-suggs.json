@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
+"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
-"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
+"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
 },
 "player":{
 "id":"4432165",
@@ -60,7 +60,7 @@
 "proj_war":[
 -1.9,
 0.8,
-4.0
+3.9
 ],
 "proj_gp":[
 37,
@@ -73,21 +73,21 @@
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.3836,
+"p65":0.3776,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0001,
-"team_3":0.001,
-"any":0.0011
+"team_1":0.0001,
+"team_2":0.0002,
+"team_3":0.0007,
+"any":0.001
 },
-"dpoy":0.0001,
+"dpoy":0.0002,
 "all_def":{
-"team_1":0.0135,
-"team_2":0.0221,
-"any":0.0356
+"team_1":0.0141,
+"team_2":0.0231,
+"any":0.0372
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0031,
-"any":0.0031
+"team_1":0.0041,
+"any":0.0041
 },
 "mip":0.0
 },
@@ -111,9 +111,9 @@
 "returning":true,
 "percentiles":{
 "ts":3,
-"usage100":53,
+"usage100":54,
 "ft_pct":25,
-"fg3a_rate":61,
+"fg3a_rate":60,
 "fta_rate":26,
 "ast100":83,
 "tov100":95,
@@ -161,7 +161,7 @@
 "id":"4065635",
 "name":"Ky Bowman",
 "season":2020,
-"similarity":19,
+"similarity":17,
 "seasons":[
 {
 "season":2020,
@@ -173,7 +173,7 @@
 "id":"3450",
 "name":"O.J. Mayo",
 "season":2016,
-"similarity":15,
+"similarity":13,
 "seasons":[
 {
 "season":2015,
@@ -189,7 +189,7 @@
 "id":"3062667",
 "name":"DeAndre' Bembry",
 "season":2019,
-"similarity":14,
+"similarity":12,
 "seasons":[
 {
 "season":2018,
@@ -217,7 +217,7 @@
 "id":"2990992",
 "name":"Marcus Smart",
 "season":2018,
-"similarity":14,
+"similarity":12,
 "seasons":[
 {
 "season":2017,
@@ -249,7 +249,7 @@
 "id":"2968361",
 "name":"Raul Neto",
 "season":2016,
-"similarity":13,
+"similarity":11,
 "seasons":[
 {
 "season":2016,
@@ -277,7 +277,7 @@
 "id":"2596108",
 "name":"Michael Carter-Williams",
 "season":2016,
-"similarity":12,
+"similarity":10,
 "seasons":[
 {
 "season":2015,

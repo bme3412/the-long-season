@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
+"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
-"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
+"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
 },
 "player":{
 "id":"4684742",
@@ -58,12 +58,12 @@
 "impact_season":1.9,
 "war":1.3,
 "proj_war":[
-1.3,
-4.3,
+1.2,
+4.4,
 8.1
 ],
 "proj_gp":[
-55,
+56,
 75,
 81
 ],
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.7004,
+"p65":0.7008,
 "injury":null,
 "awards":{
-"mvp":0.0004,
+"mvp":0.0003,
 "all_nba":{
-"team_1":0.0021,
-"team_2":0.012,
-"team_3":0.0231,
-"any":0.0372
+"team_1":0.0023,
+"team_2":0.0105,
+"team_3":0.023,
+"any":0.0358
 },
-"dpoy":0.0235,
+"dpoy":0.0202,
 "all_def":{
-"team_1":0.2492,
-"team_2":0.2318,
-"any":0.481
+"team_1":0.2516,
+"team_2":0.2304,
+"any":0.482
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.079,
-"any":0.079
+"team_1":0.0761,
+"any":0.0761
 },
-"mip":0.0024
+"mip":0.0029
 },
 "stocks100":4.4,
 "team_drtg":107.1,
@@ -149,7 +149,7 @@
 "id":"4433134",
 "name":"Scottie Barnes",
 "season":2026,
-"similarity":37,
+"similarity":34,
 "seasons":[
 {
 "season":2025,
@@ -169,7 +169,7 @@
 "id":"4684740",
 "name":"Amen Thompson",
 "season":2025,
-"similarity":29,
+"similarity":26,
 "seasons":[
 {
 "season":2024,
@@ -193,7 +193,7 @@
 "id":"3907387",
 "name":"Ben Simmons",
 "season":2018,
-"similarity":28,
+"similarity":25,
 "seasons":[
 {
 "season":2018,
@@ -217,7 +217,7 @@
 "id":"2580365",
 "name":"Larry Nance Jr.",
 "season":2019,
-"similarity":23,
+"similarity":20,
 "seasons":[
 {
 "season":2018,
@@ -249,7 +249,7 @@
 "id":"6589",
 "name":"Draymond Green",
 "season":2016,
-"similarity":18,
+"similarity":15,
 "seasons":[
 {
 "season":2015,
@@ -281,7 +281,7 @@
 "id":"4701230",
 "name":"Jalen Johnson",
 "season":2025,
-"similarity":17,
+"similarity":15,
 "seasons":[
 {
 "season":2024,
@@ -297,7 +297,7 @@
 },
 {
 "season":2027,
-"war":1.0
+"war":0.7
 }
 ]
 }

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
+"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
-"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
+"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
 },
 "player":{
 "id":"3133602",
@@ -58,9 +58,9 @@
 "impact_season":-2.7,
 "war":-0.0,
 "proj_war":[
--2.6,
+-2.5,
 -0.1,
-2.2
+2.3
 ],
 "proj_gp":[
 44,
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0004,
-"any":0.0004
+"team_1":0.0009,
+"any":0.0009
 },
 "mip":0.0
 },
@@ -113,14 +113,14 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":28,
+"ts":27,
 "usage100":32,
 "ft_pct":72,
 "fg3a_rate":91,
 "fta_rate":8,
-"ast100":40,
+"ast100":39,
 "tov100":41,
-"dreb100":26,
+"dreb100":27,
 "oreb100":26,
 "blk100":0,
 "stl100":25
@@ -182,7 +182,7 @@
 "id":"3899664",
 "name":"Simone Fontecchio",
 "season":2025,
-"similarity":49,
+"similarity":46,
 "seasons":[
 {
 "season":2024,
@@ -206,7 +206,7 @@
 "id":"2444",
 "name":"JR Smith",
 "season":2018,
-"similarity":47,
+"similarity":44,
 "seasons":[
 {
 "season":2017,
@@ -230,7 +230,7 @@
 "id":"2990962",
 "name":"Taurean Prince",
 "season":2024,
-"similarity":47,
+"similarity":44,
 "seasons":[
 {
 "season":2023,
@@ -258,7 +258,7 @@
 "id":"6617",
 "name":"Austin Rivers",
 "season":2022,
-"similarity":46,
+"similarity":43,
 "seasons":[
 {
 "season":2021,
@@ -278,7 +278,7 @@
 "id":"2528794",
 "name":"Joe Harris",
 "season":2017,
-"similarity":43,
+"similarity":40,
 "seasons":[
 {
 "season":2016,
@@ -310,7 +310,7 @@
 "id":"3155526",
 "name":"Dillon Brooks",
 "season":2024,
-"similarity":43,
+"similarity":40,
 "seasons":[
 {
 "season":2023,

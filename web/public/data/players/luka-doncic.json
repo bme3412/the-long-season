@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
+"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
-"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
+"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
 },
 "player":{
 "id":"3945274",
@@ -58,12 +58,12 @@
 "impact_season":6.4,
 "war":4.0,
 "proj_war":[
-7.7,
+7.9,
 12.5,
 17.4
 ],
 "proj_gp":[
-47,
+48,
 70,
 79
 ],
@@ -73,24 +73,24 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6557,
+"p65":0.6542,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2026-12-10"
 },
 "awards":{
-"mvp":0.3121,
+"mvp":0.2991,
 "all_nba":{
-"team_1":0.6521,
-"team_2":0.0036,
-"team_3":0.0,
-"any":0.6557
+"team_1":0.6482,
+"team_2":0.0059,
+"team_3":0.0001,
+"any":0.6542
 },
-"dpoy":0.0003,
+"dpoy":0.0011,
 "all_def":{
-"team_1":0.0656,
-"team_2":0.0985,
-"any":0.1641
+"team_1":0.0666,
+"team_2":0.0974,
+"any":0.164
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.9997,
-"any":0.9997
+"team_1":0.9992,
+"any":0.9992
 },
-"mip":0.0682
+"mip":0.068
 },
 "stocks100":3.2,
 "team_drtg":110.6,
@@ -182,7 +182,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2019,
-"similarity":58,
+"similarity":56,
 "seasons":[
 {
 "season":2018,
@@ -214,7 +214,7 @@
 "id":"1966",
 "name":"LeBron James",
 "season":2015,
-"similarity":9,
+"similarity":7,
 "seasons":[
 {
 "season":2015,
@@ -242,7 +242,7 @@
 "id":"3468",
 "name":"Russell Westbrook",
 "season":2017,
-"similarity":7,
+"similarity":5,
 "seasons":[
 {
 "season":2016,
@@ -274,7 +274,7 @@
 "id":"6450",
 "name":"Kawhi Leonard",
 "season":2020,
-"similarity":4,
+"similarity":3,
 "seasons":[
 {
 "season":2019,
@@ -302,7 +302,7 @@
 "id":"3975",
 "name":"Stephen Curry",
 "season":2018,
-"similarity":3,
+"similarity":2,
 "seasons":[
 {
 "season":2017,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
+"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
-"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
+"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
 },
 "player":{
 "id":"4702382",
@@ -58,9 +58,9 @@
 "impact_season":1.4,
 "war":0.7,
 "proj_war":[
--0.3,
+-0.2,
 2.4,
-5.7
+5.6
 ],
 "proj_gp":[
 47,
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6564,
+"p65":0.6584,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0004,
-"team_2":0.0028,
-"team_3":0.005,
-"any":0.0082
+"team_1":0.0002,
+"team_2":0.0026,
+"team_3":0.0071,
+"any":0.0099
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.002,
-"team_2":0.0034,
-"any":0.0054
+"team_1":0.0019,
+"team_2":0.0048,
+"any":0.0067
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0671,
+"smoy":0.0705,
 "all_star":{
-"team_1":0.0288,
-"any":0.0288
+"team_1":0.0315,
+"any":0.0315
 },
-"mip":0.0072
+"mip":0.0062
 },
 "stocks100":1.1,
 "team_drtg":111.5,
@@ -143,7 +143,7 @@
 "id":"3157465",
 "name":"Duncan Robinson",
 "season":2020,
-"similarity":74,
+"similarity":72,
 "seasons":[
 {
 "season":2019,
@@ -175,7 +175,7 @@
 "id":"4065778",
 "name":"Max Strus",
 "season":2022,
-"similarity":51,
+"similarity":49,
 "seasons":[
 {
 "season":2021,
@@ -207,7 +207,7 @@
 "id":"3913174",
 "name":"Luke Kennard",
 "season":2023,
-"similarity":47,
+"similarity":44,
 "seasons":[
 {
 "season":2022,
@@ -239,7 +239,7 @@
 "id":"4065804",
 "name":"Sam Hauser",
 "season":2023,
-"similarity":46,
+"similarity":43,
 "seasons":[
 {
 "season":2022,
@@ -263,7 +263,7 @@
 },
 {
 "season":2027,
-"war":1.9
+"war":2.0
 }
 ]
 },
@@ -271,7 +271,7 @@
 "id":"2528588",
 "name":"Doug McDermott",
 "season":2020,
-"similarity":38,
+"similarity":35,
 "seasons":[
 {
 "season":2019,
@@ -303,7 +303,7 @@
 "id":"2528794",
 "name":"Joe Harris",
 "season":2021,
-"similarity":35,
+"similarity":32,
 "seasons":[
 {
 "season":2020,

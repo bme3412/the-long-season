@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
+"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
-"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
+"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
 },
 "player":{
 "id":"4601025",
@@ -60,11 +60,11 @@
 "proj_war":[
 -3.4,
 -0.5,
-2.1
+2.2
 ],
 "proj_gp":[
-46,
-68,
+45,
+69,
 78
 ],
 "proj_ppg":10.7,
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.4822,
+"p65":0.4811,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0003,
-"team_3":0.0005,
-"any":0.0009
+"team_1":0.0,
+"team_2":0.0005,
+"team_3":0.0009,
+"any":0.0014
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0008,
-"team_2":0.0022,
-"any":0.003
+"team_1":0.0013,
+"team_2":0.0024,
+"any":0.0037
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0056,
-"any":0.0056
+"team_1":0.0048,
+"any":0.0048
 },
-"mip":0.0003
+"mip":0.0004
 },
 "stocks100":2.1,
 "team_drtg":114.4,
@@ -118,7 +118,7 @@
 "ast100":62,
 "tov100":65,
 "dreb100":10,
-"oreb100":41,
+"oreb100":42,
 "blk100":6,
 "stl100":68
 },
@@ -143,7 +143,7 @@
 "id":"4397014",
 "name":"Quentin Grimes",
 "season":2026,
-"similarity":22,
+"similarity":20,
 "seasons":[
 {
 "season":2025,
@@ -163,7 +163,7 @@
 "id":"4592691",
 "name":"Jake LaRavia",
 "season":2025,
-"similarity":19,
+"similarity":16,
 "seasons":[
 {
 "season":2024,
@@ -187,7 +187,7 @@
 "id":"4432811",
 "name":"Josh Green",
 "season":2023,
-"similarity":19,
+"similarity":16,
 "seasons":[
 {
 "season":2022,
@@ -219,7 +219,7 @@
 "id":"4396818",
 "name":"Jordan Miller",
 "season":2026,
-"similarity":16,
+"similarity":14,
 "seasons":[
 {
 "season":2025,
@@ -235,7 +235,7 @@
 "id":"4997536",
 "name":"Gui Santos",
 "season":2026,
-"similarity":16,
+"similarity":14,
 "seasons":[
 {
 "season":2025,
@@ -255,7 +255,7 @@
 "id":"4277811",
 "name":"Collin Sexton",
 "season":2023,
-"similarity":14,
+"similarity":12,
 "seasons":[
 {
 "season":2022,

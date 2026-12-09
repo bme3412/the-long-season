@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
+"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
-"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
+"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
 },
 "player":{
 "id":"1966",
@@ -59,12 +59,12 @@
 "war":1.7,
 "proj_war":[
 2.2,
-5.4,
-9.4
+5.3,
+9.3
 ],
 "proj_gp":[
 41,
-64,
+63,
 74
 ],
 "proj_ppg":16.0,
@@ -73,21 +73,21 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.4747,
+"p65":0.4673,
 "injury":null,
 "awards":{
 "mvp":0.0008,
 "all_nba":{
-"team_1":0.0103,
-"team_2":0.0519,
-"team_3":0.072,
-"any":0.1342
+"team_1":0.0108,
+"team_2":0.0534,
+"team_3":0.0715,
+"any":0.1357
 },
-"dpoy":0.0,
+"dpoy":0.0002,
 "all_def":{
-"team_1":0.0076,
-"team_2":0.0152,
-"any":0.0228
+"team_1":0.0095,
+"team_2":0.0163,
+"any":0.0258
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2415,
-"any":0.2415
+"team_1":0.2452,
+"any":0.2452
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":2.4,
 "team_drtg":111.3,
@@ -203,7 +203,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2026,
-"similarity":7,
+"similarity":5,
 "seasons":[
 {
 "season":2025,
@@ -223,7 +223,7 @@
 "id":"272",
 "name":"Manu Ginobili",
 "season":2016,
-"similarity":5,
+"similarity":4,
 "seasons":[
 {
 "season":2015,
@@ -247,7 +247,7 @@
 "id":"662",
 "name":"Paul Pierce",
 "season":2015,
-"similarity":5,
+"similarity":3,
 "seasons":[
 {
 "season":2015,
@@ -267,7 +267,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2026,
-"similarity":3,
+"similarity":2,
 "seasons":[
 {
 "season":2025,
@@ -287,7 +287,7 @@
 "id":"3995",
 "name":"Jrue Holiday",
 "season":2026,
-"similarity":2,
+"similarity":1,
 "seasons":[
 {
 "season":2025,
@@ -307,7 +307,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2026,
-"similarity":2,
+"similarity":1,
 "seasons":[
 {
 "season":2025,

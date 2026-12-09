@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
+"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
-"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
+"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
 },
 "player":{
 "id":"4888725",
@@ -60,7 +60,7 @@
 "proj_war":[
 -0.5,
 1.0,
-2.6
+2.7
 ],
 "proj_gp":[
 53,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0009,
-"any":0.0009
+"team_1":0.0007,
+"any":0.0007
 },
 "mip":0.0
 },
@@ -110,11 +110,11 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":51,
+"ts":52,
 "usage100":6,
-"ft_pct":3,
+"ft_pct":2,
 "fg3a_rate":54,
-"fta_rate":51,
+"fta_rate":50,
 "ast100":32,
 "tov100":4,
 "dreb100":77,
@@ -143,7 +143,7 @@
 "id":"4264",
 "name":"Patrick Patterson",
 "season":2015,
-"similarity":46,
+"similarity":43,
 "seasons":[
 {
 "season":2015,
@@ -171,7 +171,7 @@
 "id":"4701230",
 "name":"Jalen Johnson",
 "season":2023,
-"similarity":44,
+"similarity":41,
 "seasons":[
 {
 "season":2022,
@@ -195,7 +195,7 @@
 },
 {
 "season":2027,
-"war":1.0
+"war":0.7
 }
 ]
 },
@@ -203,7 +203,7 @@
 "id":"2530596",
 "name":"Andre Roberson",
 "season":2016,
-"similarity":44,
+"similarity":41,
 "seasons":[
 {
 "season":2015,
@@ -231,7 +231,7 @@
 "id":"3134932",
 "name":"John Konchar",
 "season":2022,
-"similarity":44,
+"similarity":41,
 "seasons":[
 {
 "season":2021,
@@ -263,7 +263,7 @@
 "id":"4432907",
 "name":"Justin Champagnie",
 "season":2026,
-"similarity":43,
+"similarity":40,
 "seasons":[
 {
 "season":2025,
@@ -283,7 +283,7 @@
 "id":"3062679",
 "name":"Josh Hart",
 "season":2018,
-"similarity":35,
+"similarity":32,
 "seasons":[
 {
 "season":2018,

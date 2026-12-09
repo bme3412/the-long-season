@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
+"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
-"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
+"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
 },
 "player":{
 "id":"5105839",
@@ -58,12 +58,12 @@
 "impact_season":-0.4,
 "war":0.2,
 "proj_war":[
--2.0,
+-2.1,
 0.5,
-3.2
+3.1
 ],
 "proj_gp":[
-56,
+57,
 76,
 82
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0023,
-"any":0.0023
+"team_1":0.0029,
+"any":0.0029
 },
 "mip":0.0
 },
@@ -113,8 +113,8 @@
 "ts":63,
 "usage100":76,
 "ft_pct":66,
-"fg3a_rate":62,
-"fta_rate":9,
+"fg3a_rate":61,
+"fta_rate":10,
 "ast100":51,
 "tov100":73,
 "dreb100":62,
@@ -149,7 +149,7 @@
 "id":"4683747",
 "name":"Jaylon Tyson",
 "season":2026,
-"similarity":62,
+"similarity":59,
 "seasons":[
 {
 "season":2025,
@@ -169,7 +169,7 @@
 "id":"3919454",
 "name":"Terence Davis",
 "season":2020,
-"similarity":58,
+"similarity":55,
 "seasons":[
 {
 "season":2020,
@@ -193,7 +193,7 @@
 "id":"4395725",
 "name":"Tyler Herro",
 "season":2023,
-"similarity":57,
+"similarity":54,
 "seasons":[
 {
 "season":2022,
@@ -225,7 +225,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2022,
-"similarity":53,
+"similarity":50,
 "seasons":[
 {
 "season":2021,
@@ -257,7 +257,7 @@
 "id":"4397014",
 "name":"Quentin Grimes",
 "season":2025,
-"similarity":49,
+"similarity":46,
 "seasons":[
 {
 "season":2024,
@@ -281,7 +281,7 @@
 "id":"2990962",
 "name":"Taurean Prince",
 "season":2018,
-"similarity":47,
+"similarity":44,
 "seasons":[
 {
 "season":2017,

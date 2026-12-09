@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
+"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
-"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
+"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
 },
 "player":{
 "id":"4066261",
@@ -63,7 +63,7 @@
 11.5
 ],
 "proj_gp":[
-56,
+57,
 75,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.7822,
+"p65":0.7804,
 "injury":null,
 "awards":{
-"mvp":0.0035,
+"mvp":0.0047,
 "all_nba":{
-"team_1":0.0405,
-"team_2":0.1413,
-"team_3":0.1621,
-"any":0.3439
+"team_1":0.0376,
+"team_2":0.1421,
+"team_3":0.1546,
+"any":0.3343
 },
 "dpoy":0.0011,
 "all_def":{
-"team_1":0.1695,
-"team_2":0.2111,
-"any":0.3806
+"team_1":0.1714,
+"team_2":0.2033,
+"any":0.3747
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.4705,
-"any":0.4705
+"team_1":0.46,
+"any":0.46
 },
-"mip":0.0055
+"mip":0.0072
 },
 "stocks100":3.5,
 "team_drtg":114.4,
@@ -110,8 +110,8 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":67,
-"usage100":69,
+"ts":68,
+"usage100":68,
 "ft_pct":32,
 "fg3a_rate":17,
 "fta_rate":97,
@@ -185,7 +185,7 @@
 "id":"6430",
 "name":"Jimmy Butler III",
 "season":2019,
-"similarity":34,
+"similarity":31,
 "seasons":[
 {
 "season":2018,
@@ -217,7 +217,7 @@
 "id":"3015",
 "name":"Paul Millsap",
 "season":2015,
-"similarity":15,
+"similarity":13,
 "seasons":[
 {
 "season":2015,
@@ -245,7 +245,7 @@
 "id":"2531367",
 "name":"Dwight Powell",
 "season":2018,
-"similarity":11,
+"similarity":9,
 "seasons":[
 {
 "season":2017,
@@ -277,7 +277,7 @@
 "id":"2993874",
 "name":"Kyle Anderson",
 "season":2021,
-"similarity":9,
+"similarity":7,
 "seasons":[
 {
 "season":2020,
@@ -309,7 +309,7 @@
 "id":"4066328",
 "name":"Jarrett Allen",
 "season":2026,
-"similarity":9,
+"similarity":7,
 "seasons":[
 {
 "season":2025,
@@ -329,7 +329,7 @@
 "id":"6450",
 "name":"Kawhi Leonard",
 "season":2019,
-"similarity":8,
+"similarity":7,
 "seasons":[
 {
 "season":2018,

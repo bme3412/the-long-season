@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
+"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
-"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
+"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
 },
 "player":{
 "id":"5254165",
@@ -60,7 +60,7 @@
 "proj_war":[
 -2.2,
 0.1,
-2.4
+2.3
 ],
 "proj_gp":[
 56,
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.002,
+"roy":0.0024,
 "all_rookie":{
-"team_1":0.0955,
-"team_2":0.3074,
-"any":0.4029
+"team_1":0.0991,
+"team_2":0.2961,
+"any":0.3952
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0013,
-"any":0.0013
+"team_1":0.0012,
+"any":0.0012
 },
 "mip":0.0
 },
@@ -113,12 +113,12 @@
 "ts":32,
 "usage100":81,
 "ft_pct":90,
-"fg3a_rate":58,
+"fg3a_rate":57,
 "fta_rate":99,
 "ast100":67,
 "tov100":81,
 "dreb100":46,
-"oreb100":41,
+"oreb100":42,
 "blk100":6,
 "stl100":25
 },
@@ -130,7 +130,7 @@
 "id":"4683634",
 "name":"Bennedict Mathurin",
 "season":2026,
-"similarity":27,
+"similarity":24,
 "seasons":[
 {
 "season":2025,
@@ -150,7 +150,7 @@
 "id":"4432573",
 "name":"Paolo Banchero",
 "season":2023,
-"similarity":17,
+"similarity":14,
 "seasons":[
 {
 "season":2023,
@@ -178,7 +178,7 @@
 "id":"4437244",
 "name":"Jalen Green",
 "season":2023,
-"similarity":16,
+"similarity":13,
 "seasons":[
 {
 "season":2022,
@@ -210,7 +210,7 @@
 "id":"4845367",
 "name":"Stephon Castle",
 "season":2025,
-"similarity":14,
+"similarity":12,
 "seasons":[
 {
 "season":2025,
@@ -230,7 +230,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2016,
-"similarity":11,
+"similarity":9,
 "seasons":[
 {
 "season":2015,
@@ -262,7 +262,7 @@
 "id":"2991281",
 "name":"Archie Goodwin",
 "season":2016,
-"similarity":11,
+"similarity":9,
 "seasons":[
 {
 "season":2015,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
+"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
-"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
+"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
 },
 "player":{
 "id":"4065733",
@@ -59,15 +59,15 @@
 "war":1.7,
 "proj_war":[
 2.2,
-5.1,
+5.2,
 8.6
 ],
 "proj_gp":[
-41,
+42,
 64,
 75
 ],
-"proj_ppg":17.7,
+"proj_ppg":17.6,
 "min":554,
 "games_left":58,
 "max_gp":77,
@@ -79,18 +79,18 @@
 "return_date":"2026-12-11"
 },
 "awards":{
-"mvp":0.0011,
+"mvp":0.0004,
 "all_nba":{
-"team_1":0.0057,
-"team_2":0.0305,
-"team_3":0.0559,
-"any":0.0921
+"team_1":0.0053,
+"team_2":0.031,
+"team_3":0.0517,
+"any":0.088
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0065,
-"team_2":0.0092,
-"any":0.0157
+"team_1":0.0064,
+"team_2":0.0102,
+"any":0.0166
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1272,
-"any":0.1272
+"team_1":0.1259,
+"any":0.1259
 },
 "mip":0.0
 },
@@ -117,10 +117,10 @@
 "usage100":96,
 "ft_pct":93,
 "fg3a_rate":36,
-"fta_rate":42,
+"fta_rate":41,
 "ast100":85,
 "tov100":86,
-"dreb100":26,
+"dreb100":27,
 "oreb100":19,
 "blk100":13,
 "stl100":57
@@ -176,7 +176,7 @@
 "id":"3983",
 "name":"Tyreke Evans",
 "season":2018,
-"similarity":54,
+"similarity":51,
 "seasons":[
 {
 "season":2017,
@@ -196,7 +196,7 @@
 "id":"6442",
 "name":"Kyrie Irving",
 "season":2022,
-"similarity":46,
+"similarity":42,
 "seasons":[
 {
 "season":2021,
@@ -224,7 +224,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2026,
-"similarity":43,
+"similarity":40,
 "seasons":[
 {
 "season":2025,
@@ -244,7 +244,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2020,
-"similarity":42,
+"similarity":39,
 "seasons":[
 {
 "season":2019,
@@ -276,7 +276,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2019,
-"similarity":40,
+"similarity":37,
 "seasons":[
 {
 "season":2018,
@@ -308,7 +308,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2021,
-"similarity":40,
+"similarity":37,
 "seasons":[
 {
 "season":2020,

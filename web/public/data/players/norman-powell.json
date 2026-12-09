@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
+"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
-"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
+"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
 },
 "player":{
 "id":"2595516",
@@ -60,20 +60,20 @@
 "proj_war":[
 -0.6,
 2.2,
-6.0
+5.9
 ],
 "proj_gp":[
 37,
 60,
 71
 ],
-"proj_ppg":16.5,
+"proj_ppg":16.4,
 "min":384,
 "games_left":60,
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.3523,
+"p65":0.3454,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-10"
@@ -82,9 +82,9 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0002,
-"team_2":0.0012,
-"team_3":0.0047,
-"any":0.0061
+"team_2":0.0016,
+"team_3":0.0023,
+"any":0.0041
 },
 "dpoy":0.0,
 "all_def":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0218,
-"any":0.0218
+"team_1":0.0177,
+"any":0.0177
 },
 "mip":0.0001
 },
@@ -200,7 +200,7 @@
 "id":"165",
 "name":"Jamal Crawford",
 "season":2015,
-"similarity":29,
+"similarity":26,
 "seasons":[
 {
 "season":2015,
@@ -228,7 +228,7 @@
 "id":"2382",
 "name":"Devin Harris",
 "season":2018,
-"similarity":26,
+"similarity":23,
 "seasons":[
 {
 "season":2017,
@@ -248,7 +248,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2026,
-"similarity":19,
+"similarity":17,
 "seasons":[
 {
 "season":2025,
@@ -268,7 +268,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2017,
-"similarity":19,
+"similarity":17,
 "seasons":[
 {
 "season":2016,
@@ -300,7 +300,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2023,
-"similarity":19,
+"similarity":17,
 "seasons":[
 {
 "season":2022,
@@ -324,7 +324,7 @@
 "id":"2394",
 "name":"Kevin Martin",
 "season":2015,
-"similarity":15,
+"similarity":13,
 "seasons":[
 {
 "season":2015,

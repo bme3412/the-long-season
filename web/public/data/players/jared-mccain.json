@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
+"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
-"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
+"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
 },
 "player":{
 "id":"4683778",
@@ -59,8 +59,8 @@
 "war":0.2,
 "proj_war":[
 -2.5,
-0.5,
-3.5
+0.4,
+3.6
 ],
 "proj_gp":[
 57,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.7897,
+"p65":0.791,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0003,
-"team_2":0.002,
-"team_3":0.0034,
-"any":0.0057
+"team_1":0.0002,
+"team_2":0.0022,
+"team_3":0.0047,
+"any":0.0071
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0039,
-"team_2":0.0077,
-"any":0.0116
+"team_1":0.0044,
+"team_2":0.0082,
+"any":0.0126
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0196,
-"any":0.0196
+"team_1":0.0234,
+"any":0.0234
 },
-"mip":0.0105
+"mip":0.0123
 },
 "stocks100":1.8,
 "team_drtg":110.5,
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":20,
+"ts":19,
 "usage100":73,
 "ft_pct":57,
 "fg3a_rate":71,
-"fta_rate":23,
-"ast100":15,
+"fta_rate":24,
+"ast100":16,
 "tov100":33,
-"dreb100":26,
+"dreb100":27,
 "oreb100":13,
 "blk100":20,
-"stl100":37
+"stl100":36
 },
 "team_name":"Thunder",
 "team_color":"#007AC1",
@@ -143,7 +143,7 @@
 "id":"3907822",
 "name":"Malik Beasley",
 "season":2020,
-"similarity":79,
+"similarity":77,
 "seasons":[
 {
 "season":2019,
@@ -175,7 +175,7 @@
 "id":"4397020",
 "name":"Luguentz Dort",
 "season":2022,
-"similarity":74,
+"similarity":72,
 "seasons":[
 {
 "season":2021,
@@ -207,7 +207,7 @@
 "id":"4277890",
 "name":"Lonnie Walker IV",
 "season":2022,
-"similarity":69,
+"similarity":67,
 "seasons":[
 {
 "season":2021,
@@ -235,7 +235,7 @@
 "id":"4065651",
 "name":"Frank Jackson",
 "season":2022,
-"similarity":68,
+"similarity":66,
 "seasons":[
 {
 "season":2021,
@@ -255,7 +255,7 @@
 "id":"2578213",
 "name":"Ben McLemore",
 "season":2015,
-"similarity":65,
+"similarity":63,
 "seasons":[
 {
 "season":2015,
@@ -283,7 +283,7 @@
 "id":"4432174",
 "name":"Cam Thomas",
 "season":2022,
-"similarity":58,
+"similarity":55,
 "seasons":[
 {
 "season":2022,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
+"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
-"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
+"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
 },
 "player":{
 "id":"4278402",
@@ -63,7 +63,7 @@
 5.7
 ],
 "proj_gp":[
-43,
+44,
 66,
 76
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0032,
-"any":0.0032
+"team_1":0.0045,
+"any":0.0045
 },
 "mip":0.0
 },
@@ -161,7 +161,7 @@
 "id":"3964",
 "name":"Patrick Beverley",
 "season":2017,
-"similarity":38,
+"similarity":35,
 "seasons":[
 {
 "season":2016,
@@ -193,7 +193,7 @@
 "id":"4066436",
 "name":"De'Anthony Melton",
 "season":2024,
-"similarity":26,
+"similarity":23,
 "seasons":[
 {
 "season":2023,
@@ -221,7 +221,7 @@
 "id":"4277869",
 "name":"Jose Alvarado",
 "season":2024,
-"similarity":24,
+"similarity":22,
 "seasons":[
 {
 "season":2023,
@@ -249,7 +249,7 @@
 "id":"4278585",
 "name":"Collin Gillespie",
 "season":2026,
-"similarity":23,
+"similarity":20,
 "seasons":[
 {
 "season":2025,
@@ -269,7 +269,7 @@
 "id":"2990992",
 "name":"Marcus Smart",
 "season":2020,
-"similarity":22,
+"similarity":19,
 "seasons":[
 {
 "season":2019,
@@ -301,7 +301,7 @@
 "id":"2991230",
 "name":"Fred VanVleet",
 "season":2025,
-"similarity":22,
+"similarity":19,
 "seasons":[
 {
 "season":2024,

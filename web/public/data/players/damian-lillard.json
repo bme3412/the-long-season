@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
+"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
-"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
+"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
 },
 "player":{
 "id":"6606",
@@ -58,38 +58,38 @@
 "impact_season":3.8,
 "war":1.7,
 "proj_war":[
-2.5,
+2.4,
 5.6,
-9.3
+9.4
 ],
 "proj_gp":[
-42,
+41,
 64,
 75
 ],
-"proj_ppg":17.2,
+"proj_ppg":17.3,
 "min":540,
 "games_left":59,
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.4911,
+"p65":0.4899,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-10"
 },
 "awards":{
-"mvp":0.0007,
+"mvp":0.0013,
 "all_nba":{
-"team_1":0.0099,
-"team_2":0.0426,
-"team_3":0.0648,
-"any":0.1173
+"team_1":0.0087,
+"team_2":0.0432,
+"team_3":0.0631,
+"any":0.115
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0048,
-"team_2":0.0074,
+"team_1":0.0049,
+"team_2":0.0073,
 "any":0.0122
 },
 "roy":0.0,
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2376,
-"any":0.2376
+"team_1":0.2226,
+"any":0.2226
 },
 "mip":0.0
 },
@@ -115,12 +115,12 @@
 "percentiles":{
 "ts":55,
 "usage100":92,
-"ft_pct":93,
+"ft_pct":94,
 "fg3a_rate":79,
 "fta_rate":88,
 "ast100":74,
 "tov100":68,
-"dreb100":24,
+"dreb100":25,
 "oreb100":6,
 "blk100":13,
 "stl100":15
@@ -200,7 +200,7 @@
 "id":"3975",
 "name":"Stephen Curry",
 "season":2024,
-"similarity":22,
+"similarity":19,
 "seasons":[
 {
 "season":2023,
@@ -228,7 +228,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2020,
-"similarity":17,
+"similarity":14,
 "seasons":[
 {
 "season":2019,
@@ -260,7 +260,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2026,
-"similarity":13,
+"similarity":11,
 "seasons":[
 {
 "season":2025,
@@ -280,7 +280,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2023,
-"similarity":11,
+"similarity":9,
 "seasons":[
 {
 "season":2022,
@@ -304,7 +304,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2017,
-"similarity":10,
+"similarity":8,
 "seasons":[
 {
 "season":2016,
@@ -336,7 +336,7 @@
 "id":"3024",
 "name":"JJ Redick",
 "season":2018,
-"similarity":10,
+"similarity":8,
 "seasons":[
 {
 "season":2017,

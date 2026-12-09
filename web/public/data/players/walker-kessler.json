@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
+"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
-"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
+"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
 },
 "player":{
 "id":"4433136",
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.7886,
+"p65":0.7954,
 "injury":null,
 "awards":{
-"mvp":0.0003,
+"mvp":0.0008,
 "all_nba":{
-"team_1":0.0038,
-"team_2":0.0236,
-"team_3":0.0396,
-"any":0.067
+"team_1":0.0036,
+"team_2":0.0201,
+"team_3":0.0437,
+"any":0.0674
 },
-"dpoy":0.0016,
+"dpoy":0.0018,
 "all_def":{
-"team_1":0.0913,
-"team_2":0.1364,
-"any":0.2277
+"team_1":0.0921,
+"team_2":0.1385,
+"any":0.2306
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.12,
-"any":0.12
+"team_1":0.1193,
+"any":0.1193
 },
 "mip":0.0
 },
@@ -155,7 +155,7 @@
 "id":"4397424",
 "name":"Neemias Queta",
 "season":2026,
-"similarity":66,
+"similarity":64,
 "seasons":[
 {
 "season":2025,
@@ -167,7 +167,7 @@
 },
 {
 "season":2027,
-"war":-0.0
+"war":0.0
 }
 ]
 },
@@ -175,7 +175,7 @@
 "id":"4348700",
 "name":"Goga Bitadze",
 "season":2025,
-"similarity":54,
+"similarity":52,
 "seasons":[
 {
 "season":2024,
@@ -199,7 +199,7 @@
 "id":"4351852",
 "name":"Mitchell Robinson",
 "season":2023,
-"similarity":41,
+"similarity":38,
 "seasons":[
 {
 "season":2022,
@@ -223,7 +223,7 @@
 },
 {
 "season":2027,
-"war":0.3
+"war":0.4
 }
 ]
 },
@@ -231,7 +231,7 @@
 "id":"4701232",
 "name":"Mark Williams",
 "season":2026,
-"similarity":41,
+"similarity":37,
 "seasons":[
 {
 "season":2025,
@@ -247,7 +247,7 @@
 "id":"4278067",
 "name":"Nic Claxton",
 "season":2024,
-"similarity":40,
+"similarity":37,
 "seasons":[
 {
 "season":2023,
@@ -275,7 +275,7 @@
 "id":"3134908",
 "name":"Jakob Poeltl",
 "season":2019,
-"similarity":35,
+"similarity":32,
 "seasons":[
 {
 "season":2018,

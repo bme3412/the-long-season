@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
+"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
-"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
+"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
 },
 "player":{
 "id":"5107157",
@@ -60,7 +60,7 @@
 "proj_war":[
 -1.8,
 0.4,
-2.8
+2.7
 ],
 "proj_gp":[
 43,
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0013,
+"roy":0.0022,
 "all_rookie":{
-"team_1":0.0653,
-"team_2":0.2071,
-"any":0.2724
+"team_1":0.0651,
+"team_2":0.2048,
+"any":0.2699
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0015,
-"any":0.0015
+"team_1":0.0025,
+"any":0.0025
 },
 "mip":0.0
 },
@@ -110,8 +110,8 @@
 "rookie":true,
 "returning":false,
 "percentiles":{
-"ts":41,
-"usage100":28,
+"ts":42,
+"usage100":29,
 "ft_pct":84,
 "fg3a_rate":95,
 "fta_rate":59,
@@ -130,7 +130,7 @@
 "id":"4432171",
 "name":"Moses Moody",
 "season":2025,
-"similarity":46,
+"similarity":43,
 "seasons":[
 {
 "season":2024,
@@ -150,7 +150,7 @@
 "id":"4432582",
 "name":"Max Christie",
 "season":2025,
-"similarity":42,
+"similarity":38,
 "seasons":[
 {
 "season":2024,
@@ -174,7 +174,7 @@
 "id":"4397020",
 "name":"Luguentz Dort",
 "season":2024,
-"similarity":38,
+"similarity":34,
 "seasons":[
 {
 "season":2023,
@@ -202,7 +202,7 @@
 "id":"3133602",
 "name":"Svi Mykhailiuk",
 "season":2020,
-"similarity":36,
+"similarity":33,
 "seasons":[
 {
 "season":2019,
@@ -234,7 +234,7 @@
 "id":"4684272",
 "name":"Ja'Kobe Walter",
 "season":2025,
-"similarity":35,
+"similarity":32,
 "seasons":[
 {
 "season":2025,
@@ -254,7 +254,7 @@
 "id":"3147657",
 "name":"Mikal Bridges",
 "season":2019,
-"similarity":35,
+"similarity":32,
 "seasons":[
 {
 "season":2019,

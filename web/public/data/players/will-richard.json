@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T00:38:40.989095+00:00",
+"forecast_ts":"2026-12-09T03:43:38.759650+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__5b7c527ee8__6a2507ece9",
-"team_run":"2026-12-09T0037Z__3f60a9b5e9__8d38fdd9d5"
+"run_id":"2026-12-09__dc2bd58dff__6a2507ece9",
+"team_run":"2026-12-09T0342Z__9609bf4bcb__8d38fdd9d5"
 },
 "player":{
 "id":"4897262",
@@ -59,11 +59,11 @@
 "war":0.1,
 "proj_war":[
 -1.9,
-0.3,
-2.4
+0.2,
+2.5
 ],
 "proj_gp":[
-51,
+52,
 72,
 81
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0009,
-"any":0.0009
+"team_1":0.0008,
+"any":0.0008
 },
 "mip":0.0
 },
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":50,
+"ts":51,
 "usage100":13,
 "ft_pct":62,
 "fg3a_rate":68,
@@ -137,7 +137,7 @@
 "id":"6468",
 "name":"Iman Shumpert",
 "season":2017,
-"similarity":62,
+"similarity":60,
 "seasons":[
 {
 "season":2016,
@@ -169,7 +169,7 @@
 "id":"4432811",
 "name":"Josh Green",
 "season":2025,
-"similarity":62,
+"similarity":59,
 "seasons":[
 {
 "season":2024,
@@ -193,7 +193,7 @@
 "id":"2999547",
 "name":"Gary Harris",
 "season":2022,
-"similarity":52,
+"similarity":50,
 "seasons":[
 {
 "season":2021,
@@ -225,7 +225,7 @@
 "id":"3137259",
 "name":"Gabe Vincent",
 "season":2023,
-"similarity":50,
+"similarity":47,
 "seasons":[
 {
 "season":2022,
@@ -257,7 +257,7 @@
 "id":"4396909",
 "name":"Aaron Nesmith",
 "season":2023,
-"similarity":50,
+"similarity":47,
 "seasons":[
 {
 "season":2022,
@@ -289,7 +289,7 @@
 "id":"4433076",
 "name":"Ben Sheppard",
 "season":2026,
-"similarity":48,
+"similarity":45,
 "seasons":[
 {
 "season":2025,
