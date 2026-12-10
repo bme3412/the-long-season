@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
+"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
-"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-10__ef303ad350__6a2507ece9",
+"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"3064290",
@@ -58,13 +58,13 @@
 "impact_season":-2.0,
 "war":0.5,
 "proj_war":[
--1.2,
+-1.1,
 1.8,
 5.2
 ],
 "proj_gp":[
 55,
-75,
+74,
 81
 ],
 "proj_ppg":10.9,
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.7846,
+"p65":0.7812,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
 "team_1":0.0002,
-"team_2":0.0013,
-"team_3":0.0035,
-"any":0.005
+"team_2":0.0024,
+"team_3":0.0039,
+"any":0.0065
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.002,
-"team_2":0.0053,
-"any":0.0073
+"team_1":0.0036,
+"team_2":0.0055,
+"any":0.0091
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0139,
-"any":0.0139
+"team_1":0.0159,
+"any":0.0159
 },
 "mip":0.0
 },
@@ -203,7 +203,7 @@
 "id":"3209",
 "name":"Jeff Green",
 "season":2016,
-"similarity":52,
+"similarity":54,
 "seasons":[
 {
 "season":2015,
@@ -235,7 +235,7 @@
 "id":"2579321",
 "name":"James Ennis III",
 "season":2020,
-"similarity":51,
+"similarity":53,
 "seasons":[
 {
 "season":2019,
@@ -259,7 +259,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2025,
-"similarity":48,
+"similarity":51,
 "seasons":[
 {
 "season":2024,
@@ -283,7 +283,7 @@
 "id":"3194",
 "name":"Wilson Chandler",
 "season":2018,
-"similarity":46,
+"similarity":48,
 "seasons":[
 {
 "season":2017,
@@ -307,7 +307,7 @@
 "id":"6461",
 "name":"Markieff Morris",
 "season":2019,
-"similarity":45,
+"similarity":47,
 "seasons":[
 {
 "season":2018,
@@ -339,7 +339,7 @@
 "id":"3993",
 "name":"Gerald Henderson",
 "season":2017,
-"similarity":43,
+"similarity":45,
 "seasons":[
 {
 "season":2016,

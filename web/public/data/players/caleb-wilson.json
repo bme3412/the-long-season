@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
+"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
-"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-10__ef303ad350__6a2507ece9",
+"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"5095151",
@@ -58,22 +58,22 @@
 "impact_season":-2.4,
 "war":0.0,
 "proj_war":[
--2.7,
+-2.5,
 0.0,
 3.1
 ],
 "proj_gp":[
-16,
-47,
+14,
+46,
 64
 ],
-"proj_ppg":15.6,
+"proj_ppg":15.7,
 "min":307,
 "games_left":60,
 "max_gp":70,
 "can_miss":5,
 "ineligible_65":false,
-"p65":0.0294,
+"p65":0.0259,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-13"
@@ -82,26 +82,26 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
-"team_3":0.0,
-"any":0.0
+"team_2":0.0001,
+"team_3":0.0001,
+"any":0.0002
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0003,
-"team_2":0.0013,
-"any":0.0016
+"team_1":0.0007,
+"team_2":0.0006,
+"any":0.0013
 },
-"roy":0.0229,
+"roy":0.02,
 "all_rookie":{
-"team_1":0.2182,
-"team_2":0.3316,
-"any":0.5498
+"team_1":0.2161,
+"team_2":0.3391,
+"any":0.5552
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.004,
-"any":0.004
+"team_1":0.0034,
+"any":0.0034
 },
 "mip":0.0
 },
@@ -133,7 +133,7 @@
 "id":"4683771",
 "name":"Ronald Holland II",
 "season":2026,
-"similarity":36,
+"similarity":38,
 "seasons":[
 {
 "season":2025,
@@ -153,7 +153,7 @@
 "id":"4395627",
 "name":"Cam Reddish",
 "season":2022,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2021,
@@ -181,7 +181,7 @@
 "id":"4712849",
 "name":"Anthony Black",
 "season":2026,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2025,
@@ -201,7 +201,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2023,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2022,
@@ -233,7 +233,7 @@
 "id":"4433192",
 "name":"Tari Eason",
 "season":2023,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2023,
@@ -261,7 +261,7 @@
 "id":"3907487",
 "name":"Marquese Chriss",
 "season":2017,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2017,

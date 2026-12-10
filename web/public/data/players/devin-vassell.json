@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
+"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
-"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-10__ef303ad350__6a2507ece9",
+"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"4395630",
@@ -59,11 +59,11 @@
 "war":1.8,
 "proj_war":[
 2.2,
-4.9,
-8.5
+5.0,
+8.4
 ],
 "proj_gp":[
-48,
+49,
 70,
 79
 ],
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6718,
+"p65":0.6661,
 "injury":null,
 "awards":{
-"mvp":0.0008,
+"mvp":0.001,
 "all_nba":{
-"team_1":0.0041,
-"team_2":0.0291,
-"team_3":0.0552,
-"any":0.0884
+"team_1":0.0051,
+"team_2":0.0314,
+"team_3":0.0569,
+"any":0.0934
 },
-"dpoy":0.0032,
+"dpoy":0.0036,
 "all_def":{
-"team_1":0.0703,
-"team_2":0.105,
-"any":0.1753
+"team_1":0.074,
+"team_2":0.1071,
+"any":0.1811
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1352,
-"any":0.1352
+"team_1":0.1411,
+"any":0.1411
 },
-"mip":0.0005
+"mip":0.001
 },
 "stocks100":3.6,
 "team_drtg":106.3,
@@ -167,7 +167,7 @@
 "id":"4066436",
 "name":"De'Anthony Melton",
 "season":2024,
-"similarity":56,
+"similarity":58,
 "seasons":[
 {
 "season":2023,
@@ -195,7 +195,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2016,
-"similarity":46,
+"similarity":48,
 "seasons":[
 {
 "season":2015,
@@ -227,7 +227,7 @@
 "id":"2490620",
 "name":"Robert Covington",
 "season":2018,
-"similarity":38,
+"similarity":40,
 "seasons":[
 {
 "season":2017,
@@ -259,7 +259,7 @@
 "id":"2990992",
 "name":"Marcus Smart",
 "season":2020,
-"similarity":37,
+"similarity":39,
 "seasons":[
 {
 "season":2019,
@@ -291,7 +291,7 @@
 "id":"3064447",
 "name":"Delon Wright",
 "season":2019,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2018,
@@ -323,7 +323,7 @@
 "id":"4277869",
 "name":"Jose Alvarado",
 "season":2024,
-"similarity":32,
+"similarity":34,
 "seasons":[
 {
 "season":2023,

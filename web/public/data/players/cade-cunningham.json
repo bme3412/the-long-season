@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
+"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
-"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-10__ef303ad350__6a2507ece9",
+"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"4432166",
@@ -58,14 +58,14 @@
 "impact_season":3.7,
 "war":1.5,
 "proj_war":[
-2.1,
+2.0,
 5.6,
-10.0
+9.8
 ],
 "proj_gp":[
 39,
-62,
-73
+61,
+72
 ],
 "proj_ppg":19.7,
 "min":524,
@@ -73,24 +73,24 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.4237,
+"p65":0.3963,
 "injury":{
 "status":"Out",
-"return_date":"2026-12-10"
+"return_date":"2026-12-13"
 },
 "awards":{
-"mvp":0.002,
+"mvp":0.001,
 "all_nba":{
-"team_1":0.0387,
-"team_2":0.1047,
-"team_3":0.096,
-"any":0.2394
+"team_1":0.0312,
+"team_2":0.096,
+"team_3":0.0931,
+"any":0.2203
 },
-"dpoy":0.0009,
+"dpoy":0.0006,
 "all_def":{
-"team_1":0.0439,
-"team_2":0.0689,
-"any":0.1128
+"team_1":0.0401,
+"team_2":0.058,
+"any":0.0981
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.4204,
-"any":0.4204
+"team_1":0.4108,
+"any":0.4108
 },
 "mip":0.0
 },
@@ -164,7 +164,7 @@
 "id":"3983",
 "name":"Tyreke Evans",
 "season":2018,
-"similarity":27,
+"similarity":29,
 "seasons":[
 {
 "season":2017,
@@ -184,7 +184,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2024,
-"similarity":27,
+"similarity":29,
 "seasons":[
 {
 "season":2023,
@@ -212,7 +212,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2016,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2015,
@@ -244,7 +244,7 @@
 "id":"4279888",
 "name":"Ja Morant",
 "season":2023,
-"similarity":24,
+"similarity":26,
 "seasons":[
 {
 "season":2022,
@@ -276,7 +276,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2022,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2021,
@@ -308,7 +308,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2023,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2022,

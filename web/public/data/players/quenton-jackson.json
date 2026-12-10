@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
+"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
-"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-10__ef303ad350__6a2507ece9",
+"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"4592829",
@@ -60,14 +60,14 @@
 "proj_war":[
 0.1,
 0.8,
-1.8
+1.7
 ],
 "proj_gp":[
-31,
-40,
-44
+30,
+38,
+42
 ],
-"proj_ppg":8.7,
+"proj_ppg":8.8,
 "min":441,
 "games_left":59,
 "max_gp":73,
@@ -76,7 +76,7 @@
 "p65":0.0,
 "injury":{
 "status":"Out",
-"return_date":"2027-02-26"
+"return_date":"2027-03-02"
 },
 "awards":{
 "mvp":0.0,
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0004,
-"any":0.0004
+"team_1":0.0002,
+"any":0.0002
 },
 "mip":0.0
 },
@@ -158,7 +158,7 @@
 "id":"3064447",
 "name":"Delon Wright",
 "season":2021,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2020,
@@ -190,7 +190,7 @@
 "id":"2991350",
 "name":"Alex Caruso",
 "season":2026,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2025,
@@ -210,7 +210,7 @@
 "id":"2990992",
 "name":"Marcus Smart",
 "season":2019,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2018,
@@ -242,7 +242,7 @@
 "id":"4066993",
 "name":"Dru Smith",
 "season":2026,
-"similarity":27,
+"similarity":29,
 "seasons":[
 {
 "season":2025,
@@ -262,7 +262,7 @@
 "id":"2580365",
 "name":"Larry Nance Jr.",
 "season":2021,
-"similarity":24,
+"similarity":26,
 "seasons":[
 {
 "season":2020,
@@ -294,7 +294,7 @@
 "id":"4278402",
 "name":"Jordan Goodwin",
 "season":2026,
-"similarity":22,
+"similarity":24,
 "seasons":[
 {
 "season":2025,

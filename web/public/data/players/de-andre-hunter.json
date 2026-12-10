@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
+"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
-"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-10__ef303ad350__6a2507ece9",
+"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"4065732",
@@ -58,7 +58,7 @@
 "impact_season":-3.1,
 "war":-0.2,
 "proj_war":[
--4.0,
+-3.9,
 -0.5,
 2.8
 ],
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6574,
+"p65":0.6491,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0004,
-"team_3":0.0001,
-"any":0.0005
+"team_2":0.0,
+"team_3":0.0006,
+"any":0.0006
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0019,
-"team_2":0.0027,
-"any":0.0046
+"team_1":0.0016,
+"team_2":0.0034,
+"any":0.005
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,7 +100,7 @@
 "team_1":0.007,
 "any":0.007
 },
-"mip":0.0018
+"mip":0.0017
 },
 "stocks100":1.2,
 "team_drtg":118.4,
@@ -173,7 +173,7 @@
 "id":"6619",
 "name":"Terrence Ross",
 "season":2022,
-"similarity":60,
+"similarity":62,
 "seasons":[
 {
 "season":2021,
@@ -193,7 +193,7 @@
 "id":"3187",
 "name":"Arron Afflalo",
 "season":2015,
-"similarity":59,
+"similarity":60,
 "seasons":[
 {
 "season":2015,
@@ -217,7 +217,7 @@
 "id":"3209",
 "name":"Jeff Green",
 "season":2017,
-"similarity":58,
+"similarity":60,
 "seasons":[
 {
 "season":2016,
@@ -249,7 +249,7 @@
 "id":"6485",
 "name":"Lance Thomas",
 "season":2016,
-"similarity":56,
+"similarity":58,
 "seasons":[
 {
 "season":2015,
@@ -281,7 +281,7 @@
 "id":"2579321",
 "name":"James Ennis III",
 "season":2020,
-"similarity":54,
+"similarity":56,
 "seasons":[
 {
 "season":2019,
@@ -305,7 +305,7 @@
 "id":"2595209",
 "name":"Damion Lee",
 "season":2023,
-"similarity":53,
+"similarity":55,
 "seasons":[
 {
 "season":2022,

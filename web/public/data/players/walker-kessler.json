@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
+"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
-"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-10__ef303ad350__6a2507ece9",
+"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"4433136",
@@ -60,7 +60,7 @@
 "proj_war":[
 1.4,
 4.4,
-8.1
+8.2
 ],
 "proj_gp":[
 56,
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.7927,
+"p65":0.7975,
 "injury":null,
 "awards":{
-"mvp":0.0009,
+"mvp":0.0007,
 "all_nba":{
-"team_1":0.0038,
-"team_2":0.0231,
-"team_3":0.0434,
-"any":0.0703
+"team_1":0.0028,
+"team_2":0.0221,
+"team_3":0.0479,
+"any":0.0728
 },
-"dpoy":0.0015,
+"dpoy":0.0021,
 "all_def":{
-"team_1":0.0915,
-"team_2":0.1387,
-"any":0.2302
+"team_1":0.091,
+"team_2":0.136,
+"any":0.227
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1212,
-"any":0.1212
+"team_1":0.1242,
+"any":0.1242
 },
 "mip":0.0
 },
@@ -155,7 +155,7 @@
 "id":"4397424",
 "name":"Neemias Queta",
 "season":2026,
-"similarity":65,
+"similarity":67,
 "seasons":[
 {
 "season":2025,
@@ -175,7 +175,7 @@
 "id":"4348700",
 "name":"Goga Bitadze",
 "season":2025,
-"similarity":53,
+"similarity":55,
 "seasons":[
 {
 "season":2024,
@@ -199,7 +199,7 @@
 "id":"4351852",
 "name":"Mitchell Robinson",
 "season":2023,
-"similarity":39,
+"similarity":42,
 "seasons":[
 {
 "season":2022,
@@ -231,7 +231,7 @@
 "id":"4701232",
 "name":"Mark Williams",
 "season":2026,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2025,
@@ -247,7 +247,7 @@
 "id":"4278067",
 "name":"Nic Claxton",
 "season":2024,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2023,
@@ -275,7 +275,7 @@
 "id":"3134908",
 "name":"Jakob Poeltl",
 "season":2019,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2018,

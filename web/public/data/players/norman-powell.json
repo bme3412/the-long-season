@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
+"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
-"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-10__ef303ad350__6a2507ece9",
+"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"2595516",
@@ -59,38 +59,35 @@
 "war":0.6,
 "proj_war":[
 -0.6,
-2.2,
-6.0
+2.3,
+5.9
 ],
 "proj_gp":[
 37,
 60,
 71
 ],
-"proj_ppg":16.5,
+"proj_ppg":16.4,
 "min":384,
 "games_left":60,
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.3562,
-"injury":{
-"status":"Out",
-"return_date":"2026-12-10"
-},
+"p65":0.3513,
+"injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0014,
-"team_3":0.0039,
-"any":0.0053
+"team_2":0.001,
+"team_3":0.0033,
+"any":0.0043
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0013,
-"team_2":0.0019,
-"any":0.0032
+"team_1":0.0008,
+"team_2":0.0017,
+"any":0.0025
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0177,
-"any":0.0177
+"team_1":0.0191,
+"any":0.0191
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":2.4,
 "team_drtg":116.3,
@@ -200,7 +197,7 @@
 "id":"165",
 "name":"Jamal Crawford",
 "season":2015,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2015,
@@ -228,7 +225,7 @@
 "id":"2382",
 "name":"Devin Harris",
 "season":2018,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2017,
@@ -248,7 +245,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2026,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2025,
@@ -268,7 +265,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2017,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2016,
@@ -300,7 +297,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2023,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2022,
@@ -324,7 +321,7 @@
 "id":"2394",
 "name":"Kevin Martin",
 "season":2015,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2015,

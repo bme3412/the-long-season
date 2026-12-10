@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
+"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
-"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-10__ef303ad350__6a2507ece9",
+"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"3032976",
@@ -58,8 +58,8 @@
 "impact_season":0.2,
 "war":1.0,
 "proj_war":[
-0.4,
-2.9,
+0.5,
+3.0,
 6.3
 ],
 "proj_gp":[
@@ -67,27 +67,27 @@
 70,
 79
 ],
-"proj_ppg":9.7,
+"proj_ppg":9.6,
 "min":652,
 "games_left":58,
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6645,
+"p65":0.6585,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.0007,
-"team_2":0.0055,
-"team_3":0.0101,
-"any":0.0163
+"team_1":0.0009,
+"team_2":0.0035,
+"team_3":0.0091,
+"any":0.0135
 },
-"dpoy":0.1319,
+"dpoy":0.1302,
 "all_def":{
-"team_1":0.3526,
-"team_2":0.2151,
-"any":0.5677
+"team_1":0.3573,
+"team_2":0.2072,
+"any":0.5645
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0306,
-"any":0.0306
+"team_1":0.0281,
+"any":0.0281
 },
-"mip":0.0003
+"mip":0.0002
 },
 "stocks100":2.5,
 "team_drtg":104.2,
@@ -203,7 +203,7 @@
 "id":"2016",
 "name":"Zaza Pachulia",
 "season":2016,
-"similarity":5,
+"similarity":6,
 "seasons":[
 {
 "season":2015,
@@ -231,7 +231,7 @@
 "id":"984",
 "name":"Tyson Chandler",
 "season":2016,
-"similarity":4,
+"similarity":5,
 "seasons":[
 {
 "season":2015,
@@ -263,7 +263,7 @@
 "id":"2488653",
 "name":"Mason Plumlee",
 "season":2025,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2024,
@@ -287,7 +287,7 @@
 "id":"3991",
 "name":"Tyler Hansbrough",
 "season":2015,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2015,
@@ -335,7 +335,7 @@
 "id":"2991235",
 "name":"Steven Adams",
 "season":2022,
-"similarity":1,
+"similarity":2,
 "seasons":[
 {
 "season":2021,

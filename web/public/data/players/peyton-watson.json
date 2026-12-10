@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
+"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
-"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-10__ef303ad350__6a2507ece9",
+"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"4576087",
@@ -58,14 +58,14 @@
 "impact_season":-2.5,
 "war":0.0,
 "proj_war":[
--2.6,
+-2.7,
 0.1,
 2.9
 ],
 "proj_gp":[
-43,
-66,
-76
+46,
+67,
+77
 ],
 "proj_ppg":11.4,
 "min":529,
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.5702,
+"p65":0.5738,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0001,
-"team_3":0.0009,
-"any":0.001
+"team_1":0.0001,
+"team_2":0.0007,
+"team_3":0.0006,
+"any":0.0014
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0106,
-"team_2":0.0156,
-"any":0.0262
+"team_1":0.0104,
+"team_2":0.0141,
+"any":0.0245
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0049,
-"any":0.0049
+"team_1":0.006,
+"any":0.006
 },
 "mip":0.0
 },
@@ -155,7 +155,7 @@
 "id":"4278078",
 "name":"P.J. Washington",
 "season":2021,
-"similarity":39,
+"similarity":42,
 "seasons":[
 {
 "season":2020,
@@ -187,7 +187,7 @@
 "id":"2566741",
 "name":"KJ McDaniels",
 "season":2015,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2015,
@@ -207,7 +207,7 @@
 "id":"4423545",
 "name":"Darius Bazley",
 "season":2022,
-"similarity":26,
+"similarity":28,
 "seasons":[
 {
 "season":2021,
@@ -231,7 +231,7 @@
 "id":"3907487",
 "name":"Marquese Chriss",
 "season":2018,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2017,
@@ -263,7 +263,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2024,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2023,
@@ -291,7 +291,7 @@
 "id":"2608891",
 "name":"JaKarr Sampson",
 "season":2015,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2015,

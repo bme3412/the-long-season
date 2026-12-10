@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
+"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
-"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-10__ef303ad350__6a2507ece9",
+"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"5041955",
@@ -60,10 +60,10 @@
 "proj_war":[
 -0.9,
 2.0,
-5.2
+5.3
 ],
 "proj_gp":[
-58,
+57,
 76,
 82
 ],
@@ -73,32 +73,32 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.7999,
+"p65":0.7955,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0029,
-"team_3":0.0044,
-"any":0.0075
+"team_1":0.0003,
+"team_2":0.002,
+"team_3":0.0058,
+"any":0.0081
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0145,
-"team_2":0.0251,
-"any":0.0396
+"team_1":0.0154,
+"team_2":0.0258,
+"any":0.0412
 },
-"roy":0.1568,
+"roy":0.1641,
 "all_rookie":{
-"team_1":0.8191,
-"team_2":0.154,
-"any":0.9731
+"team_1":0.8136,
+"team_2":0.1599,
+"any":0.9735
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.035,
-"any":0.035
+"team_1":0.0358,
+"any":0.0358
 },
 "mip":0.0
 },
@@ -130,7 +130,7 @@
 "id":"4712849",
 "name":"Anthony Black",
 "season":2026,
-"similarity":51,
+"similarity":53,
 "seasons":[
 {
 "season":2025,
@@ -150,7 +150,7 @@
 "id":"4594268",
 "name":"Anthony Edwards",
 "season":2022,
-"similarity":51,
+"similarity":53,
 "seasons":[
 {
 "season":2021,
@@ -182,7 +182,7 @@
 "id":"5124612",
 "name":"VJ Edgecombe",
 "season":2026,
-"similarity":41,
+"similarity":43,
 "seasons":[
 {
 "season":2026,
@@ -198,7 +198,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2020,
-"similarity":40,
+"similarity":43,
 "seasons":[
 {
 "season":2019,
@@ -230,7 +230,7 @@
 "id":"5041939",
 "name":"Cooper Flagg",
 "season":2026,
-"similarity":37,
+"similarity":39,
 "seasons":[
 {
 "season":2026,
@@ -246,7 +246,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2018,
-"similarity":36,
+"similarity":39,
 "seasons":[
 {
 "season":2017,

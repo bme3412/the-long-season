@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
+"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
-"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-10__ef303ad350__6a2507ece9",
+"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"5037871",
@@ -58,7 +58,7 @@
 "impact_season":2.1,
 "war":1.1,
 "proj_war":[
-0.9,
+0.8,
 3.3,
 6.5
 ],
@@ -73,24 +73,24 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.5155,
+"p65":0.5084,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2026-12-11"
 },
 "awards":{
-"mvp":0.0007,
+"mvp":0.001,
 "all_nba":{
-"team_1":0.0054,
-"team_2":0.0292,
-"team_3":0.0647,
-"any":0.0993
+"team_1":0.0065,
+"team_2":0.0323,
+"team_3":0.0606,
+"any":0.0994
 },
-"dpoy":0.0002,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0039,
-"team_2":0.0086,
-"any":0.0125
+"team_1":0.0059,
+"team_2":0.009,
+"any":0.0149
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1371,
-"any":0.1371
+"team_1":0.1381,
+"any":0.1381
 },
-"mip":0.0066
+"mip":0.0091
 },
 "stocks100":1.4,
 "team_drtg":106.3,
@@ -140,7 +140,7 @@
 "id":"4593803",
 "name":"Jalen Williams",
 "season":2024,
-"similarity":51,
+"similarity":53,
 "seasons":[
 {
 "season":2023,
@@ -168,7 +168,7 @@
 "id":"4431678",
 "name":"Tyrese Maxey",
 "season":2023,
-"similarity":37,
+"similarity":39,
 "seasons":[
 {
 "season":2022,
@@ -200,7 +200,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2021,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2020,
@@ -228,7 +228,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2023,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2022,
@@ -260,7 +260,7 @@
 "id":"4395630",
 "name":"Devin Vassell",
 "season":2024,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2023,
@@ -288,7 +288,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2017,
-"similarity":32,
+"similarity":34,
 "seasons":[
 {
 "season":2016,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
+"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
-"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-10__ef303ad350__6a2507ece9",
+"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"2990992",
@@ -58,12 +58,12 @@
 "impact_season":-5.3,
 "war":-0.2,
 "proj_war":[
--2.9,
+-2.8,
 -0.5,
 1.6
 ],
 "proj_gp":[
-39,
+38,
 63,
 75
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0019,
-"any":0.0019
+"team_1":0.0022,
+"any":0.0022
 },
 "mip":0.0
 },
@@ -203,7 +203,7 @@
 "id":"3003",
 "name":"Randy Foye",
 "season":2017,
-"similarity":24,
+"similarity":26,
 "seasons":[
 {
 "season":2016,
@@ -219,7 +219,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2023,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2022,
@@ -243,7 +243,7 @@
 "id":"2751",
 "name":"Monta Ellis",
 "season":2017,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2016,
@@ -259,7 +259,7 @@
 "id":"6589",
 "name":"Draymond Green",
 "season":2026,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2025,
@@ -279,7 +279,7 @@
 "id":"3102532",
 "name":"Vasilije Micic",
 "season":2024,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2024,
@@ -295,7 +295,7 @@
 "id":"6609",
 "name":"Khris Middleton",
 "season":2026,
-"similarity":11,
+"similarity":13,
 "seasons":[
 {
 "season":2025,

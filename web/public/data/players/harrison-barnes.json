@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
+"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
-"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-10__ef303ad350__6a2507ece9",
+"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"6578",
@@ -63,7 +63,7 @@
 2.0
 ],
 "proj_gp":[
-43,
+44,
 63,
 77
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0008,
-"any":0.0008
+"team_1":0.0009,
+"any":0.0009
 },
 "mip":0.0
 },
@@ -203,7 +203,7 @@
 "id":"1006",
 "name":"Richard Jefferson",
 "season":2017,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2016,
@@ -223,7 +223,7 @@
 "id":"3276",
 "name":"Anthony Tolliver",
 "season":2019,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2018,
@@ -247,7 +247,7 @@
 "id":"2528210",
 "name":"Tim Hardaway Jr.",
 "season":2025,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2024,
@@ -271,7 +271,7 @@
 "id":"3209",
 "name":"Jeff Green",
 "season":2024,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2023,
@@ -295,7 +295,7 @@
 "id":"3187",
 "name":"Arron Afflalo",
 "season":2017,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2016,
@@ -315,7 +315,7 @@
 "id":"4032",
 "name":"Wesley Matthews",
 "season":2020,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2019,

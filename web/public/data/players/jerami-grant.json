@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
+"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
-"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-10__ef303ad350__6a2507ece9",
+"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"2991070",
@@ -60,7 +60,7 @@
 "proj_war":[
 -1.1,
 0.9,
-3.3
+3.4
 ],
 "proj_gp":[
 36,
@@ -73,24 +73,24 @@
 "max_gp":71,
 "can_miss":6,
 "ineligible_65":false,
-"p65":0.1345,
+"p65":0.1477,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-12"
 },
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0,
+"team_1":0.0001,
 "team_2":0.0,
-"team_3":0.0002,
-"any":0.0002
+"team_3":0.0005,
+"any":0.0006
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0006,
-"team_2":0.0008,
-"any":0.0014
+"team_1":0.0014,
+"team_2":0.0009,
+"any":0.0023
 },
 "roy":0.0,
 "all_rookie":{
@@ -98,10 +98,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0004,
+"smoy":0.0006,
 "all_star":{
-"team_1":0.0022,
-"any":0.0022
+"team_1":0.0026,
+"any":0.0026
 },
 "mip":0.0
 },
@@ -206,7 +206,7 @@
 "id":"3209",
 "name":"Jeff Green",
 "season":2019,
-"similarity":38,
+"similarity":41,
 "seasons":[
 {
 "season":2018,
@@ -238,7 +238,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2026,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2025,
@@ -258,7 +258,7 @@
 "id":"6462",
 "name":"Marcus Morris Sr.",
 "season":2020,
-"similarity":24,
+"similarity":26,
 "seasons":[
 {
 "season":2019,
@@ -290,7 +290,7 @@
 "id":"4249",
 "name":"Gordon Hayward",
 "season":2022,
-"similarity":24,
+"similarity":26,
 "seasons":[
 {
 "season":2021,
@@ -314,7 +314,7 @@
 "id":"3431",
 "name":"Eric Gordon",
 "season":2023,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2022,
@@ -342,7 +342,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2024,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2023,

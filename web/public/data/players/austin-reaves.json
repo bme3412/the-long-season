@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
+"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
-"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-10__ef303ad350__6a2507ece9",
+"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"4066457",
@@ -58,39 +58,36 @@
 "impact_season":-0.4,
 "war":1.0,
 "proj_war":[
-0.3,
+0.2,
 3.2,
 7.2
 ],
 "proj_gp":[
-40,
+41,
 63,
 74
 ],
-"proj_ppg":20.3,
+"proj_ppg":20.2,
 "min":613,
 "games_left":59,
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.4634,
-"injury":{
-"status":"Day-To-Day",
-"return_date":"2026-12-10"
-},
+"p65":0.4549,
+"injury":null,
 "awards":{
-"mvp":0.0005,
+"mvp":0.0014,
 "all_nba":{
-"team_1":0.0172,
-"team_2":0.0742,
-"team_3":0.0877,
-"any":0.1791
+"team_1":0.0178,
+"team_2":0.0663,
+"team_3":0.0835,
+"any":0.1676
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.008,
-"team_2":0.014,
-"any":0.022
+"team_1":0.0097,
+"team_2":0.0137,
+"any":0.0234
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2631,
-"any":0.2631
+"team_1":0.2542,
+"any":0.2542
 },
-"mip":0.0003
+"mip":0.0007
 },
 "stocks100":1.6,
 "team_drtg":110.6,
@@ -164,7 +161,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2023,
-"similarity":46,
+"similarity":48,
 "seasons":[
 {
 "season":2022,
@@ -196,7 +193,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2023,
-"similarity":45,
+"similarity":47,
 "seasons":[
 {
 "season":2022,
@@ -228,7 +225,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2025,
-"similarity":45,
+"similarity":47,
 "seasons":[
 {
 "season":2024,
@@ -252,7 +249,7 @@
 "id":"4277811",
 "name":"Collin Sexton",
 "season":2026,
-"similarity":33,
+"similarity":36,
 "seasons":[
 {
 "season":2025,
@@ -272,7 +269,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2026,
-"similarity":33,
+"similarity":36,
 "seasons":[
 {
 "season":2025,
@@ -292,7 +289,7 @@
 "id":"2580782",
 "name":"Spencer Dinwiddie",
 "season":2019,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2018,

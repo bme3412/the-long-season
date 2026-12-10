@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
+"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
-"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-10__ef303ad350__6a2507ece9",
+"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"2490149",
@@ -58,13 +58,13 @@
 "impact_season":0.2,
 "war":0.5,
 "proj_war":[
--0.6,
+-0.7,
 1.7,
-4.7
+4.8
 ],
 "proj_gp":[
-35,
-57,
+34,
+58,
 69
 ],
 "proj_ppg":12.5,
@@ -73,7 +73,7 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.2636,
+"p65":0.2766,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-19"
@@ -81,16 +81,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0015,
+"team_1":0.0002,
+"team_2":0.0011,
 "team_3":0.0024,
-"any":0.004
+"any":0.0037
 },
-"dpoy":0.0003,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.005,
-"team_2":0.007,
-"any":0.012
+"team_1":0.0049,
+"team_2":0.0076,
+"any":0.0125
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0109,
-"any":0.0109
+"team_1":0.0117,
+"any":0.0117
 },
 "mip":0.0
 },
@@ -206,7 +206,7 @@
 "id":"165",
 "name":"Jamal Crawford",
 "season":2015,
-"similarity":40,
+"similarity":43,
 "seasons":[
 {
 "season":2015,
@@ -234,7 +234,7 @@
 "id":"3456",
 "name":"Derrick Rose",
 "season":2021,
-"similarity":37,
+"similarity":39,
 "seasons":[
 {
 "season":2020,
@@ -262,7 +262,7 @@
 "id":"2753",
 "name":"Raymond Felton",
 "season":2018,
-"similarity":32,
+"similarity":34,
 "seasons":[
 {
 "season":2017,
@@ -282,7 +282,7 @@
 "id":"2382",
 "name":"Devin Harris",
 "season":2018,
-"similarity":32,
+"similarity":34,
 "seasons":[
 {
 "season":2017,
@@ -302,7 +302,7 @@
 "id":"2448",
 "name":"Beno Udrih",
 "season":2015,
-"similarity":31,
+"similarity":33,
 "seasons":[
 {
 "season":2015,
@@ -322,7 +322,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2020,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2019,

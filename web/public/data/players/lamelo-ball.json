@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
+"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
-"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-10__ef303ad350__6a2507ece9",
+"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"4432816",
@@ -58,14 +58,14 @@
 "impact_season":1.6,
 "war":1.6,
 "proj_war":[
-2.1,
-5.1,
-8.7
+2.0,
+4.9,
+8.4
 ],
 "proj_gp":[
 42,
 64,
-75
+74
 ],
 "proj_ppg":15.3,
 "min":542,
@@ -73,24 +73,24 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.4522,
+"p65":0.4249,
 "injury":{
 "status":"Out",
-"return_date":"2026-12-10"
+"return_date":"2026-12-12"
 },
 "awards":{
-"mvp":0.0005,
+"mvp":0.0004,
 "all_nba":{
-"team_1":0.0067,
-"team_2":0.0334,
-"team_3":0.0584,
-"any":0.0985
+"team_1":0.0044,
+"team_2":0.0285,
+"team_3":0.0509,
+"any":0.0838
 },
-"dpoy":0.0032,
+"dpoy":0.0026,
 "all_def":{
-"team_1":0.0268,
-"team_2":0.0454,
-"any":0.0722
+"team_1":0.0218,
+"team_2":0.0446,
+"any":0.0664
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1162,
-"any":0.1162
+"team_1":0.1079,
+"any":0.1079
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":3.0,
 "team_drtg":104.2,
@@ -170,7 +170,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2026,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2025,
@@ -190,7 +190,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2019,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2018,
@@ -222,7 +222,7 @@
 "id":"6448",
 "name":"Brandon Knight",
 "season":2015,
-"similarity":11,
+"similarity":13,
 "seasons":[
 {
 "season":2015,
@@ -246,7 +246,7 @@
 "id":"4591725",
 "name":"Ryan Rollins",
 "season":2026,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2025,
@@ -266,7 +266,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2022,
-"similarity":9,
+"similarity":11,
 "seasons":[
 {
 "season":2021,
@@ -298,7 +298,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2025,
-"similarity":9,
+"similarity":11,
 "seasons":[
 {
 "season":2025,

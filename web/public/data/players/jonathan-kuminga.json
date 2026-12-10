@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
+"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
-"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-10__ef303ad350__6a2507ece9",
+"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"4433247",
@@ -58,12 +58,12 @@
 "impact_season":-0.1,
 "war":0.4,
 "proj_war":[
--1.7,
-1.4,
-4.8
+-1.8,
+1.2,
+4.7
 ],
 "proj_gp":[
-57,
+56,
 75,
 81
 ],
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.796,
+"p65":0.7939,
 "injury":null,
 "awards":{
-"mvp":0.0003,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0021,
-"team_2":0.0122,
-"team_3":0.027,
-"any":0.0413
+"team_1":0.0013,
+"team_2":0.0135,
+"team_3":0.0269,
+"any":0.0417
 },
-"dpoy":0.0038,
+"dpoy":0.0028,
 "all_def":{
-"team_1":0.0544,
-"team_2":0.0876,
-"any":0.142
+"team_1":0.0536,
+"team_2":0.0855,
+"any":0.1391
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0989,
-"any":0.0989
+"team_1":0.096,
+"any":0.096
 },
-"mip":0.0073
+"mip":0.0076
 },
 "stocks100":2.5,
 "team_drtg":104.2,
@@ -161,7 +161,7 @@
 "id":"6579",
 "name":"Will Barton",
 "season":2016,
-"similarity":66,
+"similarity":67,
 "seasons":[
 {
 "season":2015,
@@ -193,7 +193,7 @@
 "id":"2583632",
 "name":"Royce O'Neale",
 "season":2018,
-"similarity":62,
+"similarity":64,
 "seasons":[
 {
 "season":2018,
@@ -221,7 +221,7 @@
 "id":"4278594",
 "name":"Naji Marshall",
 "season":2023,
-"similarity":62,
+"similarity":64,
 "seasons":[
 {
 "season":2022,
@@ -253,7 +253,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2020,
-"similarity":60,
+"similarity":62,
 "seasons":[
 {
 "season":2019,
@@ -285,7 +285,7 @@
 "id":"2982340",
 "name":"Justin Anderson",
 "season":2017,
-"similarity":59,
+"similarity":61,
 "seasons":[
 {
 "season":2016,
@@ -313,7 +313,7 @@
 "id":"3133603",
 "name":"Kelly Oubre Jr.",
 "season":2020,
-"similarity":56,
+"similarity":58,
 "seasons":[
 {
 "season":2019,

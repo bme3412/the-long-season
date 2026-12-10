@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
+"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
-"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-10__ef303ad350__6a2507ece9",
+"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"6589",
@@ -58,14 +58,14 @@
 "impact_season":-3.7,
 "war":-0.2,
 "proj_war":[
--3.4,
+-3.3,
 -0.6,
-1.8
+1.9
 ],
 "proj_gp":[
-44,
+47,
 67,
-77
+78
 ],
 "proj_ppg":6.3,
 "min":489,
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.4449,
+"p65":0.438,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0001,
-"team_3":0.0002,
-"any":0.0003
+"team_2":0.0,
+"team_3":0.0,
+"any":0.0
 },
 "dpoy":0.0002,
 "all_def":{
-"team_1":0.0078,
-"team_2":0.0137,
-"any":0.0215
+"team_1":0.0075,
+"team_2":0.0123,
+"any":0.0198
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0014,
-"any":0.0014
+"team_1":0.0012,
+"any":0.0012
 },
 "mip":0.0
 },
@@ -203,7 +203,7 @@
 "id":"165",
 "name":"Jamal Crawford",
 "season":2019,
-"similarity":7,
+"similarity":9,
 "seasons":[
 {
 "season":2018,
@@ -223,7 +223,7 @@
 "id":"2768",
 "name":"Jarrett Jack",
 "season":2018,
-"similarity":4,
+"similarity":5,
 "seasons":[
 {
 "season":2018,
@@ -235,7 +235,7 @@
 "id":"3468",
 "name":"Russell Westbrook",
 "season":2025,
-"similarity":4,
+"similarity":5,
 "seasons":[
 {
 "season":2024,
@@ -255,7 +255,7 @@
 "id":"1765",
 "name":"Matt Barnes",
 "season":2017,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2016,
@@ -271,7 +271,7 @@
 "id":"1987",
 "name":"Dwyane Wade",
 "season":2018,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2018,
@@ -287,7 +287,7 @@
 "id":"1994",
 "name":"Steve Blake",
 "season":2015,
-"similarity":2,
+"similarity":3,
 "seasons":[
 {
 "season":2015,

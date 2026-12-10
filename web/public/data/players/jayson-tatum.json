@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
+"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
-"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-10__ef303ad350__6a2507ece9",
+"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"4065648",
@@ -58,8 +58,8 @@
 "impact_season":4.9,
 "war":2.9,
 "proj_war":[
-4.9,
-8.7,
+5.0,
+8.8,
 13.0
 ],
 "proj_gp":[
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6691,
+"p65":0.6612,
 "injury":null,
 "awards":{
-"mvp":0.034,
+"mvp":0.0352,
 "all_nba":{
-"team_1":0.4481,
-"team_2":0.1889,
-"team_3":0.0268,
-"any":0.6638
+"team_1":0.4416,
+"team_2":0.1888,
+"team_3":0.026,
+"any":0.6564
 },
-"dpoy":0.0046,
+"dpoy":0.0069,
 "all_def":{
-"team_1":0.0619,
-"team_2":0.0979,
-"any":0.1598
+"team_1":0.0591,
+"team_2":0.0927,
+"any":0.1518
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.9339,
-"any":0.9339
+"team_1":0.9378,
+"any":0.9378
 },
-"mip":0.0159
+"mip":0.0184
 },
 "stocks100":2.3,
 "team_drtg":104.7,
@@ -185,7 +185,7 @@
 "id":"1966",
 "name":"LeBron James",
 "season":2016,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2015,
@@ -217,7 +217,7 @@
 "id":"3983",
 "name":"Tyreke Evans",
 "season":2018,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2017,
@@ -237,7 +237,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2024,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2023,
@@ -265,7 +265,7 @@
 "id":"3945274",
 "name":"Luka Doncic",
 "season":2025,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2024,
@@ -289,7 +289,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2019,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2018,
@@ -317,7 +317,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2020,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2019,

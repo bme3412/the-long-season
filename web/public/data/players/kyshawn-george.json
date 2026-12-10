@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
+"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
-"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-10__ef303ad350__6a2507ece9",
+"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"5174563",
@@ -60,7 +60,7 @@
 "proj_war":[
 -3.4,
 -0.0,
-3.2
+3.3
 ],
 "proj_gp":[
 57,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8123,
+"p65":0.8114,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0016,
-"team_3":0.0042,
-"any":0.006
+"team_1":0.0001,
+"team_2":0.0015,
+"team_3":0.004,
+"any":0.0056
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
 "team_1":0.0082,
-"team_2":0.0155,
-"any":0.0237
+"team_2":0.0167,
+"any":0.0249
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0413,
-"any":0.0413
+"team_1":0.0427,
+"any":0.0427
 },
-"mip":0.0159
+"mip":0.0136
 },
 "stocks100":2.6,
 "team_drtg":115.8,
@@ -143,7 +143,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2020,
-"similarity":38,
+"similarity":40,
 "seasons":[
 {
 "season":2019,
@@ -175,7 +175,7 @@
 "id":"5105550",
 "name":"GG Jackson",
 "season":2026,
-"similarity":35,
+"similarity":38,
 "seasons":[
 {
 "season":2025,
@@ -195,7 +195,7 @@
 "id":"4711294",
 "name":"Matas Buzelis",
 "season":2026,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2025,
@@ -215,7 +215,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2021,
-"similarity":30,
+"similarity":33,
 "seasons":[
 {
 "season":2020,
@@ -247,7 +247,7 @@
 "id":"2990962",
 "name":"Taurean Prince",
 "season":2018,
-"similarity":30,
+"similarity":33,
 "seasons":[
 {
 "season":2017,
@@ -279,7 +279,7 @@
 "id":"4903027",
 "name":"Cedric Coward",
 "season":2026,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2026,

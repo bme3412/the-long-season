@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
+"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
-"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-10__ef303ad350__6a2507ece9",
+"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"4701230",
@@ -60,12 +60,12 @@
 "proj_war":[
 0.4,
 3.3,
-7.0
+7.2
 ],
 "proj_gp":[
-46,
+47,
 69,
-78
+77
 ],
 "proj_ppg":18.2,
 "min":685,
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6347,
+"p65":0.6375,
 "injury":null,
 "awards":{
-"mvp":0.0008,
+"mvp":0.0005,
 "all_nba":{
 "team_1":0.0083,
-"team_2":0.0405,
-"team_3":0.0718,
-"any":0.1206
+"team_2":0.0448,
+"team_3":0.074,
+"any":0.1271
 },
-"dpoy":0.0009,
+"dpoy":0.0006,
 "all_def":{
-"team_1":0.0113,
-"team_2":0.0261,
-"any":0.0374
+"team_1":0.0141,
+"team_2":0.0232,
+"any":0.0373
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1703,
-"any":0.1703
+"team_1":0.1672,
+"any":0.1672
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":1.8,
 "team_drtg":108.0,
@@ -161,7 +161,7 @@
 "id":"4395625",
 "name":"RJ Barrett",
 "season":2025,
-"similarity":55,
+"similarity":57,
 "seasons":[
 {
 "season":2024,
@@ -185,7 +185,7 @@
 "id":"3913176",
 "name":"Brandon Ingram",
 "season":2022,
-"similarity":49,
+"similarity":51,
 "seasons":[
 {
 "season":2021,
@@ -217,7 +217,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2021,
-"similarity":48,
+"similarity":50,
 "seasons":[
 {
 "season":2020,
@@ -249,7 +249,7 @@
 "id":"3155942",
 "name":"Domantas Sabonis",
 "season":2021,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2020,
@@ -281,7 +281,7 @@
 "id":"3989",
 "name":"Blake Griffin",
 "season":2018,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2017,
@@ -313,7 +313,7 @@
 "id":"4432573",
 "name":"Paolo Banchero",
 "season":2026,
-"similarity":34,
+"similarity":37,
 "seasons":[
 {
 "season":2025,

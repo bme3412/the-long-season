@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
+"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
-"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-10__ef303ad350__6a2507ece9",
+"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"5174983",
@@ -59,12 +59,12 @@
 "war":0.1,
 "proj_war":[
 -2.3,
-0.2,
-2.6
+0.1,
+2.7
 ],
 "proj_gp":[
-40,
-63,
+39,
+64,
 76
 ],
 "proj_ppg":10.0,
@@ -73,32 +73,32 @@
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.0676,
+"p65":0.0748,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0001,
-"any":0.0001
+"team_3":0.0002,
+"any":0.0002
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0011,
-"team_2":0.0012,
-"any":0.0023
+"team_1":0.0009,
+"team_2":0.0007,
+"any":0.0016
 },
-"roy":0.0043,
+"roy":0.004,
 "all_rookie":{
-"team_1":0.1023,
-"team_2":0.2666,
-"any":0.3689
+"team_1":0.1083,
+"team_2":0.2664,
+"any":0.3747
 },
-"smoy":0.0003,
+"smoy":0.0004,
 "all_star":{
-"team_1":0.0034,
-"any":0.0034
+"team_1":0.0043,
+"any":0.0043
 },
 "mip":0.0
 },
@@ -130,7 +130,7 @@
 "id":"4017837",
 "name":"Ivica Zubac",
 "season":2019,
-"similarity":31,
+"similarity":34,
 "seasons":[
 {
 "season":2018,
@@ -162,7 +162,7 @@
 "id":"4600663",
 "name":"Zach Edey",
 "season":2025,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2025,
@@ -182,7 +182,7 @@
 "id":"4397102",
 "name":"Bol Bol",
 "season":2023,
-"similarity":22,
+"similarity":24,
 "seasons":[
 {
 "season":2022,
@@ -206,7 +206,7 @@
 "id":"3134908",
 "name":"Jakob Poeltl",
 "season":2018,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2017,
@@ -238,7 +238,7 @@
 "id":"3447",
 "name":"Robin Lopez",
 "season":2016,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2015,
@@ -262,7 +262,7 @@
 "id":"4066328",
 "name":"Jarrett Allen",
 "season":2018,
-"similarity":10,
+"similarity":11,
 "seasons":[
 {
 "season":2018,

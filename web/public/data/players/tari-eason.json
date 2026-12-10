@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
+"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
-"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-10__ef303ad350__6a2507ece9",
+"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"4433192",
@@ -58,12 +58,12 @@
 "impact_season":-0.1,
 "war":0.8,
 "proj_war":[
-0.0,
-2.4,
+0.1,
+2.3,
 5.0
 ],
 "proj_gp":[
-57,
+56,
 76,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.1491,
+"p65":0.1474,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0006,
+"team_1":0.0002,
+"team_2":0.0005,
 "team_3":0.0015,
 "any":0.0022
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0018,
-"team_2":0.0017,
-"any":0.0035
+"team_1":0.0016,
+"team_2":0.0027,
+"any":0.0043
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0009,
+"smoy":0.001,
 "all_star":{
-"team_1":0.0216,
-"any":0.0216
+"team_1":0.02,
+"any":0.02
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":3.6,
 "team_drtg":110.8,
@@ -155,7 +155,7 @@
 "id":"4396971",
 "name":"Naz Reid",
 "season":2026,
-"similarity":58,
+"similarity":59,
 "seasons":[
 {
 "season":2025,
@@ -175,7 +175,7 @@
 "id":"3914283",
 "name":"Chimezie Metu",
 "season":2022,
-"similarity":56,
+"similarity":58,
 "seasons":[
 {
 "season":2021,
@@ -199,7 +199,7 @@
 "id":"4431680",
 "name":"Onyeka Okongwu",
 "season":2026,
-"similarity":54,
+"similarity":56,
 "seasons":[
 {
 "season":2025,
@@ -219,7 +219,7 @@
 "id":"4278078",
 "name":"P.J. Washington",
 "season":2021,
-"similarity":50,
+"similarity":52,
 "seasons":[
 {
 "season":2020,
@@ -251,7 +251,7 @@
 "id":"4248",
 "name":"Al-Farouq Aminu",
 "season":2016,
-"similarity":48,
+"similarity":50,
 "seasons":[
 {
 "season":2015,
@@ -283,7 +283,7 @@
 "id":"6452",
 "name":"Jon Leuer",
 "season":2016,
-"similarity":45,
+"similarity":47,
 "seasons":[
 {
 "season":2015,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
+"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
-"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-10__ef303ad350__6a2507ece9",
+"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"5101761",
@@ -60,12 +60,12 @@
 "proj_war":[
 -2.6,
 0.0,
-2.7
+2.8
 ],
 "proj_gp":[
-42,
-66,
-76
+46,
+67,
+77
 ],
 "proj_ppg":11.6,
 "min":444,
@@ -73,32 +73,32 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.499,
+"p65":0.5267,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0002,
+"team_2":0.0,
 "team_3":0.0001,
-"any":0.0003
+"any":0.0001
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0005,
-"team_2":0.0006,
-"any":0.0011
+"team_1":0.0002,
+"team_2":0.0008,
+"any":0.001
 },
-"roy":0.0064,
+"roy":0.007,
 "all_rookie":{
-"team_1":0.1636,
+"team_1":0.1818,
 "team_2":0.3409,
-"any":0.5045
+"any":0.5227
 },
-"smoy":0.0085,
+"smoy":0.0083,
 "all_star":{
-"team_1":0.0019,
-"any":0.0019
+"team_1":0.0027,
+"any":0.0027
 },
 "mip":0.0
 },
@@ -130,7 +130,7 @@
 "id":"4433627",
 "name":"Keyonte George",
 "season":2025,
-"similarity":61,
+"similarity":63,
 "seasons":[
 {
 "season":2024,
@@ -154,7 +154,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2022,
-"similarity":51,
+"similarity":53,
 "seasons":[
 {
 "season":2021,
@@ -182,7 +182,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2016,
-"similarity":48,
+"similarity":50,
 "seasons":[
 {
 "season":2015,
@@ -210,7 +210,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2019,
-"similarity":45,
+"similarity":48,
 "seasons":[
 {
 "season":2018,
@@ -242,7 +242,7 @@
 "id":"4683678",
 "name":"Scoot Henderson",
 "season":2025,
-"similarity":43,
+"similarity":45,
 "seasons":[
 {
 "season":2024,
@@ -266,7 +266,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2021,
-"similarity":42,
+"similarity":44,
 "seasons":[
 {
 "season":2020,

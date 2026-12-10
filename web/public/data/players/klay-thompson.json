@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
+"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
-"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-10__ef303ad350__6a2507ece9",
+"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"6475",
@@ -58,13 +58,13 @@
 "impact_season":2.0,
 "war":0.9,
 "proj_war":[
-0.4,
-2.9,
-6.0
+0.3,
+2.8,
+5.9
 ],
 "proj_gp":[
-55,
-75,
+54,
+74,
 81
 ],
 "proj_ppg":12.6,
@@ -73,24 +73,24 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.4556,
+"p65":0.4455,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2026-12-10"
 },
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0003,
-"team_2":0.0022,
-"team_3":0.0053,
-"any":0.0078
+"team_1":0.0001,
+"team_2":0.0017,
+"team_3":0.0058,
+"any":0.0076
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.001,
-"team_2":0.0011,
-"any":0.0021
+"team_1":0.0004,
+"team_2":0.0015,
+"any":0.0019
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0284,
-"any":0.0284
+"team_1":0.0291,
+"any":0.0291
 },
-"mip":0.0011
+"mip":0.0008
 },
 "stocks100":2.0,
 "team_drtg":114.4,
@@ -194,7 +194,7 @@
 "id":"2011",
 "name":"Kyle Korver",
 "season":2018,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2017,
@@ -218,7 +218,7 @@
 "id":"3981",
 "name":"Wayne Ellington",
 "season":2021,
-"similarity":27,
+"similarity":29,
 "seasons":[
 {
 "season":2020,
@@ -238,7 +238,7 @@
 "id":"3024",
 "name":"JJ Redick",
 "season":2019,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2018,
@@ -262,7 +262,7 @@
 "id":"1975",
 "name":"Carmelo Anthony",
 "season":2022,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2021,
@@ -278,7 +278,7 @@
 "id":"2528210",
 "name":"Tim Hardaway Jr.",
 "season":2026,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2025,
@@ -298,7 +298,7 @@
 "id":"3157465",
 "name":"Duncan Robinson",
 "season":2026,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2025,

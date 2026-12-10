@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
+"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
-"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-10__ef303ad350__6a2507ece9",
+"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"4845367",
@@ -59,11 +59,11 @@
 "war":1.2,
 "proj_war":[
 0.6,
-3.4,
-6.8
+3.5,
+6.9
 ],
 "proj_gp":[
-56,
+57,
 75,
 81
 ],
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.7969,
+"p65":0.8122,
 "injury":null,
 "awards":{
 "mvp":0.0017,
 "all_nba":{
-"team_1":0.0225,
-"team_2":0.103,
-"team_3":0.1462,
-"any":0.2717
+"team_1":0.0246,
+"team_2":0.1083,
+"team_3":0.1537,
+"any":0.2866
 },
-"dpoy":0.0009,
+"dpoy":0.0008,
 "all_def":{
-"team_1":0.0272,
-"team_2":0.0436,
-"any":0.0708
+"team_1":0.0265,
+"team_2":0.0481,
+"any":0.0746
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.3534,
-"any":0.3534
+"team_1":0.3678,
+"any":0.3678
 },
-"mip":0.0084
+"mip":0.0105
 },
 "stocks100":2.3,
 "team_drtg":106.3,
@@ -143,7 +143,7 @@
 "id":"4432816",
 "name":"LaMelo Ball",
 "season":2023,
-"similarity":50,
+"similarity":52,
 "seasons":[
 {
 "season":2022,
@@ -175,7 +175,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2023,
-"similarity":46,
+"similarity":49,
 "seasons":[
 {
 "season":2023,
@@ -203,7 +203,7 @@
 "id":"4871145",
 "name":"Josh Giddey",
 "season":2025,
-"similarity":36,
+"similarity":39,
 "seasons":[
 {
 "season":2024,
@@ -227,7 +227,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2025,
-"similarity":36,
+"similarity":38,
 "seasons":[
 {
 "season":2024,
@@ -251,7 +251,7 @@
 "id":"4395725",
 "name":"Tyler Herro",
 "season":2025,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2024,
@@ -275,7 +275,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2015,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2015,

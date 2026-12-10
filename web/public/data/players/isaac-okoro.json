@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-09T11:07:48.843681+00:00",
+"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-09__80b4d5c1c0__6a2507ece9",
-"team_run":"2026-12-09T1105Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-10__ef303ad350__6a2507ece9",
+"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
 },
 "player":{
 "id":"4432822",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 56,
-76,
+75,
 82
 ],
 "proj_ppg":8.5,
@@ -73,7 +73,7 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.0058,
+"p65":0.0055,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -85,9 +85,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0001,
+"team_1":0.0,
 "team_2":0.0,
-"any":0.0001
+"any":0.0
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0011,
-"any":0.0011
+"team_1":0.0021,
+"any":0.0021
 },
 "mip":0.0
 },
@@ -167,7 +167,7 @@
 "id":"3074797",
 "name":"Wes Iwundu",
 "season":2019,
-"similarity":42,
+"similarity":44,
 "seasons":[
 {
 "season":2018,
@@ -195,7 +195,7 @@
 "id":"4278031",
 "name":"Oshae Brissett",
 "season":2023,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2022,
@@ -219,7 +219,7 @@
 "id":"4431714",
 "name":"Jalen Wilson",
 "season":2025,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2024,
@@ -239,7 +239,7 @@
 "id":"4065663",
 "name":"Josh Okogie",
 "season":2021,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2020,
@@ -271,7 +271,7 @@
 "id":"2999547",
 "name":"Gary Harris",
 "season":2021,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2020,
@@ -303,7 +303,7 @@
 "id":"4701234",
 "name":"Ricky Council IV",
 "season":2025,
-"similarity":27,
+"similarity":29,
 "seasons":[
 {
 "season":2024,
