@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
+"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-10__ef303ad350__6a2507ece9",
-"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
+"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
 },
 "player":{
 "id":"5279133",
@@ -58,25 +58,25 @@
 "impact_season":4.0,
 "war":0.9,
 "proj_war":[
-0.8,
+0.9,
 2.8,
 5.2
 ],
 "proj_gp":[
-53,
+52,
 73,
-82
+81
 ],
-"proj_ppg":6.3,
+"proj_ppg":6.4,
 "min":431,
-"games_left":58,
-"max_gp":66,
-"can_miss":1,
+"games_left":57,
+"max_gp":65,
+"can_miss":0,
 "ineligible_65":false,
 "p65":0.0,
 "injury":{
 "status":"Day-To-Day",
-"return_date":"2026-12-10"
+"return_date":"2026-12-12"
 },
 "awards":{
 "mvp":0.0,
@@ -100,13 +100,13 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0106,
-"any":0.0106
+"team_1":0.0084,
+"any":0.0084
 },
 "mip":0.0
 },
 "stocks100":5.4,
-"team_drtg":104.2,
+"team_drtg":104.3,
 "d_ppg":1.6,
 "d_impact":2.6,
 "bench_share":0.92,
@@ -114,7 +114,7 @@
 "returning":false,
 "percentiles":{
 "ts":92,
-"usage100":2,
+"usage100":3,
 "ft_pct":17,
 "fg3a_rate":0,
 "fta_rate":99,
@@ -123,7 +123,7 @@
 "dreb100":89,
 "oreb100":97,
 "blk100":99,
-"stl100":36
+"stl100":34
 },
 "team_name":"Timberwolves",
 "team_color":"#0C2340",
@@ -140,7 +140,7 @@
 "id":"3032976",
 "name":"Rudy Gobert",
 "season":2015,
-"similarity":35,
+"similarity":33,
 "seasons":[
 {
 "season":2015,
@@ -168,7 +168,7 @@
 "id":"4351852",
 "name":"Mitchell Robinson",
 "season":2022,
-"similarity":15,
+"similarity":13,
 "seasons":[
 {
 "season":2021,
@@ -200,7 +200,7 @@
 "id":"4066328",
 "name":"Jarrett Allen",
 "season":2020,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2019,
@@ -232,7 +232,7 @@
 "id":"4278067",
 "name":"Nic Claxton",
 "season":2023,
-"similarity":8,
+"similarity":7,
 "seasons":[
 {
 "season":2022,
@@ -264,7 +264,7 @@
 "id":"3442",
 "name":"DeAndre Jordan",
 "season":2015,
-"similarity":8,
+"similarity":7,
 "seasons":[
 {
 "season":2015,
@@ -292,7 +292,7 @@
 "id":"6427",
 "name":"Bismack Biyombo",
 "season":2016,
-"similarity":4,
+"similarity":3,
 "seasons":[
 {
 "season":2015,
@@ -322,16 +322,6 @@
 }
 ],
 "game_log":[
-{
-"date":"2026-10-28",
-"opp":"GSW",
-"min":20.0,
-"pts":7.0,
-"reb":10.0,
-"ast":2.0,
-"pm":-5.0,
-"dnp":false
-},
 {
 "date":"2026-10-30",
 "opp":"LAC",
@@ -521,6 +511,16 @@
 "ast":1.0,
 "pm":4.0,
 "dnp":false
+},
+{
+"date":"2026-12-10",
+"opp":"SAC",
+"min":0.0,
+"pts":0.0,
+"reb":0.0,
+"ast":0.0,
+"pm":0.0,
+"dnp":true
 }
 ],
 "profile":[

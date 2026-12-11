@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
+"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-10__ef303ad350__6a2507ece9",
-"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
+"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
 },
 "player":{
 "id":"4395723",
@@ -58,14 +58,14 @@
 "impact_season":-2.4,
 "war":0.3,
 "proj_war":[
--1.4,
-0.8,
-3.2
+-1.1,
+0.7,
+2.7
 ],
 "proj_gp":[
-57,
-76,
-82
+51,
+66,
+71
 ],
 "proj_ppg":8.4,
 "min":582,
@@ -73,24 +73,24 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.2188,
+"p65":0.0004,
 "injury":{
-"status":"Day-To-Day",
-"return_date":"2026-12-11"
+"status":"Out",
+"return_date":"2027-01-01"
 },
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0005,
-"team_3":0.0007,
-"any":0.0013
+"team_1":0.0,
+"team_2":0.0,
+"team_3":0.0,
+"any":0.0
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0005,
-"team_2":0.0007,
-"any":0.0012
+"team_1":0.0,
+"team_2":0.0,
+"any":0.0
 },
 "roy":0.0,
 "all_rookie":{
@@ -98,10 +98,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0003,
+"smoy":0.0,
 "all_star":{
-"team_1":0.0115,
-"any":0.0115
+"team_1":0.0041,
+"any":0.0041
 },
 "mip":0.0
 },
@@ -113,17 +113,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":19,
-"usage100":32,
+"ts":20,
+"usage100":31,
 "ft_pct":49,
 "fg3a_rate":20,
-"fta_rate":79,
-"ast100":53,
-"tov100":33,
+"fta_rate":78,
+"ast100":51,
+"tov100":34,
 "dreb100":65,
 "oreb100":81,
 "blk100":1,
-"stl100":36
+"stl100":34
 },
 "team_name":"Spurs",
 "team_color":"#2F3B45",
@@ -176,7 +176,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2019,
-"similarity":47,
+"similarity":45,
 "seasons":[
 {
 "season":2018,
@@ -208,7 +208,7 @@
 "id":"4065670",
 "name":"Bruce Brown",
 "season":2024,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2023,
@@ -232,7 +232,7 @@
 "id":"4278594",
 "name":"Naji Marshall",
 "season":2023,
-"similarity":44,
+"similarity":42,
 "seasons":[
 {
 "season":2022,
@@ -256,7 +256,7 @@
 },
 {
 "season":2027,
-"war":0.3
+"war":0.4
 }
 ]
 },
@@ -264,7 +264,7 @@
 "id":"2579466",
 "name":"Jonathon Simmons",
 "season":2017,
-"similarity":44,
+"similarity":42,
 "seasons":[
 {
 "season":2016,
@@ -288,7 +288,7 @@
 "id":"3993",
 "name":"Gerald Henderson",
 "season":2016,
-"similarity":40,
+"similarity":39,
 "seasons":[
 {
 "season":2015,
@@ -308,7 +308,7 @@
 "id":"6462",
 "name":"Marcus Morris Sr.",
 "season":2016,
-"similarity":40,
+"similarity":38,
 "seasons":[
 {
 "season":2015,

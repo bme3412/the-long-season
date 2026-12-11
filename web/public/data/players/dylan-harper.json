@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
+"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-10__ef303ad350__6a2507ece9",
-"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
+"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
 },
 "player":{
 "id":"5037871",
@@ -59,13 +59,13 @@
 "war":1.1,
 "proj_war":[
 0.8,
-3.3,
-6.5
+3.2,
+6.3
 ],
 "proj_gp":[
-46,
+45,
 67,
-76
+75
 ],
 "proj_ppg":15.9,
 "min":600,
@@ -73,24 +73,24 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.5084,
+"p65":0.5031,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2026-12-11"
 },
 "awards":{
-"mvp":0.001,
+"mvp":0.0004,
 "all_nba":{
-"team_1":0.0065,
-"team_2":0.0323,
-"team_3":0.0606,
-"any":0.0994
+"team_1":0.0056,
+"team_2":0.0303,
+"team_3":0.0569,
+"any":0.0928
 },
-"dpoy":0.0,
+"dpoy":0.0002,
 "all_def":{
-"team_1":0.0059,
-"team_2":0.009,
-"any":0.0149
+"team_1":0.0041,
+"team_2":0.0102,
+"any":0.0143
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1381,
-"any":0.1381
+"team_1":0.1258,
+"any":0.1258
 },
-"mip":0.0091
+"mip":0.0047
 },
 "stocks100":1.4,
 "team_drtg":106.3,
@@ -113,17 +113,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":71,
+"ts":70,
 "usage100":81,
-"ft_pct":80,
+"ft_pct":78,
 "fg3a_rate":18,
 "fta_rate":42,
 "ast100":76,
-"tov100":45,
+"tov100":44,
 "dreb100":54,
-"oreb100":41,
-"blk100":6,
-"stl100":25
+"oreb100":40,
+"blk100":5,
+"stl100":27
 },
 "team_name":"Spurs",
 "team_color":"#2F3B45",
@@ -140,7 +140,7 @@
 "id":"4593803",
 "name":"Jalen Williams",
 "season":2024,
-"similarity":53,
+"similarity":51,
 "seasons":[
 {
 "season":2023,
@@ -168,7 +168,7 @@
 "id":"4431678",
 "name":"Tyrese Maxey",
 "season":2023,
-"similarity":39,
+"similarity":37,
 "seasons":[
 {
 "season":2022,
@@ -200,7 +200,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2021,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2020,
@@ -228,7 +228,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2023,
-"similarity":36,
+"similarity":34,
 "seasons":[
 {
 "season":2022,
@@ -252,7 +252,7 @@
 },
 {
 "season":2027,
-"war":1.2
+"war":1.3
 }
 ]
 },
@@ -260,7 +260,7 @@
 "id":"4395630",
 "name":"Devin Vassell",
 "season":2024,
-"similarity":35,
+"similarity":33,
 "seasons":[
 {
 "season":2023,
@@ -288,7 +288,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2017,
-"similarity":34,
+"similarity":33,
 "seasons":[
 {
 "season":2016,

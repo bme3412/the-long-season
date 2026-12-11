@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
+"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-10__ef303ad350__6a2507ece9",
-"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
+"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
 },
 "player":{
 "id":"2583632",
@@ -64,14 +64,14 @@
 ],
 "proj_gp":[
 41,
-62,
-77
+61,
+76
 ],
 "proj_ppg":6.1,
 "min":350,
-"games_left":61,
-"max_gp":71,
-"can_miss":6,
+"games_left":60,
+"max_gp":70,
+"can_miss":5,
 "ineligible_65":false,
 "p65":0.0,
 "injury":null,
@@ -97,13 +97,13 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0005,
-"any":0.0005
+"team_1":0.0003,
+"any":0.0003
 },
 "mip":0.0
 },
 "stocks100":1.6,
-"team_drtg":114.0,
+"team_drtg":114.5,
 "d_ppg":-5.0,
 "d_impact":-2.2,
 "bench_share":1.0,
@@ -115,12 +115,12 @@
 "ft_pct":83,
 "fg3a_rate":100,
 "fta_rate":7,
-"ast100":3,
+"ast100":4,
 "tov100":10,
 "dreb100":58,
-"oreb100":30,
-"blk100":13,
-"stl100":25
+"oreb100":29,
+"blk100":12,
+"stl100":27
 },
 "team_name":"Hornets",
 "team_color":"#1D1160",
@@ -185,7 +185,7 @@
 "id":"3033",
 "name":"P.J. Tucker",
 "season":2018,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2017,
@@ -217,7 +217,7 @@
 "id":"4032",
 "name":"Wesley Matthews",
 "season":2021,
-"similarity":50,
+"similarity":48,
 "seasons":[
 {
 "season":2020,
@@ -244,13 +244,9 @@
 {
 "id":"2528779",
 "name":"Reggie Bullock Jr.",
-"season":2022,
-"similarity":48,
+"season":2023,
+"similarity":46,
 "seasons":[
-{
-"season":2021,
-"war":3.9
-},
 {
 "season":2022,
 "war":1.9
@@ -269,7 +265,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2022,
-"similarity":45,
+"similarity":43,
 "seasons":[
 {
 "season":2021,
@@ -293,7 +289,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2024,
-"similarity":43,
+"similarity":41,
 "seasons":[
 {
 "season":2023,
@@ -313,7 +309,7 @@
 "id":"2444",
 "name":"JR Smith",
 "season":2018,
-"similarity":42,
+"similarity":40,
 "seasons":[
 {
 "season":2017,
@@ -335,16 +331,6 @@
 }
 ],
 "game_log":[
-{
-"date":"2026-10-23",
-"opp":"ATL",
-"min":17.0,
-"pts":6.0,
-"reb":2.0,
-"ast":0.0,
-"pm":-17.0,
-"dnp":false
-},
 {
 "date":"2026-10-24",
 "opp":"MIA",
@@ -528,6 +514,16 @@
 {
 "date":"2026-12-07",
 "opp":"TOR",
+"min":0.0,
+"pts":0.0,
+"reb":0.0,
+"ast":0.0,
+"pm":0.0,
+"dnp":true
+},
+{
+"date":"2026-12-10",
+"opp":"NYK",
 "min":0.0,
 "pts":0.0,
 "reb":0.0,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
+"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-10__ef303ad350__6a2507ece9",
-"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
+"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
 },
 "player":{
 "id":"4684806",
@@ -59,8 +59,8 @@
 "war":0.3,
 "proj_war":[
 -0.9,
-1.0,
-3.3
+0.9,
+3.2
 ],
 "proj_gp":[
 42,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0037,
-"any":0.0037
+"team_1":0.0033,
+"any":0.0033
 },
 "mip":0.0
 },
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":85,
-"usage100":49,
-"ft_pct":37,
-"fg3a_rate":47,
-"fta_rate":78,
+"ts":86,
+"usage100":48,
+"ft_pct":34,
+"fg3a_rate":48,
+"fta_rate":77,
 "ast100":11,
-"tov100":45,
+"tov100":44,
 "dreb100":76,
-"oreb100":59,
+"oreb100":60,
 "blk100":44,
-"stl100":42
+"stl100":43
 },
 "team_name":"Grizzlies",
 "team_color":"#5D76A9",
@@ -149,7 +149,7 @@
 "id":"4277847",
 "name":"Wendell Carter Jr.",
 "season":2024,
-"similarity":63,
+"similarity":61,
 "seasons":[
 {
 "season":2023,
@@ -169,7 +169,7 @@
 },
 {
 "season":2027,
-"war":1.0
+"war":1.1
 }
 ]
 },
@@ -177,7 +177,7 @@
 "id":"3150844",
 "name":"Moritz Wagner",
 "season":2023,
-"similarity":55,
+"similarity":54,
 "seasons":[
 {
 "season":2022,
@@ -209,7 +209,7 @@
 "id":"3149673",
 "name":"Pascal Siakam",
 "season":2019,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2018,
@@ -241,7 +241,7 @@
 "id":"4278355",
 "name":"Obi Toppin",
 "season":2022,
-"similarity":46,
+"similarity":45,
 "seasons":[
 {
 "season":2021,
@@ -273,7 +273,7 @@
 "id":"4066383",
 "name":"Miles Bridges",
 "season":2022,
-"similarity":38,
+"similarity":36,
 "seasons":[
 {
 "season":2021,
@@ -301,7 +301,7 @@
 "id":"4397688",
 "name":"Trey Murphy III",
 "season":2025,
-"similarity":35,
+"similarity":34,
 "seasons":[
 {
 "season":2024,
@@ -317,7 +317,7 @@
 },
 {
 "season":2027,
-"war":1.2
+"war":1.4
 }
 ]
 }

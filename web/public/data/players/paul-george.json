@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
+"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-10__ef303ad350__6a2507ece9",
-"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
+"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
 },
 "player":{
 "id":"4251",
@@ -58,12 +58,12 @@
 "impact_season":2.8,
 "war":1.5,
 "proj_war":[
-1.8,
+1.9,
 4.6,
 8.1
 ],
 "proj_gp":[
-46,
+45,
 68,
 77
 ],
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.6087,
+"p65":0.6063,
 "injury":null,
 "awards":{
-"mvp":0.0007,
+"mvp":0.001,
 "all_nba":{
-"team_1":0.0081,
-"team_2":0.0482,
-"team_3":0.0801,
-"any":0.1364
+"team_1":0.0087,
+"team_2":0.043,
+"team_3":0.0709,
+"any":0.1226
 },
-"dpoy":0.0069,
+"dpoy":0.0062,
 "all_def":{
-"team_1":0.0743,
-"team_2":0.1106,
-"any":0.1849
+"team_1":0.0674,
+"team_2":0.1071,
+"any":0.1745
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2164,
-"any":0.2164
+"team_1":0.1961,
+"any":0.1961
 },
-"mip":0.0008
+"mip":0.0005
 },
 "stocks100":3.6,
 "team_drtg":104.7,
@@ -110,16 +110,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":38,
-"usage100":91,
-"ft_pct":60,
+"ts":41,
+"usage100":90,
+"ft_pct":59,
 "fg3a_rate":59,
 "fta_rate":30,
-"ast100":69,
-"tov100":86,
+"ast100":70,
+"tov100":87,
 "dreb100":67,
-"oreb100":30,
-"blk100":31,
+"oreb100":29,
+"blk100":30,
 "stl100":97
 },
 "team_name":"Celtics",
@@ -203,7 +203,7 @@
 "id":"272",
 "name":"Manu Ginobili",
 "season":2016,
-"similarity":45,
+"similarity":43,
 "seasons":[
 {
 "season":2015,
@@ -227,7 +227,7 @@
 "id":"6450",
 "name":"Kawhi Leonard",
 "season":2025,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2024,
@@ -283,7 +283,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2022,
-"similarity":4,
+"similarity":3,
 "seasons":[
 {
 "season":2021,
@@ -315,7 +315,7 @@
 "id":"2991350",
 "name":"Alex Caruso",
 "season":2026,
-"similarity":3,
+"similarity":2,
 "seasons":[
 {
 "season":2025,
@@ -327,7 +327,7 @@
 },
 {
 "season":2027,
-"war":1.3
+"war":1.2
 }
 ]
 },
@@ -335,7 +335,7 @@
 "id":"3135045",
 "name":"Grayson Allen",
 "season":2026,
-"similarity":3,
+"similarity":2,
 "seasons":[
 {
 "season":2025,
@@ -347,7 +347,7 @@
 },
 {
 "season":2027,
-"war":0.7
+"war":0.9
 }
 ]
 }

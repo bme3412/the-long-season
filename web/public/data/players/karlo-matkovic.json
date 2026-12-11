@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
+"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-10__ef303ad350__6a2507ece9",
-"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
+"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
 },
 "player":{
 "id":"4997538",
@@ -60,23 +60,23 @@
 "proj_war":[
 -1.0,
 0.4,
-2.1
+2.0
 ],
 "proj_gp":[
-43,
-62,
-76
+42,
+61,
+75
 ],
 "proj_ppg":5.6,
 "min":320,
-"games_left":58,
-"max_gp":65,
-"can_miss":0,
-"ineligible_65":false,
+"games_left":57,
+"max_gp":64,
+"can_miss":-1,
+"ineligible_65":true,
 "p65":0.0,
 "injury":{
-"status":"Day-To-Day",
-"return_date":"2026-12-10"
+"status":"Out",
+"return_date":"2026-12-13"
 },
 "awards":{
 "mvp":0.0,
@@ -100,13 +100,13 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0003,
-"any":0.0003
+"team_1":0.0002,
+"any":0.0002
 },
 "mip":0.0
 },
 "stocks100":2.8,
-"team_drtg":116.1,
+"team_drtg":116.0,
 "d_ppg":-0.1,
 "d_impact":-4.3,
 "bench_share":0.6,
@@ -116,14 +116,14 @@
 "ts":64,
 "usage100":20,
 "ft_pct":7,
-"fg3a_rate":82,
+"fg3a_rate":81,
 "fta_rate":25,
 "ast100":8,
 "tov100":55,
 "dreb100":72,
-"oreb100":67,
+"oreb100":66,
 "blk100":71,
-"stl100":42
+"stl100":43
 },
 "team_name":"Pelicans",
 "team_color":"#0C2340",
@@ -146,7 +146,7 @@
 "id":"4066218",
 "name":"Grant Williams",
 "season":2024,
-"similarity":40,
+"similarity":38,
 "seasons":[
 {
 "season":2023,
@@ -166,7 +166,7 @@
 },
 {
 "season":2027,
-"war":0.4
+"war":0.5
 }
 ]
 },
@@ -174,7 +174,7 @@
 "id":"4702352",
 "name":"Kobe Sanders",
 "season":2026,
-"similarity":28,
+"similarity":27,
 "seasons":[
 {
 "season":2026,
@@ -190,7 +190,7 @@
 "id":"4431671",
 "name":"Jaden McDaniels",
 "season":2024,
-"similarity":28,
+"similarity":26,
 "seasons":[
 {
 "season":2023,
@@ -218,7 +218,7 @@
 "id":"4432813",
 "name":"Jeremiah Robinson-Earl",
 "season":2025,
-"similarity":27,
+"similarity":25,
 "seasons":[
 {
 "season":2024,
@@ -238,7 +238,7 @@
 "id":"4277883",
 "name":"Jordan Nwora",
 "season":2023,
-"similarity":26,
+"similarity":24,
 "seasons":[
 {
 "season":2022,
@@ -258,7 +258,7 @@
 "id":"4431736",
 "name":"Toumani Camara",
 "season":2024,
-"similarity":25,
+"similarity":24,
 "seasons":[
 {
 "season":2024,
@@ -274,7 +274,7 @@
 },
 {
 "season":2027,
-"war":0.8
+"war":1.0
 }
 ]
 }

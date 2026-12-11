@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
+"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-10__ef303ad350__6a2507ece9",
-"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
+"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
 },
 "player":{
 "id":"2490149",
@@ -59,12 +59,12 @@
 "war":0.5,
 "proj_war":[
 -0.7,
-1.7,
-4.8
+1.6,
+4.7
 ],
 "proj_gp":[
 34,
-58,
+57,
 69
 ],
 "proj_ppg":12.5,
@@ -73,7 +73,7 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.2766,
+"p65":0.2603,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-19"
@@ -81,16 +81,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0011,
-"team_3":0.0024,
-"any":0.0037
+"team_1":0.0,
+"team_2":0.0009,
+"team_3":0.0017,
+"any":0.0026
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0049,
-"team_2":0.0076,
-"any":0.0125
+"team_1":0.0028,
+"team_2":0.0086,
+"any":0.0114
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0117,
-"any":0.0117
+"team_1":0.0089,
+"any":0.0089
 },
 "mip":0.0
 },
@@ -114,14 +114,14 @@
 "returning":true,
 "percentiles":{
 "ts":30,
-"usage100":77,
-"ft_pct":85,
+"usage100":76,
+"ft_pct":86,
 "fg3a_rate":40,
 "fta_rate":34,
 "ast100":74,
 "tov100":65,
-"dreb100":20,
-"oreb100":22,
+"dreb100":19,
+"oreb100":23,
 "blk100":56,
 "stl100":74
 },
@@ -206,7 +206,7 @@
 "id":"165",
 "name":"Jamal Crawford",
 "season":2015,
-"similarity":43,
+"similarity":41,
 "seasons":[
 {
 "season":2015,
@@ -234,7 +234,7 @@
 "id":"3456",
 "name":"Derrick Rose",
 "season":2021,
-"similarity":39,
+"similarity":38,
 "seasons":[
 {
 "season":2020,
@@ -262,7 +262,7 @@
 "id":"2753",
 "name":"Raymond Felton",
 "season":2018,
-"similarity":34,
+"similarity":33,
 "seasons":[
 {
 "season":2017,
@@ -282,7 +282,7 @@
 "id":"2382",
 "name":"Devin Harris",
 "season":2018,
-"similarity":34,
+"similarity":32,
 "seasons":[
 {
 "season":2017,
@@ -302,7 +302,7 @@
 "id":"2448",
 "name":"Beno Udrih",
 "season":2015,
-"similarity":33,
+"similarity":31,
 "seasons":[
 {
 "season":2015,
@@ -322,7 +322,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2020,
-"similarity":32,
+"similarity":30,
 "seasons":[
 {
 "season":2019,

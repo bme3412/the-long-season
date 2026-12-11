@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
+"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-10__ef303ad350__6a2507ece9",
-"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
+"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
 },
 "player":{
 "id":"4596528",
@@ -114,13 +114,13 @@
 "usage100":7,
 "ft_pct":2,
 "fg3a_rate":0,
-"fta_rate":61,
+"fta_rate":60,
 "ast100":3,
 "tov100":100,
-"dreb100":45,
+"dreb100":44,
 "oreb100":80,
-"blk100":86,
-"stl100":62
+"blk100":87,
+"stl100":64
 },
 "team_name":"Grizzlies",
 "team_color":"#5D76A9",

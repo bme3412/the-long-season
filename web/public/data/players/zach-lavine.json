@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
+"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-10__ef303ad350__6a2507ece9",
-"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
+"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
 },
 "player":{
 "id":"3064440",
@@ -54,13 +54,13 @@
 "fta100":6.3,
 "fg3a_rate":0.473,
 "fta_rate":0.31,
-"impact":-1.4,
-"impact_season":-1.3,
+"impact":-1.3,
+"impact_season":-1.1,
 "war":0.2,
 "proj_war":[
--2.3,
-0.6,
-3.9
+-2.2,
+0.7,
+4.0
 ],
 "proj_gp":[
 39,
@@ -69,11 +69,11 @@
 ],
 "proj_ppg":17.1,
 "min":527,
-"games_left":60,
-"max_gp":76,
-"can_miss":11,
+"games_left":59,
+"max_gp":75,
+"can_miss":10,
 "ineligible_65":false,
-"p65":0.3975,
+"p65":0.3907,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-16"
@@ -81,16 +81,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
+"team_1":0.0,
 "team_2":0.0003,
-"team_3":0.0009,
-"any":0.0013
+"team_3":0.0005,
+"any":0.0008
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0012,
-"team_2":0.0032,
-"any":0.0044
+"team_1":0.001,
+"team_2":0.003,
+"any":0.004
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,30 +100,30 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0085,
-"any":0.0085
+"team_1":0.0076,
+"any":0.0076
 },
-"mip":0.0006
+"mip":0.0003
 },
 "stocks100":2.2,
-"team_drtg":118.4,
+"team_drtg":117.7,
 "d_ppg":1.1,
-"d_impact":0.9,
+"d_impact":1.1,
 "bench_share":0.0,
 "rookie":false,
 "returning":true,
 "percentiles":{
 "ts":83,
-"usage100":79,
+"usage100":78,
 "ft_pct":71,
-"fg3a_rate":52,
-"fta_rate":65,
-"ast100":37,
-"tov100":77,
-"dreb100":30,
-"oreb100":10,
+"fg3a_rate":53,
+"fta_rate":66,
+"ast100":38,
+"tov100":78,
+"dreb100":28,
+"oreb100":11,
 "blk100":44,
-"stl100":36
+"stl100":34
 },
 "team_name":"Kings",
 "team_color":"#5A2D81",
@@ -224,7 +224,7 @@
 },
 {
 "season":2027,
-"war":0.4
+"war":0.3
 }
 ]
 },
@@ -232,7 +232,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2026,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2025,
@@ -252,7 +252,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2020,
-"similarity":46,
+"similarity":44,
 "seasons":[
 {
 "season":2019,
@@ -284,7 +284,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2025,
-"similarity":41,
+"similarity":39,
 "seasons":[
 {
 "season":2024,
@@ -304,7 +304,7 @@
 "id":"6588",
 "name":"Evan Fournier",
 "season":2020,
-"similarity":27,
+"similarity":26,
 "seasons":[
 {
 "season":2019,
@@ -336,7 +336,7 @@
 "id":"3134907",
 "name":"Kyle Kuzma",
 "season":2026,
-"similarity":26,
+"similarity":24,
 "seasons":[
 {
 "season":2025,
@@ -348,7 +348,7 @@
 },
 {
 "season":2027,
-"war":0.0
+"war":-0.0
 }
 ]
 }

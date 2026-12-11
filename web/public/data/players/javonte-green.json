@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
+"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-10__ef303ad350__6a2507ece9",
-"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
+"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
 },
 "player":{
 "id":"2596112",
@@ -58,24 +58,24 @@
 "impact_season":2.7,
 "war":0.9,
 "proj_war":[
-0.9,
+1.0,
 3.0,
-5.5
+5.6
 ],
 "proj_gp":[
 51,
-73,
+72,
 81
 ],
-"proj_ppg":7.3,
+"proj_ppg":7.2,
 "min":406,
-"games_left":60,
-"max_gp":72,
-"can_miss":7,
+"games_left":59,
+"max_gp":71,
+"can_miss":6,
 "ineligible_65":false,
 "p65":0.0,
 "injury":{
-"status":"Out",
+"status":"Day-To-Day",
 "return_date":"2026-12-13"
 },
 "awards":{
@@ -100,20 +100,20 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0075,
-"any":0.0075
+"team_1":0.008,
+"any":0.008
 },
 "mip":0.0
 },
 "stocks100":3.1,
-"team_drtg":107.1,
+"team_drtg":106.7,
 "d_ppg":0.0,
 "d_impact":-0.7,
 "bench_share":0.86,
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":54,
+"ts":53,
 "usage100":20,
 "ft_pct":91,
 "fg3a_rate":90,
@@ -176,7 +176,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2022,
-"similarity":42,
+"similarity":40,
 "seasons":[
 {
 "season":2021,
@@ -204,7 +204,7 @@
 "id":"2426",
 "name":"Trevor Ariza",
 "season":2017,
-"similarity":38,
+"similarity":36,
 "seasons":[
 {
 "season":2016,
@@ -236,7 +236,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2020,
-"similarity":36,
+"similarity":34,
 "seasons":[
 {
 "season":2019,
@@ -268,7 +268,7 @@
 "id":"3970",
 "name":"DeMarre Carroll",
 "season":2017,
-"similarity":27,
+"similarity":26,
 "seasons":[
 {
 "season":2016,
@@ -296,7 +296,7 @@
 "id":"3988",
 "name":"Danny Green",
 "season":2020,
-"similarity":23,
+"similarity":22,
 "seasons":[
 {
 "season":2019,
@@ -328,7 +328,7 @@
 "id":"3981",
 "name":"Wayne Ellington",
 "season":2019,
-"similarity":22,
+"similarity":20,
 "seasons":[
 {
 "season":2018,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
+"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-10__ef303ad350__6a2507ece9",
-"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
+"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
 },
 "player":{
 "id":"4432816",
@@ -58,39 +58,39 @@
 "impact_season":1.6,
 "war":1.6,
 "proj_war":[
-2.0,
+2.1,
 4.9,
-8.4
+8.5
 ],
 "proj_gp":[
 42,
-64,
+63,
 74
 ],
 "proj_ppg":15.3,
 "min":542,
-"games_left":58,
-"max_gp":77,
-"can_miss":12,
+"games_left":57,
+"max_gp":76,
+"can_miss":11,
 "ineligible_65":false,
-"p65":0.4249,
+"p65":0.4101,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-12"
 },
 "awards":{
-"mvp":0.0004,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0044,
-"team_2":0.0285,
-"team_3":0.0509,
-"any":0.0838
+"team_1":0.0056,
+"team_2":0.0247,
+"team_3":0.0437,
+"any":0.074
 },
-"dpoy":0.0026,
+"dpoy":0.0018,
 "all_def":{
-"team_1":0.0218,
-"team_2":0.0446,
-"any":0.0664
+"team_1":0.0231,
+"team_2":0.0419,
+"any":0.065
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,30 +100,30 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1079,
-"any":0.1079
+"team_1":0.0968,
+"any":0.0968
 },
 "mip":0.0
 },
 "stocks100":3.0,
-"team_drtg":104.2,
+"team_drtg":104.3,
 "d_ppg":-2.8,
-"d_impact":-3.7,
+"d_impact":-3.8,
 "bench_share":0.0,
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":24,
+"ts":23,
 "usage100":93,
 "ft_pct":48,
-"fg3a_rate":79,
+"fg3a_rate":78,
 "fta_rate":16,
 "ast100":92,
 "tov100":99,
 "dreb100":53,
 "oreb100":19,
-"blk100":13,
-"stl100":93
+"blk100":12,
+"stl100":92
 },
 "team_name":"Timberwolves",
 "team_color":"#0C2340",
@@ -170,7 +170,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2026,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2025,
@@ -182,7 +182,7 @@
 },
 {
 "season":2027,
-"war":-0.5
+"war":-0.6
 }
 ]
 },
@@ -190,7 +190,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2019,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2018,
@@ -222,7 +222,7 @@
 "id":"6448",
 "name":"Brandon Knight",
 "season":2015,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2015,
@@ -246,7 +246,7 @@
 "id":"4591725",
 "name":"Ryan Rollins",
 "season":2026,
-"similarity":12,
+"similarity":11,
 "seasons":[
 {
 "season":2025,
@@ -258,7 +258,7 @@
 },
 {
 "season":2027,
-"war":-0.3
+"war":-0.4
 }
 ]
 },
@@ -266,7 +266,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2022,
-"similarity":11,
+"similarity":10,
 "seasons":[
 {
 "season":2021,
@@ -298,7 +298,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2025,
-"similarity":11,
+"similarity":10,
 "seasons":[
 {
 "season":2025,
@@ -310,7 +310,7 @@
 },
 {
 "season":2027,
-"war":-0.0
+"war":0.3
 }
 ]
 }

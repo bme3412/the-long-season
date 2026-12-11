@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
+"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-10__ef303ad350__6a2507ece9",
-"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
+"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
 },
 "player":{
 "id":"4065804",
@@ -59,12 +59,12 @@
 "war":1.5,
 "proj_war":[
 2.1,
-4.2,
+4.3,
 6.9
 ],
 "proj_gp":[
-55,
-75,
+57,
+76,
 82
 ],
 "proj_ppg":7.6,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0274,
-"any":0.0274
+"team_1":0.0297,
+"any":0.0297
 },
 "mip":0.0
 },
@@ -111,16 +111,16 @@
 "returning":true,
 "percentiles":{
 "ts":67,
-"usage100":13,
-"ft_pct":41,
+"usage100":12,
+"ft_pct":39,
 "fg3a_rate":99,
 "fta_rate":0,
-"ast100":15,
+"ast100":17,
 "tov100":0,
-"dreb100":50,
-"oreb100":22,
-"blk100":20,
-"stl100":36
+"dreb100":49,
+"oreb100":23,
+"blk100":21,
+"stl100":34
 },
 "team_name":"Celtics",
 "team_color":"#007A33",
@@ -161,7 +161,7 @@
 "id":"2578239",
 "name":"Pat Connaughton",
 "season":2022,
-"similarity":27,
+"similarity":25,
 "seasons":[
 {
 "season":2021,
@@ -193,7 +193,7 @@
 "id":"4066757",
 "name":"Sam Merrill",
 "season":2024,
-"similarity":24,
+"similarity":23,
 "seasons":[
 {
 "season":2023,
@@ -213,7 +213,7 @@
 },
 {
 "season":2027,
-"war":0.9
+"war":0.8
 }
 ]
 },
@@ -221,7 +221,7 @@
 "id":"3981",
 "name":"Wayne Ellington",
 "season":2018,
-"similarity":23,
+"similarity":22,
 "seasons":[
 {
 "season":2017,
@@ -253,7 +253,7 @@
 "id":"2778",
 "name":"CJ Miles",
 "season":2017,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2016,
@@ -281,7 +281,7 @@
 "id":"2528779",
 "name":"Reggie Bullock Jr.",
 "season":2021,
-"similarity":15,
+"similarity":14,
 "seasons":[
 {
 "season":2020,
@@ -309,7 +309,7 @@
 "id":"4395702",
 "name":"Isaiah Joe",
 "season":2025,
-"similarity":15,
+"similarity":14,
 "seasons":[
 {
 "season":2024,
@@ -325,7 +325,7 @@
 },
 {
 "season":2027,
-"war":1.6
+"war":1.8
 }
 ]
 }

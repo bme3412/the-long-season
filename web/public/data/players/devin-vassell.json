@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
+"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-10__ef303ad350__6a2507ece9",
-"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
+"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
 },
 "player":{
 "id":"4395630",
@@ -59,11 +59,11 @@
 "war":1.8,
 "proj_war":[
 2.2,
-5.0,
-8.4
+4.9,
+8.5
 ],
 "proj_gp":[
-49,
+48,
 70,
 79
 ],
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6661,
+"p65":0.6624,
 "injury":null,
 "awards":{
-"mvp":0.001,
+"mvp":0.0007,
 "all_nba":{
 "team_1":0.0051,
-"team_2":0.0314,
-"team_3":0.0569,
-"any":0.0934
+"team_2":0.0308,
+"team_3":0.0631,
+"any":0.099
 },
-"dpoy":0.0036,
+"dpoy":0.003,
 "all_def":{
-"team_1":0.074,
-"team_2":0.1071,
-"any":0.1811
+"team_1":0.0733,
+"team_2":0.1147,
+"any":0.188
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1411,
-"any":0.1411
+"team_1":0.1434,
+"any":0.1434
 },
-"mip":0.001
+"mip":0.0001
 },
 "stocks100":3.6,
 "team_drtg":106.3,
@@ -111,16 +111,16 @@
 "returning":true,
 "percentiles":{
 "ts":30,
-"usage100":28,
+"usage100":29,
 "ft_pct":89,
 "fg3a_rate":66,
-"fta_rate":36,
-"ast100":56,
+"fta_rate":37,
+"ast100":57,
 "tov100":8,
 "dreb100":36,
-"oreb100":10,
+"oreb100":11,
 "blk100":56,
-"stl100":93
+"stl100":92
 },
 "team_name":"Spurs",
 "team_color":"#2F3B45",
@@ -167,7 +167,7 @@
 "id":"4066436",
 "name":"De'Anthony Melton",
 "season":2024,
-"similarity":58,
+"similarity":56,
 "seasons":[
 {
 "season":2023,
@@ -187,7 +187,7 @@
 },
 {
 "season":2027,
-"war":0.9
+"war":1.0
 }
 ]
 },
@@ -195,7 +195,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2016,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2015,
@@ -227,7 +227,7 @@
 "id":"2490620",
 "name":"Robert Covington",
 "season":2018,
-"similarity":40,
+"similarity":38,
 "seasons":[
 {
 "season":2017,
@@ -259,7 +259,7 @@
 "id":"2990992",
 "name":"Marcus Smart",
 "season":2020,
-"similarity":39,
+"similarity":38,
 "seasons":[
 {
 "season":2019,
@@ -291,7 +291,7 @@
 "id":"3064447",
 "name":"Delon Wright",
 "season":2019,
-"similarity":36,
+"similarity":34,
 "seasons":[
 {
 "season":2018,
@@ -323,7 +323,7 @@
 "id":"4277869",
 "name":"Jose Alvarado",
 "season":2024,
-"similarity":34,
+"similarity":32,
 "seasons":[
 {
 "season":2023,
@@ -343,7 +343,7 @@
 },
 {
 "season":2027,
-"war":-0.0
+"war":0.0
 }
 ]
 }

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-10T05:01:16.719344+00:00",
+"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-10__ef303ad350__6a2507ece9",
-"team_run":"2026-12-10T0459Z__f96dc4490c__8d38fdd9d5"
+"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
+"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
 },
 "player":{
 "id":"4869342",
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8089,
+"p65":0.8137,
 "injury":null,
 "awards":{
-"mvp":0.0003,
+"mvp":0.0008,
 "all_nba":{
-"team_1":0.0025,
-"team_2":0.013,
-"team_3":0.0292,
-"any":0.0447
+"team_1":0.0026,
+"team_2":0.0154,
+"team_3":0.0274,
+"any":0.0454
 },
-"dpoy":0.056,
+"dpoy":0.0593,
 "all_def":{
-"team_1":0.653,
-"team_2":0.136,
-"any":0.789
+"team_1":0.6583,
+"team_2":0.1357,
+"any":0.794
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1014,
-"any":0.1014
+"team_1":0.0953,
+"any":0.0953
 },
-"mip":0.0006
+"mip":0.0003
 },
 "stocks100":4.5,
 "team_drtg":108.0,
@@ -110,16 +110,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":19,
-"usage100":13,
-"ft_pct":4,
-"fg3a_rate":15,
+"ts":20,
+"usage100":14,
+"ft_pct":3,
+"fg3a_rate":16,
 "fta_rate":28,
 "ast100":86,
-"tov100":30,
+"tov100":29,
 "dreb100":68,
 "oreb100":87,
-"blk100":31,
+"blk100":30,
 "stl100":99
 },
 "team_name":"Hawks",
@@ -155,7 +155,7 @@
 "id":"2991139",
 "name":"Kris Dunn",
 "season":2020,
-"similarity":11,
+"similarity":10,
 "seasons":[
 {
 "season":2019,
@@ -187,7 +187,7 @@
 "id":"4684742",
 "name":"Ausar Thompson",
 "season":2026,
-"similarity":9,
+"similarity":8,
 "seasons":[
 {
 "season":2025,
@@ -199,7 +199,7 @@
 },
 {
 "season":2027,
-"war":1.5
+"war":1.7
 }
 ]
 },
@@ -207,7 +207,7 @@
 "id":"4433192",
 "name":"Tari Eason",
 "season":2025,
-"similarity":6,
+"similarity":5,
 "seasons":[
 {
 "season":2024,
@@ -223,7 +223,7 @@
 },
 {
 "season":2027,
-"war":0.6
+"war":0.8
 }
 ]
 },
@@ -287,7 +287,7 @@
 "id":"6450",
 "name":"Kawhi Leonard",
 "season":2015,
-"similarity":5,
+"similarity":4,
 "seasons":[
 {
 "season":2015,
