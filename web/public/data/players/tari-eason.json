@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"4433192",
@@ -58,12 +58,12 @@
 "impact_season":0.3,
 "war":0.9,
 "proj_war":[
-0.2,
+0.3,
 2.4,
-5.0
+5.1
 ],
 "proj_gp":[
-58,
+57,
 76,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.1686,
+"p65":0.164,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.001,
+"team_1":0.0002,
+"team_2":0.0006,
 "team_3":0.0023,
-"any":0.0034
+"any":0.0031
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.002,
-"team_2":0.0041,
-"any":0.0061
+"team_1":0.0021,
+"team_2":0.003,
+"any":0.0051
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0011,
+"smoy":0.0014,
 "all_star":{
-"team_1":0.0205,
-"any":0.0205
+"team_1":0.0212,
+"any":0.0212
 },
 "mip":0.0
 },
@@ -155,7 +155,7 @@
 "id":"4396971",
 "name":"Naz Reid",
 "season":2026,
-"similarity":64,
+"similarity":65,
 "seasons":[
 {
 "season":2025,
@@ -195,7 +195,7 @@
 "id":"3914283",
 "name":"Chimezie Metu",
 "season":2022,
-"similarity":53,
+"similarity":54,
 "seasons":[
 {
 "season":2021,
@@ -219,7 +219,7 @@
 "id":"4431671",
 "name":"Jaden McDaniels",
 "season":2025,
-"similarity":45,
+"similarity":46,
 "seasons":[
 {
 "season":2024,
@@ -243,7 +243,7 @@
 "id":"4248",
 "name":"Al-Farouq Aminu",
 "season":2016,
-"similarity":43,
+"similarity":44,
 "seasons":[
 {
 "season":2015,
@@ -275,7 +275,7 @@
 "id":"4278078",
 "name":"P.J. Washington",
 "season":2021,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2020,

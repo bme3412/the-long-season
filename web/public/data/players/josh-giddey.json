@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"4871145",
@@ -59,13 +59,13 @@
 "war":0.6,
 "proj_war":[
 -0.9,
-1.6,
+1.7,
 4.8
 ],
 "proj_gp":[
-46,
+47,
 69,
-78
+79
 ],
 "proj_ppg":10.9,
 "min":603,
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6523,
+"p65":0.6621,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0003,
-"team_3":0.0004,
-"any":0.0007
+"team_1":0.0002,
+"team_2":0.0005,
+"team_3":0.0001,
+"any":0.0008
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0007,
-"team_2":0.0018,
-"any":0.0025
+"team_1":0.0014,
+"team_2":0.0015,
+"any":0.0029
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.004,
-"any":0.004
+"team_1":0.0045,
+"any":0.0045
 },
 "mip":0.0
 },
@@ -161,7 +161,7 @@
 "id":"2583639",
 "name":"Elfrid Payton",
 "season":2019,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2018,
@@ -221,7 +221,7 @@
 "id":"4396991",
 "name":"Talen Horton-Tucker",
 "season":2023,
-"similarity":5,
+"similarity":6,
 "seasons":[
 {
 "season":2022,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"4278562",
@@ -63,7 +63,7 @@
 6.3
 ],
 "proj_gp":[
-47,
+46,
 69,
 79
 ],
@@ -73,24 +73,24 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.5053,
+"p65":0.5004,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2026-12-13"
 },
 "awards":{
-"mvp":0.0001,
+"mvp":0.0004,
 "all_nba":{
-"team_1":0.0005,
-"team_2":0.0027,
-"team_3":0.0069,
-"any":0.0101
+"team_1":0.0008,
+"team_2":0.0021,
+"team_3":0.0068,
+"any":0.0097
 },
-"dpoy":0.0018,
+"dpoy":0.002,
 "all_def":{
-"team_1":0.0242,
-"team_2":0.0418,
-"any":0.066
+"team_1":0.0241,
+"team_2":0.0416,
+"any":0.0657
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0077,
 "all_star":{
-"team_1":0.022,
-"any":0.022
+"team_1":0.0209,
+"any":0.0209
 },
-"mip":0.0003
+"mip":0.0005
 },
 "stocks100":4.3,
 "team_drtg":106.7,
@@ -170,7 +170,7 @@
 "id":"2534781",
 "name":"Gorgui Dieng",
 "season":2019,
-"similarity":61,
+"similarity":62,
 "seasons":[
 {
 "season":2018,
@@ -202,7 +202,7 @@
 "id":"4260",
 "name":"Greg Monroe",
 "season":2017,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2016,
@@ -226,7 +226,7 @@
 "id":"2991235",
 "name":"Steven Adams",
 "season":2019,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2018,
@@ -258,7 +258,7 @@
 "id":"3134908",
 "name":"Jakob Poeltl",
 "season":2025,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2024,
@@ -282,7 +282,7 @@
 "id":"3906665",
 "name":"Brandon Clarke",
 "season":2025,
-"similarity":27,
+"similarity":28,
 "seasons":[
 {
 "season":2024,
@@ -302,7 +302,7 @@
 "id":"3999",
 "name":"James Johnson",
 "season":2015,
-"similarity":27,
+"similarity":28,
 "seasons":[
 {
 "season":2015,

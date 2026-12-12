@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"4871144",
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6066,
+"p65":0.6152,
 "injury":null,
 "awards":{
 "mvp":0.0092,
 "all_nba":{
-"team_1":0.1049,
-"team_2":0.2252,
-"team_3":0.1373,
-"any":0.4674
+"team_1":0.1118,
+"team_2":0.2201,
+"team_3":0.1433,
+"any":0.4752
 },
-"dpoy":0.0,
+"dpoy":0.0003,
 "all_def":{
-"team_1":0.0127,
-"team_2":0.023,
-"any":0.0357
+"team_1":0.0144,
+"team_2":0.0237,
+"any":0.0381
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.7304,
-"any":0.7304
+"team_1":0.7367,
+"any":0.7367
 },
-"mip":0.0261
+"mip":0.0241
 },
 "stocks100":2.4,
 "team_drtg":110.6,
@@ -161,7 +161,7 @@
 "id":"3112335",
 "name":"Nikola Jokic",
 "season":2020,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2019,
@@ -225,7 +225,7 @@
 "id":"3032977",
 "name":"Giannis Antetokounmpo",
 "season":2021,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2020,
@@ -257,7 +257,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2020,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2019,
@@ -289,7 +289,7 @@
 "id":"4065648",
 "name":"Jayson Tatum",
 "season":2024,
-"similarity":15,
+"similarity":16,
 "seasons":[
 {
 "season":2023,
@@ -317,7 +317,7 @@
 "id":"4701230",
 "name":"Jalen Johnson",
 "season":2026,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2025,

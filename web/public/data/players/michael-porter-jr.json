@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"4278104",
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8022,
+"p65":0.796,
 "injury":null,
 "awards":{
-"mvp":0.0003,
+"mvp":0.0004,
 "all_nba":{
-"team_1":0.0064,
-"team_2":0.0264,
-"team_3":0.047,
-"any":0.0798
+"team_1":0.007,
+"team_2":0.0245,
+"team_3":0.0441,
+"any":0.0756
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0052,
-"team_2":0.0096,
-"any":0.0148
+"team_1":0.005,
+"team_2":0.0094,
+"any":0.0144
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1668,
-"any":0.1668
+"team_1":0.1593,
+"any":0.1593
 },
-"mip":0.0009
+"mip":0.0015
 },
 "stocks100":2.1,
 "team_drtg":116.4,
@@ -173,7 +173,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2025,
-"similarity":47,
+"similarity":48,
 "seasons":[
 {
 "season":2024,
@@ -197,7 +197,7 @@
 "id":"2489663",
 "name":"Kelly Olynyk",
 "season":2021,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2020,
@@ -229,7 +229,7 @@
 "id":"4065732",
 "name":"De'Andre Hunter",
 "season":2025,
-"similarity":38,
+"similarity":39,
 "seasons":[
 {
 "season":2024,
@@ -253,7 +253,7 @@
 "id":"4278355",
 "name":"Obi Toppin",
 "season":2025,
-"similarity":35,
+"similarity":36,
 "seasons":[
 {
 "season":2024,
@@ -277,7 +277,7 @@
 "id":"6466",
 "name":"Chandler Parsons",
 "season":2016,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2015,
@@ -309,7 +309,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2026,
-"similarity":32,
+"similarity":33,
 "seasons":[
 {
 "season":2025,

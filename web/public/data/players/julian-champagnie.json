@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"4592479",
@@ -60,7 +60,7 @@
 "proj_war":[
 1.6,
 4.3,
-7.6
+7.7
 ],
 "proj_gp":[
 58,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8226,
+"p65":0.8304,
 "injury":null,
 "awards":{
-"mvp":0.0012,
+"mvp":0.0008,
 "all_nba":{
-"team_1":0.0031,
+"team_1":0.0033,
 "team_2":0.0199,
-"team_3":0.0447,
-"any":0.0677
+"team_3":0.0399,
+"any":0.0631
 },
-"dpoy":0.0011,
+"dpoy":0.0005,
 "all_def":{
-"team_1":0.0184,
-"team_2":0.0372,
-"any":0.0556
+"team_1":0.0188,
+"team_2":0.0306,
+"any":0.0494
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0333,
+"smoy":0.0338,
 "all_star":{
-"team_1":0.1015,
-"any":0.1015
+"team_1":0.0988,
+"any":0.0988
 },
-"mip":0.0007
+"mip":0.0002
 },
 "stocks100":2.5,
 "team_drtg":106.3,
@@ -155,7 +155,7 @@
 "id":"4065804",
 "name":"Sam Hauser",
 "season":2023,
-"similarity":68,
+"similarity":69,
 "seasons":[
 {
 "season":2022,
@@ -187,7 +187,7 @@
 "id":"6426",
 "name":"Davis Bertans",
 "season":2019,
-"similarity":59,
+"similarity":60,
 "seasons":[
 {
 "season":2018,
@@ -219,7 +219,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2020,
-"similarity":56,
+"similarity":57,
 "seasons":[
 {
 "season":2020,
@@ -247,7 +247,7 @@
 "id":"4395702",
 "name":"Isaiah Joe",
 "season":2024,
-"similarity":54,
+"similarity":55,
 "seasons":[
 {
 "season":2023,
@@ -275,7 +275,7 @@
 "id":"4065778",
 "name":"Max Strus",
 "season":2022,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2021,
@@ -307,7 +307,7 @@
 "id":"4578893",
 "name":"Vit Krejci",
 "season":2026,
-"similarity":48,
+"similarity":49,
 "seasons":[
 {
 "season":2025,

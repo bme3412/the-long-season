@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"3032976",
@@ -60,10 +60,10 @@
 "proj_war":[
 0.6,
 3.0,
-6.2
+6.3
 ],
 "proj_gp":[
-47,
+48,
 70,
 79
 ],
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6561,
+"p65":0.6769,
 "injury":null,
 "awards":{
-"mvp":0.0004,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.001,
-"team_2":0.004,
-"team_3":0.008,
-"any":0.013
+"team_1":0.0008,
+"team_2":0.0041,
+"team_3":0.0087,
+"any":0.0136
 },
-"dpoy":0.1353,
+"dpoy":0.1349,
 "all_def":{
-"team_1":0.3602,
-"team_2":0.2047,
-"any":0.5649
+"team_1":0.3696,
+"team_2":0.2187,
+"any":0.5883
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.028,
-"any":0.028
+"team_1":0.0298,
+"any":0.0298
 },
-"mip":0.0002
+"mip":0.0003
 },
 "stocks100":2.5,
 "team_drtg":104.3,
@@ -203,7 +203,7 @@
 "id":"2016",
 "name":"Zaza Pachulia",
 "season":2016,
-"similarity":4,
+"similarity":5,
 "seasons":[
 {
 "season":2015,
@@ -231,7 +231,7 @@
 "id":"984",
 "name":"Tyson Chandler",
 "season":2016,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2015,

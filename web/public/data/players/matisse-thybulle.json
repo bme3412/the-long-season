@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"3907498",
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.7308,
+"p65":0.7448,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0004,
-"team_2":0.003,
-"team_3":0.0066,
-"any":0.01
+"team_1":0.0002,
+"team_2":0.0036,
+"team_3":0.0065,
+"any":0.0103
 },
-"dpoy":0.0017,
+"dpoy":0.0008,
 "all_def":{
-"team_1":0.0901,
-"team_2":0.1407,
-"any":0.2308
+"team_1":0.0938,
+"team_2":0.1384,
+"any":0.2322
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0248,
-"any":0.0248
+"team_1":0.0253,
+"any":0.0253
 },
 "mip":0.0
 },
@@ -173,7 +173,7 @@
 "id":"2991350",
 "name":"Alex Caruso",
 "season":2025,
-"similarity":9,
+"similarity":10,
 "seasons":[
 {
 "season":2024,
@@ -197,7 +197,7 @@
 "id":"3134932",
 "name":"John Konchar",
 "season":2026,
-"similarity":6,
+"similarity":7,
 "seasons":[
 {
 "season":2025,

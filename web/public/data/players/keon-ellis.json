@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"4702177",
@@ -58,12 +58,12 @@
 "impact_season":-0.8,
 "war":0.5,
 "proj_war":[
--0.5,
+-0.4,
 1.4,
 3.6
 ],
 "proj_gp":[
-51,
+52,
 72,
 81
 ],
@@ -73,7 +73,7 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.0002,
+"p65":0.0,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.001,
-"any":0.001
+"team_1":0.0001,
+"any":0.0001
 },
 "mip":0.0
 },
@@ -155,7 +155,7 @@
 "id":"6468",
 "name":"Iman Shumpert",
 "season":2019,
-"similarity":51,
+"similarity":52,
 "seasons":[
 {
 "season":2018,
@@ -179,7 +179,7 @@
 "id":"4397020",
 "name":"Luguentz Dort",
 "season":2026,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2025,
@@ -199,7 +199,7 @@
 "id":"3062679",
 "name":"Josh Hart",
 "season":2019,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2018,
@@ -231,7 +231,7 @@
 "id":"4397014",
 "name":"Quentin Grimes",
 "season":2024,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2023,
@@ -259,7 +259,7 @@
 "id":"2581190",
 "name":"Josh Richardson",
 "season":2017,
-"similarity":28,
+"similarity":29,
 "seasons":[
 {
 "season":2016,
@@ -291,7 +291,7 @@
 "id":"4065663",
 "name":"Josh Okogie",
 "season":2026,
-"similarity":27,
+"similarity":28,
 "seasons":[
 {
 "season":2025,

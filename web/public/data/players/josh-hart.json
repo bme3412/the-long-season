@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"3062679",
@@ -63,8 +63,8 @@
 7.0
 ],
 "proj_gp":[
-42,
-65,
+43,
+64,
 75
 ],
 "proj_ppg":9.6,
@@ -73,21 +73,21 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.5012,
+"p65":0.4918,
 "injury":null,
 "awards":{
-"mvp":0.0004,
+"mvp":0.0003,
 "all_nba":{
-"team_1":0.0003,
-"team_2":0.0019,
-"team_3":0.0059,
-"any":0.0081
+"team_1":0.0008,
+"team_2":0.0028,
+"team_3":0.0057,
+"any":0.0093
 },
-"dpoy":0.0001,
+"dpoy":0.0003,
 "all_def":{
-"team_1":0.0142,
-"team_2":0.0203,
-"any":0.0345
+"team_1":0.0131,
+"team_2":0.0221,
+"any":0.0352
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0239,
-"any":0.0239
+"team_1":0.0244,
+"any":0.0244
 },
-"mip":0.0
+"mip":0.0003
 },
 "stocks100":2.6,
 "team_drtg":109.1,
@@ -185,7 +185,7 @@
 "id":"3138161",
 "name":"Cody Martin",
 "season":2025,
-"similarity":27,
+"similarity":28,
 "seasons":[
 {
 "season":2024,
@@ -205,7 +205,7 @@
 "id":"3033",
 "name":"P.J. Tucker",
 "season":2016,
-"similarity":27,
+"similarity":28,
 "seasons":[
 {
 "season":2015,
@@ -237,7 +237,7 @@
 "id":"3964",
 "name":"Patrick Beverley",
 "season":2020,
-"similarity":27,
+"similarity":28,
 "seasons":[
 {
 "season":2019,
@@ -269,7 +269,7 @@
 "id":"2386",
 "name":"Andre Iguodala",
 "season":2016,
-"similarity":26,
+"similarity":27,
 "seasons":[
 {
 "season":2015,
@@ -301,7 +301,7 @@
 "id":"2426",
 "name":"Trevor Ariza",
 "season":2019,
-"similarity":26,
+"similarity":27,
 "seasons":[
 {
 "season":2018,
@@ -329,7 +329,7 @@
 "id":"4023",
 "name":"Garrett Temple",
 "season":2017,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2016,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"4397688",
@@ -59,12 +59,12 @@
 "war":1.4,
 "proj_war":[
 1.7,
-5.0,
+4.9,
 9.0
 ],
 "proj_gp":[
 39,
-61,
+60,
 71
 ],
 "proj_ppg":15.8,
@@ -73,21 +73,21 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.3685,
+"p65":0.3551,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.0006,
-"team_2":0.0031,
-"team_3":0.0058,
-"any":0.0095
+"team_1":0.0008,
+"team_2":0.0028,
+"team_3":0.0049,
+"any":0.0085
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0042,
-"team_2":0.0063,
-"any":0.0105
+"team_1":0.0043,
+"team_2":0.0079,
+"any":0.0122
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0289,
-"any":0.0289
+"team_1":0.0271,
+"any":0.0271
 },
-"mip":0.0
+"mip":0.0002
 },
 "stocks100":2.7,
 "team_drtg":116.0,
@@ -161,7 +161,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2026,
-"similarity":53,
+"similarity":54,
 "seasons":[
 {
 "season":2025,
@@ -181,7 +181,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2023,
-"similarity":52,
+"similarity":53,
 "seasons":[
 {
 "season":2022,
@@ -213,7 +213,7 @@
 "id":"3970",
 "name":"DeMarre Carroll",
 "season":2015,
-"similarity":51,
+"similarity":52,
 "seasons":[
 {
 "season":2015,
@@ -241,7 +241,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2020,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2019,
@@ -273,7 +273,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2017,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2016,
@@ -305,7 +305,7 @@
 "id":"3428",
 "name":"Danilo Gallinari",
 "season":2015,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2015,

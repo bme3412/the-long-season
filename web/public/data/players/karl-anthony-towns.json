@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"3136195",
@@ -58,13 +58,13 @@
 "impact_season":4.5,
 "war":2.2,
 "proj_war":[
-3.3,
+3.4,
 6.5,
-10.3
+10.4
 ],
 "proj_gp":[
-47,
-69,
+48,
+70,
 79
 ],
 "proj_ppg":19.1,
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6532,
+"p65":0.6651,
 "injury":null,
 "awards":{
-"mvp":0.0023,
+"mvp":0.0019,
 "all_nba":{
-"team_1":0.0323,
-"team_2":0.1064,
-"team_3":0.1324,
-"any":0.2711
+"team_1":0.031,
+"team_2":0.1071,
+"team_3":0.1379,
+"any":0.276
 },
-"dpoy":0.0011,
+"dpoy":0.0015,
 "all_def":{
-"team_1":0.0282,
-"team_2":0.0452,
-"any":0.0734
+"team_1":0.0287,
+"team_2":0.0488,
+"any":0.0775
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.4904,
-"any":0.4904
+"team_1":0.4983,
+"any":0.4983
 },
-"mip":0.0007
+"mip":0.0009
 },
 "stocks100":2.7,
 "team_drtg":109.1,
@@ -197,7 +197,7 @@
 "id":"3155942",
 "name":"Domantas Sabonis",
 "season":2025,
-"similarity":9,
+"similarity":10,
 "seasons":[
 {
 "season":2024,
@@ -221,7 +221,7 @@
 "id":"3449",
 "name":"Kevin Love",
 "season":2018,
-"similarity":9,
+"similarity":10,
 "seasons":[
 {
 "season":2017,
@@ -253,7 +253,7 @@
 "id":"3032977",
 "name":"Giannis Antetokounmpo",
 "season":2024,
-"similarity":9,
+"similarity":10,
 "seasons":[
 {
 "season":2023,
@@ -341,7 +341,7 @@
 "id":"3102531",
 "name":"Kristaps Porzingis",
 "season":2023,
-"similarity":5,
+"similarity":6,
 "seasons":[
 {
 "season":2022,

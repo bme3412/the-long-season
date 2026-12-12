@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"2991139",
@@ -63,7 +63,7 @@
 4.8
 ],
 "proj_gp":[
-57,
+56,
 76,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.4947,
+"p65":0.4966,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0002,
-"team_3":0.0001,
-"any":0.0003
+"team_2":0.0,
+"team_3":0.0002,
+"any":0.0002
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0049,
-"team_2":0.0084,
-"any":0.0133
+"team_1":0.0053,
+"team_2":0.0083,
+"any":0.0136
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0026,
-"any":0.0026
+"team_1":0.0028,
+"any":0.0028
 },
 "mip":0.0004
 },
@@ -185,7 +185,7 @@
 "id":"2807",
 "name":"Ronnie Price",
 "season":2016,
-"similarity":27,
+"similarity":28,
 "seasons":[
 {
 "season":2015,
@@ -205,7 +205,7 @@
 "id":"2991350",
 "name":"Alex Caruso",
 "season":2026,
-"similarity":26,
+"similarity":27,
 "seasons":[
 {
 "season":2025,
@@ -225,7 +225,7 @@
 "id":"2751",
 "name":"Monta Ellis",
 "season":2016,
-"similarity":22,
+"similarity":23,
 "seasons":[
 {
 "season":2015,
@@ -245,7 +245,7 @@
 "id":"4066993",
 "name":"Dru Smith",
 "season":2026,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2025,
@@ -265,7 +265,7 @@
 "id":"4065697",
 "name":"Dennis Smith Jr.",
 "season":2024,
-"similarity":16,
+"similarity":17,
 "seasons":[
 {
 "season":2023,

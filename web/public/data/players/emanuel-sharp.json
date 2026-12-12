@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"5106058",
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0002,
+"roy":0.0004,
 "all_rookie":{
-"team_1":0.0217,
-"team_2":0.1124,
-"any":0.1341
+"team_1":0.0241,
+"team_2":0.109,
+"any":0.1331
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0,
-"any":0.0
+"team_1":0.0001,
+"any":0.0001
 },
 "mip":0.0
 },
@@ -130,7 +130,7 @@
 "id":"4432811",
 "name":"Josh Green",
 "season":2025,
-"similarity":44,
+"similarity":45,
 "seasons":[
 {
 "season":2024,
@@ -154,7 +154,7 @@
 "id":"4711297",
 "name":"Justin Edwards",
 "season":2025,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2025,
@@ -174,7 +174,7 @@
 "id":"4897262",
 "name":"Will Richard",
 "season":2026,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2026,
@@ -190,7 +190,7 @@
 "id":"3137259",
 "name":"Gabe Vincent",
 "season":2023,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2022,
@@ -222,7 +222,7 @@
 "id":"5081727",
 "name":"Sidy Cissoko",
 "season":2026,
-"similarity":20,
+"similarity":21,
 "seasons":[
 {
 "season":2025,

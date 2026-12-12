@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"4395712",
@@ -36,7 +36,7 @@
 "gs":20,
 "mpg":32.2,
 "ppg":13.7,
-"rpg":2.3,
+"rpg":2.4,
 "apg":7.2,
 "spg":0.8,
 "bpg":0.2,
@@ -48,23 +48,23 @@
 "tov100":3.6,
 "stl100":1.2,
 "blk100":0.3,
-"oreb100":0.4,
+"oreb100":0.5,
 "dreb100":2.9,
 "fg3a100":7.6,
 "fta100":4.5,
 "fg3a_rate":0.446,
 "fta_rate":0.262,
-"impact":-1.6,
-"impact_season":-2.2,
+"impact":-1.5,
+"impact_season":-2.1,
 "war":0.2,
 "proj_war":[
--2.4,
+-2.3,
 0.5,
-3.5
+3.6
 ],
 "proj_gp":[
-45,
-67,
+46,
+68,
 77
 ],
 "proj_ppg":13.1,
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.6012,
+"p65":0.6147,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0005,
-"team_3":0.0006,
-"any":0.0011
+"team_2":0.0002,
+"team_3":0.0016,
+"any":0.0018
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0028,
-"team_2":0.0046,
-"any":0.0074
+"team_1":0.0041,
+"team_2":0.0047,
+"any":0.0088
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0091,
-"any":0.0091
+"team_1":0.0096,
+"any":0.0096
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":1.5,
 "team_drtg":112.5,
@@ -118,7 +118,7 @@
 "ast100":96,
 "tov100":76,
 "dreb100":5,
-"oreb100":1,
+"oreb100":3,
 "blk100":12,
 "stl100":20
 },
@@ -155,7 +155,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2017,
-"similarity":45,
+"similarity":47,
 "seasons":[
 {
 "season":2016,
@@ -187,7 +187,7 @@
 "id":"2489716",
 "name":"Matthew Dellavedova",
 "season":2017,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2016,
@@ -219,7 +219,7 @@
 "id":"3102532",
 "name":"Vasilije Micic",
 "season":2024,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2024,
@@ -235,7 +235,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2022,
-"similarity":38,
+"similarity":39,
 "seasons":[
 {
 "season":2021,
@@ -267,7 +267,7 @@
 "id":"3064230",
 "name":"Cameron Payne",
 "season":2022,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2021,
@@ -299,7 +299,7 @@
 "id":"3415",
 "name":"D.J. Augustin",
 "season":2015,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2015,
@@ -520,7 +520,7 @@
 "opp":"WAS",
 "min":28.0,
 "pts":4.0,
-"reb":3.0,
+"reb":4.0,
 "ast":4.0,
 "pm":-1.0,
 "dnp":false

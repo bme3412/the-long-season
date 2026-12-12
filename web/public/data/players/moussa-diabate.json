@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"4433249",
@@ -58,14 +58,14 @@
 "impact_season":0.3,
 "war":0.8,
 "proj_war":[
--0.2,
-2.5,
-6.0
+-0.1,
+2.6,
+6.1
 ],
 "proj_gp":[
-45,
+46,
 68,
-77
+78
 ],
 "proj_ppg":11.2,
 "min":586,
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6089,
+"p65":0.6229,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0001,
-"team_2":0.0005,
-"team_3":0.0006,
+"team_2":0.0003,
+"team_3":0.0008,
 "any":0.0012
 },
-"dpoy":0.0,
+"dpoy":0.0002,
 "all_def":{
-"team_1":0.0121,
-"team_2":0.0214,
-"any":0.0335
+"team_1":0.0133,
+"team_2":0.0211,
+"any":0.0344
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0081,
-"any":0.0081
+"team_1":0.0101,
+"any":0.0101
 },
-"mip":0.0015
+"mip":0.002
 },
 "stocks100":3.5,
 "team_drtg":114.5,
@@ -155,7 +155,7 @@
 "id":"4066261",
 "name":"Bam Adebayo",
 "season":2019,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2018,
@@ -187,7 +187,7 @@
 "id":"4222252",
 "name":"Isaiah Hartenstein",
 "season":2024,
-"similarity":31,
+"similarity":32,
 "seasons":[
 {
 "season":2023,
@@ -215,7 +215,7 @@
 "id":"2991235",
 "name":"Steven Adams",
 "season":2018,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2017,
@@ -247,7 +247,7 @@
 "id":"4701232",
 "name":"Mark Williams",
 "season":2026,
-"similarity":25,
+"similarity":26,
 "seasons":[
 {
 "season":2025,
@@ -263,7 +263,7 @@
 "id":"3906665",
 "name":"Brandon Clarke",
 "season":2023,
-"similarity":22,
+"similarity":23,
 "seasons":[
 {
 "season":2022,
@@ -291,7 +291,7 @@
 "id":"4278049",
 "name":"Daniel Gafford",
 "season":2026,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2025,

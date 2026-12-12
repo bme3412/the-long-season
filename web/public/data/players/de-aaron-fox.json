@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"4066259",
@@ -60,7 +60,7 @@
 "proj_war":[
 0.2,
 2.6,
-5.7
+5.8
 ],
 "proj_gp":[
 47,
@@ -73,21 +73,24 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6046,
-"injury":null,
-"awards":{
-"mvp":0.0002,
-"all_nba":{
-"team_1":0.0023,
-"team_2":0.0124,
-"team_3":0.0278,
-"any":0.0425
+"p65":0.6173,
+"injury":{
+"status":"Day-To-Day",
+"return_date":"2026-12-13"
 },
-"dpoy":0.0002,
+"awards":{
+"mvp":0.0001,
+"all_nba":{
+"team_1":0.002,
+"team_2":0.0136,
+"team_3":0.0286,
+"any":0.0442
+},
+"dpoy":0.0005,
 "all_def":{
-"team_1":0.0109,
-"team_2":0.0216,
-"any":0.0325
+"team_1":0.01,
+"team_2":0.022,
+"any":0.032
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0667,
-"any":0.0667
+"team_1":0.0685,
+"any":0.0685
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":2.1,
 "team_drtg":106.3,
@@ -185,7 +188,7 @@
 "id":"4015",
 "name":"Jeff Teague",
 "season":2020,
-"similarity":59,
+"similarity":60,
 "seasons":[
 {
 "season":2019,
@@ -205,7 +208,7 @@
 "id":"4299",
 "name":"Jeremy Lin",
 "season":2019,
-"similarity":57,
+"similarity":58,
 "seasons":[
 {
 "season":2018,
@@ -221,7 +224,7 @@
 "id":"3231",
 "name":"Ramon Sessions",
 "season":2016,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2015,
@@ -245,7 +248,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2021,
-"similarity":38,
+"similarity":39,
 "seasons":[
 {
 "season":2020,
@@ -277,7 +280,7 @@
 "id":"4397040",
 "name":"Brandon Williams",
 "season":2026,
-"similarity":31,
+"similarity":32,
 "seasons":[
 {
 "season":2025,
@@ -297,7 +300,7 @@
 "id":"4238",
 "name":"Eric Bledsoe",
 "season":2020,
-"similarity":30,
+"similarity":31,
 "seasons":[
 {
 "season":2019,

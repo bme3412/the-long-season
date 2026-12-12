@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"4065663",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 52,
-72,
+73,
 81
 ],
 "proj_ppg":4.6,
@@ -179,7 +179,7 @@
 "id":"3138160",
 "name":"Caleb Martin",
 "season":2025,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2024,
@@ -227,7 +227,7 @@
 "id":"3134881",
 "name":"Stanley Johnson",
 "season":2021,
-"similarity":10,
+"similarity":11,
 "seasons":[
 {
 "season":2020,
@@ -251,7 +251,7 @@
 "id":"3450",
 "name":"O.J. Mayo",
 "season":2016,
-"similarity":10,
+"similarity":11,
 "seasons":[
 {
 "season":2015,
@@ -267,7 +267,7 @@
 "id":"3451",
 "name":"Luc Mbah a Moute",
 "season":2015,
-"similarity":8,
+"similarity":9,
 "seasons":[
 {
 "season":2015,

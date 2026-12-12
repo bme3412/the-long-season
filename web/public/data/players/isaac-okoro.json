@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"4432822",
@@ -58,12 +58,12 @@
 "impact_season":-3.0,
 "war":-0.2,
 "proj_war":[
--3.5,
+-3.6,
 -0.6,
 2.2
 ],
 "proj_gp":[
-56,
+57,
 76,
 82
 ],
@@ -73,7 +73,7 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.0097,
+"p65":0.0098,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -167,7 +167,7 @@
 "id":"3074797",
 "name":"Wes Iwundu",
 "season":2019,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2018,
@@ -195,7 +195,7 @@
 "id":"4278031",
 "name":"Oshae Brissett",
 "season":2023,
-"similarity":35,
+"similarity":36,
 "seasons":[
 {
 "season":2022,
@@ -219,7 +219,7 @@
 "id":"4602025",
 "name":"Sion James",
 "season":2026,
-"similarity":35,
+"similarity":36,
 "seasons":[
 {
 "season":2026,
@@ -235,7 +235,7 @@
 "id":"4431714",
 "name":"Jalen Wilson",
 "season":2025,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2024,
@@ -255,7 +255,7 @@
 "id":"2999547",
 "name":"Gary Harris",
 "season":2021,
-"similarity":34,
+"similarity":35,
 "seasons":[
 {
 "season":2020,
@@ -287,7 +287,7 @@
 "id":"4396909",
 "name":"Aaron Nesmith",
 "season":2023,
-"similarity":34,
+"similarity":35,
 "seasons":[
 {
 "season":2022,

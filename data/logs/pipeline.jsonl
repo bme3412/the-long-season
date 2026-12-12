@@ -68,3 +68,10 @@
 {"stage": "backfill", "status": "ok", "required": true, "error": null, "duration_s": 113.0, "at": "2026-12-11T07:05:19.979344+00:00"}
 {"stage": "publish", "status": "ok", "required": true, "error": null, "duration_s": 0.51, "at": "2026-12-11T07:05:20.491896+00:00"}
 {"stage": "players", "status": "ok", "required": false, "error": null, "duration_s": 26.97, "at": "2026-12-11T07:05:47.457689+00:00"}
+{"stage": "ingest", "status": "ok", "required": true, "error": null, "duration_s": 2.84, "at": "2026-12-12T07:00:14.920966+00:00"}
+{"stage": "normalize", "status": "ok", "required": true, "error": null, "duration_s": 3.19, "at": "2026-12-12T07:00:18.110060+00:00"}
+{"stage": "players_ingest", "status": "ok", "required": false, "error": null, "duration_s": 4.45, "at": "2026-12-12T07:00:22.561539+00:00"}
+{"stage": "forecast", "status": "ok", "required": true, "error": null, "duration_s": 14.24, "at": "2026-12-12T07:00:36.800889+00:00"}
+{"stage": "backfill", "status": "ok", "required": true, "error": null, "duration_s": 212.55, "at": "2026-12-12T07:04:09.354731+00:00"}
+{"stage": "publish", "status": "ok", "required": true, "error": null, "duration_s": 0.58, "at": "2026-12-12T07:04:09.937665+00:00"}
+{"stage": "players", "status": "ok", "required": false, "error": null, "duration_s": 14.98, "at": "2026-12-12T07:04:24.917990+00:00"}

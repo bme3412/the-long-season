@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"4066372",
@@ -60,7 +60,7 @@
 "proj_war":[
 -1.5,
 1.4,
-4.7
+4.6
 ],
 "proj_gp":[
 55,
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6141,
+"p65":0.6168,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
 "team_1":0.0002,
-"team_2":0.0031,
-"team_3":0.006,
-"any":0.0093
+"team_2":0.0029,
+"team_3":0.0048,
+"any":0.0079
 },
-"dpoy":0.0004,
+"dpoy":0.0008,
 "all_def":{
-"team_1":0.0167,
-"team_2":0.0315,
-"any":0.0482
+"team_1":0.0153,
+"team_2":0.0304,
+"any":0.0457
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0095,
+"smoy":0.0089,
 "all_star":{
-"team_1":0.0237,
-"any":0.0237
+"team_1":0.0229,
+"any":0.0229
 },
-"mip":0.0003
+"mip":0.0
 },
 "stocks100":2.8,
 "team_drtg":106.7,
@@ -179,7 +179,7 @@
 "id":"6579",
 "name":"Will Barton",
 "season":2021,
-"similarity":61,
+"similarity":62,
 "seasons":[
 {
 "season":2020,
@@ -203,7 +203,7 @@
 "id":"3138160",
 "name":"Caleb Martin",
 "season":2024,
-"similarity":59,
+"similarity":60,
 "seasons":[
 {
 "season":2023,
@@ -231,7 +231,7 @@
 "id":"3999",
 "name":"James Johnson",
 "season":2019,
-"similarity":57,
+"similarity":58,
 "seasons":[
 {
 "season":2018,
@@ -263,7 +263,7 @@
 "id":"2581190",
 "name":"Josh Richardson",
 "season":2020,
-"similarity":55,
+"similarity":56,
 "seasons":[
 {
 "season":2019,
@@ -295,7 +295,7 @@
 "id":"4247",
 "name":"Wesley Johnson",
 "season":2015,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2015,
@@ -323,7 +323,7 @@
 "id":"2583632",
 "name":"Royce O'Neale",
 "season":2023,
-"similarity":46,
+"similarity":47,
 "seasons":[
 {
 "season":2022,

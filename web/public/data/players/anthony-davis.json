@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"6583",
@@ -59,13 +59,13 @@
 "war":2.2,
 "proj_war":[
 3.4,
-6.7,
-10.7
+6.8,
+10.8
 ],
 "proj_gp":[
 47,
 69,
-77
+78
 ],
 "proj_ppg":25.5,
 "min":729,
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6382,
+"p65":0.6404,
 "injury":null,
 "awards":{
-"mvp":0.0014,
+"mvp":0.0007,
 "all_nba":{
 "team_1":0.0422,
-"team_2":0.1205,
-"team_3":0.1298,
-"any":0.2925
+"team_2":0.1214,
+"team_3":0.1217,
+"any":0.2853
 },
-"dpoy":0.0001,
+"dpoy":0.0004,
 "all_def":{
-"team_1":0.0664,
-"team_2":0.1014,
-"any":0.1678
+"team_1":0.0653,
+"team_2":0.0962,
+"any":0.1615
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.4568,
-"any":0.4568
+"team_1":0.4545,
+"any":0.4545
 },
-"mip":0.0467
+"mip":0.0518
 },
 "stocks100":3.6,
 "team_drtg":115.2,
@@ -179,7 +179,7 @@
 "id":"2983",
 "name":"LaMarcus Aldridge",
 "season":2018,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2017,
@@ -211,7 +211,7 @@
 "id":"1977",
 "name":"Chris Bosh",
 "season":2016,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2015,
@@ -227,7 +227,7 @@
 "id":"3206",
 "name":"Marc Gasol",
 "season":2017,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2016,
@@ -259,7 +259,7 @@
 "id":"996",
 "name":"Pau Gasol",
 "season":2017,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2016,
@@ -283,7 +283,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2025,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2024,
@@ -307,7 +307,7 @@
 "id":"6477",
 "name":"Jonas Valanciunas",
 "season":2024,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2023,

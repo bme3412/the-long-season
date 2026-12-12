@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"3934719",
@@ -58,39 +58,39 @@
 "impact_season":0.4,
 "war":0.9,
 "proj_war":[
-0.4,
-3.1,
-6.7
+0.3,
+3.0,
+6.6
 ],
 "proj_gp":[
-41,
+42,
 63,
 74
 ],
-"proj_ppg":15.1,
+"proj_ppg":15.0,
 "min":614,
 "games_left":58,
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.4661,
+"p65":0.4618,
 "injury":{
-"status":"Out",
+"status":"Day-To-Day",
 "return_date":"2026-12-12"
 },
 "awards":{
 "mvp":0.0001,
 "all_nba":{
-"team_1":0.0027,
-"team_2":0.0087,
-"team_3":0.0197,
-"any":0.0311
+"team_1":0.0019,
+"team_2":0.0102,
+"team_3":0.0182,
+"any":0.0303
 },
 "dpoy":0.0015,
 "all_def":{
-"team_1":0.105,
-"team_2":0.1261,
-"any":0.2311
+"team_1":0.0975,
+"team_2":0.1244,
+"any":0.2219
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.071,
-"any":0.071
+"team_1":0.0691,
+"any":0.0691
 },
-"mip":0.0001
+"mip":0.0002
 },
 "stocks100":3.5,
 "team_drtg":109.1,
@@ -188,7 +188,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2025,
-"similarity":37,
+"similarity":38,
 "seasons":[
 {
 "season":2024,
@@ -212,7 +212,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2022,
-"similarity":31,
+"similarity":33,
 "seasons":[
 {
 "season":2021,
@@ -244,7 +244,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2020,
-"similarity":26,
+"similarity":27,
 "seasons":[
 {
 "season":2019,
@@ -276,7 +276,7 @@
 "id":"3015",
 "name":"Paul Millsap",
 "season":2017,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2016,
@@ -308,7 +308,7 @@
 "id":"3133603",
 "name":"Kelly Oubre Jr.",
 "season":2026,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2025,
@@ -328,7 +328,7 @@
 "id":"3970",
 "name":"DeMarre Carroll",
 "season":2018,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2017,

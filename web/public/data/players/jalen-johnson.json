@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"4701230",
@@ -58,14 +58,14 @@
 "impact_season":-0.3,
 "war":1.1,
 "proj_war":[
-0.5,
+0.3,
 3.2,
-7.0
+7.1
 ],
 "proj_gp":[
-45,
-68,
-77
+47,
+69,
+78
 ],
 "proj_ppg":18.2,
 "min":685,
@@ -73,20 +73,20 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.623,
+"p65":0.633,
 "injury":null,
 "awards":{
 "mvp":0.0004,
 "all_nba":{
-"team_1":0.01,
-"team_2":0.0377,
-"team_3":0.0658,
-"any":0.1135
+"team_1":0.0092,
+"team_2":0.0404,
+"team_3":0.0628,
+"any":0.1124
 },
-"dpoy":0.0006,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0148,
-"team_2":0.0241,
+"team_1":0.0144,
+"team_2":0.0245,
 "any":0.0389
 },
 "roy":0.0,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1559,
-"any":0.1559
+"team_1":0.1551,
+"any":0.1551
 },
 "mip":0.0
 },
@@ -161,7 +161,7 @@
 "id":"4395625",
 "name":"RJ Barrett",
 "season":2025,
-"similarity":55,
+"similarity":56,
 "seasons":[
 {
 "season":2024,
@@ -185,7 +185,7 @@
 "id":"3913176",
 "name":"Brandon Ingram",
 "season":2022,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2021,
@@ -217,7 +217,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2021,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2020,
@@ -249,7 +249,7 @@
 "id":"3155942",
 "name":"Domantas Sabonis",
 "season":2021,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2020,
@@ -281,7 +281,7 @@
 "id":"3989",
 "name":"Blake Griffin",
 "season":2018,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2017,
@@ -313,7 +313,7 @@
 "id":"4432573",
 "name":"Paolo Banchero",
 "season":2026,
-"similarity":35,
+"similarity":36,
 "seasons":[
 {
 "season":2025,

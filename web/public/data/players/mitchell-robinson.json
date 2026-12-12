@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"4351852",
@@ -63,7 +63,7 @@
 3.8
 ],
 "proj_gp":[
-32,
+31,
 54,
 72
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0025,
-"any":0.0025
+"team_1":0.0024,
+"any":0.0024
 },
 "mip":0.0
 },
@@ -179,7 +179,7 @@
 "id":"2774",
 "name":"Ian Mahinmi",
 "season":2016,
-"similarity":52,
+"similarity":53,
 "seasons":[
 {
 "season":2015,
@@ -211,7 +211,7 @@
 "id":"4259",
 "name":"Ed Davis",
 "season":2016,
-"similarity":28,
+"similarity":29,
 "seasons":[
 {
 "season":2015,
@@ -243,7 +243,7 @@
 "id":"4278049",
 "name":"Daniel Gafford",
 "season":2026,
-"similarity":27,
+"similarity":28,
 "seasons":[
 {
 "season":2025,
@@ -263,7 +263,7 @@
 "id":"3032976",
 "name":"Rudy Gobert",
 "season":2023,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2022,
@@ -295,7 +295,7 @@
 "id":"2488653",
 "name":"Mason Plumlee",
 "season":2015,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2015,
@@ -323,7 +323,7 @@
 "id":"2991235",
 "name":"Steven Adams",
 "season":2021,
-"similarity":22,
+"similarity":23,
 "seasons":[
 {
 "season":2020,

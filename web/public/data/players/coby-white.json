@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"4395651",
@@ -58,12 +58,12 @@
 "impact_season":0.0,
 "war":0.3,
 "proj_war":[
--1.5,
-1.1,
+-1.4,
+1.0,
 4.1
 ],
 "proj_gp":[
-37,
+36,
 61,
 74
 ],
@@ -73,21 +73,21 @@
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.0753,
+"p65":0.075,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0001,
-"team_3":0.0003,
-"any":0.0004
+"team_2":0.0,
+"team_3":0.0002,
+"any":0.0002
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0001,
-"team_2":0.0007,
-"any":0.0008
+"team_1":0.0004,
+"team_2":0.0002,
+"any":0.0006
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0058,
-"any":0.0058
+"team_1":0.0047,
+"any":0.0047
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":2.0,
 "team_drtg":114.5,
@@ -173,7 +173,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2020,
-"similarity":55,
+"similarity":56,
 "seasons":[
 {
 "season":2019,
@@ -205,7 +205,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2020,
-"similarity":38,
+"similarity":39,
 "seasons":[
 {
 "season":2019,
@@ -237,7 +237,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2025,
-"similarity":37,
+"similarity":38,
 "seasons":[
 {
 "season":2024,
@@ -261,7 +261,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2020,
-"similarity":37,
+"similarity":38,
 "seasons":[
 {
 "season":2019,
@@ -293,7 +293,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2016,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2015,
@@ -325,7 +325,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2023,
-"similarity":32,
+"similarity":33,
 "seasons":[
 {
 "season":2022,

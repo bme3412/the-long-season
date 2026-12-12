@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"4431678",
@@ -58,12 +58,12 @@
 "impact_season":3.2,
 "war":2.8,
 "proj_war":[
-4.8,
+4.7,
 8.2,
 12.1
 ],
 "proj_gp":[
-58,
+57,
 75,
 81
 ],
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8122,
+"p65":0.8014,
 "injury":null,
 "awards":{
-"mvp":0.0135,
+"mvp":0.0125,
 "all_nba":{
-"team_1":0.2179,
-"team_2":0.314,
-"team_3":0.163,
-"any":0.6949
+"team_1":0.2151,
+"team_2":0.3145,
+"team_3":0.1547,
+"any":0.6843
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.021,
-"team_2":0.0367,
-"any":0.0577
+"team_1":0.0186,
+"team_2":0.0363,
+"any":0.0549
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.7923,
-"any":0.7923
+"team_1":0.7892,
+"any":0.7892
 },
-"mip":0.0004
+"mip":0.0005
 },
 "stocks100":2.3,
 "team_drtg":111.4,
@@ -167,7 +167,7 @@
 "id":"3934672",
 "name":"Jalen Brunson",
 "season":2023,
-"similarity":66,
+"similarity":67,
 "seasons":[
 {
 "season":2022,
@@ -199,7 +199,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2023,
-"similarity":60,
+"similarity":61,
 "seasons":[
 {
 "season":2022,
@@ -231,7 +231,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2018,
-"similarity":60,
+"similarity":61,
 "seasons":[
 {
 "season":2017,
@@ -263,7 +263,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2017,
-"similarity":48,
+"similarity":49,
 "seasons":[
 {
 "season":2016,
@@ -295,7 +295,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2024,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2023,
@@ -323,7 +323,7 @@
 "id":"4066457",
 "name":"Austin Reaves",
 "season":2025,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2024,

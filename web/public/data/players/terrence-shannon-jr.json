@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"4432847",
@@ -60,10 +60,10 @@
 "proj_war":[
 -1.1,
 1.2,
-3.9
+3.8
 ],
 "proj_gp":[
-47,
+46,
 68,
 78
 ],
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.4953,
+"p65":0.5,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0006,
-"team_2":0.0022,
-"team_3":0.0064,
-"any":0.0092
+"team_1":0.0003,
+"team_2":0.0023,
+"team_3":0.0049,
+"any":0.0075
 },
-"dpoy":0.0002,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0033,
-"team_2":0.006,
-"any":0.0093
+"team_1":0.0023,
+"team_2":0.0044,
+"any":0.0067
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0237,
+"smoy":0.0217,
 "all_star":{
-"team_1":0.0218,
-"any":0.0218
+"team_1":0.0209,
+"any":0.0209
 },
-"mip":0.0169
+"mip":0.016
 },
 "stocks100":1.1,
 "team_drtg":104.3,
@@ -143,7 +143,7 @@
 "id":"2580782",
 "name":"Spencer Dinwiddie",
 "season":2019,
-"similarity":54,
+"similarity":55,
 "seasons":[
 {
 "season":2018,
@@ -175,7 +175,7 @@
 "id":"4395625",
 "name":"RJ Barrett",
 "season":2026,
-"similarity":44,
+"similarity":45,
 "seasons":[
 {
 "season":2025,
@@ -195,7 +195,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2023,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2022,
@@ -227,7 +227,7 @@
 "id":"4066457",
 "name":"Austin Reaves",
 "season":2024,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2023,
@@ -255,7 +255,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2026,
-"similarity":38,
+"similarity":39,
 "seasons":[
 {
 "season":2025,
@@ -275,7 +275,7 @@
 "id":"4396818",
 "name":"Jordan Miller",
 "season":2026,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2025,

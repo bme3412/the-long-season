@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"4684740",
@@ -60,10 +60,10 @@
 "proj_war":[
 1.2,
 4.1,
-7.6
+7.5
 ],
 "proj_gp":[
-56,
+57,
 75,
 81
 ],
@@ -73,20 +73,20 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8012,
+"p65":0.8048,
 "injury":null,
 "awards":{
 "mvp":0.0015,
 "all_nba":{
-"team_1":0.0143,
-"team_2":0.0659,
-"team_3":0.1097,
-"any":0.1899
+"team_1":0.013,
+"team_2":0.0671,
+"team_3":0.1088,
+"any":0.1889
 },
-"dpoy":0.0004,
+"dpoy":0.0006,
 "all_def":{
-"team_1":0.0388,
-"team_2":0.0596,
+"team_1":0.0352,
+"team_2":0.0632,
 "any":0.0984
 },
 "roy":0.0,
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2166,
-"any":0.2166
+"team_1":0.2205,
+"any":0.2205
 },
-"mip":0.0004
+"mip":0.0008
 },
 "stocks100":2.4,
 "team_drtg":110.6,
@@ -181,7 +181,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2020,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2019,
@@ -213,7 +213,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2023,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2022,
@@ -245,7 +245,7 @@
 "id":"4396818",
 "name":"Jordan Miller",
 "season":2026,
-"similarity":38,
+"similarity":39,
 "seasons":[
 {
 "season":2025,
@@ -261,7 +261,7 @@
 "id":"2991055",
 "name":"Montrezl Harrell",
 "season":2018,
-"similarity":35,
+"similarity":36,
 "seasons":[
 {
 "season":2017,
@@ -293,7 +293,7 @@
 "id":"4433247",
 "name":"Jonathan Kuminga",
 "season":2024,
-"similarity":32,
+"similarity":33,
 "seasons":[
 {
 "season":2023,

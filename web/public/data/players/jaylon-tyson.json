@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"4683747",
@@ -59,35 +59,35 @@
 "war":-0.3,
 "proj_war":[
 -3.8,
--0.9,
-1.5
+-0.8,
+1.6
 ],
 "proj_gp":[
-36,
-60,
+35,
+59,
 72
 ],
-"proj_ppg":8.8,
+"proj_ppg":8.7,
 "min":369,
 "games_left":58,
 "max_gp":72,
 "can_miss":7,
 "ineligible_65":false,
-"p65":0.1504,
+"p65":0.1558,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0001,
-"team_3":0.0,
+"team_2":0.0,
+"team_3":0.0001,
 "any":0.0001
 },
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0001,
-"team_2":0.0007,
-"any":0.0008
+"team_2":0.0003,
+"any":0.0004
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0002,
+"smoy":0.0003,
 "all_star":{
-"team_1":0.001,
-"any":0.001
+"team_1":0.0007,
+"any":0.0007
 },
 "mip":0.0
 },
@@ -143,7 +143,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2026,
-"similarity":37,
+"similarity":38,
 "seasons":[
 {
 "season":2025,
@@ -163,7 +163,7 @@
 "id":"4702384",
 "name":"Nique Clifford",
 "season":2026,
-"similarity":34,
+"similarity":35,
 "seasons":[
 {
 "season":2026,
@@ -179,7 +179,7 @@
 "id":"3059316",
 "name":"Wayne Selden",
 "season":2019,
-"similarity":31,
+"similarity":32,
 "seasons":[
 {
 "season":2018,
@@ -219,7 +219,7 @@
 "id":"4593041",
 "name":"David Roddy",
 "season":2024,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2023,
@@ -243,7 +243,7 @@
 "id":"3102528",
 "name":"Dante Exum",
 "season":2015,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2015,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"4278049",
@@ -60,11 +60,11 @@
 "proj_war":[
 0.9,
 3.4,
-6.5
+6.6
 ],
 "proj_gp":[
 57,
-75,
+76,
 82
 ],
 "proj_ppg":10.1,
@@ -73,7 +73,7 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.0113,
+"p65":0.0117,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -85,9 +85,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0006,
-"team_2":0.0012,
-"any":0.0018
+"team_1":0.0008,
+"team_2":0.0009,
+"any":0.0017
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0167,
-"any":0.0167
+"team_1":0.0152,
+"any":0.0152
 },
 "mip":0.0
 },
@@ -173,7 +173,7 @@
 "id":"2991280",
 "name":"Nerlens Noel",
 "season":2020,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2019,
@@ -201,7 +201,7 @@
 "id":"2993370",
 "name":"Richaun Holmes",
 "season":2019,
-"similarity":25,
+"similarity":26,
 "seasons":[
 {
 "season":2018,
@@ -233,7 +233,7 @@
 "id":"4397424",
 "name":"Neemias Queta",
 "season":2026,
-"similarity":20,
+"similarity":21,
 "seasons":[
 {
 "season":2025,
@@ -253,7 +253,7 @@
 "id":"4348700",
 "name":"Goga Bitadze",
 "season":2025,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2024,
@@ -277,7 +277,7 @@
 "id":"4222252",
 "name":"Isaiah Hartenstein",
 "season":2022,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2021,
@@ -309,7 +309,7 @@
 "id":"4431684",
 "name":"Trayce Jackson-Davis",
 "season":2024,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2024,

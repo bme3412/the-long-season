@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"4432446",
@@ -60,10 +60,10 @@
 "proj_war":[
 -0.9,
 0.6,
-2.4
+2.3
 ],
 "proj_gp":[
-43,
+42,
 62,
 76
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0007,
-"any":0.0007
+"team_1":0.0009,
+"any":0.0009
 },
 "mip":0.0
 },
@@ -155,7 +155,7 @@
 "id":"4278031",
 "name":"Oshae Brissett",
 "season":2022,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2021,
@@ -183,7 +183,7 @@
 "id":"4397136",
 "name":"Saddiq Bey",
 "season":2024,
-"similarity":47,
+"similarity":48,
 "seasons":[
 {
 "season":2023,
@@ -207,7 +207,7 @@
 "id":"6578",
 "name":"Harrison Barnes",
 "season":2015,
-"similarity":45,
+"similarity":46,
 "seasons":[
 {
 "season":2015,
@@ -235,7 +235,7 @@
 "id":"3062679",
 "name":"Josh Hart",
 "season":2021,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2020,
@@ -267,7 +267,7 @@
 "id":"3907823",
 "name":"Terance Mann",
 "season":2022,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2021,
@@ -299,7 +299,7 @@
 "id":"4277847",
 "name":"Wendell Carter Jr.",
 "season":2025,
-"similarity":34,
+"similarity":35,
 "seasons":[
 {
 "season":2024,

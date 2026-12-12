@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"4576087",
@@ -63,7 +63,7 @@
 2.5
 ],
 "proj_gp":[
-44,
+45,
 67,
 77
 ],
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.5722,
+"p65":0.5834,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0004,
+"team_2":0.0001,
 "team_3":0.0006,
-"any":0.001
+"any":0.0007
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0064,
-"team_2":0.0124,
-"any":0.0188
+"team_1":0.0063,
+"team_2":0.0128,
+"any":0.0191
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0035,
-"any":0.0035
+"team_1":0.004,
+"any":0.004
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":4.1,
 "team_drtg":116.1,
@@ -155,7 +155,7 @@
 "id":"2566741",
 "name":"KJ McDaniels",
 "season":2015,
-"similarity":35,
+"similarity":36,
 "seasons":[
 {
 "season":2015,
@@ -175,7 +175,7 @@
 "id":"4278078",
 "name":"P.J. Washington",
 "season":2021,
-"similarity":32,
+"similarity":33,
 "seasons":[
 {
 "season":2020,
@@ -207,7 +207,7 @@
 "id":"4066218",
 "name":"Grant Williams",
 "season":2020,
-"similarity":25,
+"similarity":26,
 "seasons":[
 {
 "season":2020,
@@ -235,7 +235,7 @@
 "id":"2608891",
 "name":"JaKarr Sampson",
 "season":2015,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2015,
@@ -259,7 +259,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2024,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2023,
@@ -287,7 +287,7 @@
 "id":"4423545",
 "name":"Darius Bazley",
 "season":2022,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2021,

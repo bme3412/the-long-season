@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"3908845",
@@ -58,9 +58,9 @@
 "impact_season":-1.4,
 "war":0.3,
 "proj_war":[
--1.5,
-1.0,
-3.7
+-1.7,
+0.9,
+3.8
 ],
 "proj_gp":[
 57,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.7441,
+"p65":0.7377,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0004,
-"team_2":0.0016,
-"team_3":0.0053,
-"any":0.0073
+"team_1":0.0006,
+"team_2":0.0024,
+"team_3":0.0051,
+"any":0.0081
 },
-"dpoy":0.0004,
+"dpoy":0.0008,
 "all_def":{
-"team_1":0.0112,
-"team_2":0.0215,
-"any":0.0327
+"team_1":0.0105,
+"team_2":0.0171,
+"any":0.0276
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0183,
-"any":0.0183
+"team_1":0.018,
+"any":0.018
 },
-"mip":0.0
+"mip":0.0002
 },
 "stocks100":2.8,
 "team_drtg":106.7,
@@ -185,7 +185,7 @@
 "id":"2327577",
 "name":"JaMychal Green",
 "season":2021,
-"similarity":48,
+"similarity":49,
 "seasons":[
 {
 "season":2020,
@@ -209,7 +209,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2023,
-"similarity":46,
+"similarity":47,
 "seasons":[
 {
 "season":2022,
@@ -237,7 +237,7 @@
 "id":"3146557",
 "name":"Jock Landale",
 "season":2026,
-"similarity":46,
+"similarity":47,
 "seasons":[
 {
 "season":2025,
@@ -257,7 +257,7 @@
 "id":"4017844",
 "name":"Guerschon Yabusele",
 "season":2025,
-"similarity":45,
+"similarity":46,
 "seasons":[
 {
 "season":2025,
@@ -273,7 +273,7 @@
 "id":"6462",
 "name":"Marcus Morris Sr.",
 "season":2020,
-"similarity":43,
+"similarity":44,
 "seasons":[
 {
 "season":2019,
@@ -305,7 +305,7 @@
 "id":"2451037",
 "name":"Daniel Theis",
 "season":2021,
-"similarity":43,
+"similarity":44,
 "seasons":[
 {
 "season":2020,

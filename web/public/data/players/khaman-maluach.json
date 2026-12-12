@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"5203685",
@@ -63,7 +63,7 @@
 2.2
 ],
 "proj_gp":[
-52,
+53,
 73,
 82
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0012,
-"any":0.0012
+"team_1":0.0011,
+"any":0.0011
 },
 "mip":0.0
 },
@@ -137,7 +137,7 @@
 "id":"4433621",
 "name":"Jalen Duren",
 "season":2023,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2023,
@@ -165,7 +165,7 @@
 "id":"4066328",
 "name":"Jarrett Allen",
 "season":2018,
-"similarity":34,
+"similarity":35,
 "seasons":[
 {
 "season":2018,
@@ -193,7 +193,7 @@
 "id":"4017837",
 "name":"Ivica Zubac",
 "season":2019,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2018,
@@ -225,7 +225,7 @@
 "id":"4432808",
 "name":"James Wiseman",
 "season":2024,
-"similarity":30,
+"similarity":31,
 "seasons":[
 {
 "season":2023,
@@ -253,7 +253,7 @@
 "id":"4277847",
 "name":"Wendell Carter Jr.",
 "season":2020,
-"similarity":28,
+"similarity":29,
 "seasons":[
 {
 "season":2019,
@@ -285,7 +285,7 @@
 "id":"4600663",
 "name":"Zach Edey",
 "season":2025,
-"similarity":27,
+"similarity":28,
 "seasons":[
 {
 "season":2025,

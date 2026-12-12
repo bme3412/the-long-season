@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"4683771",
@@ -58,7 +58,7 @@
 "impact_season":0.4,
 "war":0.2,
 "proj_war":[
--1.1,
+-1.0,
 0.5,
 2.4
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0016,
-"any":0.0016
+"team_1":0.0013,
+"any":0.0013
 },
 "mip":0.0
 },
@@ -143,7 +143,7 @@
 "id":"3135047",
 "name":"Justise Winslow",
 "season":2018,
-"similarity":34,
+"similarity":35,
 "seasons":[
 {
 "season":2017,
@@ -175,7 +175,7 @@
 "id":"4423545",
 "name":"Darius Bazley",
 "season":2022,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2021,
@@ -199,7 +199,7 @@
 "id":"4701230",
 "name":"Jalen Johnson",
 "season":2023,
-"similarity":31,
+"similarity":32,
 "seasons":[
 {
 "season":2022,
@@ -231,7 +231,7 @@
 "id":"4683021",
 "name":"Deni Avdija",
 "season":2022,
-"similarity":30,
+"similarity":31,
 "seasons":[
 {
 "season":2021,
@@ -263,7 +263,7 @@
 "id":"4278052",
 "name":"Chuma Okeke",
 "season":2021,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2021,
@@ -291,7 +291,7 @@
 "id":"5104155",
 "name":"Bilal Coulibaly",
 "season":2026,
-"similarity":28,
+"similarity":29,
 "seasons":[
 {
 "season":2025,

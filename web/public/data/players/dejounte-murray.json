@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"3907497",
@@ -58,13 +58,13 @@
 "impact_season":-1.5,
 "war":0.3,
 "proj_war":[
--1.3,
+-1.2,
 0.7,
-4.1
+4.2
 ],
 "proj_gp":[
-10,
-46,
+14,
+47,
 65
 ],
 "proj_ppg":12.4,
@@ -73,7 +73,7 @@
 "max_gp":69,
 "can_miss":4,
 "ineligible_65":false,
-"p65":0.0022,
+"p65":0.0017,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -86,8 +86,8 @@
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0,
-"team_2":0.0,
-"any":0.0
+"team_2":0.0001,
+"any":0.0001
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0048,
-"any":0.0048
+"team_1":0.0057,
+"any":0.0057
 },
 "mip":0.0
 },
@@ -185,7 +185,7 @@
 "id":"2751",
 "name":"Monta Ellis",
 "season":2016,
-"similarity":60,
+"similarity":61,
 "seasons":[
 {
 "season":2015,
@@ -205,7 +205,7 @@
 "id":"6637",
 "name":"Kent Bazemore",
 "season":2019,
-"similarity":52,
+"similarity":53,
 "seasons":[
 {
 "season":2018,
@@ -233,7 +233,7 @@
 "id":"4238",
 "name":"Eric Bledsoe",
 "season":2022,
-"similarity":47,
+"similarity":48,
 "seasons":[
 {
 "season":2021,
@@ -249,7 +249,7 @@
 "id":"3419",
 "name":"Mario Chalmers",
 "season":2018,
-"similarity":44,
+"similarity":45,
 "seasons":[
 {
 "season":2018,
@@ -261,7 +261,7 @@
 "id":"2527963",
 "name":"Victor Oladipo",
 "season":2023,
-"similarity":43,
+"similarity":44,
 "seasons":[
 {
 "season":2022,
@@ -277,7 +277,7 @@
 "id":"6446",
 "name":"Cory Joseph",
 "season":2021,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2020,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"4432639",
@@ -58,8 +58,8 @@
 "impact_season":2.9,
 "war":1.7,
 "proj_war":[
-2.2,
-5.0,
+2.1,
+4.9,
 8.4
 ],
 "proj_gp":[
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.823,
+"p65":0.8169,
 "injury":null,
 "awards":{
-"mvp":0.0019,
+"mvp":0.0027,
 "all_nba":{
-"team_1":0.0142,
-"team_2":0.0641,
-"team_3":0.1079,
-"any":0.1862
+"team_1":0.0139,
+"team_2":0.0629,
+"team_3":0.1069,
+"any":0.1837
 },
 "dpoy":0.0002,
 "all_def":{
-"team_1":0.0134,
-"team_2":0.0216,
-"any":0.035
+"team_1":0.0119,
+"team_2":0.0205,
+"any":0.0324
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2583,
-"any":0.2583
+"team_1":0.2506,
+"any":0.2506
 },
-"mip":0.002
+"mip":0.0018
 },
 "stocks100":2.3,
 "team_drtg":110.6,
@@ -155,7 +155,7 @@
 "id":"4066336",
 "name":"Lauri Markkanen",
 "season":2022,
-"similarity":57,
+"similarity":58,
 "seasons":[
 {
 "season":2021,
@@ -187,7 +187,7 @@
 "id":"4278104",
 "name":"Michael Porter Jr.",
 "season":2023,
-"similarity":51,
+"similarity":52,
 "seasons":[
 {
 "season":2022,
@@ -219,7 +219,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2018,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2017,
@@ -251,7 +251,7 @@
 "id":"4278355",
 "name":"Obi Toppin",
 "season":2022,
-"similarity":45,
+"similarity":46,
 "seasons":[
 {
 "season":2021,
@@ -283,7 +283,7 @@
 "id":"4593125",
 "name":"Santi Aldama",
 "season":2023,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2022,
@@ -315,7 +315,7 @@
 "id":"6426",
 "name":"Davis Bertans",
 "season":2018,
-"similarity":34,
+"similarity":35,
 "seasons":[
 {
 "season":2017,

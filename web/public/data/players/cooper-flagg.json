@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"5041939",
@@ -60,10 +60,10 @@
 "proj_war":[
 3.4,
 7.0,
-11.0
+10.9
 ],
 "proj_gp":[
-56,
+57,
 75,
 81
 ],
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.7761,
+"p65":0.7786,
 "injury":null,
 "awards":{
-"mvp":0.0049,
+"mvp":0.0051,
 "all_nba":{
-"team_1":0.1081,
-"team_2":0.2231,
-"team_3":0.1737,
-"any":0.5049
+"team_1":0.1062,
+"team_2":0.2263,
+"team_3":0.1749,
+"any":0.5074
 },
-"dpoy":0.0008,
+"dpoy":0.0009,
 "all_def":{
-"team_1":0.1043,
-"team_2":0.1504,
-"any":0.2547
+"team_1":0.1061,
+"team_2":0.1591,
+"any":0.2652
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.6825,
-"any":0.6825
+"team_1":0.6817,
+"any":0.6817
 },
-"mip":0.1446
+"mip":0.1466
 },
 "stocks100":4.2,
 "team_drtg":110.9,
@@ -137,7 +137,7 @@
 "id":"3945274",
 "name":"Luka Doncic",
 "season":2025,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2024,
@@ -161,7 +161,7 @@
 "id":"3032977",
 "name":"Giannis Antetokounmpo",
 "season":2017,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2016,
@@ -193,7 +193,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2015,
-"similarity":8,
+"similarity":9,
 "seasons":[
 {
 "season":2015,
@@ -253,7 +253,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2023,
-"similarity":6,
+"similarity":7,
 "seasons":[
 {
 "season":2022,

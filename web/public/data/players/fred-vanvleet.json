@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-11T07:05:33.071494+00:00",
+"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-11__5cd0f18084__6a2507ece9",
-"team_run":"2026-12-11T0703Z__99e98364fe__8d38fdd9d5"
+"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
+"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"2991230",
@@ -58,14 +58,14 @@
 "impact_season":5.8,
 "war":2.2,
 "proj_war":[
-3.5,
-6.7,
+3.6,
+6.8,
 10.4
 ],
 "proj_gp":[
-44,
-67,
-76
+46,
+68,
+77
 ],
 "proj_ppg":12.3,
 "min":594,
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.5987,
+"p65":0.61,
 "injury":null,
 "awards":{
-"mvp":0.0011,
+"mvp":0.0021,
 "all_nba":{
-"team_1":0.0082,
-"team_2":0.0334,
-"team_3":0.0613,
-"any":0.1029
+"team_1":0.0081,
+"team_2":0.0323,
+"team_3":0.0633,
+"any":0.1037
 },
-"dpoy":0.0002,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0071,
-"team_2":0.0144,
-"any":0.0215
+"team_1":0.0081,
+"team_2":0.0131,
+"any":0.0212
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1633,
-"any":0.1633
+"team_1":0.1638,
+"any":0.1638
 },
 "mip":0.0
 },
@@ -185,7 +185,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2024,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2023,
@@ -213,7 +213,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2018,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2017,
@@ -245,7 +245,7 @@
 "id":"3973",
 "name":"Darren Collison",
 "season":2018,
-"similarity":19,
+"similarity":20,
 "seasons":[
 {
 "season":2017,
@@ -269,7 +269,7 @@
 "id":"3135046",
 "name":"Tyus Jones",
 "season":2023,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2022,
@@ -301,7 +301,7 @@
 "id":"2490149",
 "name":"CJ McCollum",
 "season":2024,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2023,
@@ -329,7 +329,7 @@
 "id":"4395724",
 "name":"Immanuel Quickley",
 "season":2026,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2025,
