@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
+"forecast_ts":"2026-12-12T09:29:48.517781+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
-"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
+"run_id":"2026-12-12__65be08a3e9__6a2507ece9",
+"team_run":"2026-12-12T0928Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"4432847",
@@ -60,7 +60,7 @@
 "proj_war":[
 -1.1,
 1.2,
-3.8
+3.9
 ],
 "proj_gp":[
 46,
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.5,
+"p65":0.4918,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.0003,
-"team_2":0.0023,
-"team_3":0.0049,
-"any":0.0075
+"team_1":0.0004,
+"team_2":0.0019,
+"team_3":0.0051,
+"any":0.0074
 },
-"dpoy":0.0,
+"dpoy":0.0003,
 "all_def":{
-"team_1":0.0023,
-"team_2":0.0044,
-"any":0.0067
+"team_1":0.0028,
+"team_2":0.0048,
+"any":0.0076
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0217,
+"smoy":0.0212,
 "all_star":{
-"team_1":0.0209,
-"any":0.0209
+"team_1":0.0212,
+"any":0.0212
 },
-"mip":0.016
+"mip":0.0162
 },
 "stocks100":1.1,
 "team_drtg":104.3,
@@ -255,7 +255,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2026,
-"similarity":39,
+"similarity":38,
 "seasons":[
 {
 "season":2025,
@@ -275,7 +275,7 @@
 "id":"4396818",
 "name":"Jordan Miller",
 "season":2026,
-"similarity":37,
+"similarity":36,
 "seasons":[
 {
 "season":2025,

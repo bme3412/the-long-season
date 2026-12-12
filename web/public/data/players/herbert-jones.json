@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
+"forecast_ts":"2026-12-12T09:29:48.517781+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
-"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
+"run_id":"2026-12-12__65be08a3e9__6a2507ece9",
+"team_run":"2026-12-12T0928Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"4277813",
@@ -60,7 +60,7 @@
 "proj_war":[
 -4.6,
 -1.7,
-0.5
+0.6
 ],
 "proj_gp":[
 47,
@@ -73,7 +73,7 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.0548,
+"p65":0.0522,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -85,8 +85,8 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0003,
-"team_2":0.0008,
+"team_1":0.0004,
+"team_2":0.0007,
 "any":0.0011
 },
 "roy":0.0,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0007,
-"any":0.0007
+"team_1":0.0004,
+"any":0.0004
 },
 "mip":0.0
 },

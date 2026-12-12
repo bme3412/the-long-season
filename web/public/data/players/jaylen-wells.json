@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-12T07:04:21.556919+00:00",
+"forecast_ts":"2026-12-12T09:29:48.517781+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-12__8cc33f9791__6a2507ece9",
-"team_run":"2026-12-12T0700Z__c331abb68c__8d38fdd9d5"
+"run_id":"2026-12-12__65be08a3e9__6a2507ece9",
+"team_run":"2026-12-12T0928Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"5112087",
@@ -58,8 +58,8 @@
 "impact_season":1.8,
 "war":0.8,
 "proj_war":[
--0.3,
-2.0,
+-0.4,
+2.1,
 4.8
 ],
 "proj_gp":[
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8275,
+"p65":0.8279,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
 "team_1":0.0001,
-"team_2":0.0009,
-"team_3":0.0029,
-"any":0.0039
+"team_2":0.0015,
+"team_3":0.003,
+"any":0.0046
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0028,
-"team_2":0.0055,
-"any":0.0083
+"team_1":0.0046,
+"team_2":0.0065,
+"any":0.0111
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0171,
-"any":0.0171
+"team_1":0.0185,
+"any":0.0185
 },
-"mip":0.0001
+"mip":0.0008
 },
 "stocks100":1.6,
 "team_drtg":108.7,
@@ -143,7 +143,7 @@
 "id":"4066387",
 "name":"Amir Coffey",
 "season":2022,
-"similarity":61,
+"similarity":60,
 "seasons":[
 {
 "season":2021,
@@ -255,7 +255,7 @@
 "id":"4397688",
 "name":"Trey Murphy III",
 "season":2023,
-"similarity":52,
+"similarity":51,
 "seasons":[
 {
 "season":2022,
