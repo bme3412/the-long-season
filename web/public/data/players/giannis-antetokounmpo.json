@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-12T09:29:48.517781+00:00",
+"forecast_ts":"2026-12-12T14:43:08.967140+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-12__65be08a3e9__6a2507ece9",
-"team_run":"2026-12-12T0928Z__c331abb68c__8d38fdd9d5"
+"run_id":"2026-12-12__daf7fddc57__6a2507ece9",
+"team_run":"2026-12-12T1441Z__c331abb68c__8d38fdd9d5"
 },
 "player":{
 "id":"3032977",
@@ -59,11 +59,11 @@
 "war":2.8,
 "proj_war":[
 4.9,
-8.6,
-12.8
+8.7,
+12.7
 ],
 "proj_gp":[
-47,
+48,
 70,
 79
 ],
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6686,
+"p65":0.671,
 "injury":null,
 "awards":{
-"mvp":0.0093,
+"mvp":0.0088,
 "all_nba":{
-"team_1":0.1707,
-"team_2":0.2587,
-"team_3":0.1352,
-"any":0.5646
+"team_1":0.1704,
+"team_2":0.2624,
+"team_3":0.1356,
+"any":0.5684
 },
-"dpoy":0.0002,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0132,
-"team_2":0.0251,
-"any":0.0383
+"team_1":0.0135,
+"team_2":0.0238,
+"any":0.0373
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.7231,
-"any":0.7231
+"team_1":0.7167,
+"any":0.7167
 },
 "mip":0.0
 },
@@ -263,7 +263,7 @@
 "id":"6583",
 "name":"Anthony Davis",
 "season":2023,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2022,
@@ -295,7 +295,7 @@
 "id":"1966",
 "name":"LeBron James",
 "season":2017,
-"similarity":7,
+"similarity":8,
 "seasons":[
 {
 "season":2016,
