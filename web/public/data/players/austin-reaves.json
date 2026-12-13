@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-12T14:43:08.967140+00:00",
+"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-12__daf7fddc57__6a2507ece9",
-"team_run":"2026-12-12T1441Z__c331abb68c__8d38fdd9d5"
+"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
+"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
 },
 "player":{
 "id":"4066457",
@@ -60,11 +60,11 @@
 "proj_war":[
 0.4,
 3.2,
-7.0
+7.1
 ],
 "proj_gp":[
-42,
-63,
+41,
+64,
 74
 ],
 "proj_ppg":20.8,
@@ -73,21 +73,21 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.4615,
+"p65":0.48,
 "injury":null,
 "awards":{
 "mvp":0.0008,
 "all_nba":{
-"team_1":0.0182,
-"team_2":0.0633,
-"team_3":0.0798,
-"any":0.1613
+"team_1":0.0167,
+"team_2":0.0659,
+"team_3":0.0815,
+"any":0.1641
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0101,
-"team_2":0.0174,
-"any":0.0275
+"team_1":0.0108,
+"team_2":0.0196,
+"any":0.0304
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2517,
-"any":0.2517
+"team_1":0.2398,
+"any":0.2398
 },
 "mip":0.0003
 },
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":81,
-"usage100":86,
+"ts":82,
+"usage100":87,
 "ft_pct":91,
 "fg3a_rate":32,
-"fta_rate":82,
+"fta_rate":83,
 "ast100":68,
 "tov100":89,
-"dreb100":21,
-"oreb100":11,
+"dreb100":20,
+"oreb100":10,
 "blk100":12,
-"stl100":43
+"stl100":44
 },
 "team_name":"Lakers",
 "team_color":"#552583",
@@ -161,7 +161,7 @@
 "id":"4277811",
 "name":"Collin Sexton",
 "season":2026,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2025,
@@ -181,7 +181,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2025,
-"similarity":46,
+"similarity":45,
 "seasons":[
 {
 "season":2024,
@@ -197,7 +197,7 @@
 },
 {
 "season":2027,
-"war":1.2
+"war":1.0
 }
 ]
 },
@@ -205,7 +205,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2023,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2022,
@@ -237,7 +237,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2023,
-"similarity":44,
+"similarity":43,
 "seasons":[
 {
 "season":2022,
@@ -269,7 +269,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2021,
-"similarity":37,
+"similarity":36,
 "seasons":[
 {
 "season":2020,
@@ -301,7 +301,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2017,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2016,

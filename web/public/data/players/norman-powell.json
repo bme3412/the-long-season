@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-12T14:43:08.967140+00:00",
+"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-12__daf7fddc57__6a2507ece9",
-"team_run":"2026-12-12T1441Z__c331abb68c__8d38fdd9d5"
+"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
+"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
 },
 "player":{
 "id":"2595516",
@@ -58,14 +58,14 @@
 "impact_season":-0.9,
 "war":0.5,
 "proj_war":[
--0.7,
+-0.6,
 2.0,
 5.5
 ],
 "proj_gp":[
-38,
+37,
 60,
-71
+70
 ],
 "proj_ppg":16.4,
 "min":410,
@@ -73,21 +73,24 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.3595,
-"injury":null,
+"p65":0.3368,
+"injury":{
+"status":"Out",
+"return_date":"2026-12-14"
+},
 "awards":{
 "mvp":0.0001,
 "all_nba":{
 "team_1":0.0004,
-"team_2":0.0015,
-"team_3":0.0023,
-"any":0.0042
+"team_2":0.0017,
+"team_3":0.0022,
+"any":0.0043
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0014,
-"team_2":0.0019,
-"any":0.0033
+"team_1":0.0016,
+"team_2":0.0025,
+"any":0.0041
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0168,
-"any":0.0168
+"team_1":0.0158,
+"any":0.0158
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":2.2,
 "team_drtg":115.9,
@@ -110,13 +113,13 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":53,
+"ts":54,
 "usage100":89,
 "ft_pct":48,
-"fg3a_rate":47,
-"fta_rate":88,
-"ast100":36,
-"tov100":60,
+"fg3a_rate":46,
+"fta_rate":90,
+"ast100":35,
+"tov100":62,
 "dreb100":14,
 "oreb100":4,
 "blk100":5,
@@ -197,7 +200,7 @@
 "id":"165",
 "name":"Jamal Crawford",
 "season":2015,
-"similarity":34,
+"similarity":33,
 "seasons":[
 {
 "season":2015,
@@ -265,7 +268,7 @@
 "id":"2394",
 "name":"Kevin Martin",
 "season":2015,
-"similarity":23,
+"similarity":22,
 "seasons":[
 {
 "season":2015,
@@ -281,7 +284,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2023,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2022,
@@ -305,7 +308,7 @@
 "id":"3149673",
 "name":"Pascal Siakam",
 "season":2026,
-"similarity":15,
+"similarity":14,
 "seasons":[
 {
 "season":2025,

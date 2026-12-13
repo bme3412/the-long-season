@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-12T14:43:08.967140+00:00",
+"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-12__daf7fddc57__6a2507ece9",
-"team_run":"2026-12-12T1441Z__c331abb68c__8d38fdd9d5"
+"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
+"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
 },
 "player":{
 "id":"4278594",
@@ -63,7 +63,7 @@
 3.6
 ],
 "proj_gp":[
-45,
+44,
 68,
 78
 ],
@@ -73,7 +73,7 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.0207,
+"p65":0.0234,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -85,9 +85,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0002,
-"team_2":0.0004,
-"any":0.0006
+"team_1":0.0001,
+"team_2":0.0003,
+"any":0.0004
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0002,
+"smoy":0.0,
 "all_star":{
-"team_1":0.0029,
-"any":0.0029
+"team_1":0.0021,
+"any":0.0021
 },
 "mip":0.0
 },
@@ -110,15 +110,15 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":16,
-"usage100":60,
+"ts":17,
+"usage100":61,
 "ft_pct":29,
-"fg3a_rate":31,
-"fta_rate":43,
+"fg3a_rate":30,
+"fta_rate":44,
 "ast100":74,
-"tov100":60,
+"tov100":62,
 "dreb100":8,
-"oreb100":44,
+"oreb100":45,
 "blk100":5,
 "stl100":98
 },
@@ -167,7 +167,7 @@
 "id":"3191",
 "name":"Corey Brewer",
 "season":2015,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2015,
@@ -215,7 +215,7 @@
 "id":"2991350",
 "name":"Alex Caruso",
 "season":2022,
-"similarity":34,
+"similarity":33,
 "seasons":[
 {
 "season":2021,
@@ -267,7 +267,7 @@
 "id":"4065697",
 "name":"Dennis Smith Jr.",
 "season":2024,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2023,

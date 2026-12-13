@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-12T14:43:08.967140+00:00",
+"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-12__daf7fddc57__6a2507ece9",
-"team_run":"2026-12-12T1441Z__c331abb68c__8d38fdd9d5"
+"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
+"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
 },
 "player":{
 "id":"5144091",
@@ -60,7 +60,7 @@
 "proj_war":[
 -4.7,
 -1.4,
-1.5
+1.6
 ],
 "proj_gp":[
 58,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8157,
+"p65":0.8191,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
+"team_1":0.0001,
 "team_2":0.0002,
 "team_3":0.001,
-"any":0.0012
+"any":0.0013
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0062,
-"team_2":0.0104,
-"any":0.0166
+"team_1":0.0055,
+"team_2":0.0128,
+"any":0.0183
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0097,
-"any":0.0097
+"team_1":0.011,
+"any":0.011
 },
-"mip":0.0027
+"mip":0.0023
 },
 "stocks100":2.8,
 "team_drtg":116.0,
@@ -111,15 +111,15 @@
 "returning":true,
 "percentiles":{
 "ts":7,
-"usage100":83,
-"ft_pct":61,
+"usage100":84,
+"ft_pct":62,
 "fg3a_rate":21,
-"fta_rate":51,
+"fta_rate":50,
 "ast100":87,
 "tov100":87,
 "dreb100":43,
-"oreb100":40,
-"blk100":51,
+"oreb100":39,
+"blk100":53,
 "stl100":74
 },
 "team_name":"Pelicans",
@@ -137,7 +137,7 @@
 "id":"4065697",
 "name":"Dennis Smith Jr.",
 "season":2019,
-"similarity":65,
+"similarity":64,
 "seasons":[
 {
 "season":2018,
@@ -225,7 +225,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2018,
-"similarity":53,
+"similarity":52,
 "seasons":[
 {
 "season":2018,
@@ -277,7 +277,7 @@
 "id":"4683678",
 "name":"Scoot Henderson",
 "season":2025,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2024,
@@ -293,7 +293,7 @@
 },
 {
 "season":2027,
-"war":-1.0
+"war":-0.9
 }
 ]
 }

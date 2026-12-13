@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-12T14:43:08.967140+00:00",
+"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-12__daf7fddc57__6a2507ece9",
-"team_run":"2026-12-12T1441Z__c331abb68c__8d38fdd9d5"
+"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
+"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
 },
 "player":{
 "id":"4869780",
@@ -58,9 +58,9 @@
 "impact_season":-2.6,
 "war":-0.2,
 "proj_war":[
--2.9,
--0.5,
-1.9
+-2.8,
+-0.4,
+1.8
 ],
 "proj_gp":[
 57,
@@ -73,7 +73,7 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.0113,
+"p65":0.0109,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -86,8 +86,8 @@
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0001,
-"team_2":0.0003,
-"any":0.0004
+"team_2":0.0,
+"any":0.0001
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0002,
+"smoy":0.0003,
 "all_star":{
-"team_1":0.0013,
-"any":0.0013
+"team_1":0.0021,
+"any":0.0021
 },
 "mip":0.0
 },
@@ -110,11 +110,11 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":61,
+"ts":63,
 "usage100":80,
 "ft_pct":51,
 "fg3a_rate":14,
-"fta_rate":91,
+"fta_rate":93,
 "ast100":47,
 "tov100":98,
 "dreb100":96,
@@ -165,7 +165,7 @@
 "id":"3102530",
 "name":"Jusuf Nurkic",
 "season":2017,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2016,

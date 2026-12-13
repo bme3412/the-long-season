@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-12T14:43:08.967140+00:00",
+"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-12__daf7fddc57__6a2507ece9",
-"team_run":"2026-12-12T1441Z__c331abb68c__8d38fdd9d5"
+"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
+"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
 },
 "player":{
 "id":"4395724",
@@ -58,13 +58,13 @@
 "impact_season":4.7,
 "war":2.3,
 "proj_war":[
-3.9,
-7.7,
+4.0,
+7.6,
 11.8
 ],
 "proj_gp":[
-46,
-69,
+47,
+68,
 78
 ],
 "proj_ppg":15.8,
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6348,
+"p65":0.6265,
 "injury":null,
 "awards":{
 "mvp":0.001,
 "all_nba":{
-"team_1":0.0097,
-"team_2":0.038,
-"team_3":0.0636,
-"any":0.1113
+"team_1":0.008,
+"team_2":0.0358,
+"team_3":0.0678,
+"any":0.1116
 },
 "dpoy":0.0001,
 "all_def":{
-"team_1":0.0027,
-"team_2":0.0099,
-"any":0.0126
+"team_1":0.005,
+"team_2":0.0082,
+"any":0.0132
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1794,
-"any":0.1794
+"team_1":0.1756,
+"any":0.1756
 },
-"mip":0.0015
+"mip":0.0018
 },
 "stocks100":1.3,
 "team_drtg":112.6,
@@ -112,14 +112,14 @@
 "percentiles":{
 "ts":32,
 "usage100":74,
-"ft_pct":62,
+"ft_pct":63,
 "fg3a_rate":68,
-"fta_rate":42,
-"ast100":97,
+"fta_rate":43,
+"ast100":96,
 "tov100":29,
-"dreb100":32,
+"dreb100":31,
 "oreb100":16,
-"blk100":1,
+"blk100":2,
 "stl100":27
 },
 "team_name":"Raptors",
@@ -167,7 +167,7 @@
 "id":"4066354",
 "name":"Payton Pritchard",
 "season":2026,
-"similarity":37,
+"similarity":36,
 "seasons":[
 {
 "season":2025,
@@ -187,7 +187,7 @@
 "id":"3133601",
 "name":"Devonte' Graham",
 "season":2021,
-"similarity":37,
+"similarity":36,
 "seasons":[
 {
 "season":2020,
@@ -239,7 +239,7 @@
 "id":"3135046",
 "name":"Tyus Jones",
 "season":2023,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2022,
@@ -303,7 +303,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2016,
-"similarity":27,
+"similarity":26,
 "seasons":[
 {
 "season":2015,

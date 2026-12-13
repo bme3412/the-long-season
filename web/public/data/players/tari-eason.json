@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-12T14:43:08.967140+00:00",
+"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-12__daf7fddc57__6a2507ece9",
-"team_run":"2026-12-12T1441Z__c331abb68c__8d38fdd9d5"
+"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
+"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
 },
 "player":{
 "id":"4433192",
@@ -58,12 +58,12 @@
 "impact_season":0.3,
 "war":0.9,
 "proj_war":[
-0.2,
-2.4,
+0.3,
+2.5,
 5.0
 ],
 "proj_gp":[
-57,
+58,
 76,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.1626,
+"p65":0.1667,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
 "team_1":0.0001,
-"team_2":0.0008,
-"team_3":0.0018,
-"any":0.0027
+"team_2":0.0007,
+"team_3":0.0021,
+"any":0.0029
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0016,
-"team_2":0.0027,
-"any":0.0043
+"team_1":0.0015,
+"team_2":0.0043,
+"any":0.0058
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0012,
+"smoy":0.0006,
 "all_star":{
-"team_1":0.0187,
-"any":0.0187
+"team_1":0.0222,
+"any":0.0222
 },
-"mip":0.0002
+"mip":0.0001
 },
 "stocks100":3.8,
 "team_drtg":110.6,
@@ -111,16 +111,16 @@
 "returning":true,
 "percentiles":{
 "ts":49,
-"usage100":50,
+"usage100":51,
 "ft_pct":82,
-"fg3a_rate":35,
-"fta_rate":21,
+"fg3a_rate":34,
+"fta_rate":20,
 "ast100":29,
 "tov100":55,
 "dreb100":82,
 "oreb100":77,
 "blk100":87,
-"stl100":68
+"stl100":69
 },
 "team_name":"Rockets",
 "team_color":"#CE1141",
@@ -155,7 +155,7 @@
 "id":"4396971",
 "name":"Naz Reid",
 "season":2026,
-"similarity":65,
+"similarity":64,
 "seasons":[
 {
 "season":2025,
@@ -167,7 +167,7 @@
 },
 {
 "season":2027,
-"war":-0.1
+"war":-0.2
 }
 ]
 },
@@ -187,7 +187,7 @@
 },
 {
 "season":2027,
-"war":1.6
+"war":1.8
 }
 ]
 },
@@ -195,7 +195,7 @@
 "id":"3914283",
 "name":"Chimezie Metu",
 "season":2022,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2021,
@@ -219,7 +219,7 @@
 "id":"4431671",
 "name":"Jaden McDaniels",
 "season":2025,
-"similarity":46,
+"similarity":45,
 "seasons":[
 {
 "season":2024,
@@ -235,7 +235,7 @@
 },
 {
 "season":2027,
-"war":2.1
+"war":2.0
 }
 ]
 },
@@ -243,7 +243,7 @@
 "id":"4248",
 "name":"Al-Farouq Aminu",
 "season":2016,
-"similarity":44,
+"similarity":43,
 "seasons":[
 {
 "season":2015,
@@ -275,7 +275,7 @@
 "id":"4278078",
 "name":"P.J. Washington",
 "season":2021,
-"similarity":43,
+"similarity":42,
 "seasons":[
 {
 "season":2020,

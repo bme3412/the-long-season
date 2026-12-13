@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-12T14:43:08.967140+00:00",
+"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-12__daf7fddc57__6a2507ece9",
-"team_run":"2026-12-12T1441Z__c331abb68c__8d38fdd9d5"
+"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
+"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
 },
 "player":{
 "id":"5093267",
@@ -63,7 +63,7 @@
 3.4
 ],
 "proj_gp":[
-46,
+44,
 67,
 78
 ],
@@ -73,8 +73,11 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.0656,
-"injury":null,
+"p65":0.0629,
+"injury":{
+"status":"Day-To-Day",
+"return_date":"2026-12-13"
+},
 "awards":{
 "mvp":0.0,
 "all_nba":{
@@ -85,9 +88,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0016,
-"team_2":0.0043,
-"any":0.0059
+"team_1":0.0014,
+"team_2":0.003,
+"any":0.0044
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +98,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0006,
+"smoy":0.0,
 "all_star":{
-"team_1":0.0031,
-"any":0.0031
+"team_1":0.0021,
+"any":0.0021
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":5.1,
 "team_drtg":112.6,
@@ -111,15 +114,15 @@
 "returning":true,
 "percentiles":{
 "ts":41,
-"usage100":55,
+"usage100":54,
 "ft_pct":57,
 "fg3a_rate":16,
 "fta_rate":82,
-"ast100":28,
+"ast100":27,
 "tov100":73,
-"dreb100":63,
+"dreb100":64,
 "oreb100":80,
-"blk100":91,
+"blk100":90,
 "stl100":94
 },
 "team_name":"Raptors",
@@ -137,7 +140,7 @@
 "id":"2991280",
 "name":"Nerlens Noel",
 "season":2016,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2015,
@@ -169,7 +172,7 @@
 "id":"5104155",
 "name":"Bilal Coulibaly",
 "season":2026,
-"similarity":28,
+"similarity":27,
 "seasons":[
 {
 "season":2025,
@@ -181,7 +184,7 @@
 },
 {
 "season":2027,
-"war":-0.0
+"war":-0.1
 }
 ]
 },
@@ -189,7 +192,7 @@
 "id":"4683771",
 "name":"Ronald Holland II",
 "season":2026,
-"similarity":20,
+"similarity":19,
 "seasons":[
 {
 "season":2025,
@@ -265,7 +268,7 @@
 "id":"4433192",
 "name":"Tari Eason",
 "season":2023,
-"similarity":18,
+"similarity":17,
 "seasons":[
 {
 "season":2023,

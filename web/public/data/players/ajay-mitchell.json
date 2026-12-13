@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-12T14:43:08.967140+00:00",
+"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-12__daf7fddc57__6a2507ece9",
-"team_run":"2026-12-12T1441Z__c331abb68c__8d38fdd9d5"
+"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
+"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
 },
 "player":{
 "id":"4900671",
@@ -60,7 +60,7 @@
 "proj_war":[
 0.2,
 2.8,
-6.2
+6.1
 ],
 "proj_gp":[
 48,
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6703,
+"p65":0.6638,
 "injury":null,
 "awards":{
 "mvp":0.0003,
 "all_nba":{
-"team_1":0.0014,
-"team_2":0.0078,
-"team_3":0.0223,
-"any":0.0315
+"team_1":0.0017,
+"team_2":0.0101,
+"team_3":0.0188,
+"any":0.0306
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0069,
-"team_2":0.0132,
-"any":0.0201
+"team_1":0.0079,
+"team_2":0.0139,
+"any":0.0218
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0569,
-"any":0.0569
+"team_1":0.0573,
+"any":0.0573
 },
-"mip":0.0013
+"mip":0.0026
 },
 "stocks100":2.2,
 "team_drtg":110.5,
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":43,
+"ts":45,
 "usage100":83,
 "ft_pct":66,
 "fg3a_rate":16,
-"fta_rate":42,
+"fta_rate":43,
 "ast100":72,
 "tov100":49,
-"dreb100":32,
+"dreb100":31,
 "oreb100":16,
 "blk100":30,
-"stl100":58
+"stl100":57
 },
 "team_name":"Thunder",
 "team_color":"#007AC1",
@@ -235,7 +235,7 @@
 "id":"4395630",
 "name":"Devin Vassell",
 "season":2024,
-"similarity":58,
+"similarity":57,
 "seasons":[
 {
 "season":2023,
@@ -263,7 +263,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2018,
-"similarity":57,
+"similarity":56,
 "seasons":[
 {
 "season":2017,
@@ -295,7 +295,7 @@
 "id":"3934672",
 "name":"Jalen Brunson",
 "season":2022,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2021,

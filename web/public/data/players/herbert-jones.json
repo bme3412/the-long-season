@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-12T14:43:08.967140+00:00",
+"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-12__daf7fddc57__6a2507ece9",
-"team_run":"2026-12-12T1441Z__c331abb68c__8d38fdd9d5"
+"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
+"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
 },
 "player":{
 "id":"4277813",
@@ -58,12 +58,12 @@
 "impact_season":-6.0,
 "war":-0.6,
 "proj_war":[
--4.5,
+-4.6,
 -1.7,
 0.6
 ],
 "proj_gp":[
-48,
+46,
 69,
 79
 ],
@@ -73,7 +73,7 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.0551,
+"p65":0.0606,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -85,9 +85,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0008,
-"team_2":0.0007,
-"any":0.0015
+"team_1":0.0004,
+"team_2":0.0004,
+"any":0.0008
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0007,
-"any":0.0007
+"team_1":0.0005,
+"any":0.0005
 },
 "mip":0.0
 },
@@ -112,14 +112,14 @@
 "percentiles":{
 "ts":1,
 "usage100":16,
-"ft_pct":12,
-"fg3a_rate":52,
-"fta_rate":13,
-"ast100":28,
+"ft_pct":13,
+"fg3a_rate":51,
+"fta_rate":12,
+"ast100":27,
 "tov100":38,
 "dreb100":16,
-"oreb100":40,
-"blk100":37,
+"oreb100":39,
+"blk100":38,
 "stl100":84
 },
 "team_name":"Pelicans",
@@ -161,7 +161,7 @@
 "id":"4065635",
 "name":"Ky Bowman",
 "season":2020,
-"similarity":18,
+"similarity":17,
 "seasons":[
 {
 "season":2020,
@@ -173,7 +173,7 @@
 "id":"3450",
 "name":"O.J. Mayo",
 "season":2016,
-"similarity":11,
+"similarity":10,
 "seasons":[
 {
 "season":2015,
@@ -189,7 +189,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2026,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2025,

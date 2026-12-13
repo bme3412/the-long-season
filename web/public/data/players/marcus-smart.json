@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-12T14:43:08.967140+00:00",
+"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-12__daf7fddc57__6a2507ece9",
-"team_run":"2026-12-12T1441Z__c331abb68c__8d38fdd9d5"
+"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
+"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
 },
 "player":{
 "id":"2990992",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 39,
-62,
+63,
 75
 ],
 "proj_ppg":7.2,
@@ -113,14 +113,14 @@
 "ts":6,
 "usage100":35,
 "ft_pct":46,
-"fg3a_rate":83,
+"fg3a_rate":84,
 "fta_rate":32,
 "ast100":70,
 "tov100":87,
-"dreb100":28,
-"oreb100":19,
+"dreb100":29,
+"oreb100":18,
 "blk100":60,
-"stl100":58
+"stl100":57
 },
 "team_name":"Rockets",
 "team_color":"#CE1141",
@@ -203,7 +203,7 @@
 "id":"3003",
 "name":"Randy Foye",
 "season":2017,
-"similarity":24,
+"similarity":23,
 "seasons":[
 {
 "season":2016,
@@ -243,7 +243,7 @@
 "id":"2751",
 "name":"Monta Ellis",
 "season":2017,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2016,
@@ -279,7 +279,7 @@
 "id":"6507",
 "name":"Brad Wanamaker",
 "season":2021,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2020,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-12T14:43:08.967140+00:00",
+"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-12__daf7fddc57__6a2507ece9",
-"team_run":"2026-12-12T1441Z__c331abb68c__8d38fdd9d5"
+"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
+"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
 },
 "player":{
 "id":"5142620",
@@ -73,32 +73,32 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8129,
+"p65":0.8143,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0006,
-"team_2":0.0057,
-"team_3":0.0145,
-"any":0.0208
+"team_1":0.0012,
+"team_2":0.0062,
+"team_3":0.0115,
+"any":0.0189
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0022,
-"team_2":0.0067,
-"any":0.0089
+"team_1":0.0028,
+"team_2":0.0062,
+"any":0.009
 },
-"roy":0.5635,
+"roy":0.5459,
 "all_rookie":{
-"team_1":0.9483,
-"team_2":0.0496,
-"any":0.9979
+"team_1":0.9459,
+"team_2":0.0515,
+"any":0.9974
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1032,
-"any":0.1032
+"team_1":0.0992,
+"any":0.0992
 },
 "mip":0.0
 },
@@ -110,17 +110,17 @@
 "rookie":true,
 "returning":false,
 "percentiles":{
-"ts":13,
+"ts":12,
 "usage100":96,
-"ft_pct":76,
-"fg3a_rate":35,
-"fta_rate":29,
-"ast100":90,
-"tov100":89,
-"dreb100":24,
+"ft_pct":77,
+"fg3a_rate":34,
+"fta_rate":28,
+"ast100":89,
+"tov100":90,
+"dreb100":23,
 "oreb100":1,
 "blk100":12,
-"stl100":12
+"stl100":11
 },
 "team_name":"Kings",
 "team_color":"#5A2D81",
@@ -130,7 +130,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2018,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2017,
@@ -194,7 +194,7 @@
 "id":"3892818",
 "name":"Emmanuel Mudiay",
 "season":2019,
-"similarity":35,
+"similarity":34,
 "seasons":[
 {
 "season":2018,
@@ -218,7 +218,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2017,
-"similarity":34,
+"similarity":33,
 "seasons":[
 {
 "season":2016,
@@ -250,7 +250,7 @@
 "id":"4396907",
 "name":"Darius Garland",
 "season":2021,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2020,
@@ -282,7 +282,7 @@
 "id":"4433627",
 "name":"Keyonte George",
 "season":2025,
-"similarity":31,
+"similarity":30,
 "seasons":[
 {
 "season":2024,
@@ -298,7 +298,7 @@
 },
 {
 "season":2027,
-"war":0.7
+"war":0.6
 }
 ]
 }

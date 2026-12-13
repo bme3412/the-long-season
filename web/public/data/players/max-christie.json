@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-12T14:43:08.967140+00:00",
+"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-12__daf7fddc57__6a2507ece9",
-"team_run":"2026-12-12T1441Z__c331abb68c__8d38fdd9d5"
+"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
+"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
 },
 "player":{
 "id":"4432582",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0006,
-"any":0.0006
+"team_1":0.0003,
+"any":0.0003
 },
 "mip":0.0
 },
@@ -110,16 +110,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":37,
-"usage100":31,
-"ft_pct":98,
+"ts":38,
+"usage100":33,
+"ft_pct":97,
 "fg3a_rate":96,
-"fta_rate":10,
+"fta_rate":11,
 "ast100":15,
-"tov100":44,
-"dreb100":60,
+"tov100":46,
+"dreb100":61,
 "oreb100":1,
-"blk100":64,
+"blk100":63,
 "stl100":20
 },
 "team_name":"Mavericks",
@@ -187,7 +187,7 @@
 "id":"4432181",
 "name":"Julian Strawther",
 "season":2025,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2024,
@@ -227,7 +227,7 @@
 "id":"4396909",
 "name":"Aaron Nesmith",
 "season":2023,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2022,
@@ -259,7 +259,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2025,
-"similarity":43,
+"similarity":42,
 "seasons":[
 {
 "season":2024,
@@ -283,7 +283,7 @@
 "id":"2991042",
 "name":"Nik Stauskas",
 "season":2016,
-"similarity":43,
+"similarity":42,
 "seasons":[
 {
 "season":2015,

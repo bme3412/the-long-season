@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-12T14:43:08.967140+00:00",
+"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-12__daf7fddc57__6a2507ece9",
-"team_run":"2026-12-12T1441Z__c331abb68c__8d38fdd9d5"
+"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
+"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
 },
 "player":{
 "id":"3064440",
@@ -60,12 +60,12 @@
 "proj_war":[
 -2.1,
 0.7,
-3.9
+4.1
 ],
 "proj_gp":[
-39,
-61,
-72
+40,
+62,
+73
 ],
 "proj_ppg":17.1,
 "min":527,
@@ -73,24 +73,21 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.3916,
-"injury":{
-"status":"Out",
-"return_date":"2026-12-16"
-},
+"p65":0.4322,
+"injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0003,
-"team_3":0.0007,
-"any":0.001
+"team_1":0.0001,
+"team_2":0.0006,
+"team_3":0.0006,
+"any":0.0013
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0015,
-"team_2":0.0033,
-"any":0.0048
+"team_1":0.0022,
+"team_2":0.0036,
+"any":0.0058
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0074,
-"any":0.0074
+"team_1":0.0088,
+"any":0.0088
 },
-"mip":0.0004
+"mip":0.0009
 },
 "stocks100":2.2,
 "team_drtg":117.7,
@@ -113,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":83,
-"usage100":78,
+"ts":84,
+"usage100":79,
 "ft_pct":71,
-"fg3a_rate":53,
+"fg3a_rate":52,
 "fta_rate":66,
 "ast100":38,
 "tov100":78,
-"dreb100":28,
-"oreb100":11,
+"dreb100":29,
+"oreb100":10,
 "blk100":44,
-"stl100":34
+"stl100":33
 },
 "team_name":"Kings",
 "team_color":"#5A2D81",
@@ -200,7 +197,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2023,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2022,
@@ -232,7 +229,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2026,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2025,
@@ -252,7 +249,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2020,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2019,
@@ -284,7 +281,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2025,
-"similarity":40,
+"similarity":39,
 "seasons":[
 {
 "season":2024,
@@ -336,7 +333,7 @@
 "id":"3134907",
 "name":"Kyle Kuzma",
 "season":2026,
-"similarity":25,
+"similarity":24,
 "seasons":[
 {
 "season":2025,
@@ -348,7 +345,7 @@
 },
 {
 "season":2027,
-"war":-0.0
+"war":-0.1
 }
 ]
 }

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-12T14:43:08.967140+00:00",
+"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-12__daf7fddc57__6a2507ece9",
-"team_run":"2026-12-12T1441Z__c331abb68c__8d38fdd9d5"
+"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
+"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
 },
 "player":{
 "id":"5149115",
@@ -63,8 +63,8 @@
 4.0
 ],
 "proj_gp":[
-52,
-73,
+53,
+74,
 82
 ],
 "proj_ppg":7.9,
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0037,
+"roy":0.0034,
 "all_rookie":{
-"team_1":0.1518,
-"team_2":0.3333,
-"any":0.4851
+"team_1":0.1498,
+"team_2":0.3318,
+"any":0.4816
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0039,
-"any":0.0039
+"team_1":0.0036,
+"any":0.0036
 },
 "mip":0.0
 },
@@ -111,16 +111,16 @@
 "returning":false,
 "percentiles":{
 "ts":50,
-"usage100":12,
-"ft_pct":28,
-"fg3a_rate":68,
-"fta_rate":46,
-"ast100":6,
-"tov100":3,
+"usage100":13,
+"ft_pct":29,
+"fg3a_rate":67,
+"fta_rate":47,
+"ast100":5,
+"tov100":2,
 "dreb100":33,
 "oreb100":88,
-"blk100":56,
-"stl100":81
+"blk100":57,
+"stl100":82
 },
 "team_name":"Raptors",
 "team_color":"#CE1141",
@@ -162,7 +162,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2020,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2019,
@@ -194,7 +194,7 @@
 "id":"4683689",
 "name":"Jordan Walsh",
 "season":2026,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2025,
@@ -214,7 +214,7 @@
 "id":"4395630",
 "name":"Devin Vassell",
 "season":2021,
-"similarity":40,
+"similarity":39,
 "seasons":[
 {
 "season":2021,
@@ -242,7 +242,7 @@
 "id":"3062679",
 "name":"Josh Hart",
 "season":2018,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2018,

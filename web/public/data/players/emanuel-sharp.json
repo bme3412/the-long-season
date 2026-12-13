@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-12T14:43:08.967140+00:00",
+"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-12__daf7fddc57__6a2507ece9",
-"team_run":"2026-12-12T1441Z__c331abb68c__8d38fdd9d5"
+"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
+"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
 },
 "player":{
 "id":"5106058",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 52,
-73,
+74,
 82
 ],
 "proj_ppg":5.9,
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0003,
+"roy":0.0004,
 "all_rookie":{
-"team_1":0.0219,
-"team_2":0.1135,
-"any":0.1354
+"team_1":0.021,
+"team_2":0.1055,
+"any":0.1265
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0002,
-"any":0.0002
+"team_1":0.0001,
+"any":0.0001
 },
 "mip":0.0
 },
@@ -115,10 +115,10 @@
 "ft_pct":94,
 "fg3a_rate":91,
 "fta_rate":7,
-"ast100":10,
+"ast100":9,
 "tov100":21,
 "dreb100":3,
-"oreb100":8,
+"oreb100":7,
 "blk100":30,
 "stl100":84
 },
@@ -130,7 +130,7 @@
 "id":"4432811",
 "name":"Josh Green",
 "season":2025,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2024,
@@ -154,7 +154,7 @@
 "id":"4711297",
 "name":"Justin Edwards",
 "season":2025,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2025,
@@ -166,7 +166,7 @@
 },
 {
 "season":2027,
-"war":-0.1
+"war":-0.2
 }
 ]
 },
@@ -174,7 +174,7 @@
 "id":"4897262",
 "name":"Will Richard",
 "season":2026,
-"similarity":25,
+"similarity":24,
 "seasons":[
 {
 "season":2026,
@@ -234,7 +234,7 @@
 },
 {
 "season":2027,
-"war":0.9
+"war":1.0
 }
 ]
 },

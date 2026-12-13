@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-12T14:43:08.967140+00:00",
+"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-12__daf7fddc57__6a2507ece9",
-"team_run":"2026-12-12T1441Z__c331abb68c__8d38fdd9d5"
+"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
+"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
 },
 "player":{
 "id":"4432170",
@@ -63,7 +63,7 @@
 2.5
 ],
 "proj_gp":[
-51,
+52,
 73,
 81
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0002,
-"any":0.0002
+"team_1":0.0006,
+"any":0.0006
 },
 "mip":0.0
 },
@@ -110,16 +110,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":90,
-"usage100":46,
+"ts":89,
+"usage100":47,
 "ft_pct":14,
-"fg3a_rate":8,
-"fta_rate":43,
+"fg3a_rate":9,
+"fta_rate":44,
 "ast100":50,
 "tov100":69,
-"dreb100":78,
+"dreb100":79,
 "oreb100":90,
-"blk100":93,
+"blk100":94,
 "stl100":96
 },
 "team_name":"Clippers",
@@ -161,7 +161,7 @@
 "id":"3999",
 "name":"James Johnson",
 "season":2015,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2015,
@@ -189,7 +189,7 @@
 "id":"4278562",
 "name":"Paul Reed",
 "season":2024,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2023,

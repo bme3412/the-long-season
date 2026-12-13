@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-12T14:43:08.967140+00:00",
+"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-12__daf7fddc57__6a2507ece9",
-"team_run":"2026-12-12T1441Z__c331abb68c__8d38fdd9d5"
+"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
+"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
 },
 "player":{
 "id":"4684272",
@@ -60,10 +60,10 @@
 "proj_war":[
 -1.0,
 1.9,
-5.3
+5.2
 ],
 "proj_gp":[
-57,
+58,
 76,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.816,
+"p65":0.8087,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0019,
-"team_3":0.0034,
-"any":0.0054
+"team_1":0.0003,
+"team_2":0.0011,
+"team_3":0.0039,
+"any":0.0053
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0072,
-"team_2":0.0125,
-"any":0.0197
+"team_1":0.006,
+"team_2":0.0107,
+"any":0.0167
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0219,
-"any":0.0219
+"team_1":0.0214,
+"any":0.0214
 },
-"mip":0.002
+"mip":0.0018
 },
 "stocks100":2.1,
 "team_drtg":112.6,
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":20,
+"ts":19,
 "usage100":28,
-"ft_pct":33,
+"ft_pct":34,
 "fg3a_rate":88,
 "fta_rate":47,
-"ast100":28,
+"ast100":27,
 "tov100":12,
-"dreb100":21,
-"oreb100":44,
+"dreb100":20,
+"oreb100":45,
 "blk100":12,
-"stl100":64
+"stl100":65
 },
 "team_name":"Raptors",
 "team_color":"#CE1141",
@@ -171,7 +171,7 @@
 "id":"4602025",
 "name":"Sion James",
 "season":2026,
-"similarity":58,
+"similarity":57,
 "seasons":[
 {
 "season":2026,
@@ -187,7 +187,7 @@
 "id":"3062679",
 "name":"Josh Hart",
 "season":2019,
-"similarity":56,
+"similarity":55,
 "seasons":[
 {
 "season":2018,
@@ -239,7 +239,7 @@
 "id":"4397020",
 "name":"Luguentz Dort",
 "season":2023,
-"similarity":52,
+"similarity":51,
 "seasons":[
 {
 "season":2022,
@@ -271,7 +271,7 @@
 "id":"2581018",
 "name":"Kentavious Caldwell-Pope",
 "season":2015,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2015,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-12T14:43:08.967140+00:00",
+"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-12__daf7fddc57__6a2507ece9",
-"team_run":"2026-12-12T1441Z__c331abb68c__8d38fdd9d5"
+"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
+"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
 },
 "player":{
 "id":"4433134",
@@ -58,36 +58,36 @@
 "impact_season":2.5,
 "war":1.4,
 "proj_war":[
-1.6,
+1.5,
 4.7,
-8.9
+9.0
 ],
 "proj_gp":[
 41,
 63,
 74
 ],
-"proj_ppg":23.5,
+"proj_ppg":23.4,
 "min":601,
 "games_left":59,
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.4544,
+"p65":0.4687,
 "injury":null,
 "awards":{
-"mvp":0.0015,
+"mvp":0.0017,
 "all_nba":{
-"team_1":0.0214,
-"team_2":0.0648,
-"team_3":0.08,
-"any":0.1662
+"team_1":0.0234,
+"team_2":0.0686,
+"team_3":0.0821,
+"any":0.1741
 },
-"dpoy":0.0006,
+"dpoy":0.0004,
 "all_def":{
-"team_1":0.1073,
-"team_2":0.1295,
-"any":0.2368
+"team_1":0.1163,
+"team_2":0.1264,
+"any":0.2427
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.4015,
-"any":0.4015
+"team_1":0.3986,
+"any":0.3986
 },
-"mip":0.0325
+"mip":0.0344
 },
 "stocks100":4.0,
 "team_drtg":112.6,
@@ -110,14 +110,14 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":46,
+"ts":47,
 "usage100":99,
 "ft_pct":31,
 "fg3a_rate":13,
-"fta_rate":54,
+"fta_rate":55,
 "ast100":83,
-"tov100":82,
-"dreb100":55,
+"tov100":81,
+"dreb100":56,
 "oreb100":69,
 "blk100":83,
 "stl100":84
@@ -161,7 +161,7 @@
 "id":"4593803",
 "name":"Jalen Williams",
 "season":2025,
-"similarity":24,
+"similarity":23,
 "seasons":[
 {
 "season":2024,
@@ -185,7 +185,7 @@
 "id":"4566434",
 "name":"Franz Wagner",
 "season":2025,
-"similarity":24,
+"similarity":23,
 "seasons":[
 {
 "season":2024,
@@ -201,7 +201,7 @@
 },
 {
 "season":2027,
-"war":1.3
+"war":1.4
 }
 ]
 },
@@ -209,7 +209,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2022,
-"similarity":23,
+"similarity":22,
 "seasons":[
 {
 "season":2021,
@@ -241,7 +241,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2017,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2016,
@@ -273,7 +273,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2019,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2018,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-12T14:43:08.967140+00:00",
+"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-12__daf7fddc57__6a2507ece9",
-"team_run":"2026-12-12T1441Z__c331abb68c__8d38fdd9d5"
+"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
+"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
 },
 "player":{
 "id":"4396909",
@@ -58,9 +58,9 @@
 "impact_season":-3.3,
 "war":-0.2,
 "proj_war":[
--3.6,
+-3.7,
 -0.6,
-2.2
+2.1
 ],
 "proj_gp":[
 47,
@@ -73,7 +73,7 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6067,
+"p65":0.602,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -85,9 +85,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0032,
-"team_2":0.0051,
-"any":0.0083
+"team_1":0.0028,
+"team_2":0.0056,
+"any":0.0084
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0048,
-"any":0.0048
+"team_1":0.0044,
+"any":0.0044
 },
 "mip":0.0001
 },
@@ -110,16 +110,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":12,
-"usage100":46,
+"ts":11,
+"usage100":47,
 "ft_pct":66,
 "fg3a_rate":66,
 "fta_rate":62,
-"ast100":42,
+"ast100":41,
 "tov100":34,
-"dreb100":32,
+"dreb100":31,
 "oreb100":25,
-"blk100":37,
+"blk100":38,
 "stl100":27
 },
 "team_name":"Pacers",
@@ -167,7 +167,7 @@
 "id":"2999547",
 "name":"Gary Harris",
 "season":2021,
-"similarity":61,
+"similarity":60,
 "seasons":[
 {
 "season":2020,
@@ -227,7 +227,7 @@
 "id":"2581190",
 "name":"Josh Richardson",
 "season":2020,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2019,
@@ -259,7 +259,7 @@
 "id":"3190",
 "name":"Marco Belinelli",
 "season":2016,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2015,
@@ -291,7 +291,7 @@
 "id":"3155526",
 "name":"Dillon Brooks",
 "season":2023,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2022,
@@ -323,7 +323,7 @@
 "id":"6619",
 "name":"Terrence Ross",
 "season":2022,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2021,

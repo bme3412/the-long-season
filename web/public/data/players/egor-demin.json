@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-12T14:43:08.967140+00:00",
+"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-12__daf7fddc57__6a2507ece9",
-"team_run":"2026-12-12T1441Z__c331abb68c__8d38fdd9d5"
+"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
+"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
 },
 "player":{
 "id":"5175643",
@@ -73,7 +73,7 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.0011,
+"p65":0.0005,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0003,
-"any":0.0003
+"team_1":0.001,
+"any":0.001
 },
 "mip":0.0
 },
@@ -111,16 +111,16 @@
 "returning":true,
 "percentiles":{
 "ts":10,
-"usage100":78,
-"ft_pct":75,
-"fg3a_rate":84,
+"usage100":79,
+"ft_pct":76,
+"fg3a_rate":85,
 "fta_rate":69,
 "ast100":71,
 "tov100":97,
 "dreb100":9,
-"oreb100":19,
+"oreb100":18,
 "blk100":30,
-"stl100":68
+"stl100":69
 },
 "team_name":"Nets",
 "team_color":"#000000",
@@ -137,7 +137,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2022,
-"similarity":27,
+"similarity":26,
 "seasons":[
 {
 "season":2022,
@@ -165,7 +165,7 @@
 "id":"4683027",
 "name":"Theo Maledon",
 "season":2021,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2021,
@@ -233,7 +233,7 @@
 "id":"4432166",
 "name":"Cade Cunningham",
 "season":2022,
-"similarity":15,
+"similarity":14,
 "seasons":[
 {
 "season":2022,
@@ -261,7 +261,7 @@
 "id":"5279130",
 "name":"Nolan Traore",
 "season":2026,
-"similarity":15,
+"similarity":14,
 "seasons":[
 {
 "season":2026,

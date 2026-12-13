@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-12T14:43:08.967140+00:00",
+"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-12__daf7fddc57__6a2507ece9",
-"team_run":"2026-12-12T1441Z__c331abb68c__8d38fdd9d5"
+"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
+"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
 },
 "player":{
 "id":"4222252",
@@ -58,12 +58,12 @@
 "impact_season":-0.2,
 "war":1.0,
 "proj_war":[
-0.4,
+0.3,
 3.0,
-6.1
+6.2
 ],
 "proj_gp":[
-58,
+57,
 76,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.6709,
+"p65":0.685,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0013,
-"team_3":0.0023,
-"any":0.0036
+"team_1":0.0001,
+"team_2":0.0009,
+"team_3":0.0027,
+"any":0.0037
 },
-"dpoy":0.0001,
+"dpoy":0.0002,
 "all_def":{
-"team_1":0.0053,
-"team_2":0.0139,
-"any":0.0192
+"team_1":0.0064,
+"team_2":0.0118,
+"any":0.0182
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0148,
-"any":0.0148
+"team_1":0.0155,
+"any":0.0155
 },
-"mip":0.0
+"mip":0.0002
 },
 "stocks100":2.6,
 "team_drtg":110.5,
@@ -119,8 +119,8 @@
 "tov100":69,
 "dreb100":99,
 "oreb100":91,
-"blk100":56,
-"stl100":58
+"blk100":57,
+"stl100":57
 },
 "team_name":"Thunder",
 "team_color":"#007AC1",
@@ -179,7 +179,7 @@
 "id":"3444",
 "name":"Kosta Koufos",
 "season":2018,
-"similarity":26,
+"similarity":25,
 "seasons":[
 {
 "season":2017,
@@ -247,7 +247,7 @@
 "id":"2016",
 "name":"Zaza Pachulia",
 "season":2015,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2015,
@@ -275,7 +275,7 @@
 "id":"3102530",
 "name":"Jusuf Nurkic",
 "season":2026,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2025,
@@ -287,7 +287,7 @@
 },
 {
 "season":2027,
-"war":0.4
+"war":0.5
 }
 ]
 },

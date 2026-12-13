@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-12T14:43:08.967140+00:00",
+"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-12__daf7fddc57__6a2507ece9",
-"team_run":"2026-12-12T1441Z__c331abb68c__8d38fdd9d5"
+"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
+"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
 },
 "player":{
 "id":"4592691",
@@ -58,7 +58,7 @@
 "impact_season":-1.0,
 "war":0.3,
 "proj_war":[
--1.5,
+-1.6,
 1.0,
 3.9
 ],
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.5248,
+"p65":0.5164,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0005,
-"team_3":0.0022,
-"any":0.0027
+"team_1":0.0001,
+"team_2":0.0008,
+"team_3":0.001,
+"any":0.0019
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0067,
-"team_2":0.012,
-"any":0.0187
+"team_1":0.0078,
+"team_2":0.0144,
+"any":0.0222
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0083,
-"any":0.0083
+"team_1":0.0088,
+"any":0.0088
 },
-"mip":0.0001
+"mip":0.0002
 },
 "stocks100":3.5,
 "team_drtg":110.6,
@@ -114,12 +114,12 @@
 "usage100":2,
 "ft_pct":7,
 "fg3a_rate":48,
-"fta_rate":37,
+"fta_rate":36,
 "ast100":34,
-"tov100":18,
-"dreb100":28,
+"tov100":19,
+"dreb100":29,
 "oreb100":79,
-"blk100":64,
+"blk100":63,
 "stl100":87
 },
 "team_name":"Lakers",
@@ -155,7 +155,7 @@
 "id":"4606840",
 "name":"Jamir Watkins",
 "season":2026,
-"similarity":69,
+"similarity":68,
 "seasons":[
 {
 "season":2026,
@@ -199,7 +199,7 @@
 "id":"4431736",
 "name":"Toumani Camara",
 "season":2025,
-"similarity":64,
+"similarity":63,
 "seasons":[
 {
 "season":2024,
@@ -215,7 +215,7 @@
 },
 {
 "season":2027,
-"war":1.0
+"war":1.1
 }
 ]
 },
@@ -223,7 +223,7 @@
 "id":"6591",
 "name":"Maurice Harkless",
 "season":2020,
-"similarity":60,
+"similarity":59,
 "seasons":[
 {
 "season":2019,
@@ -267,7 +267,7 @@
 "id":"4594326",
 "name":"Kris Murray",
 "season":2026,
-"similarity":57,
+"similarity":56,
 "seasons":[
 {
 "season":2025,
@@ -279,7 +279,7 @@
 },
 {
 "season":2027,
-"war":1.0
+"war":1.1
 }
 ]
 }

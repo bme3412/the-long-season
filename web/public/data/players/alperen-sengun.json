@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-12T14:43:08.967140+00:00",
+"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-12__daf7fddc57__6a2507ece9",
-"team_run":"2026-12-12T1441Z__c331abb68c__8d38fdd9d5"
+"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
+"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
 },
 "player":{
 "id":"4871144",
@@ -60,10 +60,10 @@
 "proj_war":[
 3.2,
 6.3,
-9.9
+10.0
 ],
 "proj_gp":[
-48,
+49,
 70,
 79
 ],
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6181,
+"p65":0.6141,
 "injury":null,
 "awards":{
-"mvp":0.008,
+"mvp":0.0085,
 "all_nba":{
-"team_1":0.1082,
-"team_2":0.219,
-"team_3":0.1472,
-"any":0.4744
+"team_1":0.1025,
+"team_2":0.203,
+"team_3":0.1527,
+"any":0.4582
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0124,
-"team_2":0.0218,
-"any":0.0342
+"team_1":0.0134,
+"team_2":0.0229,
+"any":0.0363
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.7345,
-"any":0.7345
+"team_1":0.7109,
+"any":0.7109
 },
-"mip":0.0256
+"mip":0.0282
 },
 "stocks100":2.4,
 "team_drtg":110.6,
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":81,
+"ts":82,
 "usage100":88,
 "ft_pct":29,
 "fg3a_rate":13,
@@ -225,7 +225,7 @@
 "id":"3032977",
 "name":"Giannis Antetokounmpo",
 "season":2021,
-"similarity":22,
+"similarity":21,
 "seasons":[
 {
 "season":2020,
@@ -257,7 +257,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2020,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2019,
@@ -289,7 +289,7 @@
 "id":"4065648",
 "name":"Jayson Tatum",
 "season":2024,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2023,
@@ -317,7 +317,7 @@
 "id":"4701230",
 "name":"Jalen Johnson",
 "season":2026,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2025,
@@ -329,7 +329,7 @@
 },
 {
 "season":2027,
-"war":0.7
+"war":0.6
 }
 ]
 }
