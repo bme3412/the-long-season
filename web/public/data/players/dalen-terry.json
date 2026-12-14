@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
+"forecast_ts":"2026-12-14T05:00:51.607397+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
-"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
+"run_id":"2026-12-14__8f6d35d73c__6a2507ece9",
+"team_run":"2026-12-14T0458Z__ef04a4b63d__8d38fdd9d5"
 },
 "player":{
 "id":"4433159",
@@ -63,15 +63,15 @@
 0.4
 ],
 "proj_gp":[
-2,
+3,
 20,
 46
 ],
 "proj_ppg":1.8,
 "min":11,
-"games_left":58,
-"max_gp":58,
-"can_miss":-7,
+"games_left":57,
+"max_gp":57,
+"can_miss":-8,
 "ineligible_65":true,
 "p65":0.0,
 "injury":null,
@@ -103,7 +103,7 @@
 "mip":0.0
 },
 "stocks100":4.3,
-"team_drtg":110.5,
+"team_drtg":110.4,
 "d_ppg":-2.6,
 "d_impact":-8.4,
 "bench_share":1.0,
@@ -114,7 +114,7 @@
 "usage100":52,
 "fg3a_rate":26,
 "fta_rate":0,
-"ast100":50,
+"ast100":49,
 "tov100":100,
 "dreb100":100,
 "oreb100":0,

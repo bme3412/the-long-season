@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
+"forecast_ts":"2026-12-14T05:00:51.607397+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
-"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
+"run_id":"2026-12-14__8f6d35d73c__6a2507ece9",
+"team_run":"2026-12-14T0458Z__ef04a4b63d__8d38fdd9d5"
 },
 "player":{
 "id":"4845374",
@@ -63,7 +63,7 @@
 0.6
 ],
 "proj_gp":[
-33,
+32,
 54,
 72
 ],
@@ -115,12 +115,12 @@
 "ft_pct":77,
 "fg3a_rate":95,
 "fta_rate":8,
-"ast100":61,
+"ast100":60,
 "tov100":7,
 "dreb100":7,
-"oreb100":16,
+"oreb100":17,
 "blk100":30,
-"stl100":27
+"stl100":28
 },
 "team_name":"Wizards",
 "team_color":"#002B5C",

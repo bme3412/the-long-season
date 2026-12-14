@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
+"forecast_ts":"2026-12-14T05:00:51.607397+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
-"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
+"run_id":"2026-12-14__8f6d35d73c__6a2507ece9",
+"team_run":"2026-12-14T0458Z__ef04a4b63d__8d38fdd9d5"
 },
 "player":{
 "id":"3992",
@@ -60,11 +60,11 @@
 "proj_war":[
 1.6,
 4.3,
-7.8
+7.9
 ],
 "proj_gp":[
-48,
-70,
+47,
+69,
 79
 ],
 "proj_ppg":19.1,
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6698,
+"p65":0.6559,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0003,
 "all_nba":{
-"team_1":0.0051,
-"team_2":0.024,
-"team_3":0.0499,
-"any":0.079
+"team_1":0.006,
+"team_2":0.0263,
+"team_3":0.0485,
+"any":0.0808
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.003,
-"team_2":0.006,
-"any":0.009
+"team_1":0.0045,
+"team_2":0.0042,
+"any":0.0087
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1227,
-"any":0.1227
+"team_1":0.1267,
+"any":0.1267
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":1.8,
 "team_drtg":116.1,
@@ -112,14 +112,14 @@
 "percentiles":{
 "ts":61,
 "usage100":77,
-"ft_pct":87,
-"fg3a_rate":69,
+"ft_pct":88,
+"fg3a_rate":68,
 "fta_rate":89,
 "ast100":89,
-"tov100":89,
-"dreb100":48,
+"tov100":88,
+"dreb100":47,
 "oreb100":7,
-"blk100":38,
+"blk100":37,
 "stl100":20
 },
 "team_name":"Cavaliers",
@@ -203,7 +203,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2020,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2019,
@@ -231,7 +231,7 @@
 "id":"272",
 "name":"Manu Ginobili",
 "season":2015,
-"similarity":21,
+"similarity":20,
 "seasons":[
 {
 "season":2015,
@@ -279,7 +279,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2021,
-"similarity":15,
+"similarity":14,
 "seasons":[
 {
 "season":2020,

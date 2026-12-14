@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
+"forecast_ts":"2026-12-14T05:00:51.607397+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
-"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
+"run_id":"2026-12-14__8f6d35d73c__6a2507ece9",
+"team_run":"2026-12-14T0458Z__ef04a4b63d__8d38fdd9d5"
 },
 "player":{
 "id":"4065733",
@@ -63,7 +63,7 @@
 7.4
 ],
 "proj_gp":[
-37,
+39,
 56,
 65
 ],
@@ -73,7 +73,7 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.1063,
+"p65":0.1117,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-03"
@@ -81,16 +81,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0006,
-"team_2":0.0033,
-"team_3":0.0103,
-"any":0.0142
+"team_1":0.0007,
+"team_2":0.0037,
+"team_3":0.009,
+"any":0.0134
 },
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0008,
-"team_2":0.0018,
-"any":0.0026
+"team_2":0.0015,
+"any":0.0023
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0697,
-"any":0.0697
+"team_1":0.0686,
+"any":0.0686
 },
 "mip":0.0
 },
@@ -113,17 +113,17 @@
 "rookie":false,
 "returning":false,
 "percentiles":{
-"ts":46,
-"usage100":96,
+"ts":47,
+"usage100":97,
 "ft_pct":93,
-"fg3a_rate":34,
+"fg3a_rate":35,
 "fta_rate":40,
 "ast100":85,
-"tov100":87,
-"dreb100":27,
+"tov100":86,
+"dreb100":26,
 "oreb100":18,
 "blk100":12,
-"stl100":57
+"stl100":58
 },
 "team_name":"Grizzlies",
 "team_color":"#5D76A9",
@@ -176,7 +176,7 @@
 "id":"3983",
 "name":"Tyreke Evans",
 "season":2018,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2017,
@@ -196,7 +196,7 @@
 "id":"6442",
 "name":"Kyrie Irving",
 "season":2022,
-"similarity":46,
+"similarity":45,
 "seasons":[
 {
 "season":2021,
@@ -224,7 +224,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2026,
-"similarity":43,
+"similarity":42,
 "seasons":[
 {
 "season":2025,
@@ -244,7 +244,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2020,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2019,

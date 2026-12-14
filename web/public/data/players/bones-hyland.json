@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
+"forecast_ts":"2026-12-14T05:00:51.607397+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
-"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
+"run_id":"2026-12-14__8f6d35d73c__6a2507ece9",
+"team_run":"2026-12-14T0458Z__ef04a4b63d__8d38fdd9d5"
 },
 "player":{
 "id":"4592492",
@@ -58,12 +58,12 @@
 "impact_season":7.8,
 "war":1.6,
 "proj_war":[
-2.6,
+2.5,
 4.9,
-7.8
+7.7
 ],
 "proj_gp":[
-55,
+54,
 74,
 82
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0735,
-"any":0.0735
+"team_1":0.0744,
+"any":0.0744
 },
 "mip":0.0
 },
@@ -111,10 +111,10 @@
 "returning":true,
 "percentiles":{
 "ts":85,
-"usage100":90,
-"ft_pct":59,
+"usage100":89,
+"ft_pct":58,
 "fg3a_rate":84,
-"fta_rate":31,
+"fta_rate":32,
 "ast100":89,
 "tov100":80,
 "dreb100":20,
@@ -161,7 +161,7 @@
 "id":"3975",
 "name":"Stephen Curry",
 "season":2017,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2016,
@@ -193,7 +193,7 @@
 "id":"6442",
 "name":"Kyrie Irving",
 "season":2018,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2017,
@@ -253,7 +253,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2017,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2016,

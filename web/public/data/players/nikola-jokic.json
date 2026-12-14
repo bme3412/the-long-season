@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
+"forecast_ts":"2026-12-14T05:00:51.607397+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
-"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
+"run_id":"2026-12-14__8f6d35d73c__6a2507ece9",
+"team_run":"2026-12-14T0458Z__ef04a4b63d__8d38fdd9d5"
 },
 "player":{
 "id":"3112335",
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8099,
+"p65":0.8094,
 "injury":null,
 "awards":{
-"mvp":0.0445,
+"mvp":0.0402,
 "all_nba":{
-"team_1":0.5201,
-"team_2":0.2288,
-"team_3":0.0475,
-"any":0.7964
+"team_1":0.5212,
+"team_2":0.2305,
+"team_3":0.0454,
+"any":0.7971
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0293,
-"team_2":0.0462,
-"any":0.0755
+"team_1":0.0291,
+"team_2":0.0465,
+"any":0.0756
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.8933,
-"any":0.8933
+"team_1":0.8972,
+"any":0.8972
 },
 "mip":0.0
 },
@@ -111,16 +111,16 @@
 "returning":true,
 "percentiles":{
 "ts":76,
-"usage100":88,
-"ft_pct":89,
+"usage100":87,
+"ft_pct":90,
 "fg3a_rate":17,
 "fta_rate":53,
 "ast100":98,
-"tov100":95,
+"tov100":94,
 "dreb100":96,
-"oreb100":69,
+"oreb100":70,
 "blk100":63,
-"stl100":74
+"stl100":73
 },
 "team_name":"Nuggets",
 "team_color":"#0E2240",
@@ -229,7 +229,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2022,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2021,
@@ -261,7 +261,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2021,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2020,
@@ -313,7 +313,7 @@
 },
 {
 "season":2027,
-"war":0.0
+"war":-0.1
 }
 ]
 },
@@ -341,7 +341,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2021,
-"similarity":6,
+"similarity":5,
 "seasons":[
 {
 "season":2020,

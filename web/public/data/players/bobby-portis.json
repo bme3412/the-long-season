@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
+"forecast_ts":"2026-12-14T05:00:51.607397+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
-"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
+"run_id":"2026-12-14__8f6d35d73c__6a2507ece9",
+"team_run":"2026-12-14T0458Z__ef04a4b63d__8d38fdd9d5"
 },
 "player":{
 "id":"3064482",
@@ -63,8 +63,8 @@
 3.9
 ],
 "proj_gp":[
-53,
-73,
+54,
+74,
 82
 ],
 "proj_ppg":7.4,
@@ -97,22 +97,22 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0043,
-"any":0.0043
+"team_1":0.0028,
+"any":0.0028
 },
 "mip":0.0
 },
 "stocks100":2.5,
-"team_drtg":112.9,
+"team_drtg":112.8,
 "d_ppg":-5.9,
 "d_impact":-1.6,
 "bench_share":0.88,
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":11,
+"ts":12,
 "usage100":53,
-"ft_pct":64,
+"ft_pct":63,
 "fg3a_rate":67,
 "fta_rate":6,
 "ast100":18,
@@ -120,7 +120,7 @@
 "dreb100":97,
 "oreb100":63,
 "blk100":53,
-"stl100":57
+"stl100":58
 },
 "team_name":"Heat",
 "team_color":"#98002E",
@@ -305,7 +305,7 @@
 "id":"3005",
 "name":"Rudy Gay",
 "season":2021,
-"similarity":29,
+"similarity":28,
 "seasons":[
 {
 "season":2020,
@@ -329,7 +329,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2025,
-"similarity":28,
+"similarity":27,
 "seasons":[
 {
 "season":2024,

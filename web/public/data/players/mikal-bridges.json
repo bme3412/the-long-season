@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
+"forecast_ts":"2026-12-14T05:00:51.607397+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
-"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
+"run_id":"2026-12-14__8f6d35d73c__6a2507ece9",
+"team_run":"2026-12-14T0458Z__ef04a4b63d__8d38fdd9d5"
 },
 "player":{
 "id":"3147657",
@@ -63,7 +63,7 @@
 6.0
 ],
 "proj_gp":[
-57,
+58,
 76,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.5963,
+"p65":0.6006,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0003,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0027,
-"team_3":0.0063,
-"any":0.0092
+"team_1":0.0005,
+"team_2":0.0023,
+"team_3":0.007,
+"any":0.0098
 },
-"dpoy":0.0003,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0155,
-"team_2":0.0278,
-"any":0.0433
+"team_1":0.0173,
+"team_2":0.0297,
+"any":0.047
 },
 "roy":0.0,
 "all_rookie":{
@@ -112,13 +112,13 @@
 "percentiles":{
 "ts":19,
 "usage100":35,
-"ft_pct":20,
-"fg3a_rate":46,
+"ft_pct":21,
+"fg3a_rate":45,
 "fta_rate":2,
-"ast100":54,
+"ast100":55,
 "tov100":27,
 "dreb100":31,
-"oreb100":39,
+"oreb100":40,
 "blk100":63,
 "stl100":65
 },
@@ -211,7 +211,7 @@
 "id":"4032",
 "name":"Wesley Matthews",
 "season":2018,
-"similarity":56,
+"similarity":55,
 "seasons":[
 {
 "season":2017,
@@ -295,7 +295,7 @@
 "id":"6468",
 "name":"Iman Shumpert",
 "season":2019,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2018,

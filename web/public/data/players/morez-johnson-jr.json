@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
+"forecast_ts":"2026-12-14T05:00:51.607397+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
-"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
+"run_id":"2026-12-14__8f6d35d73c__6a2507ece9",
+"team_run":"2026-12-14T0458Z__ef04a4b63d__8d38fdd9d5"
 },
 "player":{
 "id":"4873153",
@@ -59,12 +59,12 @@
 "war":-0.3,
 "proj_war":[
 -3.0,
--0.7,
-1.3
+-0.8,
+1.2
 ],
 "proj_gp":[
-51,
-73,
+52,
+72,
 81
 ],
 "proj_ppg":6.9,
@@ -89,11 +89,11 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0008,
+"roy":0.0007,
 "all_rookie":{
-"team_1":0.0252,
-"team_2":0.1113,
-"any":0.1365
+"team_1":0.0235,
+"team_2":0.1053,
+"any":0.1288
 },
 "smoy":0.0,
 "all_star":{
@@ -111,16 +111,16 @@
 "returning":false,
 "percentiles":{
 "ts":11,
-"usage100":49,
-"ft_pct":44,
+"usage100":48,
+"ft_pct":43,
 "fg3a_rate":15,
 "fta_rate":60,
 "ast100":41,
-"tov100":71,
-"dreb100":70,
+"tov100":72,
+"dreb100":71,
 "oreb100":88,
-"blk100":22,
-"stl100":57
+"blk100":23,
+"stl100":58
 },
 "team_name":"Mavericks",
 "team_color":"#00538C",
@@ -130,7 +130,7 @@
 "id":"4610139",
 "name":"Jeremy Sochan",
 "season":2023,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2023,
@@ -234,7 +234,7 @@
 "id":"5104155",
 "name":"Bilal Coulibaly",
 "season":2025,
-"similarity":27,
+"similarity":26,
 "seasons":[
 {
 "season":2024,

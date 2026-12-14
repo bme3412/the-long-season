@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
+"forecast_ts":"2026-12-14T05:00:51.607397+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
-"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
+"run_id":"2026-12-14__8f6d35d73c__6a2507ece9",
+"team_run":"2026-12-14T0458Z__ef04a4b63d__8d38fdd9d5"
 },
 "player":{
 "id":"4433137",
@@ -59,11 +59,11 @@
 "war":0.7,
 "proj_war":[
 -0.0,
-1.9,
-4.5
+2.0,
+4.6
 ],
 "proj_gp":[
-44,
+45,
 68,
 78
 ],
@@ -73,7 +73,7 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.0051,
+"p65":0.0063,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -86,8 +86,8 @@
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0,
-"team_2":0.0,
-"any":0.0
+"team_2":0.0001,
+"any":0.0001
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0,
+"smoy":0.0001,
 "all_star":{
-"team_1":0.0088,
-"any":0.0088
+"team_1":0.0099,
+"any":0.0099
 },
 "mip":0.0
 },
@@ -111,15 +111,15 @@
 "returning":true,
 "percentiles":{
 "ts":96,
-"usage100":13,
-"ft_pct":48,
+"usage100":14,
+"ft_pct":46,
 "fg3a_rate":86,
-"fta_rate":35,
+"fta_rate":36,
 "ast100":25,
 "tov100":7,
 "dreb100":18,
 "oreb100":34,
-"blk100":22,
+"blk100":23,
 "stl100":78
 },
 "team_name":"Lakers",
@@ -161,7 +161,7 @@
 "id":"4397688",
 "name":"Trey Murphy III",
 "season":2023,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2022,
@@ -309,7 +309,7 @@
 },
 {
 "season":2027,
-"war":-0.0
+"war":-0.2
 }
 ]
 },
@@ -317,7 +317,7 @@
 "id":"4578893",
 "name":"Vit Krejci",
 "season":2025,
-"similarity":23,
+"similarity":22,
 "seasons":[
 {
 "season":2024,

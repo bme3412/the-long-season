@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
+"forecast_ts":"2026-12-14T05:00:51.607397+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
-"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
+"run_id":"2026-12-14__8f6d35d73c__6a2507ece9",
+"team_run":"2026-12-14T0458Z__ef04a4b63d__8d38fdd9d5"
 },
 "player":{
 "id":"4348700",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0023,
-"any":0.0023
+"team_1":0.0019,
+"any":0.0019
 },
 "mip":0.0
 },
@@ -110,13 +110,13 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":79,
+"ts":78,
 "usage100":7,
-"ft_pct":7,
+"ft_pct":8,
 "fg3a_rate":6,
 "fta_rate":87,
 "ast100":11,
-"tov100":38,
+"tov100":39,
 "dreb100":91,
 "oreb100":91,
 "blk100":97,
@@ -173,7 +173,7 @@
 "id":"3914285",
 "name":"Drew Eubanks",
 "season":2024,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2023,
@@ -253,7 +253,7 @@
 "id":"6592",
 "name":"John Henson",
 "season":2017,
-"similarity":39,
+"similarity":38,
 "seasons":[
 {
 "season":2016,
@@ -281,7 +281,7 @@
 "id":"4017837",
 "name":"Ivica Zubac",
 "season":2023,
-"similarity":34,
+"similarity":33,
 "seasons":[
 {
 "season":2022,
@@ -305,7 +305,7 @@
 },
 {
 "season":2027,
-"war":-0.5
+"war":-0.4
 }
 ]
 },
@@ -313,7 +313,7 @@
 "id":"6427",
 "name":"Bismack Biyombo",
 "season":2018,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2017,

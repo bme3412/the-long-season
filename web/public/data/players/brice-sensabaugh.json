@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
+"forecast_ts":"2026-12-14T05:00:51.607397+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
-"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
+"run_id":"2026-12-14__8f6d35d73c__6a2507ece9",
+"team_run":"2026-12-14T0458Z__ef04a4b63d__8d38fdd9d5"
 },
 "player":{
 "id":"5105839",
@@ -59,8 +59,8 @@
 "war":0.3,
 "proj_war":[
 -1.5,
-0.9,
-3.4
+0.8,
+3.5
 ],
 "proj_gp":[
 58,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.003,
-"any":0.003
+"team_1":0.0036,
+"any":0.0036
 },
 "mip":0.0
 },
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":71,
+"ts":72,
 "usage100":77,
 "ft_pct":60,
 "fg3a_rate":64,
 "fta_rate":13,
 "ast100":47,
-"tov100":71,
-"dreb100":65,
-"oreb100":30,
-"blk100":44,
-"stl100":27
+"tov100":72,
+"dreb100":66,
+"oreb100":29,
+"blk100":43,
+"stl100":28
 },
 "team_name":"Jazz",
 "team_color":"#002B5C",
@@ -205,7 +205,7 @@
 "id":"4683747",
 "name":"Jaylon Tyson",
 "season":2026,
-"similarity":52,
+"similarity":51,
 "seasons":[
 {
 "season":2025,
@@ -257,7 +257,7 @@
 "id":"4433287",
 "name":"Brandon Miller",
 "season":2026,
-"similarity":46,
+"similarity":45,
 "seasons":[
 {
 "season":2025,

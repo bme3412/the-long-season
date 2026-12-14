@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
+"forecast_ts":"2026-12-14T05:00:51.607397+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
-"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
+"run_id":"2026-12-14__8f6d35d73c__6a2507ece9",
+"team_run":"2026-12-14T0458Z__ef04a4b63d__8d38fdd9d5"
 },
 "player":{
 "id":"2995706",
@@ -60,10 +60,10 @@
 "proj_war":[
 -1.3,
 0.3,
-2.1
+2.0
 ],
 "proj_gp":[
-45,
+44,
 64,
 78
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0009,
-"any":0.0009
+"team_1":0.0008,
+"any":0.0008
 },
 "mip":0.0
 },
@@ -241,7 +241,7 @@
 "id":"3005",
 "name":"Rudy Gay",
 "season":2020,
-"similarity":33,
+"similarity":32,
 "seasons":[
 {
 "season":2019,
@@ -269,7 +269,7 @@
 "id":"3194",
 "name":"Wilson Chandler",
 "season":2017,
-"similarity":31,
+"similarity":30,
 "seasons":[
 {
 "season":2017,
@@ -293,7 +293,7 @@
 "id":"2167",
 "name":"Boris Diaw",
 "season":2015,
-"similarity":31,
+"similarity":30,
 "seasons":[
 {
 "season":2015,

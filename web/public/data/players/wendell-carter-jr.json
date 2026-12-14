@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
+"forecast_ts":"2026-12-14T05:00:51.607397+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
-"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
+"run_id":"2026-12-14__8f6d35d73c__6a2507ece9",
+"team_run":"2026-12-14T0458Z__ef04a4b63d__8d38fdd9d5"
 },
 "player":{
 "id":"4277847",
@@ -78,15 +78,15 @@
 "awards":{
 "mvp":0.0001,
 "all_nba":{
-"team_1":0.0004,
-"team_2":0.0023,
-"team_3":0.0093,
-"any":0.012
+"team_1":0.0005,
+"team_2":0.0026,
+"team_3":0.0082,
+"any":0.0113
 },
-"dpoy":0.0001,
+"dpoy":0.0003,
 "all_def":{
-"team_1":0.0169,
-"team_2":0.0289,
+"team_1":0.0166,
+"team_2":0.0292,
 "any":0.0458
 },
 "roy":0.0,
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0427,
-"any":0.0427
+"team_1":0.0419,
+"any":0.0419
 },
-"mip":0.001
+"mip":0.0009
 },
 "stocks100":2.7,
 "team_drtg":111.1,
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":90,
+"ts":91,
 "usage100":21,
-"ft_pct":33,
+"ft_pct":34,
 "fg3a_rate":23,
 "fta_rate":91,
 "ast100":9,
 "tov100":34,
 "dreb100":87,
 "oreb100":83,
-"blk100":71,
-"stl100":33
+"blk100":72,
+"stl100":34
 },
 "team_name":"Magic",
 "team_color":"#0077C0",
@@ -179,7 +179,7 @@
 "id":"2531367",
 "name":"Dwight Powell",
 "season":2020,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2019,
@@ -223,7 +223,7 @@
 },
 {
 "season":2027,
-"war":0.4
+"war":0.3
 }
 ]
 },
@@ -279,7 +279,7 @@
 "id":"2579258",
 "name":"Cody Zeller",
 "season":2019,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2018,

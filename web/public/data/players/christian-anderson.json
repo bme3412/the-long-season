@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
+"forecast_ts":"2026-12-14T05:00:51.607397+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
-"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
+"run_id":"2026-12-14__8f6d35d73c__6a2507ece9",
+"team_run":"2026-12-14T0458Z__ef04a4b63d__8d38fdd9d5"
 },
 "player":{
 "id":"5060701",
@@ -63,8 +63,8 @@
 2.2
 ],
 "proj_gp":[
-51,
-72,
+52,
+73,
 81
 ],
 "proj_ppg":6.6,
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0007,
+"roy":0.0005,
 "all_rookie":{
-"team_1":0.0296,
-"team_2":0.1381,
-"any":0.1677
+"team_1":0.0293,
+"team_2":0.1396,
+"any":0.1689
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0008,
-"any":0.0008
+"team_1":0.0004,
+"any":0.0004
 },
 "mip":0.0
 },
@@ -110,17 +110,17 @@
 "rookie":true,
 "returning":false,
 "percentiles":{
-"ts":41,
+"ts":43,
 "usage100":61,
 "ft_pct":97,
 "fg3a_rate":83,
 "fta_rate":5,
 "ast100":81,
-"tov100":89,
-"dreb100":5,
-"oreb100":67,
-"blk100":44,
-"stl100":33
+"tov100":88,
+"dreb100":4,
+"oreb100":68,
+"blk100":43,
+"stl100":34
 },
 "team_name":"Hornets",
 "team_color":"#1D1160",
@@ -130,7 +130,7 @@
 "id":"4432107",
 "name":"Marcus Sasser",
 "season":2024,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2024,
@@ -154,7 +154,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2021,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2020,
@@ -186,7 +186,7 @@
 "id":"4845374",
 "name":"Bub Carrington",
 "season":2026,
-"similarity":27,
+"similarity":26,
 "seasons":[
 {
 "season":2025,

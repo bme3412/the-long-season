@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
+"forecast_ts":"2026-12-14T05:00:51.607397+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
-"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
+"run_id":"2026-12-14__8f6d35d73c__6a2507ece9",
+"team_run":"2026-12-14T0458Z__ef04a4b63d__8d38fdd9d5"
 },
 "player":{
 "id":"4278078",
@@ -58,13 +58,13 @@
 "impact_season":-0.9,
 "war":0.3,
 "proj_war":[
--1.8,
+-1.7,
 0.9,
 3.8
 ],
 "proj_gp":[
 48,
-70,
+69,
 79
 ],
 "proj_ppg":12.7,
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6313,
+"p65":0.6165,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0012,
-"team_3":0.0026,
-"any":0.0038
+"team_1":0.0001,
+"team_2":0.0008,
+"team_3":0.0024,
+"any":0.0033
 },
-"dpoy":0.0,
+"dpoy":0.0002,
 "all_def":{
-"team_1":0.006,
-"team_2":0.0104,
-"any":0.0164
+"team_1":0.0056,
+"team_2":0.01,
+"any":0.0156
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0124,
-"any":0.0124
+"team_1":0.0119,
+"any":0.0119
 },
-"mip":0.0001
+"mip":0.0005
 },
 "stocks100":2.4,
 "team_drtg":110.9,
@@ -112,15 +112,15 @@
 "percentiles":{
 "ts":53,
 "usage100":51,
-"ft_pct":43,
+"ft_pct":42,
 "fg3a_rate":76,
-"fta_rate":56,
+"fta_rate":54,
 "ast100":3,
-"tov100":38,
-"dreb100":76,
+"tov100":39,
+"dreb100":77,
 "oreb100":63,
-"blk100":71,
-"stl100":16
+"blk100":72,
+"stl100":15
 },
 "team_name":"Mavericks",
 "team_color":"#00538C",
@@ -233,7 +233,7 @@
 "id":"4066268",
 "name":"Duop Reath",
 "season":2024,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2024,
@@ -257,7 +257,7 @@
 "id":"2327577",
 "name":"JaMychal Green",
 "season":2021,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2020,
@@ -281,7 +281,7 @@
 "id":"2579321",
 "name":"James Ennis III",
 "season":2020,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2019,
@@ -305,7 +305,7 @@
 "id":"4017844",
 "name":"Guerschon Yabusele",
 "season":2025,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2025,

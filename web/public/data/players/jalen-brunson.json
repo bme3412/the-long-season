@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
+"forecast_ts":"2026-12-14T05:00:51.607397+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
-"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
+"run_id":"2026-12-14__8f6d35d73c__6a2507ece9",
+"team_run":"2026-12-14T0458Z__ef04a4b63d__8d38fdd9d5"
 },
 "player":{
 "id":"3934672",
@@ -58,7 +58,7 @@
 "impact_season":1.9,
 "war":2.2,
 "proj_war":[
-3.1,
+3.0,
 6.3,
 10.0
 ],
@@ -73,21 +73,24 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8227,
-"injury":null,
-"awards":{
-"mvp":0.0059,
-"all_nba":{
-"team_1":0.2289,
-"team_2":0.3347,
-"team_3":0.1583,
-"any":0.7219
+"p65":0.8249,
+"injury":{
+"status":"Day-To-Day",
+"return_date":"2026-12-14"
 },
-"dpoy":0.0,
+"awards":{
+"mvp":0.0072,
+"all_nba":{
+"team_1":0.2365,
+"team_2":0.3413,
+"team_3":0.1479,
+"any":0.7257
+},
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0159,
-"team_2":0.0308,
-"any":0.0467
+"team_1":0.0192,
+"team_2":0.0328,
+"any":0.052
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.8079,
-"any":0.8079
+"team_1":0.8146,
+"any":0.8146
 },
-"mip":0.0006
+"mip":0.0009
 },
 "stocks100":1.6,
 "team_drtg":109.0,
@@ -114,7 +117,7 @@
 "usage100":97,
 "ft_pct":60,
 "fg3a_rate":26,
-"fta_rate":59,
+"fta_rate":57,
 "ast100":87,
 "tov100":55,
 "dreb100":9,
@@ -179,7 +182,7 @@
 "id":"3074752",
 "name":"Terry Rozier",
 "season":2024,
-"similarity":44,
+"similarity":43,
 "seasons":[
 {
 "season":2023,
@@ -231,7 +234,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2019,
-"similarity":40,
+"similarity":39,
 "seasons":[
 {
 "season":2018,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
+"forecast_ts":"2026-12-14T05:00:51.607397+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
-"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
+"run_id":"2026-12-14__8f6d35d73c__6a2507ece9",
+"team_run":"2026-12-14T0458Z__ef04a4b63d__8d38fdd9d5"
 },
 "player":{
 "id":"4601023",
@@ -60,10 +60,10 @@
 "proj_war":[
 -3.1,
 -0.7,
-1.5
+1.4
 ],
 "proj_gp":[
-46,
+45,
 69,
 79
 ],
@@ -73,7 +73,7 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.0299,
+"p65":0.0338,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -86,8 +86,8 @@
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0,
-"team_2":0.0,
-"any":0.0
+"team_2":0.0004,
+"any":0.0004
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0009,
-"any":0.0009
+"team_1":0.0011,
+"any":0.0011
 },
 "mip":0.0
 },
@@ -110,16 +110,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":39,
-"usage100":9,
+"ts":40,
+"usage100":8,
 "ft_pct":1,
 "fg3a_rate":0,
 "fta_rate":94,
-"ast100":73,
-"tov100":59,
+"ast100":72,
+"tov100":57,
 "dreb100":69,
 "oreb100":72,
-"blk100":68,
+"blk100":69,
 "stl100":20
 },
 "team_name":"Suns",
@@ -279,7 +279,7 @@
 "id":"3078284",
 "name":"Noah Vonleh",
 "season":2017,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2016,

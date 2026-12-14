@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-13T05:36:49.002108+00:00",
+"forecast_ts":"2026-12-14T05:00:51.607397+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-13__cae0fc7c85__6a2507ece9",
-"team_run":"2026-12-13T0534Z__74fb5f6c3f__8d38fdd9d5"
+"run_id":"2026-12-14__8f6d35d73c__6a2507ece9",
+"team_run":"2026-12-14T0458Z__ef04a4b63d__8d38fdd9d5"
 },
 "player":{
 "id":"4066211",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0026,
-"any":0.0026
+"team_1":0.0025,
+"any":0.0025
 },
 "mip":0.0
 },
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":92,
+"ts":93,
 "usage100":9,
 "ft_pct":61,
 "fg3a_rate":5,
-"fta_rate":62,
+"fta_rate":61,
 "ast100":17,
-"tov100":25,
+"tov100":24,
 "dreb100":96,
-"oreb100":98,
+"oreb100":97,
 "blk100":97,
-"stl100":57
+"stl100":58
 },
 "team_name":"Trail Blazers",
 "team_color":"#E03A3E",
@@ -179,7 +179,7 @@
 "id":"4257",
 "name":"Derrick Favors",
 "season":2021,
-"similarity":78,
+"similarity":77,
 "seasons":[
 {
 "season":2020,
@@ -199,7 +199,7 @@
 "id":"3102529",
 "name":"Clint Capela",
 "season":2023,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2022,
@@ -231,7 +231,7 @@
 "id":"4397424",
 "name":"Neemias Queta",
 "season":2026,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2025,
@@ -283,7 +283,7 @@
 "id":"3242",
 "name":"Brandan Wright",
 "season":2015,
-"similarity":26,
+"similarity":25,
 "seasons":[
 {
 "season":2015,
@@ -307,7 +307,7 @@
 "id":"2580913",
 "name":"Dewayne Dedmon",
 "season":2017,
-"similarity":25,
+"similarity":24,
 "seasons":[
 {
 "season":2016,
