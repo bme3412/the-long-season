@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-14T05:00:51.607397+00:00",
+"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-14__8f6d35d73c__6a2507ece9",
-"team_run":"2026-12-14T0458Z__ef04a4b63d__8d38fdd9d5"
+"run_id":"2026-12-15__afc2dced00__6a2507ece9",
+"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
 },
 "player":{
 "id":"5023693",
@@ -63,7 +63,7 @@
 2.4
 ],
 "proj_gp":[
-54,
+53,
 73,
 81
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0011,
-"any":0.0011
+"team_1":0.0009,
+"any":0.0009
 },
 "mip":0.0
 },
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":40,
+"ts":39,
 "usage100":33,
 "ft_pct":20,
-"fg3a_rate":57,
+"fg3a_rate":56,
 "fta_rate":18,
-"ast100":60,
-"tov100":19,
-"dreb100":34,
+"ast100":61,
+"tov100":18,
+"dreb100":33,
 "oreb100":34,
 "blk100":5,
-"stl100":6
+"stl100":7
 },
 "team_name":"Cavaliers",
 "team_color":"#860038",
@@ -137,7 +137,7 @@
 "id":"3057187",
 "name":"Sterling Brown",
 "season":2019,
-"similarity":67,
+"similarity":65,
 "seasons":[
 {
 "season":2018,
@@ -169,7 +169,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2022,
-"similarity":62,
+"similarity":60,
 "seasons":[
 {
 "season":2021,
@@ -201,7 +201,7 @@
 "id":"4397018",
 "name":"Ochai Agbaji",
 "season":2023,
-"similarity":57,
+"similarity":55,
 "seasons":[
 {
 "season":2023,
@@ -225,7 +225,7 @@
 "id":"4066372",
 "name":"Kevin Huerter",
 "season":2022,
-"similarity":56,
+"similarity":54,
 "seasons":[
 {
 "season":2021,
@@ -257,7 +257,7 @@
 "id":"4683750",
 "name":"Jordan Hawkins",
 "season":2024,
-"similarity":52,
+"similarity":50,
 "seasons":[
 {
 "season":2024,
@@ -281,7 +281,7 @@
 "id":"5112087",
 "name":"Jaylen Wells",
 "season":2025,
-"similarity":51,
+"similarity":49,
 "seasons":[
 {
 "season":2025,

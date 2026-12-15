@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-14T05:00:51.607397+00:00",
+"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-14__8f6d35d73c__6a2507ece9",
-"team_run":"2026-12-14T0458Z__ef04a4b63d__8d38fdd9d5"
+"run_id":"2026-12-15__afc2dced00__6a2507ece9",
+"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
 },
 "player":{
 "id":"4398207",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0004,
-"any":0.0004
+"team_1":0.0006,
+"any":0.0006
 },
 "mip":0.0
 },
@@ -110,16 +110,16 @@
 "rookie":false,
 "returning":false,
 "percentiles":{
-"ts":78,
+"ts":79,
 "usage100":10,
 "ft_pct":23,
 "fg3a_rate":30,
 "fta_rate":91,
-"ast100":51,
-"tov100":34,
-"dreb100":73,
+"ast100":50,
+"tov100":35,
+"dreb100":72,
 "oreb100":81,
-"blk100":94,
+"blk100":95,
 "stl100":94
 },
 "team_name":"Pacers",
@@ -143,7 +143,7 @@
 "id":"2993874",
 "name":"Kyle Anderson",
 "season":2018,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2017,
@@ -175,7 +175,7 @@
 "id":"2531367",
 "name":"Dwight Powell",
 "season":2017,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2016,
@@ -207,7 +207,7 @@
 "id":"2534781",
 "name":"Gorgui Dieng",
 "season":2020,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2019,
@@ -235,7 +235,7 @@
 "id":"3999",
 "name":"James Johnson",
 "season":2015,
-"similarity":11,
+"similarity":10,
 "seasons":[
 {
 "season":2015,
@@ -263,7 +263,7 @@
 "id":"2490620",
 "name":"Robert Covington",
 "season":2019,
-"similarity":8,
+"similarity":7,
 "seasons":[
 {
 "season":2018,
@@ -295,7 +295,7 @@
 "id":"2580913",
 "name":"Dewayne Dedmon",
 "season":2019,
-"similarity":8,
+"similarity":7,
 "seasons":[
 {
 "season":2018,

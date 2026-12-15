@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-14T05:00:51.607397+00:00",
+"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-14__8f6d35d73c__6a2507ece9",
-"team_run":"2026-12-14T0458Z__ef04a4b63d__8d38fdd9d5"
+"run_id":"2026-12-15__afc2dced00__6a2507ece9",
+"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
 },
 "player":{
 "id":"4702352",
@@ -58,12 +58,12 @@
 "impact_season":-1.9,
 "war":-0.2,
 "proj_war":[
--2.1,
+-2.0,
 -0.4,
 1.2
 ],
 "proj_gp":[
-53,
+52,
 73,
 81
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0006,
-"any":0.0006
+"team_1":0.0003,
+"any":0.0003
 },
 "mip":0.0
 },
@@ -110,15 +110,15 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":28,
-"usage100":28,
+"ts":27,
+"usage100":29,
 "ft_pct":97,
-"fg3a_rate":81,
+"fg3a_rate":80,
 "fta_rate":22,
-"ast100":53,
+"ast100":52,
 "tov100":43,
 "dreb100":26,
-"oreb100":29,
+"oreb100":30,
 "blk100":12,
 "stl100":65
 },
@@ -137,7 +137,7 @@
 "id":"3893016",
 "name":"Cedi Osman",
 "season":2020,
-"similarity":70,
+"similarity":69,
 "seasons":[
 {
 "season":2019,
@@ -169,7 +169,7 @@
 "id":"3133602",
 "name":"Svi Mykhailiuk",
 "season":2021,
-"similarity":69,
+"similarity":68,
 "seasons":[
 {
 "season":2020,
@@ -201,7 +201,7 @@
 "id":"4431736",
 "name":"Toumani Camara",
 "season":2026,
-"similarity":53,
+"similarity":52,
 "seasons":[
 {
 "season":2025,
@@ -221,7 +221,7 @@
 "id":"4397179",
 "name":"Tyrese Martin",
 "season":2025,
-"similarity":52,
+"similarity":50,
 "seasons":[
 {
 "season":2025,
@@ -237,7 +237,7 @@
 "id":"2990962",
 "name":"Taurean Prince",
 "season":2019,
-"similarity":51,
+"similarity":49,
 "seasons":[
 {
 "season":2018,
@@ -269,7 +269,7 @@
 "id":"2528794",
 "name":"Joe Harris",
 "season":2017,
-"similarity":48,
+"similarity":46,
 "seasons":[
 {
 "season":2016,

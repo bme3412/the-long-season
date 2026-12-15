@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-14T05:00:51.607397+00:00",
+"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-14__8f6d35d73c__6a2507ece9",
-"team_run":"2026-12-14T0458Z__ef04a4b63d__8d38fdd9d5"
+"run_id":"2026-12-15__afc2dced00__6a2507ece9",
+"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
 },
 "player":{
 "id":"4683021",
@@ -58,13 +58,13 @@
 "impact_season":3.2,
 "war":1.8,
 "proj_war":[
-2.2,
+2.3,
 5.1,
 8.7
 ],
 "proj_gp":[
 48,
-70,
+69,
 79
 ],
 "proj_ppg":24.3,
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6376,
+"p65":0.626,
 "injury":null,
 "awards":{
-"mvp":0.0022,
+"mvp":0.0027,
 "all_nba":{
-"team_1":0.0482,
-"team_2":0.1473,
-"team_3":0.1488,
-"any":0.3443
+"team_1":0.0459,
+"team_2":0.1446,
+"team_3":0.1408,
+"any":0.3313
 },
 "dpoy":0.0006,
 "all_def":{
-"team_1":0.0145,
-"team_2":0.0327,
-"any":0.0472
+"team_1":0.0185,
+"team_2":0.0324,
+"any":0.0509
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.5054,
-"any":0.5054
+"team_1":0.4938,
+"any":0.4938
 },
-"mip":0.0112
+"mip":0.0087
 },
 "stocks100":2.3,
 "team_drtg":108.9,
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":69,
+"ts":70,
 "usage100":95,
 "ft_pct":23,
 "fg3a_rate":29,
 "fta_rate":96,
 "ast100":90,
 "tov100":98,
-"dreb100":83,
-"oreb100":45,
+"dreb100":84,
+"oreb100":44,
 "blk100":43,
-"stl100":52
+"stl100":50
 },
 "team_name":"Trail Blazers",
 "team_color":"#E03A3E",
@@ -167,7 +167,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2016,
-"similarity":41,
+"similarity":39,
 "seasons":[
 {
 "season":2015,
@@ -199,7 +199,7 @@
 "id":"4066457",
 "name":"Austin Reaves",
 "season":2026,
-"similarity":21,
+"similarity":19,
 "seasons":[
 {
 "season":2025,
@@ -219,7 +219,7 @@
 "id":"4701230",
 "name":"Jalen Johnson",
 "season":2026,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2025,
@@ -239,7 +239,7 @@
 "id":"4249",
 "name":"Gordon Hayward",
 "season":2015,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2015,
@@ -267,7 +267,7 @@
 "id":"4065648",
 "name":"Jayson Tatum",
 "season":2023,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2022,
@@ -299,7 +299,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2021,
-"similarity":16,
+"similarity":14,
 "seasons":[
 {
 "season":2020,

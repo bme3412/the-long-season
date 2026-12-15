@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-14T05:00:51.607397+00:00",
+"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-14__8f6d35d73c__6a2507ece9",
-"team_run":"2026-12-14T0458Z__ef04a4b63d__8d38fdd9d5"
+"run_id":"2026-12-15__afc2dced00__6a2507ece9",
+"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
 },
 "player":{
 "id":"4431679",
@@ -58,22 +58,22 @@
 "impact_season":-1.5,
 "war":0.2,
 "proj_war":[
--1.4,
+-1.3,
 0.6,
 2.9
 ],
 "proj_gp":[
-45,
+44,
 68,
 78
 ],
-"proj_ppg":8.6,
+"proj_ppg":8.7,
 "min":484,
 "games_left":58,
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.0001,
+"p65":0.0002,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -112,12 +112,12 @@
 "percentiles":{
 "ts":26,
 "usage100":42,
-"ft_pct":12,
-"fg3a_rate":12,
+"ft_pct":11,
+"fg3a_rate":11,
 "fta_rate":72,
 "ast100":7,
 "tov100":24,
-"dreb100":69,
+"dreb100":68,
 "oreb100":84,
 "blk100":76,
 "stl100":73
@@ -167,7 +167,7 @@
 "id":"2534781",
 "name":"Gorgui Dieng",
 "season":2018,
-"similarity":61,
+"similarity":60,
 "seasons":[
 {
 "season":2017,
@@ -199,7 +199,7 @@
 "id":"6461",
 "name":"Markieff Morris",
 "season":2017,
-"similarity":56,
+"similarity":54,
 "seasons":[
 {
 "season":2016,
@@ -231,7 +231,7 @@
 "id":"2578240",
 "name":"Khem Birch",
 "season":2021,
-"similarity":54,
+"similarity":52,
 "seasons":[
 {
 "season":2020,
@@ -255,7 +255,7 @@
 "id":"4270",
 "name":"Trevor Booker",
 "season":2015,
-"similarity":50,
+"similarity":48,
 "seasons":[
 {
 "season":2015,
@@ -279,7 +279,7 @@
 "id":"3005",
 "name":"Rudy Gay",
 "season":2016,
-"similarity":43,
+"similarity":42,
 "seasons":[
 {
 "season":2015,
@@ -311,7 +311,7 @@
 "id":"4257",
 "name":"Derrick Favors",
 "season":2017,
-"similarity":41,
+"similarity":39,
 "seasons":[
 {
 "season":2016,

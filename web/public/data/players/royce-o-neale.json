@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-14T05:00:51.607397+00:00",
+"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-14__8f6d35d73c__6a2507ece9",
-"team_run":"2026-12-14T0458Z__ef04a4b63d__8d38fdd9d5"
+"run_id":"2026-12-15__afc2dced00__6a2507ece9",
+"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
 },
 "player":{
 "id":"2583632",
@@ -63,15 +63,15 @@
 3.4
 ],
 "proj_gp":[
-31,
+30,
 54,
-73
+72
 ],
 "proj_ppg":6.0,
 "min":350,
-"games_left":59,
-"max_gp":69,
-"can_miss":4,
+"games_left":58,
+"max_gp":68,
+"can_miss":3,
 "ineligible_65":false,
 "p65":0.0,
 "injury":null,
@@ -97,13 +97,13 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0008,
-"any":0.0008
+"team_1":0.0003,
+"any":0.0003
 },
 "mip":0.0
 },
 "stocks100":1.6,
-"team_drtg":113.8,
+"team_drtg":113.4,
 "d_ppg":-5.0,
 "d_impact":-2.1,
 "bench_share":1.0,
@@ -112,13 +112,13 @@
 "percentiles":{
 "ts":18,
 "usage100":6,
-"ft_pct":82,
+"ft_pct":81,
 "fg3a_rate":100,
 "fta_rate":7,
-"ast100":4,
-"tov100":10,
+"ast100":5,
+"tov100":8,
 "dreb100":57,
-"oreb100":29,
+"oreb100":30,
 "blk100":12,
 "stl100":28
 },
@@ -185,7 +185,7 @@
 "id":"3033",
 "name":"P.J. Tucker",
 "season":2018,
-"similarity":49,
+"similarity":47,
 "seasons":[
 {
 "season":2017,
@@ -217,7 +217,7 @@
 "id":"4032",
 "name":"Wesley Matthews",
 "season":2021,
-"similarity":48,
+"similarity":46,
 "seasons":[
 {
 "season":2020,
@@ -245,7 +245,7 @@
 "id":"2528779",
 "name":"Reggie Bullock Jr.",
 "season":2022,
-"similarity":46,
+"similarity":45,
 "seasons":[
 {
 "season":2021,
@@ -269,7 +269,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2022,
-"similarity":43,
+"similarity":41,
 "seasons":[
 {
 "season":2021,
@@ -293,7 +293,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2024,
-"similarity":40,
+"similarity":39,
 "seasons":[
 {
 "season":2023,
@@ -313,7 +313,7 @@
 "id":"2444",
 "name":"JR Smith",
 "season":2018,
-"similarity":39,
+"similarity":37,
 "seasons":[
 {
 "season":2017,
@@ -335,16 +335,6 @@
 }
 ],
 "game_log":[
-{
-"date":"2026-10-26",
-"opp":"WAS",
-"min":7.0,
-"pts":0.0,
-"reb":0.0,
-"ast":1.0,
-"pm":-1.0,
-"dnp":false
-},
 {
 "date":"2026-10-28",
 "opp":"DET",
@@ -528,6 +518,16 @@
 {
 "date":"2026-12-12",
 "opp":"WAS",
+"min":0.0,
+"pts":0.0,
+"reb":0.0,
+"ast":0.0,
+"pm":0.0,
+"dnp":true
+},
+{
+"date":"2026-12-14",
+"opp":"TOR",
 "min":0.0,
 "pts":0.0,
 "reb":0.0,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-14T05:00:51.607397+00:00",
+"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-14__8f6d35d73c__6a2507ece9",
-"team_run":"2026-12-14T0458Z__ef04a4b63d__8d38fdd9d5"
+"run_id":"2026-12-15__afc2dced00__6a2507ece9",
+"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
 },
 "player":{
 "id":"5093267",
@@ -59,38 +59,38 @@
 "war":0.3,
 "proj_war":[
 -1.5,
-0.7,
+0.8,
 3.3
 ],
 "proj_gp":[
-44,
-67,
-77
+43,
+66,
+76
 ],
 "proj_ppg":9.8,
 "min":470,
-"games_left":58,
-"max_gp":75,
-"can_miss":10,
+"games_left":57,
+"max_gp":74,
+"can_miss":9,
 "ineligible_65":false,
-"p65":0.0456,
+"p65":0.0286,
 "injury":{
-"status":"Out",
-"return_date":"2026-12-14"
+"status":"Day-To-Day",
+"return_date":"2026-12-16"
 },
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
+"team_1":0.0,
 "team_2":0.0,
 "team_3":0.0,
-"any":0.0001
+"any":0.0
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0007,
-"team_2":0.0028,
-"any":0.0035
+"team_1":0.0008,
+"team_2":0.0011,
+"any":0.0019
 },
 "roy":0.0,
 "all_rookie":{
@@ -98,30 +98,30 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0001,
+"smoy":0.0,
 "all_star":{
 "team_1":0.0027,
 "any":0.0027
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":5.1,
-"team_drtg":112.7,
+"team_drtg":112.9,
 "d_ppg":1.5,
 "d_impact":-1.9,
 "bench_share":0.6,
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":43,
+"ts":42,
 "usage100":55,
 "ft_pct":56,
 "fg3a_rate":16,
 "fta_rate":83,
 "ast100":27,
-"tov100":74,
-"dreb100":64,
-"oreb100":81,
+"tov100":73,
+"dreb100":63,
+"oreb100":80,
 "blk100":91,
 "stl100":95
 },
@@ -140,7 +140,7 @@
 "id":"2991280",
 "name":"Nerlens Noel",
 "season":2016,
-"similarity":39,
+"similarity":38,
 "seasons":[
 {
 "season":2015,
@@ -172,7 +172,7 @@
 "id":"5104155",
 "name":"Bilal Coulibaly",
 "season":2026,
-"similarity":27,
+"similarity":25,
 "seasons":[
 {
 "season":2025,
@@ -184,7 +184,7 @@
 },
 {
 "season":2027,
-"war":-0.1
+"war":-0.4
 }
 ]
 },
@@ -192,7 +192,7 @@
 "id":"4683771",
 "name":"Ronald Holland II",
 "season":2026,
-"similarity":19,
+"similarity":17,
 "seasons":[
 {
 "season":2025,
@@ -204,7 +204,7 @@
 },
 {
 "season":2027,
-"war":0.5
+"war":0.6
 }
 ]
 },
@@ -212,7 +212,7 @@
 "id":"3064291",
 "name":"Rondae Hollis Jefferson",
 "season":2017,
-"similarity":18,
+"similarity":17,
 "seasons":[
 {
 "season":2016,
@@ -244,7 +244,7 @@
 "id":"4684742",
 "name":"Ausar Thompson",
 "season":2024,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2024,
@@ -260,7 +260,7 @@
 },
 {
 "season":2027,
-"war":1.5
+"war":1.6
 }
 ]
 },
@@ -268,7 +268,7 @@
 "id":"4433192",
 "name":"Tari Eason",
 "season":2023,
-"similarity":17,
+"similarity":15,
 "seasons":[
 {
 "season":2023,
@@ -288,7 +288,7 @@
 },
 {
 "season":2027,
-"war":0.6
+"war":0.8
 }
 ]
 }

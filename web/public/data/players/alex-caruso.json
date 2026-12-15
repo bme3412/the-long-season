@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-14T05:00:51.607397+00:00",
+"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-14__8f6d35d73c__6a2507ece9",
-"team_run":"2026-12-14T0458Z__ef04a4b63d__8d38fdd9d5"
+"run_id":"2026-12-15__afc2dced00__6a2507ece9",
+"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
 },
 "player":{
 "id":"2991350",
@@ -59,11 +59,11 @@
 "war":1.2,
 "proj_war":[
 1.4,
-3.7,
+3.6,
 6.6
 ],
 "proj_gp":[
-40,
+38,
 63,
 75
 ],
@@ -73,7 +73,7 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.0092,
+"p65":0.0084,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -85,9 +85,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0003,
-"team_2":0.0011,
-"any":0.0014
+"team_1":0.0002,
+"team_2":0.0008,
+"any":0.001
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0001,
+"smoy":0.0,
 "all_star":{
-"team_1":0.0107,
-"any":0.0107
+"team_1":0.0102,
+"any":0.0102
 },
 "mip":0.0
 },
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":89,
-"usage100":31,
-"ft_pct":70,
+"ts":90,
+"usage100":32,
+"ft_pct":69,
 "fg3a_rate":81,
 "fta_rate":71,
-"ast100":71,
-"tov100":61,
+"ast100":70,
+"tov100":62,
 "dreb100":57,
 "oreb100":34,
 "blk100":76,
-"stl100":91
+"stl100":92
 },
 "team_name":"Thunder",
 "team_color":"#007AC1",
@@ -185,7 +185,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2026,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2025,
@@ -197,7 +197,7 @@
 },
 {
 "season":2027,
-"war":1.0
+"war":1.2
 }
 ]
 },
@@ -205,7 +205,7 @@
 "id":"3438",
 "name":"George Hill",
 "season":2020,
-"similarity":13,
+"similarity":11,
 "seasons":[
 {
 "season":2019,
@@ -233,7 +233,7 @@
 "id":"2386",
 "name":"Andre Iguodala",
 "season":2017,
-"similarity":12,
+"similarity":11,
 "seasons":[
 {
 "season":2016,
@@ -265,7 +265,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2024,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2023,
@@ -285,7 +285,7 @@
 },
 {
 "season":2027,
-"war":1.8
+"war":1.6
 }
 ]
 },
@@ -293,7 +293,7 @@
 "id":"3135045",
 "name":"Grayson Allen",
 "season":2026,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2025,
@@ -305,7 +305,7 @@
 },
 {
 "season":2027,
-"war":0.9
+"war":1.0
 }
 ]
 },
@@ -313,7 +313,7 @@
 "id":"3995",
 "name":"Jrue Holiday",
 "season":2021,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2020,

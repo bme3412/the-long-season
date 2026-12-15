@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-14T05:00:51.607397+00:00",
+"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-14__8f6d35d73c__6a2507ece9",
-"team_run":"2026-12-14T0458Z__ef04a4b63d__8d38fdd9d5"
+"run_id":"2026-12-15__afc2dced00__6a2507ece9",
+"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
 },
 "player":{
 "id":"5254165",
@@ -58,8 +58,8 @@
 "impact_season":-2.5,
 "war":0.0,
 "proj_war":[
--2.1,
-0.0,
+-2.0,
+0.1,
 2.3
 ],
 "proj_gp":[
@@ -67,7 +67,7 @@
 76,
 82
 ],
-"proj_ppg":9.4,
+"proj_ppg":9.5,
 "min":497,
 "games_left":58,
 "max_gp":70,
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0017,
+"roy":0.002,
 "all_rookie":{
-"team_1":0.0826,
-"team_2":0.2811,
-"any":0.3637
+"team_1":0.0864,
+"team_2":0.2663,
+"any":0.3527
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.001,
-"any":0.001
+"team_1":0.0011,
+"any":0.0011
 },
 "mip":0.0
 },
@@ -110,17 +110,17 @@
 "rookie":true,
 "returning":false,
 "percentiles":{
-"ts":24,
+"ts":23,
 "usage100":81,
-"ft_pct":90,
-"fg3a_rate":57,
+"ft_pct":91,
+"fg3a_rate":56,
 "fta_rate":98,
 "ast100":66,
-"tov100":80,
+"tov100":81,
 "dreb100":51,
 "oreb100":40,
 "blk100":5,
-"stl100":34
+"stl100":35
 },
 "team_name":"Clippers",
 "team_color":"#C8102E",
@@ -130,7 +130,7 @@
 "id":"4683634",
 "name":"Bennedict Mathurin",
 "season":2026,
-"similarity":25,
+"similarity":23,
 "seasons":[
 {
 "season":2025,
@@ -142,7 +142,7 @@
 },
 {
 "season":2027,
-"war":-0.7
+"war":-0.6
 }
 ]
 },
@@ -150,7 +150,7 @@
 "id":"4432573",
 "name":"Paolo Banchero",
 "season":2023,
-"similarity":18,
+"similarity":16,
 "seasons":[
 {
 "season":2023,
@@ -178,7 +178,7 @@
 "id":"4845367",
 "name":"Stephon Castle",
 "season":2025,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2025,
@@ -198,7 +198,7 @@
 "id":"4437244",
 "name":"Jalen Green",
 "season":2023,
-"similarity":16,
+"similarity":14,
 "seasons":[
 {
 "season":2022,
@@ -222,7 +222,7 @@
 },
 {
 "season":2027,
-"war":-1.0
+"war":-0.8
 }
 ]
 },
@@ -230,7 +230,7 @@
 "id":"2991281",
 "name":"Archie Goodwin",
 "season":2016,
-"similarity":12,
+"similarity":10,
 "seasons":[
 {
 "season":2015,
@@ -250,7 +250,7 @@
 "id":"4433247",
 "name":"Jonathan Kuminga",
 "season":2025,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2024,
@@ -266,7 +266,7 @@
 },
 {
 "season":2027,
-"war":1.1
+"war":0.8
 }
 ]
 }

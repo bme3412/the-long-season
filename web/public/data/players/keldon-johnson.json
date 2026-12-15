@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-14T05:00:51.607397+00:00",
+"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-14__8f6d35d73c__6a2507ece9",
-"team_run":"2026-12-14T0458Z__ef04a4b63d__8d38fdd9d5"
+"run_id":"2026-12-15__afc2dced00__6a2507ece9",
+"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
 },
 "player":{
 "id":"4395723",
@@ -59,11 +59,11 @@
 "war":0.3,
 "proj_war":[
 -1.1,
-0.7,
+0.8,
 2.8
 ],
 "proj_gp":[
-51,
+52,
 66,
 71
 ],
@@ -73,7 +73,7 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.0001,
+"p65":0.0004,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-01"
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0039,
-"any":0.0039
+"team_1":0.0059,
+"any":0.0059
 },
 "mip":0.0
 },
@@ -115,15 +115,15 @@
 "percentiles":{
 "ts":19,
 "usage100":33,
-"ft_pct":48,
-"fg3a_rate":20,
-"fta_rate":78,
-"ast100":53,
-"tov100":34,
-"dreb100":66,
+"ft_pct":47,
+"fg3a_rate":19,
+"fta_rate":79,
+"ast100":52,
+"tov100":35,
+"dreb100":65,
 "oreb100":81,
-"blk100":2,
-"stl100":34
+"blk100":1,
+"stl100":35
 },
 "team_name":"Spurs",
 "team_color":"#2F3B45",
@@ -176,7 +176,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2019,
-"similarity":45,
+"similarity":43,
 "seasons":[
 {
 "season":2018,
@@ -208,7 +208,7 @@
 "id":"4065670",
 "name":"Bruce Brown",
 "season":2024,
-"similarity":44,
+"similarity":42,
 "seasons":[
 {
 "season":2023,
@@ -232,7 +232,7 @@
 "id":"2579466",
 "name":"Jonathon Simmons",
 "season":2017,
-"similarity":42,
+"similarity":41,
 "seasons":[
 {
 "season":2016,
@@ -256,7 +256,7 @@
 "id":"4278594",
 "name":"Naji Marshall",
 "season":2023,
-"similarity":42,
+"similarity":40,
 "seasons":[
 {
 "season":2022,
@@ -280,7 +280,7 @@
 },
 {
 "season":2027,
-"war":0.4
+"war":0.3
 }
 ]
 },
@@ -288,7 +288,7 @@
 "id":"3993",
 "name":"Gerald Henderson",
 "season":2016,
-"similarity":38,
+"similarity":37,
 "seasons":[
 {
 "season":2015,
@@ -308,7 +308,7 @@
 "id":"6462",
 "name":"Marcus Morris Sr.",
 "season":2016,
-"similarity":38,
+"similarity":36,
 "seasons":[
 {
 "season":2015,

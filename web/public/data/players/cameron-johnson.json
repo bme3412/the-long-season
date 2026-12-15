@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-14T05:00:51.607397+00:00",
+"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-14__8f6d35d73c__6a2507ece9",
-"team_run":"2026-12-14T0458Z__ef04a4b63d__8d38fdd9d5"
+"run_id":"2026-12-15__afc2dced00__6a2507ece9",
+"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
 },
 "player":{
 "id":"3138196",
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.4722,
+"p65":0.4756,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0002,
 "team_2":0.0012,
-"team_3":0.0037,
-"any":0.0051
+"team_3":0.0022,
+"any":0.0036
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0024,
-"team_2":0.0025,
-"any":0.0049
+"team_1":0.0019,
+"team_2":0.0028,
+"any":0.0047
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0148,
-"any":0.0148
+"team_1":0.0124,
+"any":0.0124
 },
 "mip":0.0002
 },
@@ -110,15 +110,15 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":47,
+"ts":45,
 "usage100":50,
 "ft_pct":55,
-"fg3a_rate":77,
+"fg3a_rate":76,
 "fta_rate":32,
 "ast100":49,
-"tov100":39,
-"dreb100":24,
-"oreb100":25,
+"tov100":41,
+"dreb100":23,
+"oreb100":26,
 "blk100":12,
 "stl100":78
 },
@@ -173,7 +173,7 @@
 "id":"2581190",
 "name":"Josh Richardson",
 "season":2023,
-"similarity":63,
+"similarity":61,
 "seasons":[
 {
 "season":2022,
@@ -197,7 +197,7 @@
 "id":"3133603",
 "name":"Kelly Oubre Jr.",
 "season":2026,
-"similarity":57,
+"similarity":55,
 "seasons":[
 {
 "season":2025,
@@ -217,7 +217,7 @@
 "id":"4032",
 "name":"Wesley Matthews",
 "season":2018,
-"similarity":55,
+"similarity":54,
 "seasons":[
 {
 "season":2017,
@@ -249,7 +249,7 @@
 "id":"6588",
 "name":"Evan Fournier",
 "season":2022,
-"similarity":50,
+"similarity":48,
 "seasons":[
 {
 "season":2021,
@@ -273,7 +273,7 @@
 "id":"2581018",
 "name":"Kentavious Caldwell-Pope",
 "season":2022,
-"similarity":50,
+"similarity":48,
 "seasons":[
 {
 "season":2021,
@@ -305,7 +305,7 @@
 "id":"3201",
 "name":"Jared Dudley",
 "season":2017,
-"similarity":43,
+"similarity":41,
 "seasons":[
 {
 "season":2016,

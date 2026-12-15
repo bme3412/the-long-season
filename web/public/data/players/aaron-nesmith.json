@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-14T05:00:51.607397+00:00",
+"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-14__8f6d35d73c__6a2507ece9",
-"team_run":"2026-12-14T0458Z__ef04a4b63d__8d38fdd9d5"
+"run_id":"2026-12-15__afc2dced00__6a2507ece9",
+"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
 },
 "player":{
 "id":"4396909",
@@ -60,34 +60,34 @@
 "proj_war":[
 -3.0,
 -0.2,
-2.5
+2.6
 ],
 "proj_gp":[
-46,
-68,
+47,
+69,
 78
 ],
-"proj_ppg":12.2,
+"proj_ppg":12.1,
 "min":632,
 "games_left":57,
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.5847,
+"p65":0.5991,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
+"team_1":0.0003,
 "team_2":0.0002,
-"team_3":0.0001,
-"any":0.0003
+"team_3":0.0002,
+"any":0.0007
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0024,
-"team_2":0.0046,
-"any":0.007
+"team_1":0.0021,
+"team_2":0.0047,
+"any":0.0068
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0046,
-"any":0.0046
+"team_1":0.0059,
+"any":0.0059
 },
-"mip":0.0001
+"mip":0.0003
 },
 "stocks100":1.9,
 "team_drtg":112.4,
@@ -112,14 +112,14 @@
 "percentiles":{
 "ts":19,
 "usage100":50,
-"ft_pct":71,
+"ft_pct":70,
 "fg3a_rate":66,
-"fta_rate":70,
+"fta_rate":69,
 "ast100":41,
 "tov100":30,
-"dreb100":34,
-"oreb100":22,
-"blk100":37,
+"dreb100":33,
+"oreb100":21,
+"blk100":36,
 "stl100":28
 },
 "team_name":"Pacers",
@@ -167,7 +167,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2018,
-"similarity":56,
+"similarity":54,
 "seasons":[
 {
 "season":2017,
@@ -199,7 +199,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2019,
-"similarity":52,
+"similarity":50,
 "seasons":[
 {
 "season":2018,
@@ -231,7 +231,7 @@
 "id":"3138160",
 "name":"Caleb Martin",
 "season":2024,
-"similarity":51,
+"similarity":49,
 "seasons":[
 {
 "season":2023,
@@ -251,7 +251,7 @@
 },
 {
 "season":2027,
-"war":0.9
+"war":1.0
 }
 ]
 },
@@ -259,7 +259,7 @@
 "id":"3993",
 "name":"Gerald Henderson",
 "season":2017,
-"similarity":50,
+"similarity":49,
 "seasons":[
 {
 "season":2016,
@@ -275,7 +275,7 @@
 "id":"2581190",
 "name":"Josh Richardson",
 "season":2020,
-"similarity":49,
+"similarity":47,
 "seasons":[
 {
 "season":2019,
@@ -307,7 +307,7 @@
 "id":"4065732",
 "name":"De'Andre Hunter",
 "season":2026,
-"similarity":49,
+"similarity":47,
 "seasons":[
 {
 "season":2025,

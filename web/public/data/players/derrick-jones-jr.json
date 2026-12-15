@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-14T05:00:51.607397+00:00",
+"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-14__8f6d35d73c__6a2507ece9",
-"team_run":"2026-12-14T0458Z__ef04a4b63d__8d38fdd9d5"
+"run_id":"2026-12-15__afc2dced00__6a2507ece9",
+"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
 },
 "player":{
 "id":"3936099",
@@ -59,35 +59,35 @@
 "war":0.6,
 "proj_war":[
 -0.8,
-1.9,
-4.9
+1.8,
+4.8
 ],
 "proj_gp":[
 56,
 75,
 81
 ],
-"proj_ppg":10.9,
+"proj_ppg":10.8,
 "min":648,
 "games_left":58,
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.794,
+"p65":0.7988,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0002,
-"team_3":0.0004,
-"any":0.0006
+"team_3":0.0003,
+"any":0.0005
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0069,
-"team_2":0.0124,
-"any":0.0193
+"team_1":0.0062,
+"team_2":0.0136,
+"any":0.0198
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0057,
-"any":0.0057
+"team_1":0.0052,
+"any":0.0052
 },
-"mip":0.0005
+"mip":0.0004
 },
 "stocks100":3.3,
 "team_drtg":114.0,
@@ -117,9 +117,9 @@
 "fta_rate":62,
 "ast100":5,
 "tov100":24,
-"dreb100":37,
-"oreb100":70,
-"blk100":72,
+"dreb100":36,
+"oreb100":68,
+"blk100":71,
 "stl100":69
 },
 "team_name":"Clippers",
@@ -191,7 +191,7 @@
 "id":"2596112",
 "name":"Javonte Green",
 "season":2022,
-"similarity":45,
+"similarity":43,
 "seasons":[
 {
 "season":2021,
@@ -223,7 +223,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2026,
-"similarity":40,
+"similarity":39,
 "seasons":[
 {
 "season":2025,
@@ -235,7 +235,7 @@
 },
 {
 "season":2027,
-"war":1.0
+"war":1.2
 }
 ]
 },
@@ -243,7 +243,7 @@
 "id":"3138160",
 "name":"Caleb Martin",
 "season":2022,
-"similarity":40,
+"similarity":39,
 "seasons":[
 {
 "season":2021,
@@ -275,7 +275,7 @@
 "id":"2990962",
 "name":"Taurean Prince",
 "season":2022,
-"similarity":39,
+"similarity":37,
 "seasons":[
 {
 "season":2021,
@@ -307,7 +307,7 @@
 "id":"4277813",
 "name":"Herbert Jones",
 "season":2024,
-"similarity":39,
+"similarity":37,
 "seasons":[
 {
 "season":2023,
@@ -327,7 +327,7 @@
 },
 {
 "season":2027,
-"war":-1.4
+"war":-1.5
 }
 ]
 },
@@ -335,7 +335,7 @@
 "id":"4017844",
 "name":"Guerschon Yabusele",
 "season":2025,
-"similarity":38,
+"similarity":36,
 "seasons":[
 {
 "season":2025,

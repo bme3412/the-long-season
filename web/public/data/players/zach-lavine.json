@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-14T05:00:51.607397+00:00",
+"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-14__8f6d35d73c__6a2507ece9",
-"team_run":"2026-12-14T0458Z__ef04a4b63d__8d38fdd9d5"
+"run_id":"2026-12-15__afc2dced00__6a2507ece9",
+"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
 },
 "player":{
 "id":"3064440",
@@ -59,12 +59,12 @@
 "war":0.3,
 "proj_war":[
 -1.9,
-0.9,
-4.2
+1.0,
+4.3
 ],
 "proj_gp":[
-40,
-63,
+41,
+64,
 73
 ],
 "proj_ppg":17.3,
@@ -73,21 +73,21 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.4474,
+"p65":0.4666,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0002,
-"team_3":0.0006,
-"any":0.0008
+"team_1":0.0002,
+"team_2":0.0006,
+"team_3":0.0008,
+"any":0.0016
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0015,
-"team_2":0.0038,
-"any":0.0053
+"team_1":0.0023,
+"team_2":0.0037,
+"any":0.006
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0084,
-"any":0.0084
+"team_1":0.0092,
+"any":0.0092
 },
-"mip":0.0003
+"mip":0.0009
 },
 "stocks100":2.2,
 "team_drtg":117.5,
@@ -114,13 +114,13 @@
 "usage100":78,
 "ft_pct":65,
 "fg3a_rate":54,
-"fta_rate":70,
+"fta_rate":69,
 "ast100":37,
-"tov100":75,
-"dreb100":37,
-"oreb100":10,
-"blk100":53,
-"stl100":34
+"tov100":76,
+"dreb100":36,
+"oreb100":11,
+"blk100":52,
+"stl100":35
 },
 "team_name":"Kings",
 "team_color":"#5A2D81",
@@ -197,7 +197,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2023,
-"similarity":56,
+"similarity":55,
 "seasons":[
 {
 "season":2022,
@@ -229,7 +229,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2026,
-"similarity":54,
+"similarity":52,
 "seasons":[
 {
 "season":2025,
@@ -241,7 +241,7 @@
 },
 {
 "season":2027,
-"war":0.4
+"war":0.5
 }
 ]
 },
@@ -249,7 +249,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2023,
-"similarity":43,
+"similarity":41,
 "seasons":[
 {
 "season":2022,
@@ -269,7 +269,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2025,
-"similarity":34,
+"similarity":32,
 "seasons":[
 {
 "season":2024,
@@ -289,7 +289,7 @@
 "id":"6588",
 "name":"Evan Fournier",
 "season":2020,
-"similarity":26,
+"similarity":25,
 "seasons":[
 {
 "season":2019,
@@ -321,7 +321,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2026,
-"similarity":26,
+"similarity":24,
 "seasons":[
 {
 "season":2025,
@@ -333,7 +333,7 @@
 },
 {
 "season":2027,
-"war":1.5
+"war":1.7
 }
 ]
 }
