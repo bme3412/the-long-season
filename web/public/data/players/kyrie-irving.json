@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
+"forecast_ts":"2026-12-16T22:10:07.345000+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
-"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
+"run_id":"2026-12-16__87cd709e3a__6a2507ece9",
+"team_run":"2026-12-16T2208Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"6442",
@@ -63,8 +63,8 @@
 9.5
 ],
 "proj_gp":[
-43,
-65,
+42,
+66,
 75
 ],
 "proj_ppg":17.3,
@@ -73,24 +73,21 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.5185,
-"injury":{
-"status":"Day-To-Day",
-"return_date":"2026-12-16"
-},
+"p65":0.5329,
+"injury":null,
 "awards":{
-"mvp":0.0007,
+"mvp":0.0009,
 "all_nba":{
-"team_1":0.0047,
-"team_2":0.0291,
-"team_3":0.046,
-"any":0.0798
+"team_1":0.0054,
+"team_2":0.0272,
+"team_3":0.0486,
+"any":0.0812
 },
-"dpoy":0.0002,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0087,
-"team_2":0.0171,
-"any":0.0258
+"team_1":0.0089,
+"team_2":0.0163,
+"any":0.0252
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1724,
-"any":0.1724
+"team_1":0.1723,
+"any":0.1723
 },
 "mip":0.0
 },
@@ -228,7 +225,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2021,
-"similarity":31,
+"similarity":30,
 "seasons":[
 {
 "season":2020,
@@ -284,7 +281,7 @@
 "id":"2566769",
 "name":"Malcolm Brogdon",
 "season":2024,
-"similarity":29,
+"similarity":28,
 "seasons":[
 {
 "season":2023,

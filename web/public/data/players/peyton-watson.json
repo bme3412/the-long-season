@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
+"forecast_ts":"2026-12-16T22:10:07.345000+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
-"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
+"run_id":"2026-12-16__87cd709e3a__6a2507ece9",
+"team_run":"2026-12-16T2208Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"4576087",
@@ -63,31 +63,31 @@
 2.0
 ],
 "proj_gp":[
-45,
+44,
 67,
 77
 ],
-"proj_ppg":10.8,
+"proj_ppg":10.9,
 "min":603,
 "games_left":56,
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.589,
+"p65":0.582,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0007,
-"any":0.0007
+"team_3":0.0004,
+"any":0.0004
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0058,
-"team_2":0.0101,
-"any":0.0159
+"team_1":0.0046,
+"team_2":0.0096,
+"any":0.0142
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0029,
-"any":0.0029
+"team_1":0.0028,
+"any":0.0028
 },
 "mip":0.0
 },
@@ -155,7 +155,7 @@
 "id":"2566741",
 "name":"KJ McDaniels",
 "season":2015,
-"similarity":43,
+"similarity":42,
 "seasons":[
 {
 "season":2015,
@@ -175,7 +175,7 @@
 "id":"2608891",
 "name":"JaKarr Sampson",
 "season":2015,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2015,
@@ -199,7 +199,7 @@
 "id":"4066218",
 "name":"Grant Williams",
 "season":2020,
-"similarity":29,
+"similarity":28,
 "seasons":[
 {
 "season":2020,
@@ -247,7 +247,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2024,
-"similarity":25,
+"similarity":24,
 "seasons":[
 {
 "season":2023,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
+"forecast_ts":"2026-12-16T22:10:07.345000+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
-"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
+"run_id":"2026-12-16__87cd709e3a__6a2507ece9",
+"team_run":"2026-12-16T2208Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"3936099",
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8009,
+"p65":0.8153,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0001,
-"team_3":0.0008,
-"any":0.001
+"team_1":0.0003,
+"team_2":0.0002,
+"team_3":0.0007,
+"any":0.0012
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0074,
-"team_2":0.0115,
-"any":0.0189
+"team_1":0.0063,
+"team_2":0.0143,
+"any":0.0206
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0059,
-"any":0.0059
+"team_1":0.0063,
+"any":0.0063
 },
-"mip":0.0002
+"mip":0.0006
 },
 "stocks100":3.3,
 "team_drtg":114.0,
@@ -223,7 +223,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2026,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2025,
@@ -243,7 +243,7 @@
 "id":"3138160",
 "name":"Caleb Martin",
 "season":2022,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2021,
@@ -275,7 +275,7 @@
 "id":"2990962",
 "name":"Taurean Prince",
 "season":2022,
-"similarity":40,
+"similarity":39,
 "seasons":[
 {
 "season":2021,
@@ -307,7 +307,7 @@
 "id":"4277813",
 "name":"Herbert Jones",
 "season":2024,
-"similarity":39,
+"similarity":38,
 "seasons":[
 {
 "season":2023,
@@ -335,7 +335,7 @@
 "id":"4017844",
 "name":"Guerschon Yabusele",
 "season":2025,
-"similarity":38,
+"similarity":37,
 "seasons":[
 {
 "season":2025,

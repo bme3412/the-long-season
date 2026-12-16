@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
+"forecast_ts":"2026-12-16T22:10:07.345000+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
-"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
+"run_id":"2026-12-16__87cd709e3a__6a2507ece9",
+"team_run":"2026-12-16T2208Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"3914044",
@@ -58,9 +58,9 @@
 "impact_season":-0.2,
 "war":0.7,
 "proj_war":[
--0.7,
-1.9,
-5.0
+-0.6,
+2.0,
+4.9
 ],
 "proj_gp":[
 59,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8133,
+"p65":0.8169,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0003,
-"team_2":0.0029,
+"team_1":0.0006,
+"team_2":0.0028,
 "team_3":0.0076,
-"any":0.0108
+"any":0.011
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0041,
-"team_2":0.0101,
-"any":0.0142
+"team_1":0.0054,
+"team_2":0.0072,
+"any":0.0126
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0458,
+"smoy":0.0439,
 "all_star":{
-"team_1":0.0354,
-"any":0.0354
+"team_1":0.0332,
+"any":0.0332
 },
 "mip":0.0011
 },
@@ -207,7 +207,7 @@
 "id":"4066757",
 "name":"Sam Merrill",
 "season":2026,
-"similarity":55,
+"similarity":54,
 "seasons":[
 {
 "season":2025,
@@ -227,7 +227,7 @@
 "id":"3913174",
 "name":"Luke Kennard",
 "season":2026,
-"similarity":52,
+"similarity":51,
 "seasons":[
 {
 "season":2025,
@@ -275,7 +275,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2026,
-"similarity":50,
+"similarity":49,
 "seasons":[
 {
 "season":2025,

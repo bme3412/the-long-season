@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
+"forecast_ts":"2026-12-16T22:10:07.345000+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
-"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
+"run_id":"2026-12-16__87cd709e3a__6a2507ece9",
+"team_run":"2026-12-16T2208Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"2991230",
@@ -63,7 +63,7 @@
 10.3
 ],
 "proj_gp":[
-46,
+45,
 66,
 76
 ],
@@ -73,21 +73,21 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.5703,
+"p65":0.574,
 "injury":null,
 "awards":{
-"mvp":0.0009,
+"mvp":0.0006,
 "all_nba":{
-"team_1":0.0044,
-"team_2":0.0258,
-"team_3":0.0497,
-"any":0.0799
+"team_1":0.0041,
+"team_2":0.0245,
+"team_3":0.0537,
+"any":0.0823
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0093,
-"team_2":0.0182,
-"any":0.0275
+"team_1":0.0094,
+"team_2":0.0202,
+"any":0.0296
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.138,
-"any":0.138
+"team_1":0.1419,
+"any":0.1419
 },
 "mip":0.0
 },
@@ -185,7 +185,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2022,
-"similarity":28,
+"similarity":27,
 "seasons":[
 {
 "season":2021,
@@ -217,7 +217,7 @@
 "id":"3973",
 "name":"Darren Collison",
 "season":2018,
-"similarity":21,
+"similarity":20,
 "seasons":[
 {
 "season":2017,
@@ -305,7 +305,7 @@
 "id":"3135045",
 "name":"Grayson Allen",
 "season":2026,
-"similarity":11,
+"similarity":10,
 "seasons":[
 {
 "season":2025,
@@ -325,7 +325,7 @@
 "id":"4395724",
 "name":"Immanuel Quickley",
 "season":2026,
-"similarity":11,
+"similarity":10,
 "seasons":[
 {
 "season":2025,

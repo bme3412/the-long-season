@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
+"forecast_ts":"2026-12-16T22:10:07.345000+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
-"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
+"run_id":"2026-12-16__87cd709e3a__6a2507ece9",
+"team_run":"2026-12-16T2208Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"2490149",
@@ -63,17 +63,17 @@
 4.4
 ],
 "proj_gp":[
-32,
+31,
 54,
 66
 ],
-"proj_ppg":12.5,
+"proj_ppg":12.6,
 "min":369,
 "games_left":57,
 "max_gp":71,
 "can_miss":6,
 "ineligible_65":false,
-"p65":0.1557,
+"p65":0.1635,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-26"
@@ -82,15 +82,15 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0001,
-"team_2":0.0007,
-"team_3":0.0011,
-"any":0.0019
+"team_2":0.0006,
+"team_3":0.0008,
+"any":0.0015
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0031,
-"team_2":0.0034,
-"any":0.0065
+"team_1":0.0021,
+"team_2":0.0041,
+"any":0.0062
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0072,
-"any":0.0072
+"team_1":0.0076,
+"any":0.0076
 },
 "mip":0.0
 },
@@ -206,7 +206,7 @@
 "id":"165",
 "name":"Jamal Crawford",
 "season":2015,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2015,
@@ -282,7 +282,7 @@
 "id":"2753",
 "name":"Raymond Felton",
 "season":2018,
-"similarity":33,
+"similarity":32,
 "seasons":[
 {
 "season":2017,

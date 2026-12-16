@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
+"forecast_ts":"2026-12-16T22:10:07.345000+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
-"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
+"run_id":"2026-12-16__87cd709e3a__6a2507ece9",
+"team_run":"2026-12-16T2208Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"4278585",
@@ -58,9 +58,9 @@
 "impact_season":1.6,
 "war":1.6,
 "proj_war":[
-1.9,
+2.0,
 4.6,
-7.6
+7.7
 ],
 "proj_gp":[
 57,
@@ -73,7 +73,7 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.7478,
+"p65":0.7445,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-18"
@@ -81,16 +81,16 @@
 "awards":{
 "mvp":0.0001,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0009,
-"team_3":0.0032,
-"any":0.0043
+"team_1":0.0003,
+"team_2":0.0012,
+"team_3":0.0029,
+"any":0.0044
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.003,
-"team_2":0.0051,
-"any":0.0081
+"team_1":0.0025,
+"team_2":0.0052,
+"any":0.0077
 },
 "roy":0.0,
 "all_rookie":{
@@ -98,12 +98,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.024,
+"smoy":0.0232,
 "all_star":{
-"team_1":0.0167,
-"any":0.0167
+"team_1":0.0156,
+"any":0.0156
 },
-"mip":0.0
+"mip":0.0002
 },
 "stocks100":2.8,
 "team_drtg":115.0,
@@ -152,7 +152,7 @@
 "id":"4277869",
 "name":"Jose Alvarado",
 "season":2026,
-"similarity":64,
+"similarity":63,
 "seasons":[
 {
 "season":2025,
@@ -172,7 +172,7 @@
 "id":"3934673",
 "name":"Donte DiVincenzo",
 "season":2025,
-"similarity":50,
+"similarity":49,
 "seasons":[
 {
 "season":2024,
@@ -288,7 +288,7 @@
 "id":"4066436",
 "name":"De'Anthony Melton",
 "season":2023,
-"similarity":29,
+"similarity":28,
 "seasons":[
 {
 "season":2022,

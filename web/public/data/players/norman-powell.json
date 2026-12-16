@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
+"forecast_ts":"2026-12-16T22:10:07.345000+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
-"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
+"run_id":"2026-12-16__87cd709e3a__6a2507ece9",
+"team_run":"2026-12-16T2208Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"2595516",
@@ -58,12 +58,12 @@
 "impact_season":-0.8,
 "war":0.6,
 "proj_war":[
--0.6,
+-0.7,
 2.0,
-5.4
+5.3
 ],
 "proj_gp":[
-39,
+38,
 61,
 70
 ],
@@ -73,15 +73,15 @@
 "max_gp":72,
 "can_miss":7,
 "ineligible_65":false,
-"p65":0.3593,
+"p65":0.3519,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.002,
-"team_3":0.0026,
-"any":0.0046
+"team_1":0.0004,
+"team_2":0.001,
+"team_3":0.0037,
+"any":0.0051
 },
 "dpoy":0.0,
 "all_def":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0181,
-"any":0.0181
+"team_1":0.0174,
+"any":0.0174
 },
 "mip":0.0
 },
@@ -197,7 +197,7 @@
 "id":"165",
 "name":"Jamal Crawford",
 "season":2015,
-"similarity":35,
+"similarity":34,
 "seasons":[
 {
 "season":2015,
@@ -265,7 +265,7 @@
 "id":"2394",
 "name":"Kevin Martin",
 "season":2015,
-"similarity":26,
+"similarity":25,
 "seasons":[
 {
 "season":2015,
@@ -281,7 +281,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2023,
-"similarity":22,
+"similarity":21,
 "seasons":[
 {
 "season":2022,
@@ -301,7 +301,7 @@
 "id":"2490149",
 "name":"CJ McCollum",
 "season":2026,
-"similarity":18,
+"similarity":17,
 "seasons":[
 {
 "season":2025,

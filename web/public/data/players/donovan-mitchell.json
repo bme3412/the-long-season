@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
+"forecast_ts":"2026-12-16T22:10:07.345000+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
-"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
+"run_id":"2026-12-16__87cd709e3a__6a2507ece9",
+"team_run":"2026-12-16T2208Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"3908809",
@@ -58,12 +58,12 @@
 "impact_season":2.0,
 "war":2.5,
 "proj_war":[
-3.8,
+3.9,
 7.2,
 11.0
 ],
 "proj_gp":[
-58,
+57,
 75,
 81
 ],
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8168,
+"p65":0.8143,
 "injury":null,
 "awards":{
-"mvp":0.0029,
+"mvp":0.0027,
 "all_nba":{
-"team_1":0.1161,
-"team_2":0.2522,
-"team_3":0.1946,
-"any":0.5629
+"team_1":0.1127,
+"team_2":0.2575,
+"team_3":0.1998,
+"any":0.57
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0116,
-"team_2":0.0232,
-"any":0.0348
+"team_1":0.0117,
+"team_2":0.0223,
+"any":0.034
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.659,
-"any":0.659
+"team_1":0.6609,
+"any":0.6609
 },
-"mip":0.0006
+"mip":0.0002
 },
 "stocks100":2.9,
 "team_drtg":116.1,
@@ -185,7 +185,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2018,
-"similarity":44,
+"similarity":43,
 "seasons":[
 {
 "season":2017,
@@ -297,7 +297,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2017,
-"similarity":34,
+"similarity":33,
 "seasons":[
 {
 "season":2016,
@@ -329,7 +329,7 @@
 "id":"3995",
 "name":"Jrue Holiday",
 "season":2022,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2021,

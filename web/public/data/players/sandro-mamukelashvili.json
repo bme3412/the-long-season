@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
+"forecast_ts":"2026-12-16T22:10:07.345000+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
-"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
+"run_id":"2026-12-16__87cd709e3a__6a2507ece9",
+"team_run":"2026-12-16T2208Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"4278580",
@@ -73,7 +73,7 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.0036,
+"p65":0.0025,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0126,
-"any":0.0126
+"team_1":0.0118,
+"any":0.0118
 },
 "mip":0.0
 },
@@ -161,7 +161,7 @@
 "id":"2797",
 "name":"Marvin Williams",
 "season":2015,
-"similarity":69,
+"similarity":68,
 "seasons":[
 {
 "season":2015,
@@ -189,7 +189,7 @@
 "id":"4248",
 "name":"Al-Farouq Aminu",
 "season":2016,
-"similarity":69,
+"similarity":68,
 "seasons":[
 {
 "season":2015,
@@ -237,7 +237,7 @@
 "id":"4066268",
 "name":"Duop Reath",
 "season":2024,
-"similarity":68,
+"similarity":67,
 "seasons":[
 {
 "season":2024,

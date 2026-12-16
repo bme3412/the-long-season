@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
+"forecast_ts":"2026-12-16T22:10:07.345000+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
-"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
+"run_id":"2026-12-16__87cd709e3a__6a2507ece9",
+"team_run":"2026-12-16T2208Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"3157465",
@@ -73,21 +73,21 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.4106,
+"p65":0.4127,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.0008,
-"team_2":0.0054,
-"team_3":0.0128,
-"any":0.019
+"team_1":0.0015,
+"team_2":0.0067,
+"team_3":0.0123,
+"any":0.0205
 },
-"dpoy":0.0002,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0083,
-"team_2":0.0133,
-"any":0.0216
+"team_1":0.0084,
+"team_2":0.0151,
+"any":0.0235
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.048,
-"any":0.048
+"team_1":0.0474,
+"any":0.0474
 },
-"mip":0.0005
+"mip":0.0008
 },
 "stocks100":2.3,
 "team_drtg":107.6,
@@ -179,7 +179,7 @@
 "id":"4004",
 "name":"Patty Mills",
 "season":2020,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2019,
@@ -211,7 +211,7 @@
 "id":"3899664",
 "name":"Simone Fontecchio",
 "season":2026,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2025,

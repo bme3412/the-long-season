@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
+"forecast_ts":"2026-12-16T22:10:07.345000+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
-"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
+"run_id":"2026-12-16__87cd709e3a__6a2507ece9",
+"team_run":"2026-12-16T2208Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"3138160",
@@ -63,8 +63,8 @@
 3.4
 ],
 "proj_gp":[
-37,
-62,
+36,
+61,
 74
 ],
 "proj_ppg":7.7,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0027,
-"any":0.0027
+"team_1":0.0024,
+"any":0.0024
 },
 "mip":0.0
 },
@@ -293,7 +293,7 @@
 "id":"2991350",
 "name":"Alex Caruso",
 "season":2026,
-"similarity":23,
+"similarity":22,
 "seasons":[
 {
 "season":2025,
@@ -313,7 +313,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2020,
-"similarity":21,
+"similarity":20,
 "seasons":[
 {
 "season":2019,

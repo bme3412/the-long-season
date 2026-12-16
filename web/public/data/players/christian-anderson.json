@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
+"forecast_ts":"2026-12-16T22:10:07.345000+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
-"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
+"run_id":"2026-12-16__87cd709e3a__6a2507ece9",
+"team_run":"2026-12-16T2208Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"5060701",
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0003,
+"roy":0.0005,
 "all_rookie":{
-"team_1":0.0375,
-"team_2":0.1588,
-"any":0.1963
+"team_1":0.0361,
+"team_2":0.1513,
+"any":0.1874
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0008,
-"any":0.0008
+"team_1":0.0004,
+"any":0.0004
 },
 "mip":0.0
 },
@@ -130,7 +130,7 @@
 "id":"4432107",
 "name":"Marcus Sasser",
 "season":2024,
-"similarity":29,
+"similarity":28,
 "seasons":[
 {
 "season":2024,
@@ -174,7 +174,7 @@
 "id":"4592492",
 "name":"Bones Hyland",
 "season":2023,
-"similarity":20,
+"similarity":19,
 "seasons":[
 {
 "season":2022,
@@ -206,7 +206,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2021,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2020,
@@ -238,7 +238,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2022,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2021,
@@ -266,7 +266,7 @@
 "id":"4396907",
 "name":"Darius Garland",
 "season":2024,
-"similarity":18,
+"similarity":17,
 "seasons":[
 {
 "season":2023,

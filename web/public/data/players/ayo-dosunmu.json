@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
+"forecast_ts":"2026-12-16T22:10:07.345000+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
-"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
+"run_id":"2026-12-16__87cd709e3a__6a2507ece9",
+"team_run":"2026-12-16T2208Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"4397002",
@@ -58,12 +58,12 @@
 "impact_season":1.4,
 "war":1.5,
 "proj_war":[
-1.4,
+1.3,
 4.1,
-7.4
+7.5
 ],
 "proj_gp":[
-59,
+60,
 76,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8264,
+"p65":0.8367,
 "injury":null,
 "awards":{
-"mvp":0.0017,
+"mvp":0.001,
 "all_nba":{
-"team_1":0.0198,
-"team_2":0.0833,
-"team_3":0.1303,
-"any":0.2334
+"team_1":0.0209,
+"team_2":0.0901,
+"team_3":0.1304,
+"any":0.2414
 },
-"dpoy":0.0022,
+"dpoy":0.0026,
 "all_def":{
-"team_1":0.0473,
-"team_2":0.0841,
-"any":0.1314
+"team_1":0.0506,
+"team_2":0.081,
+"any":0.1316
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.3133,
-"any":0.3133
+"team_1":0.3219,
+"any":0.3219
 },
 "mip":0.0123
 },
@@ -209,7 +209,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2020,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2019,
@@ -273,7 +273,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2025,
-"similarity":52,
+"similarity":51,
 "seasons":[
 {
 "season":2024,
@@ -297,7 +297,7 @@
 "id":"6588",
 "name":"Evan Fournier",
 "season":2021,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2020,

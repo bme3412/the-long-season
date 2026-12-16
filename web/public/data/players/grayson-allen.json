@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
+"forecast_ts":"2026-12-16T22:10:07.345000+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
-"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
+"run_id":"2026-12-16__87cd709e3a__6a2507ece9",
+"team_run":"2026-12-16T2208Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"3135045",
@@ -67,27 +67,27 @@
 67,
 77
 ],
-"proj_ppg":13.1,
+"proj_ppg":13.0,
 "min":557,
 "games_left":58,
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.5283,
+"p65":0.5285,
 "injury":null,
 "awards":{
-"mvp":0.0003,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0007,
-"team_3":0.0024,
-"any":0.0033
+"team_1":0.0,
+"team_2":0.0009,
+"team_3":0.0016,
+"any":0.0025
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0024,
-"team_2":0.0044,
-"any":0.0068
+"team_1":0.0019,
+"team_2":0.0029,
+"any":0.0048
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0794,
+"smoy":0.071,
 "all_star":{
-"team_1":0.0131,
-"any":0.0131
+"team_1":0.0119,
+"any":0.0119
 },
-"mip":0.0002
+"mip":0.0
 },
 "stocks100":1.9,
 "team_drtg":113.4,
@@ -211,7 +211,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2023,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2022,
@@ -235,7 +235,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2026,
-"similarity":18,
+"similarity":17,
 "seasons":[
 {
 "season":2025,
@@ -255,7 +255,7 @@
 "id":"2990984",
 "name":"Buddy Hield",
 "season":2023,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2022,
@@ -287,7 +287,7 @@
 "id":"2566769",
 "name":"Malcolm Brogdon",
 "season":2023,
-"similarity":15,
+"similarity":14,
 "seasons":[
 {
 "season":2022,
@@ -311,7 +311,7 @@
 "id":"4278039",
 "name":"Nickeil Alexander-Walker",
 "season":2026,
-"similarity":15,
+"similarity":14,
 "seasons":[
 {
 "season":2025,

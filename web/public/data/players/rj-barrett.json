@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
+"forecast_ts":"2026-12-16T22:10:07.345000+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
-"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
+"run_id":"2026-12-16__87cd709e3a__6a2507ece9",
+"team_run":"2026-12-16T2208Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"4395625",
@@ -59,12 +59,12 @@
 "war":0.5,
 "proj_war":[
 -1.2,
-1.6,
-5.0
+1.7,
+5.1
 ],
 "proj_gp":[
-39,
-62,
+40,
+61,
 71
 ],
 "proj_ppg":17.3,
@@ -73,21 +73,21 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.3921,
+"p65":0.3901,
 "injury":null,
 "awards":{
 "mvp":0.0001,
 "all_nba":{
-"team_1":0.0009,
-"team_2":0.0031,
-"team_3":0.0069,
-"any":0.0109
+"team_1":0.0007,
+"team_2":0.0037,
+"team_3":0.007,
+"any":0.0114
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0023,
-"team_2":0.0039,
-"any":0.0062
+"team_1":0.0015,
+"team_2":0.0032,
+"any":0.0047
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.036,
-"any":0.036
+"team_1":0.0358,
+"any":0.0358
 },
 "mip":0.0002
 },
@@ -173,7 +173,7 @@
 "id":"3913176",
 "name":"Brandon Ingram",
 "season":2026,
-"similarity":43,
+"similarity":42,
 "seasons":[
 {
 "season":2025,
@@ -321,7 +321,7 @@
 "id":"3149673",
 "name":"Pascal Siakam",
 "season":2021,
-"similarity":39,
+"similarity":38,
 "seasons":[
 {
 "season":2020,
