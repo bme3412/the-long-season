@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"3134908",
@@ -60,10 +60,10 @@
 "proj_war":[
 -1.2,
 1.2,
-4.0
+4.1
 ],
 "proj_gp":[
-45,
+46,
 69,
 79
 ],
@@ -73,21 +73,21 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.1685,
+"p65":0.1618,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0001,
-"team_3":0.0004,
-"any":0.0005
+"team_1":0.0001,
+"team_2":0.0,
+"team_3":0.0003,
+"any":0.0004
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0025,
-"team_2":0.0057,
-"any":0.0082
+"team_1":0.0026,
+"team_2":0.0044,
+"any":0.007
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,7 +100,7 @@
 "team_1":0.0055,
 "any":0.0055
 },
-"mip":0.0001
+"mip":0.0002
 },
 "stocks100":3.7,
 "team_drtg":112.9,
@@ -110,16 +110,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":71,
+"ts":70,
 "usage100":32,
-"ft_pct":19,
+"ft_pct":20,
 "fg3a_rate":0,
 "fta_rate":56,
 "ast100":31,
 "tov100":49,
 "dreb100":83,
 "oreb100":91,
-"blk100":83,
+"blk100":84,
 "stl100":73
 },
 "team_name":"Raptors",
@@ -191,7 +191,7 @@
 "id":"2016",
 "name":"Zaza Pachulia",
 "season":2017,
-"similarity":31,
+"similarity":33,
 "seasons":[
 {
 "season":2016,
@@ -215,7 +215,7 @@
 "id":"3986",
 "name":"Taj Gibson",
 "season":2019,
-"similarity":31,
+"similarity":33,
 "seasons":[
 {
 "season":2018,
@@ -247,7 +247,7 @@
 "id":"2769",
 "name":"Amir Johnson",
 "season":2017,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2016,
@@ -271,7 +271,7 @@
 "id":"2758",
 "name":"Marcin Gortat",
 "season":2016,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2015,
@@ -299,7 +299,7 @@
 "id":"4298",
 "name":"Timofey Mozgov",
 "season":2016,
-"similarity":22,
+"similarity":24,
 "seasons":[
 {
 "season":2015,
@@ -323,7 +323,7 @@
 "id":"3102529",
 "name":"Clint Capela",
 "season":2025,
-"similarity":22,
+"similarity":23,
 "seasons":[
 {
 "season":2024,

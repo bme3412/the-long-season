@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"5105555",
@@ -63,11 +63,11 @@
 0.8
 ],
 "proj_gp":[
-5,
+4,
 22,
 48
 ],
-"proj_ppg":3.3,
+"proj_ppg":3.2,
 "min":40,
 "games_left":57,
 "max_gp":57,
@@ -91,9 +91,9 @@
 },
 "roy":0.0,
 "all_rookie":{
-"team_1":0.0003,
-"team_2":0.002,
-"any":0.0023
+"team_1":0.0002,
+"team_2":0.0015,
+"any":0.0017
 },
 "smoy":0.0,
 "all_star":{
@@ -120,7 +120,7 @@
 "dreb100":75,
 "oreb100":100,
 "blk100":98,
-"stl100":14
+"stl100":15
 },
 "team_name":"Bulls",
 "team_color":"#CE1141",

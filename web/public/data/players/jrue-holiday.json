@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"3995",
@@ -60,20 +60,20 @@
 "proj_war":[
 1.2,
 3.6,
-6.9
+6.8
 ],
 "proj_gp":[
-47,
+46,
 68,
 77
 ],
 "proj_ppg":13.2,
 "min":618,
-"games_left":57,
-"max_gp":79,
-"can_miss":14,
+"games_left":56,
+"max_gp":78,
+"can_miss":13,
 "ineligible_65":false,
-"p65":0.6155,
+"p65":0.6188,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-17"
@@ -81,16 +81,16 @@
 "awards":{
 "mvp":0.0002,
 "all_nba":{
-"team_1":0.0005,
-"team_2":0.0048,
-"team_3":0.0129,
-"any":0.0182
+"team_1":0.0006,
+"team_2":0.0039,
+"team_3":0.0088,
+"any":0.0133
 },
-"dpoy":0.0001,
+"dpoy":0.0006,
 "all_def":{
-"team_1":0.0247,
-"team_2":0.0484,
-"any":0.0731
+"team_1":0.0213,
+"team_2":0.0404,
+"any":0.0617
 },
 "roy":0.0,
 "all_rookie":{
@@ -98,22 +98,22 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0973,
+"smoy":0.0987,
 "all_star":{
-"team_1":0.0409,
-"any":0.0409
+"team_1":0.0348,
+"any":0.0348
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":2.4,
-"team_drtg":108.9,
+"team_drtg":109.2,
 "d_ppg":-2.5,
 "d_impact":0.9,
 "bench_share":0.95,
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":59,
+"ts":58,
 "usage100":64,
 "ft_pct":83,
 "fg3a_rate":69,
@@ -121,7 +121,7 @@
 "ast100":83,
 "tov100":76,
 "dreb100":29,
-"oreb100":44,
+"oreb100":45,
 "blk100":21,
 "stl100":78
 },
@@ -182,7 +182,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2022,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2021,
@@ -214,7 +214,7 @@
 "id":"272",
 "name":"Manu Ginobili",
 "season":2016,
-"similarity":27,
+"similarity":29,
 "seasons":[
 {
 "season":2015,
@@ -238,7 +238,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2022,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2021,
@@ -270,7 +270,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2026,
-"similarity":22,
+"similarity":24,
 "seasons":[
 {
 "season":2025,
@@ -290,7 +290,7 @@
 "id":"2382",
 "name":"Devin Harris",
 "season":2017,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2016,
@@ -314,7 +314,7 @@
 "id":"6442",
 "name":"Kyrie Irving",
 "season":2025,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2024,

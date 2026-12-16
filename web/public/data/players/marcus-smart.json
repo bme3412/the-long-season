@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"2990992",
@@ -58,12 +58,12 @@
 "impact_season":-5.9,
 "war":-0.3,
 "proj_war":[
--3.2,
+-3.3,
 -0.8,
-1.1
+1.2
 ],
 "proj_gp":[
-38,
+39,
 63,
 75
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0013,
-"any":0.0013
+"team_1":0.001,
+"any":0.001
 },
 "mip":0.0
 },
@@ -114,7 +114,7 @@
 "usage100":41,
 "ft_pct":45,
 "fg3a_rate":84,
-"fta_rate":43,
+"fta_rate":42,
 "ast100":69,
 "tov100":87,
 "dreb100":23,
@@ -203,7 +203,7 @@
 "id":"3003",
 "name":"Randy Foye",
 "season":2017,
-"similarity":12,
+"similarity":14,
 "seasons":[
 {
 "season":2016,
@@ -219,7 +219,7 @@
 "id":"2579466",
 "name":"Jonathon Simmons",
 "season":2019,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2018,
@@ -235,7 +235,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2023,
-"similarity":9,
+"similarity":11,
 "seasons":[
 {
 "season":2022,
@@ -259,7 +259,7 @@
 "id":"2751",
 "name":"Monta Ellis",
 "season":2017,
-"similarity":8,
+"similarity":9,
 "seasons":[
 {
 "season":2016,
@@ -275,7 +275,7 @@
 "id":"6507",
 "name":"Brad Wanamaker",
 "season":2021,
-"similarity":8,
+"similarity":9,
 "seasons":[
 {
 "season":2020,
@@ -295,7 +295,7 @@
 "id":"6609",
 "name":"Khris Middleton",
 "season":2026,
-"similarity":7,
+"similarity":8,
 "seasons":[
 {
 "season":2025,

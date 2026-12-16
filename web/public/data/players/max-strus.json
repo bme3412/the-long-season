@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"4065778",
@@ -58,12 +58,12 @@
 "impact_season":-1.0,
 "war":0.5,
 "proj_war":[
--0.7,
+-0.8,
 1.4,
 4.2
 ],
 "proj_gp":[
-37,
+38,
 62,
 75
 ],
@@ -73,21 +73,21 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.3985,
+"p65":0.3921,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
-"team_3":0.0,
-"any":0.0
+"team_2":0.0001,
+"team_3":0.0002,
+"any":0.0003
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0002,
-"team_2":0.0012,
-"any":0.0014
+"team_1":0.0009,
+"team_2":0.0013,
+"any":0.0022
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0014,
+"smoy":0.0023,
 "all_star":{
-"team_1":0.0012,
-"any":0.0012
+"team_1":0.0019,
+"any":0.0019
 },
 "mip":0.0
 },
@@ -114,7 +114,7 @@
 "usage100":26,
 "ft_pct":81,
 "fg3a_rate":93,
-"fta_rate":12,
+"fta_rate":11,
 "ast100":66,
 "tov100":30,
 "dreb100":57,
@@ -173,7 +173,7 @@
 "id":"3003",
 "name":"Randy Foye",
 "season":2015,
-"similarity":41,
+"similarity":43,
 "seasons":[
 {
 "season":2015,
@@ -193,7 +193,7 @@
 "id":"2583632",
 "name":"Royce O'Neale",
 "season":2023,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2022,
@@ -225,7 +225,7 @@
 "id":"2488958",
 "name":"Solomon Hill",
 "season":2020,
-"similarity":36,
+"similarity":38,
 "seasons":[
 {
 "season":2019,
@@ -249,7 +249,7 @@
 "id":"4032",
 "name":"Wesley Matthews",
 "season":2017,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2016,
@@ -281,7 +281,7 @@
 "id":"6468",
 "name":"Iman Shumpert",
 "season":2019,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2018,
@@ -305,7 +305,7 @@
 "id":"2999549",
 "name":"Denzel Valentine",
 "season":2021,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2020,

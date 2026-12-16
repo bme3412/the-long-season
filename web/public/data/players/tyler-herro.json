@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"4395725",
@@ -59,7 +59,7 @@
 "war":1.1,
 "proj_war":[
 0.3,
-2.7,
+2.8,
 5.9
 ],
 "proj_gp":[
@@ -67,27 +67,27 @@
 70,
 79
 ],
-"proj_ppg":21.9,
+"proj_ppg":21.8,
 "min":794,
 "games_left":55,
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6804,
+"p65":0.674,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0013,
-"team_2":0.0071,
-"team_3":0.0139,
-"any":0.0223
+"team_1":0.001,
+"team_2":0.004,
+"team_3":0.0151,
+"any":0.0201
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0012,
-"team_2":0.0033,
-"any":0.0045
+"team_1":0.0017,
+"team_2":0.002,
+"any":0.0037
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0663,
-"any":0.0663
+"team_1":0.0609,
+"any":0.0609
 },
-"mip":0.0053
+"mip":0.0027
 },
 "stocks100":1.6,
 "team_drtg":119.2,
@@ -110,16 +110,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":57,
+"ts":56,
 "usage100":91,
 "ft_pct":75,
 "fg3a_rate":46,
-"fta_rate":50,
-"ast100":77,
+"fta_rate":49,
+"ast100":78,
 "tov100":85,
 "dreb100":31,
 "oreb100":30,
-"blk100":12,
+"blk100":11,
 "stl100":28
 },
 "team_name":"Bucks",
@@ -173,7 +173,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2023,
-"similarity":58,
+"similarity":60,
 "seasons":[
 {
 "season":2022,
@@ -205,7 +205,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2025,
-"similarity":58,
+"similarity":60,
 "seasons":[
 {
 "season":2024,
@@ -229,7 +229,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2025,
-"similarity":51,
+"similarity":53,
 "seasons":[
 {
 "season":2024,
@@ -253,7 +253,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2020,
-"similarity":50,
+"similarity":52,
 "seasons":[
 {
 "season":2019,
@@ -285,7 +285,7 @@
 "id":"3917376",
 "name":"Jaylen Brown",
 "season":2025,
-"similarity":48,
+"similarity":50,
 "seasons":[
 {
 "season":2024,
@@ -309,7 +309,7 @@
 "id":"4351851",
 "name":"Anfernee Simons",
 "season":2024,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2023,

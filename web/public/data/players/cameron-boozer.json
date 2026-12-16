@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"5041935",
@@ -64,16 +64,16 @@
 ],
 "proj_gp":[
 38,
-58,
-66
+57,
+67
 ],
-"proj_ppg":14.6,
+"proj_ppg":14.5,
 "min":492,
 "games_left":55,
 "max_gp":71,
 "can_miss":6,
 "ineligible_65":false,
-"p65":0.1989,
+"p65":0.1949,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-21"
@@ -81,27 +81,27 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
+"team_1":0.0004,
 "team_2":0.0009,
-"team_3":0.003,
-"any":0.0039
+"team_3":0.0025,
+"any":0.0038
 },
 "dpoy":0.0001,
 "all_def":{
-"team_1":0.0024,
-"team_2":0.0068,
-"any":0.0092
+"team_1":0.0032,
+"team_2":0.0062,
+"any":0.0094
 },
-"roy":0.0276,
+"roy":0.0305,
 "all_rookie":{
-"team_1":0.4036,
-"team_2":0.3854,
-"any":0.789
+"team_1":0.4003,
+"team_2":0.3779,
+"any":0.7782
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0214,
-"any":0.0214
+"team_1":0.0243,
+"any":0.0243
 },
 "mip":0.0
 },
@@ -120,7 +120,7 @@
 "fta_rate":67,
 "ast100":86,
 "tov100":93,
-"dreb100":95,
+"dreb100":96,
 "oreb100":72,
 "blk100":68,
 "stl100":28
@@ -133,7 +133,7 @@
 "id":"3945274",
 "name":"Luka Doncic",
 "season":2019,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2019,
@@ -161,7 +161,7 @@
 "id":"4871145",
 "name":"Josh Giddey",
 "season":2025,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2024,
@@ -185,7 +185,7 @@
 "id":"4433134",
 "name":"Scottie Barnes",
 "season":2024,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2023,
@@ -213,7 +213,7 @@
 "id":"4432573",
 "name":"Paolo Banchero",
 "season":2024,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2023,
@@ -241,7 +241,7 @@
 "id":"4701230",
 "name":"Jalen Johnson",
 "season":2026,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2025,
@@ -261,7 +261,7 @@
 "id":"4683021",
 "name":"Deni Avdija",
 "season":2025,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2024,

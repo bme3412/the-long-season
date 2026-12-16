@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"6475",
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.5364,
+"p65":0.5444,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0007,
-"team_2":0.0052,
-"team_3":0.0111,
-"any":0.017
+"team_1":0.0004,
+"team_2":0.0037,
+"team_3":0.0094,
+"any":0.0135
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0015,
-"team_2":0.0035,
-"any":0.005
+"team_1":0.0008,
+"team_2":0.002,
+"any":0.0028
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0459,
-"any":0.0459
+"team_1":0.0451,
+"any":0.0451
 },
-"mip":0.0015
+"mip":0.0007
 },
 "stocks100":2.2,
 "team_drtg":113.1,
@@ -110,16 +110,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":60,
+"ts":59,
 "usage100":72,
-"ft_pct":71,
+"ft_pct":72,
 "fg3a_rate":98,
 "fta_rate":11,
 "ast100":50,
 "tov100":14,
 "dreb100":8,
 "oreb100":0,
-"blk100":79,
+"blk100":78,
 "stl100":4
 },
 "team_name":"Heat",
@@ -191,7 +191,7 @@
 "id":"2011",
 "name":"Kyle Korver",
 "season":2018,
-"similarity":22,
+"similarity":24,
 "seasons":[
 {
 "season":2017,
@@ -215,7 +215,7 @@
 "id":"3981",
 "name":"Wayne Ellington",
 "season":2021,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2020,
@@ -235,7 +235,7 @@
 "id":"3024",
 "name":"JJ Redick",
 "season":2019,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2018,
@@ -259,7 +259,7 @@
 "id":"1975",
 "name":"Carmelo Anthony",
 "season":2022,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2021,
@@ -275,7 +275,7 @@
 "id":"2528210",
 "name":"Tim Hardaway Jr.",
 "season":2026,
-"similarity":11,
+"similarity":13,
 "seasons":[
 {
 "season":2025,
@@ -295,7 +295,7 @@
 "id":"3157465",
 "name":"Duncan Robinson",
 "season":2026,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2025,

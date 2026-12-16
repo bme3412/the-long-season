@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"4432816",
@@ -58,14 +58,14 @@
 "impact_season":2.3,
 "war":1.7,
 "proj_war":[
-2.4,
-5.3,
+2.3,
+5.2,
 8.6
 ],
 "proj_gp":[
-43,
+42,
 64,
-74
+73
 ],
 "proj_ppg":15.7,
 "min":572,
@@ -73,21 +73,21 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.4375,
+"p65":0.428,
 "injury":null,
 "awards":{
-"mvp":0.0007,
+"mvp":0.0008,
 "all_nba":{
-"team_1":0.0076,
-"team_2":0.03,
-"team_3":0.0499,
-"any":0.0875
+"team_1":0.0064,
+"team_2":0.0341,
+"team_3":0.0497,
+"any":0.0902
 },
-"dpoy":0.0019,
+"dpoy":0.0017,
 "all_def":{
-"team_1":0.0191,
-"team_2":0.0315,
-"any":0.0506
+"team_1":0.0201,
+"team_2":0.0347,
+"any":0.0548
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1103,
-"any":0.1103
+"team_1":0.1132,
+"any":0.1132
 },
 "mip":0.0
 },
@@ -167,7 +167,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2026,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2025,
@@ -187,7 +187,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2019,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2018,
@@ -219,7 +219,7 @@
 "id":"3908809",
 "name":"Donovan Mitchell",
 "season":2022,
-"similarity":11,
+"similarity":13,
 "seasons":[
 {
 "season":2021,
@@ -251,7 +251,7 @@
 "id":"4066421",
 "name":"Lonzo Ball",
 "season":2021,
-"similarity":11,
+"similarity":13,
 "seasons":[
 {
 "season":2020,
@@ -275,7 +275,7 @@
 "id":"4591725",
 "name":"Ryan Rollins",
 "season":2026,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2025,
@@ -295,7 +295,7 @@
 "id":"6448",
 "name":"Brandon Knight",
 "season":2015,
-"similarity":10,
+"similarity":12,
 "seasons":[
 {
 "season":2015,

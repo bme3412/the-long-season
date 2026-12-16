@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"4432165",
@@ -73,21 +73,21 @@
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.4277,
+"p65":0.4256,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0005,
-"team_3":0.0015,
-"any":0.0021
+"team_1":0.0,
+"team_2":0.0007,
+"team_3":0.0017,
+"any":0.0024
 },
-"dpoy":0.0001,
+"dpoy":0.0003,
 "all_def":{
-"team_1":0.0182,
-"team_2":0.0344,
-"any":0.0526
+"team_1":0.019,
+"team_2":0.0286,
+"any":0.0476
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.006,
-"any":0.006
+"team_1":0.0066,
+"any":0.0066
 },
 "mip":0.0
 },
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":8,
+"ts":7,
 "usage100":66,
 "ft_pct":19,
 "fg3a_rate":61,
@@ -119,8 +119,8 @@
 "tov100":97,
 "dreb100":72,
 "oreb100":57,
-"blk100":52,
-"stl100":90
+"blk100":51,
+"stl100":89
 },
 "team_name":"Magic",
 "team_color":"#0077C0",
@@ -161,7 +161,7 @@
 "id":"2990992",
 "name":"Marcus Smart",
 "season":2018,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2017,
@@ -193,7 +193,7 @@
 "id":"2596108",
 "name":"Michael Carter-Williams",
 "season":2016,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2015,
@@ -221,7 +221,7 @@
 "id":"3934673",
 "name":"Donte DiVincenzo",
 "season":2022,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2021,
@@ -253,7 +253,7 @@
 "id":"2991043",
 "name":"Caris LeVert",
 "season":2018,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2017,
@@ -285,7 +285,7 @@
 "id":"3062667",
 "name":"DeAndre' Bembry",
 "season":2019,
-"similarity":16,
+"similarity":17,
 "seasons":[
 {
 "season":2018,
@@ -313,7 +313,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2025,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2025,

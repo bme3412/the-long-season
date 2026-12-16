@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"3059319",
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.3989,
+"p65":0.4067,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0003,
-"team_3":0.0008,
-"any":0.0011
+"team_1":0.0001,
+"team_2":0.0008,
+"team_3":0.001,
+"any":0.0019
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0013,
-"team_2":0.0013,
-"any":0.0026
+"team_1":0.0019,
+"team_2":0.0029,
+"any":0.0048
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0009,
+"smoy":0.0015,
 "all_star":{
-"team_1":0.0055,
-"any":0.0055
+"team_1":0.0067,
+"any":0.0067
 },
 "mip":0.0
 },
@@ -112,13 +112,13 @@
 "percentiles":{
 "ts":33,
 "usage100":19,
-"ft_pct":88,
+"ft_pct":89,
 "fg3a_rate":66,
-"fta_rate":51,
+"fta_rate":50,
 "ast100":19,
 "tov100":12,
 "dreb100":11,
-"oreb100":44,
+"oreb100":45,
 "blk100":76,
 "stl100":44
 },
@@ -203,7 +203,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2025,
-"similarity":61,
+"similarity":62,
 "seasons":[
 {
 "season":2024,
@@ -227,7 +227,7 @@
 "id":"4023",
 "name":"Garrett Temple",
 "season":2019,
-"similarity":53,
+"similarity":55,
 "seasons":[
 {
 "season":2018,
@@ -259,7 +259,7 @@
 "id":"2579321",
 "name":"James Ennis III",
 "season":2020,
-"similarity":44,
+"similarity":46,
 "seasons":[
 {
 "season":2019,
@@ -283,7 +283,7 @@
 "id":"3201",
 "name":"Jared Dudley",
 "season":2019,
-"similarity":44,
+"similarity":46,
 "seasons":[
 {
 "season":2018,
@@ -307,7 +307,7 @@
 "id":"4032",
 "name":"Wesley Matthews",
 "season":2019,
-"similarity":42,
+"similarity":44,
 "seasons":[
 {
 "season":2018,
@@ -339,7 +339,7 @@
 "id":"3899664",
 "name":"Simone Fontecchio",
 "season":2025,
-"similarity":41,
+"similarity":43,
 "seasons":[
 {
 "season":2024,

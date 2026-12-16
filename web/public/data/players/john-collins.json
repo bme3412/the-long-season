@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"3908845",
@@ -59,7 +59,7 @@
 "war":0.3,
 "proj_war":[
 -1.6,
-0.8,
+0.9,
 3.5
 ],
 "proj_gp":[
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.6961,
+"p65":0.6983,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0011,
-"team_3":0.0037,
-"any":0.0048
+"team_1":0.0004,
+"team_2":0.0015,
+"team_3":0.0043,
+"any":0.0062
 },
-"dpoy":0.0005,
+"dpoy":0.0006,
 "all_def":{
-"team_1":0.0086,
-"team_2":0.0189,
-"any":0.0275
+"team_1":0.0089,
+"team_2":0.0179,
+"any":0.0268
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0147,
-"any":0.0147
+"team_1":0.0149,
+"any":0.0149
 },
-"mip":0.0003
+"mip":0.0002
 },
 "stocks100":3.0,
 "team_drtg":107.6,
@@ -111,8 +111,8 @@
 "returning":true,
 "percentiles":{
 "ts":74,
-"usage100":54,
-"ft_pct":25,
+"usage100":55,
+"ft_pct":24,
 "fg3a_rate":38,
 "fta_rate":47,
 "ast100":2,
@@ -120,7 +120,7 @@
 "dreb100":74,
 "oreb100":62,
 "blk100":81,
-"stl100":35
+"stl100":34
 },
 "team_name":"Pistons",
 "team_color":"#C8102E",
@@ -185,7 +185,7 @@
 "id":"2327577",
 "name":"JaMychal Green",
 "season":2019,
-"similarity":49,
+"similarity":51,
 "seasons":[
 {
 "season":2018,
@@ -217,7 +217,7 @@
 "id":"6461",
 "name":"Markieff Morris",
 "season":2018,
-"similarity":41,
+"similarity":43,
 "seasons":[
 {
 "season":2017,
@@ -249,7 +249,7 @@
 "id":"3146557",
 "name":"Jock Landale",
 "season":2026,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2025,
@@ -269,7 +269,7 @@
 "id":"6462",
 "name":"Marcus Morris Sr.",
 "season":2020,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2019,
@@ -301,7 +301,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2023,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2022,
@@ -321,7 +321,7 @@
 },
 {
 "season":2027,
-"war":1.3
+"war":1.2
 }
 ]
 },
@@ -329,7 +329,7 @@
 "id":"4017844",
 "name":"Guerschon Yabusele",
 "season":2025,
-"similarity":38,
+"similarity":41,
 "seasons":[
 {
 "season":2025,

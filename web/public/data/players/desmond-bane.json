@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"4066320",
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8063,
+"p65":0.806,
 "injury":null,
 "awards":{
-"mvp":0.0007,
+"mvp":0.0011,
 "all_nba":{
-"team_1":0.0103,
-"team_2":0.0487,
-"team_3":0.08,
-"any":0.139
+"team_1":0.011,
+"team_2":0.0451,
+"team_3":0.0798,
+"any":0.1359
 },
-"dpoy":0.0002,
+"dpoy":0.0003,
 "all_def":{
-"team_1":0.0192,
-"team_2":0.0285,
-"any":0.0477
+"team_1":0.0165,
+"team_2":0.0253,
+"any":0.0418
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2233,
-"any":0.2233
+"team_1":0.2239,
+"any":0.2239
 },
-"mip":0.0015
+"mip":0.0026
 },
 "stocks100":2.2,
 "team_drtg":110.9,
@@ -167,7 +167,7 @@
 "id":"6588",
 "name":"Evan Fournier",
 "season":2021,
-"similarity":70,
+"similarity":71,
 "seasons":[
 {
 "season":2020,
@@ -195,7 +195,7 @@
 "id":"4278039",
 "name":"Nickeil Alexander-Walker",
 "season":2026,
-"similarity":60,
+"similarity":62,
 "seasons":[
 {
 "season":2025,
@@ -215,7 +215,7 @@
 "id":"2990984",
 "name":"Buddy Hield",
 "season":2023,
-"similarity":59,
+"similarity":61,
 "seasons":[
 {
 "season":2022,
@@ -247,7 +247,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2020,
-"similarity":58,
+"similarity":60,
 "seasons":[
 {
 "season":2019,
@@ -279,7 +279,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2020,
-"similarity":50,
+"similarity":52,
 "seasons":[
 {
 "season":2019,
@@ -311,7 +311,7 @@
 "id":"3893016",
 "name":"Cedi Osman",
 "season":2022,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2021,

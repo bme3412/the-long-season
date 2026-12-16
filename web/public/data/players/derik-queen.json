@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"4869780",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 59,
-76,
+77,
 82
 ],
 "proj_ppg":11.3,
@@ -73,21 +73,21 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.0399,
+"p65":0.0446,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0,
-"any":0.0
+"team_3":0.0001,
+"any":0.0001
 },
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0003,
-"team_2":0.0003,
-"any":0.0006
+"team_2":0.0005,
+"any":0.0008
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0005,
+"smoy":0.0004,
 "all_star":{
-"team_1":0.0019,
-"any":0.0019
+"team_1":0.0027,
+"any":0.0027
 },
 "mip":0.0
 },
@@ -110,12 +110,12 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":61,
+"ts":60,
 "usage100":79,
-"ft_pct":48,
+"ft_pct":47,
 "fg3a_rate":13,
 "fta_rate":92,
-"ast100":52,
+"ast100":53,
 "tov100":96,
 "dreb100":97,
 "oreb100":77,
@@ -137,7 +137,7 @@
 "id":"4871144",
 "name":"Alperen Sengun",
 "season":2022,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2022,
@@ -165,7 +165,7 @@
 "id":"3102530",
 "name":"Jusuf Nurkic",
 "season":2017,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2016,
@@ -197,7 +197,7 @@
 "id":"4066261",
 "name":"Bam Adebayo",
 "season":2020,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2019,
@@ -229,7 +229,7 @@
 "id":"3907487",
 "name":"Marquese Chriss",
 "season":2020,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2019,
@@ -253,7 +253,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2018,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2017,
@@ -285,7 +285,7 @@
 "id":"4258",
 "name":"DeMarcus Cousins",
 "season":2015,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2015,

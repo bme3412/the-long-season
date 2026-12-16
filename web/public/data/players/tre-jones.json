@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"4395626",
@@ -63,7 +63,7 @@
 6.3
 ],
 "proj_gp":[
-57,
+58,
 76,
 82
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0079,
-"any":0.0079
+"team_1":0.0057,
+"any":0.0057
 },
 "mip":0.0
 },
@@ -118,7 +118,7 @@
 "ast100":93,
 "tov100":62,
 "dreb100":16,
-"oreb100":44,
+"oreb100":45,
 "blk100":36,
 "stl100":88
 },
@@ -167,7 +167,7 @@
 "id":"3973",
 "name":"Darren Collison",
 "season":2015,
-"similarity":37,
+"similarity":39,
 "seasons":[
 {
 "season":2015,
@@ -195,7 +195,7 @@
 "id":"4015",
 "name":"Jeff Teague",
 "season":2017,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2016,
@@ -227,7 +227,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2015,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2015,
@@ -255,7 +255,7 @@
 "id":"4238",
 "name":"Eric Bledsoe",
 "season":2017,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2016,
@@ -287,7 +287,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2016,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2015,
@@ -319,7 +319,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2015,
-"similarity":22,
+"similarity":24,
 "seasons":[
 {
 "season":2015,

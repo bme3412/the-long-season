@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"5082206",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 59,
-76,
+77,
 82
 ],
 "proj_ppg":11.3,
@@ -73,32 +73,32 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.0617,
+"p65":0.0651,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0001,
-"any":0.0001
+"team_3":0.0,
+"any":0.0
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0,
-"team_2":0.0002,
-"any":0.0002
+"team_1":0.0001,
+"team_2":0.0,
+"any":0.0001
 },
-"roy":0.0066,
+"roy":0.0081,
 "all_rookie":{
-"team_1":0.2851,
-"team_2":0.4191,
-"any":0.7042
+"team_1":0.2911,
+"team_2":0.4146,
+"any":0.7057
 },
-"smoy":0.0015,
+"smoy":0.0011,
 "all_star":{
-"team_1":0.002,
-"any":0.002
+"team_1":0.0021,
+"any":0.0021
 },
 "mip":0.0
 },
@@ -114,12 +114,12 @@
 "usage100":71,
 "ft_pct":43,
 "fg3a_rate":33,
-"fta_rate":73,
+"fta_rate":72,
 "ast100":63,
-"tov100":56,
+"tov100":55,
 "dreb100":71,
 "oreb100":83,
-"blk100":12,
+"blk100":11,
 "stl100":73
 },
 "team_name":"Bucks",
@@ -130,7 +130,7 @@
 "id":"4709138",
 "name":"Brandin Podziemski",
 "season":2026,
-"similarity":58,
+"similarity":59,
 "seasons":[
 {
 "season":2025,
@@ -150,7 +150,7 @@
 "id":"4432809",
 "name":"Cole Anthony",
 "season":2024,
-"similarity":41,
+"similarity":44,
 "seasons":[
 {
 "season":2023,
@@ -174,7 +174,7 @@
 "id":"3917376",
 "name":"Jaylen Brown",
 "season":2018,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2017,
@@ -206,7 +206,7 @@
 "id":"6579",
 "name":"Will Barton",
 "season":2016,
-"similarity":36,
+"similarity":39,
 "seasons":[
 {
 "season":2015,
@@ -238,7 +238,7 @@
 "id":"5124612",
 "name":"VJ Edgecombe",
 "season":2026,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2026,
@@ -254,7 +254,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2017,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2016,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"4395625",
@@ -60,10 +60,10 @@
 "proj_war":[
 -1.2,
 1.6,
-5.1
+5.0
 ],
 "proj_gp":[
-40,
+39,
 62,
 71
 ],
@@ -73,24 +73,21 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.3915,
-"injury":{
-"status":"Day-To-Day",
-"return_date":"2026-12-16"
-},
+"p65":0.3921,
+"injury":null,
 "awards":{
 "mvp":0.0001,
 "all_nba":{
-"team_1":0.0008,
-"team_2":0.0036,
-"team_3":0.0076,
-"any":0.012
+"team_1":0.0009,
+"team_2":0.0031,
+"team_3":0.0069,
+"any":0.0109
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0026,
-"team_2":0.0038,
-"any":0.0064
+"team_1":0.0023,
+"team_2":0.0039,
+"any":0.0062
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0371,
-"any":0.0371
+"team_1":0.036,
+"any":0.036
 },
-"mip":0.0001
+"mip":0.0002
 },
 "stocks100":1.3,
 "team_drtg":112.9,
@@ -113,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":24,
+"ts":23,
 "usage100":87,
 "ft_pct":7,
 "fg3a_rate":23,
@@ -176,7 +173,7 @@
 "id":"3913176",
 "name":"Brandon Ingram",
 "season":2026,
-"similarity":40,
+"similarity":43,
 "seasons":[
 {
 "season":2025,
@@ -196,7 +193,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2020,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2019,
@@ -228,7 +225,7 @@
 "id":"4395723",
 "name":"Keldon Johnson",
 "season":2023,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2022,
@@ -260,7 +257,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2021,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2020,
@@ -292,7 +289,7 @@
 "id":"6578",
 "name":"Harrison Barnes",
 "season":2018,
-"similarity":37,
+"similarity":39,
 "seasons":[
 {
 "season":2017,
@@ -324,7 +321,7 @@
 "id":"3149673",
 "name":"Pascal Siakam",
 "season":2021,
-"similarity":37,
+"similarity":39,
 "seasons":[
 {
 "season":2020,

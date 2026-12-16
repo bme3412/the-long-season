@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"4278104",
@@ -58,12 +58,12 @@
 "impact_season":1.5,
 "war":1.7,
 "proj_war":[
-1.8,
+1.9,
 4.6,
-8.0
+8.3
 ],
 "proj_gp":[
-48,
+49,
 69,
 78
 ],
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6471,
+"p65":0.6529,
 "injury":null,
 "awards":{
-"mvp":0.0004,
+"mvp":0.0005,
 "all_nba":{
 "team_1":0.003,
-"team_2":0.014,
-"team_3":0.0359,
-"any":0.0529
+"team_2":0.0196,
+"team_3":0.0356,
+"any":0.0582
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0041,
-"team_2":0.0089,
-"any":0.013
+"team_1":0.0058,
+"team_2":0.0092,
+"any":0.015
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.112,
-"any":0.112
+"team_1":0.1179,
+"any":0.1179
 },
-"mip":0.0009
+"mip":0.0008
 },
 "stocks100":2.1,
 "team_drtg":115.3,
@@ -112,7 +112,7 @@
 "percentiles":{
 "ts":78,
 "usage100":77,
-"ft_pct":41,
+"ft_pct":40,
 "fg3a_rate":73,
 "fta_rate":61,
 "ast100":14,
@@ -173,7 +173,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2025,
-"similarity":46,
+"similarity":48,
 "seasons":[
 {
 "season":2024,
@@ -189,7 +189,7 @@
 },
 {
 "season":2027,
-"war":0.4
+"war":0.6
 }
 ]
 },
@@ -197,7 +197,7 @@
 "id":"4065732",
 "name":"De'Andre Hunter",
 "season":2025,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2024,
@@ -221,7 +221,7 @@
 "id":"2489663",
 "name":"Kelly Olynyk",
 "season":2020,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2019,
@@ -253,7 +253,7 @@
 "id":"4278355",
 "name":"Obi Toppin",
 "season":2025,
-"similarity":36,
+"similarity":38,
 "seasons":[
 {
 "season":2024,
@@ -277,7 +277,7 @@
 "id":"6466",
 "name":"Chandler Parsons",
 "season":2016,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2015,
@@ -309,7 +309,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2026,
-"similarity":32,
+"similarity":34,
 "seasons":[
 {
 "season":2025,

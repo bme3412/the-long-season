@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"4397077",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 45,
-68,
+67,
 77
 ],
 "proj_ppg":9.6,
@@ -73,21 +73,21 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.0742,
+"p65":0.0759,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0001,
-"team_3":0.0,
-"any":0.0002
+"team_1":0.0,
+"team_2":0.0,
+"team_3":0.0001,
+"any":0.0001
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0004,
+"team_1":0.0007,
 "team_2":0.0014,
-"any":0.0018
+"any":0.0021
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0015,
-"any":0.0015
+"team_1":0.0022,
+"any":0.0022
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":3.8,
 "team_drtg":113.4,
@@ -173,7 +173,7 @@
 "id":"4278049",
 "name":"Daniel Gafford",
 "season":2026,
-"similarity":45,
+"similarity":47,
 "seasons":[
 {
 "season":2025,
@@ -193,7 +193,7 @@
 "id":"3064559",
 "name":"Damian Jones",
 "season":2022,
-"similarity":38,
+"similarity":40,
 "seasons":[
 {
 "season":2021,
@@ -217,7 +217,7 @@
 "id":"3032976",
 "name":"Rudy Gobert",
 "season":2023,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2022,
@@ -249,7 +249,7 @@
 "id":"4066328",
 "name":"Jarrett Allen",
 "season":2026,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2025,
@@ -269,7 +269,7 @@
 "id":"2993370",
 "name":"Richaun Holmes",
 "season":2019,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2018,
@@ -301,7 +301,7 @@
 "id":"3906665",
 "name":"Brandon Clarke",
 "season":2023,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2022,

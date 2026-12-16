@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"3136193",
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8222,
+"p65":0.8231,
 "injury":null,
 "awards":{
-"mvp":0.001,
+"mvp":0.0007,
 "all_nba":{
-"team_1":0.0333,
-"team_2":0.11,
-"team_3":0.1496,
-"any":0.2929
+"team_1":0.0325,
+"team_2":0.1144,
+"team_3":0.1526,
+"any":0.2995
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0067,
+"team_1":0.0058,
 "team_2":0.0112,
-"any":0.0179
+"any":0.017
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.4836,
-"any":0.4836
+"team_1":0.4834,
+"any":0.4834
 },
-"mip":0.0036
+"mip":0.0032
 },
 "stocks100":1.7,
 "team_drtg":115.0,
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":59,
+"ts":58,
 "usage100":94,
 "ft_pct":91,
 "fg3a_rate":27,
 "fta_rate":82,
-"ast100":77,
+"ast100":78,
 "tov100":73,
 "dreb100":3,
 "oreb100":11,
-"blk100":12,
-"stl100":35
+"blk100":11,
+"stl100":34
 },
 "team_name":"Suns",
 "team_color":"#1D1160",
@@ -197,7 +197,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2018,
-"similarity":51,
+"similarity":53,
 "seasons":[
 {
 "season":2017,
@@ -229,7 +229,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2023,
-"similarity":45,
+"similarity":47,
 "seasons":[
 {
 "season":2022,
@@ -261,7 +261,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2017,
-"similarity":43,
+"similarity":45,
 "seasons":[
 {
 "season":2016,
@@ -293,7 +293,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2023,
-"similarity":42,
+"similarity":44,
 "seasons":[
 {
 "season":2022,
@@ -325,7 +325,7 @@
 "id":"3978",
 "name":"DeMar DeRozan",
 "season":2018,
-"similarity":41,
+"similarity":43,
 "seasons":[
 {
 "season":2017,
@@ -357,7 +357,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2021,
-"similarity":38,
+"similarity":41,
 "seasons":[
 {
 "season":2020,

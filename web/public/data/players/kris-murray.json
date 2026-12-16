@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"4594326",
@@ -59,15 +59,15 @@
 "war":0.3,
 "proj_war":[
 -1.0,
-1.1,
-3.6
+1.0,
+3.5
 ],
 "proj_gp":[
-44,
+45,
 63,
 76
 ],
-"proj_ppg":6.6,
+"proj_ppg":6.5,
 "min":423,
 "games_left":55,
 "max_gp":68,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0028,
-"any":0.0028
+"team_1":0.0029,
+"any":0.0029
 },
 "mip":0.0
 },
@@ -112,14 +112,14 @@
 "percentiles":{
 "ts":14,
 "usage100":3,
-"ft_pct":4,
+"ft_pct":3,
 "fg3a_rate":72,
 "fta_rate":12,
 "ast100":36,
-"tov100":8,
+"tov100":9,
 "dreb100":23,
 "oreb100":77,
-"blk100":79,
+"blk100":78,
 "stl100":95
 },
 "team_name":"Grizzlies",
@@ -149,7 +149,7 @@
 "id":"4247",
 "name":"Wesley Johnson",
 "season":2016,
-"similarity":50,
+"similarity":52,
 "seasons":[
 {
 "season":2015,
@@ -177,7 +177,7 @@
 "id":"4278052",
 "name":"Chuma Okeke",
 "season":2022,
-"similarity":45,
+"similarity":47,
 "seasons":[
 {
 "season":2021,
@@ -205,7 +205,7 @@
 "id":"3134932",
 "name":"John Konchar",
 "season":2023,
-"similarity":43,
+"similarity":45,
 "seasons":[
 {
 "season":2022,
@@ -233,7 +233,7 @@
 "id":"3907498",
 "name":"Matisse Thybulle",
 "season":2023,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2022,
@@ -265,7 +265,7 @@
 "id":"3988",
 "name":"Danny Green",
 "season":2016,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2015,
@@ -297,7 +297,7 @@
 "id":"6591",
 "name":"Maurice Harkless",
 "season":2019,
-"similarity":27,
+"similarity":29,
 "seasons":[
 {
 "season":2018,

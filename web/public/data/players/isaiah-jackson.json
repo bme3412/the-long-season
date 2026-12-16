@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"4432170",
@@ -58,12 +58,12 @@
 "impact_season":0.7,
 "war":0.3,
 "proj_war":[
--0.9,
+-0.8,
 0.8,
 2.7
 ],
 "proj_gp":[
-52,
+53,
 73,
 81
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0005,
-"any":0.0005
+"team_1":0.0004,
+"any":0.0004
 },
 "mip":0.0
 },
@@ -110,9 +110,9 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":88,
+"ts":89,
 "usage100":43,
-"ft_pct":12,
+"ft_pct":11,
 "fg3a_rate":8,
 "fta_rate":50,
 "ast100":49,
@@ -161,7 +161,7 @@
 "id":"3999",
 "name":"James Johnson",
 "season":2015,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2015,
@@ -189,7 +189,7 @@
 "id":"4684740",
 "name":"Amen Thompson",
 "season":2025,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2024,
@@ -213,7 +213,7 @@
 "id":"4277964",
 "name":"Xavier Tillman",
 "season":2023,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2022,
@@ -241,7 +241,7 @@
 "id":"4278562",
 "name":"Paul Reed",
 "season":2024,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2023,
@@ -269,7 +269,7 @@
 "id":"4684742",
 "name":"Ausar Thompson",
 "season":2025,
-"similarity":11,
+"similarity":13,
 "seasons":[
 {
 "season":2024,
@@ -293,7 +293,7 @@
 "id":"2993874",
 "name":"Kyle Anderson",
 "season":2018,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2017,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"1966",
@@ -60,34 +60,34 @@
 "proj_war":[
 2.0,
 4.8,
-8.3
+8.2
 ],
 "proj_gp":[
 44,
 65,
 74
 ],
-"proj_ppg":15.8,
+"proj_ppg":15.9,
 "min":684,
 "games_left":55,
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.5119,
+"p65":0.5117,
 "injury":null,
 "awards":{
-"mvp":0.0004,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0048,
-"team_2":0.0259,
-"team_3":0.0469,
-"any":0.0776
+"team_1":0.0045,
+"team_2":0.0219,
+"team_3":0.05,
+"any":0.0764
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0079,
-"team_2":0.0148,
-"any":0.0227
+"team_1":0.0061,
+"team_2":0.0117,
+"any":0.0178
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1483,
-"any":0.1483
+"team_1":0.1448,
+"any":0.1448
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":2.4,
 "team_drtg":112.7,
@@ -110,16 +110,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":64,
+"ts":63,
 "usage100":74,
 "ft_pct":32,
 "fg3a_rate":24,
-"fta_rate":54,
+"fta_rate":53,
 "ast100":92,
 "tov100":78,
 "dreb100":82,
 "oreb100":11,
-"blk100":52,
+"blk100":51,
 "stl100":50
 },
 "team_name":"76ers",
@@ -203,7 +203,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2026,
-"similarity":6,
+"similarity":7,
 "seasons":[
 {
 "season":2025,
@@ -223,7 +223,7 @@
 "id":"272",
 "name":"Manu Ginobili",
 "season":2018,
-"similarity":6,
+"similarity":7,
 "seasons":[
 {
 "season":2017,
@@ -239,7 +239,7 @@
 "id":"662",
 "name":"Paul Pierce",
 "season":2015,
-"similarity":4,
+"similarity":5,
 "seasons":[
 {
 "season":2015,
@@ -291,7 +291,7 @@
 },
 {
 "season":2027,
-"war":0.9
+"war":1.1
 }
 ]
 },
@@ -299,7 +299,7 @@
 "id":"6478",
 "name":"Nikola Vucevic",
 "season":2026,
-"similarity":1,
+"similarity":2,
 "seasons":[
 {
 "season":2025,

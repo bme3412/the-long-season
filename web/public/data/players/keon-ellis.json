@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"4702177",
@@ -63,7 +63,7 @@
 3.5
 ],
 "proj_gp":[
-53,
+54,
 73,
 81
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0006,
-"any":0.0006
+"team_1":0.0012,
+"any":0.0012
 },
 "mip":0.0
 },
@@ -115,7 +115,7 @@
 "ft_pct":25,
 "fg3a_rate":93,
 "fta_rate":24,
-"ast100":39,
+"ast100":40,
 "tov100":6,
 "dreb100":11,
 "oreb100":13,
@@ -155,7 +155,7 @@
 "id":"6468",
 "name":"Iman Shumpert",
 "season":2019,
-"similarity":41,
+"similarity":43,
 "seasons":[
 {
 "season":2018,
@@ -179,7 +179,7 @@
 "id":"4397020",
 "name":"Luguentz Dort",
 "season":2026,
-"similarity":27,
+"similarity":29,
 "seasons":[
 {
 "season":2025,
@@ -199,7 +199,7 @@
 "id":"3062679",
 "name":"Josh Hart",
 "season":2019,
-"similarity":24,
+"similarity":26,
 "seasons":[
 {
 "season":2018,
@@ -231,7 +231,7 @@
 "id":"3133626",
 "name":"Kenrich Williams",
 "season":2019,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2019,
@@ -259,7 +259,7 @@
 "id":"4277813",
 "name":"Herbert Jones",
 "season":2026,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2025,
@@ -279,7 +279,7 @@
 "id":"2581190",
 "name":"Josh Richardson",
 "season":2017,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2016,

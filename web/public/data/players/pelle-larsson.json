@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"4601025",
@@ -59,7 +59,7 @@
 "war":-0.1,
 "proj_war":[
 -2.8,
--0.2,
+-0.1,
 2.3
 ],
 "proj_gp":[
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.4673,
+"p65":0.4477,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.001,
-"team_3":0.0012,
-"any":0.0022
+"team_1":0.0002,
+"team_2":0.0002,
+"team_3":0.0011,
+"any":0.0015
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
 "team_1":0.0016,
-"team_2":0.0024,
-"any":0.004
+"team_2":0.0022,
+"any":0.0038
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0065,
-"any":0.0065
+"team_1":0.0053,
+"any":0.0053
 },
 "mip":0.0002
 },
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":87,
+"ts":88,
 "usage100":22,
 "ft_pct":93,
 "fg3a_rate":42,
@@ -118,7 +118,7 @@
 "ast100":61,
 "tov100":59,
 "dreb100":8,
-"oreb100":44,
+"oreb100":45,
 "blk100":5,
 "stl100":78
 },
@@ -143,7 +143,7 @@
 "id":"4592691",
 "name":"Jake LaRavia",
 "season":2025,
-"similarity":24,
+"similarity":26,
 "seasons":[
 {
 "season":2024,
@@ -167,7 +167,7 @@
 "id":"4396818",
 "name":"Jordan Miller",
 "season":2026,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2025,
@@ -183,7 +183,7 @@
 "id":"4397014",
 "name":"Quentin Grimes",
 "season":2026,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2025,
@@ -203,7 +203,7 @@
 "id":"4997536",
 "name":"Gui Santos",
 "season":2026,
-"similarity":19,
+"similarity":20,
 "seasons":[
 {
 "season":2025,
@@ -223,7 +223,7 @@
 "id":"4278594",
 "name":"Naji Marshall",
 "season":2026,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2025,
@@ -243,7 +243,7 @@
 "id":"4432811",
 "name":"Josh Green",
 "season":2023,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2022,

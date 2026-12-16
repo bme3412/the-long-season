@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"4277919",
@@ -58,12 +58,12 @@
 "impact_season":2.3,
 "war":0.5,
 "proj_war":[
--0.2,
-1.1,
+-0.1,
+1.2,
 3.2
 ],
 "proj_gp":[
-29,
+30,
 52,
 69
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0003,
-"any":0.0003
+"team_1":0.0007,
+"any":0.0007
 },
 "mip":0.0
 },
@@ -111,12 +111,12 @@
 "returning":false,
 "percentiles":{
 "ts":99,
-"usage100":11,
+"usage100":12,
 "ft_pct":5,
-"fg3a_rate":14,
+"fg3a_rate":13,
 "fta_rate":58,
 "ast100":11,
-"tov100":24,
+"tov100":23,
 "dreb100":92,
 "oreb100":89,
 "blk100":99,
@@ -179,7 +179,7 @@
 "id":"4278049",
 "name":"Daniel Gafford",
 "season":2024,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2023,
@@ -207,7 +207,7 @@
 "id":"4257",
 "name":"Derrick Favors",
 "season":2021,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2020,
@@ -227,7 +227,7 @@
 "id":"3452",
 "name":"JaVale McGee",
 "season":2020,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2019,
@@ -259,7 +259,7 @@
 "id":"3064560",
 "name":"Luke Kornet",
 "season":2025,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2024,
@@ -283,7 +283,7 @@
 "id":"4397424",
 "name":"Neemias Queta",
 "season":2026,
-"similarity":12,
+"similarity":14,
 "seasons":[
 {
 "season":2025,
@@ -303,7 +303,7 @@
 "id":"4433136",
 "name":"Walker Kessler",
 "season":2025,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2024,

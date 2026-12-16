@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"5106058",
@@ -63,7 +63,7 @@
 1.6
 ],
 "proj_gp":[
-53,
+54,
 74,
 82
 ],
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0,
+"roy":0.0004,
 "all_rookie":{
-"team_1":0.0182,
-"team_2":0.1035,
-"any":0.1217
+"team_1":0.0215,
+"team_2":0.0973,
+"any":0.1188
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0001,
-"any":0.0001
+"team_1":0.0004,
+"any":0.0004
 },
 "mip":0.0
 },
@@ -116,7 +116,7 @@
 "fg3a_rate":92,
 "fta_rate":7,
 "ast100":9,
-"tov100":24,
+"tov100":23,
 "dreb100":3,
 "oreb100":7,
 "blk100":36,
@@ -130,7 +130,7 @@
 "id":"4432811",
 "name":"Josh Green",
 "season":2025,
-"similarity":38,
+"similarity":41,
 "seasons":[
 {
 "season":2024,
@@ -154,7 +154,7 @@
 "id":"4711297",
 "name":"Justin Edwards",
 "season":2025,
-"similarity":24,
+"similarity":26,
 "seasons":[
 {
 "season":2025,
@@ -174,7 +174,7 @@
 "id":"5081727",
 "name":"Sidy Cissoko",
 "season":2026,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2025,
@@ -194,7 +194,7 @@
 "id":"3134881",
 "name":"Stanley Johnson",
 "season":2021,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2020,
@@ -218,7 +218,7 @@
 "id":"3137259",
 "name":"Gabe Vincent",
 "season":2023,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2022,
@@ -250,7 +250,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2026,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2025,

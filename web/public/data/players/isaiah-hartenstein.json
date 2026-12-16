@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"4222252",
@@ -59,11 +59,11 @@
 "war":1.0,
 "proj_war":[
 0.3,
-3.0,
-6.0
+2.9,
+6.1
 ],
 "proj_gp":[
-57,
+56,
 75,
 81
 ],
@@ -73,24 +73,24 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6573,
+"p65":0.6557,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2026-12-16"
 },
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0003,
-"team_2":0.001,
+"team_1":0.0004,
+"team_2":0.0014,
 "team_3":0.0036,
-"any":0.0049
+"any":0.0054
 },
-"dpoy":0.0002,
+"dpoy":0.0005,
 "all_def":{
-"team_1":0.006,
-"team_2":0.0112,
-"any":0.0172
+"team_1":0.0057,
+"team_2":0.0106,
+"any":0.0163
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0154,
-"any":0.0154
+"team_1":0.0146,
+"any":0.0146
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":2.6,
 "team_drtg":110.4,
@@ -123,7 +123,7 @@
 "dreb100":99,
 "oreb100":92,
 "blk100":56,
-"stl100":58
+"stl100":59
 },
 "team_name":"Thunder",
 "team_color":"#007AC1",
@@ -182,7 +182,7 @@
 "id":"3444",
 "name":"Kosta Koufos",
 "season":2018,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2017,
@@ -202,7 +202,7 @@
 "id":"4270",
 "name":"Trevor Booker",
 "season":2017,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2016,
@@ -222,7 +222,7 @@
 "id":"6474",
 "name":"Tristan Thompson",
 "season":2019,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2018,
@@ -250,7 +250,7 @@
 "id":"2016",
 "name":"Zaza Pachulia",
 "season":2015,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2015,
@@ -278,7 +278,7 @@
 "id":"3102530",
 "name":"Jusuf Nurkic",
 "season":2026,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2025,
@@ -298,7 +298,7 @@
 "id":"3155535",
 "name":"Kevon Looney",
 "season":2025,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2024,

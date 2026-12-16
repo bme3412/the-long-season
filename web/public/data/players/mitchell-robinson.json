@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"4351852",
@@ -58,13 +58,13 @@
 "impact_season":-0.4,
 "war":0.7,
 "proj_war":[
-0.4,
+0.5,
 1.7,
-3.7
+3.8
 ],
 "proj_gp":[
 31,
-54,
+53,
 71
 ],
 "proj_ppg":5.8,
@@ -74,10 +74,7 @@
 "can_miss":0,
 "ineligible_65":false,
 "p65":0.0,
-"injury":{
-"status":"Day-To-Day",
-"return_date":"2026-12-16"
-},
+"injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
@@ -100,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.003,
-"any":0.003
+"team_1":0.0026,
+"any":0.0026
 },
 "mip":0.0
 },
@@ -113,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":80,
+"ts":79,
 "usage100":5,
 "ft_pct":0,
 "fg3a_rate":0,
 "fta_rate":99,
-"ast100":4,
-"tov100":41,
+"ast100":3,
+"tov100":40,
 "dreb100":89,
 "oreb100":96,
 "blk100":92,
-"stl100":65
+"stl100":66
 },
 "team_name":"Celtics",
 "team_color":"#007A33",
@@ -182,7 +179,7 @@
 "id":"2774",
 "name":"Ian Mahinmi",
 "season":2016,
-"similarity":48,
+"similarity":50,
 "seasons":[
 {
 "season":2015,
@@ -214,7 +211,7 @@
 "id":"4278049",
 "name":"Daniel Gafford",
 "season":2026,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2025,
@@ -234,7 +231,7 @@
 "id":"3032976",
 "name":"Rudy Gobert",
 "season":2023,
-"similarity":22,
+"similarity":24,
 "seasons":[
 {
 "season":2022,
@@ -266,7 +263,7 @@
 "id":"2991235",
 "name":"Steven Adams",
 "season":2021,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2020,
@@ -294,7 +291,7 @@
 "id":"2488653",
 "name":"Mason Plumlee",
 "season":2018,
-"similarity":20,
+"similarity":21,
 "seasons":[
 {
 "season":2017,
@@ -326,7 +323,7 @@
 "id":"4259",
 "name":"Ed Davis",
 "season":2016,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2015,

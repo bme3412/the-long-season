@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"4702382",
@@ -58,13 +58,13 @@
 "impact_season":1.3,
 "war":0.9,
 "proj_war":[
-0.0,
-2.4,
+0.1,
+2.5,
 5.5
 ],
 "proj_gp":[
 48,
-69,
+70,
 79
 ],
 "proj_ppg":13.3,
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6527,
+"p65":0.6619,
 "injury":null,
 "awards":{
-"mvp":0.0003,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0006,
-"team_2":0.0026,
-"team_3":0.0075,
-"any":0.0107
+"team_1":0.0001,
+"team_2":0.0018,
+"team_3":0.0069,
+"any":0.0088
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0026,
-"team_2":0.0042,
-"any":0.0068
+"team_1":0.001,
+"team_2":0.0041,
+"any":0.0051
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.089,
+"smoy":0.0906,
 "all_star":{
-"team_1":0.0327,
-"any":0.0327
+"team_1":0.0299,
+"any":0.0299
 },
-"mip":0.0021
+"mip":0.0018
 },
 "stocks100":1.1,
 "team_drtg":110.9,
@@ -115,8 +115,8 @@
 "ft_pct":37,
 "fg3a_rate":97,
 "fta_rate":2,
-"ast100":16,
-"tov100":21,
+"ast100":17,
+"tov100":20,
 "dreb100":18,
 "oreb100":53,
 "blk100":21,
@@ -143,7 +143,7 @@
 "id":"3157465",
 "name":"Duncan Robinson",
 "season":2020,
-"similarity":68,
+"similarity":70,
 "seasons":[
 {
 "season":2019,
@@ -175,7 +175,7 @@
 "id":"4065778",
 "name":"Max Strus",
 "season":2022,
-"similarity":54,
+"similarity":56,
 "seasons":[
 {
 "season":2021,
@@ -207,7 +207,7 @@
 "id":"3913174",
 "name":"Luke Kennard",
 "season":2023,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2022,
@@ -239,7 +239,7 @@
 "id":"4065804",
 "name":"Sam Hauser",
 "season":2023,
-"similarity":44,
+"similarity":46,
 "seasons":[
 {
 "season":2022,
@@ -271,7 +271,7 @@
 "id":"2528588",
 "name":"Doug McDermott",
 "season":2020,
-"similarity":38,
+"similarity":40,
 "seasons":[
 {
 "season":2019,
@@ -303,7 +303,7 @@
 "id":"2990969",
 "name":"Georges Niang",
 "season":2021,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2020,

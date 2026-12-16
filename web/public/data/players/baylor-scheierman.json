@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"4593841",
@@ -63,8 +63,8 @@
 4.1
 ],
 "proj_gp":[
-54,
-74,
+55,
+75,
 82
 ],
 "proj_ppg":6.9,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0089,
-"any":0.0089
+"team_1":0.0082,
+"any":0.0082
 },
 "mip":0.0
 },
@@ -110,10 +110,10 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":59,
+"ts":58,
 "usage100":26,
 "ft_pct":97,
-"fg3a_rate":82,
+"fg3a_rate":83,
 "fta_rate":19,
 "ast100":45,
 "tov100":49,
@@ -143,7 +143,7 @@
 "id":"3934673",
 "name":"Donte DiVincenzo",
 "season":2023,
-"similarity":61,
+"similarity":63,
 "seasons":[
 {
 "season":2022,
@@ -171,7 +171,7 @@
 "id":"2968436",
 "name":"Joe Ingles",
 "season":2016,
-"similarity":42,
+"similarity":44,
 "seasons":[
 {
 "season":2015,
@@ -203,7 +203,7 @@
 "id":"4431736",
 "name":"Toumani Camara",
 "season":2025,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2024,
@@ -219,7 +219,7 @@
 },
 {
 "season":2027,
-"war":1.1
+"war":1.0
 }
 ]
 },
@@ -227,7 +227,7 @@
 "id":"2580365",
 "name":"Larry Nance Jr.",
 "season":2021,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2020,
@@ -259,7 +259,7 @@
 "id":"6637",
 "name":"Kent Bazemore",
 "season":2016,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2015,
@@ -291,7 +291,7 @@
 "id":"3062679",
 "name":"Josh Hart",
 "season":2020,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2019,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"5174983",
@@ -73,32 +73,32 @@
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.1176,
+"p65":0.1205,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
-"team_3":0.0004,
+"team_2":0.0001,
+"team_3":0.0003,
 "any":0.0004
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0023,
-"team_2":0.0034,
-"any":0.0057
+"team_1":0.0017,
+"team_2":0.0025,
+"any":0.0042
 },
-"roy":0.0045,
+"roy":0.0044,
 "all_rookie":{
-"team_1":0.1282,
-"team_2":0.3128,
-"any":0.441
+"team_1":0.1394,
+"team_2":0.3094,
+"any":0.4488
 },
-"smoy":0.001,
+"smoy":0.0013,
 "all_star":{
-"team_1":0.0056,
-"any":0.0056
+"team_1":0.0049,
+"any":0.0049
 },
 "mip":0.0
 },
@@ -110,15 +110,15 @@
 "rookie":true,
 "returning":false,
 "percentiles":{
-"ts":81,
-"usage100":48,
-"ft_pct":4,
+"ts":80,
+"usage100":49,
+"ft_pct":3,
 "fg3a_rate":4,
 "fta_rate":80,
-"ast100":41,
+"ast100":42,
 "tov100":69,
-"dreb100":87,
-"oreb100":98,
+"dreb100":86,
+"oreb100":97,
 "blk100":98,
 "stl100":1
 },
@@ -130,7 +130,7 @@
 "id":"4017837",
 "name":"Ivica Zubac",
 "season":2019,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2018,
@@ -162,7 +162,7 @@
 "id":"4600663",
 "name":"Zach Edey",
 "season":2025,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2025,
@@ -182,7 +182,7 @@
 "id":"6477",
 "name":"Jonas Valanciunas",
 "season":2015,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2015,
@@ -210,7 +210,7 @@
 "id":"4397102",
 "name":"Bol Bol",
 "season":2023,
-"similarity":12,
+"similarity":14,
 "seasons":[
 {
 "season":2022,
@@ -234,7 +234,7 @@
 "id":"2596107",
 "name":"Alex Len",
 "season":2017,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2016,
@@ -266,7 +266,7 @@
 "id":"3134908",
 "name":"Jakob Poeltl",
 "season":2018,
-"similarity":10,
+"similarity":12,
 "seasons":[
 {
 "season":2017,

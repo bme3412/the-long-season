@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"4433247",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 58,
-75,
+76,
 81
 ],
 "proj_ppg":14.4,
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8141,
+"p65":0.8257,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0005,
 "all_nba":{
-"team_1":0.0008,
-"team_2":0.0089,
-"team_3":0.0185,
-"any":0.0282
+"team_1":0.002,
+"team_2":0.0083,
+"team_3":0.0195,
+"any":0.0298
 },
-"dpoy":0.0021,
+"dpoy":0.0026,
 "all_def":{
-"team_1":0.0379,
-"team_2":0.0602,
-"any":0.0981
+"team_1":0.0385,
+"team_2":0.071,
+"any":0.1095
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0719,
-"any":0.0719
+"team_1":0.0774,
+"any":0.0774
 },
-"mip":0.0035
+"mip":0.0046
 },
 "stocks100":2.4,
 "team_drtg":105.2,
@@ -114,13 +114,13 @@
 "usage100":57,
 "ft_pct":15,
 "fg3a_rate":31,
-"fta_rate":71,
-"ast100":41,
+"fta_rate":70,
+"ast100":42,
 "tov100":49,
 "dreb100":54,
 "oreb100":53,
 "blk100":61,
-"stl100":35
+"stl100":34
 },
 "team_name":"Timberwolves",
 "team_color":"#0C2340",
@@ -161,7 +161,7 @@
 "id":"4278594",
 "name":"Naji Marshall",
 "season":2023,
-"similarity":68,
+"similarity":70,
 "seasons":[
 {
 "season":2022,
@@ -193,7 +193,7 @@
 "id":"2982340",
 "name":"Justin Anderson",
 "season":2017,
-"similarity":62,
+"similarity":64,
 "seasons":[
 {
 "season":2016,
@@ -221,7 +221,7 @@
 "id":"6462",
 "name":"Marcus Morris Sr.",
 "season":2016,
-"similarity":61,
+"similarity":63,
 "seasons":[
 {
 "season":2015,
@@ -253,7 +253,7 @@
 "id":"2583632",
 "name":"Royce O'Neale",
 "season":2018,
-"similarity":61,
+"similarity":62,
 "seasons":[
 {
 "season":2018,
@@ -281,7 +281,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2020,
-"similarity":61,
+"similarity":62,
 "seasons":[
 {
 "season":2019,
@@ -313,7 +313,7 @@
 "id":"6579",
 "name":"Will Barton",
 "season":2016,
-"similarity":57,
+"similarity":59,
 "seasons":[
 {
 "season":2015,

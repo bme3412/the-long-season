@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"4397014",
@@ -60,11 +60,11 @@
 "proj_war":[
 -1.6,
 0.9,
-3.8
+3.7
 ],
 "proj_gp":[
 48,
-69,
+70,
 79
 ],
 "proj_ppg":12.4,
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6219,
+"p65":0.6375,
 "injury":null,
 "awards":{
 "mvp":0.0001,
 "all_nba":{
-"team_1":0.0003,
-"team_2":0.0029,
-"team_3":0.0089,
-"any":0.0121
+"team_1":0.0004,
+"team_2":0.0028,
+"team_3":0.008,
+"any":0.0112
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0031,
-"team_2":0.0059,
-"any":0.009
+"team_1":0.0026,
+"team_2":0.0082,
+"any":0.0108
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0393,
+"smoy":0.0361,
 "all_star":{
-"team_1":0.026,
-"any":0.026
+"team_1":0.0267,
+"any":0.0267
 },
 "mip":0.0002
 },
@@ -113,11 +113,11 @@
 "ts":79,
 "usage100":41,
 "ft_pct":50,
-"fg3a_rate":70,
+"fg3a_rate":69,
 "fta_rate":84,
 "ast100":58,
-"tov100":56,
-"dreb100":13,
+"tov100":55,
+"dreb100":14,
 "oreb100":26,
 "blk100":21,
 "stl100":19
@@ -161,7 +161,7 @@
 "id":"4601025",
 "name":"Pelle Larsson",
 "season":2026,
-"similarity":48,
+"similarity":50,
 "seasons":[
 {
 "season":2025,
@@ -181,7 +181,7 @@
 "id":"4066457",
 "name":"Austin Reaves",
 "season":2024,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2023,
@@ -209,7 +209,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2022,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2021,
@@ -241,7 +241,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2025,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2024,
@@ -265,7 +265,7 @@
 "id":"4396818",
 "name":"Jordan Miller",
 "season":2026,
-"similarity":31,
+"similarity":33,
 "seasons":[
 {
 "season":2025,
@@ -281,7 +281,7 @@
 "id":"4280151",
 "name":"Corey Kispert",
 "season":2026,
-"similarity":27,
+"similarity":29,
 "seasons":[
 {
 "season":2025,

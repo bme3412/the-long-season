@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"4277847",
@@ -58,9 +58,9 @@
 "impact_season":0.3,
 "war":0.9,
 "proj_war":[
--0.2,
+-0.3,
 2.6,
-5.9
+5.8
 ],
 "proj_gp":[
 58,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8203,
+"p65":0.8237,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0003,
-"team_2":0.0032,
+"team_1":0.0005,
+"team_2":0.0031,
 "team_3":0.0074,
-"any":0.0109
+"any":0.011
 },
 "dpoy":0.0001,
 "all_def":{
-"team_1":0.0132,
-"team_2":0.0284,
-"any":0.0416
+"team_1":0.0142,
+"team_2":0.0249,
+"any":0.0391
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0425,
-"any":0.0425
+"team_1":0.0358,
+"any":0.0358
 },
-"mip":0.0005
+"mip":0.0007
 },
 "stocks100":2.6,
 "team_drtg":110.9,
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":87,
+"ts":88,
 "usage100":21,
 "ft_pct":34,
 "fg3a_rate":24,
@@ -120,7 +120,7 @@
 "dreb100":89,
 "oreb100":82,
 "blk100":68,
-"stl100":35
+"stl100":34
 },
 "team_name":"Magic",
 "team_color":"#0077C0",
@@ -179,7 +179,7 @@
 "id":"2531367",
 "name":"Dwight Powell",
 "season":2020,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2019,
@@ -211,7 +211,7 @@
 "id":"4277951",
 "name":"Luka Garza",
 "season":2026,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2025,
@@ -231,7 +231,7 @@
 "id":"4277848",
 "name":"Marvin Bagley III",
 "season":2026,
-"similarity":38,
+"similarity":40,
 "seasons":[
 {
 "season":2025,
@@ -243,7 +243,7 @@
 },
 {
 "season":2027,
-"war":0.1
+"war":0.3
 }
 ]
 },
@@ -251,7 +251,7 @@
 "id":"2327577",
 "name":"JaMychal Green",
 "season":2017,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2016,
@@ -283,7 +283,7 @@
 "id":"2579258",
 "name":"Cody Zeller",
 "season":2019,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2018,
@@ -315,7 +315,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2022,
-"similarity":32,
+"similarity":34,
 "seasons":[
 {
 "season":2021,

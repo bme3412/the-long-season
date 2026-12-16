@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"4395724",
@@ -58,13 +58,13 @@
 "impact_season":4.2,
 "war":2.5,
 "proj_war":[
-3.8,
+3.9,
 7.3,
 11.2
 ],
 "proj_gp":[
-46,
-68,
+47,
+69,
 78
 ],
 "proj_ppg":15.6,
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6301,
+"p65":0.6386,
 "injury":null,
 "awards":{
 "mvp":0.0004,
 "all_nba":{
-"team_1":0.0048,
-"team_2":0.0269,
-"team_3":0.0473,
-"any":0.079
+"team_1":0.0057,
+"team_2":0.0273,
+"team_3":0.0524,
+"any":0.0854
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0037,
-"team_2":0.0061,
-"any":0.0098
+"team_1":0.0034,
+"team_2":0.0063,
+"any":0.0097
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1358,
-"any":0.1358
+"team_1":0.141,
+"any":0.141
 },
-"mip":0.0007
+"mip":0.0011
 },
 "stocks100":1.2,
 "team_drtg":112.9,
@@ -110,10 +110,10 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":23,
+"ts":22,
 "usage100":75,
 "ft_pct":64,
-"fg3a_rate":64,
+"fg3a_rate":65,
 "fta_rate":52,
 "ast100":96,
 "tov100":30,
@@ -167,7 +167,7 @@
 "id":"3133601",
 "name":"Devonte' Graham",
 "season":2021,
-"similarity":37,
+"similarity":39,
 "seasons":[
 {
 "season":2020,
@@ -195,7 +195,7 @@
 "id":"2580782",
 "name":"Spencer Dinwiddie",
 "season":2018,
-"similarity":36,
+"similarity":38,
 "seasons":[
 {
 "season":2017,
@@ -227,7 +227,7 @@
 "id":"4066354",
 "name":"Payton Pritchard",
 "season":2026,
-"similarity":32,
+"similarity":34,
 "seasons":[
 {
 "season":2025,
@@ -247,7 +247,7 @@
 "id":"2566769",
 "name":"Malcolm Brogdon",
 "season":2024,
-"similarity":27,
+"similarity":29,
 "seasons":[
 {
 "season":2023,
@@ -267,7 +267,7 @@
 "id":"3074752",
 "name":"Terry Rozier",
 "season":2024,
-"similarity":24,
+"similarity":26,
 "seasons":[
 {
 "season":2023,
@@ -287,7 +287,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2016,
-"similarity":24,
+"similarity":26,
 "seasons":[
 {
 "season":2015,

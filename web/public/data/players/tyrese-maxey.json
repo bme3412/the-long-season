@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"4431678",
@@ -58,36 +58,36 @@
 "impact_season":3.1,
 "war":3.0,
 "proj_war":[
-4.9,
+4.8,
 8.1,
-11.7
+11.8
 ],
 "proj_gp":[
 58,
 75,
 81
 ],
-"proj_ppg":24.0,
+"proj_ppg":23.9,
 "min":914,
 "games_left":55,
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.826,
+"p65":0.8157,
 "injury":null,
 "awards":{
-"mvp":0.0081,
+"mvp":0.0062,
 "all_nba":{
-"team_1":0.1453,
-"team_2":0.3001,
-"team_3":0.1965,
-"any":0.6419
+"team_1":0.1499,
+"team_2":0.2945,
+"team_3":0.1934,
+"any":0.6378
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0179,
-"team_2":0.0305,
-"any":0.0484
+"team_1":0.0166,
+"team_2":0.0302,
+"any":0.0468
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.7303,
-"any":0.7303
+"team_1":0.725,
+"any":0.725
 },
-"mip":0.0004
+"mip":0.0002
 },
 "stocks100":2.4,
 "team_drtg":112.7,
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":65,
+"ts":64,
 "usage100":88,
 "ft_pct":89,
 "fg3a_rate":31,
@@ -119,8 +119,8 @@
 "tov100":46,
 "dreb100":16,
 "oreb100":4,
-"blk100":43,
-"stl100":58
+"blk100":44,
+"stl100":59
 },
 "team_name":"76ers",
 "team_color":"#006BB6",
@@ -167,7 +167,7 @@
 "id":"3934672",
 "name":"Jalen Brunson",
 "season":2023,
-"similarity":55,
+"similarity":57,
 "seasons":[
 {
 "season":2022,
@@ -199,7 +199,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2018,
-"similarity":50,
+"similarity":52,
 "seasons":[
 {
 "season":2017,
@@ -231,7 +231,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2023,
-"similarity":50,
+"similarity":52,
 "seasons":[
 {
 "season":2022,
@@ -263,7 +263,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2017,
-"similarity":37,
+"similarity":40,
 "seasons":[
 {
 "season":2016,
@@ -295,7 +295,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2015,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2015,
@@ -323,7 +323,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2019,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2018,

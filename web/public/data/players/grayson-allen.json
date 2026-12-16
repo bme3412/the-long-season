@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-15T11:20:01.088872+00:00",
+"forecast_ts":"2026-12-16T06:59:10.911925+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-15__afc2dced00__6a2507ece9",
-"team_run":"2026-12-15T1118Z__6faa7060d5__8d38fdd9d5"
+"run_id":"2026-12-16__f9d2db7b07__6a2507ece9",
+"team_run":"2026-12-16T0656Z__f3afbb6527__8d38fdd9d5"
 },
 "player":{
 "id":"3135045",
@@ -67,27 +67,27 @@
 67,
 77
 ],
-"proj_ppg":13.0,
+"proj_ppg":13.1,
 "min":557,
 "games_left":58,
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.5379,
+"p65":0.5283,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0003,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0006,
-"team_3":0.0014,
-"any":0.0021
+"team_1":0.0002,
+"team_2":0.0007,
+"team_3":0.0024,
+"any":0.0033
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0012,
-"team_2":0.0029,
-"any":0.0041
+"team_1":0.0024,
+"team_2":0.0044,
+"any":0.0068
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0724,
+"smoy":0.0794,
 "all_star":{
-"team_1":0.0114,
-"any":0.0114
+"team_1":0.0131,
+"any":0.0131
 },
-"mip":0.0
+"mip":0.0002
 },
 "stocks100":1.9,
 "team_drtg":113.4,
@@ -120,7 +120,7 @@
 "dreb100":22,
 "oreb100":30,
 "blk100":21,
-"stl100":35
+"stl100":34
 },
 "team_name":"Hornets",
 "team_color":"#1D1160",
@@ -179,7 +179,7 @@
 "id":"3415",
 "name":"D.J. Augustin",
 "season":2018,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2017,
@@ -211,7 +211,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2023,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2022,
@@ -235,7 +235,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2026,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2025,
@@ -255,7 +255,7 @@
 "id":"2990984",
 "name":"Buddy Hield",
 "season":2023,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2022,
@@ -287,7 +287,7 @@
 "id":"2566769",
 "name":"Malcolm Brogdon",
 "season":2023,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2022,
@@ -311,7 +311,7 @@
 "id":"4278039",
 "name":"Nickeil Alexander-Walker",
 "season":2026,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2025,
