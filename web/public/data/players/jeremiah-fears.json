@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T05:42:49.470255+00:00",
+"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__676deedd4d__6a2507ece9",
-"team_run":"2026-12-17T0540Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
+"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
 },
 "player":{
 "id":"5144091",
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8419,
+"p65":0.842,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0002,
-"team_3":0.0003,
-"any":0.0005
+"team_1":0.0003,
+"team_2":0.0006,
+"team_3":0.0008,
+"any":0.0017
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0049,
-"team_2":0.0087,
-"any":0.0136
+"team_1":0.0073,
+"team_2":0.0094,
+"any":0.0167
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0062,
-"any":0.0062
+"team_1":0.0092,
+"any":0.0092
 },
-"mip":0.0006
+"mip":0.0021
 },
 "stocks100":2.7,
 "team_drtg":115.4,
@@ -137,7 +137,7 @@
 "id":"3892818",
 "name":"Emmanuel Mudiay",
 "season":2017,
-"similarity":65,
+"similarity":67,
 "seasons":[
 {
 "season":2016,
@@ -165,7 +165,7 @@
 "id":"4065697",
 "name":"Dennis Smith Jr.",
 "season":2019,
-"similarity":64,
+"similarity":66,
 "seasons":[
 {
 "season":2018,
@@ -197,7 +197,7 @@
 "id":"4396991",
 "name":"Talen Horton-Tucker",
 "season":2023,
-"similarity":59,
+"similarity":61,
 "seasons":[
 {
 "season":2022,
@@ -221,7 +221,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2016,
-"similarity":52,
+"similarity":55,
 "seasons":[
 {
 "season":2016,
@@ -249,7 +249,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2018,
-"similarity":52,
+"similarity":54,
 "seasons":[
 {
 "season":2018,
@@ -277,7 +277,7 @@
 "id":"4683678",
 "name":"Scoot Henderson",
 "season":2025,
-"similarity":52,
+"similarity":54,
 "seasons":[
 {
 "season":2024,

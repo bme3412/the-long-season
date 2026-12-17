@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T05:42:49.470255+00:00",
+"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__676deedd4d__6a2507ece9",
-"team_run":"2026-12-17T0540Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
+"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
 },
 "player":{
 "id":"4592479",
@@ -58,13 +58,13 @@
 "impact_season":1.5,
 "war":1.5,
 "proj_war":[
-1.5,
-4.0,
-7.1
+1.6,
+4.1,
+7.0
 ],
 "proj_gp":[
 59,
-77,
+76,
 82
 ],
 "proj_ppg":10.6,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8392,
+"p65":0.8348,
 "injury":null,
 "awards":{
-"mvp":0.0007,
+"mvp":0.0008,
 "all_nba":{
 "team_1":0.0028,
-"team_2":0.0154,
-"team_3":0.037,
-"any":0.0552
+"team_2":0.0146,
+"team_3":0.0372,
+"any":0.0546
 },
-"dpoy":0.0016,
+"dpoy":0.0013,
 "all_def":{
-"team_1":0.0221,
-"team_2":0.0385,
-"any":0.0606
+"team_1":0.0211,
+"team_2":0.0379,
+"any":0.059
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0812,
-"any":0.0812
+"team_1":0.0869,
+"any":0.0869
 },
 "mip":0.0003
 },
@@ -155,7 +155,7 @@
 "id":"3912848",
 "name":"Dean Wade",
 "season":2021,
-"similarity":67,
+"similarity":68,
 "seasons":[
 {
 "season":2020,
@@ -187,7 +187,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2020,
-"similarity":66,
+"similarity":68,
 "seasons":[
 {
 "season":2020,
@@ -215,7 +215,7 @@
 "id":"4578893",
 "name":"Vit Krejci",
 "season":2026,
-"similarity":52,
+"similarity":55,
 "seasons":[
 {
 "season":2025,
@@ -235,7 +235,7 @@
 "id":"2578239",
 "name":"Pat Connaughton",
 "season":2021,
-"similarity":52,
+"similarity":55,
 "seasons":[
 {
 "season":2020,
@@ -267,7 +267,7 @@
 "id":"4065804",
 "name":"Sam Hauser",
 "season":2023,
-"similarity":51,
+"similarity":53,
 "seasons":[
 {
 "season":2022,
@@ -299,7 +299,7 @@
 "id":"2991155",
 "name":"Danuel House Jr.",
 "season":2020,
-"similarity":49,
+"similarity":52,
 "seasons":[
 {
 "season":2019,

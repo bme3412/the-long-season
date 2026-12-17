@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T05:42:49.470255+00:00",
+"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__676deedd4d__6a2507ece9",
-"team_run":"2026-12-17T0540Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
+"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
 },
 "player":{
 "id":"4065732",
@@ -58,13 +58,13 @@
 "impact_season":-2.9,
 "war":-0.2,
 "proj_war":[
--3.6,
+-3.7,
 -0.5,
-2.5
+2.4
 ],
 "proj_gp":[
 48,
-70,
+69,
 79
 ],
 "proj_ppg":15.3,
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6696,
+"p65":0.6662,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0002,
-"team_3":0.0004,
-"any":0.0006
+"team_2":0.0,
+"team_3":0.0002,
+"any":0.0002
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0019,
-"team_2":0.0036,
-"any":0.0055
+"team_1":0.001,
+"team_2":0.0031,
+"any":0.0041
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0059,
-"any":0.0059
+"team_1":0.0051,
+"any":0.0051
 },
-"mip":0.0017
+"mip":0.0015
 },
 "stocks100":1.2,
 "team_drtg":117.2,
@@ -173,7 +173,7 @@
 "id":"2595209",
 "name":"Damion Lee",
 "season":2023,
-"similarity":65,
+"similarity":67,
 "seasons":[
 {
 "season":2022,
@@ -193,7 +193,7 @@
 "id":"2990962",
 "name":"Taurean Prince",
 "season":2023,
-"similarity":58,
+"similarity":60,
 "seasons":[
 {
 "season":2022,
@@ -225,7 +225,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2017,
-"similarity":57,
+"similarity":59,
 "seasons":[
 {
 "season":2016,
@@ -257,7 +257,7 @@
 "id":"2579321",
 "name":"James Ennis III",
 "season":2020,
-"similarity":55,
+"similarity":58,
 "seasons":[
 {
 "season":2019,
@@ -281,7 +281,7 @@
 "id":"3187",
 "name":"Arron Afflalo",
 "season":2015,
-"similarity":54,
+"similarity":56,
 "seasons":[
 {
 "season":2015,
@@ -305,7 +305,7 @@
 "id":"6619",
 "name":"Terrence Ross",
 "season":2022,
-"similarity":53,
+"similarity":56,
 "seasons":[
 {
 "season":2021,

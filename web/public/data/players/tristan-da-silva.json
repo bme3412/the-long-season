@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T05:42:49.470255+00:00",
+"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__676deedd4d__6a2507ece9",
-"team_run":"2026-12-17T0540Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
+"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
 },
 "player":{
 "id":"4702382",
@@ -58,13 +58,13 @@
 "impact_season":0.6,
 "war":0.8,
 "proj_war":[
--0.3,
+-0.2,
 2.1,
 5.1
 ],
 "proj_gp":[
 48,
-70,
+69,
 79
 ],
 "proj_ppg":13.1,
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6624,
+"p65":0.6606,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0014,
-"team_3":0.0047,
-"any":0.0063
+"team_1":0.0007,
+"team_2":0.0018,
+"team_3":0.0055,
+"any":0.008
 },
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0017,
-"team_2":0.003,
-"any":0.0047
+"team_2":0.0036,
+"any":0.0053
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0832,
+"smoy":0.0827,
 "all_star":{
-"team_1":0.0238,
-"any":0.0238
+"team_1":0.0253,
+"any":0.0253
 },
-"mip":0.0013
+"mip":0.0019
 },
 "stocks100":1.1,
 "team_drtg":111.8,
@@ -143,7 +143,7 @@
 "id":"3157465",
 "name":"Duncan Robinson",
 "season":2021,
-"similarity":69,
+"similarity":71,
 "seasons":[
 {
 "season":2020,
@@ -175,7 +175,7 @@
 "id":"4065778",
 "name":"Max Strus",
 "season":2022,
-"similarity":54,
+"similarity":57,
 "seasons":[
 {
 "season":2021,
@@ -207,7 +207,7 @@
 "id":"2990969",
 "name":"Georges Niang",
 "season":2021,
-"similarity":50,
+"similarity":52,
 "seasons":[
 {
 "season":2020,
@@ -239,7 +239,7 @@
 "id":"3913174",
 "name":"Luke Kennard",
 "season":2022,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2021,
@@ -271,7 +271,7 @@
 "id":"2528588",
 "name":"Doug McDermott",
 "season":2020,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2019,
@@ -303,7 +303,7 @@
 "id":"4065804",
 "name":"Sam Hauser",
 "season":2023,
-"similarity":41,
+"similarity":43,
 "seasons":[
 {
 "season":2022,

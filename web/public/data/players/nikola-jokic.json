@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T05:42:49.470255+00:00",
+"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__676deedd4d__6a2507ece9",
-"team_run":"2026-12-17T0540Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
+"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
 },
 "player":{
 "id":"3112335",
@@ -67,27 +67,27 @@
 76,
 82
 ],
-"proj_ppg":24.1,
+"proj_ppg":24.2,
 "min":871,
 "games_left":58,
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8181,
+"p65":0.819,
 "injury":null,
 "awards":{
-"mvp":0.0448,
+"mvp":0.0401,
 "all_nba":{
-"team_1":0.5411,
-"team_2":0.2247,
-"team_3":0.0425,
-"any":0.8083
+"team_1":0.5345,
+"team_2":0.2271,
+"team_3":0.0447,
+"any":0.8063
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0303,
-"team_2":0.0477,
-"any":0.078
+"team_1":0.0267,
+"team_2":0.0522,
+"any":0.0789
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.9064,
-"any":0.9064
+"team_1":0.9023,
+"any":0.9023
 },
 "mip":0.0
 },
@@ -197,7 +197,7 @@
 "id":"1966",
 "name":"LeBron James",
 "season":2016,
-"similarity":43,
+"similarity":46,
 "seasons":[
 {
 "season":2015,
@@ -229,7 +229,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2022,
-"similarity":12,
+"similarity":14,
 "seasons":[
 {
 "season":2021,
@@ -261,7 +261,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2021,
-"similarity":10,
+"similarity":12,
 "seasons":[
 {
 "season":2020,
@@ -293,7 +293,7 @@
 "id":"3155942",
 "name":"Domantas Sabonis",
 "season":2024,
-"similarity":8,
+"similarity":9,
 "seasons":[
 {
 "season":2023,
@@ -321,7 +321,7 @@
 "id":"3983",
 "name":"Tyreke Evans",
 "season":2018,
-"similarity":7,
+"similarity":8,
 "seasons":[
 {
 "season":2017,
@@ -341,7 +341,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2021,
-"similarity":6,
+"similarity":7,
 "seasons":[
 {
 "season":2020,

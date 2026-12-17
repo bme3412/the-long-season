@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T05:42:49.470255+00:00",
+"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__676deedd4d__6a2507ece9",
-"team_run":"2026-12-17T0540Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
+"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
 },
 "player":{
 "id":"4871144",
@@ -59,7 +59,7 @@
 "war":2.3,
 "proj_war":[
 3.2,
-6.2,
+6.1,
 9.7
 ],
 "proj_gp":[
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.6042,
+"p65":0.5903,
 "injury":null,
 "awards":{
-"mvp":0.0044,
+"mvp":0.0072,
 "all_nba":{
-"team_1":0.0757,
-"team_2":0.1904,
-"team_3":0.1626,
-"any":0.4287
+"team_1":0.0759,
+"team_2":0.1841,
+"team_3":0.1522,
+"any":0.4122
 },
-"dpoy":0.0004,
+"dpoy":0.0002,
 "all_def":{
-"team_1":0.0165,
-"team_2":0.0285,
-"any":0.045
+"team_1":0.0169,
+"team_2":0.0297,
+"any":0.0466
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.6841,
-"any":0.6841
+"team_1":0.677,
+"any":0.677
 },
-"mip":0.0161
+"mip":0.0171
 },
 "stocks100":2.5,
 "team_drtg":110.6,
@@ -161,7 +161,7 @@
 "id":"3112335",
 "name":"Nikola Jokic",
 "season":2020,
-"similarity":46,
+"similarity":48,
 "seasons":[
 {
 "season":2019,
@@ -193,7 +193,7 @@
 "id":"3155942",
 "name":"Domantas Sabonis",
 "season":2023,
-"similarity":23,
+"similarity":26,
 "seasons":[
 {
 "season":2022,
@@ -225,7 +225,7 @@
 "id":"4701230",
 "name":"Jalen Johnson",
 "season":2026,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2025,
@@ -245,7 +245,7 @@
 "id":"3032977",
 "name":"Giannis Antetokounmpo",
 "season":2018,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2017,
@@ -277,7 +277,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2020,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2019,
@@ -309,7 +309,7 @@
 "id":"4066261",
 "name":"Bam Adebayo",
 "season":2021,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2020,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T05:42:49.470255+00:00",
+"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__676deedd4d__6a2507ece9",
-"team_run":"2026-12-17T0540Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
+"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
 },
 "player":{
 "id":"5211175",
@@ -58,7 +58,7 @@
 "impact_season":-1.0,
 "war":0.2,
 "proj_war":[
--2.0,
+-1.9,
 0.5,
 3.1
 ],
@@ -67,27 +67,27 @@
 76,
 82
 ],
-"proj_ppg":9.1,
+"proj_ppg":9.2,
 "min":599,
 "games_left":57,
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.1156,
+"p65":0.1174,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
-"team_3":0.0,
-"any":0.0
+"team_2":0.0001,
+"team_3":0.0002,
+"any":0.0003
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0017,
-"team_2":0.0018,
-"any":0.0035
+"team_1":0.0019,
+"team_2":0.0036,
+"any":0.0055
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0003,
+"smoy":0.001,
 "all_star":{
-"team_1":0.0057,
-"any":0.0057
+"team_1":0.0066,
+"any":0.0066
 },
 "mip":0.0
 },
@@ -143,7 +143,7 @@
 "id":"4684806",
 "name":"Taylor Hendricks",
 "season":2026,
-"similarity":71,
+"similarity":73,
 "seasons":[
 {
 "season":2025,
@@ -163,7 +163,7 @@
 "id":"4888725",
 "name":"Ryan Dunn",
 "season":2026,
-"similarity":65,
+"similarity":67,
 "seasons":[
 {
 "season":2025,
@@ -183,7 +183,7 @@
 "id":"2995706",
 "name":"Mario Hezonja",
 "season":2018,
-"similarity":54,
+"similarity":57,
 "seasons":[
 {
 "season":2017,
@@ -207,7 +207,7 @@
 "id":"4066383",
 "name":"Miles Bridges",
 "season":2019,
-"similarity":54,
+"similarity":56,
 "seasons":[
 {
 "season":2019,
@@ -231,7 +231,7 @@
 "id":"6591",
 "name":"Maurice Harkless",
 "season":2017,
-"similarity":54,
+"similarity":56,
 "seasons":[
 {
 "season":2016,
@@ -263,7 +263,7 @@
 "id":"4431671",
 "name":"Jaden McDaniels",
 "season":2025,
-"similarity":51,
+"similarity":54,
 "seasons":[
 {
 "season":2024,

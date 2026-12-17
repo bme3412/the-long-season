@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T05:42:49.470255+00:00",
+"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__676deedd4d__6a2507ece9",
-"team_run":"2026-12-17T0540Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
+"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
 },
 "player":{
 "id":"2991230",
@@ -60,7 +60,7 @@
 "proj_war":[
 4.0,
 7.0,
-10.6
+10.5
 ],
 "proj_gp":[
 46,
@@ -73,21 +73,21 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.5947,
+"p65":0.5927,
 "injury":null,
 "awards":{
-"mvp":0.0011,
+"mvp":0.0013,
 "all_nba":{
-"team_1":0.0037,
-"team_2":0.0256,
-"team_3":0.0566,
-"any":0.0859
+"team_1":0.0053,
+"team_2":0.0258,
+"team_3":0.0498,
+"any":0.0809
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0111,
-"team_2":0.0231,
-"any":0.0342
+"team_1":0.0124,
+"team_2":0.02,
+"any":0.0324
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.152,
-"any":0.152
+"team_1":0.1435,
+"any":0.1435
 },
 "mip":0.0
 },
@@ -185,7 +185,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2021,
-"similarity":24,
+"similarity":27,
 "seasons":[
 {
 "season":2020,
@@ -217,7 +217,7 @@
 "id":"3973",
 "name":"Darren Collison",
 "season":2018,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2017,
@@ -241,7 +241,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2018,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2017,
@@ -273,7 +273,7 @@
 "id":"3135046",
 "name":"Tyus Jones",
 "season":2023,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2022,
@@ -305,7 +305,7 @@
 "id":"4395724",
 "name":"Immanuel Quickley",
 "season":2026,
-"similarity":8,
+"similarity":10,
 "seasons":[
 {
 "season":2025,
@@ -325,7 +325,7 @@
 "id":"3135045",
 "name":"Grayson Allen",
 "season":2026,
-"similarity":8,
+"similarity":10,
 "seasons":[
 {
 "season":2025,

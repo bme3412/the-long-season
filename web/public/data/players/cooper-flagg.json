@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T05:42:49.470255+00:00",
+"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__676deedd4d__6a2507ece9",
-"team_run":"2026-12-17T0540Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
+"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
 },
 "player":{
 "id":"5041939",
@@ -58,8 +58,8 @@
 "impact_season":6.0,
 "war":2.7,
 "proj_war":[
-4.4,
-8.0,
+4.5,
+8.1,
 12.1
 ],
 "proj_gp":[
@@ -67,27 +67,27 @@
 75,
 81
 ],
-"proj_ppg":26.8,
+"proj_ppg":26.9,
 "min":836,
 "games_left":57,
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.7933,
+"p65":0.7892,
 "injury":null,
 "awards":{
-"mvp":0.0104,
+"mvp":0.0096,
 "all_nba":{
-"team_1":0.1809,
-"team_2":0.2762,
-"team_3":0.1723,
-"any":0.6294
+"team_1":0.1719,
+"team_2":0.292,
+"team_3":0.1712,
+"any":0.6351
 },
 "dpoy":0.0015,
 "all_def":{
-"team_1":0.1476,
-"team_2":0.1894,
-"any":0.337
+"team_1":0.1488,
+"team_2":0.1895,
+"any":0.3383
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.8135,
-"any":0.8135
+"team_1":0.815,
+"any":0.815
 },
-"mip":0.2318
+"mip":0.228
 },
 "stocks100":4.3,
 "team_drtg":111.3,
@@ -137,7 +137,7 @@
 "id":"3945274",
 "name":"Luka Doncic",
 "season":2025,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2024,
@@ -161,7 +161,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2015,
-"similarity":10,
+"similarity":12,
 "seasons":[
 {
 "season":2015,
@@ -189,7 +189,7 @@
 "id":"3032977",
 "name":"Giannis Antetokounmpo",
 "season":2017,
-"similarity":9,
+"similarity":10,
 "seasons":[
 {
 "season":2016,
@@ -221,7 +221,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2024,
-"similarity":5,
+"similarity":6,
 "seasons":[
 {
 "season":2023,
@@ -249,7 +249,7 @@
 "id":"6450",
 "name":"Kawhi Leonard",
 "season":2017,
-"similarity":5,
+"similarity":6,
 "seasons":[
 {
 "season":2016,
@@ -281,7 +281,7 @@
 "id":"4432166",
 "name":"Cade Cunningham",
 "season":2026,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2025,

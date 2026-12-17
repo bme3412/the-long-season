@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T05:42:49.470255+00:00",
+"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__676deedd4d__6a2507ece9",
-"team_run":"2026-12-17T0540Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
+"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
 },
 "player":{
 "id":"3136195",
@@ -59,11 +59,11 @@
 "war":2.4,
 "proj_war":[
 3.5,
-6.4,
-9.9
+6.3,
+9.8
 ],
 "proj_gp":[
-50,
+49,
 70,
 79
 ],
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6826,
+"p65":0.6784,
 "injury":null,
 "awards":{
-"mvp":0.0027,
+"mvp":0.0016,
 "all_nba":{
-"team_1":0.0436,
-"team_2":0.1575,
-"team_3":0.1722,
-"any":0.3733
+"team_1":0.0433,
+"team_2":0.1566,
+"team_3":0.1664,
+"any":0.3663
 },
-"dpoy":0.0014,
+"dpoy":0.0012,
 "all_def":{
-"team_1":0.0201,
-"team_2":0.0424,
-"any":0.0625
+"team_1":0.0208,
+"team_2":0.0426,
+"any":0.0634
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.5891,
-"any":0.5891
+"team_1":0.5794,
+"any":0.5794
 },
-"mip":0.0036
+"mip":0.0035
 },
 "stocks100":2.5,
 "team_drtg":109.0,
@@ -197,7 +197,7 @@
 "id":"3155942",
 "name":"Domantas Sabonis",
 "season":2025,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2024,
@@ -221,7 +221,7 @@
 "id":"3449",
 "name":"Kevin Love",
 "season":2018,
-"similarity":12,
+"similarity":14,
 "seasons":[
 {
 "season":2017,
@@ -253,7 +253,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2021,
-"similarity":8,
+"similarity":10,
 "seasons":[
 {
 "season":2021,
@@ -281,7 +281,7 @@
 "id":"3032977",
 "name":"Giannis Antetokounmpo",
 "season":2024,
-"similarity":7,
+"similarity":9,
 "seasons":[
 {
 "season":2023,
@@ -309,7 +309,7 @@
 "id":"3102531",
 "name":"Kristaps Porzingis",
 "season":2023,
-"similarity":6,
+"similarity":8,
 "seasons":[
 {
 "season":2022,
@@ -337,7 +337,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2023,
-"similarity":6,
+"similarity":7,
 "seasons":[
 {
 "season":2022,

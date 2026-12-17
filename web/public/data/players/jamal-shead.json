@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T05:42:49.470255+00:00",
+"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__676deedd4d__6a2507ece9",
-"team_run":"2026-12-17T0540Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
+"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
 },
 "player":{
 "id":"4432241",
@@ -63,7 +63,7 @@
 3.6
 ],
 "proj_gp":[
-59,
+58,
 76,
 82
 ],
@@ -73,7 +73,7 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.4407,
+"p65":0.4433,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -85,9 +85,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0008,
-"team_2":0.0018,
-"any":0.0026
+"team_1":0.0007,
+"team_2":0.0015,
+"any":0.0022
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0009,
+"smoy":0.0007,
 "all_star":{
-"team_1":0.004,
-"any":0.004
+"team_1":0.0033,
+"any":0.0033
 },
 "mip":0.0
 },
@@ -143,7 +143,7 @@
 "id":"3997",
 "name":"Brandon Jennings",
 "season":2017,
-"similarity":52,
+"similarity":54,
 "seasons":[
 {
 "season":2016,
@@ -163,7 +163,7 @@
 "id":"5107199",
 "name":"Daniss Jenkins",
 "season":2026,
-"similarity":32,
+"similarity":34,
 "seasons":[
 {
 "season":2025,
@@ -183,7 +183,7 @@
 "id":"2583639",
 "name":"Elfrid Payton",
 "season":2019,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2018,
@@ -211,7 +211,7 @@
 "id":"2990992",
 "name":"Marcus Smart",
 "season":2018,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2017,
@@ -243,7 +243,7 @@
 "id":"4395695",
 "name":"Jared Butler",
 "season":2025,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2024,
@@ -259,7 +259,7 @@
 "id":"6454",
 "name":"Shelvin Mack",
 "season":2018,
-"similarity":23,
+"similarity":26,
 "seasons":[
 {
 "season":2017,

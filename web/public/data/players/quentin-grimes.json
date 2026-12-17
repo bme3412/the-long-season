@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T05:42:49.470255+00:00",
+"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__676deedd4d__6a2507ece9",
-"team_run":"2026-12-17T0540Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
+"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
 },
 "player":{
 "id":"4397014",
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6481,
+"p65":0.6376,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0008,
-"team_2":0.0033,
-"team_3":0.0076,
-"any":0.0117
+"team_1":0.0006,
+"team_2":0.0026,
+"team_3":0.0088,
+"any":0.012
 },
-"dpoy":0.0002,
+"dpoy":0.0,
 "all_def":{
 "team_1":0.0039,
-"team_2":0.006,
-"any":0.0099
+"team_2":0.0071,
+"any":0.011
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0395,
+"smoy":0.0392,
 "all_star":{
-"team_1":0.0257,
-"any":0.0257
+"team_1":0.0254,
+"any":0.0254
 },
 "mip":0.0002
 },
@@ -161,7 +161,7 @@
 "id":"4601025",
 "name":"Pelle Larsson",
 "season":2026,
-"similarity":45,
+"similarity":47,
 "seasons":[
 {
 "season":2025,
@@ -181,7 +181,7 @@
 "id":"4396818",
 "name":"Jordan Miller",
 "season":2026,
-"similarity":36,
+"similarity":39,
 "seasons":[
 {
 "season":2025,
@@ -197,7 +197,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2022,
-"similarity":34,
+"similarity":37,
 "seasons":[
 {
 "season":2021,
@@ -229,7 +229,7 @@
 "id":"4066457",
 "name":"Austin Reaves",
 "season":2024,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2023,
@@ -257,7 +257,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2025,
-"similarity":30,
+"similarity":33,
 "seasons":[
 {
 "season":2024,
@@ -281,7 +281,7 @@
 "id":"3062679",
 "name":"Josh Hart",
 "season":2022,
-"similarity":27,
+"similarity":29,
 "seasons":[
 {
 "season":2021,

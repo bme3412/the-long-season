@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T05:42:49.470255+00:00",
+"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__676deedd4d__6a2507ece9",
-"team_run":"2026-12-17T0540Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
+"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
 },
 "player":{
 "id":"4683678",
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.61,
+"p65":0.6257,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0002,
+"team_1":0.0001,
+"team_2":0.0004,
 "team_3":0.0006,
-"any":0.0008
+"any":0.0011
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0014,
-"team_2":0.0048,
-"any":0.0062
+"team_1":0.0025,
+"team_2":0.0046,
+"any":0.0071
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0075,
+"smoy":0.0105,
 "all_star":{
-"team_1":0.0047,
-"any":0.0047
+"team_1":0.0041,
+"any":0.0041
 },
 "mip":0.0001
 },
@@ -149,7 +149,7 @@
 "id":"4914336",
 "name":"Shaedon Sharpe",
 "season":2024,
-"similarity":56,
+"similarity":58,
 "seasons":[
 {
 "season":2023,
@@ -173,7 +173,7 @@
 "id":"4433218",
 "name":"Jaden Ivey",
 "season":2024,
-"similarity":51,
+"similarity":53,
 "seasons":[
 {
 "season":2023,
@@ -197,7 +197,7 @@
 "id":"2578213",
 "name":"Ben McLemore",
 "season":2016,
-"similarity":46,
+"similarity":49,
 "seasons":[
 {
 "season":2015,
@@ -229,7 +229,7 @@
 "id":"3102528",
 "name":"Dante Exum",
 "season":2017,
-"similarity":46,
+"similarity":48,
 "seasons":[
 {
 "season":2017,
@@ -257,7 +257,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2020,
-"similarity":45,
+"similarity":48,
 "seasons":[
 {
 "season":2019,
@@ -289,7 +289,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2016,
-"similarity":43,
+"similarity":46,
 "seasons":[
 {
 "season":2016,

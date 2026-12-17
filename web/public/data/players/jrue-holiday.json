@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T05:42:49.470255+00:00",
+"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__676deedd4d__6a2507ece9",
-"team_run":"2026-12-17T0540Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
+"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
 },
 "player":{
 "id":"3995",
@@ -60,10 +60,10 @@
 "proj_war":[
 1.3,
 3.7,
-6.9
+7.0
 ],
 "proj_gp":[
-47,
+46,
 68,
 77
 ],
@@ -73,24 +73,24 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.6256,
+"p65":0.614,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-17"
 },
 "awards":{
-"mvp":0.0002,
+"mvp":0.0001,
 "all_nba":{
 "team_1":0.0006,
-"team_2":0.0045,
-"team_3":0.0103,
+"team_2":0.0048,
+"team_3":0.01,
 "any":0.0154
 },
-"dpoy":0.0005,
+"dpoy":0.0009,
 "all_def":{
-"team_1":0.0275,
-"team_2":0.0461,
-"any":0.0736
+"team_1":0.0248,
+"team_2":0.0478,
+"any":0.0726
 },
 "roy":0.0,
 "all_rookie":{
@@ -98,12 +98,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.1145,
+"smoy":0.1148,
 "all_star":{
-"team_1":0.0383,
-"any":0.0383
+"team_1":0.0364,
+"any":0.0364
 },
-"mip":0.0002
+"mip":0.0
 },
 "stocks100":2.4,
 "team_drtg":109.2,
@@ -182,7 +182,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2022,
-"similarity":37,
+"similarity":39,
 "seasons":[
 {
 "season":2021,
@@ -214,7 +214,7 @@
 "id":"272",
 "name":"Manu Ginobili",
 "season":2016,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2015,
@@ -238,7 +238,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2022,
-"similarity":26,
+"similarity":28,
 "seasons":[
 {
 "season":2021,
@@ -270,7 +270,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2026,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2025,
@@ -290,7 +290,7 @@
 "id":"2382",
 "name":"Devin Harris",
 "season":2017,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2016,
@@ -314,7 +314,7 @@
 "id":"6442",
 "name":"Kyrie Irving",
 "season":2025,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2024,

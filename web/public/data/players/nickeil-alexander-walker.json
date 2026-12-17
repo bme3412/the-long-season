@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T05:42:49.470255+00:00",
+"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__676deedd4d__6a2507ece9",
-"team_run":"2026-12-17T0540Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
+"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
 },
 "player":{
 "id":"4278039",
@@ -58,12 +58,12 @@
 "impact_season":1.4,
 "war":1.4,
 "proj_war":[
-1.1,
-4.1,
+1.2,
+4.0,
 7.5
 ],
 "proj_gp":[
-59,
+58,
 76,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8236,
+"p65":0.8283,
 "injury":null,
 "awards":{
-"mvp":0.0009,
+"mvp":0.0006,
 "all_nba":{
-"team_1":0.0139,
-"team_2":0.06,
-"team_3":0.1053,
-"any":0.1792
+"team_1":0.0111,
+"team_2":0.0578,
+"team_3":0.1067,
+"any":0.1756
 },
 "dpoy":0.0003,
 "all_def":{
-"team_1":0.0221,
-"team_2":0.0358,
-"any":0.0579
+"team_1":0.02,
+"team_2":0.0321,
+"any":0.0521
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2406,
-"any":0.2406
+"team_1":0.2324,
+"any":0.2324
 },
-"mip":0.0024
+"mip":0.0028
 },
 "stocks100":2.4,
 "team_drtg":108.7,
@@ -173,7 +173,7 @@
 "id":"6588",
 "name":"Evan Fournier",
 "season":2021,
-"similarity":65,
+"similarity":67,
 "seasons":[
 {
 "season":2020,
@@ -201,7 +201,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2020,
-"similarity":63,
+"similarity":65,
 "seasons":[
 {
 "season":2019,
@@ -233,7 +233,7 @@
 "id":"2778",
 "name":"CJ Miles",
 "season":2016,
-"similarity":56,
+"similarity":58,
 "seasons":[
 {
 "season":2015,
@@ -265,7 +265,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2020,
-"similarity":55,
+"similarity":57,
 "seasons":[
 {
 "season":2019,
@@ -297,7 +297,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2020,
-"similarity":55,
+"similarity":57,
 "seasons":[
 {
 "season":2019,
@@ -329,7 +329,7 @@
 "id":"3893016",
 "name":"Cedi Osman",
 "season":2022,
-"similarity":53,
+"similarity":55,
 "seasons":[
 {
 "season":2021,

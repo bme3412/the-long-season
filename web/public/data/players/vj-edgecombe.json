@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T05:42:49.470255+00:00",
+"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__676deedd4d__6a2507ece9",
-"team_run":"2026-12-17T0540Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
+"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
 },
 "player":{
 "id":"5124612",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 58,
-75,
+76,
 81
 ],
 "proj_ppg":13.4,
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8166,
+"p65":0.8243,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.0003,
-"team_2":0.0058,
-"team_3":0.0111,
-"any":0.0172
+"team_1":0.0009,
+"team_2":0.0061,
+"team_3":0.0138,
+"any":0.0208
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0196,
-"team_2":0.0369,
-"any":0.0565
+"team_1":0.0198,
+"team_2":0.0417,
+"any":0.0615
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0632,
-"any":0.0632
+"team_1":0.0664,
+"any":0.0664
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":2.9,
 "team_drtg":112.7,
@@ -137,7 +137,7 @@
 "id":"4709138",
 "name":"Brandin Podziemski",
 "season":2025,
-"similarity":70,
+"similarity":72,
 "seasons":[
 {
 "season":2024,
@@ -161,7 +161,7 @@
 "id":"4066372",
 "name":"Kevin Huerter",
 "season":2021,
-"similarity":54,
+"similarity":56,
 "seasons":[
 {
 "season":2020,
@@ -193,7 +193,7 @@
 "id":"3934673",
 "name":"Donte DiVincenzo",
 "season":2020,
-"similarity":51,
+"similarity":53,
 "seasons":[
 {
 "season":2019,
@@ -225,7 +225,7 @@
 "id":"4395630",
 "name":"Devin Vassell",
 "season":2022,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2021,
@@ -257,7 +257,7 @@
 "id":"4278508",
 "name":"Troy Brown Jr.",
 "season":2020,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2019,
@@ -289,7 +289,7 @@
 "id":"4278402",
 "name":"Jordan Goodwin",
 "season":2023,
-"similarity":45,
+"similarity":47,
 "seasons":[
 {
 "season":2022,

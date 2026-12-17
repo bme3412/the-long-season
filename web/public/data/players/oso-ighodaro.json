@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T05:42:49.470255+00:00",
+"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__676deedd4d__6a2507ece9",
-"team_run":"2026-12-17T0540Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
+"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
 },
 "player":{
 "id":"4601023",
@@ -58,7 +58,7 @@
 "impact_season":-3.0,
 "war":-0.2,
 "proj_war":[
--2.5,
+-2.6,
 -0.4,
 1.6
 ],
@@ -73,7 +73,7 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.0523,
+"p65":0.0531,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -85,9 +85,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0,
-"team_2":0.0,
-"any":0.0
+"team_1":0.0002,
+"team_2":0.0002,
+"any":0.0004
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.001,
-"any":0.001
+"team_1":0.0012,
+"any":0.0012
 },
 "mip":0.0
 },
@@ -143,7 +143,7 @@
 "id":"2579258",
 "name":"Cody Zeller",
 "season":2015,
-"similarity":19,
+"similarity":22,
 "seasons":[
 {
 "season":2015,
@@ -171,7 +171,7 @@
 "id":"2991235",
 "name":"Steven Adams",
 "season":2017,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2016,
@@ -203,7 +203,7 @@
 "id":"3032977",
 "name":"Giannis Antetokounmpo",
 "season":2015,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2015,
@@ -231,7 +231,7 @@
 "id":"3064291",
 "name":"Rondae Hollis Jefferson",
 "season":2020,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2019,
@@ -251,7 +251,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2017,
-"similarity":11,
+"similarity":13,
 "seasons":[
 {
 "season":2016,
@@ -283,7 +283,7 @@
 "id":"4869780",
 "name":"Derik Queen",
 "season":2026,
-"similarity":11,
+"similarity":13,
 "seasons":[
 {
 "season":2026,

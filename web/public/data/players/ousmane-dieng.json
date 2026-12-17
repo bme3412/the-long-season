@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T05:42:49.470255+00:00",
+"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__676deedd4d__6a2507ece9",
-"team_run":"2026-12-17T0540Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
+"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
 },
 "player":{
 "id":"4997526",
@@ -59,7 +59,7 @@
 "war":0.0,
 "proj_war":[
 -1.5,
-0.0,
+0.1,
 1.7
 ],
 "proj_gp":[
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0002,
-"any":0.0002
+"team_1":0.0001,
+"any":0.0001
 },
 "mip":0.0
 },
@@ -155,7 +155,7 @@
 "id":"4997528",
 "name":"Nikola Jovic",
 "season":2025,
-"similarity":42,
+"similarity":45,
 "seasons":[
 {
 "season":2024,
@@ -179,7 +179,7 @@
 "id":"2581177",
 "name":"Rodney Hood",
 "season":2015,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2015,
@@ -207,7 +207,7 @@
 "id":"2991043",
 "name":"Caris LeVert",
 "season":2017,
-"similarity":32,
+"similarity":34,
 "seasons":[
 {
 "season":2017,
@@ -235,7 +235,7 @@
 "id":"4278594",
 "name":"Naji Marshall",
 "season":2023,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2022,
@@ -267,7 +267,7 @@
 "id":"4066372",
 "name":"Kevin Huerter",
 "season":2020,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2019,
@@ -299,7 +299,7 @@
 "id":"2583632",
 "name":"Royce O'Neale",
 "season":2018,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2018,

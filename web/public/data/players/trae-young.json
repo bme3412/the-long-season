@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T05:42:49.470255+00:00",
+"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__676deedd4d__6a2507ece9",
-"team_run":"2026-12-17T0540Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
+"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
 },
 "player":{
 "id":"4277905",
@@ -58,13 +58,13 @@
 "impact_season":2.2,
 "war":1.9,
 "proj_war":[
-2.2,
+2.1,
 4.9,
 8.2
 ],
 "proj_gp":[
 59,
-77,
+76,
 82
 ],
 "proj_ppg":17.3,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8372,
+"p65":0.837,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.0009,
-"team_2":0.0053,
-"team_3":0.0136,
-"any":0.0198
+"team_1":0.0012,
+"team_2":0.0045,
+"team_3":0.0145,
+"any":0.0202
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0039,
-"team_2":0.0089,
-"any":0.0128
+"team_1":0.0043,
+"team_2":0.0078,
+"any":0.0121
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1063,
-"any":0.1063
+"team_1":0.1055,
+"any":0.1055
 },
 "mip":0.0
 },
@@ -179,7 +179,7 @@
 "id":"4015",
 "name":"Jeff Teague",
 "season":2017,
-"similarity":42,
+"similarity":45,
 "seasons":[
 {
 "season":2016,
@@ -211,7 +211,7 @@
 "id":"4000",
 "name":"Ty Lawson",
 "season":2015,
-"similarity":21,
+"similarity":24,
 "seasons":[
 {
 "season":2015,
@@ -231,7 +231,7 @@
 "id":"3415",
 "name":"D.J. Augustin",
 "season":2016,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2015,
@@ -263,7 +263,7 @@
 "id":"3277",
 "name":"C.J. Watson",
 "season":2015,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2015,
@@ -283,7 +283,7 @@
 "id":"2580782",
 "name":"Spencer Dinwiddie",
 "season":2020,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2019,
@@ -315,7 +315,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2020,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2019,

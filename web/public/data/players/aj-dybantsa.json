@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T05:42:49.470255+00:00",
+"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__676deedd4d__6a2507ece9",
-"team_run":"2026-12-17T0540Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
+"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
 },
 "player":{
 "id":"5142718",
@@ -67,38 +67,38 @@
 68,
 77
 ],
-"proj_ppg":17.5,
+"proj_ppg":17.4,
 "min":790,
 "games_left":55,
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.6233,
+"p65":0.6296,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0005,
-"team_3":0.0017,
-"any":0.0022
+"team_3":0.0011,
+"any":0.0016
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0032,
-"team_2":0.0067,
-"any":0.0099
+"team_1":0.0038,
+"team_2":0.0073,
+"any":0.0111
 },
-"roy":0.0672,
+"roy":0.0652,
 "all_rookie":{
-"team_1":0.4854,
-"team_2":0.3575,
-"any":0.8429
+"team_1":0.4811,
+"team_2":0.3648,
+"any":0.8459
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0108,
-"any":0.0108
+"team_1":0.0115,
+"any":0.0115
 },
 "mip":0.0
 },
@@ -130,7 +130,7 @@
 "id":"4610139",
 "name":"Jeremy Sochan",
 "season":2023,
-"similarity":64,
+"similarity":66,
 "seasons":[
 {
 "season":2023,
@@ -154,7 +154,7 @@
 "id":"4395625",
 "name":"RJ Barrett",
 "season":2020,
-"similarity":55,
+"similarity":57,
 "seasons":[
 {
 "season":2020,
@@ -182,7 +182,7 @@
 "id":"4066297",
 "name":"Josh Jackson",
 "season":2018,
-"similarity":50,
+"similarity":52,
 "seasons":[
 {
 "season":2018,
@@ -210,7 +210,7 @@
 "id":"4423545",
 "name":"Darius Bazley",
 "season":2021,
-"similarity":46,
+"similarity":48,
 "seasons":[
 {
 "season":2020,
@@ -238,7 +238,7 @@
 "id":"3032978",
 "name":"Dario Saric",
 "season":2017,
-"similarity":43,
+"similarity":46,
 "seasons":[
 {
 "season":2017,
@@ -266,7 +266,7 @@
 "id":"4914336",
 "name":"Shaedon Sharpe",
 "season":2024,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2023,

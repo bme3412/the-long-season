@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T05:42:49.470255+00:00",
+"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__676deedd4d__6a2507ece9",
-"team_run":"2026-12-17T0540Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
+"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
 },
 "player":{
 "id":"4066261",
@@ -58,13 +58,13 @@
 "impact_season":4.7,
 "war":2.9,
 "proj_war":[
-4.8,
-8.2,
+4.7,
+8.1,
 12.0
 ],
 "proj_gp":[
 59,
-76,
+77,
 82
 ],
 "proj_ppg":20.0,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8135,
+"p65":0.8235,
 "injury":null,
 "awards":{
-"mvp":0.0064,
+"mvp":0.0053,
 "all_nba":{
-"team_1":0.0671,
-"team_2":0.1946,
-"team_3":0.2041,
-"any":0.4658
+"team_1":0.069,
+"team_2":0.1941,
+"team_3":0.1965,
+"any":0.4596
 },
 "dpoy":0.0022,
 "all_def":{
-"team_1":0.2085,
-"team_2":0.2356,
-"any":0.4441
+"team_1":0.206,
+"team_2":0.2465,
+"any":0.4525
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.5888,
-"any":0.5888
+"team_1":0.5848,
+"any":0.5848
 },
-"mip":0.0055
+"mip":0.0048
 },
 "stocks100":3.2,
 "team_drtg":112.9,
@@ -185,7 +185,7 @@
 "id":"6430",
 "name":"Jimmy Butler III",
 "season":2018,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2018,
@@ -213,7 +213,7 @@
 "id":"3428",
 "name":"Danilo Gallinari",
 "season":2019,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2018,
@@ -241,7 +241,7 @@
 "id":"6450",
 "name":"Kawhi Leonard",
 "season":2019,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2018,
@@ -269,7 +269,7 @@
 "id":"4066328",
 "name":"Jarrett Allen",
 "season":2026,
-"similarity":10,
+"similarity":11,
 "seasons":[
 {
 "season":2025,
@@ -289,7 +289,7 @@
 "id":"2531367",
 "name":"Dwight Powell",
 "season":2018,
-"similarity":9,
+"similarity":11,
 "seasons":[
 {
 "season":2017,
@@ -321,7 +321,7 @@
 "id":"3449",
 "name":"Kevin Love",
 "season":2018,
-"similarity":9,
+"similarity":11,
 "seasons":[
 {
 "season":2017,

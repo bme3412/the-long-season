@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T05:42:49.470255+00:00",
+"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__676deedd4d__6a2507ece9",
-"team_run":"2026-12-17T0540Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
+"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
 },
 "player":{
 "id":"4066757",
@@ -58,12 +58,12 @@
 "impact_season":1.4,
 "war":1.0,
 "proj_war":[
-0.9,
+0.8,
 2.8,
 5.6
 ],
 "proj_gp":[
-38,
+39,
 63,
 75
 ],
@@ -73,20 +73,20 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.2321,
+"p65":0.2255,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0001,
-"team_3":0.0004,
-"any":0.0006
+"team_1":0.0,
+"team_2":0.0003,
+"team_3":0.0006,
+"any":0.0009
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0007,
-"team_2":0.001,
+"team_1":0.001,
+"team_2":0.0007,
 "any":0.0017
 },
 "roy":0.0,
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.002,
+"smoy":0.0025,
 "all_star":{
-"team_1":0.0044,
-"any":0.0044
+"team_1":0.0049,
+"any":0.0049
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":2.8,
 "team_drtg":116.0,
@@ -167,7 +167,7 @@
 "id":"2999547",
 "name":"Gary Harris",
 "season":2024,
-"similarity":59,
+"similarity":61,
 "seasons":[
 {
 "season":2023,
@@ -191,7 +191,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2020,
-"similarity":58,
+"similarity":60,
 "seasons":[
 {
 "season":2019,
@@ -223,7 +223,7 @@
 "id":"3981",
 "name":"Wayne Ellington",
 "season":2019,
-"similarity":49,
+"similarity":52,
 "seasons":[
 {
 "season":2018,
@@ -251,7 +251,7 @@
 "id":"2581018",
 "name":"Kentavious Caldwell-Pope",
 "season":2025,
-"similarity":48,
+"similarity":50,
 "seasons":[
 {
 "season":2024,
@@ -275,7 +275,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2021,
-"similarity":40,
+"similarity":43,
 "seasons":[
 {
 "season":2020,
@@ -307,7 +307,7 @@
 "id":"3988",
 "name":"Danny Green",
 "season":2020,
-"similarity":38,
+"similarity":41,
 "seasons":[
 {
 "season":2019,

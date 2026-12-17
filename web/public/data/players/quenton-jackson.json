@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T05:42:49.470255+00:00",
+"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__676deedd4d__6a2507ece9",
-"team_run":"2026-12-17T0540Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
+"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
 },
 "player":{
 "id":"4592829",
@@ -60,10 +60,10 @@
 "proj_war":[
 0.1,
 0.8,
-1.7
+1.8
 ],
 "proj_gp":[
-29,
+30,
 38,
 42
 ],
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0005,
-"any":0.0005
+"team_1":0.0003,
+"any":0.0003
 },
 "mip":0.0
 },
@@ -158,7 +158,7 @@
 "id":"3064447",
 "name":"Delon Wright",
 "season":2021,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2020,
@@ -190,7 +190,7 @@
 "id":"2991350",
 "name":"Alex Caruso",
 "season":2026,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2025,
@@ -210,7 +210,7 @@
 "id":"2990992",
 "name":"Marcus Smart",
 "season":2019,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2018,
@@ -242,7 +242,7 @@
 "id":"4066993",
 "name":"Dru Smith",
 "season":2026,
-"similarity":27,
+"similarity":30,
 "seasons":[
 {
 "season":2025,
@@ -262,7 +262,7 @@
 "id":"2580365",
 "name":"Larry Nance Jr.",
 "season":2021,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2020,
@@ -294,7 +294,7 @@
 "id":"4278402",
 "name":"Jordan Goodwin",
 "season":2026,
-"similarity":22,
+"similarity":24,
 "seasons":[
 {
 "season":2025,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T05:42:49.470255+00:00",
+"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__676deedd4d__6a2507ece9",
-"team_run":"2026-12-17T0540Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
+"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
 },
 "player":{
 "id":"4397688",
@@ -59,13 +59,13 @@
 "war":1.5,
 "proj_war":[
 1.7,
-4.7,
+4.6,
 8.3
 ],
 "proj_gp":[
-43,
-63,
-73
+42,
+62,
+72
 ],
 "proj_ppg":15.3,
 "min":594,
@@ -73,21 +73,21 @@
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.4423,
+"p65":0.4323,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0004,
-"team_2":0.0022,
-"team_3":0.0062,
-"any":0.0088
+"team_1":0.0001,
+"team_2":0.0034,
+"team_3":0.0072,
+"any":0.0107
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0029,
-"team_2":0.0065,
-"any":0.0094
+"team_1":0.0038,
+"team_2":0.0058,
+"any":0.0096
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0287,
-"any":0.0287
+"team_1":0.0323,
+"any":0.0323
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":2.4,
 "team_drtg":116.8,
@@ -161,7 +161,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2026,
-"similarity":57,
+"similarity":59,
 "seasons":[
 {
 "season":2025,
@@ -181,7 +181,7 @@
 "id":"3893016",
 "name":"Cedi Osman",
 "season":2022,
-"similarity":50,
+"similarity":52,
 "seasons":[
 {
 "season":2021,
@@ -205,7 +205,7 @@
 "id":"6588",
 "name":"Evan Fournier",
 "season":2021,
-"similarity":49,
+"similarity":51,
 "seasons":[
 {
 "season":2020,
@@ -233,7 +233,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2017,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2016,
@@ -265,7 +265,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2020,
-"similarity":46,
+"similarity":49,
 "seasons":[
 {
 "season":2019,
@@ -297,7 +297,7 @@
 "id":"4278039",
 "name":"Nickeil Alexander-Walker",
 "season":2026,
-"similarity":43,
+"similarity":45,
 "seasons":[
 {
 "season":2025,
