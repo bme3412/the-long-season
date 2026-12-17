@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-16T22:10:07.345000+00:00",
+"forecast_ts":"2026-12-17T05:42:49.470255+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-16__87cd709e3a__6a2507ece9",
-"team_run":"2026-12-16T2208Z__f3afbb6527__8d38fdd9d5"
+"run_id":"2026-12-17__676deedd4d__6a2507ece9",
+"team_run":"2026-12-17T0540Z__08a9db03c6__8d38fdd9d5"
 },
 "player":{
 "id":"4066211",
@@ -60,14 +60,14 @@
 "proj_war":[
 1.1,
 2.4,
-4.6
+4.5
 ],
 "proj_gp":[
 31,
 54,
 72
 ],
-"proj_ppg":5.8,
+"proj_ppg":5.7,
 "min":329,
 "games_left":56,
 "max_gp":60,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0022,
-"any":0.0022
+"team_1":0.0013,
+"any":0.0013
 },
 "mip":0.0
 },
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":82,
-"usage100":9,
-"ft_pct":59,
+"ts":83,
+"usage100":10,
+"ft_pct":58,
 "fg3a_rate":5,
 "fta_rate":56,
-"ast100":14,
-"tov100":30,
+"ast100":16,
+"tov100":31,
 "dreb100":96,
-"oreb100":97,
+"oreb100":98,
 "blk100":96,
-"stl100":50
+"stl100":52
 },
 "team_name":"Trail Blazers",
 "team_color":"#E03A3E",
@@ -231,7 +231,7 @@
 "id":"3452",
 "name":"JaVale McGee",
 "season":2020,
-"similarity":37,
+"similarity":36,
 "seasons":[
 {
 "season":2019,
@@ -287,7 +287,7 @@
 },
 {
 "season":2027,
-"war":0.3
+"war":0.2
 }
 ]
 },
@@ -307,7 +307,7 @@
 },
 {
 "season":2027,
-"war":0.1
+"war":0.4
 }
 ]
 },

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-16T22:10:07.345000+00:00",
+"forecast_ts":"2026-12-17T05:42:49.470255+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-16__87cd709e3a__6a2507ece9",
-"team_run":"2026-12-16T2208Z__f3afbb6527__8d38fdd9d5"
+"run_id":"2026-12-17__676deedd4d__6a2507ece9",
+"team_run":"2026-12-17T0540Z__08a9db03c6__8d38fdd9d5"
 },
 "player":{
 "id":"4431823",
@@ -55,24 +55,24 @@
 "fg3a_rate":0.803,
 "fta_rate":0.074,
 "impact":1.6,
-"impact_season":2.0,
+"impact_season":2.1,
 "war":0.8,
 "proj_war":[
 0.7,
-2.1,
-4.1
+1.8,
+3.7
 ],
 "proj_gp":[
-43,
-61,
-74
+32,
+55,
+72
 ],
 "proj_ppg":6.6,
 "min":378,
-"games_left":56,
-"max_gp":65,
-"can_miss":0,
-"ineligible_65":false,
+"games_left":55,
+"max_gp":64,
+"can_miss":-1,
+"ineligible_65":true,
 "p65":0.0,
 "injury":{
 "status":"Out",
@@ -100,13 +100,13 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0028,
-"any":0.0028
+"team_1":0.0017,
+"any":0.0017
 },
 "mip":0.0
 },
 "stocks100":2.6,
-"team_drtg":108.8,
+"team_drtg":109.0,
 "d_ppg":-5.3,
 "d_impact":-0.1,
 "bench_share":1.0,
@@ -115,14 +115,14 @@
 "percentiles":{
 "ts":37,
 "usage100":27,
-"ft_pct":49,
+"ft_pct":48,
 "fg3a_rate":98,
 "fta_rate":4,
-"ast100":19,
+"ast100":20,
 "tov100":1,
-"dreb100":8,
+"dreb100":9,
 "oreb100":37,
-"blk100":51,
+"blk100":52,
 "stl100":69
 },
 "team_name":"Knicks",
@@ -164,7 +164,7 @@
 "id":"4066757",
 "name":"Sam Merrill",
 "season":2025,
-"similarity":58,
+"similarity":57,
 "seasons":[
 {
 "season":2024,
@@ -180,7 +180,7 @@
 },
 {
 "season":2027,
-"war":0.9
+"war":1.1
 }
 ]
 },
@@ -188,7 +188,7 @@
 "id":"4397020",
 "name":"Luguentz Dort",
 "season":2025,
-"similarity":44,
+"similarity":43,
 "seasons":[
 {
 "season":2024,
@@ -296,7 +296,7 @@
 "id":"4277843",
 "name":"Gary Trent Jr.",
 "season":2025,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2024,
@@ -312,7 +312,7 @@
 },
 {
 "season":2027,
-"war":-0.0
+"war":0.1
 }
 ]
 }

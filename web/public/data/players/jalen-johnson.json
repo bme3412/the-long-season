@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-16T22:10:07.345000+00:00",
+"forecast_ts":"2026-12-17T05:42:49.470255+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-16__87cd709e3a__6a2507ece9",
-"team_run":"2026-12-16T2208Z__f3afbb6527__8d38fdd9d5"
+"run_id":"2026-12-17__676deedd4d__6a2507ece9",
+"team_run":"2026-12-17T0540Z__08a9db03c6__8d38fdd9d5"
 },
 "player":{
 "id":"4701230",
@@ -73,7 +73,7 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.405,
+"p65":0.4082,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-26"
@@ -81,16 +81,16 @@
 "awards":{
 "mvp":0.0002,
 "all_nba":{
-"team_1":0.0031,
-"team_2":0.0138,
-"team_3":0.0261,
-"any":0.043
+"team_1":0.0025,
+"team_2":0.0137,
+"team_3":0.0263,
+"any":0.0425
 },
-"dpoy":0.0,
+"dpoy":0.0005,
 "all_def":{
-"team_1":0.0059,
-"team_2":0.0122,
-"any":0.0181
+"team_1":0.0068,
+"team_2":0.0124,
+"any":0.0192
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0774,
-"any":0.0774
+"team_1":0.0745,
+"any":0.0745
 },
 "mip":0.0
 },
@@ -114,13 +114,13 @@
 "returning":true,
 "percentiles":{
 "ts":36,
-"usage100":87,
-"ft_pct":52,
+"usage100":86,
+"ft_pct":51,
 "fg3a_rate":17,
 "fta_rate":77,
-"ast100":88,
+"ast100":89,
 "tov100":93,
-"dreb100":91,
+"dreb100":92,
 "oreb100":59,
 "blk100":44,
 "stl100":15
@@ -164,7 +164,7 @@
 "id":"4395625",
 "name":"RJ Barrett",
 "season":2025,
-"similarity":57,
+"similarity":56,
 "seasons":[
 {
 "season":2024,
@@ -180,7 +180,7 @@
 },
 {
 "season":2027,
-"war":0.4
+"war":0.2
 }
 ]
 },
@@ -316,7 +316,7 @@
 "id":"4432573",
 "name":"Paolo Banchero",
 "season":2026,
-"similarity":35,
+"similarity":34,
 "seasons":[
 {
 "season":2025,
