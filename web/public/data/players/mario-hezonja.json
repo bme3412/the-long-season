@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
+"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
-"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-18__82470f7316__6a2507ece9",
+"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"2995706",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0003,
-"any":0.0003
+"team_1":0.0006,
+"any":0.0006
 },
 "mip":0.0
 },
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":false,
 "percentiles":{
-"ts":21,
+"ts":20,
 "usage100":57,
 "ft_pct":17,
 "fg3a_rate":51,
@@ -161,7 +161,7 @@
 "id":"6461",
 "name":"Markieff Morris",
 "season":2021,
-"similarity":48,
+"similarity":46,
 "seasons":[
 {
 "season":2020,
@@ -193,7 +193,7 @@
 "id":"2327577",
 "name":"JaMychal Green",
 "season":2021,
-"similarity":41,
+"similarity":39,
 "seasons":[
 {
 "season":2020,
@@ -217,7 +217,7 @@
 "id":"2767",
 "name":"Ersan Ilyasova",
 "season":2019,
-"similarity":39,
+"similarity":37,
 "seasons":[
 {
 "season":2018,
@@ -241,7 +241,7 @@
 "id":"3005",
 "name":"Rudy Gay",
 "season":2020,
-"similarity":36,
+"similarity":33,
 "seasons":[
 {
 "season":2019,
@@ -269,7 +269,7 @@
 "id":"3194",
 "name":"Wilson Chandler",
 "season":2017,
-"similarity":34,
+"similarity":32,
 "seasons":[
 {
 "season":2017,
@@ -293,7 +293,7 @@
 "id":"2167",
 "name":"Boris Diaw",
 "season":2015,
-"similarity":33,
+"similarity":31,
 "seasons":[
 {
 "season":2015,

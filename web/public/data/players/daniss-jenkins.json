@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
+"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
-"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-18__82470f7316__6a2507ece9",
+"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"5107199",
@@ -60,10 +60,10 @@
 "proj_war":[
 -0.8,
 1.9,
-5.1
+5.0
 ],
 "proj_gp":[
-58,
+59,
 76,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8146,
+"p65":0.8233,
 "injury":null,
 "awards":{
-"mvp":0.0004,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0018,
-"team_2":0.0069,
-"team_3":0.0189,
-"any":0.0276
+"team_1":0.002,
+"team_2":0.0088,
+"team_3":0.0224,
+"any":0.0332
 },
 "dpoy":0.0002,
 "all_def":{
-"team_1":0.0098,
-"team_2":0.0195,
-"any":0.0293
+"team_1":0.0128,
+"team_2":0.0215,
+"any":0.0343
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0721,
-"any":0.0721
+"team_1":0.0774,
+"any":0.0774
 },
-"mip":0.0122
+"mip":0.017
 },
 "stocks100":1.7,
 "team_drtg":108.2,
@@ -111,12 +111,12 @@
 "returning":true,
 "percentiles":{
 "ts":50,
-"usage100":66,
+"usage100":65,
 "ft_pct":96,
 "fg3a_rate":54,
-"fta_rate":29,
-"ast100":78,
-"tov100":59,
+"fta_rate":30,
+"ast100":77,
+"tov100":60,
 "dreb100":16,
 "oreb100":37,
 "blk100":5,
@@ -143,7 +143,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2018,
-"similarity":80,
+"similarity":79,
 "seasons":[
 {
 "season":2018,
@@ -171,7 +171,7 @@
 "id":"3074752",
 "name":"Terry Rozier",
 "season":2020,
-"similarity":66,
+"similarity":64,
 "seasons":[
 {
 "season":2019,
@@ -203,7 +203,7 @@
 "id":"2566769",
 "name":"Malcolm Brogdon",
 "season":2018,
-"similarity":65,
+"similarity":64,
 "seasons":[
 {
 "season":2017,
@@ -235,7 +235,7 @@
 "id":"4397002",
 "name":"Ayo Dosunmu",
 "season":2025,
-"similarity":63,
+"similarity":61,
 "seasons":[
 {
 "season":2024,
@@ -259,7 +259,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2025,
-"similarity":62,
+"similarity":60,
 "seasons":[
 {
 "season":2024,
@@ -283,7 +283,7 @@
 "id":"4351851",
 "name":"Anfernee Simons",
 "season":2025,
-"similarity":61,
+"similarity":60,
 "seasons":[
 {
 "season":2024,
@@ -299,7 +299,7 @@
 },
 {
 "season":2027,
-"war":0.2
+"war":0.1
 }
 ]
 }

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
+"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
-"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-18__82470f7316__6a2507ece9",
+"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"3155942",
@@ -59,7 +59,7 @@
 "war":0.5,
 "proj_war":[
 -1.2,
-1.5,
+1.4,
 4.4
 ],
 "proj_gp":[
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.7462,
+"p65":0.7494,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
-"team_3":0.0007,
-"any":0.0007
+"team_2":0.0002,
+"team_3":0.0004,
+"any":0.0006
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.001,
-"team_2":0.0013,
-"any":0.0023
+"team_1":0.0004,
+"team_2":0.0009,
+"any":0.0013
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0054,
-"any":0.0054
+"team_1":0.0043,
+"any":0.0043
 },
 "mip":0.0
 },
@@ -110,13 +110,13 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":89,
-"usage100":50,
+"ts":90,
+"usage100":49,
 "ft_pct":39,
 "fg3a_rate":8,
 "fta_rate":92,
 "ast100":79,
-"tov100":92,
+"tov100":91,
 "dreb100":98,
 "oreb100":96,
 "blk100":11,
@@ -191,7 +191,7 @@
 "id":"6477",
 "name":"Jonas Valanciunas",
 "season":2023,
-"similarity":11,
+"similarity":10,
 "seasons":[
 {
 "season":2022,
@@ -219,7 +219,7 @@
 "id":"3102530",
 "name":"Jusuf Nurkic",
 "season":2023,
-"similarity":8,
+"similarity":7,
 "seasons":[
 {
 "season":2022,
@@ -251,7 +251,7 @@
 "id":"4017837",
 "name":"Ivica Zubac",
 "season":2026,
-"similarity":7,
+"similarity":6,
 "seasons":[
 {
 "season":2025,
@@ -263,7 +263,7 @@
 },
 {
 "season":2027,
-"war":-0.5
+"war":-0.4
 }
 ]
 },
@@ -271,7 +271,7 @@
 "id":"2488653",
 "name":"Mason Plumlee",
 "season":2021,
-"similarity":7,
+"similarity":6,
 "seasons":[
 {
 "season":2020,
@@ -303,7 +303,7 @@
 "id":"6447",
 "name":"Enes Freedom",
 "season":2019,
-"similarity":7,
+"similarity":6,
 "seasons":[
 {
 "season":2018,
@@ -331,7 +331,7 @@
 "id":"3442",
 "name":"DeAndre Jordan",
 "season":2019,
-"similarity":6,
+"similarity":5,
 "seasons":[
 {
 "season":2018,

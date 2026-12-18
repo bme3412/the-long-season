@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
+"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
-"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-18__82470f7316__6a2507ece9",
+"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"4709138",
@@ -59,11 +59,11 @@
 "war":1.7,
 "proj_war":[
 1.8,
-4.6,
+4.5,
 8.1
 ],
 "proj_gp":[
-49,
+48,
 70,
 79
 ],
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6716,
+"p65":0.6632,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0003,
 "all_nba":{
-"team_1":0.0035,
-"team_2":0.0183,
-"team_3":0.034,
-"any":0.0558
+"team_1":0.0023,
+"team_2":0.0149,
+"team_3":0.0311,
+"any":0.0483
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0093,
-"team_2":0.0142,
-"any":0.0235
+"team_1":0.0068,
+"team_2":0.0129,
+"any":0.0197
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1109,
-"any":0.1109
+"team_1":0.1116,
+"any":0.1116
 },
-"mip":0.0097
+"mip":0.0059
 },
 "stocks100":2.1,
 "team_drtg":112.9,
@@ -112,11 +112,11 @@
 "percentiles":{
 "ts":79,
 "usage100":57,
-"ft_pct":22,
+"ft_pct":23,
 "fg3a_rate":72,
 "fta_rate":68,
 "ast100":64,
-"tov100":48,
+"tov100":47,
 "dreb100":43,
 "oreb100":37,
 "blk100":30,
@@ -149,7 +149,7 @@
 "id":"4395724",
 "name":"Immanuel Quickley",
 "season":2023,
-"similarity":55,
+"similarity":53,
 "seasons":[
 {
 "season":2022,
@@ -181,7 +181,7 @@
 "id":"4066457",
 "name":"Austin Reaves",
 "season":2025,
-"similarity":46,
+"similarity":43,
 "seasons":[
 {
 "season":2024,
@@ -205,7 +205,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2017,
-"similarity":43,
+"similarity":41,
 "seasons":[
 {
 "season":2016,
@@ -237,7 +237,7 @@
 "id":"4066372",
 "name":"Kevin Huerter",
 "season":2023,
-"similarity":42,
+"similarity":40,
 "seasons":[
 {
 "season":2022,
@@ -269,7 +269,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2020,
-"similarity":40,
+"similarity":38,
 "seasons":[
 {
 "season":2019,
@@ -301,7 +301,7 @@
 "id":"4397002",
 "name":"Ayo Dosunmu",
 "season":2026,
-"similarity":40,
+"similarity":38,
 "seasons":[
 {
 "season":2025,

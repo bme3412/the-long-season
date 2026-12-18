@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
+"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
-"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-18__82470f7316__6a2507ece9",
+"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"4395651",
@@ -60,12 +60,12 @@
 "proj_war":[
 -1.4,
 0.9,
-3.9
+3.8
 ],
 "proj_gp":[
 36,
 62,
-74
+73
 ],
 "proj_ppg":15.5,
 "min":462,
@@ -73,21 +73,24 @@
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.1378,
-"injury":null,
+"p65":0.1131,
+"injury":{
+"status":"Out",
+"return_date":"2026-12-19"
+},
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0005,
-"team_3":0.0004,
-"any":0.0009
+"team_2":0.0001,
+"team_3":0.0002,
+"any":0.0003
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0009,
-"team_2":0.0014,
-"any":0.0023
+"team_1":0.0006,
+"team_2":0.0011,
+"any":0.0017
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0086,
-"any":0.0086
+"team_1":0.0067,
+"any":0.0067
 },
-"mip":0.0002
+"mip":0.0001
 },
 "stocks100":2.2,
 "team_drtg":112.6,
@@ -110,14 +113,14 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":32,
+"ts":30,
 "usage100":98,
 "ft_pct":96,
 "fg3a_rate":52,
 "fta_rate":54,
 "ast100":88,
 "tov100":99,
-"dreb100":22,
+"dreb100":21,
 "oreb100":21,
 "blk100":44,
 "stl100":43
@@ -173,7 +176,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2020,
-"similarity":46,
+"similarity":43,
 "seasons":[
 {
 "season":2019,
@@ -205,7 +208,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2025,
-"similarity":44,
+"similarity":42,
 "seasons":[
 {
 "season":2024,
@@ -229,7 +232,7 @@
 "id":"4279888",
 "name":"Ja Morant",
 "season":2025,
-"similarity":43,
+"similarity":41,
 "seasons":[
 {
 "season":2024,
@@ -245,7 +248,7 @@
 },
 {
 "season":2027,
-"war":-0.1
+"war":-0.0
 }
 ]
 },
@@ -253,7 +256,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2020,
-"similarity":39,
+"similarity":37,
 "seasons":[
 {
 "season":2019,
@@ -285,7 +288,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2016,
-"similarity":31,
+"similarity":28,
 "seasons":[
 {
 "season":2015,
@@ -317,7 +320,7 @@
 "id":"4396907",
 "name":"Darius Garland",
 "season":2026,
-"similarity":29,
+"similarity":27,
 "seasons":[
 {
 "season":2025,

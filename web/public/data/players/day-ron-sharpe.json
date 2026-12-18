@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
+"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
-"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-18__82470f7316__6a2507ece9",
+"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"4432194",
@@ -73,7 +73,7 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.7078,
+"p65":0.7113,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -85,9 +85,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0112,
-"team_2":0.0229,
-"any":0.0341
+"team_1":0.0106,
+"team_2":0.0242,
+"any":0.0348
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.007,
-"any":0.007
+"team_1":0.0083,
+"any":0.0083
 },
-"mip":0.0007
+"mip":0.0009
 },
 "stocks100":4.6,
 "team_drtg":116.8,
@@ -115,7 +115,7 @@
 "ft_pct":46,
 "fg3a_rate":12,
 "fta_rate":75,
-"ast100":83,
+"ast100":82,
 "tov100":63,
 "dreb100":72,
 "oreb100":98,
@@ -161,7 +161,7 @@
 "id":"4222252",
 "name":"Isaiah Hartenstein",
 "season":2026,
-"similarity":36,
+"similarity":34,
 "seasons":[
 {
 "season":2025,
@@ -181,7 +181,7 @@
 "id":"4684740",
 "name":"Amen Thompson",
 "season":2025,
-"similarity":29,
+"similarity":27,
 "seasons":[
 {
 "season":2024,
@@ -205,7 +205,7 @@
 "id":"2488653",
 "name":"Mason Plumlee",
 "season":2019,
-"similarity":26,
+"similarity":24,
 "seasons":[
 {
 "season":2018,
@@ -237,7 +237,7 @@
 "id":"4348700",
 "name":"Goga Bitadze",
 "season":2025,
-"similarity":26,
+"similarity":24,
 "seasons":[
 {
 "season":2024,
@@ -261,7 +261,7 @@
 "id":"4433134",
 "name":"Scottie Barnes",
 "season":2026,
-"similarity":25,
+"similarity":23,
 "seasons":[
 {
 "season":2025,
@@ -281,7 +281,7 @@
 "id":"2580365",
 "name":"Larry Nance Jr.",
 "season":2019,
-"similarity":22,
+"similarity":21,
 "seasons":[
 {
 "season":2018,

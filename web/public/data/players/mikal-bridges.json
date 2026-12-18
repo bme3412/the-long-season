@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
+"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
-"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-18__82470f7316__6a2507ece9",
+"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"3147657",
@@ -59,12 +59,12 @@
 "war":0.9,
 "proj_war":[
 -0.1,
-2.5,
-5.7
+2.6,
+5.9
 ],
 "proj_gp":[
-58,
-76,
+60,
+77,
 82
 ],
 "proj_ppg":11.7,
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6432,
+"p65":0.6617,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0034,
-"team_3":0.0079,
-"any":0.0115
+"team_1":0.0009,
+"team_2":0.0028,
+"team_3":0.0076,
+"any":0.0113
 },
-"dpoy":0.0001,
+"dpoy":0.0002,
 "all_def":{
-"team_1":0.0179,
-"team_2":0.0308,
-"any":0.0487
+"team_1":0.0157,
+"team_2":0.0316,
+"any":0.0473
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0357,
-"any":0.0357
+"team_1":0.035,
+"any":0.035
 },
-"mip":0.0
+"mip":0.0002
 },
 "stocks100":2.7,
 "team_drtg":109.0,
@@ -110,16 +110,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":19,
-"usage100":39,
+"ts":18,
+"usage100":38,
 "ft_pct":21,
 "fg3a_rate":49,
 "fta_rate":1,
 "ast100":54,
-"tov100":31,
+"tov100":32,
 "dreb100":26,
-"oreb100":32,
-"blk100":61,
+"oreb100":33,
+"blk100":62,
 "stl100":58
 },
 "team_name":"Knicks",
@@ -179,7 +179,7 @@
 "id":"4023",
 "name":"Garrett Temple",
 "season":2018,
-"similarity":68,
+"similarity":66,
 "seasons":[
 {
 "season":2017,
@@ -211,7 +211,7 @@
 "id":"4032",
 "name":"Wesley Matthews",
 "season":2018,
-"similarity":61,
+"similarity":59,
 "seasons":[
 {
 "season":2017,
@@ -243,7 +243,7 @@
 "id":"6619",
 "name":"Terrence Ross",
 "season":2023,
-"similarity":54,
+"similarity":52,
 "seasons":[
 {
 "season":2022,
@@ -259,7 +259,7 @@
 "id":"6460",
 "name":"E'Twaun Moore",
 "season":2020,
-"similarity":53,
+"similarity":51,
 "seasons":[
 {
 "season":2019,
@@ -279,7 +279,7 @@
 "id":"2581190",
 "name":"Josh Richardson",
 "season":2023,
-"similarity":52,
+"similarity":50,
 "seasons":[
 {
 "season":2022,
@@ -303,7 +303,7 @@
 "id":"6579",
 "name":"Will Barton",
 "season":2021,
-"similarity":48,
+"similarity":46,
 "seasons":[
 {
 "season":2020,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
+"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
-"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-18__82470f7316__6a2507ece9",
+"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"5112087",
@@ -63,8 +63,8 @@
 4.6
 ],
 "proj_gp":[
-60,
-77,
+59,
+76,
 82
 ],
 "proj_ppg":10.3,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8465,
+"p65":0.8369,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.0,
+"team_1":0.0002,
 "team_2":0.001,
-"team_3":0.0029,
-"any":0.0039
+"team_3":0.004,
+"any":0.0052
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0029,
-"team_2":0.0068,
-"any":0.0097
+"team_1":0.0034,
+"team_2":0.0075,
+"any":0.0109
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0181,
-"any":0.0181
+"team_1":0.0185,
+"any":0.0185
 },
-"mip":0.0
+"mip":0.0003
 },
 "stocks100":1.7,
 "team_drtg":108.9,
@@ -118,7 +118,7 @@
 "ast100":13,
 "tov100":5,
 "dreb100":30,
-"oreb100":32,
+"oreb100":33,
 "blk100":11,
 "stl100":26
 },
@@ -143,7 +143,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2020,
-"similarity":71,
+"similarity":69,
 "seasons":[
 {
 "season":2020,
@@ -171,7 +171,7 @@
 "id":"4066387",
 "name":"Amir Coffey",
 "season":2022,
-"similarity":69,
+"similarity":68,
 "seasons":[
 {
 "season":2021,
@@ -203,7 +203,7 @@
 "id":"3913174",
 "name":"Luke Kennard",
 "season":2022,
-"similarity":60,
+"similarity":58,
 "seasons":[
 {
 "season":2021,
@@ -235,7 +235,7 @@
 "id":"4592479",
 "name":"Julian Champagnie",
 "season":2026,
-"similarity":59,
+"similarity":57,
 "seasons":[
 {
 "season":2025,
@@ -255,7 +255,7 @@
 "id":"4594327",
 "name":"Keegan Murray",
 "season":2023,
-"similarity":54,
+"similarity":52,
 "seasons":[
 {
 "season":2023,
@@ -283,7 +283,7 @@
 "id":"3062679",
 "name":"Josh Hart",
 "season":2018,
-"similarity":54,
+"similarity":52,
 "seasons":[
 {
 "season":2018,

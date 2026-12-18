@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
+"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
-"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-18__82470f7316__6a2507ece9",
+"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"3934672",
@@ -59,35 +59,35 @@
 "war":2.2,
 "proj_war":[
 3.0,
-6.0,
-9.6
+6.1,
+9.7
 ],
 "proj_gp":[
 59,
-76,
+77,
 82
 ],
-"proj_ppg":25.9,
+"proj_ppg":25.8,
 "min":949,
 "games_left":55,
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8305,
+"p65":0.8356,
 "injury":null,
 "awards":{
-"mvp":0.0053,
+"mvp":0.0065,
 "all_nba":{
-"team_1":0.2281,
-"team_2":0.3422,
-"team_3":0.1623,
-"any":0.7326
+"team_1":0.2282,
+"team_2":0.3403,
+"team_3":0.1662,
+"any":0.7347
 },
-"dpoy":0.0,
+"dpoy":0.0002,
 "all_def":{
-"team_1":0.021,
-"team_2":0.0375,
-"any":0.0585
+"team_1":0.0193,
+"team_2":0.0355,
+"any":0.0548
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.8168,
-"any":0.8168
+"team_1":0.8156,
+"any":0.8156
 },
-"mip":0.0002
+"mip":0.0001
 },
 "stocks100":1.6,
 "team_drtg":109.0,
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":21,
+"ts":20,
 "usage100":97,
 "ft_pct":58,
 "fg3a_rate":25,
-"fta_rate":58,
+"fta_rate":59,
 "ast100":88,
-"tov100":59,
-"dreb100":9,
+"tov100":60,
+"dreb100":8,
 "oreb100":10,
 "blk100":21,
-"stl100":15
+"stl100":14
 },
 "team_name":"Knicks",
 "team_color":"#006BB6",
@@ -179,7 +179,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2022,
-"similarity":47,
+"similarity":45,
 "seasons":[
 {
 "season":2021,
@@ -207,7 +207,7 @@
 "id":"3456",
 "name":"Derrick Rose",
 "season":2019,
-"similarity":46,
+"similarity":44,
 "seasons":[
 {
 "season":2018,
@@ -239,7 +239,7 @@
 "id":"2566769",
 "name":"Malcolm Brogdon",
 "season":2022,
-"similarity":46,
+"similarity":44,
 "seasons":[
 {
 "season":2021,
@@ -267,7 +267,7 @@
 "id":"2490149",
 "name":"CJ McCollum",
 "season":2023,
-"similarity":44,
+"similarity":42,
 "seasons":[
 {
 "season":2022,
@@ -299,7 +299,7 @@
 "id":"3074752",
 "name":"Terry Rozier",
 "season":2024,
-"similarity":42,
+"similarity":39,
 "seasons":[
 {
 "season":2023,
@@ -319,7 +319,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2019,
-"similarity":36,
+"similarity":34,
 "seasons":[
 {
 "season":2018,

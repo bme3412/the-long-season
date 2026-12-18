@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
+"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
-"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-18__82470f7316__6a2507ece9",
+"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"5082206",
@@ -60,11 +60,11 @@
 "proj_war":[
 -0.8,
 1.4,
-3.9
+3.8
 ],
 "proj_gp":[
 59,
-77,
+76,
 82
 ],
 "proj_ppg":11.4,
@@ -73,32 +73,32 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.0852,
+"p65":0.0882,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
+"team_2":0.0001,
 "team_3":0.0,
-"any":0.0
+"any":0.0001
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0001,
+"team_1":0.0002,
 "team_2":0.0001,
-"any":0.0002
+"any":0.0003
 },
-"roy":0.0116,
+"roy":0.0115,
 "all_rookie":{
-"team_1":0.3223,
-"team_2":0.413,
-"any":0.7353
+"team_1":0.3186,
+"team_2":0.401,
+"any":0.7196
 },
-"smoy":0.0023,
+"smoy":0.0021,
 "all_star":{
-"team_1":0.0031,
-"any":0.0031
+"team_1":0.0038,
+"any":0.0038
 },
 "mip":0.0
 },
@@ -112,7 +112,7 @@
 "percentiles":{
 "ts":40,
 "usage100":73,
-"ft_pct":42,
+"ft_pct":41,
 "fg3a_rate":32,
 "fta_rate":71,
 "ast100":64,
@@ -130,7 +130,7 @@
 "id":"4709138",
 "name":"Brandin Podziemski",
 "season":2026,
-"similarity":64,
+"similarity":62,
 "seasons":[
 {
 "season":2025,
@@ -150,7 +150,7 @@
 "id":"4432809",
 "name":"Cole Anthony",
 "season":2024,
-"similarity":43,
+"similarity":41,
 "seasons":[
 {
 "season":2023,
@@ -174,7 +174,7 @@
 "id":"4593803",
 "name":"Jalen Williams",
 "season":2023,
-"similarity":39,
+"similarity":37,
 "seasons":[
 {
 "season":2023,
@@ -202,7 +202,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2020,
-"similarity":38,
+"similarity":36,
 "seasons":[
 {
 "season":2019,
@@ -234,7 +234,7 @@
 "id":"6579",
 "name":"Will Barton",
 "season":2016,
-"similarity":38,
+"similarity":36,
 "seasons":[
 {
 "season":2015,
@@ -266,7 +266,7 @@
 "id":"5124612",
 "name":"VJ Edgecombe",
 "season":2026,
-"similarity":38,
+"similarity":35,
 "seasons":[
 {
 "season":2026,
@@ -274,7 +274,7 @@
 },
 {
 "season":2027,
-"war":1.6
+"war":1.8
 }
 ]
 }

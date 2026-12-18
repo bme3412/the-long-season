@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
+"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
-"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-18__82470f7316__6a2507ece9",
+"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"4277956",
@@ -63,8 +63,8 @@
 3.0
 ],
 "proj_gp":[
-45,
-67,
+46,
+68,
 77
 ],
 "proj_ppg":10.1,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0018,
-"any":0.0018
+"team_1":0.0016,
+"any":0.0016
 },
 "mip":0.0
 },
@@ -173,7 +173,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2016,
-"similarity":39,
+"similarity":37,
 "seasons":[
 {
 "season":2015,
@@ -205,7 +205,7 @@
 "id":"4066457",
 "name":"Austin Reaves",
 "season":2026,
-"similarity":31,
+"similarity":29,
 "seasons":[
 {
 "season":2025,
@@ -225,7 +225,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2023,
-"similarity":28,
+"similarity":26,
 "seasons":[
 {
 "season":2022,
@@ -257,7 +257,7 @@
 "id":"4396818",
 "name":"Jordan Miller",
 "season":2026,
-"similarity":23,
+"similarity":21,
 "seasons":[
 {
 "season":2025,
@@ -273,7 +273,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2023,
-"similarity":23,
+"similarity":21,
 "seasons":[
 {
 "season":2022,
@@ -297,7 +297,7 @@
 "id":"2580782",
 "name":"Spencer Dinwiddie",
 "season":2019,
-"similarity":20,
+"similarity":18,
 "seasons":[
 {
 "season":2018,

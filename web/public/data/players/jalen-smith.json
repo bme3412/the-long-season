@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
+"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
-"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-18__82470f7316__6a2507ece9",
+"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"4397189",
@@ -58,36 +58,36 @@
 "impact_season":2.3,
 "war":1.4,
 "proj_war":[
-1.5,
-3.8,
-6.8
+1.4,
+3.7,
+6.7
 ],
 "proj_gp":[
-47,
-69,
+46,
+68,
 78
 ],
-"proj_ppg":12.1,
+"proj_ppg":12.0,
 "min":585,
 "games_left":56,
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.4152,
+"p65":0.4079,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0007,
-"team_3":0.0018,
-"any":0.0026
+"team_1":0.0002,
+"team_2":0.0008,
+"team_3":0.001,
+"any":0.002
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0016,
-"team_2":0.0025,
-"any":0.0041
+"team_1":0.0011,
+"team_2":0.0024,
+"any":0.0035
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0143,
-"any":0.0143
+"team_1":0.0115,
+"any":0.0115
 },
-"mip":0.0006
+"mip":0.0011
 },
 "stocks100":2.9,
 "team_drtg":115.0,
@@ -116,9 +116,9 @@
 "fg3a_rate":74,
 "fta_rate":24,
 "ast100":52,
-"tov100":48,
+"tov100":47,
 "dreb100":87,
-"oreb100":85,
+"oreb100":86,
 "blk100":82,
 "stl100":26
 },
@@ -167,7 +167,7 @@
 "id":"4396971",
 "name":"Naz Reid",
 "season":2025,
-"similarity":59,
+"similarity":57,
 "seasons":[
 {
 "season":2024,
@@ -191,7 +191,7 @@
 "id":"4278355",
 "name":"Obi Toppin",
 "season":2025,
-"similarity":46,
+"similarity":44,
 "seasons":[
 {
 "season":2024,
@@ -207,7 +207,7 @@
 },
 {
 "season":2027,
-"war":0.9
+"war":0.8
 }
 ]
 },
@@ -215,7 +215,7 @@
 "id":"4431680",
 "name":"Onyeka Okongwu",
 "season":2026,
-"similarity":42,
+"similarity":40,
 "seasons":[
 {
 "season":2025,
@@ -227,7 +227,7 @@
 },
 {
 "season":2027,
-"war":2.0
+"war":2.1
 }
 ]
 },
@@ -235,7 +235,7 @@
 "id":"6459",
 "name":"Nikola Mirotic",
 "season":2019,
-"similarity":36,
+"similarity":34,
 "seasons":[
 {
 "season":2019,
@@ -247,7 +247,7 @@
 "id":"3064482",
 "name":"Bobby Portis",
 "season":2022,
-"similarity":35,
+"similarity":33,
 "seasons":[
 {
 "season":2021,
@@ -279,7 +279,7 @@
 "id":"4432823",
 "name":"Jaylin Williams",
 "season":2026,
-"similarity":35,
+"similarity":33,
 "seasons":[
 {
 "season":2025,

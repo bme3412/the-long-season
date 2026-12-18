@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
+"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
-"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-18__82470f7316__6a2507ece9",
+"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"2991350",
@@ -59,13 +59,13 @@
 "war":1.2,
 "proj_war":[
 1.4,
-3.6,
+3.5,
 6.3
 ],
 "proj_gp":[
-37,
+38,
 63,
-75
+74
 ],
 "proj_ppg":8.7,
 "min":429,
@@ -73,10 +73,10 @@
 "max_gp":72,
 "can_miss":7,
 "ineligible_65":false,
-"p65":0.0003,
+"p65":0.0004,
 "injury":{
-"status":"Day-To-Day",
-"return_date":"2026-12-18"
+"status":"Out",
+"return_date":"2026-12-20"
 },
 "awards":{
 "mvp":0.0,
@@ -89,8 +89,8 @@
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0,
-"team_2":0.0,
-"any":0.0
+"team_2":0.0002,
+"any":0.0002
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.009,
-"any":0.009
+"team_1":0.0076,
+"any":0.0076
 },
 "mip":0.0
 },
@@ -113,15 +113,15 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":88,
+"ts":89,
 "usage100":33,
 "ft_pct":70,
 "fg3a_rate":80,
-"fta_rate":66,
+"fta_rate":67,
 "ast100":70,
-"tov100":59,
-"dreb100":54,
-"oreb100":45,
+"tov100":60,
+"dreb100":55,
+"oreb100":44,
 "blk100":72,
 "stl100":94
 },
@@ -188,7 +188,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2026,
-"similarity":15,
+"similarity":13,
 "seasons":[
 {
 "season":2025,
@@ -208,7 +208,7 @@
 "id":"2596112",
 "name":"Javonte Green",
 "season":2026,
-"similarity":15,
+"similarity":13,
 "seasons":[
 {
 "season":2025,
@@ -228,7 +228,7 @@
 "id":"2386",
 "name":"Andre Iguodala",
 "season":2017,
-"similarity":15,
+"similarity":13,
 "seasons":[
 {
 "season":2016,
@@ -260,7 +260,7 @@
 "id":"3995",
 "name":"Jrue Holiday",
 "season":2021,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2020,
@@ -292,7 +292,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2026,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2025,
@@ -312,7 +312,7 @@
 "id":"3135045",
 "name":"Grayson Allen",
 "season":2026,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2025,

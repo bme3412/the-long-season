@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
+"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
-"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-18__82470f7316__6a2507ece9",
+"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"5214640",
@@ -60,10 +60,10 @@
 "proj_war":[
 -0.8,
 0.3,
-1.7
+1.8
 ],
 "proj_gp":[
-30,
+31,
 52,
 69
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0,
-"any":0.0
+"team_1":0.0002,
+"any":0.0002
 },
 "mip":0.0
 },
@@ -110,11 +110,11 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":60,
+"ts":61,
 "usage100":67,
 "ft_pct":75,
-"fg3a_rate":70,
-"fta_rate":87,
+"fg3a_rate":71,
+"fta_rate":88,
 "ast100":88,
 "tov100":90,
 "dreb100":26,
@@ -137,7 +137,7 @@
 "id":"4683678",
 "name":"Scoot Henderson",
 "season":2025,
-"similarity":35,
+"similarity":33,
 "seasons":[
 {
 "season":2024,
@@ -161,7 +161,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2023,
-"similarity":32,
+"similarity":30,
 "seasons":[
 {
 "season":2022,
@@ -189,7 +189,7 @@
 "id":"4433627",
 "name":"Keyonte George",
 "season":2025,
-"similarity":24,
+"similarity":22,
 "seasons":[
 {
 "season":2024,
@@ -213,7 +213,7 @@
 "id":"4845367",
 "name":"Stephon Castle",
 "season":2026,
-"similarity":23,
+"similarity":21,
 "seasons":[
 {
 "season":2025,
@@ -233,7 +233,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2023,
-"similarity":17,
+"similarity":15,
 "seasons":[
 {
 "season":2022,
@@ -265,7 +265,7 @@
 "id":"4683766",
 "name":"Isaiah Collier",
 "season":2026,
-"similarity":16,
+"similarity":14,
 "seasons":[
 {
 "season":2025,

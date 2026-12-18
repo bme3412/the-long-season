@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
+"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
-"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-18__82470f7316__6a2507ece9",
+"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"4432170",
@@ -59,11 +59,11 @@
 "war":0.3,
 "proj_war":[
 -0.8,
-0.9,
+0.8,
 2.7
 ],
 "proj_gp":[
-54,
+53,
 74,
 81
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0011,
-"any":0.0011
+"team_1":0.0007,
+"any":0.0007
 },
 "mip":0.0
 },
@@ -114,9 +114,9 @@
 "usage100":44,
 "ft_pct":9,
 "fg3a_rate":9,
-"fta_rate":56,
+"fta_rate":57,
 "ast100":52,
-"tov100":66,
+"tov100":67,
 "dreb100":78,
 "oreb100":91,
 "blk100":93,
@@ -161,7 +161,7 @@
 "id":"4684742",
 "name":"Ausar Thompson",
 "season":2025,
-"similarity":23,
+"similarity":21,
 "seasons":[
 {
 "season":2024,
@@ -185,7 +185,7 @@
 "id":"2993874",
 "name":"Kyle Anderson",
 "season":2018,
-"similarity":19,
+"similarity":17,
 "seasons":[
 {
 "season":2017,
@@ -217,7 +217,7 @@
 "id":"4684740",
 "name":"Amen Thompson",
 "season":2024,
-"similarity":19,
+"similarity":17,
 "seasons":[
 {
 "season":2024,
@@ -241,7 +241,7 @@
 "id":"4260",
 "name":"Greg Monroe",
 "season":2017,
-"similarity":15,
+"similarity":14,
 "seasons":[
 {
 "season":2016,
@@ -265,7 +265,7 @@
 "id":"4277964",
 "name":"Xavier Tillman",
 "season":2023,
-"similarity":15,
+"similarity":14,
 "seasons":[
 {
 "season":2022,
@@ -293,7 +293,7 @@
 "id":"4278077",
 "name":"Jarred Vanderbilt",
 "season":2021,
-"similarity":15,
+"similarity":13,
 "seasons":[
 {
 "season":2020,

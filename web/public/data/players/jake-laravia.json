@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
+"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
-"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-18__82470f7316__6a2507ece9",
+"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"4592691",
@@ -58,12 +58,12 @@
 "impact_season":-0.8,
 "war":0.4,
 "proj_war":[
--1.3,
+-1.4,
 1.1,
-3.9
+3.8
 ],
 "proj_gp":[
-58,
+57,
 75,
 81
 ],
@@ -73,7 +73,7 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.57,
+"p65":0.5626,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -83,11 +83,11 @@
 "team_3":0.0018,
 "any":0.0024
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0076,
-"team_2":0.0135,
-"any":0.0211
+"team_1":0.0079,
+"team_2":0.0159,
+"any":0.0238
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0112,
-"any":0.0112
+"team_1":0.009,
+"any":0.009
 },
-"mip":0.0002
+"mip":0.0001
 },
 "stocks100":3.3,
 "team_drtg":110.5,
@@ -110,16 +110,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":36,
+"ts":35,
 "usage100":4,
-"ft_pct":7,
+"ft_pct":6,
 "fg3a_rate":45,
 "fta_rate":33,
-"ast100":39,
+"ast100":38,
 "tov100":18,
 "dreb100":34,
 "oreb100":77,
-"blk100":61,
+"blk100":62,
 "stl100":86
 },
 "team_name":"Lakers",
@@ -155,7 +155,7 @@
 "id":"4431736",
 "name":"Toumani Camara",
 "season":2025,
-"similarity":74,
+"similarity":72,
 "seasons":[
 {
 "season":2024,
@@ -171,7 +171,7 @@
 },
 {
 "season":2027,
-"war":1.0
+"war":1.1
 }
 ]
 },
@@ -179,7 +179,7 @@
 "id":"3138161",
 "name":"Cody Martin",
 "season":2022,
-"similarity":73,
+"similarity":71,
 "seasons":[
 {
 "season":2021,
@@ -211,7 +211,7 @@
 "id":"4606840",
 "name":"Jamir Watkins",
 "season":2026,
-"similarity":67,
+"similarity":66,
 "seasons":[
 {
 "season":2026,
@@ -223,7 +223,7 @@
 "id":"6591",
 "name":"Maurice Harkless",
 "season":2020,
-"similarity":66,
+"similarity":65,
 "seasons":[
 {
 "season":2019,
@@ -247,7 +247,7 @@
 "id":"4594326",
 "name":"Kris Murray",
 "season":2026,
-"similarity":63,
+"similarity":61,
 "seasons":[
 {
 "season":2025,
@@ -267,7 +267,7 @@
 "id":"3134881",
 "name":"Stanley Johnson",
 "season":2022,
-"similarity":58,
+"similarity":56,
 "seasons":[
 {
 "season":2021,

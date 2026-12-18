@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
+"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
-"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-18__82470f7316__6a2507ece9",
+"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"4395625",
@@ -63,7 +63,7 @@
 4.7
 ],
 "proj_gp":[
-42,
+41,
 62,
 72
 ],
@@ -73,21 +73,21 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.3962,
+"p65":0.4036,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0032,
-"team_3":0.006,
-"any":0.0094
+"team_1":0.0004,
+"team_2":0.0031,
+"team_3":0.0057,
+"any":0.0092
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0014,
-"team_2":0.0038,
-"any":0.0052
+"team_1":0.0017,
+"team_2":0.0031,
+"any":0.0048
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0323,
-"any":0.0323
+"team_1":0.0306,
+"any":0.0306
 },
-"mip":0.0002
+"mip":0.0003
 },
 "stocks100":1.2,
 "team_drtg":112.7,
@@ -110,15 +110,15 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":27,
+"ts":26,
 "usage100":87,
 "ft_pct":8,
 "fg3a_rate":23,
 "fta_rate":71,
 "ast100":68,
-"tov100":59,
-"dreb100":57,
-"oreb100":54,
+"tov100":60,
+"dreb100":58,
+"oreb100":55,
 "blk100":37,
 "stl100":3
 },
@@ -173,7 +173,7 @@
 "id":"4395723",
 "name":"Keldon Johnson",
 "season":2023,
-"similarity":47,
+"similarity":45,
 "seasons":[
 {
 "season":2022,
@@ -205,7 +205,7 @@
 "id":"3913176",
 "name":"Brandon Ingram",
 "season":2026,
-"similarity":47,
+"similarity":45,
 "seasons":[
 {
 "season":2025,
@@ -225,7 +225,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2020,
-"similarity":46,
+"similarity":43,
 "seasons":[
 {
 "season":2019,
@@ -257,7 +257,7 @@
 "id":"6578",
 "name":"Harrison Barnes",
 "season":2018,
-"similarity":39,
+"similarity":37,
 "seasons":[
 {
 "season":2017,
@@ -289,7 +289,7 @@
 "id":"2488689",
 "name":"Sean Kilpatrick",
 "season":2017,
-"similarity":39,
+"similarity":37,
 "seasons":[
 {
 "season":2016,
@@ -309,7 +309,7 @@
 "id":"3915195",
 "name":"Shake Milton",
 "season":2021,
-"similarity":39,
+"similarity":36,
 "seasons":[
 {
 "season":2020,

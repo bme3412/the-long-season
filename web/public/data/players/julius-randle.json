@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
+"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
-"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-18__82470f7316__6a2507ece9",
+"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"3064514",
@@ -58,12 +58,12 @@
 "impact_season":-2.4,
 "war":0.3,
 "proj_war":[
--2.3,
+-2.2,
 0.8,
-4.0
+4.1
 ],
 "proj_gp":[
-58,
+59,
 76,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8275,
+"p65":0.8353,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0018,
-"team_2":0.0089,
-"team_3":0.0253,
-"any":0.036
+"team_1":0.0023,
+"team_2":0.01,
+"team_3":0.0233,
+"any":0.0356
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0034,
-"team_2":0.0062,
-"any":0.0096
+"team_1":0.003,
+"team_2":0.0065,
+"any":0.0095
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,7 +100,7 @@
 "team_1":0.1094,
 "any":0.1094
 },
-"mip":0.0078
+"mip":0.0084
 },
 "stocks100":1.7,
 "team_drtg":116.8,
@@ -203,7 +203,7 @@
 "id":"3917376",
 "name":"Jaylen Brown",
 "season":2026,
-"similarity":16,
+"similarity":14,
 "seasons":[
 {
 "season":2025,
@@ -215,7 +215,7 @@
 },
 {
 "season":2027,
-"war":0.4
+"war":0.3
 }
 ]
 },
@@ -223,7 +223,7 @@
 "id":"2489663",
 "name":"Kelly Olynyk",
 "season":2023,
-"similarity":12,
+"similarity":10,
 "seasons":[
 {
 "season":2022,
@@ -251,7 +251,7 @@
 "id":"3149673",
 "name":"Pascal Siakam",
 "season":2026,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2025,
@@ -263,7 +263,7 @@
 },
 {
 "season":2027,
-"war":2.0
+"war":1.9
 }
 ]
 },
@@ -271,7 +271,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2023,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2022,
@@ -291,7 +291,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2026,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2025,
@@ -311,7 +311,7 @@
 "id":"6609",
 "name":"Khris Middleton",
 "season":2022,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2021,

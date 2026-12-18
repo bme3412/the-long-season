@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
+"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
-"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-18__82470f7316__6a2507ece9",
+"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"3062679",
@@ -67,27 +67,27 @@
 67,
 76
 ],
-"proj_ppg":9.5,
+"proj_ppg":9.6,
 "min":688,
 "games_left":55,
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.5886,
+"p65":0.5907,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0004,
-"team_2":0.0026,
-"team_3":0.0047,
-"any":0.0077
+"team_1":0.0001,
+"team_2":0.0024,
+"team_3":0.0057,
+"any":0.0082
 },
-"dpoy":0.0003,
+"dpoy":0.0005,
 "all_def":{
-"team_1":0.0126,
-"team_2":0.0223,
-"any":0.0349
+"team_1":0.0133,
+"team_2":0.0242,
+"any":0.0375
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0215,
-"any":0.0215
+"team_1":0.0248,
+"any":0.0248
 },
 "mip":0.0
 },
@@ -111,13 +111,13 @@
 "returning":true,
 "percentiles":{
 "ts":9,
-"usage100":13,
-"ft_pct":11,
+"usage100":12,
+"ft_pct":10,
 "fg3a_rate":74,
 "fta_rate":13,
-"ast100":79,
+"ast100":78,
 "tov100":28,
-"dreb100":84,
+"dreb100":85,
 "oreb100":17,
 "blk100":21,
 "stl100":74
@@ -185,7 +185,7 @@
 "id":"3964",
 "name":"Patrick Beverley",
 "season":2020,
-"similarity":35,
+"similarity":33,
 "seasons":[
 {
 "season":2019,
@@ -217,7 +217,7 @@
 "id":"2386",
 "name":"Andre Iguodala",
 "season":2016,
-"similarity":33,
+"similarity":31,
 "seasons":[
 {
 "season":2015,
@@ -249,7 +249,7 @@
 "id":"2426",
 "name":"Trevor Ariza",
 "season":2019,
-"similarity":31,
+"similarity":29,
 "seasons":[
 {
 "season":2018,
@@ -277,7 +277,7 @@
 "id":"3033",
 "name":"P.J. Tucker",
 "season":2016,
-"similarity":30,
+"similarity":28,
 "seasons":[
 {
 "season":2015,
@@ -309,7 +309,7 @@
 "id":"3138161",
 "name":"Cody Martin",
 "season":2025,
-"similarity":27,
+"similarity":25,
 "seasons":[
 {
 "season":2024,
@@ -329,7 +329,7 @@
 "id":"4023",
 "name":"Garrett Temple",
 "season":2017,
-"similarity":27,
+"similarity":25,
 "seasons":[
 {
 "season":2016,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-17T18:55:41.025085+00:00",
+"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-17__84f4a42fd5__6a2507ece9",
-"team_run":"2026-12-17T1854Z__08a9db03c6__8d38fdd9d5"
+"run_id":"2026-12-18__82470f7316__6a2507ece9",
+"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"6442",
@@ -55,42 +55,42 @@
 "fg3a_rate":0.492,
 "fta_rate":0.207,
 "impact":2.7,
-"impact_season":3.8,
+"impact_season":3.9,
 "war":1.8,
 "proj_war":[
 2.5,
-5.4,
-9.1
+5.3,
+8.9
 ],
 "proj_gp":[
-45,
-66,
+43,
+65,
 75
 ],
 "proj_ppg":16.8,
 "min":615,
-"games_left":57,
-"max_gp":77,
-"can_miss":12,
+"games_left":56,
+"max_gp":76,
+"can_miss":11,
 "ineligible_65":false,
-"p65":0.5504,
+"p65":0.5056,
 "injury":{
-"status":"Out",
+"status":"Day-To-Day",
 "return_date":"2026-12-19"
 },
 "awards":{
 "mvp":0.0004,
 "all_nba":{
-"team_1":0.0049,
-"team_2":0.0193,
-"team_3":0.0395,
-"any":0.0637
+"team_1":0.0031,
+"team_2":0.0166,
+"team_3":0.0354,
+"any":0.0551
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.009,
-"team_2":0.0133,
-"any":0.0223
+"team_1":0.0048,
+"team_2":0.011,
+"any":0.0158
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,13 +100,13 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1416,
-"any":0.1416
+"team_1":0.1258,
+"any":0.1258
 },
 "mip":0.0
 },
 "stocks100":2.2,
-"team_drtg":111.3,
+"team_drtg":111.5,
 "d_ppg":0.0,
 "d_impact":0.0,
 "bench_share":0.0,
@@ -117,10 +117,10 @@
 "usage100":86,
 "ft_pct":85,
 "fg3a_rate":55,
-"fta_rate":36,
+"fta_rate":37,
 "ast100":83,
 "tov100":28,
-"dreb100":22,
+"dreb100":21,
 "oreb100":25,
 "blk100":44,
 "stl100":43
@@ -200,7 +200,7 @@
 "id":"2490149",
 "name":"CJ McCollum",
 "season":2024,
-"similarity":50,
+"similarity":48,
 "seasons":[
 {
 "season":2023,
@@ -228,7 +228,7 @@
 "id":"2566769",
 "name":"Malcolm Brogdon",
 "season":2024,
-"similarity":36,
+"similarity":33,
 "seasons":[
 {
 "season":2023,
@@ -248,7 +248,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2021,
-"similarity":35,
+"similarity":32,
 "seasons":[
 {
 "season":2020,
@@ -272,7 +272,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2022,
-"similarity":32,
+"similarity":30,
 "seasons":[
 {
 "season":2021,
@@ -304,7 +304,7 @@
 "id":"3074752",
 "name":"Terry Rozier",
 "season":2024,
-"similarity":29,
+"similarity":26,
 "seasons":[
 {
 "season":2023,
@@ -324,7 +324,7 @@
 "id":"3078576",
 "name":"Derrick White",
 "season":2026,
-"similarity":27,
+"similarity":25,
 "seasons":[
 {
 "season":2025,
