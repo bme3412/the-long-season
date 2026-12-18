@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
+"forecast_ts":"2026-12-18T18:46:15.110069+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-18__82470f7316__6a2507ece9",
-"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
+"run_id":"2026-12-18__b14f3e3d72__6a2507ece9",
+"team_run":"2026-12-18T1843Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"4432241",
@@ -58,36 +58,36 @@
 "impact_season":-0.5,
 "war":0.5,
 "proj_war":[
--1.0,
+-0.9,
 1.2,
-3.6
+3.7
 ],
 "proj_gp":[
 58,
 76,
 82
 ],
-"proj_ppg":8.0,
+"proj_ppg":8.1,
 "min":597,
 "games_left":56,
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.4435,
+"p65":0.4464,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0002,
-"team_3":0.0004,
-"any":0.0006
+"team_1":0.0001,
+"team_2":0.0001,
+"team_3":0.0001,
+"any":0.0003
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.001,
-"team_2":0.0024,
-"any":0.0034
+"team_1":0.0013,
+"team_2":0.0012,
+"any":0.0025
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0009,
 "all_star":{
-"team_1":0.0036,
-"any":0.0036
+"team_1":0.0031,
+"any":0.0031
 },
-"mip":0.0005
+"mip":0.0002
 },
 "stocks100":2.4,
 "team_drtg":112.7,
@@ -143,7 +143,7 @@
 "id":"3997",
 "name":"Brandon Jennings",
 "season":2017,
-"similarity":52,
+"similarity":51,
 "seasons":[
 {
 "season":2016,
@@ -163,7 +163,7 @@
 "id":"5107199",
 "name":"Daniss Jenkins",
 "season":2026,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2025,
@@ -183,7 +183,7 @@
 "id":"2583639",
 "name":"Elfrid Payton",
 "season":2019,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2018,
@@ -211,7 +211,7 @@
 "id":"2990992",
 "name":"Marcus Smart",
 "season":2018,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2017,
@@ -243,7 +243,7 @@
 "id":"4395695",
 "name":"Jared Butler",
 "season":2025,
-"similarity":25,
+"similarity":24,
 "seasons":[
 {
 "season":2024,
@@ -259,7 +259,7 @@
 "id":"6454",
 "name":"Shelvin Mack",
 "season":2018,
-"similarity":24,
+"similarity":22,
 "seasons":[
 {
 "season":2017,

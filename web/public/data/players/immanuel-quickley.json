@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
+"forecast_ts":"2026-12-18T18:46:15.110069+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-18__82470f7316__6a2507ece9",
-"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
+"run_id":"2026-12-18__b14f3e3d72__6a2507ece9",
+"team_run":"2026-12-18T1843Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"4395724",
@@ -59,7 +59,7 @@
 "war":2.5,
 "proj_war":[
 3.8,
-7.1,
+7.0,
 10.8
 ],
 "proj_gp":[
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6432,
+"p65":0.6412,
 "injury":null,
 "awards":{
-"mvp":0.0005,
+"mvp":0.0007,
 "all_nba":{
-"team_1":0.0067,
-"team_2":0.03,
-"team_3":0.0567,
-"any":0.0934
+"team_1":0.0058,
+"team_2":0.0278,
+"team_3":0.0553,
+"any":0.0889
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
 "team_1":0.0033,
-"team_2":0.0065,
-"any":0.0098
+"team_2":0.0049,
+"any":0.0082
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1531,
-"any":0.1531
+"team_1":0.1472,
+"any":0.1472
 },
-"mip":0.0016
+"mip":0.002
 },
 "stocks100":1.2,
 "team_drtg":112.7,
@@ -167,7 +167,7 @@
 "id":"3133601",
 "name":"Devonte' Graham",
 "season":2021,
-"similarity":39,
+"similarity":38,
 "seasons":[
 {
 "season":2020,
@@ -195,7 +195,7 @@
 "id":"2580782",
 "name":"Spencer Dinwiddie",
 "season":2018,
-"similarity":38,
+"similarity":37,
 "seasons":[
 {
 "season":2017,
@@ -227,7 +227,7 @@
 "id":"4066354",
 "name":"Payton Pritchard",
 "season":2026,
-"similarity":35,
+"similarity":34,
 "seasons":[
 {
 "season":2025,
@@ -247,7 +247,7 @@
 "id":"2566769",
 "name":"Malcolm Brogdon",
 "season":2024,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2023,
@@ -267,7 +267,7 @@
 "id":"3074752",
 "name":"Terry Rozier",
 "season":2024,
-"similarity":27,
+"similarity":26,
 "seasons":[
 {
 "season":2023,
@@ -287,7 +287,7 @@
 "id":"3059310",
 "name":"Monte Morris",
 "season":2023,
-"similarity":27,
+"similarity":26,
 "seasons":[
 {
 "season":2022,

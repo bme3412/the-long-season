@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
+"forecast_ts":"2026-12-18T18:46:15.110069+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-18__82470f7316__6a2507ece9",
-"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
+"run_id":"2026-12-18__b14f3e3d72__6a2507ece9",
+"team_run":"2026-12-18T1843Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"4395630",
@@ -63,7 +63,7 @@
 8.2
 ],
 "proj_gp":[
-48,
+49,
 70,
 79
 ],
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6714,
+"p65":0.6824,
 "injury":null,
 "awards":{
-"mvp":0.0015,
+"mvp":0.0008,
 "all_nba":{
-"team_1":0.0075,
-"team_2":0.0339,
-"team_3":0.0675,
-"any":0.1089
+"team_1":0.0062,
+"team_2":0.0352,
+"team_3":0.068,
+"any":0.1094
 },
-"dpoy":0.0043,
+"dpoy":0.0044,
 "all_def":{
-"team_1":0.0874,
-"team_2":0.1304,
-"any":0.2178
+"team_1":0.0919,
+"team_2":0.1364,
+"any":0.2283
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1581,
-"any":0.1581
+"team_1":0.1593,
+"any":0.1593
 },
-"mip":0.0004
+"mip":0.0002
 },
 "stocks100":3.5,
 "team_drtg":105.8,
@@ -167,7 +167,7 @@
 "id":"4066436",
 "name":"De'Anthony Melton",
 "season":2024,
-"similarity":57,
+"similarity":56,
 "seasons":[
 {
 "season":2023,
@@ -195,7 +195,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2016,
-"similarity":52,
+"similarity":51,
 "seasons":[
 {
 "season":2015,
@@ -227,7 +227,7 @@
 "id":"2490620",
 "name":"Robert Covington",
 "season":2018,
-"similarity":39,
+"similarity":38,
 "seasons":[
 {
 "season":2017,
@@ -259,7 +259,7 @@
 "id":"2581018",
 "name":"Kentavious Caldwell-Pope",
 "season":2018,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2017,
@@ -291,7 +291,7 @@
 "id":"2990992",
 "name":"Marcus Smart",
 "season":2020,
-"similarity":35,
+"similarity":34,
 "seasons":[
 {
 "season":2019,
@@ -323,7 +323,7 @@
 "id":"3064447",
 "name":"Delon Wright",
 "season":2019,
-"similarity":35,
+"similarity":33,
 "seasons":[
 {
 "season":2018,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
+"forecast_ts":"2026-12-18T18:46:15.110069+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-18__82470f7316__6a2507ece9",
-"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
+"run_id":"2026-12-18__b14f3e3d72__6a2507ece9",
+"team_run":"2026-12-18T1843Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"4873153",
@@ -63,11 +63,11 @@
 1.1
 ],
 "proj_gp":[
-54,
+53,
 74,
 81
 ],
-"proj_ppg":6.9,
+"proj_ppg":6.8,
 "min":452,
 "games_left":56,
 "max_gp":65,
@@ -89,11 +89,11 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0004,
+"roy":0.0003,
 "all_rookie":{
-"team_1":0.0246,
-"team_2":0.0938,
-"any":0.1184
+"team_1":0.0222,
+"team_2":0.0895,
+"any":0.1117
 },
 "smoy":0.0,
 "all_star":{
@@ -130,7 +130,7 @@
 "id":"4610139",
 "name":"Jeremy Sochan",
 "season":2023,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2023,
@@ -154,7 +154,7 @@
 "id":"4066297",
 "name":"Josh Jackson",
 "season":2019,
-"similarity":42,
+"similarity":41,
 "seasons":[
 {
 "season":2018,
@@ -182,7 +182,7 @@
 "id":"4066392",
 "name":"Isaiah Roby",
 "season":2021,
-"similarity":27,
+"similarity":26,
 "seasons":[
 {
 "season":2020,
@@ -206,7 +206,7 @@
 "id":"4395625",
 "name":"RJ Barrett",
 "season":2020,
-"similarity":26,
+"similarity":25,
 "seasons":[
 {
 "season":2020,
@@ -234,7 +234,7 @@
 "id":"5104155",
 "name":"Bilal Coulibaly",
 "season":2025,
-"similarity":26,
+"similarity":24,
 "seasons":[
 {
 "season":2024,
@@ -258,7 +258,7 @@
 "id":"4397166",
 "name":"CJ Elleby",
 "season":2022,
-"similarity":23,
+"similarity":22,
 "seasons":[
 {
 "season":2021,

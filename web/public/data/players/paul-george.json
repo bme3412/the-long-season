@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
+"forecast_ts":"2026-12-18T18:46:15.110069+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-18__82470f7316__6a2507ece9",
-"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
+"run_id":"2026-12-18__b14f3e3d72__6a2507ece9",
+"team_run":"2026-12-18T1843Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"4251",
@@ -63,9 +63,9 @@
 7.4
 ],
 "proj_gp":[
-45,
+44,
 65,
-75
+74
 ],
 "proj_ppg":16.0,
 "min":636,
@@ -73,21 +73,21 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.5222,
+"p65":0.5094,
 "injury":null,
 "awards":{
-"mvp":0.0009,
+"mvp":0.0006,
 "all_nba":{
-"team_1":0.0073,
-"team_2":0.0288,
-"team_3":0.0574,
-"any":0.0935
+"team_1":0.0054,
+"team_2":0.0312,
+"team_3":0.0542,
+"any":0.0908
 },
-"dpoy":0.0069,
+"dpoy":0.0065,
 "all_def":{
-"team_1":0.0567,
-"team_2":0.0935,
-"any":0.1502
+"team_1":0.0578,
+"team_2":0.0923,
+"any":0.1501
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1522,
-"any":0.1522
+"team_1":0.1553,
+"any":0.1553
 },
-"mip":0.0004
+"mip":0.0003
 },
 "stocks100":3.5,
 "team_drtg":105.0,
@@ -203,7 +203,7 @@
 "id":"272",
 "name":"Manu Ginobili",
 "season":2016,
-"similarity":43,
+"similarity":42,
 "seasons":[
 {
 "season":2015,
@@ -227,7 +227,7 @@
 "id":"6450",
 "name":"Kawhi Leonard",
 "season":2025,
-"similarity":11,
+"similarity":10,
 "seasons":[
 {
 "season":2024,
@@ -251,7 +251,7 @@
 "id":"3995",
 "name":"Jrue Holiday",
 "season":2022,
-"similarity":6,
+"similarity":5,
 "seasons":[
 {
 "season":2021,
@@ -283,7 +283,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2022,
-"similarity":3,
+"similarity":2,
 "seasons":[
 {
 "season":2021,

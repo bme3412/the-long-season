@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
+"forecast_ts":"2026-12-18T18:46:15.110069+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-18__82470f7316__6a2507ece9",
-"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
+"run_id":"2026-12-18__b14f3e3d72__6a2507ece9",
+"team_run":"2026-12-18T1843Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"4593841",
@@ -58,12 +58,12 @@
 "impact_season":0.9,
 "war":0.8,
 "proj_war":[
-0.2,
+0.1,
 2.0,
-4.3
+4.2
 ],
 "proj_gp":[
-55,
+56,
 75,
 82
 ],
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0099,
-"any":0.0099
+"team_1":0.01,
+"any":0.01
 },
 "mip":0.0
 },
@@ -146,7 +146,7 @@
 "id":"3934673",
 "name":"Donte DiVincenzo",
 "season":2023,
-"similarity":59,
+"similarity":58,
 "seasons":[
 {
 "season":2022,
@@ -174,7 +174,7 @@
 "id":"2968436",
 "name":"Joe Ingles",
 "season":2016,
-"similarity":39,
+"similarity":37,
 "seasons":[
 {
 "season":2015,
@@ -206,7 +206,7 @@
 "id":"6637",
 "name":"Kent Bazemore",
 "season":2016,
-"similarity":37,
+"similarity":36,
 "seasons":[
 {
 "season":2015,
@@ -238,7 +238,7 @@
 "id":"4431736",
 "name":"Toumani Camara",
 "season":2026,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2025,
@@ -258,7 +258,7 @@
 "id":"4278594",
 "name":"Naji Marshall",
 "season":2024,
-"similarity":35,
+"similarity":34,
 "seasons":[
 {
 "season":2023,
@@ -286,7 +286,7 @@
 "id":"3062679",
 "name":"Josh Hart",
 "season":2020,
-"similarity":34,
+"similarity":33,
 "seasons":[
 {
 "season":2019,

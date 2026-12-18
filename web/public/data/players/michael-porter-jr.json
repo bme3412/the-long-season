@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
+"forecast_ts":"2026-12-18T18:46:15.110069+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-18__82470f7316__6a2507ece9",
-"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
+"run_id":"2026-12-18__b14f3e3d72__6a2507ece9",
+"team_run":"2026-12-18T1843Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"4278104",
@@ -59,8 +59,8 @@
 "war":1.8,
 "proj_war":[
 2.0,
-4.7,
-8.2
+4.6,
+8.3
 ],
 "proj_gp":[
 48,
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6547,
+"p65":0.6603,
 "injury":null,
 "awards":{
 "mvp":0.0003,
 "all_nba":{
-"team_1":0.003,
-"team_2":0.0157,
-"team_3":0.0295,
-"any":0.0482
+"team_1":0.0036,
+"team_2":0.0179,
+"team_3":0.03,
+"any":0.0515
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0045,
-"team_2":0.01,
-"any":0.0145
+"team_1":0.0056,
+"team_2":0.0102,
+"any":0.0158
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1098,
-"any":0.1098
+"team_1":0.1093,
+"any":0.1093
 },
-"mip":0.001
+"mip":0.0006
 },
 "stocks100":2.1,
 "team_drtg":115.4,
@@ -173,7 +173,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2025,
-"similarity":52,
+"similarity":51,
 "seasons":[
 {
 "season":2024,
@@ -197,7 +197,7 @@
 "id":"4065732",
 "name":"De'Andre Hunter",
 "season":2025,
-"similarity":42,
+"similarity":41,
 "seasons":[
 {
 "season":2024,
@@ -221,7 +221,7 @@
 "id":"2489663",
 "name":"Kelly Olynyk",
 "season":2020,
-"similarity":42,
+"similarity":41,
 "seasons":[
 {
 "season":2019,
@@ -253,7 +253,7 @@
 "id":"4278355",
 "name":"Obi Toppin",
 "season":2025,
-"similarity":42,
+"similarity":41,
 "seasons":[
 {
 "season":2024,
@@ -277,7 +277,7 @@
 "id":"6466",
 "name":"Chandler Parsons",
 "season":2016,
-"similarity":37,
+"similarity":36,
 "seasons":[
 {
 "season":2015,
@@ -309,7 +309,7 @@
 "id":"4066336",
 "name":"Lauri Markkanen",
 "season":2025,
-"similarity":35,
+"similarity":34,
 "seasons":[
 {
 "season":2024,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
+"forecast_ts":"2026-12-18T18:46:15.110069+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-18__82470f7316__6a2507ece9",
-"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
+"run_id":"2026-12-18__b14f3e3d72__6a2507ece9",
+"team_run":"2026-12-18T1843Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"5242496",
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0001,
-"any":0.0001
+"team_1":0.0,
+"any":0.0
 },
 "mip":0.0
 },
@@ -140,7 +140,7 @@
 "id":"4683771",
 "name":"Ronald Holland II",
 "season":2025,
-"similarity":39,
+"similarity":38,
 "seasons":[
 {
 "season":2025,
@@ -160,7 +160,7 @@
 "id":"5144126",
 "name":"Will Riley",
 "season":2026,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2026,
@@ -176,7 +176,7 @@
 "id":"4433137",
 "name":"Ziaire Williams",
 "season":2024,
-"similarity":27,
+"similarity":26,
 "seasons":[
 {
 "season":2023,
@@ -204,7 +204,7 @@
 "id":"5104155",
 "name":"Bilal Coulibaly",
 "season":2025,
-"similarity":27,
+"similarity":26,
 "seasons":[
 {
 "season":2024,
@@ -228,7 +228,7 @@
 "id":"4230548",
 "name":"Rodions Kurucs",
 "season":2019,
-"similarity":25,
+"similarity":24,
 "seasons":[
 {
 "season":2019,
@@ -248,7 +248,7 @@
 "id":"4712896",
 "name":"Noah Clowney",
 "season":2026,
-"similarity":24,
+"similarity":23,
 "seasons":[
 {
 "season":2025,

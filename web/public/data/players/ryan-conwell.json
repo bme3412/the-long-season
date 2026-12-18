@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
+"forecast_ts":"2026-12-18T18:46:15.110069+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-18__82470f7316__6a2507ece9",
-"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
+"run_id":"2026-12-18__b14f3e3d72__6a2507ece9",
+"team_run":"2026-12-18T1843Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"5107157",
@@ -60,11 +60,11 @@
 "proj_war":[
 -1.6,
 0.5,
-2.8
+2.7
 ],
 "proj_gp":[
 48,
-70,
+69,
 79
 ],
 "proj_ppg":8.8,
@@ -91,14 +91,14 @@
 },
 "roy":0.0019,
 "all_rookie":{
-"team_1":0.0757,
-"team_2":0.2367,
-"any":0.3124
+"team_1":0.0819,
+"team_2":0.2311,
+"any":0.313
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0026,
-"any":0.0026
+"team_1":0.0025,
+"any":0.0025
 },
 "mip":0.0
 },
@@ -130,7 +130,7 @@
 "id":"4432171",
 "name":"Moses Moody",
 "season":2025,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2024,
@@ -150,7 +150,7 @@
 "id":"3133602",
 "name":"Svi Mykhailiuk",
 "season":2020,
-"similarity":39,
+"similarity":38,
 "seasons":[
 {
 "season":2019,
@@ -182,7 +182,7 @@
 "id":"4397020",
 "name":"Luguentz Dort",
 "season":2024,
-"similarity":33,
+"similarity":32,
 "seasons":[
 {
 "season":2023,
@@ -210,7 +210,7 @@
 "id":"3919454",
 "name":"Terence Davis",
 "season":2021,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2020,
@@ -238,7 +238,7 @@
 "id":"4897262",
 "name":"Will Richard",
 "season":2026,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2026,
@@ -254,7 +254,7 @@
 "id":"3135045",
 "name":"Grayson Allen",
 "season":2021,
-"similarity":31,
+"similarity":30,
 "seasons":[
 {
 "season":2020,

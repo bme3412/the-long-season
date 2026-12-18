@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
+"forecast_ts":"2026-12-18T18:46:15.110069+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-18__82470f7316__6a2507ece9",
-"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
+"run_id":"2026-12-18__b14f3e3d72__6a2507ece9",
+"team_run":"2026-12-18T1843Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"4066320",
@@ -63,31 +63,31 @@
 8.1
 ],
 "proj_gp":[
-58,
+57,
 75,
 81
 ],
-"proj_ppg":18.9,
+"proj_ppg":18.8,
 "min":819,
 "games_left":57,
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8147,
+"p65":0.8099,
 "injury":null,
 "awards":{
-"mvp":0.0008,
+"mvp":0.0004,
 "all_nba":{
-"team_1":0.0097,
-"team_2":0.0389,
-"team_3":0.0698,
-"any":0.1184
+"team_1":0.0062,
+"team_2":0.0368,
+"team_3":0.067,
+"any":0.11
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0147,
-"team_2":0.0225,
-"any":0.0372
+"team_1":0.0111,
+"team_2":0.0233,
+"any":0.0344
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2091,
-"any":0.2091
+"team_1":0.2025,
+"any":0.2025
 },
-"mip":0.0017
+"mip":0.0016
 },
 "stocks100":2.1,
 "team_drtg":111.8,
@@ -167,7 +167,7 @@
 "id":"6588",
 "name":"Evan Fournier",
 "season":2021,
-"similarity":66,
+"similarity":65,
 "seasons":[
 {
 "season":2020,
@@ -195,7 +195,7 @@
 "id":"2990984",
 "name":"Buddy Hield",
 "season":2023,
-"similarity":59,
+"similarity":58,
 "seasons":[
 {
 "season":2022,
@@ -227,7 +227,7 @@
 "id":"4278039",
 "name":"Nickeil Alexander-Walker",
 "season":2026,
-"similarity":59,
+"similarity":58,
 "seasons":[
 {
 "season":2025,
@@ -247,7 +247,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2020,
-"similarity":52,
+"similarity":51,
 "seasons":[
 {
 "season":2019,
@@ -279,7 +279,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2025,
-"similarity":50,
+"similarity":49,
 "seasons":[
 {
 "season":2024,
@@ -303,7 +303,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2020,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2019,

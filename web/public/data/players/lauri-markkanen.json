@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
+"forecast_ts":"2026-12-18T18:46:15.110069+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-18__82470f7316__6a2507ece9",
-"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
+"run_id":"2026-12-18__b14f3e3d72__6a2507ece9",
+"team_run":"2026-12-18T1843Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"4066336",
@@ -59,7 +59,7 @@
 "war":0.8,
 "proj_war":[
 0.7,
-2.1,
+2.0,
 5.6
 ],
 "proj_gp":[
@@ -67,13 +67,13 @@
 42,
 61
 ],
-"proj_ppg":14.9,
+"proj_ppg":14.8,
 "min":360,
 "games_left":54,
 "max_gp":65,
 "can_miss":0,
 "ineligible_65":false,
-"p65":0.0017,
+"p65":0.0018,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0039,
-"any":0.0039
+"team_1":0.0049,
+"any":0.0049
 },
 "mip":0.0
 },
@@ -179,7 +179,7 @@
 "id":"4385",
 "name":"Mirza Teletovic",
 "season":2016,
-"similarity":38,
+"similarity":36,
 "seasons":[
 {
 "season":2015,
@@ -203,7 +203,7 @@
 "id":"2767",
 "name":"Ersan Ilyasova",
 "season":2017,
-"similarity":37,
+"similarity":36,
 "seasons":[
 {
 "season":2016,
@@ -235,7 +235,7 @@
 "id":"2489663",
 "name":"Kelly Olynyk",
 "season":2019,
-"similarity":33,
+"similarity":32,
 "seasons":[
 {
 "season":2018,
@@ -267,7 +267,7 @@
 "id":"3460",
 "name":"Marreese Speights",
 "season":2017,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2016,
@@ -287,7 +287,7 @@
 "id":"6462",
 "name":"Marcus Morris Sr.",
 "season":2018,
-"similarity":29,
+"similarity":28,
 "seasons":[
 {
 "season":2017,
@@ -319,7 +319,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2023,
-"similarity":26,
+"similarity":25,
 "seasons":[
 {
 "season":2022,

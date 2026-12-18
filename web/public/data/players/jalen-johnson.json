@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
+"forecast_ts":"2026-12-18T18:46:15.110069+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-18__82470f7316__6a2507ece9",
-"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
+"run_id":"2026-12-18__b14f3e3d72__6a2507ece9",
+"team_run":"2026-12-18T1843Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"4701230",
@@ -73,24 +73,24 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.3899,
+"p65":0.3928,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-26"
 },
 "awards":{
-"mvp":0.0001,
+"mvp":0.0004,
 "all_nba":{
-"team_1":0.002,
-"team_2":0.0129,
-"team_3":0.0237,
-"any":0.0386
+"team_1":0.0029,
+"team_2":0.012,
+"team_3":0.0257,
+"any":0.0406
 },
 "dpoy":0.0002,
 "all_def":{
-"team_1":0.0053,
-"team_2":0.0106,
-"any":0.0159
+"team_1":0.0069,
+"team_2":0.0094,
+"any":0.0163
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0721,
-"any":0.0721
+"team_1":0.0715,
+"any":0.0715
 },
-"mip":0.0
+"mip":0.0002
 },
 "stocks100":1.8,
 "team_drtg":108.6,
@@ -164,7 +164,7 @@
 "id":"4395625",
 "name":"RJ Barrett",
 "season":2025,
-"similarity":57,
+"similarity":56,
 "seasons":[
 {
 "season":2024,
@@ -188,7 +188,7 @@
 "id":"3913176",
 "name":"Brandon Ingram",
 "season":2022,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2021,
@@ -220,7 +220,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2022,
-"similarity":44,
+"similarity":43,
 "seasons":[
 {
 "season":2021,
@@ -252,7 +252,7 @@
 "id":"3989",
 "name":"Blake Griffin",
 "season":2018,
-"similarity":35,
+"similarity":34,
 "seasons":[
 {
 "season":2017,
@@ -284,7 +284,7 @@
 "id":"4432573",
 "name":"Paolo Banchero",
 "season":2026,
-"similarity":35,
+"similarity":34,
 "seasons":[
 {
 "season":2025,
@@ -304,7 +304,7 @@
 "id":"3155942",
 "name":"Domantas Sabonis",
 "season":2021,
-"similarity":35,
+"similarity":34,
 "seasons":[
 {
 "season":2020,

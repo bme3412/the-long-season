@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
+"forecast_ts":"2026-12-18T18:46:15.110069+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-18__82470f7316__6a2507ece9",
-"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
+"run_id":"2026-12-18__b14f3e3d72__6a2507ece9",
+"team_run":"2026-12-18T1843Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"4278073",
@@ -58,12 +58,12 @@
 "impact_season":4.8,
 "war":4.3,
 "proj_war":[
-8.4,
-12.5,
-16.9
+8.5,
+12.6,
+16.8
 ],
 "proj_gp":[
-58,
+57,
 75,
 81
 ],
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8147,
+"p65":0.8158,
 "injury":null,
 "awards":{
-"mvp":0.0978,
+"mvp":0.0979,
 "all_nba":{
-"team_1":0.7484,
-"team_2":0.0624,
-"team_3":0.003,
-"any":0.8138
+"team_1":0.751,
+"team_2":0.0609,
+"team_3":0.0036,
+"any":0.8155
 },
-"dpoy":0.0001,
+"dpoy":0.0004,
 "all_def":{
-"team_1":0.0296,
-"team_2":0.0544,
-"any":0.084
+"team_1":0.031,
+"team_2":0.0531,
+"any":0.0841
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.9852,
-"any":0.9852
+"team_1":0.9858,
+"any":0.9858
 },
-"mip":0.002
+"mip":0.0012
 },
 "stocks100":2.3,
 "team_drtg":109.9,
@@ -179,7 +179,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2024,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2023,
@@ -207,7 +207,7 @@
 "id":"3934672",
 "name":"Jalen Brunson",
 "season":2024,
-"similarity":29,
+"similarity":28,
 "seasons":[
 {
 "season":2023,
@@ -235,7 +235,7 @@
 "id":"4249",
 "name":"Gordon Hayward",
 "season":2017,
-"similarity":22,
+"similarity":21,
 "seasons":[
 {
 "season":2016,
@@ -267,7 +267,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2017,
-"similarity":22,
+"similarity":21,
 "seasons":[
 {
 "season":2016,
@@ -299,7 +299,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2026,
-"similarity":22,
+"similarity":21,
 "seasons":[
 {
 "season":2025,
@@ -319,7 +319,7 @@
 "id":"4065648",
 "name":"Jayson Tatum",
 "season":2024,
-"similarity":18,
+"similarity":17,
 "seasons":[
 {
 "season":2023,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
+"forecast_ts":"2026-12-18T18:46:15.110069+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-18__82470f7316__6a2507ece9",
-"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
+"run_id":"2026-12-18__b14f3e3d72__6a2507ece9",
+"team_run":"2026-12-18T1843Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"4712896",
@@ -63,7 +63,7 @@
 3.0
 ],
 "proj_gp":[
-59,
+58,
 76,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.5,
+"p65":0.4968,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
-"team_3":0.0,
-"any":0.0
+"team_2":0.0001,
+"team_3":0.0003,
+"any":0.0004
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0004,
-"team_2":0.0013,
-"any":0.0017
+"team_1":0.0007,
+"team_2":0.0007,
+"any":0.0014
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0021,
+"smoy":0.0027,
 "all_star":{
-"team_1":0.0021,
-"any":0.0021
+"team_1":0.0022,
+"any":0.0022
 },
 "mip":0.0
 },
@@ -149,7 +149,7 @@
 "id":"4017839",
 "name":"Juancho Hernangomez",
 "season":2019,
-"similarity":63,
+"similarity":62,
 "seasons":[
 {
 "season":2018,
@@ -181,7 +181,7 @@
 "id":"4432639",
 "name":"Jabari Smith Jr.",
 "season":2025,
-"similarity":55,
+"similarity":54,
 "seasons":[
 {
 "season":2024,
@@ -205,7 +205,7 @@
 "id":"4395652",
 "name":"Nassir Little",
 "season":2022,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2021,
@@ -229,7 +229,7 @@
 "id":"4066218",
 "name":"Grant Williams",
 "season":2022,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2021,
@@ -261,7 +261,7 @@
 "id":"4593125",
 "name":"Santi Aldama",
 "season":2023,
-"similarity":39,
+"similarity":37,
 "seasons":[
 {
 "season":2022,
@@ -293,7 +293,7 @@
 "id":"4432810",
 "name":"Isaiah Stewart",
 "season":2024,
-"similarity":38,
+"similarity":37,
 "seasons":[
 {
 "season":2023,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
+"forecast_ts":"2026-12-18T18:46:15.110069+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-18__82470f7316__6a2507ece9",
-"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
+"run_id":"2026-12-18__b14f3e3d72__6a2507ece9",
+"team_run":"2026-12-18T1843Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"4432816",
@@ -58,9 +58,9 @@
 "impact_season":2.4,
 "war":1.9,
 "proj_war":[
-2.6,
-5.4,
-8.9
+2.7,
+5.5,
+8.8
 ],
 "proj_gp":[
 44,
@@ -73,21 +73,21 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.4418,
+"p65":0.435,
 "injury":null,
 "awards":{
-"mvp":0.0007,
+"mvp":0.0009,
 "all_nba":{
-"team_1":0.0074,
-"team_2":0.0318,
-"team_3":0.0544,
-"any":0.0936
+"team_1":0.0052,
+"team_2":0.0323,
+"team_3":0.0529,
+"any":0.0904
 },
-"dpoy":0.0013,
+"dpoy":0.0012,
 "all_def":{
-"team_1":0.0194,
-"team_2":0.0333,
-"any":0.0527
+"team_1":0.0173,
+"team_2":0.0343,
+"any":0.0516
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1207,
-"any":0.1207
+"team_1":0.1242,
+"any":0.1242
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":2.7,
 "team_drtg":105.6,
@@ -167,7 +167,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2019,
-"similarity":24,
+"similarity":23,
 "seasons":[
 {
 "season":2018,
@@ -199,7 +199,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2026,
-"similarity":22,
+"similarity":21,
 "seasons":[
 {
 "season":2025,
@@ -219,7 +219,7 @@
 "id":"4066421",
 "name":"Lonzo Ball",
 "season":2021,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2020,
@@ -243,7 +243,7 @@
 "id":"3908809",
 "name":"Donovan Mitchell",
 "season":2022,
-"similarity":12,
+"similarity":11,
 "seasons":[
 {
 "season":2021,
@@ -275,7 +275,7 @@
 "id":"3907497",
 "name":"Dejounte Murray",
 "season":2024,
-"similarity":11,
+"similarity":10,
 "seasons":[
 {
 "season":2023,
@@ -303,7 +303,7 @@
 "id":"6448",
 "name":"Brandon Knight",
 "season":2015,
-"similarity":11,
+"similarity":10,
 "seasons":[
 {
 "season":2015,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
+"forecast_ts":"2026-12-18T18:46:15.110069+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-18__82470f7316__6a2507ece9",
-"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
+"run_id":"2026-12-18__b14f3e3d72__6a2507ece9",
+"team_run":"2026-12-18T1843Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"4433137",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0089,
-"any":0.0089
+"team_1":0.0085,
+"any":0.0085
 },
 "mip":0.0
 },
@@ -161,7 +161,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2022,
-"similarity":40,
+"similarity":39,
 "seasons":[
 {
 "season":2021,
@@ -193,7 +193,7 @@
 "id":"4397688",
 "name":"Trey Murphy III",
 "season":2023,
-"similarity":38,
+"similarity":37,
 "seasons":[
 {
 "season":2022,
@@ -225,7 +225,7 @@
 "id":"3147657",
 "name":"Mikal Bridges",
 "season":2021,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2020,
@@ -257,7 +257,7 @@
 "id":"2595209",
 "name":"Damion Lee",
 "season":2021,
-"similarity":29,
+"similarity":28,
 "seasons":[
 {
 "season":2020,
@@ -285,7 +285,7 @@
 "id":"4066372",
 "name":"Kevin Huerter",
 "season":2023,
-"similarity":26,
+"similarity":25,
 "seasons":[
 {
 "season":2022,
@@ -317,7 +317,7 @@
 "id":"4578893",
 "name":"Vit Krejci",
 "season":2026,
-"similarity":23,
+"similarity":22,
 "seasons":[
 {
 "season":2025,

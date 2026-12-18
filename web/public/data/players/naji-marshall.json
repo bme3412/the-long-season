@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
+"forecast_ts":"2026-12-18T18:46:15.110069+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-18__82470f7316__6a2507ece9",
-"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
+"run_id":"2026-12-18__b14f3e3d72__6a2507ece9",
+"team_run":"2026-12-18T1843Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"4278594",
@@ -63,8 +63,8 @@
 3.4
 ],
 "proj_gp":[
-46,
-68,
+48,
+69,
 78
 ],
 "proj_ppg":9.6,
@@ -73,7 +73,7 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.0196,
+"p65":0.0195,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -85,9 +85,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0002,
-"team_2":0.0004,
-"any":0.0006
+"team_1":0.0,
+"team_2":0.0002,
+"any":0.0002
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0002,
 "all_star":{
-"team_1":0.0043,
-"any":0.0043
+"team_1":0.0029,
+"any":0.0029
 },
 "mip":0.0
 },
@@ -167,7 +167,7 @@
 "id":"3191",
 "name":"Corey Brewer",
 "season":2015,
-"similarity":35,
+"similarity":34,
 "seasons":[
 {
 "season":2015,
@@ -195,7 +195,7 @@
 "id":"4066436",
 "name":"De'Anthony Melton",
 "season":2026,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2025,
@@ -215,7 +215,7 @@
 "id":"6637",
 "name":"Kent Bazemore",
 "season":2018,
-"similarity":29,
+"similarity":28,
 "seasons":[
 {
 "season":2017,
@@ -247,7 +247,7 @@
 "id":"2751",
 "name":"Monta Ellis",
 "season":2016,
-"similarity":29,
+"similarity":28,
 "seasons":[
 {
 "season":2015,
@@ -267,7 +267,7 @@
 "id":"2991350",
 "name":"Alex Caruso",
 "season":2022,
-"similarity":28,
+"similarity":27,
 "seasons":[
 {
 "season":2021,
@@ -299,7 +299,7 @@
 "id":"3419",
 "name":"Mario Chalmers",
 "season":2015,
-"similarity":24,
+"similarity":23,
 "seasons":[
 {
 "season":2015,

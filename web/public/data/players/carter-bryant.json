@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
+"forecast_ts":"2026-12-18T18:46:15.110069+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-18__82470f7316__6a2507ece9",
-"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
+"run_id":"2026-12-18__b14f3e3d72__6a2507ece9",
+"team_run":"2026-12-18T1843Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"5061568",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.003,
-"any":0.003
+"team_1":0.0028,
+"any":0.0028
 },
 "mip":0.0
 },
@@ -137,7 +137,7 @@
 "id":"4433076",
 "name":"Ben Sheppard",
 "season":2025,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2024,
@@ -161,7 +161,7 @@
 "id":"3137730",
 "name":"Patrick McCaw",
 "season":2017,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2017,
@@ -189,7 +189,7 @@
 "id":"4683021",
 "name":"Deni Avdija",
 "season":2021,
-"similarity":43,
+"similarity":42,
 "seasons":[
 {
 "season":2021,
@@ -217,7 +217,7 @@
 "id":"4888725",
 "name":"Ryan Dunn",
 "season":2025,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2025,
@@ -237,7 +237,7 @@
 "id":"4277957",
 "name":"Isaiah Livers",
 "season":2023,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2022,
@@ -261,7 +261,7 @@
 "id":"4702382",
 "name":"Tristan da Silva",
 "season":2025,
-"similarity":39,
+"similarity":38,
 "seasons":[
 {
 "season":2025,

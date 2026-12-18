@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
+"forecast_ts":"2026-12-18T18:46:15.110069+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-18__82470f7316__6a2507ece9",
-"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
+"run_id":"2026-12-18__b14f3e3d72__6a2507ece9",
+"team_run":"2026-12-18T1843Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"4066354",
@@ -63,34 +63,34 @@
 7.9
 ],
 "proj_gp":[
-47,
+48,
 69,
 78
 ],
-"proj_ppg":13.1,
+"proj_ppg":13.0,
 "min":679,
 "games_left":55,
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.54,
+"p65":0.5497,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-18"
 },
 "awards":{
-"mvp":0.0006,
+"mvp":0.0005,
 "all_nba":{
-"team_1":0.0037,
-"team_2":0.02,
-"team_3":0.0405,
-"any":0.0642
+"team_1":0.0026,
+"team_2":0.0187,
+"team_3":0.0427,
+"any":0.064
 },
-"dpoy":0.001,
+"dpoy":0.0002,
 "all_def":{
-"team_1":0.008,
-"team_2":0.012,
-"any":0.02
+"team_1":0.0058,
+"team_2":0.0125,
+"any":0.0183
 },
 "roy":0.0,
 "all_rookie":{
@@ -98,10 +98,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.1084,
+"smoy":0.1101,
 "all_star":{
-"team_1":0.0871,
-"any":0.0871
+"team_1":0.0883,
+"any":0.0883
 },
 "mip":0.0
 },
@@ -202,7 +202,7 @@
 "id":"4004",
 "name":"Patty Mills",
 "season":2019,
-"similarity":59,
+"similarity":58,
 "seasons":[
 {
 "season":2018,
@@ -234,7 +234,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2024,
-"similarity":55,
+"similarity":54,
 "seasons":[
 {
 "season":2023,
@@ -258,7 +258,7 @@
 "id":"2566769",
 "name":"Malcolm Brogdon",
 "season":2021,
-"similarity":53,
+"similarity":52,
 "seasons":[
 {
 "season":2020,
@@ -290,7 +290,7 @@
 "id":"3064230",
 "name":"Cameron Payne",
 "season":2024,
-"similarity":51,
+"similarity":49,
 "seasons":[
 {
 "season":2023,
@@ -314,7 +314,7 @@
 "id":"3074752",
 "name":"Terry Rozier",
 "season":2024,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2023,

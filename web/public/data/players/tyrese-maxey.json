@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
+"forecast_ts":"2026-12-18T18:46:15.110069+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-18__82470f7316__6a2507ece9",
-"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
+"run_id":"2026-12-18__b14f3e3d72__6a2507ece9",
+"team_run":"2026-12-18T1843Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"4431678",
@@ -60,7 +60,7 @@
 "proj_war":[
 5.1,
 8.3,
-11.9
+11.8
 ],
 "proj_gp":[
 59,
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8306,
+"p65":0.8262,
 "injury":null,
 "awards":{
-"mvp":0.006,
+"mvp":0.0066,
 "all_nba":{
-"team_1":0.158,
-"team_2":0.3115,
-"team_3":0.1984,
-"any":0.6679
+"team_1":0.1529,
+"team_2":0.3101,
+"team_3":0.1904,
+"any":0.6534
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0141,
-"team_2":0.0251,
-"any":0.0392
+"team_1":0.0177,
+"team_2":0.0289,
+"any":0.0466
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.7613,
-"any":0.7613
+"team_1":0.749,
+"any":0.749
 },
 "mip":0.0003
 },
@@ -167,7 +167,7 @@
 "id":"3934672",
 "name":"Jalen Brunson",
 "season":2023,
-"similarity":56,
+"similarity":55,
 "seasons":[
 {
 "season":2022,
@@ -199,7 +199,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2018,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2017,
@@ -231,7 +231,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2023,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2022,
@@ -263,7 +263,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2017,
-"similarity":42,
+"similarity":41,
 "seasons":[
 {
 "season":2016,
@@ -295,7 +295,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2015,
-"similarity":35,
+"similarity":34,
 "seasons":[
 {
 "season":2015,
@@ -323,7 +323,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2024,
-"similarity":35,
+"similarity":33,
 "seasons":[
 {
 "season":2023,

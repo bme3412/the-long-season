@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-18T05:08:26.769982+00:00",
+"forecast_ts":"2026-12-18T18:46:15.110069+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-18__82470f7316__6a2507ece9",
-"team_run":"2026-12-18T0506Z__2669bd67a6__8d38fdd9d5"
+"run_id":"2026-12-18__b14f3e3d72__6a2507ece9",
+"team_run":"2026-12-18T1843Z__2669bd67a6__8d38fdd9d5"
 },
 "player":{
 "id":"5211175",
@@ -59,12 +59,12 @@
 "war":0.2,
 "proj_war":[
 -1.7,
-0.6,
-3.1
+0.7,
+3.2
 ],
 "proj_gp":[
 58,
-77,
+76,
 82
 ],
 "proj_ppg":9.1,
@@ -73,21 +73,21 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.1525,
+"p65":0.1572,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0001,
-"team_3":0.0001,
+"team_2":0.0,
+"team_3":0.0002,
 "any":0.0002
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0019,
-"team_2":0.0032,
-"any":0.0051
+"team_1":0.0014,
+"team_2":0.0031,
+"any":0.0045
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0008,
 "all_star":{
-"team_1":0.006,
-"any":0.006
+"team_1":0.0055,
+"any":0.0055
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":3.7,
 "team_drtg":111.5,
@@ -143,7 +143,7 @@
 "id":"4684806",
 "name":"Taylor Hendricks",
 "season":2026,
-"similarity":70,
+"similarity":69,
 "seasons":[
 {
 "season":2025,
@@ -163,7 +163,7 @@
 "id":"4888725",
 "name":"Ryan Dunn",
 "season":2026,
-"similarity":62,
+"similarity":61,
 "seasons":[
 {
 "season":2025,
@@ -183,7 +183,7 @@
 "id":"4066383",
 "name":"Miles Bridges",
 "season":2019,
-"similarity":62,
+"similarity":61,
 "seasons":[
 {
 "season":2019,
@@ -207,7 +207,7 @@
 "id":"6591",
 "name":"Maurice Harkless",
 "season":2017,
-"similarity":59,
+"similarity":58,
 "seasons":[
 {
 "season":2016,
@@ -239,7 +239,7 @@
 "id":"4431671",
 "name":"Jaden McDaniels",
 "season":2025,
-"similarity":57,
+"similarity":56,
 "seasons":[
 {
 "season":2024,
@@ -263,7 +263,7 @@
 "id":"2995706",
 "name":"Mario Hezonja",
 "season":2018,
-"similarity":55,
+"similarity":54,
 "seasons":[
 {
 "season":2017,
