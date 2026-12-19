@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
+"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
-"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
+"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"5041955",
@@ -73,7 +73,7 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.5663,
+"p65":0.5724,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-23"
@@ -82,26 +82,26 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0001,
-"team_3":0.001,
-"any":0.0011
+"team_2":0.0003,
+"team_3":0.0004,
+"any":0.0007
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0047,
-"team_2":0.0145,
-"any":0.0192
+"team_1":0.0064,
+"team_2":0.0117,
+"any":0.0181
 },
-"roy":0.0666,
+"roy":0.0659,
 "all_rookie":{
-"team_1":0.5805,
-"team_2":0.3029,
-"any":0.8834
+"team_1":0.578,
+"team_2":0.3064,
+"any":0.8844
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.009,
-"any":0.009
+"team_1":0.0083,
+"any":0.0083
 },
 "mip":0.0
 },
@@ -153,7 +153,7 @@
 "id":"5124612",
 "name":"VJ Edgecombe",
 "season":2026,
-"similarity":47,
+"similarity":48,
 "seasons":[
 {
 "season":2026,
@@ -201,7 +201,7 @@
 "id":"4594268",
 "name":"Anthony Edwards",
 "season":2022,
-"similarity":45,
+"similarity":46,
 "seasons":[
 {
 "season":2021,
@@ -233,7 +233,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2023,
-"similarity":45,
+"similarity":46,
 "seasons":[
 {
 "season":2022,
@@ -265,7 +265,7 @@
 "id":"5104155",
 "name":"Bilal Coulibaly",
 "season":2026,
-"similarity":44,
+"similarity":45,
 "seasons":[
 {
 "season":2025,

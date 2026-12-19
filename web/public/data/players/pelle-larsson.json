@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
+"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
-"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
+"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"4601025",
@@ -58,7 +58,7 @@
 "impact_season":-3.1,
 "war":-0.2,
 "proj_war":[
--3.0,
+-2.9,
 -0.4,
 2.0
 ],
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.5004,
+"p65":0.506,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0006,
-"team_3":0.0016,
-"any":0.0022
+"team_1":0.0001,
+"team_2":0.0003,
+"team_3":0.0012,
+"any":0.0016
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.002,
-"team_2":0.0045,
-"any":0.0065
+"team_1":0.0016,
+"team_2":0.0033,
+"any":0.0049
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0057,
-"any":0.0057
+"team_1":0.0054,
+"any":0.0054
 },
 "mip":0.0
 },
@@ -143,7 +143,7 @@
 "id":"4397014",
 "name":"Quentin Grimes",
 "season":2026,
-"similarity":27,
+"similarity":28,
 "seasons":[
 {
 "season":2025,
@@ -187,7 +187,7 @@
 "id":"4432811",
 "name":"Josh Green",
 "season":2023,
-"similarity":20,
+"similarity":21,
 "seasons":[
 {
 "season":2022,
@@ -219,7 +219,7 @@
 "id":"4396818",
 "name":"Jordan Miller",
 "season":2026,
-"similarity":19,
+"similarity":20,
 "seasons":[
 {
 "season":2025,
@@ -235,7 +235,7 @@
 "id":"4997536",
 "name":"Gui Santos",
 "season":2026,
-"similarity":19,
+"similarity":20,
 "seasons":[
 {
 "season":2025,
@@ -255,7 +255,7 @@
 "id":"4277811",
 "name":"Collin Sexton",
 "season":2023,
-"similarity":16,
+"similarity":17,
 "seasons":[
 {
 "season":2022,

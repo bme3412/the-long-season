@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
+"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
-"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
+"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"3992",
@@ -63,7 +63,7 @@
 8.1
 ],
 "proj_gp":[
-49,
+48,
 70,
 79
 ],
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6805,
+"p65":0.6794,
 "injury":null,
 "awards":{
-"mvp":0.0005,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.0055,
-"team_2":0.034,
-"team_3":0.0544,
-"any":0.0939
+"team_1":0.005,
+"team_2":0.0307,
+"team_3":0.058,
+"any":0.0937
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0038,
-"team_2":0.008,
-"any":0.0118
+"team_1":0.0037,
+"team_2":0.0075,
+"any":0.0112
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1426,
-"any":0.1426
+"team_1":0.1412,
+"any":0.1412
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":1.9,
 "team_drtg":116.2,
@@ -203,7 +203,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2020,
-"similarity":27,
+"similarity":28,
 "seasons":[
 {
 "season":2019,
@@ -231,7 +231,7 @@
 "id":"272",
 "name":"Manu Ginobili",
 "season":2015,
-"similarity":19,
+"similarity":20,
 "seasons":[
 {
 "season":2015,
@@ -255,7 +255,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2021,
-"similarity":15,
+"similarity":16,
 "seasons":[
 {
 "season":2020,
@@ -335,7 +335,7 @@
 "id":"3995",
 "name":"Jrue Holiday",
 "season":2026,
-"similarity":9,
+"similarity":10,
 "seasons":[
 {
 "season":2025,

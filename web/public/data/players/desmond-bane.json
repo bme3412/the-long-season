@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
+"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
-"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
+"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"4066320",
@@ -60,34 +60,34 @@
 "proj_war":[
 1.7,
 4.6,
-8.1
+8.0
 ],
 "proj_gp":[
 58,
 76,
 81
 ],
-"proj_ppg":18.7,
+"proj_ppg":18.6,
 "min":856,
 "games_left":56,
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8241,
+"p65":0.818,
 "injury":null,
 "awards":{
-"mvp":0.0006,
+"mvp":0.0007,
 "all_nba":{
-"team_1":0.0082,
-"team_2":0.0374,
-"team_3":0.0689,
-"any":0.1145
+"team_1":0.0065,
+"team_2":0.0351,
+"team_3":0.069,
+"any":0.1106
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0165,
-"team_2":0.0323,
-"any":0.0488
+"team_1":0.0176,
+"team_2":0.0316,
+"any":0.0492
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2058,
-"any":0.2058
+"team_1":0.1982,
+"any":0.1982
 },
-"mip":0.002
+"mip":0.0015
 },
 "stocks100":2.2,
 "team_drtg":111.2,
@@ -195,7 +195,7 @@
 "id":"4278039",
 "name":"Nickeil Alexander-Walker",
 "season":2026,
-"similarity":60,
+"similarity":61,
 "seasons":[
 {
 "season":2025,
@@ -215,7 +215,7 @@
 "id":"2990984",
 "name":"Buddy Hield",
 "season":2023,
-"similarity":60,
+"similarity":61,
 "seasons":[
 {
 "season":2022,
@@ -279,7 +279,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2020,
-"similarity":53,
+"similarity":54,
 "seasons":[
 {
 "season":2019,
@@ -311,7 +311,7 @@
 "id":"3893016",
 "name":"Cedi Osman",
 "season":2022,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2021,

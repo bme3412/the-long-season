@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
+"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
-"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
+"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"3064482",
@@ -63,7 +63,7 @@
 3.7
 ],
 "proj_gp":[
-56,
+55,
 75,
 82
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.003,
-"any":0.003
+"team_1":0.0028,
+"any":0.0028
 },
 "mip":0.0
 },
@@ -185,7 +185,7 @@
 "id":"2429",
 "name":"Luol Deng",
 "season":2017,
-"similarity":38,
+"similarity":39,
 "seasons":[
 {
 "season":2016,
@@ -241,7 +241,7 @@
 "id":"4269",
 "name":"Nemanja Bjelica",
 "season":2017,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2016,
@@ -273,7 +273,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2025,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2024,
@@ -293,7 +293,7 @@
 "id":"1765",
 "name":"Matt Barnes",
 "season":2016,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2015,
@@ -313,7 +313,7 @@
 "id":"3005",
 "name":"Rudy Gay",
 "season":2021,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2020,

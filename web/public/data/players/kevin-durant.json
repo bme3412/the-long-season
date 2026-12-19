@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
+"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
-"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
+"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"3202",
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8419,
+"p65":0.8494,
 "injury":null,
 "awards":{
-"mvp":0.0042,
+"mvp":0.0034,
 "all_nba":{
-"team_1":0.0861,
-"team_2":0.2517,
-"team_3":0.2372,
-"any":0.575
+"team_1":0.0879,
+"team_2":0.2566,
+"team_3":0.2306,
+"any":0.5751
 },
-"dpoy":0.0003,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0131,
-"team_2":0.0222,
-"any":0.0353
+"team_1":0.0129,
+"team_2":0.0218,
+"any":0.0347
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.6551,
-"any":0.6551
+"team_1":0.6611,
+"any":0.6611
 },
 "mip":0.0
 },
@@ -217,7 +217,7 @@
 "id":"3978",
 "name":"DeMar DeRozan",
 "season":2024,
-"similarity":6,
+"similarity":7,
 "seasons":[
 {
 "season":2023,
@@ -245,7 +245,7 @@
 "id":"662",
 "name":"Paul Pierce",
 "season":2015,
-"similarity":5,
+"similarity":6,
 "seasons":[
 {
 "season":2015,

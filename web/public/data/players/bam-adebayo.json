@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
+"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
-"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
+"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"4066261",
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8315,
+"p65":0.8343,
 "injury":null,
 "awards":{
-"mvp":0.0066,
+"mvp":0.0057,
 "all_nba":{
-"team_1":0.0643,
-"team_2":0.1987,
-"team_3":0.205,
-"any":0.468
+"team_1":0.0642,
+"team_2":0.1955,
+"team_3":0.2111,
+"any":0.4708
 },
-"dpoy":0.0043,
+"dpoy":0.0048,
 "all_def":{
-"team_1":0.2229,
-"team_2":0.2535,
-"any":0.4764
+"team_1":0.227,
+"team_2":0.2554,
+"any":0.4824
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.5929,
-"any":0.5929
+"team_1":0.5954,
+"any":0.5954
 },
-"mip":0.004
+"mip":0.0054
 },
 "stocks100":3.2,
 "team_drtg":112.4,
@@ -185,7 +185,7 @@
 "id":"6430",
 "name":"Jimmy Butler III",
 "season":2018,
-"similarity":30,
+"similarity":31,
 "seasons":[
 {
 "season":2018,
@@ -213,7 +213,7 @@
 "id":"3428",
 "name":"Danilo Gallinari",
 "season":2019,
-"similarity":15,
+"similarity":16,
 "seasons":[
 {
 "season":2018,
@@ -269,7 +269,7 @@
 "id":"3449",
 "name":"Kevin Love",
 "season":2018,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2017,
@@ -301,7 +301,7 @@
 "id":"4066328",
 "name":"Jarrett Allen",
 "season":2026,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2025,
@@ -313,7 +313,7 @@
 },
 {
 "season":2027,
-"war":1.1
+"war":1.0
 }
 ]
 },

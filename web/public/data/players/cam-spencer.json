@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
+"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
-"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
+"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"4433083",
@@ -59,35 +59,35 @@
 "war":2.9,
 "proj_war":[
 5.0,
-7.8,
-11.0
+7.9,
+11.1
 ],
 "proj_gp":[
-59,
-77,
+60,
+76,
 82
 ],
-"proj_ppg":14.9,
+"proj_ppg":15.0,
 "min":736,
 "games_left":53,
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.2655,
+"p65":0.2629,
 "injury":null,
 "awards":{
-"mvp":0.0007,
+"mvp":0.0005,
 "all_nba":{
 "team_1":0.0027,
-"team_2":0.016,
-"team_3":0.0263,
-"any":0.045
+"team_2":0.0153,
+"team_3":0.028,
+"any":0.046
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0031,
-"team_2":0.005,
-"any":0.0081
+"team_1":0.0023,
+"team_2":0.0049,
+"any":0.0072
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.1566,
+"smoy":0.1595,
 "all_star":{
-"team_1":0.2201,
-"any":0.2201
+"team_1":0.2131,
+"any":0.2131
 },
-"mip":0.0048
+"mip":0.0044
 },
 "stocks100":2.2,
 "team_drtg":109.8,
@@ -143,7 +143,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2017,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2016,
@@ -207,7 +207,7 @@
 "id":"4396993",
 "name":"Tyrese Haliburton",
 "season":2025,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2024,
@@ -227,7 +227,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2017,
-"similarity":15,
+"similarity":16,
 "seasons":[
 {
 "season":2016,
@@ -259,7 +259,7 @@
 "id":"4065733",
 "name":"Ty Jerome",
 "season":2025,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2024,
@@ -283,7 +283,7 @@
 "id":"3438",
 "name":"George Hill",
 "season":2015,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2015,

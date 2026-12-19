@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
+"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
-"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
+"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"3995",
@@ -73,24 +73,24 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.5837,
+"p65":0.5785,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-19"
 },
 "awards":{
-"mvp":0.0002,
+"mvp":0.0001,
 "all_nba":{
 "team_1":0.0005,
 "team_2":0.0033,
-"team_3":0.0081,
-"any":0.0119
+"team_3":0.0102,
+"any":0.014
 },
-"dpoy":0.0007,
+"dpoy":0.0004,
 "all_def":{
-"team_1":0.0278,
-"team_2":0.0425,
-"any":0.0703
+"team_1":0.0253,
+"team_2":0.043,
+"any":0.0683
 },
 "roy":0.0,
 "all_rookie":{
@@ -98,12 +98,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.1127,
+"smoy":0.104,
 "all_star":{
-"team_1":0.0334,
-"any":0.0334
+"team_1":0.0338,
+"any":0.0338
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":2.4,
 "team_drtg":109.0,
@@ -214,7 +214,7 @@
 "id":"272",
 "name":"Manu Ginobili",
 "season":2016,
-"similarity":30,
+"similarity":31,
 "seasons":[
 {
 "season":2015,
@@ -238,7 +238,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2022,
-"similarity":27,
+"similarity":28,
 "seasons":[
 {
 "season":2021,
@@ -270,7 +270,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2026,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2025,
@@ -290,7 +290,7 @@
 "id":"2382",
 "name":"Devin Harris",
 "season":2017,
-"similarity":19,
+"similarity":20,
 "seasons":[
 {
 "season":2016,

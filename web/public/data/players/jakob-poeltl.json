@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
+"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
-"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
+"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"3134908",
@@ -60,10 +60,10 @@
 "proj_war":[
 -1.0,
 1.2,
-3.9
+3.8
 ],
 "proj_gp":[
-47,
+48,
 70,
 79
 ],
@@ -73,7 +73,7 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.0971,
+"p65":0.095,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2026-12-20"
@@ -88,9 +88,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.001,
+"team_1":0.0012,
 "team_2":0.0023,
-"any":0.0033
+"any":0.0035
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0051,
-"any":0.0051
+"team_1":0.0057,
+"any":0.0057
 },
 "mip":0.0
 },
@@ -194,7 +194,7 @@
 "id":"3986",
 "name":"Taj Gibson",
 "season":2019,
-"similarity":35,
+"similarity":36,
 "seasons":[
 {
 "season":2018,
@@ -226,7 +226,7 @@
 "id":"2016",
 "name":"Zaza Pachulia",
 "season":2017,
-"similarity":34,
+"similarity":35,
 "seasons":[
 {
 "season":2016,
@@ -250,7 +250,7 @@
 "id":"2769",
 "name":"Amir Johnson",
 "season":2017,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2016,
@@ -302,7 +302,7 @@
 "id":"2534781",
 "name":"Gorgui Dieng",
 "season":2019,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2018,
@@ -334,7 +334,7 @@
 "id":"4298",
 "name":"Timofey Mozgov",
 "season":2016,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2015,

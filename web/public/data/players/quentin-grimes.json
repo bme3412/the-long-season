@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
+"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
-"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
+"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"4397014",
@@ -63,7 +63,7 @@
 3.6
 ],
 "proj_gp":[
-47,
+48,
 70,
 79
 ],
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6451,
+"p65":0.6513,
 "injury":null,
 "awards":{
 "mvp":0.0002,
 "all_nba":{
 "team_1":0.0008,
-"team_2":0.0032,
-"team_3":0.0101,
-"any":0.0141
+"team_2":0.0036,
+"team_3":0.01,
+"any":0.0144
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0034,
+"team_1":0.0033,
 "team_2":0.0055,
-"any":0.0089
+"any":0.0088
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0514,
+"smoy":0.0592,
 "all_star":{
-"team_1":0.0281,
-"any":0.0281
+"team_1":0.0276,
+"any":0.0276
 },
-"mip":0.0003
+"mip":0.0007
 },
 "stocks100":1.6,
 "team_drtg":110.8,
@@ -181,7 +181,7 @@
 "id":"4396818",
 "name":"Jordan Miller",
 "season":2026,
-"similarity":34,
+"similarity":35,
 "seasons":[
 {
 "season":2025,
@@ -257,7 +257,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2025,
-"similarity":31,
+"similarity":32,
 "seasons":[
 {
 "season":2024,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
+"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
-"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
+"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"4278562",
@@ -63,7 +63,7 @@
 5.9
 ],
 "proj_gp":[
-40,
+39,
 64,
 75
 ],
@@ -73,7 +73,7 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.3486,
+"p65":0.3519,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-20"
@@ -81,16 +81,16 @@
 "awards":{
 "mvp":0.0001,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0012,
+"team_1":0.0001,
+"team_2":0.0008,
 "team_3":0.0027,
-"any":0.0039
+"any":0.0036
 },
-"dpoy":0.0005,
+"dpoy":0.0013,
 "all_def":{
-"team_1":0.015,
-"team_2":0.0234,
-"any":0.0384
+"team_1":0.0134,
+"team_2":0.0261,
+"any":0.0395
 },
 "roy":0.0,
 "all_rookie":{
@@ -98,12 +98,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.01,
+"smoy":0.0097,
 "all_star":{
-"team_1":0.0128,
-"any":0.0128
+"team_1":0.0113,
+"any":0.0113
 },
-"mip":0.0003
+"mip":0.0
 },
 "stocks100":4.3,
 "team_drtg":108.4,
@@ -202,7 +202,7 @@
 "id":"4260",
 "name":"Greg Monroe",
 "season":2017,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2016,
@@ -226,7 +226,7 @@
 "id":"3134908",
 "name":"Jakob Poeltl",
 "season":2025,
-"similarity":30,
+"similarity":31,
 "seasons":[
 {
 "season":2024,
@@ -250,7 +250,7 @@
 "id":"2991235",
 "name":"Steven Adams",
 "season":2019,
-"similarity":30,
+"similarity":31,
 "seasons":[
 {
 "season":2018,
@@ -282,7 +282,7 @@
 "id":"3906665",
 "name":"Brandon Clarke",
 "season":2025,
-"similarity":28,
+"similarity":29,
 "seasons":[
 {
 "season":2024,
@@ -302,7 +302,7 @@
 "id":"3015",
 "name":"Paul Millsap",
 "season":2015,
-"similarity":28,
+"similarity":29,
 "seasons":[
 {
 "season":2015,

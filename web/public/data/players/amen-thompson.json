@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
+"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
-"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
+"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"4684740",
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8345,
+"p65":0.8351,
 "injury":null,
 "awards":{
-"mvp":0.001,
+"mvp":0.0021,
 "all_nba":{
-"team_1":0.0166,
-"team_2":0.0826,
-"team_3":0.1346,
-"any":0.2338
+"team_1":0.0187,
+"team_2":0.0766,
+"team_3":0.1343,
+"any":0.2296
 },
-"dpoy":0.0002,
+"dpoy":0.0009,
 "all_def":{
-"team_1":0.0433,
-"team_2":0.0795,
-"any":0.1228
+"team_1":0.043,
+"team_2":0.0728,
+"any":0.1158
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2774,
-"any":0.2774
+"team_1":0.2735,
+"any":0.2735
 },
-"mip":0.0009
+"mip":0.0012
 },
 "stocks100":2.3,
 "team_drtg":110.5,
@@ -213,7 +213,7 @@
 "id":"2991055",
 "name":"Montrezl Harrell",
 "season":2018,
-"similarity":43,
+"similarity":44,
 "seasons":[
 {
 "season":2017,
@@ -277,7 +277,7 @@
 "id":"4066383",
 "name":"Miles Bridges",
 "season":2022,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2021,
@@ -305,7 +305,7 @@
 "id":"4431680",
 "name":"Onyeka Okongwu",
 "season":2025,
-"similarity":32,
+"similarity":33,
 "seasons":[
 {
 "season":2024,

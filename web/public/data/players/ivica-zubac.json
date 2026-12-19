@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
+"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
-"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
+"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"4017837",
@@ -59,8 +59,8 @@
 "war":0.2,
 "proj_war":[
 -1.7,
-0.6,
-3.3
+0.7,
+3.2
 ],
 "proj_gp":[
 45,
@@ -73,21 +73,21 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.1694,
+"p65":0.1745,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
-"team_3":0.0001,
-"any":0.0001
+"team_2":0.0001,
+"team_3":0.0003,
+"any":0.0004
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0003,
-"team_2":0.0011,
-"any":0.0014
+"team_1":0.0009,
+"team_2":0.0007,
+"any":0.0016
 },
 "roy":0.0,
 "all_rookie":{
@@ -191,7 +191,7 @@
 "id":"2968439",
 "name":"Aron Baynes",
 "season":2015,
-"similarity":43,
+"similarity":44,
 "seasons":[
 {
 "season":2015,
@@ -271,7 +271,7 @@
 "id":"6447",
 "name":"Enes Freedom",
 "season":2019,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2018,
@@ -327,7 +327,7 @@
 "id":"2758",
 "name":"Marcin Gortat",
 "season":2017,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2016,

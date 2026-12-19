@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
+"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
-"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
+"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"5041951",
@@ -73,7 +73,7 @@
 "max_gp":72,
 "can_miss":7,
 "ineligible_65":false,
-"p65":0.0,
+"p65":0.0001,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0038,
+"roy":0.0026,
 "all_rookie":{
-"team_1":0.1107,
-"team_2":0.2877,
-"any":0.3984
+"team_1":0.1133,
+"team_2":0.2893,
+"any":0.4026
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.002,
-"any":0.002
+"team_1":0.0017,
+"any":0.0017
 },
 "mip":0.0
 },
@@ -162,7 +162,7 @@
 "id":"3919454",
 "name":"Terence Davis",
 "season":2021,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2020,
@@ -190,7 +190,7 @@
 "id":"4395630",
 "name":"Devin Vassell",
 "season":2025,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2024,
@@ -214,7 +214,7 @@
 "id":"4683692",
 "name":"Cason Wallace",
 "season":2024,
-"similarity":28,
+"similarity":29,
 "seasons":[
 {
 "season":2024,
@@ -238,7 +238,7 @@
 "id":"5124612",
 "name":"VJ Edgecombe",
 "season":2026,
-"similarity":26,
+"similarity":27,
 "seasons":[
 {
 "season":2026,
@@ -254,7 +254,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2024,
-"similarity":25,
+"similarity":26,
 "seasons":[
 {
 "season":2023,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
+"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
-"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
+"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"4397189",
@@ -58,12 +58,12 @@
 "impact_season":2.1,
 "war":1.4,
 "proj_war":[
-1.4,
-3.7,
-6.5
+1.5,
+3.6,
+6.6
 ],
 "proj_gp":[
-48,
+47,
 69,
 78
 ],
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.431,
+"p65":0.4422,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0002,
-"team_2":0.0005,
-"team_3":0.0011,
-"any":0.0018
+"team_2":0.0003,
+"team_3":0.0015,
+"any":0.002
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0013,
-"team_2":0.0033,
-"any":0.0046
+"team_1":0.0014,
+"team_2":0.0038,
+"any":0.0052
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.012,
-"any":0.012
+"team_1":0.0111,
+"any":0.0111
 },
-"mip":0.0002
+"mip":0.0006
 },
 "stocks100":2.8,
 "team_drtg":114.6,
@@ -167,7 +167,7 @@
 "id":"4396971",
 "name":"Naz Reid",
 "season":2025,
-"similarity":59,
+"similarity":60,
 "seasons":[
 {
 "season":2024,
@@ -235,7 +235,7 @@
 "id":"3064482",
 "name":"Bobby Portis",
 "season":2022,
-"similarity":37,
+"similarity":38,
 "seasons":[
 {
 "season":2021,
@@ -279,7 +279,7 @@
 "id":"4066268",
 "name":"Duop Reath",
 "season":2024,
-"similarity":34,
+"similarity":35,
 "seasons":[
 {
 "season":2024,

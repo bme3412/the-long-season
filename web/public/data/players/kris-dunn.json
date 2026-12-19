@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
+"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
-"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
+"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"2991139",
@@ -60,11 +60,11 @@
 "proj_war":[
 -0.1,
 1.9,
-4.3
+4.4
 ],
 "proj_gp":[
-58,
-75,
+57,
+76,
 81
 ],
 "proj_ppg":6.8,
@@ -73,7 +73,7 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.1456,
+"p65":0.1435,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2026-12-19"
@@ -88,9 +88,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0011,
-"team_2":0.0017,
-"any":0.0028
+"team_1":0.0013,
+"team_2":0.002,
+"any":0.0033
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0013,
-"any":0.0013
+"team_1":0.0019,
+"any":0.0019
 },
 "mip":0.0
 },
@@ -188,7 +188,7 @@
 "id":"2807",
 "name":"Ronnie Price",
 "season":2016,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2015,
@@ -228,7 +228,7 @@
 "id":"2991350",
 "name":"Alex Caruso",
 "season":2026,
-"similarity":25,
+"similarity":26,
 "seasons":[
 {
 "season":2025,
@@ -264,7 +264,7 @@
 "id":"3419",
 "name":"Mario Chalmers",
 "season":2018,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2018,

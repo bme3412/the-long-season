@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
+"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
-"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
+"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"5149077",
@@ -59,11 +59,11 @@
 "war":-0.3,
 "proj_war":[
 -3.7,
--0.9,
+-0.8,
 1.6
 ],
 "proj_gp":[
-45,
+46,
 68,
 77
 ],
@@ -73,32 +73,32 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.0859,
+"p65":0.0838,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
+"team_2":0.0001,
 "team_3":0.0001,
-"any":0.0001
+"any":0.0002
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0003,
-"team_2":0.0006,
-"any":0.0009
+"team_1":0.0006,
+"team_2":0.0011,
+"any":0.0017
 },
-"roy":0.0041,
+"roy":0.0035,
 "all_rookie":{
-"team_1":0.0827,
-"team_2":0.2113,
-"any":0.294
+"team_1":0.085,
+"team_2":0.2122,
+"any":0.2972
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0039,
-"any":0.0039
+"team_1":0.0034,
+"any":0.0034
 },
 "mip":0.0
 },
@@ -130,7 +130,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2015,
-"similarity":45,
+"similarity":46,
 "seasons":[
 {
 "season":2015,
@@ -154,7 +154,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2018,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2018,
@@ -182,7 +182,7 @@
 "id":"4845374",
 "name":"Bub Carrington",
 "season":2026,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2025,
@@ -202,7 +202,7 @@
 "id":"3892818",
 "name":"Emmanuel Mudiay",
 "season":2017,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2016,
@@ -230,7 +230,7 @@
 "id":"4432809",
 "name":"Cole Anthony",
 "season":2021,
-"similarity":37,
+"similarity":38,
 "seasons":[
 {
 "season":2021,
@@ -258,7 +258,7 @@
 "id":"4683766",
 "name":"Isaiah Collier",
 "season":2025,
-"similarity":34,
+"similarity":35,
 "seasons":[
 {
 "season":2025,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
+"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
-"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
+"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"6578",
@@ -63,7 +63,7 @@
 1.7
 ],
 "proj_gp":[
-45,
+46,
 64,
 76
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0016,
-"any":0.0016
+"team_1":0.0004,
+"any":0.0004
 },
 "mip":0.0
 },
@@ -203,7 +203,7 @@
 "id":"1006",
 "name":"Richard Jefferson",
 "season":2017,
-"similarity":31,
+"similarity":32,
 "seasons":[
 {
 "season":2016,
@@ -223,7 +223,7 @@
 "id":"3276",
 "name":"Anthony Tolliver",
 "season":2019,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2018,
@@ -247,7 +247,7 @@
 "id":"3187",
 "name":"Arron Afflalo",
 "season":2017,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2016,
@@ -267,7 +267,7 @@
 "id":"4032",
 "name":"Wesley Matthews",
 "season":2022,
-"similarity":16,
+"similarity":17,
 "seasons":[
 {
 "season":2021,

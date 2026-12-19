@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
+"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
-"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
+"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"4396907",
@@ -58,7 +58,7 @@
 "impact_season":-3.4,
 "war":0.2,
 "proj_war":[
--2.2,
+-2.1,
 0.6,
 3.5
 ],
@@ -67,27 +67,27 @@
 77,
 82
 ],
-"proj_ppg":19.3,
+"proj_ppg":19.4,
 "min":832,
 "games_left":56,
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8337,
+"p65":0.8389,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0002,
-"team_2":0.0017,
-"team_3":0.0038,
-"any":0.0057
+"team_2":0.0023,
+"team_3":0.0056,
+"any":0.0081
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0019,
-"team_2":0.0047,
-"any":0.0066
+"team_1":0.0028,
+"team_2":0.004,
+"any":0.0068
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0278,
-"any":0.0278
+"team_1":0.0318,
+"any":0.0318
 },
 "mip":0.0016
 },
@@ -173,7 +173,7 @@
 "id":"4277811",
 "name":"Collin Sexton",
 "season":2025,
-"similarity":30,
+"similarity":31,
 "seasons":[
 {
 "season":2024,
@@ -229,7 +229,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2017,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2016,
@@ -261,7 +261,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2022,
-"similarity":20,
+"similarity":21,
 "seasons":[
 {
 "season":2021,
@@ -313,7 +313,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2017,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2016,

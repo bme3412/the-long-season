@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
+"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
-"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
+"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"4683021",
@@ -58,12 +58,12 @@
 "impact_season":2.9,
 "war":2.0,
 "proj_war":[
-2.4,
+2.3,
 5.1,
-8.5
+8.6
 ],
 "proj_gp":[
-47,
+48,
 70,
 79
 ],
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6466,
+"p65":0.6505,
 "injury":null,
 "awards":{
-"mvp":0.0015,
+"mvp":0.0014,
 "all_nba":{
-"team_1":0.0416,
-"team_2":0.1274,
-"team_3":0.1506,
-"any":0.3196
+"team_1":0.0415,
+"team_2":0.1293,
+"team_3":0.1513,
+"any":0.3221
 },
-"dpoy":0.0006,
+"dpoy":0.0003,
 "all_def":{
-"team_1":0.019,
-"team_2":0.0363,
-"any":0.0553
+"team_1":0.0201,
+"team_2":0.0358,
+"any":0.0559
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.4859,
-"any":0.4859
+"team_1":0.4826,
+"any":0.4826
 },
-"mip":0.0093
+"mip":0.0081
 },
 "stocks100":2.3,
 "team_drtg":109.0,
@@ -167,7 +167,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2016,
-"similarity":38,
+"similarity":39,
 "seasons":[
 {
 "season":2015,
@@ -219,7 +219,7 @@
 "id":"3989",
 "name":"Blake Griffin",
 "season":2019,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2018,
@@ -251,7 +251,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2021,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2020,
@@ -283,7 +283,7 @@
 "id":"4701230",
 "name":"Jalen Johnson",
 "season":2026,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2025,
@@ -303,7 +303,7 @@
 "id":"4249",
 "name":"Gordon Hayward",
 "season":2015,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2015,

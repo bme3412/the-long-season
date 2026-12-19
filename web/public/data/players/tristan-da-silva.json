@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
+"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
-"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
+"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"4702382",
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.661,
+"p65":0.6663,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0005,
-"team_2":0.0022,
-"team_3":0.0049,
-"any":0.0076
+"team_1":0.0004,
+"team_2":0.0018,
+"team_3":0.0056,
+"any":0.0078
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0029,
-"team_2":0.0044,
-"any":0.0073
+"team_1":0.0023,
+"team_2":0.0043,
+"any":0.0066
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0898,
+"smoy":0.0948,
 "all_star":{
-"team_1":0.026,
-"any":0.026
+"team_1":0.0242,
+"any":0.0242
 },
-"mip":0.0024
+"mip":0.0021
 },
 "stocks100":1.0,
 "team_drtg":111.2,
@@ -207,7 +207,7 @@
 "id":"2990969",
 "name":"Georges Niang",
 "season":2021,
-"similarity":54,
+"similarity":55,
 "seasons":[
 {
 "season":2020,
@@ -239,7 +239,7 @@
 "id":"2528588",
 "name":"Doug McDermott",
 "season":2020,
-"similarity":52,
+"similarity":53,
 "seasons":[
 {
 "season":2019,
@@ -271,7 +271,7 @@
 "id":"3913174",
 "name":"Luke Kennard",
 "season":2022,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2021,
@@ -303,7 +303,7 @@
 "id":"4431893",
 "name":"Jamison Battle",
 "season":2025,
-"similarity":48,
+"similarity":49,
 "seasons":[
 {
 "season":2025,

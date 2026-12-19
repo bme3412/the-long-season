@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
+"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
-"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
+"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"3062679",
@@ -59,11 +59,11 @@
 "war":1.4,
 "proj_war":[
 1.4,
-3.8,
-7.0
+3.7,
+6.9
 ],
 "proj_gp":[
-45,
+44,
 67,
 76
 ],
@@ -73,21 +73,21 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.5844,
+"p65":0.5814,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0022,
-"team_3":0.0056,
+"team_1":0.0005,
+"team_2":0.0023,
+"team_3":0.0052,
 "any":0.008
 },
 "dpoy":0.0003,
 "all_def":{
-"team_1":0.0141,
-"team_2":0.0269,
-"any":0.041
+"team_1":0.0165,
+"team_2":0.0287,
+"any":0.0452
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0208,
-"any":0.0208
+"team_1":0.0267,
+"any":0.0267
 },
 "mip":0.0001
 },
@@ -185,7 +185,7 @@
 "id":"3964",
 "name":"Patrick Beverley",
 "season":2020,
-"similarity":34,
+"similarity":35,
 "seasons":[
 {
 "season":2019,
@@ -217,7 +217,7 @@
 "id":"2386",
 "name":"Andre Iguodala",
 "season":2016,
-"similarity":30,
+"similarity":31,
 "seasons":[
 {
 "season":2015,
@@ -277,7 +277,7 @@
 "id":"3033",
 "name":"P.J. Tucker",
 "season":2016,
-"similarity":25,
+"similarity":26,
 "seasons":[
 {
 "season":2015,
@@ -309,7 +309,7 @@
 "id":"4023",
 "name":"Garrett Temple",
 "season":2017,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2016,
@@ -341,7 +341,7 @@
 "id":"3138161",
 "name":"Cody Martin",
 "season":2025,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2024,
