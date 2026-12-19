@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-18T18:46:15.110069+00:00",
+"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-18__b14f3e3d72__6a2507ece9",
-"team_run":"2026-12-18T1843Z__2669bd67a6__8d38fdd9d5"
+"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
+"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"4396909",
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6214,
+"p65":0.6215,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0002,
-"team_3":0.0006,
-"any":0.0008
+"team_1":0.0001,
+"team_2":0.0003,
+"team_3":0.001,
+"any":0.0014
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0027,
-"team_2":0.0055,
-"any":0.0082
+"team_1":0.0037,
+"team_2":0.0035,
+"any":0.0072
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0054,
-"any":0.0054
+"team_1":0.0057,
+"any":0.0057
 },
 "mip":0.0003
 },
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":37,
-"usage100":51,
-"ft_pct":71,
-"fg3a_rate":66,
-"fta_rate":70,
-"ast100":41,
-"tov100":35,
-"dreb100":29,
+"ts":36,
+"usage100":52,
+"ft_pct":72,
+"fg3a_rate":65,
+"fta_rate":71,
+"ast100":42,
+"tov100":36,
+"dreb100":28,
 "oreb100":21,
-"blk100":37,
-"stl100":21
+"blk100":36,
+"stl100":20
 },
 "team_name":"Pacers",
 "team_color":"#002D62",
@@ -167,7 +167,7 @@
 "id":"4397014",
 "name":"Quentin Grimes",
 "season":2026,
-"similarity":59,
+"similarity":61,
 "seasons":[
 {
 "season":2025,
@@ -187,7 +187,7 @@
 "id":"4065732",
 "name":"De'Andre Hunter",
 "season":2026,
-"similarity":55,
+"similarity":57,
 "seasons":[
 {
 "season":2025,
@@ -199,7 +199,7 @@
 },
 {
 "season":2027,
-"war":-0.4
+"war":-0.3
 }
 ]
 },
@@ -207,7 +207,7 @@
 "id":"2579321",
 "name":"James Ennis III",
 "season":2020,
-"similarity":50,
+"similarity":52,
 "seasons":[
 {
 "season":2019,
@@ -231,7 +231,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2018,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2017,
@@ -263,7 +263,7 @@
 "id":"2581190",
 "name":"Josh Richardson",
 "season":2020,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2019,
@@ -295,7 +295,7 @@
 "id":"2990962",
 "name":"Taurean Prince",
 "season":2023,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2022,

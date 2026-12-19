@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-18T18:46:15.110069+00:00",
+"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-18__b14f3e3d72__6a2507ece9",
-"team_run":"2026-12-18T1843Z__2669bd67a6__8d38fdd9d5"
+"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
+"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"4278594",
@@ -63,7 +63,7 @@
 3.4
 ],
 "proj_gp":[
-48,
+46,
 69,
 78
 ],
@@ -73,21 +73,21 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.0195,
+"p65":0.0172,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0,
-"any":0.0
+"team_3":0.0001,
+"any":0.0001
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0,
-"team_2":0.0002,
-"any":0.0002
+"team_1":0.0003,
+"team_2":0.0001,
+"any":0.0004
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0002,
 "all_star":{
-"team_1":0.0029,
-"any":0.0029
+"team_1":0.0031,
+"any":0.0031
 },
 "mip":0.0
 },
@@ -110,16 +110,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":28,
-"usage100":65,
+"ts":26,
+"usage100":66,
 "ft_pct":44,
 "fg3a_rate":31,
 "fta_rate":58,
-"ast100":70,
-"tov100":69,
-"dreb100":10,
-"oreb100":41,
-"blk100":5,
+"ast100":71,
+"tov100":70,
+"dreb100":9,
+"oreb100":40,
+"blk100":6,
 "stl100":98
 },
 "team_name":"Mavericks",
@@ -167,7 +167,7 @@
 "id":"3191",
 "name":"Corey Brewer",
 "season":2015,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2015,
@@ -195,7 +195,7 @@
 "id":"4066436",
 "name":"De'Anthony Melton",
 "season":2026,
-"similarity":31,
+"similarity":33,
 "seasons":[
 {
 "season":2025,
@@ -215,7 +215,7 @@
 "id":"6637",
 "name":"Kent Bazemore",
 "season":2018,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2017,
@@ -247,7 +247,7 @@
 "id":"2751",
 "name":"Monta Ellis",
 "season":2016,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2015,
@@ -267,7 +267,7 @@
 "id":"2991350",
 "name":"Alex Caruso",
 "season":2022,
-"similarity":27,
+"similarity":29,
 "seasons":[
 {
 "season":2021,
@@ -299,7 +299,7 @@
 "id":"3419",
 "name":"Mario Chalmers",
 "season":2015,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2015,

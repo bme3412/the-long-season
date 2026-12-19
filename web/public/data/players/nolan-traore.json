@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-18T18:46:15.110069+00:00",
+"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-18__b14f3e3d72__6a2507ece9",
-"team_run":"2026-12-18T1843Z__2669bd67a6__8d38fdd9d5"
+"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
+"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"5279130",
@@ -55,23 +55,23 @@
 "fg3a_rate":0.385,
 "fta_rate":0.222,
 "impact":-3.4,
-"impact_season":1.2,
+"impact_season":1.1,
 "war":-0.3,
 "proj_war":[
 -2.4,
 -0.7,
-0.7
+0.6
 ],
 "proj_gp":[
-25,
+26,
 41,
 49
 ],
 "proj_ppg":11.3,
 "min":312,
-"games_left":56,
-"max_gp":69,
-"can_miss":4,
+"games_left":55,
+"max_gp":68,
+"can_miss":3,
 "ineligible_65":false,
 "p65":0.0,
 "injury":{
@@ -106,24 +106,24 @@
 "mip":0.0
 },
 "stocks100":3.4,
-"team_drtg":116.8,
+"team_drtg":116.2,
 "d_ppg":3.9,
 "d_impact":8.3,
 "bench_share":0.29,
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":68,
-"usage100":76,
+"ts":70,
+"usage100":75,
 "ft_pct":23,
-"fg3a_rate":33,
+"fg3a_rate":32,
 "fta_rate":40,
-"ast100":66,
-"tov100":63,
+"ast100":67,
+"tov100":64,
 "dreb100":1,
 "oreb100":12,
 "blk100":56,
-"stl100":90
+"stl100":91
 },
 "team_name":"Nets",
 "team_color":"#000000",
@@ -140,7 +140,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2024,
-"similarity":48,
+"similarity":50,
 "seasons":[
 {
 "season":2023,
@@ -160,7 +160,7 @@
 },
 {
 "season":2027,
-"war":-0.5
+"war":-0.2
 }
 ]
 },
@@ -168,7 +168,7 @@
 "id":"4900671",
 "name":"Ajay Mitchell",
 "season":2026,
-"similarity":41,
+"similarity":43,
 "seasons":[
 {
 "season":2025,
@@ -180,7 +180,7 @@
 },
 {
 "season":2027,
-"war":0.9
+"war":1.0
 }
 ]
 },
@@ -188,7 +188,7 @@
 "id":"2999547",
 "name":"Gary Harris",
 "season":2018,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2017,
@@ -220,7 +220,7 @@
 "id":"4594268",
 "name":"Anthony Edwards",
 "season":2022,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2021,
@@ -252,7 +252,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2021,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2020,
@@ -280,7 +280,7 @@
 "id":"4593803",
 "name":"Jalen Williams",
 "season":2023,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2023,
@@ -300,7 +300,7 @@
 },
 {
 "season":2027,
-"war":0.1
+"war":0.0
 }
 ]
 }

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-18T18:46:15.110069+00:00",
+"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-18__b14f3e3d72__6a2507ece9",
-"team_run":"2026-12-18T1843Z__2669bd67a6__8d38fdd9d5"
+"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
+"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"4279888",
@@ -58,36 +58,36 @@
 "impact_season":-2.0,
 "war":0.1,
 "proj_war":[
--1.8,
+-1.6,
 0.2,
-2.9
+2.8
 ],
 "proj_gp":[
 12,
-43,
+42,
 62
 ],
-"proj_ppg":15.4,
+"proj_ppg":15.5,
 "min":361,
 "games_left":55,
 "max_gp":67,
 "can_miss":2,
 "ineligible_65":false,
-"p65":0.0465,
+"p65":0.0544,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0002,
-"team_3":0.0007,
-"any":0.0009
+"team_2":0.0,
+"team_3":0.0008,
+"any":0.0008
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0005,
+"team_1":0.0007,
 "team_2":0.0012,
-"any":0.0017
+"any":0.0019
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0082,
-"any":0.0082
+"team_1":0.006,
+"any":0.006
 },
 "mip":0.0
 },
@@ -110,15 +110,15 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":35,
+"ts":34,
 "usage100":86,
 "ft_pct":88,
-"fg3a_rate":23,
-"fta_rate":19,
-"ast100":87,
-"tov100":93,
+"fg3a_rate":24,
+"fta_rate":20,
+"ast100":88,
+"tov100":92,
 "dreb100":8,
-"oreb100":37,
+"oreb100":36,
 "blk100":11,
 "stl100":58
 },
@@ -173,7 +173,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2017,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2016,
@@ -205,7 +205,7 @@
 "id":"6448",
 "name":"Brandon Knight",
 "season":2016,
-"similarity":46,
+"similarity":48,
 "seasons":[
 {
 "season":2015,
@@ -233,7 +233,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2022,
-"similarity":43,
+"similarity":45,
 "seasons":[
 {
 "season":2021,
@@ -265,7 +265,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2016,
-"similarity":43,
+"similarity":45,
 "seasons":[
 {
 "season":2015,
@@ -297,7 +297,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2022,
-"similarity":42,
+"similarity":45,
 "seasons":[
 {
 "season":2021,
@@ -329,7 +329,7 @@
 "id":"4396907",
 "name":"Darius Garland",
 "season":2024,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2023,
@@ -349,7 +349,7 @@
 },
 {
 "season":2027,
-"war":-0.9
+"war":-0.7
 }
 ]
 }

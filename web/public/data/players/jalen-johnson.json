@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-18T18:46:15.110069+00:00",
+"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-18__b14f3e3d72__6a2507ece9",
-"team_run":"2026-12-18T1843Z__2669bd67a6__8d38fdd9d5"
+"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
+"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"4701230",
@@ -63,17 +63,17 @@
 5.9
 ],
 "proj_gp":[
-43,
+42,
 64,
 73
 ],
-"proj_ppg":17.3,
+"proj_ppg":17.4,
 "min":694,
 "games_left":56,
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.3928,
+"p65":0.3966,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-26"
@@ -81,16 +81,16 @@
 "awards":{
 "mvp":0.0004,
 "all_nba":{
-"team_1":0.0029,
-"team_2":0.012,
-"team_3":0.0257,
-"any":0.0406
+"team_1":0.0025,
+"team_2":0.0135,
+"team_3":0.0255,
+"any":0.0415
 },
 "dpoy":0.0002,
 "all_def":{
 "team_1":0.0069,
-"team_2":0.0094,
-"any":0.0163
+"team_2":0.0104,
+"any":0.0173
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0715,
-"any":0.0715
+"team_1":0.0744,
+"any":0.0744
 },
-"mip":0.0002
+"mip":0.0
 },
 "stocks100":1.8,
 "team_drtg":108.6,
@@ -113,17 +113,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":35,
+"ts":34,
 "usage100":86,
 "ft_pct":51,
 "fg3a_rate":17,
-"fta_rate":76,
+"fta_rate":75,
 "ast100":89,
-"tov100":93,
+"tov100":92,
 "dreb100":92,
-"oreb100":59,
-"blk100":44,
-"stl100":14
+"oreb100":60,
+"blk100":45,
+"stl100":15
 },
 "team_name":"Hawks",
 "team_color":"#C8102E",
@@ -164,7 +164,7 @@
 "id":"4395625",
 "name":"RJ Barrett",
 "season":2025,
-"similarity":56,
+"similarity":58,
 "seasons":[
 {
 "season":2024,
@@ -188,7 +188,7 @@
 "id":"3913176",
 "name":"Brandon Ingram",
 "season":2022,
-"similarity":48,
+"similarity":50,
 "seasons":[
 {
 "season":2021,
@@ -220,7 +220,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2022,
-"similarity":43,
+"similarity":45,
 "seasons":[
 {
 "season":2021,
@@ -252,7 +252,7 @@
 "id":"3989",
 "name":"Blake Griffin",
 "season":2018,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2017,
@@ -284,7 +284,7 @@
 "id":"4432573",
 "name":"Paolo Banchero",
 "season":2026,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2025,
@@ -304,7 +304,7 @@
 "id":"3155942",
 "name":"Domantas Sabonis",
 "season":2021,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2020,

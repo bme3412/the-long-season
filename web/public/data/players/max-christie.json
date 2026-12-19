@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-18T18:46:15.110069+00:00",
+"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-18__b14f3e3d72__6a2507ece9",
-"team_run":"2026-12-18T1843Z__2669bd67a6__8d38fdd9d5"
+"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
+"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"4432582",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 45,
-64,
+65,
 77
 ],
 "proj_ppg":5.7,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0004,
-"any":0.0004
+"team_1":0.0001,
+"any":0.0001
 },
 "mip":0.0
 },
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":33,
+"ts":31,
 "usage100":32,
 "ft_pct":98,
 "fg3a_rate":95,
 "fta_rate":8,
 "ast100":12,
 "tov100":39,
-"dreb100":58,
+"dreb100":57,
 "oreb100":2,
-"blk100":68,
-"stl100":21
+"blk100":67,
+"stl100":20
 },
 "team_name":"Mavericks",
 "team_color":"#00538C",
@@ -155,7 +155,7 @@
 "id":"2528794",
 "name":"Joe Harris",
 "season":2017,
-"similarity":54,
+"similarity":56,
 "seasons":[
 {
 "season":2016,
@@ -187,7 +187,7 @@
 "id":"4277957",
 "name":"Isaiah Livers",
 "season":2023,
-"similarity":46,
+"similarity":48,
 "seasons":[
 {
 "season":2022,
@@ -211,7 +211,7 @@
 "id":"4432181",
 "name":"Julian Strawther",
 "season":2025,
-"similarity":43,
+"similarity":45,
 "seasons":[
 {
 "season":2024,
@@ -235,7 +235,7 @@
 "id":"2531210",
 "name":"Allen Crabbe",
 "season":2019,
-"similarity":42,
+"similarity":44,
 "seasons":[
 {
 "season":2018,
@@ -255,7 +255,7 @@
 "id":"4683750",
 "name":"Jordan Hawkins",
 "season":2025,
-"similarity":41,
+"similarity":43,
 "seasons":[
 {
 "season":2024,
@@ -279,7 +279,7 @@
 "id":"4396909",
 "name":"Aaron Nesmith",
 "season":2023,
-"similarity":41,
+"similarity":43,
 "seasons":[
 {
 "season":2022,

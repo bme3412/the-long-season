@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-18T18:46:15.110069+00:00",
+"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-18__b14f3e3d72__6a2507ece9",
-"team_run":"2026-12-18T1843Z__2669bd67a6__8d38fdd9d5"
+"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
+"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"4351851",
@@ -63,7 +63,7 @@
 3.4
 ],
 "proj_gp":[
-60,
+59,
 77,
 82
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0034,
-"any":0.0034
+"team_1":0.0036,
+"any":0.0036
 },
 "mip":0.0
 },
@@ -110,16 +110,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":37,
+"ts":36,
 "usage100":42,
-"ft_pct":81,
+"ft_pct":82,
 "fg3a_rate":90,
 "fta_rate":8,
-"ast100":13,
+"ast100":14,
 "tov100":4,
-"dreb100":4,
+"dreb100":3,
 "oreb100":7,
-"blk100":5,
+"blk100":6,
 "stl100":12
 },
 "team_name":"76ers",
@@ -179,7 +179,7 @@
 "id":"2994526",
 "name":"Bryn Forbes",
 "season":2020,
-"similarity":68,
+"similarity":70,
 "seasons":[
 {
 "season":2019,
@@ -207,7 +207,7 @@
 "id":"4277843",
 "name":"Gary Trent Jr.",
 "season":2026,
-"similarity":65,
+"similarity":66,
 "seasons":[
 {
 "season":2025,
@@ -219,7 +219,7 @@
 },
 {
 "season":2027,
-"war":0.0
+"war":0.1
 }
 ]
 },
@@ -227,7 +227,7 @@
 "id":"2489530",
 "name":"Troy Daniels",
 "season":2018,
-"similarity":64,
+"similarity":66,
 "seasons":[
 {
 "season":2017,
@@ -251,7 +251,7 @@
 "id":"2990969",
 "name":"Georges Niang",
 "season":2022,
-"similarity":56,
+"similarity":57,
 "seasons":[
 {
 "season":2021,
@@ -279,7 +279,7 @@
 "id":"2528779",
 "name":"Reggie Bullock Jr.",
 "season":2019,
-"similarity":55,
+"similarity":57,
 "seasons":[
 {
 "season":2018,
@@ -311,7 +311,7 @@
 "id":"4065778",
 "name":"Max Strus",
 "season":2023,
-"similarity":55,
+"similarity":56,
 "seasons":[
 {
 "season":2022,
@@ -335,7 +335,7 @@
 },
 {
 "season":2027,
-"war":0.2
+"war":0.1
 }
 ]
 }

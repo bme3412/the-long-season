@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-18T18:46:15.110069+00:00",
+"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-18__b14f3e3d72__6a2507ece9",
-"team_run":"2026-12-18T1843Z__2669bd67a6__8d38fdd9d5"
+"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
+"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"2596112",
@@ -58,20 +58,20 @@
 "impact_season":2.7,
 "war":0.9,
 "proj_war":[
-0.9,
+1.0,
 2.6,
-4.8
+4.9
 ],
 "proj_gp":[
 44,
-62,
+63,
 75
 ],
 "proj_ppg":7.2,
 "min":406,
-"games_left":56,
-"max_gp":68,
-"can_miss":3,
+"games_left":55,
+"max_gp":67,
+"can_miss":2,
 "ineligible_65":false,
 "p65":0.0,
 "injury":{
@@ -100,30 +100,30 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0041,
-"any":0.0041
+"team_1":0.0039,
+"any":0.0039
 },
 "mip":0.0
 },
 "stocks100":3.1,
-"team_drtg":108.2,
+"team_drtg":108.4,
 "d_ppg":0.0,
-"d_impact":-0.7,
+"d_impact":-0.6,
 "bench_share":0.86,
 "rookie":false,
 "returning":true,
 "percentiles":{
 "ts":51,
-"usage100":19,
+"usage100":20,
 "ft_pct":92,
 "fg3a_rate":90,
 "fta_rate":47,
-"ast100":1,
+"ast100":0,
 "tov100":0,
-"dreb100":55,
-"oreb100":37,
-"blk100":37,
-"stl100":90
+"dreb100":56,
+"oreb100":36,
+"blk100":36,
+"stl100":91
 },
 "team_name":"Pistons",
 "team_color":"#C8102E",
@@ -176,7 +176,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2022,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2021,
@@ -204,7 +204,7 @@
 "id":"2426",
 "name":"Trevor Ariza",
 "season":2017,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2016,
@@ -236,7 +236,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2020,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2019,
@@ -268,7 +268,7 @@
 "id":"3970",
 "name":"DeMarre Carroll",
 "season":2017,
-"similarity":25,
+"similarity":26,
 "seasons":[
 {
 "season":2016,
@@ -295,13 +295,9 @@
 {
 "id":"3988",
 "name":"Danny Green",
-"season":2020,
-"similarity":21,
+"season":2021,
+"similarity":22,
 "seasons":[
-{
-"season":2019,
-"war":5.0
-},
 {
 "season":2020,
 "war":3.1
@@ -328,7 +324,7 @@
 "id":"3981",
 "name":"Wayne Ellington",
 "season":2019,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2018,

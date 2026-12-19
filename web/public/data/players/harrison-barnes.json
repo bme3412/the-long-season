@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-18T18:46:15.110069+00:00",
+"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-18__b14f3e3d72__6a2507ece9",
-"team_run":"2026-12-18T1843Z__2669bd67a6__8d38fdd9d5"
+"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
+"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"6578",
@@ -63,15 +63,15 @@
 1.7
 ],
 "proj_gp":[
-46,
+45,
 64,
-77
+76
 ],
 "proj_ppg":4.8,
 "min":351,
-"games_left":54,
-"max_gp":61,
-"can_miss":-4,
+"games_left":53,
+"max_gp":60,
+"can_miss":-5,
 "ineligible_65":true,
 "p65":0.0,
 "injury":null,
@@ -97,26 +97,26 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0009,
-"any":0.0009
+"team_1":0.0016,
+"any":0.0016
 },
 "mip":0.0
 },
 "stocks100":0.5,
-"team_drtg":105.8,
+"team_drtg":106.0,
 "d_ppg":-5.4,
-"d_impact":-2.5,
+"d_impact":-2.6,
 "bench_share":0.88,
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":14,
-"usage100":16,
+"ts":13,
+"usage100":17,
 "ft_pct":19,
-"fg3a_rate":83,
-"fta_rate":69,
-"ast100":22,
-"tov100":1,
+"fg3a_rate":82,
+"fta_rate":70,
+"ast100":21,
+"tov100":2,
 "dreb100":0,
 "oreb100":68,
 "blk100":11,
@@ -203,7 +203,7 @@
 "id":"1006",
 "name":"Richard Jefferson",
 "season":2017,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2016,
@@ -223,7 +223,7 @@
 "id":"3276",
 "name":"Anthony Tolliver",
 "season":2019,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2018,
@@ -247,7 +247,7 @@
 "id":"3187",
 "name":"Arron Afflalo",
 "season":2017,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2016,
@@ -267,7 +267,7 @@
 "id":"4032",
 "name":"Wesley Matthews",
 "season":2022,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2021,
@@ -291,7 +291,7 @@
 "id":"2528210",
 "name":"Tim Hardaway Jr.",
 "season":2025,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2024,
@@ -307,7 +307,7 @@
 },
 {
 "season":2027,
-"war":-0.5
+"war":-0.4
 }
 ]
 },
@@ -315,7 +315,7 @@
 "id":"4385",
 "name":"Mirza Teletovic",
 "season":2017,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2016,
@@ -333,16 +333,6 @@
 }
 ],
 "game_log":[
-{
-"date":"2026-11-06",
-"opp":"SAC",
-"min":19.0,
-"pts":13.0,
-"reb":1.0,
-"ast":0.0,
-"pm":4.0,
-"dnp":false
-},
 {
 "date":"2026-11-07",
 "opp":"POR",
@@ -532,6 +522,16 @@
 "ast":0.0,
 "pm":1.0,
 "dnp":false
+},
+{
+"date":"2026-12-18",
+"opp":"CHI",
+"min":0.0,
+"pts":0.0,
+"reb":0.0,
+"ast":0.0,
+"pm":0.0,
+"dnp":true
 }
 ],
 "profile":[

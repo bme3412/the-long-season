@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-18T18:46:15.110069+00:00",
+"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-18__b14f3e3d72__6a2507ece9",
-"team_run":"2026-12-18T1843Z__2669bd67a6__8d38fdd9d5"
+"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
+"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"4997538",
@@ -64,14 +64,14 @@
 ],
 "proj_gp":[
 31,
-51,
+50,
 66
 ],
 "proj_ppg":5.6,
 "min":320,
-"games_left":54,
-"max_gp":61,
-"can_miss":-4,
+"games_left":53,
+"max_gp":60,
+"can_miss":-5,
 "ineligible_65":true,
 "p65":0.0,
 "injury":{
@@ -100,30 +100,30 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0,
-"any":0.0
+"team_1":0.0001,
+"any":0.0001
 },
 "mip":0.0
 },
 "stocks100":2.8,
-"team_drtg":115.4,
+"team_drtg":115.7,
 "d_ppg":-0.1,
-"d_impact":-4.2,
+"d_impact":-4.3,
 "bench_share":0.6,
 "rookie":false,
 "returning":true,
 "percentiles":{
 "ts":63,
-"usage100":20,
-"ft_pct":7,
+"usage100":21,
+"ft_pct":8,
 "fg3a_rate":81,
 "fta_rate":25,
 "ast100":8,
-"tov100":56,
+"tov100":57,
 "dreb100":72,
 "oreb100":68,
 "blk100":72,
-"stl100":43
+"stl100":44
 },
 "team_name":"Pelicans",
 "team_color":"#0C2340",
@@ -146,7 +146,7 @@
 "id":"4066218",
 "name":"Grant Williams",
 "season":2024,
-"similarity":36,
+"similarity":39,
 "seasons":[
 {
 "season":2023,
@@ -166,7 +166,7 @@
 },
 {
 "season":2027,
-"war":0.4
+"war":0.5
 }
 ]
 },
@@ -174,7 +174,7 @@
 "id":"4702352",
 "name":"Kobe Sanders",
 "season":2026,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2026,
@@ -182,7 +182,7 @@
 },
 {
 "season":2027,
-"war":-0.0
+"war":-0.1
 }
 ]
 },
@@ -190,7 +190,7 @@
 "id":"4431671",
 "name":"Jaden McDaniels",
 "season":2024,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2023,
@@ -210,7 +210,7 @@
 },
 {
 "season":2027,
-"war":2.0
+"war":2.1
 }
 ]
 },
@@ -218,7 +218,7 @@
 "id":"4432813",
 "name":"Jeremiah Robinson-Earl",
 "season":2025,
-"similarity":25,
+"similarity":26,
 "seasons":[
 {
 "season":2024,
@@ -238,7 +238,7 @@
 "id":"4277883",
 "name":"Jordan Nwora",
 "season":2023,
-"similarity":24,
+"similarity":26,
 "seasons":[
 {
 "season":2022,
@@ -258,7 +258,7 @@
 "id":"4684806",
 "name":"Taylor Hendricks",
 "season":2026,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2025,
@@ -270,7 +270,7 @@
 },
 {
 "season":2027,
-"war":0.7
+"war":0.8
 }
 ]
 }

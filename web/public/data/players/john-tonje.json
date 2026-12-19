@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-18T18:46:15.110069+00:00",
+"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-18__b14f3e3d72__6a2507ece9",
-"team_run":"2026-12-18T1843Z__2669bd67a6__8d38fdd9d5"
+"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
+"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"4593043",
@@ -111,13 +111,13 @@
 "returning":false,
 "percentiles":{
 "ts":3,
-"usage100":94,
+"usage100":95,
 "ft_pct":98,
 "fg3a_rate":82,
-"fta_rate":38,
-"ast100":70,
+"fta_rate":37,
+"ast100":71,
 "tov100":14,
-"dreb100":86,
+"dreb100":87,
 "oreb100":88,
 "blk100":0,
 "stl100":0

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-18T18:46:15.110069+00:00",
+"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-18__b14f3e3d72__6a2507ece9",
-"team_run":"2026-12-18T1843Z__2669bd67a6__8d38fdd9d5"
+"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
+"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"4703889",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 28,
-50,
+49,
 67
 ],
 "proj_ppg":5.3,
@@ -112,15 +112,15 @@
 "percentiles":{
 "ts":19,
 "usage100":31,
-"ft_pct":5,
+"ft_pct":6,
 "fg3a_rate":98,
 "fta_rate":7,
 "ast100":1,
-"tov100":35,
-"dreb100":21,
-"oreb100":55,
+"tov100":36,
+"dreb100":22,
+"oreb100":56,
 "blk100":0,
-"stl100":35
+"stl100":37
 },
 "team_name":"Trail Blazers",
 "team_color":"#E03A3E",

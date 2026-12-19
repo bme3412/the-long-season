@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-18T18:46:15.110069+00:00",
+"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-18__b14f3e3d72__6a2507ece9",
-"team_run":"2026-12-18T1843Z__2669bd67a6__8d38fdd9d5"
+"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
+"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"3917376",
@@ -63,7 +63,7 @@
 4.2
 ],
 "proj_gp":[
-39,
+40,
 60,
 70
 ],
@@ -73,21 +73,21 @@
 "max_gp":71,
 "can_miss":6,
 "ineligible_65":false,
-"p65":0.2593,
+"p65":0.2512,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0007,
-"team_2":0.0032,
-"team_3":0.0065,
+"team_1":0.0005,
+"team_2":0.0027,
+"team_3":0.0072,
 "any":0.0104
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0031,
-"team_2":0.0036,
-"any":0.0067
+"team_1":0.0035,
+"team_2":0.0037,
+"any":0.0072
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0496,
-"any":0.0496
+"team_1":0.0534,
+"any":0.0534
 },
 "mip":0.0
 },
@@ -110,16 +110,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":45,
+"ts":44,
 "usage100":85,
-"ft_pct":26,
+"ft_pct":25,
 "fg3a_rate":20,
-"fta_rate":66,
-"ast100":56,
-"tov100":63,
+"fta_rate":67,
+"ast100":55,
+"tov100":64,
 "dreb100":59,
-"oreb100":51,
-"blk100":37,
+"oreb100":53,
+"blk100":36,
 "stl100":58
 },
 "team_name":"76ers",
@@ -191,7 +191,7 @@
 "id":"3149673",
 "name":"Pascal Siakam",
 "season":2026,
-"similarity":65,
+"similarity":66,
 "seasons":[
 {
 "season":2025,
@@ -211,7 +211,7 @@
 "id":"2394",
 "name":"Kevin Martin",
 "season":2015,
-"similarity":52,
+"similarity":54,
 "seasons":[
 {
 "season":2015,
@@ -227,7 +227,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2024,
-"similarity":51,
+"similarity":53,
 "seasons":[
 {
 "season":2023,
@@ -247,7 +247,7 @@
 },
 {
 "season":2027,
-"war":0.5
+"war":0.6
 }
 ]
 },
@@ -255,7 +255,7 @@
 "id":"4249",
 "name":"Gordon Hayward",
 "season":2021,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2020,
@@ -283,7 +283,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2025,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2024,
@@ -299,7 +299,7 @@
 },
 {
 "season":2027,
-"war":-0.0
+"war":0.0
 }
 ]
 },
@@ -307,7 +307,7 @@
 "id":"1975",
 "name":"Carmelo Anthony",
 "season":2017,
-"similarity":46,
+"similarity":48,
 "seasons":[
 {
 "season":2016,

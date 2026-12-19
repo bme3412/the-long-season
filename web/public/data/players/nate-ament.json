@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-18T18:46:15.110069+00:00",
+"forecast_ts":"2026-12-19T05:00:51.584830+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-18__b14f3e3d72__6a2507ece9",
-"team_run":"2026-12-18T1843Z__2669bd67a6__8d38fdd9d5"
+"run_id":"2026-12-19__e9c7408ccc__6a2507ece9",
+"team_run":"2026-12-19T0457Z__e3e7cfa6ee__8d38fdd9d5"
 },
 "player":{
 "id":"5164559",
@@ -65,18 +65,18 @@
 "proj_gp":[
 46,
 64,
-77
+76
 ],
 "proj_ppg":7.3,
 "min":478,
-"games_left":54,
-"max_gp":68,
-"can_miss":3,
+"games_left":53,
+"max_gp":67,
+"can_miss":2,
 "ineligible_65":false,
 "p65":0.0,
 "injury":{
-"status":"Day-To-Day",
-"return_date":"2026-12-18"
+"status":"Out",
+"return_date":"2026-12-20"
 },
 "awards":{
 "mvp":0.0,
@@ -92,21 +92,21 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0003,
+"roy":0.0008,
 "all_rookie":{
-"team_1":0.0129,
-"team_2":0.0714,
-"any":0.0843
+"team_1":0.0135,
+"team_2":0.0647,
+"any":0.0782
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0,
-"any":0.0
+"team_1":0.0003,
+"any":0.0003
 },
 "mip":0.0
 },
 "stocks100":1.6,
-"team_drtg":119.2,
+"team_drtg":119.0,
 "d_ppg":0.0,
 "d_impact":0.0,
 "bench_share":0.8,
@@ -115,14 +115,14 @@
 "percentiles":{
 "ts":30,
 "usage100":36,
-"ft_pct":46,
+"ft_pct":45,
 "fg3a_rate":51,
-"fta_rate":76,
+"fta_rate":75,
 "ast100":2,
 "tov100":43,
-"dreb100":47,
-"oreb100":55,
-"blk100":37,
+"dreb100":48,
+"oreb100":56,
+"blk100":36,
 "stl100":12
 },
 "team_name":"Bucks",
@@ -133,7 +133,7 @@
 "id":"3893019",
 "name":"Timothe Luwawu-Cabarrot",
 "season":2017,
-"similarity":40,
+"similarity":43,
 "seasons":[
 {
 "season":2017,
@@ -161,7 +161,7 @@
 "id":"5104155",
 "name":"Bilal Coulibaly",
 "season":2024,
-"similarity":32,
+"similarity":34,
 "seasons":[
 {
 "season":2024,
@@ -177,7 +177,7 @@
 },
 {
 "season":2027,
-"war":-0.3
+"war":-0.2
 }
 ]
 },
@@ -185,7 +185,7 @@
 "id":"4278075",
 "name":"Kevin Knox II",
 "season":2019,
-"similarity":27,
+"similarity":29,
 "seasons":[
 {
 "season":2019,
@@ -213,7 +213,7 @@
 "id":"4065732",
 "name":"De'Andre Hunter",
 "season":2020,
-"similarity":26,
+"similarity":29,
 "seasons":[
 {
 "season":2020,
@@ -241,7 +241,7 @@
 "id":"3917376",
 "name":"Jaylen Brown",
 "season":2017,
-"similarity":25,
+"similarity":28,
 "seasons":[
 {
 "season":2017,
@@ -269,7 +269,7 @@
 "id":"4423545",
 "name":"Darius Bazley",
 "season":2021,
-"similarity":24,
+"similarity":26,
 "seasons":[
 {
 "season":2020,
