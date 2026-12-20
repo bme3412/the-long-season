@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
+"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
-"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
+"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"5160992",
@@ -58,12 +58,12 @@
 "impact_season":0.0,
 "war":0.7,
 "proj_war":[
--0.5,
+-0.4,
 1.8,
 4.3
 ],
 "proj_gp":[
-58,
+57,
 76,
 81
 ],
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.7685,
+"p65":0.7643,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
-"team_3":0.0006,
-"any":0.0006
+"team_2":0.0001,
+"team_3":0.0003,
+"any":0.0004
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0054,
-"team_2":0.0102,
-"any":0.0156
+"team_1":0.0056,
+"team_2":0.0106,
+"any":0.0162
 },
 "roy":0.0,
 "all_rookie":{
@@ -114,11 +114,11 @@
 "usage100":32,
 "ft_pct":20,
 "fg3a_rate":40,
-"fta_rate":40,
+"fta_rate":41,
 "ast100":24,
 "tov100":26,
 "dreb100":80,
-"oreb100":71,
+"oreb100":70,
 "blk100":92,
 "stl100":20
 },
@@ -143,7 +143,7 @@
 "id":"4065654",
 "name":"Jonathan Isaac",
 "season":2019,
-"similarity":55,
+"similarity":53,
 "seasons":[
 {
 "season":2018,
@@ -167,7 +167,7 @@
 "id":"3133628",
 "name":"Myles Turner",
 "season":2018,
-"similarity":48,
+"similarity":46,
 "seasons":[
 {
 "season":2017,
@@ -199,7 +199,7 @@
 "id":"4593125",
 "name":"Santi Aldama",
 "season":2023,
-"similarity":48,
+"similarity":45,
 "seasons":[
 {
 "season":2022,
@@ -231,7 +231,7 @@
 "id":"4432639",
 "name":"Jabari Smith Jr.",
 "season":2024,
-"similarity":43,
+"similarity":41,
 "seasons":[
 {
 "season":2023,
@@ -259,7 +259,7 @@
 "id":"4396971",
 "name":"Naz Reid",
 "season":2021,
-"similarity":43,
+"similarity":40,
 "seasons":[
 {
 "season":2020,
@@ -291,7 +291,7 @@
 "id":"5105623",
 "name":"Kel'el Ware",
 "season":2025,
-"similarity":35,
+"similarity":33,
 "seasons":[
 {
 "season":2025,

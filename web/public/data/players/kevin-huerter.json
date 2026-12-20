@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
+"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
-"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
+"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"4066372",
@@ -58,13 +58,13 @@
 "impact_season":-2.1,
 "war":0.5,
 "proj_war":[
--1.1,
+-1.2,
 1.3,
-3.9
+4.0
 ],
 "proj_gp":[
 58,
-76,
+75,
 81
 ],
 "proj_ppg":10.1,
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.5973,
+"p65":0.5954,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.001,
-"team_3":0.0024,
-"any":0.0035
+"team_1":0.0002,
+"team_2":0.0006,
+"team_3":0.0026,
+"any":0.0034
 },
-"dpoy":0.0004,
+"dpoy":0.0005,
 "all_def":{
-"team_1":0.0102,
-"team_2":0.017,
-"any":0.0272
+"team_1":0.0096,
+"team_2":0.02,
+"any":0.0296
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0076,
+"smoy":0.0064,
 "all_star":{
-"team_1":0.0109,
-"any":0.0109
+"team_1":0.0122,
+"any":0.0122
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":2.8,
 "team_drtg":108.4,
@@ -111,13 +111,13 @@
 "returning":true,
 "percentiles":{
 "ts":21,
-"usage100":46,
+"usage100":45,
 "ft_pct":36,
 "fg3a_rate":58,
 "fta_rate":18,
-"ast100":63,
+"ast100":64,
 "tov100":64,
-"dreb100":34,
+"dreb100":33,
 "oreb100":7,
 "blk100":72,
 "stl100":44
@@ -179,7 +179,7 @@
 "id":"6579",
 "name":"Will Barton",
 "season":2021,
-"similarity":64,
+"similarity":63,
 "seasons":[
 {
 "season":2020,
@@ -203,7 +203,7 @@
 "id":"2581190",
 "name":"Josh Richardson",
 "season":2020,
-"similarity":59,
+"similarity":57,
 "seasons":[
 {
 "season":2019,
@@ -235,7 +235,7 @@
 "id":"3999",
 "name":"James Johnson",
 "season":2019,
-"similarity":57,
+"similarity":55,
 "seasons":[
 {
 "season":2018,
@@ -267,7 +267,7 @@
 "id":"3138160",
 "name":"Caleb Martin",
 "season":2024,
-"similarity":54,
+"similarity":52,
 "seasons":[
 {
 "season":2023,
@@ -287,7 +287,7 @@
 },
 {
 "season":2027,
-"war":1.0
+"war":1.1
 }
 ]
 },
@@ -295,7 +295,7 @@
 "id":"4244",
 "name":"Lance Stephenson",
 "season":2019,
-"similarity":48,
+"similarity":46,
 "seasons":[
 {
 "season":2018,
@@ -315,7 +315,7 @@
 "id":"4397183",
 "name":"Aaron Wiggins",
 "season":2026,
-"similarity":46,
+"similarity":44,
 "seasons":[
 {
 "season":2025,

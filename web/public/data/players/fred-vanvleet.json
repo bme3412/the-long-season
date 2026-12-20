@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
+"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
-"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
+"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"2991230",
@@ -60,7 +60,7 @@
 "proj_war":[
 4.2,
 7.2,
-10.7
+10.6
 ],
 "proj_gp":[
 46,
@@ -73,21 +73,21 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.5932,
+"p65":0.5909,
 "injury":null,
 "awards":{
-"mvp":0.0014,
+"mvp":0.0016,
 "all_nba":{
-"team_1":0.0062,
-"team_2":0.0307,
-"team_3":0.06,
-"any":0.0969
+"team_1":0.0057,
+"team_2":0.0301,
+"team_3":0.0557,
+"any":0.0915
 },
-"dpoy":0.0002,
+"dpoy":0.0003,
 "all_def":{
-"team_1":0.019,
-"team_2":0.0291,
-"any":0.0481
+"team_1":0.0147,
+"team_2":0.0289,
+"any":0.0436
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1714,
-"any":0.1714
+"team_1":0.163,
+"any":0.163
 },
 "mip":0.0
 },
@@ -110,13 +110,13 @@
 "rookie":false,
 "returning":false,
 "percentiles":{
-"ts":38,
+"ts":37,
 "usage100":42,
-"ft_pct":42,
+"ft_pct":43,
 "fg3a_rate":87,
-"fta_rate":23,
+"fta_rate":22,
 "ast100":92,
-"tov100":14,
+"tov100":15,
 "dreb100":17,
 "oreb100":2,
 "blk100":36,
@@ -185,7 +185,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2021,
-"similarity":21,
+"similarity":19,
 "seasons":[
 {
 "season":2020,
@@ -217,7 +217,7 @@
 "id":"3973",
 "name":"Darren Collison",
 "season":2018,
-"similarity":17,
+"similarity":15,
 "seasons":[
 {
 "season":2017,
@@ -241,7 +241,7 @@
 "id":"3135046",
 "name":"Tyus Jones",
 "season":2023,
-"similarity":11,
+"similarity":10,
 "seasons":[
 {
 "season":2022,
@@ -273,7 +273,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2018,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2017,
@@ -305,7 +305,7 @@
 "id":"2779",
 "name":"Chris Paul",
 "season":2023,
-"similarity":8,
+"similarity":7,
 "seasons":[
 {
 "season":2022,
@@ -333,7 +333,7 @@
 "id":"3135045",
 "name":"Grayson Allen",
 "season":2026,
-"similarity":7,
+"similarity":6,
 "seasons":[
 {
 "season":2025,
@@ -345,7 +345,7 @@
 },
 {
 "season":2027,
-"war":1.3
+"war":1.4
 }
 ]
 }

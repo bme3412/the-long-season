@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
+"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
-"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
+"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"4600663",
@@ -58,12 +58,12 @@
 "impact_season":-0.9,
 "war":0.3,
 "proj_war":[
--1.1,
+-1.0,
 0.6,
 2.6
 ],
 "proj_gp":[
-40,
+41,
 64,
 75
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0015,
-"any":0.0015
+"team_1":0.0014,
+"any":0.0014
 },
 "mip":0.0
 },
@@ -111,16 +111,16 @@
 "returning":false,
 "percentiles":{
 "ts":94,
-"usage100":33,
+"usage100":34,
 "ft_pct":93,
 "fg3a_rate":5,
-"fta_rate":83,
+"fta_rate":84,
 "ast100":6,
-"tov100":50,
+"tov100":49,
 "dreb100":93,
 "oreb100":95,
 "blk100":90,
-"stl100":5
+"stl100":6
 },
 "team_name":"Grizzlies",
 "team_color":"#5D76A9",
@@ -143,7 +143,7 @@
 "id":"4017837",
 "name":"Ivica Zubac",
 "season":2022,
-"similarity":69,
+"similarity":68,
 "seasons":[
 {
 "season":2021,
@@ -175,7 +175,7 @@
 "id":"6477",
 "name":"Jonas Valanciunas",
 "season":2015,
-"similarity":36,
+"similarity":34,
 "seasons":[
 {
 "season":2015,
@@ -203,7 +203,7 @@
 "id":"4278129",
 "name":"Deandre Ayton",
 "season":2021,
-"similarity":33,
+"similarity":31,
 "seasons":[
 {
 "season":2020,
@@ -235,7 +235,7 @@
 "id":"4278076",
 "name":"Nick Richards",
 "season":2024,
-"similarity":27,
+"similarity":25,
 "seasons":[
 {
 "season":2023,
@@ -263,7 +263,7 @@
 "id":"4277848",
 "name":"Marvin Bagley III",
 "season":2026,
-"similarity":24,
+"similarity":22,
 "seasons":[
 {
 "season":2025,
@@ -275,7 +275,7 @@
 },
 {
 "season":2027,
-"war":0.3
+"war":0.4
 }
 ]
 },
@@ -283,7 +283,7 @@
 "id":"3914285",
 "name":"Drew Eubanks",
 "season":2022,
-"similarity":24,
+"similarity":22,
 "seasons":[
 {
 "season":2021,

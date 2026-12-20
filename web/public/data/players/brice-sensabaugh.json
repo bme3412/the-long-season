@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
+"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
-"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
+"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"5105839",
@@ -60,14 +60,14 @@
 "proj_war":[
 -1.4,
 0.8,
-3.3
+3.2
 ],
 "proj_gp":[
-60,
-77,
+59,
+76,
 82
 ],
-"proj_ppg":12.1,
+"proj_ppg":12.0,
 "min":609,
 "games_left":53,
 "max_gp":70,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0024,
-"any":0.0024
+"team_1":0.0029,
+"any":0.0029
 },
 "mip":0.0
 },
@@ -110,10 +110,10 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":70,
+"ts":69,
 "usage100":77,
 "ft_pct":60,
-"fg3a_rate":60,
+"fg3a_rate":61,
 "fta_rate":17,
 "ast100":43,
 "tov100":70,
@@ -149,7 +149,7 @@
 "id":"4683747",
 "name":"Jaylon Tyson",
 "season":2026,
-"similarity":61,
+"similarity":60,
 "seasons":[
 {
 "season":2025,
@@ -169,7 +169,7 @@
 "id":"4395725",
 "name":"Tyler Herro",
 "season":2023,
-"similarity":61,
+"similarity":59,
 "seasons":[
 {
 "season":2022,
@@ -201,7 +201,7 @@
 "id":"3919454",
 "name":"Terence Davis",
 "season":2020,
-"similarity":55,
+"similarity":53,
 "seasons":[
 {
 "season":2020,
@@ -225,7 +225,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2022,
-"similarity":50,
+"similarity":48,
 "seasons":[
 {
 "season":2021,
@@ -257,7 +257,7 @@
 "id":"3917376",
 "name":"Jaylen Brown",
 "season":2020,
-"similarity":48,
+"similarity":46,
 "seasons":[
 {
 "season":2019,
@@ -289,7 +289,7 @@
 "id":"2990984",
 "name":"Buddy Hield",
 "season":2019,
-"similarity":47,
+"similarity":44,
 "seasons":[
 {
 "season":2018,

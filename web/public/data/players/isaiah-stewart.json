@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
+"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
-"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
+"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"4432810",
@@ -60,14 +60,14 @@
 "proj_war":[
 -0.8,
 0.5,
-2.2
+2.1
 ],
 "proj_gp":[
 34,
 55,
 72
 ],
-"proj_ppg":9.3,
+"proj_ppg":9.4,
 "min":436,
 "games_left":53,
 "max_gp":67,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0012,
-"any":0.0012
+"team_1":0.0009,
+"any":0.0009
 },
 "mip":0.0
 },
@@ -110,11 +110,11 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":78,
+"ts":77,
 "usage100":69,
-"ft_pct":57,
+"ft_pct":58,
 "fg3a_rate":23,
-"fta_rate":43,
+"fta_rate":44,
 "ast100":3,
 "tov100":60,
 "dreb100":60,
@@ -167,7 +167,7 @@
 "id":"4397189",
 "name":"Jalen Smith",
 "season":2023,
-"similarity":32,
+"similarity":29,
 "seasons":[
 {
 "season":2022,
@@ -191,7 +191,7 @@
 },
 {
 "season":2027,
-"war":1.6
+"war":1.5
 }
 ]
 },
@@ -199,7 +199,7 @@
 "id":"2596107",
 "name":"Alex Len",
 "season":2019,
-"similarity":31,
+"similarity":29,
 "seasons":[
 {
 "season":2018,
@@ -231,7 +231,7 @@
 "id":"3439",
 "name":"Serge Ibaka",
 "season":2017,
-"similarity":26,
+"similarity":24,
 "seasons":[
 {
 "season":2016,
@@ -263,7 +263,7 @@
 "id":"3908845",
 "name":"John Collins",
 "season":2024,
-"similarity":26,
+"similarity":24,
 "seasons":[
 {
 "season":2023,
@@ -291,7 +291,7 @@
 "id":"4396971",
 "name":"Naz Reid",
 "season":2021,
-"similarity":23,
+"similarity":21,
 "seasons":[
 {
 "season":2020,
@@ -323,7 +323,7 @@
 "id":"4711294",
 "name":"Matas Buzelis",
 "season":2026,
-"similarity":22,
+"similarity":20,
 "seasons":[
 {
 "season":2025,
@@ -335,7 +335,7 @@
 },
 {
 "season":2027,
-"war":-0.2
+"war":-0.1
 }
 ]
 }

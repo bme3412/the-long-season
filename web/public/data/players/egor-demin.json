@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
+"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
-"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
+"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"5175643",
@@ -73,11 +73,8 @@
 "max_gp":71,
 "can_miss":6,
 "ineligible_65":false,
-"p65":0.0002,
-"injury":{
-"status":"Day-To-Day",
-"return_date":"2026-12-20"
-},
+"p65":0.0,
+"injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
@@ -140,7 +137,7 @@
 "id":"4845367",
 "name":"Stephon Castle",
 "season":2025,
-"similarity":25,
+"similarity":23,
 "seasons":[
 {
 "season":2025,
@@ -160,7 +157,7 @@
 "id":"4683678",
 "name":"Scoot Henderson",
 "season":2025,
-"similarity":19,
+"similarity":17,
 "seasons":[
 {
 "season":2024,
@@ -176,7 +173,7 @@
 },
 {
 "season":2027,
-"war":-1.0
+"war":-0.9
 }
 ]
 },
@@ -184,7 +181,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2020,
-"similarity":18,
+"similarity":16,
 "seasons":[
 {
 "season":2020,
@@ -208,7 +205,7 @@
 "id":"4066297",
 "name":"Josh Jackson",
 "season":2021,
-"similarity":17,
+"similarity":15,
 "seasons":[
 {
 "season":2020,
@@ -228,7 +225,7 @@
 "id":"4432168",
 "name":"Josh Christopher",
 "season":2022,
-"similarity":17,
+"similarity":15,
 "seasons":[
 {
 "season":2022,
@@ -248,7 +245,7 @@
 "id":"4433218",
 "name":"Jaden Ivey",
 "season":2023,
-"similarity":17,
+"similarity":15,
 "seasons":[
 {
 "season":2023,

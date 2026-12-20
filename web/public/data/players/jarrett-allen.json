@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
+"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
-"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
+"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"4066328",
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.5412,
+"p65":0.5545,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0003,
-"team_2":0.0008,
-"team_3":0.0036,
-"any":0.0047
+"team_1":0.0002,
+"team_2":0.0011,
+"team_3":0.0026,
+"any":0.0039
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0038,
-"team_2":0.0064,
-"any":0.0102
+"team_1":0.0034,
+"team_2":0.0066,
+"any":0.01
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0172,
-"any":0.0172
+"team_1":0.0157,
+"any":0.0157
 },
 "mip":0.0001
 },
@@ -111,7 +111,7 @@
 "returning":true,
 "percentiles":{
 "ts":96,
-"usage100":33,
+"usage100":34,
 "ft_pct":25,
 "fg3a_rate":6,
 "fta_rate":96,
@@ -185,7 +185,7 @@
 "id":"4278049",
 "name":"Daniel Gafford",
 "season":2026,
-"similarity":61,
+"similarity":59,
 "seasons":[
 {
 "season":2025,
@@ -205,7 +205,7 @@
 "id":"3064559",
 "name":"Damian Jones",
 "season":2022,
-"similarity":57,
+"similarity":55,
 "seasons":[
 {
 "season":2021,
@@ -229,7 +229,7 @@
 "id":"3906665",
 "name":"Brandon Clarke",
 "season":2023,
-"similarity":50,
+"similarity":48,
 "seasons":[
 {
 "season":2022,
@@ -257,7 +257,7 @@
 "id":"4277848",
 "name":"Marvin Bagley III",
 "season":2026,
-"similarity":40,
+"similarity":37,
 "seasons":[
 {
 "season":2025,
@@ -269,7 +269,7 @@
 },
 {
 "season":2027,
-"war":0.3
+"war":0.4
 }
 ]
 },
@@ -277,7 +277,7 @@
 "id":"2991055",
 "name":"Montrezl Harrell",
 "season":2022,
-"similarity":38,
+"similarity":36,
 "seasons":[
 {
 "season":2021,
@@ -297,7 +297,7 @@
 "id":"2993370",
 "name":"Richaun Holmes",
 "season":2020,
-"similarity":36,
+"similarity":34,
 "seasons":[
 {
 "season":2019,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
+"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
-"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
+"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"3062679",
@@ -59,35 +59,35 @@
 "war":1.4,
 "proj_war":[
 1.4,
-3.7,
-6.9
+3.8,
+7.0
 ],
 "proj_gp":[
-44,
+45,
 67,
 76
 ],
-"proj_ppg":9.4,
+"proj_ppg":9.3,
 "min":720,
 "games_left":54,
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.5814,
+"p65":0.5924,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0005,
-"team_2":0.0023,
-"team_3":0.0052,
-"any":0.008
+"team_1":0.0003,
+"team_2":0.0019,
+"team_3":0.0043,
+"any":0.0065
 },
-"dpoy":0.0003,
+"dpoy":0.0002,
 "all_def":{
-"team_1":0.0165,
-"team_2":0.0287,
-"any":0.0452
+"team_1":0.0131,
+"team_2":0.0289,
+"any":0.042
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0267,
-"any":0.0267
+"team_1":0.0228,
+"any":0.0228
 },
 "mip":0.0001
 },
@@ -110,14 +110,14 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":8,
-"usage100":11,
-"ft_pct":10,
+"ts":9,
+"usage100":12,
+"ft_pct":11,
 "fg3a_rate":74,
 "fta_rate":13,
 "ast100":80,
 "tov100":33,
-"dreb100":84,
+"dreb100":85,
 "oreb100":17,
 "blk100":11,
 "stl100":80
@@ -185,7 +185,7 @@
 "id":"3964",
 "name":"Patrick Beverley",
 "season":2020,
-"similarity":35,
+"similarity":33,
 "seasons":[
 {
 "season":2019,
@@ -217,7 +217,7 @@
 "id":"2386",
 "name":"Andre Iguodala",
 "season":2016,
-"similarity":31,
+"similarity":29,
 "seasons":[
 {
 "season":2015,
@@ -249,7 +249,7 @@
 "id":"2426",
 "name":"Trevor Ariza",
 "season":2019,
-"similarity":28,
+"similarity":26,
 "seasons":[
 {
 "season":2018,
@@ -277,7 +277,7 @@
 "id":"3033",
 "name":"P.J. Tucker",
 "season":2016,
-"similarity":26,
+"similarity":24,
 "seasons":[
 {
 "season":2015,
@@ -309,7 +309,7 @@
 "id":"4023",
 "name":"Garrett Temple",
 "season":2017,
-"similarity":25,
+"similarity":23,
 "seasons":[
 {
 "season":2016,
@@ -341,7 +341,7 @@
 "id":"3138161",
 "name":"Cody Martin",
 "season":2025,
-"similarity":24,
+"similarity":22,
 "seasons":[
 {
 "season":2024,

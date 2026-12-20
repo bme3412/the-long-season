@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
+"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
-"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
+"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"4065648",
@@ -59,11 +59,11 @@
 "war":3.4,
 "proj_war":[
 5.4,
-8.9,
+9.0,
 12.8
 ],
 "proj_gp":[
-47,
+48,
 69,
 78
 ],
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6493,
+"p65":0.6602,
 "injury":null,
 "awards":{
-"mvp":0.041,
+"mvp":0.0428,
 "all_nba":{
-"team_1":0.4717,
-"team_2":0.1586,
-"team_3":0.0161,
-"any":0.6464
+"team_1":0.4809,
+"team_2":0.1572,
+"team_3":0.0188,
+"any":0.6569
 },
-"dpoy":0.0054,
+"dpoy":0.0057,
 "all_def":{
-"team_1":0.0608,
-"team_2":0.1042,
-"any":0.165
+"team_1":0.0633,
+"team_2":0.0957,
+"any":0.159
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.9496,
-"any":0.9496
+"team_1":0.9488,
+"any":0.9488
 },
-"mip":0.0173
+"mip":0.0147
 },
 "stocks100":2.3,
 "team_drtg":105.6,
@@ -185,7 +185,7 @@
 "id":"1966",
 "name":"LeBron James",
 "season":2016,
-"similarity":34,
+"similarity":32,
 "seasons":[
 {
 "season":2015,
@@ -217,7 +217,7 @@
 "id":"3945274",
 "name":"Luka Doncic",
 "season":2025,
-"similarity":26,
+"similarity":24,
 "seasons":[
 {
 "season":2024,
@@ -241,7 +241,7 @@
 "id":"3983",
 "name":"Tyreke Evans",
 "season":2018,
-"similarity":21,
+"similarity":20,
 "seasons":[
 {
 "season":2017,
@@ -261,7 +261,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2024,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2023,
@@ -289,7 +289,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2020,
-"similarity":19,
+"similarity":17,
 "seasons":[
 {
 "season":2019,
@@ -321,7 +321,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2016,
-"similarity":19,
+"similarity":17,
 "seasons":[
 {
 "season":2015,

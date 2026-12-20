@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
+"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
-"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
+"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"4997536",
@@ -63,7 +63,7 @@
 2.6
 ],
 "proj_gp":[
-47,
+46,
 69,
 78
 ],
@@ -73,8 +73,11 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.0002,
-"injury":null,
+"p65":0.0003,
+"injury":{
+"status":"Day-To-Day",
+"return_date":"2026-12-20"
+},
 "awards":{
 "mvp":0.0,
 "all_nba":{
@@ -110,13 +113,13 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":52,
+"ts":53,
 "usage100":44,
 "ft_pct":31,
-"fg3a_rate":42,
+"fg3a_rate":43,
 "fta_rate":93,
 "ast100":55,
-"tov100":52,
+"tov100":53,
 "dreb100":47,
 "oreb100":73,
 "blk100":45,
@@ -149,7 +152,7 @@
 "id":"4601025",
 "name":"Pelle Larsson",
 "season":2026,
-"similarity":56,
+"similarity":54,
 "seasons":[
 {
 "season":2025,
@@ -169,7 +172,7 @@
 "id":"3554",
 "name":"Omri Casspi",
 "season":2015,
-"similarity":47,
+"similarity":45,
 "seasons":[
 {
 "season":2015,
@@ -197,7 +200,7 @@
 "id":"4278594",
 "name":"Naji Marshall",
 "season":2023,
-"similarity":44,
+"similarity":42,
 "seasons":[
 {
 "season":2022,
@@ -221,7 +224,7 @@
 },
 {
 "season":2027,
-"war":0.4
+"war":0.5
 }
 ]
 },
@@ -229,7 +232,7 @@
 "id":"4397014",
 "name":"Quentin Grimes",
 "season":2026,
-"similarity":42,
+"similarity":39,
 "seasons":[
 {
 "season":2025,
@@ -241,7 +244,7 @@
 },
 {
 "season":2027,
-"war":0.4
+"war":0.6
 }
 ]
 },
@@ -249,7 +252,7 @@
 "id":"4683021",
 "name":"Deni Avdija",
 "season":2024,
-"similarity":41,
+"similarity":38,
 "seasons":[
 {
 "season":2023,
@@ -277,7 +280,7 @@
 "id":"4397227",
 "name":"Vince Williams Jr.",
 "season":2024,
-"similarity":40,
+"similarity":38,
 "seasons":[
 {
 "season":2023,

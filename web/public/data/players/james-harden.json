@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
+"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
-"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
+"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"3992",
@@ -58,12 +58,12 @@
 "impact_season":0.6,
 "war":1.9,
 "proj_war":[
-2.1,
-4.7,
+2.2,
+4.8,
 8.1
 ],
 "proj_gp":[
-48,
+49,
 70,
 79
 ],
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6794,
+"p65":0.6888,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0004,
 "all_nba":{
-"team_1":0.005,
-"team_2":0.0307,
-"team_3":0.058,
-"any":0.0937
+"team_1":0.0057,
+"team_2":0.0268,
+"team_3":0.0581,
+"any":0.0906
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0037,
-"team_2":0.0075,
-"any":0.0112
+"team_1":0.0038,
+"team_2":0.0068,
+"any":0.0106
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1412,
-"any":0.1412
+"team_1":0.141,
+"any":0.141
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":1.9,
 "team_drtg":116.2,
@@ -203,7 +203,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2020,
-"similarity":28,
+"similarity":26,
 "seasons":[
 {
 "season":2019,
@@ -231,7 +231,7 @@
 "id":"272",
 "name":"Manu Ginobili",
 "season":2015,
-"similarity":20,
+"similarity":18,
 "seasons":[
 {
 "season":2015,
@@ -255,7 +255,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2021,
-"similarity":16,
+"similarity":14,
 "seasons":[
 {
 "season":2020,
@@ -287,7 +287,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2024,
-"similarity":15,
+"similarity":14,
 "seasons":[
 {
 "season":2023,
@@ -303,7 +303,7 @@
 },
 {
 "season":2027,
-"war":1.9
+"war":2.0
 }
 ]
 },
@@ -311,7 +311,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2020,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2019,
@@ -335,7 +335,7 @@
 "id":"3995",
 "name":"Jrue Holiday",
 "season":2026,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2025,

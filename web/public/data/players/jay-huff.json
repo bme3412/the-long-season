@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
+"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
-"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
+"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"4065731",
@@ -63,7 +63,7 @@
 2.6
 ],
 "proj_gp":[
-44,
+43,
 63,
 75
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0001,
-"any":0.0001
+"team_1":0.0002,
+"any":0.0002
 },
 "mip":0.0
 },
@@ -110,13 +110,13 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":86,
+"ts":87,
 "usage100":41,
 "ft_pct":59,
 "fg3a_rate":70,
-"fta_rate":34,
+"fta_rate":35,
 "ast100":8,
-"tov100":23,
+"tov100":24,
 "dreb100":72,
 "oreb100":36,
 "blk100":85,
@@ -161,7 +161,7 @@
 "id":"2960236",
 "name":"Maxi Kleber",
 "season":2020,
-"similarity":37,
+"similarity":35,
 "seasons":[
 {
 "season":2019,
@@ -193,7 +193,7 @@
 "id":"3448",
 "name":"Brook Lopez",
 "season":2021,
-"similarity":28,
+"similarity":26,
 "seasons":[
 {
 "season":2020,
@@ -225,7 +225,7 @@
 "id":"6605",
 "name":"Meyers Leonard",
 "season":2020,
-"similarity":23,
+"similarity":21,
 "seasons":[
 {
 "season":2019,
@@ -249,7 +249,7 @@
 "id":"3146557",
 "name":"Jock Landale",
 "season":2026,
-"similarity":21,
+"similarity":19,
 "seasons":[
 {
 "season":2025,
@@ -261,7 +261,7 @@
 },
 {
 "season":2027,
-"war":0.1
+"war":0.2
 }
 ]
 },
@@ -269,7 +269,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2024,
-"similarity":21,
+"similarity":19,
 "seasons":[
 {
 "season":2023,
@@ -293,7 +293,7 @@
 "id":"3439",
 "name":"Serge Ibaka",
 "season":2018,
-"similarity":21,
+"similarity":19,
 "seasons":[
 {
 "season":2017,

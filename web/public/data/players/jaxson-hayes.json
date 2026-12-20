@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
+"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
-"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
+"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"4397077",
@@ -60,7 +60,7 @@
 "proj_war":[
 -0.1,
 1.7,
-4.0
+4.1
 ],
 "proj_gp":[
 47,
@@ -73,7 +73,7 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.0053,
+"p65":0.0052,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -86,8 +86,8 @@
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0,
-"team_2":0.0,
-"any":0.0
+"team_2":0.0002,
+"any":0.0002
 },
 "roy":0.0,
 "all_rookie":{
@@ -112,13 +112,13 @@
 "percentiles":{
 "ts":98,
 "usage100":19,
-"ft_pct":29,
-"fg3a_rate":4,
+"ft_pct":28,
+"fg3a_rate":3,
 "fta_rate":98,
 "ast100":31,
-"tov100":50,
+"tov100":49,
 "dreb100":84,
-"oreb100":82,
+"oreb100":83,
 "blk100":90,
 "stl100":44
 },
@@ -173,7 +173,7 @@
 "id":"3064559",
 "name":"Damian Jones",
 "season":2022,
-"similarity":58,
+"similarity":56,
 "seasons":[
 {
 "season":2021,
@@ -197,7 +197,7 @@
 "id":"4278049",
 "name":"Daniel Gafford",
 "season":2026,
-"similarity":53,
+"similarity":51,
 "seasons":[
 {
 "season":2025,
@@ -217,7 +217,7 @@
 "id":"3032976",
 "name":"Rudy Gobert",
 "season":2023,
-"similarity":29,
+"similarity":27,
 "seasons":[
 {
 "season":2022,
@@ -249,7 +249,7 @@
 "id":"4017837",
 "name":"Ivica Zubac",
 "season":2022,
-"similarity":28,
+"similarity":26,
 "seasons":[
 {
 "season":2021,
@@ -281,7 +281,7 @@
 "id":"2596107",
 "name":"Alex Len",
 "season":2018,
-"similarity":22,
+"similarity":20,
 "seasons":[
 {
 "season":2017,
@@ -313,7 +313,7 @@
 "id":"4433249",
 "name":"Moussa Diabate",
 "season":2026,
-"similarity":21,
+"similarity":19,
 "seasons":[
 {
 "season":2025,
@@ -325,7 +325,7 @@
 },
 {
 "season":2027,
-"war":1.0
+"war":0.9
 }
 ]
 }

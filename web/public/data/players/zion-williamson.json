@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
+"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
-"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
+"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"4395628",
@@ -60,7 +60,7 @@
 "proj_war":[
 0.9,
 3.4,
-6.6
+6.7
 ],
 "proj_gp":[
 48,
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6547,
+"p65":0.6634,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0022,
-"team_2":0.017,
-"team_3":0.0344,
-"any":0.0536
+"team_1":0.0029,
+"team_2":0.0142,
+"team_3":0.0363,
+"any":0.0534
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0152,
-"team_2":0.0293,
-"any":0.0445
+"team_1":0.0148,
+"team_2":0.0276,
+"any":0.0424
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1302,
-"any":0.1302
+"team_1":0.1272,
+"any":0.1272
 },
-"mip":0.0241
+"mip":0.0201
 },
 "stocks100":3.3,
 "team_drtg":115.7,
@@ -110,13 +110,13 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":90,
+"ts":91,
 "usage100":83,
 "ft_pct":39,
 "fg3a_rate":9,
 "fta_rate":97,
-"ast100":51,
-"tov100":66,
+"ast100":50,
+"tov100":67,
 "dreb100":32,
 "oreb100":75,
 "blk100":67,
@@ -167,7 +167,7 @@
 "id":"2991055",
 "name":"Montrezl Harrell",
 "season":2019,
-"similarity":21,
+"similarity":19,
 "seasons":[
 {
 "season":2018,
@@ -199,7 +199,7 @@
 "id":"4066328",
 "name":"Jarrett Allen",
 "season":2026,
-"similarity":16,
+"similarity":14,
 "seasons":[
 {
 "season":2025,
@@ -219,7 +219,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2023,
-"similarity":15,
+"similarity":13,
 "seasons":[
 {
 "season":2022,
@@ -251,7 +251,7 @@
 "id":"4066261",
 "name":"Bam Adebayo",
 "season":2022,
-"similarity":15,
+"similarity":13,
 "seasons":[
 {
 "season":2021,
@@ -283,7 +283,7 @@
 "id":"3978",
 "name":"DeMar DeRozan",
 "season":2016,
-"similarity":14,
+"similarity":12,
 "seasons":[
 {
 "season":2015,
@@ -315,7 +315,7 @@
 "id":"4396818",
 "name":"Jordan Miller",
 "season":2026,
-"similarity":14,
+"similarity":12,
 "seasons":[
 {
 "season":2025,

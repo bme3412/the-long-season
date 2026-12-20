@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
+"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
-"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
+"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"4683778",
@@ -60,34 +60,34 @@
 "proj_war":[
 -1.6,
 1.0,
-3.8
+3.9
 ],
 "proj_gp":[
-59,
-76,
+60,
+77,
 82
 ],
-"proj_ppg":15.4,
+"proj_ppg":15.3,
 "min":771,
 "games_left":55,
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8261,
+"p65":0.8325,
 "injury":null,
 "awards":{
 "mvp":0.0001,
 "all_nba":{
-"team_1":0.0003,
-"team_2":0.0035,
+"team_1":0.0005,
+"team_2":0.0037,
 "team_3":0.0098,
-"any":0.0136
+"any":0.014
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0041,
-"team_2":0.0091,
-"any":0.0132
+"team_1":0.0038,
+"team_2":0.0092,
+"any":0.013
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0397,
-"any":0.0397
+"team_1":0.0416,
+"any":0.0416
 },
-"mip":0.022
+"mip":0.0205
 },
 "stocks100":1.7,
 "team_drtg":110.7,
@@ -110,16 +110,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":34,
+"ts":33,
 "usage100":73,
 "ft_pct":58,
 "fg3a_rate":69,
-"fta_rate":24,
+"fta_rate":25,
 "ast100":21,
 "tov100":29,
 "dreb100":19,
 "oreb100":10,
-"blk100":23,
+"blk100":22,
 "stl100":37
 },
 "team_name":"Thunder",
@@ -143,7 +143,7 @@
 "id":"3907822",
 "name":"Malik Beasley",
 "season":2020,
-"similarity":85,
+"similarity":84,
 "seasons":[
 {
 "season":2019,
@@ -175,7 +175,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2017,
-"similarity":66,
+"similarity":64,
 "seasons":[
 {
 "season":2016,
@@ -203,7 +203,7 @@
 "id":"4277890",
 "name":"Lonnie Walker IV",
 "season":2022,
-"similarity":64,
+"similarity":62,
 "seasons":[
 {
 "season":2021,
@@ -231,7 +231,7 @@
 "id":"2578213",
 "name":"Ben McLemore",
 "season":2015,
-"similarity":62,
+"similarity":61,
 "seasons":[
 {
 "season":2015,
@@ -259,7 +259,7 @@
 "id":"4065651",
 "name":"Frank Jackson",
 "season":2022,
-"similarity":61,
+"similarity":59,
 "seasons":[
 {
 "season":2021,
@@ -279,7 +279,7 @@
 "id":"4277843",
 "name":"Gary Trent Jr.",
 "season":2021,
-"similarity":60,
+"similarity":58,
 "seasons":[
 {
 "season":2020,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
+"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
-"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
+"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"4396907",
@@ -58,7 +58,7 @@
 "impact_season":-3.4,
 "war":0.2,
 "proj_war":[
--2.1,
+-2.2,
 0.6,
 3.5
 ],
@@ -67,27 +67,27 @@
 77,
 82
 ],
-"proj_ppg":19.4,
+"proj_ppg":19.3,
 "min":832,
 "games_left":56,
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8389,
+"p65":0.8446,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0023,
-"team_3":0.0056,
-"any":0.0081
+"team_1":0.0003,
+"team_2":0.0014,
+"team_3":0.0055,
+"any":0.0072
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0028,
-"team_2":0.004,
-"any":0.0068
+"team_1":0.0027,
+"team_2":0.0061,
+"any":0.0088
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0318,
-"any":0.0318
+"team_1":0.0304,
+"any":0.0304
 },
-"mip":0.0016
+"mip":0.0012
 },
 "stocks100":1.4,
 "team_drtg":113.9,
@@ -111,10 +111,10 @@
 "returning":true,
 "percentiles":{
 "ts":59,
-"usage100":89,
-"ft_pct":72,
+"usage100":88,
+"ft_pct":71,
 "fg3a_rate":40,
-"fta_rate":46,
+"fta_rate":45,
 "ast100":93,
 "tov100":99,
 "dreb100":2,
@@ -173,7 +173,7 @@
 "id":"4277811",
 "name":"Collin Sexton",
 "season":2025,
-"similarity":31,
+"similarity":28,
 "seasons":[
 {
 "season":2024,
@@ -197,7 +197,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2023,
-"similarity":22,
+"similarity":20,
 "seasons":[
 {
 "season":2022,
@@ -229,7 +229,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2017,
-"similarity":22,
+"similarity":20,
 "seasons":[
 {
 "season":2016,
@@ -261,7 +261,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2022,
-"similarity":21,
+"similarity":19,
 "seasons":[
 {
 "season":2021,
@@ -293,7 +293,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2026,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2025,
@@ -305,7 +305,7 @@
 },
 {
 "season":2027,
-"war":0.4
+"war":0.6
 }
 ]
 },
@@ -313,7 +313,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2017,
-"similarity":15,
+"similarity":13,
 "seasons":[
 {
 "season":2016,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
+"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
-"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
+"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"4278562",
@@ -63,17 +63,17 @@
 5.9
 ],
 "proj_gp":[
-39,
+40,
 64,
 75
 ],
-"proj_ppg":10.4,
+"proj_ppg":10.3,
 "min":530,
 "games_left":55,
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.3519,
+"p65":0.3505,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-20"
@@ -81,16 +81,16 @@
 "awards":{
 "mvp":0.0001,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0008,
-"team_3":0.0027,
-"any":0.0036
+"team_1":0.0003,
+"team_2":0.0013,
+"team_3":0.0029,
+"any":0.0045
 },
-"dpoy":0.0013,
+"dpoy":0.0009,
 "all_def":{
-"team_1":0.0134,
-"team_2":0.0261,
-"any":0.0395
+"team_1":0.0126,
+"team_2":0.0282,
+"any":0.0408
 },
 "roy":0.0,
 "all_rookie":{
@@ -98,12 +98,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0097,
+"smoy":0.0075,
 "all_star":{
-"team_1":0.0113,
-"any":0.0113
+"team_1":0.0129,
+"any":0.0129
 },
-"mip":0.0
+"mip":0.0003
 },
 "stocks100":4.3,
 "team_drtg":108.4,
@@ -113,17 +113,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":74,
-"usage100":49,
+"ts":73,
+"usage100":50,
 "ft_pct":23,
 "fg3a_rate":10,
-"fta_rate":60,
+"fta_rate":59,
 "ast100":46,
 "tov100":57,
 "dreb100":77,
 "oreb100":92,
 "blk100":85,
-"stl100":92
+"stl100":93
 },
 "team_name":"Pistons",
 "team_color":"#C8102E",
@@ -170,7 +170,7 @@
 "id":"2534781",
 "name":"Gorgui Dieng",
 "season":2019,
-"similarity":62,
+"similarity":61,
 "seasons":[
 {
 "season":2018,
@@ -202,7 +202,7 @@
 "id":"4260",
 "name":"Greg Monroe",
 "season":2017,
-"similarity":41,
+"similarity":38,
 "seasons":[
 {
 "season":2016,
@@ -226,7 +226,7 @@
 "id":"3134908",
 "name":"Jakob Poeltl",
 "season":2025,
-"similarity":31,
+"similarity":29,
 "seasons":[
 {
 "season":2024,
@@ -250,7 +250,7 @@
 "id":"2991235",
 "name":"Steven Adams",
 "season":2019,
-"similarity":31,
+"similarity":28,
 "seasons":[
 {
 "season":2018,
@@ -282,7 +282,7 @@
 "id":"3906665",
 "name":"Brandon Clarke",
 "season":2025,
-"similarity":29,
+"similarity":27,
 "seasons":[
 {
 "season":2024,
@@ -302,7 +302,7 @@
 "id":"3015",
 "name":"Paul Millsap",
 "season":2015,
-"similarity":29,
+"similarity":26,
 "seasons":[
 {
 "season":2015,

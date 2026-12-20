@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
+"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
-"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
+"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"4702177",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0003,
-"any":0.0003
+"team_1":0.0009,
+"any":0.0009
 },
 "mip":0.0
 },
@@ -114,10 +114,10 @@
 "usage100":5,
 "ft_pct":24,
 "fg3a_rate":93,
-"fta_rate":22,
+"fta_rate":21,
 "ast100":46,
-"tov100":9,
-"dreb100":9,
+"tov100":10,
+"dreb100":10,
 "oreb100":15,
 "blk100":67,
 "stl100":75
@@ -155,7 +155,7 @@
 "id":"6468",
 "name":"Iman Shumpert",
 "season":2019,
-"similarity":50,
+"similarity":48,
 "seasons":[
 {
 "season":2018,
@@ -179,7 +179,7 @@
 "id":"4397020",
 "name":"Luguentz Dort",
 "season":2026,
-"similarity":38,
+"similarity":36,
 "seasons":[
 {
 "season":2025,
@@ -199,7 +199,7 @@
 "id":"3062679",
 "name":"Josh Hart",
 "season":2019,
-"similarity":31,
+"similarity":29,
 "seasons":[
 {
 "season":2018,
@@ -231,7 +231,7 @@
 "id":"3133626",
 "name":"Kenrich Williams",
 "season":2019,
-"similarity":29,
+"similarity":26,
 "seasons":[
 {
 "season":2019,
@@ -259,7 +259,7 @@
 "id":"2488958",
 "name":"Solomon Hill",
 "season":2021,
-"similarity":27,
+"similarity":24,
 "seasons":[
 {
 "season":2020,
@@ -279,7 +279,7 @@
 "id":"4277813",
 "name":"Herbert Jones",
 "season":2026,
-"similarity":26,
+"similarity":24,
 "seasons":[
 {
 "season":2025,

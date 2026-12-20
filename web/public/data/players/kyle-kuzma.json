@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
+"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
-"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
+"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"3134907",
@@ -59,11 +59,11 @@
 "war":-0.3,
 "proj_war":[
 -3.2,
--0.7,
+-0.6,
 1.7
 ],
 "proj_gp":[
-47,
+46,
 67,
 76
 ],
@@ -73,7 +73,7 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.4909,
+"p65":0.4864,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -86,8 +86,8 @@
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0003,
-"team_2":0.0008,
-"any":0.0011
+"team_2":0.0005,
+"any":0.0008
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0013,
-"any":0.0013
+"team_1":0.0012,
+"any":0.0012
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":1.9,
 "team_drtg":119.0,
@@ -114,11 +114,11 @@
 "usage100":62,
 "ft_pct":3,
 "fg3a_rate":54,
-"fta_rate":51,
+"fta_rate":50,
 "ast100":46,
 "tov100":46,
 "dreb100":64,
-"oreb100":44,
+"oreb100":45,
 "blk100":52,
 "stl100":15
 },
@@ -185,7 +185,7 @@
 "id":"6461",
 "name":"Markieff Morris",
 "season":2020,
-"similarity":75,
+"similarity":73,
 "seasons":[
 {
 "season":2019,
@@ -217,7 +217,7 @@
 "id":"4249",
 "name":"Gordon Hayward",
 "season":2022,
-"similarity":59,
+"similarity":57,
 "seasons":[
 {
 "season":2021,
@@ -241,7 +241,7 @@
 "id":"3005",
 "name":"Rudy Gay",
 "season":2020,
-"similarity":56,
+"similarity":54,
 "seasons":[
 {
 "season":2019,
@@ -269,7 +269,7 @@
 "id":"6462",
 "name":"Marcus Morris Sr.",
 "season":2020,
-"similarity":56,
+"similarity":54,
 "seasons":[
 {
 "season":2019,
@@ -301,7 +301,7 @@
 "id":"2579321",
 "name":"James Ennis III",
 "season":2020,
-"similarity":53,
+"similarity":51,
 "seasons":[
 {
 "season":2019,
@@ -325,7 +325,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2024,
-"similarity":51,
+"similarity":49,
 "seasons":[
 {
 "season":2023,

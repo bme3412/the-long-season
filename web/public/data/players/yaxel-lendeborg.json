@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
+"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
-"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
+"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"5175737",
@@ -58,8 +58,8 @@
 "impact_season":-2.1,
 "war":0.1,
 "proj_war":[
--2.6,
-0.2,
+-2.5,
+0.3,
 3.1
 ],
 "proj_gp":[
@@ -73,32 +73,32 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8433,
+"p65":0.8481,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0009,
-"team_2":0.005,
-"team_3":0.0108,
-"any":0.0167
+"team_1":0.0008,
+"team_2":0.0033,
+"team_3":0.0107,
+"any":0.0148
 },
 "dpoy":0.0001,
 "all_def":{
-"team_1":0.0078,
-"team_2":0.0195,
-"any":0.0273
+"team_1":0.009,
+"team_2":0.0159,
+"any":0.0249
 },
-"roy":0.1356,
+"roy":0.1378,
 "all_rookie":{
-"team_1":0.7471,
-"team_2":0.2087,
-"any":0.9558
+"team_1":0.7425,
+"team_2":0.2095,
+"any":0.952
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0557,
-"any":0.0557
+"team_1":0.0517,
+"any":0.0517
 },
 "mip":0.0
 },
@@ -110,15 +110,15 @@
 "rookie":true,
 "returning":false,
 "percentiles":{
-"ts":41,
+"ts":40,
 "usage100":86,
-"ft_pct":35,
+"ft_pct":36,
 "fg3a_rate":28,
-"fta_rate":73,
+"fta_rate":72,
 "ast100":69,
 "tov100":92,
 "dreb100":68,
-"oreb100":82,
+"oreb100":83,
 "blk100":65,
 "stl100":44
 },
@@ -130,7 +130,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2020,
-"similarity":46,
+"similarity":44,
 "seasons":[
 {
 "season":2019,
@@ -162,7 +162,7 @@
 "id":"4066650",
 "name":"Zach Collins",
 "season":2023,
-"similarity":46,
+"similarity":44,
 "seasons":[
 {
 "season":2022,
@@ -186,7 +186,7 @@
 },
 {
 "season":2027,
-"war":-0.2
+"war":-0.3
 }
 ]
 },
@@ -194,7 +194,7 @@
 "id":"3056600",
 "name":"Jabari Parker",
 "season":2019,
-"similarity":45,
+"similarity":43,
 "seasons":[
 {
 "season":2018,
@@ -222,7 +222,7 @@
 "id":"5174563",
 "name":"Kyshawn George",
 "season":2026,
-"similarity":43,
+"similarity":41,
 "seasons":[
 {
 "season":2025,
@@ -242,7 +242,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2021,
-"similarity":40,
+"similarity":38,
 "seasons":[
 {
 "season":2020,
@@ -274,7 +274,7 @@
 "id":"4395625",
 "name":"RJ Barrett",
 "season":2025,
-"similarity":36,
+"similarity":34,
 "seasons":[
 {
 "season":2024,

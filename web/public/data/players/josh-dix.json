@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
+"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
-"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
+"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"5105800",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 11,
-28,
+27,
 53
 ],
 "proj_ppg":4.2,
@@ -89,11 +89,11 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0002,
+"roy":0.0001,
 "all_rookie":{
-"team_1":0.0008,
-"team_2":0.0059,
-"any":0.0067
+"team_1":0.001,
+"team_2":0.0049,
+"any":0.0059
 },
 "smoy":0.0,
 "all_star":{
@@ -119,7 +119,7 @@
 "dreb100":2,
 "oreb100":58,
 "blk100":11,
-"stl100":5
+"stl100":6
 },
 "team_name":"Thunder",
 "team_color":"#007AC1",

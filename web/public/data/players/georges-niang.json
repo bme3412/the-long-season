@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
+"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
-"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
+"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"2990969",
@@ -58,12 +58,12 @@
 "impact_season":-5.0,
 "war":-0.3,
 "proj_war":[
--2.7,
+-2.6,
 -0.7,
 1.0
 ],
 "proj_gp":[
-56,
+55,
 75,
 82
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0003,
-"any":0.0003
+"team_1":0.0006,
+"any":0.0006
 },
 "mip":0.0
 },
@@ -111,14 +111,14 @@
 "returning":false,
 "percentiles":{
 "ts":4,
-"usage100":46,
+"usage100":45,
 "ft_pct":15,
 "fg3a_rate":80,
 "fta_rate":5,
-"ast100":33,
-"tov100":50,
-"dreb100":34,
-"oreb100":50,
+"ast100":32,
+"tov100":49,
+"dreb100":33,
+"oreb100":49,
 "blk100":11,
 "stl100":15
 },
@@ -185,7 +185,7 @@
 "id":"3003",
 "name":"Randy Foye",
 "season":2016,
-"similarity":33,
+"similarity":31,
 "seasons":[
 {
 "season":2015,
@@ -205,7 +205,7 @@
 "id":"1007",
 "name":"Joe Johnson",
 "season":2018,
-"similarity":30,
+"similarity":28,
 "seasons":[
 {
 "season":2017,
@@ -225,7 +225,7 @@
 "id":"6619",
 "name":"Terrence Ross",
 "season":2022,
-"similarity":21,
+"similarity":19,
 "seasons":[
 {
 "season":2021,
@@ -245,7 +245,7 @@
 "id":"4240",
 "name":"Avery Bradley",
 "season":2019,
-"similarity":19,
+"similarity":17,
 "seasons":[
 {
 "season":2018,
@@ -273,7 +273,7 @@
 "id":"3033",
 "name":"P.J. Tucker",
 "season":2021,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2020,
@@ -305,7 +305,7 @@
 "id":"4023",
 "name":"Garrett Temple",
 "season":2021,
-"similarity":17,
+"similarity":15,
 "seasons":[
 {
 "season":2020,

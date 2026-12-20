@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
+"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
-"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
+"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"4903027",
@@ -58,9 +58,9 @@
 "impact_season":3.8,
 "war":1.8,
 "proj_war":[
-2.0,
+1.9,
 4.5,
-7.6
+7.5
 ],
 "proj_gp":[
 59,
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8375,
+"p65":0.8373,
 "injury":null,
 "awards":{
-"mvp":0.0007,
+"mvp":0.0004,
 "all_nba":{
-"team_1":0.0051,
-"team_2":0.0247,
-"team_3":0.0493,
-"any":0.0791
+"team_1":0.0047,
+"team_2":0.0234,
+"team_3":0.0515,
+"any":0.0796
 },
-"dpoy":0.0007,
+"dpoy":0.0006,
 "all_def":{
-"team_1":0.0191,
-"team_2":0.0328,
-"any":0.0519
+"team_1":0.0177,
+"team_2":0.033,
+"any":0.0507
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1828,
-"any":0.1828
+"team_1":0.1741,
+"any":0.1741
 },
-"mip":0.0287
+"mip":0.0238
 },
 "stocks100":2.8,
 "team_drtg":109.8,
@@ -111,12 +111,12 @@
 "returning":true,
 "percentiles":{
 "ts":62,
-"usage100":81,
-"ft_pct":64,
-"fg3a_rate":49,
-"fta_rate":33,
-"ast100":63,
-"tov100":78,
+"usage100":80,
+"ft_pct":63,
+"fg3a_rate":50,
+"fta_rate":34,
+"ast100":64,
+"tov100":79,
 "dreb100":94,
 "oreb100":65,
 "blk100":52,
@@ -137,7 +137,7 @@
 "id":"4065648",
 "name":"Jayson Tatum",
 "season":2020,
-"similarity":33,
+"similarity":30,
 "seasons":[
 {
 "season":2019,
@@ -169,7 +169,7 @@
 "id":"4593803",
 "name":"Jalen Williams",
 "season":2025,
-"similarity":30,
+"similarity":27,
 "seasons":[
 {
 "season":2024,
@@ -193,7 +193,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2025,
-"similarity":28,
+"similarity":26,
 "seasons":[
 {
 "season":2024,
@@ -209,7 +209,7 @@
 },
 {
 "season":2027,
-"war":1.8
+"war":2.0
 }
 ]
 },
@@ -217,7 +217,7 @@
 "id":"4397688",
 "name":"Trey Murphy III",
 "season":2026,
-"similarity":23,
+"similarity":21,
 "seasons":[
 {
 "season":2025,
@@ -237,7 +237,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2017,
-"similarity":20,
+"similarity":18,
 "seasons":[
 {
 "season":2016,
@@ -269,7 +269,7 @@
 "id":"4594268",
 "name":"Anthony Edwards",
 "season":2025,
-"similarity":19,
+"similarity":17,
 "seasons":[
 {
 "season":2024,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
+"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
-"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
+"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"3202",
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8494,
+"p65":0.849,
 "injury":null,
 "awards":{
 "mvp":0.0034,
 "all_nba":{
-"team_1":0.0879,
-"team_2":0.2566,
-"team_3":0.2306,
+"team_1":0.0886,
+"team_2":0.2527,
+"team_3":0.2338,
 "any":0.5751
 },
-"dpoy":0.0,
+"dpoy":0.0004,
 "all_def":{
-"team_1":0.0129,
-"team_2":0.0218,
-"any":0.0347
+"team_1":0.0128,
+"team_2":0.0261,
+"any":0.0389
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.6611,
-"any":0.6611
+"team_1":0.6528,
+"any":0.6528
 },
 "mip":0.0
 },
@@ -112,15 +112,15 @@
 "percentiles":{
 "ts":89,
 "usage100":82,
-"ft_pct":85,
+"ft_pct":86,
 "fg3a_rate":21,
 "fta_rate":94,
 "ast100":65,
 "tov100":74,
 "dreb100":66,
 "oreb100":0,
-"blk100":61,
-"stl100":5
+"blk100":62,
+"stl100":6
 },
 "team_name":"Rockets",
 "team_color":"#CE1141",
@@ -197,7 +197,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2023,
-"similarity":7,
+"similarity":6,
 "seasons":[
 {
 "season":2022,
@@ -217,7 +217,7 @@
 "id":"3978",
 "name":"DeMar DeRozan",
 "season":2024,
-"similarity":7,
+"similarity":6,
 "seasons":[
 {
 "season":2023,
@@ -237,7 +237,7 @@
 },
 {
 "season":2027,
-"war":-0.5
+"war":-0.4
 }
 ]
 },
@@ -245,7 +245,7 @@
 "id":"662",
 "name":"Paul Pierce",
 "season":2015,
-"similarity":6,
+"similarity":5,
 "seasons":[
 {
 "season":2015,
@@ -265,7 +265,7 @@
 "id":"1966",
 "name":"LeBron James",
 "season":2026,
-"similarity":5,
+"similarity":4,
 "seasons":[
 {
 "season":2025,
@@ -285,7 +285,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2026,
-"similarity":4,
+"similarity":3,
 "seasons":[
 {
 "season":2025,
@@ -305,7 +305,7 @@
 "id":"609",
 "name":"Dirk Nowitzki",
 "season":2015,
-"similarity":4,
+"similarity":3,
 "seasons":[
 {
 "season":2015,

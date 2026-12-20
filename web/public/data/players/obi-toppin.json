@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
+"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
-"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
+"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"4278355",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0037,
-"any":0.0037
+"team_1":0.0031,
+"any":0.0031
 },
 "mip":0.0
 },
@@ -110,12 +110,12 @@
 "rookie":false,
 "returning":false,
 "percentiles":{
-"ts":78,
-"usage100":64,
+"ts":77,
+"usage100":65,
 "ft_pct":52,
 "fg3a_rate":66,
-"fta_rate":32,
-"ast100":33,
+"fta_rate":31,
+"ast100":32,
 "tov100":36,
 "dreb100":72,
 "oreb100":30,
@@ -167,7 +167,7 @@
 "id":"4278104",
 "name":"Michael Porter Jr.",
 "season":2025,
-"similarity":76,
+"similarity":75,
 "seasons":[
 {
 "season":2024,
@@ -191,7 +191,7 @@
 "id":"6466",
 "name":"Chandler Parsons",
 "season":2016,
-"similarity":58,
+"similarity":56,
 "seasons":[
 {
 "season":2015,
@@ -223,7 +223,7 @@
 "id":"6462",
 "name":"Marcus Morris Sr.",
 "season":2021,
-"similarity":55,
+"similarity":53,
 "seasons":[
 {
 "season":2020,
@@ -251,7 +251,7 @@
 "id":"2528794",
 "name":"Joe Harris",
 "season":2020,
-"similarity":50,
+"similarity":48,
 "seasons":[
 {
 "season":2019,
@@ -283,7 +283,7 @@
 "id":"3412",
 "name":"Ryan Anderson",
 "season":2017,
-"similarity":48,
+"similarity":46,
 "seasons":[
 {
 "season":2017,
@@ -307,7 +307,7 @@
 "id":"6440",
 "name":"Tobias Harris",
 "season":2019,
-"similarity":47,
+"similarity":45,
 "seasons":[
 {
 "season":2018,

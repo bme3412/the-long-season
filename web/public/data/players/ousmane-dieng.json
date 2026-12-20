@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
+"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
-"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
+"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"4997526",
@@ -63,8 +63,8 @@
 1.6
 ],
 "proj_gp":[
-30,
-51,
+31,
+52,
 68
 ],
 "proj_ppg":6.5,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0001,
-"any":0.0001
+"team_1":0.0002,
+"any":0.0002
 },
 "mip":0.0
 },
@@ -111,13 +111,13 @@
 "returning":true,
 "percentiles":{
 "ts":30,
-"usage100":24,
+"usage100":23,
 "ft_pct":5,
 "fg3a_rate":71,
 "fta_rate":50,
 "ast100":84,
 "tov100":29,
-"dreb100":41,
+"dreb100":42,
 "oreb100":36,
 "blk100":56,
 "stl100":20
@@ -155,7 +155,7 @@
 "id":"4997528",
 "name":"Nikola Jovic",
 "season":2025,
-"similarity":37,
+"similarity":34,
 "seasons":[
 {
 "season":2024,
@@ -179,7 +179,7 @@
 "id":"2581177",
 "name":"Rodney Hood",
 "season":2015,
-"similarity":35,
+"similarity":33,
 "seasons":[
 {
 "season":2015,
@@ -207,7 +207,7 @@
 "id":"4066372",
 "name":"Kevin Huerter",
 "season":2020,
-"similarity":34,
+"similarity":32,
 "seasons":[
 {
 "season":2019,
@@ -239,7 +239,7 @@
 "id":"4278594",
 "name":"Naji Marshall",
 "season":2023,
-"similarity":32,
+"similarity":30,
 "seasons":[
 {
 "season":2022,
@@ -263,7 +263,7 @@
 },
 {
 "season":2027,
-"war":0.4
+"war":0.5
 }
 ]
 },
@@ -271,7 +271,7 @@
 "id":"2991043",
 "name":"Caris LeVert",
 "season":2017,
-"similarity":31,
+"similarity":29,
 "seasons":[
 {
 "season":2017,
@@ -299,7 +299,7 @@
 "id":"4278039",
 "name":"Nickeil Alexander-Walker",
 "season":2025,
-"similarity":31,
+"similarity":29,
 "seasons":[
 {
 "season":2024,
@@ -315,7 +315,7 @@
 },
 {
 "season":2027,
-"war":1.7
+"war":1.8
 }
 ]
 }

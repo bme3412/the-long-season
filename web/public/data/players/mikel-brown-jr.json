@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
+"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
-"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
+"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"5101761",
@@ -60,10 +60,10 @@
 "proj_war":[
 -1.9,
 0.5,
-3.2
+3.1
 ],
 "proj_gp":[
-46,
+45,
 68,
 77
 ],
@@ -73,32 +73,32 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.5831,
+"p65":0.5703,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0001,
-"team_3":0.0006,
-"any":0.0007
+"team_2":0.0,
+"team_3":0.0003,
+"any":0.0003
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0012,
-"team_2":0.0009,
-"any":0.0021
+"team_1":0.0002,
+"team_2":0.001,
+"any":0.0012
 },
-"roy":0.0217,
+"roy":0.0174,
 "all_rookie":{
-"team_1":0.3189,
-"team_2":0.374,
-"any":0.6929
+"team_1":0.3194,
+"team_2":0.3709,
+"any":0.6903
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0045,
-"any":0.0045
+"team_1":0.0034,
+"any":0.0034
 },
 "mip":0.0
 },
@@ -110,14 +110,14 @@
 "rookie":true,
 "returning":false,
 "percentiles":{
-"ts":36,
+"ts":35,
 "usage100":84,
-"ft_pct":62,
-"fg3a_rate":67,
+"ft_pct":61,
+"fg3a_rate":68,
 "fta_rate":40,
 "ast100":79,
-"tov100":82,
-"dreb100":13,
+"tov100":83,
+"dreb100":12,
 "oreb100":0,
 "blk100":6,
 "stl100":37
@@ -130,7 +130,7 @@
 "id":"4433627",
 "name":"Keyonte George",
 "season":2025,
-"similarity":60,
+"similarity":58,
 "seasons":[
 {
 "season":2024,
@@ -154,7 +154,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2016,
-"similarity":59,
+"similarity":57,
 "seasons":[
 {
 "season":2015,
@@ -182,7 +182,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2018,
-"similarity":56,
+"similarity":54,
 "seasons":[
 {
 "season":2017,
@@ -210,7 +210,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2021,
-"similarity":52,
+"similarity":49,
 "seasons":[
 {
 "season":2020,
@@ -242,7 +242,7 @@
 "id":"4351851",
 "name":"Anfernee Simons",
 "season":2022,
-"similarity":50,
+"similarity":48,
 "seasons":[
 {
 "season":2021,
@@ -274,7 +274,7 @@
 "id":"4914336",
 "name":"Shaedon Sharpe",
 "season":2025,
-"similarity":49,
+"similarity":47,
 "seasons":[
 {
 "season":2024,

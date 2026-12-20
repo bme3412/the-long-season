@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-19T18:14:20.757611+00:00",
+"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-19__2c90020fd2__6a2507ece9",
-"team_run":"2026-12-19T1812Z__e3e7cfa6ee__8d38fdd9d5"
+"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
+"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"5082206",
@@ -73,7 +73,7 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.1132,
+"p65":0.1163,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -85,20 +85,20 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0,
-"team_2":0.0003,
-"any":0.0003
+"team_1":0.0001,
+"team_2":0.0001,
+"any":0.0002
 },
-"roy":0.0166,
+"roy":0.0154,
 "all_rookie":{
-"team_1":0.3844,
-"team_2":0.3917,
-"any":0.7761
+"team_1":0.3823,
+"team_2":0.3893,
+"any":0.7716
 },
-"smoy":0.0048,
+"smoy":0.0036,
 "all_star":{
-"team_1":0.0037,
-"any":0.0037
+"team_1":0.0044,
+"any":0.0044
 },
 "mip":0.0
 },
@@ -110,15 +110,15 @@
 "rookie":true,
 "returning":false,
 "percentiles":{
-"ts":38,
+"ts":37,
 "usage100":71,
 "ft_pct":40,
 "fg3a_rate":31,
 "fta_rate":70,
 "ast100":65,
-"tov100":50,
+"tov100":49,
 "dreb100":68,
-"oreb100":82,
+"oreb100":83,
 "blk100":11,
 "stl100":80
 },
@@ -130,7 +130,7 @@
 "id":"4709138",
 "name":"Brandin Podziemski",
 "season":2026,
-"similarity":64,
+"similarity":63,
 "seasons":[
 {
 "season":2025,
@@ -150,7 +150,7 @@
 "id":"4432809",
 "name":"Cole Anthony",
 "season":2024,
-"similarity":41,
+"similarity":39,
 "seasons":[
 {
 "season":2023,
@@ -174,7 +174,7 @@
 "id":"4593803",
 "name":"Jalen Williams",
 "season":2023,
-"similarity":41,
+"similarity":39,
 "seasons":[
 {
 "season":2023,
@@ -202,7 +202,7 @@
 "id":"5124612",
 "name":"VJ Edgecombe",
 "season":2026,
-"similarity":40,
+"similarity":38,
 "seasons":[
 {
 "season":2026,
@@ -218,7 +218,7 @@
 "id":"6579",
 "name":"Will Barton",
 "season":2016,
-"similarity":38,
+"similarity":36,
 "seasons":[
 {
 "season":2015,
@@ -250,7 +250,7 @@
 "id":"4900671",
 "name":"Ajay Mitchell",
 "season":2026,
-"similarity":38,
+"similarity":35,
 "seasons":[
 {
 "season":2025,
