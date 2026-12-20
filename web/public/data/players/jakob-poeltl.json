@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
+"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
-"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-20__539b4592a5__6a2507ece9",
+"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"3134908",
@@ -58,12 +58,12 @@
 "impact_season":-1.6,
 "war":0.5,
 "proj_war":[
--1.0,
+-0.9,
 1.2,
 3.9
 ],
 "proj_gp":[
-48,
+49,
 70,
 79
 ],
@@ -73,7 +73,7 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.1047,
+"p65":0.1017,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2026-12-20"
@@ -83,14 +83,14 @@
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0001,
-"team_3":0.0002,
-"any":0.0003
+"team_3":0.0001,
+"any":0.0002
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0012,
-"team_2":0.0019,
-"any":0.0031
+"team_1":0.0013,
+"team_2":0.0035,
+"any":0.0048
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0055,
-"any":0.0055
+"team_1":0.0058,
+"any":0.0058
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":3.7,
 "team_drtg":112.8,
@@ -194,7 +194,7 @@
 "id":"3986",
 "name":"Taj Gibson",
 "season":2019,
-"similarity":34,
+"similarity":35,
 "seasons":[
 {
 "season":2018,
@@ -226,7 +226,7 @@
 "id":"2016",
 "name":"Zaza Pachulia",
 "season":2017,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2016,
@@ -250,7 +250,7 @@
 "id":"2769",
 "name":"Amir Johnson",
 "season":2017,
-"similarity":28,
+"similarity":29,
 "seasons":[
 {
 "season":2016,
@@ -274,7 +274,7 @@
 "id":"2758",
 "name":"Marcin Gortat",
 "season":2016,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2015,
@@ -302,7 +302,7 @@
 "id":"2534781",
 "name":"Gorgui Dieng",
 "season":2019,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2018,
@@ -334,7 +334,7 @@
 "id":"4298",
 "name":"Timofey Mozgov",
 "season":2016,
-"similarity":22,
+"similarity":23,
 "seasons":[
 {
 "season":2015,

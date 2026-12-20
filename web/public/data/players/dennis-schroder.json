@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
+"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
-"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-20__539b4592a5__6a2507ece9",
+"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"3032979",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0004,
-"any":0.0004
+"team_1":0.0001,
+"any":0.0001
 },
 "mip":0.0
 },
@@ -203,7 +203,7 @@
 "id":"6507",
 "name":"Brad Wanamaker",
 "season":2021,
-"similarity":20,
+"similarity":21,
 "seasons":[
 {
 "season":2020,
@@ -239,7 +239,7 @@
 "id":"3102532",
 "name":"Vasilije Micic",
 "season":2024,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2024,
@@ -255,7 +255,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2024,
-"similarity":10,
+"similarity":11,
 "seasons":[
 {
 "season":2023,
@@ -283,7 +283,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2023,
-"similarity":10,
+"similarity":11,
 "seasons":[
 {
 "season":2022,
@@ -307,7 +307,7 @@
 "id":"2579466",
 "name":"Jonathon Simmons",
 "season":2019,
-"similarity":10,
+"similarity":11,
 "seasons":[
 {
 "season":2018,

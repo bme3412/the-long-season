@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
+"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
-"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-20__539b4592a5__6a2507ece9",
+"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"4432165",
@@ -58,14 +58,14 @@
 "impact_season":-2.9,
 "war":0.4,
 "proj_war":[
--1.3,
+-1.4,
 1.0,
-3.8
+3.7
 ],
 "proj_gp":[
 42,
 62,
-73
+72
 ],
 "proj_ppg":12.0,
 "min":546,
@@ -73,21 +73,21 @@
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.4238,
+"p65":0.4212,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0002,
-"team_3":0.002,
-"any":0.0022
+"team_1":0.0001,
+"team_2":0.0006,
+"team_3":0.0022,
+"any":0.0029
 },
-"dpoy":0.0004,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0159,
-"team_2":0.0262,
-"any":0.0421
+"team_1":0.016,
+"team_2":0.0278,
+"any":0.0438
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,7 +100,7 @@
 "team_1":0.0071,
 "any":0.0071
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":3.0,
 "team_drtg":111.0,
@@ -161,7 +161,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2025,
-"similarity":26,
+"similarity":27,
 "seasons":[
 {
 "season":2025,
@@ -181,7 +181,7 @@
 "id":"2991043",
 "name":"Caris LeVert",
 "season":2018,
-"similarity":20,
+"similarity":21,
 "seasons":[
 {
 "season":2017,
@@ -213,7 +213,7 @@
 "id":"2596108",
 "name":"Michael Carter-Williams",
 "season":2016,
-"similarity":20,
+"similarity":21,
 "seasons":[
 {
 "season":2015,
@@ -241,7 +241,7 @@
 "id":"3907497",
 "name":"Dejounte Murray",
 "season":2025,
-"similarity":19,
+"similarity":20,
 "seasons":[
 {
 "season":2024,
@@ -265,7 +265,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2016,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2015,
@@ -297,7 +297,7 @@
 "id":"4065697",
 "name":"Dennis Smith Jr.",
 "season":2019,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2018,

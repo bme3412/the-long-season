@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
+"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
-"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-20__539b4592a5__6a2507ece9",
+"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"3133602",
@@ -59,11 +59,11 @@
 "war":-0.0,
 "proj_war":[
 -2.3,
--0.0,
+-0.1,
 2.2
 ],
 "proj_gp":[
-47,
+46,
 67,
 76
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0007,
-"any":0.0007
+"team_1":0.0004,
+"any":0.0004
 },
 "mip":0.0
 },
@@ -179,7 +179,7 @@
 "id":"6610",
 "name":"Darius Miller",
 "season":2019,
-"similarity":63,
+"similarity":64,
 "seasons":[
 {
 "season":2019,
@@ -195,7 +195,7 @@
 "id":"3899664",
 "name":"Simone Fontecchio",
 "season":2025,
-"similarity":57,
+"similarity":58,
 "seasons":[
 {
 "season":2024,
@@ -219,7 +219,7 @@
 "id":"2990962",
 "name":"Taurean Prince",
 "season":2024,
-"similarity":56,
+"similarity":57,
 "seasons":[
 {
 "season":2023,
@@ -247,7 +247,7 @@
 "id":"2444",
 "name":"JR Smith",
 "season":2018,
-"similarity":56,
+"similarity":57,
 "seasons":[
 {
 "season":2017,
@@ -271,7 +271,7 @@
 "id":"6617",
 "name":"Austin Rivers",
 "season":2022,
-"similarity":52,
+"similarity":53,
 "seasons":[
 {
 "season":2021,
@@ -291,7 +291,7 @@
 "id":"2578185",
 "name":"Dorian Finney-Smith",
 "season":2023,
-"similarity":52,
+"similarity":53,
 "seasons":[
 {
 "season":2022,

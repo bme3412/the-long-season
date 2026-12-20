@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
+"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
-"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-20__539b4592a5__6a2507ece9",
+"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"5082206",
@@ -63,7 +63,7 @@
 4.0
 ],
 "proj_gp":[
-60,
+59,
 77,
 82
 ],
@@ -73,32 +73,32 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.1163,
+"p65":0.1213,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0,
-"any":0.0
+"team_3":0.0002,
+"any":0.0002
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0001,
-"team_2":0.0001,
+"team_1":0.0002,
+"team_2":0.0,
 "any":0.0002
 },
-"roy":0.0154,
+"roy":0.0158,
 "all_rookie":{
-"team_1":0.3823,
-"team_2":0.3893,
-"any":0.7716
+"team_1":0.3746,
+"team_2":0.3931,
+"any":0.7677
 },
-"smoy":0.0036,
+"smoy":0.005,
 "all_star":{
-"team_1":0.0044,
-"any":0.0044
+"team_1":0.003,
+"any":0.003
 },
 "mip":0.0
 },
@@ -150,7 +150,7 @@
 "id":"4432809",
 "name":"Cole Anthony",
 "season":2024,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2023,
@@ -174,7 +174,7 @@
 "id":"4593803",
 "name":"Jalen Williams",
 "season":2023,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2023,
@@ -202,7 +202,7 @@
 "id":"5124612",
 "name":"VJ Edgecombe",
 "season":2026,
-"similarity":38,
+"similarity":39,
 "seasons":[
 {
 "season":2026,
@@ -218,7 +218,7 @@
 "id":"6579",
 "name":"Will Barton",
 "season":2016,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2015,
@@ -250,7 +250,7 @@
 "id":"4900671",
 "name":"Ajay Mitchell",
 "season":2026,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2025,

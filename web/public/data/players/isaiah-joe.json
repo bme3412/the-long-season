@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
+"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
-"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-20__539b4592a5__6a2507ece9",
+"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"4395702",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0638,
-"any":0.0638
+"team_1":0.0596,
+"any":0.0596
 },
 "mip":0.0
 },
@@ -167,7 +167,7 @@
 "id":"3934673",
 "name":"Donte DiVincenzo",
 "season":2024,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2023,
@@ -191,7 +191,7 @@
 "id":"3135045",
 "name":"Grayson Allen",
 "season":2026,
-"similarity":35,
+"similarity":36,
 "seasons":[
 {
 "season":2025,
@@ -211,7 +211,7 @@
 "id":"4032",
 "name":"Wesley Matthews",
 "season":2015,
-"similarity":28,
+"similarity":29,
 "seasons":[
 {
 "season":2015,
@@ -259,7 +259,7 @@
 "id":"4065733",
 "name":"Ty Jerome",
 "season":2025,
-"similarity":20,
+"similarity":21,
 "seasons":[
 {
 "season":2024,
@@ -283,7 +283,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2021,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2020,

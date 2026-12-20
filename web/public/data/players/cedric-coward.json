@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
+"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
-"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-20__539b4592a5__6a2507ece9",
+"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"4903027",
@@ -58,12 +58,12 @@
 "impact_season":3.8,
 "war":1.8,
 "proj_war":[
-1.9,
+2.0,
 4.5,
 7.5
 ],
 "proj_gp":[
-59,
+60,
 76,
 81
 ],
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8373,
+"p65":0.8419,
 "injury":null,
 "awards":{
 "mvp":0.0004,
 "all_nba":{
-"team_1":0.0047,
-"team_2":0.0234,
-"team_3":0.0515,
-"any":0.0796
+"team_1":0.0036,
+"team_2":0.0254,
+"team_3":0.0509,
+"any":0.0799
 },
-"dpoy":0.0006,
+"dpoy":0.0004,
 "all_def":{
-"team_1":0.0177,
-"team_2":0.033,
-"any":0.0507
+"team_1":0.0174,
+"team_2":0.0358,
+"any":0.0532
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1741,
-"any":0.1741
+"team_1":0.1758,
+"any":0.1758
 },
-"mip":0.0238
+"mip":0.0234
 },
 "stocks100":2.8,
 "team_drtg":109.8,
@@ -137,7 +137,7 @@
 "id":"4065648",
 "name":"Jayson Tatum",
 "season":2020,
-"similarity":30,
+"similarity":31,
 "seasons":[
 {
 "season":2019,
@@ -169,7 +169,7 @@
 "id":"4593803",
 "name":"Jalen Williams",
 "season":2025,
-"similarity":27,
+"similarity":28,
 "seasons":[
 {
 "season":2024,
@@ -193,7 +193,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2025,
-"similarity":26,
+"similarity":27,
 "seasons":[
 {
 "season":2024,
@@ -217,7 +217,7 @@
 "id":"4397688",
 "name":"Trey Murphy III",
 "season":2026,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2025,
@@ -237,7 +237,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2017,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2016,
@@ -269,7 +269,7 @@
 "id":"4594268",
 "name":"Anthony Edwards",
 "season":2025,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2024,

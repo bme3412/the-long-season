@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
+"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
-"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-20__539b4592a5__6a2507ece9",
+"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"4397002",
@@ -59,8 +59,8 @@
 "war":1.7,
 "proj_war":[
 1.5,
-4.2,
-7.5
+4.3,
+7.6
 ],
 "proj_gp":[
 61,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8587,
+"p65":0.8521,
 "injury":null,
 "awards":{
-"mvp":0.0012,
+"mvp":0.0014,
 "all_nba":{
-"team_1":0.0174,
-"team_2":0.0746,
-"team_3":0.1317,
-"any":0.2237
+"team_1":0.0189,
+"team_2":0.0806,
+"team_3":0.1299,
+"any":0.2294
 },
 "dpoy":0.0021,
 "all_def":{
-"team_1":0.0599,
-"team_2":0.0918,
-"any":0.1517
+"team_1":0.0606,
+"team_2":0.0931,
+"any":0.1537
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.3297,
-"any":0.3297
+"team_1":0.335,
+"any":0.335
 },
-"mip":0.0141
+"mip":0.0163
 },
 "stocks100":2.4,
 "team_drtg":106.6,
@@ -161,7 +161,7 @@
 "id":"4278039",
 "name":"Nickeil Alexander-Walker",
 "season":2026,
-"similarity":57,
+"similarity":58,
 "seasons":[
 {
 "season":2025,
@@ -181,7 +181,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2021,
-"similarity":56,
+"similarity":57,
 "seasons":[
 {
 "season":2020,
@@ -209,7 +209,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2020,
-"similarity":55,
+"similarity":56,
 "seasons":[
 {
 "season":2019,
@@ -241,7 +241,7 @@
 "id":"2566769",
 "name":"Malcolm Brogdon",
 "season":2019,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2018,
@@ -273,7 +273,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2020,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2019,
@@ -305,7 +305,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2025,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2024,

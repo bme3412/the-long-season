@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
+"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
-"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-20__539b4592a5__6a2507ece9",
+"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"4066354",
@@ -60,10 +60,10 @@
 "proj_war":[
 2.1,
 4.6,
-7.7
+7.6
 ],
 "proj_gp":[
-48,
+47,
 69,
 78
 ],
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.5659,
+"p65":0.5505,
 "injury":null,
 "awards":{
-"mvp":0.0004,
+"mvp":0.0003,
 "all_nba":{
-"team_1":0.0035,
-"team_2":0.0195,
-"team_3":0.0387,
-"any":0.0617
+"team_1":0.0025,
+"team_2":0.022,
+"team_3":0.0403,
+"any":0.0648
 },
 "dpoy":0.0003,
 "all_def":{
-"team_1":0.0061,
-"team_2":0.0127,
-"any":0.0188
+"team_1":0.0067,
+"team_2":0.0137,
+"any":0.0204
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.1103,
+"smoy":0.1038,
 "all_star":{
-"team_1":0.0873,
-"any":0.0873
+"team_1":0.0877,
+"any":0.0877
 },
 "mip":0.0
 },
@@ -167,7 +167,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2021,
-"similarity":67,
+"similarity":68,
 "seasons":[
 {
 "season":2020,
@@ -231,7 +231,7 @@
 "id":"3064230",
 "name":"Cameron Payne",
 "season":2024,
-"similarity":58,
+"similarity":59,
 "seasons":[
 {
 "season":2023,
@@ -255,7 +255,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2024,
-"similarity":54,
+"similarity":55,
 "seasons":[
 {
 "season":2023,
@@ -279,7 +279,7 @@
 "id":"2566769",
 "name":"Malcolm Brogdon",
 "season":2021,
-"similarity":54,
+"similarity":55,
 "seasons":[
 {
 "season":2020,
@@ -311,7 +311,7 @@
 "id":"3074752",
 "name":"Terry Rozier",
 "season":2024,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2023,

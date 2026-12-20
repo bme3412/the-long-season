@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
+"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
-"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-20__539b4592a5__6a2507ece9",
+"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"4278562",
@@ -60,10 +60,10 @@
 "proj_war":[
 1.2,
 3.2,
-5.9
+6.0
 ],
 "proj_gp":[
-40,
+39,
 64,
 75
 ],
@@ -73,24 +73,24 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.3505,
+"p65":0.3676,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-20"
 },
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0003,
-"team_2":0.0013,
-"team_3":0.0029,
-"any":0.0045
+"team_1":0.0,
+"team_2":0.0014,
+"team_3":0.0027,
+"any":0.0041
 },
 "dpoy":0.0009,
 "all_def":{
-"team_1":0.0126,
-"team_2":0.0282,
-"any":0.0408
+"team_1":0.0145,
+"team_2":0.028,
+"any":0.0425
 },
 "roy":0.0,
 "all_rookie":{
@@ -98,12 +98,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0075,
+"smoy":0.0074,
 "all_star":{
-"team_1":0.0129,
-"any":0.0129
+"team_1":0.0101,
+"any":0.0101
 },
-"mip":0.0003
+"mip":0.0
 },
 "stocks100":4.3,
 "team_drtg":108.4,
@@ -170,7 +170,7 @@
 "id":"2534781",
 "name":"Gorgui Dieng",
 "season":2019,
-"similarity":61,
+"similarity":62,
 "seasons":[
 {
 "season":2018,
@@ -202,7 +202,7 @@
 "id":"4260",
 "name":"Greg Monroe",
 "season":2017,
-"similarity":38,
+"similarity":39,
 "seasons":[
 {
 "season":2016,
@@ -226,7 +226,7 @@
 "id":"3134908",
 "name":"Jakob Poeltl",
 "season":2025,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2024,
@@ -250,7 +250,7 @@
 "id":"2991235",
 "name":"Steven Adams",
 "season":2019,
-"similarity":28,
+"similarity":29,
 "seasons":[
 {
 "season":2018,
@@ -282,7 +282,7 @@
 "id":"3906665",
 "name":"Brandon Clarke",
 "season":2025,
-"similarity":27,
+"similarity":28,
 "seasons":[
 {
 "season":2024,
@@ -302,7 +302,7 @@
 "id":"3015",
 "name":"Paul Millsap",
 "season":2015,
-"similarity":26,
+"similarity":27,
 "seasons":[
 {
 "season":2015,

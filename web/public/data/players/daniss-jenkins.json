@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
+"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
-"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-20__539b4592a5__6a2507ece9",
+"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"5107199",
@@ -59,7 +59,7 @@
 "war":0.7,
 "proj_war":[
 -0.8,
-1.9,
+1.8,
 4.9
 ],
 "proj_gp":[
@@ -67,27 +67,27 @@
 77,
 82
 ],
-"proj_ppg":15.5,
+"proj_ppg":15.4,
 "min":852,
 "games_left":55,
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8302,
+"p65":0.8281,
 "injury":null,
 "awards":{
 "mvp":0.0001,
 "all_nba":{
 "team_1":0.0014,
-"team_2":0.0061,
-"team_3":0.0213,
-"any":0.0288
+"team_2":0.0088,
+"team_3":0.019,
+"any":0.0292
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0121,
-"team_2":0.0253,
-"any":0.0374
+"team_1":0.0129,
+"team_2":0.0213,
+"any":0.0342
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0759,
-"any":0.0759
+"team_1":0.0751,
+"any":0.0751
 },
-"mip":0.0128
+"mip":0.0126
 },
 "stocks100":1.7,
 "team_drtg":108.4,
@@ -171,7 +171,7 @@
 "id":"3074752",
 "name":"Terry Rozier",
 "season":2020,
-"similarity":65,
+"similarity":66,
 "seasons":[
 {
 "season":2019,
@@ -203,7 +203,7 @@
 "id":"2566769",
 "name":"Malcolm Brogdon",
 "season":2018,
-"similarity":64,
+"similarity":65,
 "seasons":[
 {
 "season":2017,
@@ -235,7 +235,7 @@
 "id":"4397002",
 "name":"Ayo Dosunmu",
 "season":2025,
-"similarity":63,
+"similarity":64,
 "seasons":[
 {
 "season":2024,
@@ -259,7 +259,7 @@
 "id":"6617",
 "name":"Austin Rivers",
 "season":2018,
-"similarity":62,
+"similarity":63,
 "seasons":[
 {
 "season":2017,
@@ -291,7 +291,7 @@
 "id":"4351851",
 "name":"Anfernee Simons",
 "season":2025,
-"similarity":59,
+"similarity":60,
 "seasons":[
 {
 "season":2024,

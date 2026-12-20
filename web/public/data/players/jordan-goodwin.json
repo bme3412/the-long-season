@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
+"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
-"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-20__539b4592a5__6a2507ece9",
+"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"4278402",
@@ -58,7 +58,7 @@
 "impact_season":3.3,
 "war":1.2,
 "proj_war":[
-1.3,
+1.2,
 3.2,
 5.8
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0036,
-"any":0.0036
+"team_1":0.0063,
+"any":0.0063
 },
 "mip":0.0
 },
@@ -161,7 +161,7 @@
 "id":"3964",
 "name":"Patrick Beverley",
 "season":2017,
-"similarity":48,
+"similarity":49,
 "seasons":[
 {
 "season":2016,
@@ -193,7 +193,7 @@
 "id":"4066436",
 "name":"De'Anthony Melton",
 "season":2024,
-"similarity":27,
+"similarity":28,
 "seasons":[
 {
 "season":2023,
@@ -221,7 +221,7 @@
 "id":"4277869",
 "name":"Jose Alvarado",
 "season":2024,
-"similarity":26,
+"similarity":27,
 "seasons":[
 {
 "season":2023,
@@ -249,7 +249,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2022,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2021,
@@ -277,7 +277,7 @@
 "id":"3934673",
 "name":"Donte DiVincenzo",
 "season":2026,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2025,
@@ -293,7 +293,7 @@
 "id":"2991230",
 "name":"Fred VanVleet",
 "season":2025,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2024,

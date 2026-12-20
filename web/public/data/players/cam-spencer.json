@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
+"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
-"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-20__539b4592a5__6a2507ece9",
+"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"4433083",
@@ -60,10 +60,10 @@
 "proj_war":[
 5.0,
 7.8,
-11.1
+11.0
 ],
 "proj_gp":[
-59,
+58,
 77,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.2644,
+"p65":0.2683,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0006,
 "all_nba":{
-"team_1":0.0012,
-"team_2":0.0138,
-"team_3":0.0264,
-"any":0.0414
+"team_1":0.0024,
+"team_2":0.0161,
+"team_3":0.0269,
+"any":0.0454
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0024,
-"team_2":0.0044,
-"any":0.0068
+"team_1":0.0025,
+"team_2":0.0046,
+"any":0.0071
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.1482,
+"smoy":0.1481,
 "all_star":{
-"team_1":0.2199,
-"any":0.2199
+"team_1":0.2182,
+"any":0.2182
 },
-"mip":0.0035
+"mip":0.0041
 },
 "stocks100":2.2,
 "team_drtg":109.8,
@@ -143,7 +143,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2017,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2016,
@@ -175,7 +175,7 @@
 "id":"3975",
 "name":"Stephen Curry",
 "season":2017,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2016,
@@ -207,7 +207,7 @@
 "id":"4396993",
 "name":"Tyrese Haliburton",
 "season":2025,
-"similarity":16,
+"similarity":17,
 "seasons":[
 {
 "season":2024,
@@ -227,7 +227,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2017,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2016,
@@ -259,7 +259,7 @@
 "id":"4065733",
 "name":"Ty Jerome",
 "season":2025,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2024,
@@ -283,7 +283,7 @@
 "id":"3438",
 "name":"George Hill",
 "season":2015,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2015,

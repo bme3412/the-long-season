@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
+"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
-"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-20__539b4592a5__6a2507ece9",
+"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"4395628",
@@ -58,7 +58,7 @@
 "impact_season":1.0,
 "war":1.4,
 "proj_war":[
-0.9,
+1.0,
 3.4,
 6.7
 ],
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6634,
+"p65":0.6642,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0029,
-"team_2":0.0142,
-"team_3":0.0363,
-"any":0.0534
+"team_1":0.0032,
+"team_2":0.0176,
+"team_3":0.0322,
+"any":0.053
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0148,
-"team_2":0.0276,
-"any":0.0424
+"team_1":0.0157,
+"team_2":0.0265,
+"any":0.0422
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1272,
-"any":0.1272
+"team_1":0.1285,
+"any":0.1285
 },
-"mip":0.0201
+"mip":0.0208
 },
 "stocks100":3.3,
 "team_drtg":115.7,
@@ -167,7 +167,7 @@
 "id":"2991055",
 "name":"Montrezl Harrell",
 "season":2019,
-"similarity":19,
+"similarity":20,
 "seasons":[
 {
 "season":2018,
@@ -199,7 +199,7 @@
 "id":"4066328",
 "name":"Jarrett Allen",
 "season":2026,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2025,
@@ -219,7 +219,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2023,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2022,
@@ -251,7 +251,7 @@
 "id":"4066261",
 "name":"Bam Adebayo",
 "season":2022,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2021,
@@ -283,7 +283,7 @@
 "id":"3978",
 "name":"DeMar DeRozan",
 "season":2016,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2015,
@@ -315,7 +315,7 @@
 "id":"4396818",
 "name":"Jordan Miller",
 "season":2026,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2025,

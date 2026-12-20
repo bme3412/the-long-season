@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
+"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
-"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-20__539b4592a5__6a2507ece9",
+"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"4279888",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 13,
-44,
+43,
 62
 ],
 "proj_ppg":16.4,
@@ -73,21 +73,21 @@
 "max_gp":67,
 "can_miss":2,
 "ineligible_65":false,
-"p65":0.0533,
+"p65":0.0524,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0003,
-"team_3":0.0009,
-"any":0.0012
+"team_1":0.0002,
+"team_2":0.0007,
+"team_3":0.0008,
+"any":0.0017
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0006,
-"team_2":0.0015,
-"any":0.0021
+"team_1":0.0011,
+"team_2":0.0012,
+"any":0.0023
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0104,
-"any":0.0104
+"team_1":0.0093,
+"any":0.0093
 },
 "mip":0.0001
 },
@@ -173,7 +173,7 @@
 "id":"4396907",
 "name":"Darius Garland",
 "season":2026,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2025,
@@ -193,7 +193,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2020,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2019,
@@ -225,7 +225,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2022,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2021,
@@ -257,7 +257,7 @@
 "id":"6448",
 "name":"Brandon Knight",
 "season":2016,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2015,
@@ -285,7 +285,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2017,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2016,
@@ -317,7 +317,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2025,
-"similarity":38,
+"similarity":39,
 "seasons":[
 {
 "season":2024,

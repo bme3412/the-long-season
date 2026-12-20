@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
+"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
-"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-20__539b4592a5__6a2507ece9",
+"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"3945274",
@@ -58,7 +58,7 @@
 "impact_season":6.1,
 "war":4.3,
 "proj_war":[
-7.5,
+7.4,
 11.9,
 16.2
 ],
@@ -73,24 +73,24 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.6015,
+"p65":0.5986,
 "injury":{
-"status":"Out",
+"status":"Day-To-Day",
 "return_date":"2026-12-21"
 },
 "awards":{
-"mvp":0.1965,
+"mvp":0.1932,
 "all_nba":{
-"team_1":0.5951,
-"team_2":0.006,
-"team_3":0.0004,
-"any":0.6015
+"team_1":0.5926,
+"team_2":0.0057,
+"team_3":0.0003,
+"any":0.5986
 },
 "dpoy":0.0006,
 "all_def":{
-"team_1":0.0488,
-"team_2":0.0863,
-"any":0.1351
+"team_1":0.0502,
+"team_2":0.0829,
+"any":0.1331
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.9994,
-"any":0.9994
+"team_1":0.9993,
+"any":0.9993
 },
-"mip":0.0254
+"mip":0.0246
 },
 "stocks100":3.0,
 "team_drtg":110.7,
@@ -182,7 +182,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2019,
-"similarity":51,
+"similarity":52,
 "seasons":[
 {
 "season":2018,
@@ -214,7 +214,7 @@
 "id":"1966",
 "name":"LeBron James",
 "season":2015,
-"similarity":7,
+"similarity":8,
 "seasons":[
 {
 "season":2015,
@@ -242,7 +242,7 @@
 "id":"3468",
 "name":"Russell Westbrook",
 "season":2017,
-"similarity":5,
+"similarity":6,
 "seasons":[
 {
 "season":2016,
@@ -274,7 +274,7 @@
 "id":"6450",
 "name":"Kawhi Leonard",
 "season":2020,
-"similarity":2,
+"similarity":3,
 "seasons":[
 {
 "season":2019,

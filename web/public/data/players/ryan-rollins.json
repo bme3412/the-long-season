@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
+"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
-"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-20__539b4592a5__6a2507ece9",
+"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"4591725",
@@ -63,7 +63,7 @@
 2.6
 ],
 "proj_gp":[
-50,
+49,
 70,
 79
 ],
@@ -73,21 +73,21 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.2876,
+"p65":0.2739,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0002,
-"team_3":0.0001,
-"any":0.0003
+"team_2":0.0,
+"team_3":0.0,
+"any":0.0
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0008,
-"team_2":0.0014,
-"any":0.0022
+"team_1":0.0003,
+"team_2":0.0003,
+"any":0.0006
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0022,
-"any":0.0022
+"team_1":0.0008,
+"any":0.0008
 },
 "mip":0.0
 },
@@ -155,7 +155,7 @@
 "id":"4065697",
 "name":"Dennis Smith Jr.",
 "season":2019,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2018,
@@ -187,7 +187,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2024,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2023,
@@ -215,7 +215,7 @@
 "id":"2968361",
 "name":"Raul Neto",
 "season":2016,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2016,
@@ -243,7 +243,7 @@
 "id":"6454",
 "name":"Shelvin Mack",
 "season":2017,
-"similarity":35,
+"similarity":36,
 "seasons":[
 {
 "season":2016,
@@ -267,7 +267,7 @@
 "id":"4432241",
 "name":"Jamal Shead",
 "season":2025,
-"similarity":28,
+"similarity":29,
 "seasons":[
 {
 "season":2025,
@@ -287,7 +287,7 @@
 "id":"6448",
 "name":"Brandon Knight",
 "season":2016,
-"similarity":27,
+"similarity":29,
 "seasons":[
 {
 "season":2015,

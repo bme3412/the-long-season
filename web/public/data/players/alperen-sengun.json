@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
+"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
-"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-20__539b4592a5__6a2507ece9",
+"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"4871144",
@@ -60,7 +60,7 @@
 "proj_war":[
 3.4,
 6.3,
-9.7
+9.8
 ],
 "proj_gp":[
 47,
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.6099,
+"p65":0.6037,
 "injury":null,
 "awards":{
-"mvp":0.0059,
+"mvp":0.0074,
 "all_nba":{
-"team_1":0.0778,
-"team_2":0.2006,
-"team_3":0.1649,
-"any":0.4433
+"team_1":0.0829,
+"team_2":0.2086,
+"team_3":0.15,
+"any":0.4415
 },
-"dpoy":0.0003,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0151,
-"team_2":0.0288,
-"any":0.0439
+"team_1":0.0182,
+"team_2":0.0276,
+"any":0.0458
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.7128,
-"any":0.7128
+"team_1":0.711,
+"any":0.711
 },
-"mip":0.0166
+"mip":0.0185
 },
 "stocks100":2.5,
 "team_drtg":110.5,
@@ -161,7 +161,7 @@
 "id":"3112335",
 "name":"Nikola Jokic",
 "season":2020,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2019,
@@ -193,7 +193,7 @@
 "id":"3155942",
 "name":"Domantas Sabonis",
 "season":2023,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2022,
@@ -225,7 +225,7 @@
 "id":"3032977",
 "name":"Giannis Antetokounmpo",
 "season":2021,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2020,
@@ -257,7 +257,7 @@
 "id":"4701230",
 "name":"Jalen Johnson",
 "season":2026,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2025,
@@ -277,7 +277,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2020,
-"similarity":16,
+"similarity":17,
 "seasons":[
 {
 "season":2019,

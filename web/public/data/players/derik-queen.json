@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
+"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
-"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-20__539b4592a5__6a2507ece9",
+"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"4869780",
@@ -58,12 +58,12 @@
 "impact_season":-2.1,
 "war":-0.1,
 "proj_war":[
--2.3,
+-2.4,
 -0.2,
 1.8
 ],
 "proj_gp":[
-60,
+59,
 77,
 82
 ],
@@ -73,7 +73,7 @@
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.0015,
+"p65":0.0016,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0008,
-"any":0.0008
+"team_1":0.0012,
+"any":0.0012
 },
 "mip":0.0
 },
@@ -137,7 +137,7 @@
 "id":"4871144",
 "name":"Alperen Sengun",
 "season":2022,
-"similarity":34,
+"similarity":35,
 "seasons":[
 {
 "season":2022,
@@ -165,7 +165,7 @@
 "id":"3102530",
 "name":"Jusuf Nurkic",
 "season":2017,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2016,
@@ -197,7 +197,7 @@
 "id":"4066261",
 "name":"Bam Adebayo",
 "season":2020,
-"similarity":15,
+"similarity":16,
 "seasons":[
 {
 "season":2019,
@@ -229,7 +229,7 @@
 "id":"3907487",
 "name":"Marquese Chriss",
 "season":2020,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2019,
@@ -253,7 +253,7 @@
 "id":"2991280",
 "name":"Nerlens Noel",
 "season":2016,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2015,
@@ -285,7 +285,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2018,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2017,

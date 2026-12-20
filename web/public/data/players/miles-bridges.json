@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
+"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
-"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-20__539b4592a5__6a2507ece9",
+"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"4066383",
@@ -60,7 +60,7 @@
 "proj_war":[
 3.2,
 6.0,
-9.1
+9.2
 ],
 "proj_gp":[
 59,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8272,
+"p65":0.8275,
 "injury":null,
 "awards":{
-"mvp":0.0004,
+"mvp":0.0003,
 "all_nba":{
-"team_1":0.0016,
-"team_2":0.014,
-"team_3":0.0263,
-"any":0.0419
+"team_1":0.0015,
+"team_2":0.0109,
+"team_3":0.029,
+"any":0.0414
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0043,
-"team_2":0.0094,
-"any":0.0137
+"team_1":0.0035,
+"team_2":0.0069,
+"any":0.0104
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1013,
-"any":0.1013
+"team_1":0.1054,
+"any":0.1054
 },
-"mip":0.0005
+"mip":0.0001
 },
 "stocks100":2.3,
 "team_drtg":114.6,
@@ -173,7 +173,7 @@
 "id":"4278580",
 "name":"Sandro Mamukelashvili",
 "season":2026,
-"similarity":54,
+"similarity":55,
 "seasons":[
 {
 "season":2025,
@@ -193,7 +193,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2021,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2020,
@@ -225,7 +225,7 @@
 "id":"2580365",
 "name":"Larry Nance Jr.",
 "season":2020,
-"similarity":44,
+"similarity":45,
 "seasons":[
 {
 "season":2019,
@@ -257,7 +257,7 @@
 "id":"6440",
 "name":"Tobias Harris",
 "season":2021,
-"similarity":43,
+"similarity":44,
 "seasons":[
 {
 "season":2020,
@@ -289,7 +289,7 @@
 "id":"2767",
 "name":"Ersan Ilyasova",
 "season":2015,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2015,
@@ -317,7 +317,7 @@
 "id":"2993874",
 "name":"Kyle Anderson",
 "season":2021,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2020,

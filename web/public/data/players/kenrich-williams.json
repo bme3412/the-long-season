@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
+"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
-"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-20__539b4592a5__6a2507ece9",
+"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"3133626",
@@ -60,7 +60,7 @@
 "proj_war":[
 0.6,
 2.7,
-5.4
+5.3
 ],
 "proj_gp":[
 58,
@@ -73,7 +73,7 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.1906,
+"p65":0.1876,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -83,11 +83,11 @@
 "team_3":0.0004,
 "any":0.0006
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
 "team_1":0.0003,
-"team_2":0.0014,
-"any":0.0017
+"team_2":0.001,
+"any":0.0013
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0017,
+"smoy":0.0014,
 "all_star":{
-"team_1":0.0094,
-"any":0.0094
+"team_1":0.0107,
+"any":0.0107
 },
-"mip":0.0001
+"mip":0.0002
 },
 "stocks100":2.2,
 "team_drtg":110.7,
@@ -179,7 +179,7 @@
 "id":"2797",
 "name":"Marvin Williams",
 "season":2019,
-"similarity":67,
+"similarity":68,
 "seasons":[
 {
 "season":2018,
@@ -199,7 +199,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2021,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2020,
@@ -231,7 +231,7 @@
 "id":"2426",
 "name":"Trevor Ariza",
 "season":2018,
-"similarity":48,
+"similarity":49,
 "seasons":[
 {
 "season":2017,
@@ -263,7 +263,7 @@
 "id":"3970",
 "name":"DeMarre Carroll",
 "season":2017,
-"similarity":46,
+"similarity":47,
 "seasons":[
 {
 "season":2016,
@@ -291,7 +291,7 @@
 "id":"2444",
 "name":"JR Smith",
 "season":2016,
-"similarity":43,
+"similarity":44,
 "seasons":[
 {
 "season":2015,
@@ -323,7 +323,7 @@
 "id":"3416",
 "name":"Nicolas Batum",
 "season":2021,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2020,

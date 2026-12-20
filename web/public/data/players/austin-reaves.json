@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T04:49:36.757706+00:00",
+"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__9a0e66f271__6a2507ece9",
-"team_run":"2026-12-20T0448Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-20__539b4592a5__6a2507ece9",
+"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
 },
 "player":{
 "id":"4066457",
@@ -60,34 +60,34 @@
 "proj_war":[
 1.5,
 4.2,
-7.8
+7.9
 ],
 "proj_gp":[
-44,
+45,
 65,
 75
 ],
-"proj_ppg":26.4,
+"proj_ppg":26.3,
 "min":797,
 "games_left":54,
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.5186,
+"p65":0.5106,
 "injury":null,
 "awards":{
-"mvp":0.005,
+"mvp":0.0049,
 "all_nba":{
-"team_1":0.0996,
-"team_2":0.1849,
-"team_3":0.1212,
-"any":0.4057
+"team_1":0.0983,
+"team_2":0.1848,
+"team_3":0.1166,
+"any":0.3997
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0111,
-"team_2":0.0215,
-"any":0.0326
+"team_1":0.0125,
+"team_2":0.0238,
+"any":0.0363
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.5925,
-"any":0.5925
+"team_1":0.6039,
+"any":0.6039
 },
-"mip":0.018
+"mip":0.0166
 },
 "stocks100":1.8,
 "team_drtg":110.7,
@@ -161,7 +161,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2023,
-"similarity":58,
+"similarity":59,
 "seasons":[
 {
 "season":2022,
@@ -193,7 +193,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2025,
-"similarity":52,
+"similarity":53,
 "seasons":[
 {
 "season":2024,
@@ -217,7 +217,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2021,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2020,
@@ -249,7 +249,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2018,
-"similarity":37,
+"similarity":38,
 "seasons":[
 {
 "season":2017,
@@ -281,7 +281,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2023,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2022,
@@ -313,7 +313,7 @@
 "id":"4277811",
 "name":"Collin Sexton",
 "season":2024,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2023,
