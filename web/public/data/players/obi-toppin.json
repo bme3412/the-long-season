@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T00:50:30.872503+00:00",
+"forecast_ts":"2026-12-21T05:25:42.902132+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__1564797b49__6a2507ece9",
-"team_run":"2026-12-21T0047Z__8298fd49da__8d38fdd9d5"
+"run_id":"2026-12-21__ebab585824__6a2507ece9",
+"team_run":"2026-12-21T0523Z__e5e6a9afd8__8d38fdd9d5"
 },
 "player":{
 "id":"4278355",
@@ -63,7 +63,7 @@
 4.6
 ],
 "proj_gp":[
-47,
+48,
 69,
 78
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0025,
-"any":0.0025
+"team_1":0.0028,
+"any":0.0028
 },
 "mip":0.0
 },
@@ -112,15 +112,15 @@
 "percentiles":{
 "ts":78,
 "usage100":65,
-"ft_pct":52,
-"fg3a_rate":66,
-"fta_rate":31,
+"ft_pct":51,
+"fg3a_rate":65,
+"fta_rate":32,
 "ast100":33,
 "tov100":36,
 "dreb100":72,
-"oreb100":29,
+"oreb100":28,
 "blk100":29,
-"stl100":7
+"stl100":8
 },
 "team_name":"Pacers",
 "team_color":"#002D62",
@@ -183,7 +183,7 @@
 },
 {
 "season":2027,
-"war":2.1
+"war":2.2
 }
 ]
 },
@@ -223,7 +223,7 @@
 "id":"6462",
 "name":"Marcus Morris Sr.",
 "season":2021,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2020,
@@ -283,7 +283,7 @@
 "id":"3412",
 "name":"Ryan Anderson",
 "season":2017,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2017,

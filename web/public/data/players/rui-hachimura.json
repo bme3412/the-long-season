@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T00:50:30.872503+00:00",
+"forecast_ts":"2026-12-21T05:25:42.902132+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__1564797b49__6a2507ece9",
-"team_run":"2026-12-21T0047Z__8298fd49da__8d38fdd9d5"
+"run_id":"2026-12-21__ebab585824__6a2507ece9",
+"team_run":"2026-12-21T0523Z__e5e6a9afd8__8d38fdd9d5"
 },
 "player":{
 "id":"4066648",
@@ -22,7 +22,7 @@
 "name":"Rui Hachimura",
 "team":"DEN",
 "pos":"F",
-"jersey":"28",
+"jersey":"8",
 "dob":"1998-02-08",
 "height_in":80.0,
 "weight_lb":230.0,
@@ -58,12 +58,12 @@
 "impact_season":-0.2,
 "war":0.6,
 "proj_war":[
--0.9,
+-1.0,
 1.5,
 4.4
 ],
 "proj_gp":[
-48,
+47,
 69,
 78
 ],
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6181,
+"p65":0.6111,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0005,
-"team_2":0.0019,
-"team_3":0.0031,
-"any":0.0055
+"team_1":0.0002,
+"team_2":0.0011,
+"team_3":0.0034,
+"any":0.0047
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0023,
-"team_2":0.0031,
-"any":0.0054
+"team_1":0.0013,
+"team_2":0.0035,
+"any":0.0048
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.018,
-"any":0.018
+"team_1":0.0183,
+"any":0.0183
 },
 "mip":0.0014
 },
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":37,
+"ts":36,
 "usage100":56,
-"ft_pct":20,
+"ft_pct":19,
 "fg3a_rate":50,
 "fta_rate":26,
-"ast100":15,
+"ast100":14,
 "tov100":26,
-"dreb100":83,
+"dreb100":82,
 "oreb100":25,
 "blk100":22,
-"stl100":29
+"stl100":28
 },
 "team_name":"Nuggets",
 "team_color":"#0E2240",
@@ -205,7 +205,7 @@
 "id":"2767",
 "name":"Ersan Ilyasova",
 "season":2017,
-"similarity":75,
+"similarity":74,
 "seasons":[
 {
 "season":2016,
@@ -289,7 +289,7 @@
 "id":"6622",
 "name":"Mike Scott",
 "season":2016,
-"similarity":65,
+"similarity":64,
 "seasons":[
 {
 "season":2015,
@@ -321,7 +321,7 @@
 "id":"2595209",
 "name":"Damion Lee",
 "season":2022,
-"similarity":60,
+"similarity":59,
 "seasons":[
 {
 "season":2021,

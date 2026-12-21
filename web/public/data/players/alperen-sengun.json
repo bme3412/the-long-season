@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T00:50:30.872503+00:00",
+"forecast_ts":"2026-12-21T05:25:42.902132+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__1564797b49__6a2507ece9",
-"team_run":"2026-12-21T0047Z__8298fd49da__8d38fdd9d5"
+"run_id":"2026-12-21__ebab585824__6a2507ece9",
+"team_run":"2026-12-21T0523Z__e5e6a9afd8__8d38fdd9d5"
 },
 "player":{
 "id":"4871144",
@@ -60,34 +60,34 @@
 "proj_war":[
 3.8,
 6.7,
-10.1
+10.2
 ],
 "proj_gp":[
 49,
-70,
+69,
 78
 ],
-"proj_ppg":22.7,
+"proj_ppg":22.6,
 "min":863,
 "games_left":53,
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.6266,
+"p65":0.6165,
 "injury":null,
 "awards":{
-"mvp":0.0075,
+"mvp":0.0062,
 "all_nba":{
-"team_1":0.0953,
-"team_2":0.2173,
-"team_3":0.1588,
-"any":0.4714
+"team_1":0.0849,
+"team_2":0.2096,
+"team_3":0.164,
+"any":0.4585
 },
 "dpoy":0.0002,
 "all_def":{
-"team_1":0.0209,
-"team_2":0.037,
-"any":0.0579
+"team_1":0.0183,
+"team_2":0.0312,
+"any":0.0495
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.7466,
-"any":0.7466
+"team_1":0.7333,
+"any":0.7333
 },
-"mip":0.0212
+"mip":0.0214
 },
 "stocks100":2.5,
 "team_drtg":110.4,
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":86,
+"ts":85,
 "usage100":87,
 "ft_pct":28,
 "fg3a_rate":12,
@@ -161,7 +161,7 @@
 "id":"3112335",
 "name":"Nikola Jokic",
 "season":2020,
-"similarity":37,
+"similarity":36,
 "seasons":[
 {
 "season":2019,
@@ -193,7 +193,7 @@
 "id":"3032977",
 "name":"Giannis Antetokounmpo",
 "season":2021,
-"similarity":22,
+"similarity":21,
 "seasons":[
 {
 "season":2020,
@@ -257,7 +257,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2020,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2019,
@@ -309,7 +309,7 @@
 },
 {
 "season":2027,
-"war":3.7
+"war":3.8
 }
 ]
 },
@@ -329,7 +329,7 @@
 },
 {
 "season":2027,
-"war":0.6
+"war":0.5
 }
 ]
 }

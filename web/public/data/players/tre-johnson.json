@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T00:50:30.872503+00:00",
+"forecast_ts":"2026-12-21T05:25:42.902132+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__1564797b49__6a2507ece9",
-"team_run":"2026-12-21T0047Z__8298fd49da__8d38fdd9d5"
+"run_id":"2026-12-21__ebab585824__6a2507ece9",
+"team_run":"2026-12-21T0523Z__e5e6a9afd8__8d38fdd9d5"
 },
 "player":{
 "id":"5238230",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 47,
-65,
+66,
 77
 ],
 "proj_ppg":7.4,
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0003,
-"any":0.0003
+"team_1":0.0001,
+"any":0.0001
 },
 "mip":0.0
 },
@@ -117,11 +117,11 @@
 "usage100":64,
 "ft_pct":80,
 "fg3a_rate":78,
-"fta_rate":9,
-"ast100":8,
+"fta_rate":8,
+"ast100":7,
 "tov100":26,
 "dreb100":3,
-"oreb100":36,
+"oreb100":35,
 "blk100":1,
 "stl100":20
 },
@@ -164,7 +164,7 @@
 "id":"4351851",
 "name":"Anfernee Simons",
 "season":2020,
-"similarity":55,
+"similarity":54,
 "seasons":[
 {
 "season":2019,
@@ -196,7 +196,7 @@
 "id":"4565201",
 "name":"Malaki Branham",
 "season":2023,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2023,
@@ -220,7 +220,7 @@
 "id":"4683750",
 "name":"Jordan Hawkins",
 "season":2025,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2024,
@@ -260,7 +260,7 @@
 "id":"4277890",
 "name":"Lonnie Walker IV",
 "season":2021,
-"similarity":46,
+"similarity":45,
 "seasons":[
 {
 "season":2020,

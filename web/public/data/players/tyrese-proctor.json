@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T00:50:30.872503+00:00",
+"forecast_ts":"2026-12-21T05:25:42.902132+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__1564797b49__6a2507ece9",
-"team_run":"2026-12-21T0047Z__8298fd49da__8d38fdd9d5"
+"run_id":"2026-12-21__ebab585824__6a2507ece9",
+"team_run":"2026-12-21T0523Z__e5e6a9afd8__8d38fdd9d5"
 },
 "player":{
 "id":"5023693",
@@ -65,13 +65,13 @@
 "proj_gp":[
 47,
 66,
-78
+77
 ],
 "proj_ppg":6.7,
 "min":484,
-"games_left":54,
-"max_gp":70,
-"can_miss":5,
+"games_left":53,
+"max_gp":69,
+"can_miss":4,
 "ineligible_65":false,
 "p65":0.0,
 "injury":null,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0005,
-"any":0.0005
+"team_1":0.0006,
+"any":0.0006
 },
 "mip":0.0
 },
@@ -113,14 +113,14 @@
 "ts":31,
 "usage100":35,
 "ft_pct":20,
-"fg3a_rate":58,
+"fg3a_rate":57,
 "fta_rate":18,
-"ast100":61,
-"tov100":24,
+"ast100":62,
+"tov100":25,
 "dreb100":36,
-"oreb100":36,
+"oreb100":35,
 "blk100":11,
-"stl100":5
+"stl100":6
 },
 "team_name":"Cavaliers",
 "team_color":"#860038",
@@ -169,7 +169,7 @@
 "id":"4397018",
 "name":"Ochai Agbaji",
 "season":2023,
-"similarity":59,
+"similarity":58,
 "seasons":[
 {
 "season":2023,
@@ -193,7 +193,7 @@
 "id":"4277890",
 "name":"Lonnie Walker IV",
 "season":2021,
-"similarity":58,
+"similarity":57,
 "seasons":[
 {
 "season":2020,
@@ -225,7 +225,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2022,
-"similarity":55,
+"similarity":54,
 "seasons":[
 {
 "season":2021,
@@ -257,7 +257,7 @@
 "id":"4066372",
 "name":"Kevin Huerter",
 "season":2022,
-"similarity":53,
+"similarity":52,
 "seasons":[
 {
 "season":2021,
@@ -289,7 +289,7 @@
 "id":"4683750",
 "name":"Jordan Hawkins",
 "season":2024,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2024,
@@ -311,16 +311,6 @@
 }
 ],
 "game_log":[
-{
-"date":"2026-11-06",
-"opp":"PHI",
-"min":19.0,
-"pts":3.0,
-"reb":6.0,
-"ast":3.0,
-"pm":13.0,
-"dnp":false
-},
 {
 "date":"2026-11-07",
 "opp":"NYK",
@@ -504,6 +494,16 @@
 {
 "date":"2026-12-18",
 "opp":"DET",
+"min":0.0,
+"pts":0.0,
+"reb":0.0,
+"ast":0.0,
+"pm":0.0,
+"dnp":true
+},
+{
+"date":"2026-12-20",
+"opp":"UTA",
 "min":0.0,
 "pts":0.0,
 "reb":0.0,

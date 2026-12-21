@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T00:50:30.872503+00:00",
+"forecast_ts":"2026-12-21T05:25:42.902132+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__1564797b49__6a2507ece9",
-"team_run":"2026-12-21T0047Z__8298fd49da__8d38fdd9d5"
+"run_id":"2026-12-21__ebab585824__6a2507ece9",
+"team_run":"2026-12-21T0523Z__e5e6a9afd8__8d38fdd9d5"
 },
 "player":{
 "id":"4277905",
@@ -59,11 +59,11 @@
 "war":2.0,
 "proj_war":[
 2.2,
-4.8,
+4.9,
 8.0
 ],
 "proj_gp":[
-60,
+61,
 77,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8479,
+"p65":0.8546,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0011,
-"team_2":0.0058,
-"team_3":0.0135,
-"any":0.0204
+"team_1":0.0009,
+"team_2":0.0054,
+"team_3":0.014,
+"any":0.0203
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0049,
-"team_2":0.0102,
-"any":0.0151
+"team_1":0.0048,
+"team_2":0.0107,
+"any":0.0155
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1117,
-"any":0.1117
+"team_1":0.1134,
+"any":0.1134
 },
 "mip":0.0
 },
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":false,
 "percentiles":{
-"ts":49,
+"ts":48,
 "usage100":75,
 "ft_pct":76,
 "fg3a_rate":65,
 "fta_rate":95,
 "ast100":99,
 "tov100":82,
-"dreb100":6,
+"dreb100":5,
 "oreb100":2,
-"blk100":6,
-"stl100":52
+"blk100":5,
+"stl100":53
 },
 "team_name":"Wizards",
 "team_color":"#002B5C",
@@ -179,7 +179,7 @@
 "id":"4015",
 "name":"Jeff Teague",
 "season":2017,
-"similarity":38,
+"similarity":37,
 "seasons":[
 {
 "season":2016,
@@ -211,7 +211,7 @@
 "id":"4000",
 "name":"Ty Lawson",
 "season":2015,
-"similarity":21,
+"similarity":20,
 "seasons":[
 {
 "season":2015,
@@ -231,7 +231,7 @@
 "id":"3415",
 "name":"D.J. Augustin",
 "season":2016,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2015,
@@ -295,7 +295,7 @@
 "id":"4395712",
 "name":"Andrew Nembhard",
 "season":2026,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2025,

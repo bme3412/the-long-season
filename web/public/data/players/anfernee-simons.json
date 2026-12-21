@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T00:50:30.872503+00:00",
+"forecast_ts":"2026-12-21T05:25:42.902132+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__1564797b49__6a2507ece9",
-"team_run":"2026-12-21T0047Z__8298fd49da__8d38fdd9d5"
+"run_id":"2026-12-21__ebab585824__6a2507ece9",
+"team_run":"2026-12-21T0523Z__e5e6a9afd8__8d38fdd9d5"
 },
 "player":{
 "id":"4351851",
@@ -58,7 +58,7 @@
 "impact_season":-1.8,
 "war":0.5,
 "proj_war":[
--0.7,
+-0.8,
 1.3,
 3.4
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0034,
-"any":0.0034
+"team_1":0.0035,
+"any":0.0035
 },
 "mip":0.0
 },
@@ -110,16 +110,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":35,
-"usage100":42,
+"ts":34,
+"usage100":44,
 "ft_pct":82,
 "fg3a_rate":90,
 "fta_rate":8,
-"ast100":15,
+"ast100":14,
 "tov100":4,
 "dreb100":3,
 "oreb100":7,
-"blk100":6,
+"blk100":5,
 "stl100":12
 },
 "team_name":"76ers",
@@ -207,7 +207,7 @@
 "id":"4277843",
 "name":"Gary Trent Jr.",
 "season":2026,
-"similarity":66,
+"similarity":65,
 "seasons":[
 {
 "season":2025,
@@ -219,7 +219,7 @@
 },
 {
 "season":2027,
-"war":0.1
+"war":0.2
 }
 ]
 },
@@ -251,7 +251,7 @@
 "id":"2990969",
 "name":"Georges Niang",
 "season":2022,
-"similarity":57,
+"similarity":56,
 "seasons":[
 {
 "season":2021,
@@ -311,7 +311,7 @@
 "id":"4065778",
 "name":"Max Strus",
 "season":2023,
-"similarity":56,
+"similarity":55,
 "seasons":[
 {
 "season":2022,

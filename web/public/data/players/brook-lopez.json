@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T00:50:30.872503+00:00",
+"forecast_ts":"2026-12-21T05:25:42.902132+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__1564797b49__6a2507ece9",
-"team_run":"2026-12-21T0047Z__8298fd49da__8d38fdd9d5"
+"run_id":"2026-12-21__ebab585824__6a2507ece9",
+"team_run":"2026-12-21T0523Z__e5e6a9afd8__8d38fdd9d5"
 },
 "player":{
 "id":"3448",
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.4983,
+"p65":0.4995,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0003,
-"team_3":0.0001,
-"any":0.0005
+"team_1":0.0,
+"team_2":0.0,
+"team_3":0.0004,
+"any":0.0004
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0015,
-"team_2":0.0025,
-"any":0.004
+"team_1":0.001,
+"team_2":0.0031,
+"any":0.0041
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0056,
-"any":0.0056
+"team_1":0.0049,
+"any":0.0049
 },
-"mip":0.0012
+"mip":0.0003
 },
 "stocks100":2.8,
 "team_drtg":113.9,
@@ -110,16 +110,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":71,
+"ts":70,
 "usage100":66,
 "ft_pct":39,
 "fg3a_rate":40,
-"fta_rate":46,
+"fta_rate":47,
 "ast100":31,
 "tov100":36,
 "dreb100":74,
 "oreb100":60,
-"blk100":88,
+"blk100":87,
 "stl100":12
 },
 "team_name":"Clippers",
@@ -231,7 +231,7 @@
 "id":"2983",
 "name":"LaMarcus Aldridge",
 "season":2020,
-"similarity":25,
+"similarity":24,
 "seasons":[
 {
 "season":2019,
@@ -255,7 +255,7 @@
 "id":"1975",
 "name":"Carmelo Anthony",
 "season":2022,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2021,
@@ -295,7 +295,7 @@
 "id":"6478",
 "name":"Nikola Vucevic",
 "season":2026,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2025,

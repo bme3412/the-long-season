@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T00:50:30.872503+00:00",
+"forecast_ts":"2026-12-21T05:25:42.902132+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__1564797b49__6a2507ece9",
-"team_run":"2026-12-21T0047Z__8298fd49da__8d38fdd9d5"
+"run_id":"2026-12-21__ebab585824__6a2507ece9",
+"team_run":"2026-12-21T0523Z__e5e6a9afd8__8d38fdd9d5"
 },
 "player":{
 "id":"4395723",
@@ -60,20 +60,20 @@
 "proj_war":[
 -1.0,
 0.7,
-2.6
+2.5
 ],
 "proj_gp":[
-45,
+46,
 63,
-71
+70
 ],
 "proj_ppg":8.4,
 "min":582,
-"games_left":53,
-"max_gp":74,
-"can_miss":9,
+"games_left":52,
+"max_gp":73,
+"can_miss":8,
 "ineligible_65":false,
-"p65":0.0003,
+"p65":0.0001,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-01"
@@ -100,13 +100,13 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0045,
-"any":0.0045
+"team_1":0.0029,
+"any":0.0029
 },
 "mip":0.0
 },
 "stocks100":1.5,
-"team_drtg":106.0,
+"team_drtg":105.7,
 "d_ppg":-4.9,
 "d_impact":-3.5,
 "bench_share":1.0,
@@ -208,7 +208,7 @@
 "id":"4065670",
 "name":"Bruce Brown",
 "season":2024,
-"similarity":44,
+"similarity":43,
 "seasons":[
 {
 "season":2023,
@@ -308,7 +308,7 @@
 "id":"6462",
 "name":"Marcus Morris Sr.",
 "season":2016,
-"similarity":38,
+"similarity":37,
 "seasons":[
 {
 "season":2015,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T00:50:30.872503+00:00",
+"forecast_ts":"2026-12-21T05:25:42.902132+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__1564797b49__6a2507ece9",
-"team_run":"2026-12-21T0047Z__8298fd49da__8d38fdd9d5"
+"run_id":"2026-12-21__ebab585824__6a2507ece9",
+"team_run":"2026-12-21T0523Z__e5e6a9afd8__8d38fdd9d5"
 },
 "player":{
 "id":"4683678",
@@ -78,16 +78,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0002,
-"team_3":0.0009,
-"any":0.0012
+"team_1":0.0,
+"team_2":0.0001,
+"team_3":0.0008,
+"any":0.0009
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0028,
-"team_2":0.0067,
-"any":0.0095
+"team_1":0.0032,
+"team_2":0.0046,
+"any":0.0078
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0107,
+"smoy":0.0109,
 "all_star":{
-"team_1":0.0053,
-"any":0.0053
+"team_1":0.0052,
+"any":0.0052
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":1.8,
 "team_drtg":108.9,
@@ -113,14 +113,14 @@
 "ts":12,
 "usage100":75,
 "ft_pct":52,
-"fg3a_rate":62,
-"fta_rate":63,
-"ast100":44,
-"tov100":75,
+"fg3a_rate":61,
+"fta_rate":64,
+"ast100":45,
+"tov100":76,
 "dreb100":20,
 "oreb100":15,
 "blk100":29,
-"stl100":29
+"stl100":28
 },
 "team_name":"Trail Blazers",
 "team_color":"#E03A3E",
@@ -173,7 +173,7 @@
 "id":"4433218",
 "name":"Jaden Ivey",
 "season":2024,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2023,
@@ -197,7 +197,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2020,
-"similarity":50,
+"similarity":49,
 "seasons":[
 {
 "season":2019,
@@ -261,7 +261,7 @@
 "id":"2578213",
 "name":"Ben McLemore",
 "season":2016,
-"similarity":46,
+"similarity":45,
 "seasons":[
 {
 "season":2015,

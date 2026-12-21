@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T00:50:30.872503+00:00",
+"forecast_ts":"2026-12-21T05:25:42.902132+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__1564797b49__6a2507ece9",
-"team_run":"2026-12-21T0047Z__8298fd49da__8d38fdd9d5"
+"run_id":"2026-12-21__ebab585824__6a2507ece9",
+"team_run":"2026-12-21T0523Z__e5e6a9afd8__8d38fdd9d5"
 },
 "player":{
 "id":"5105817",
@@ -22,7 +22,7 @@
 "name":"Carson Cooper",
 "team":"LAL",
 "pos":"C",
-"jersey":null,
+"jersey":"20",
 "dob":"2004-04-09",
 "height_in":83.0,
 "weight_lb":245.0,
@@ -64,8 +64,8 @@
 ],
 "proj_gp":[
 4,
-21,
-46
+20,
+45
 ],
 "proj_ppg":3.1,
 "min":36,
@@ -91,9 +91,9 @@
 },
 "roy":0.0,
 "all_rookie":{
-"team_1":0.0001,
-"team_2":0.0002,
-"any":0.0003
+"team_1":0.0002,
+"team_2":0.0007,
+"any":0.0009
 },
 "smoy":0.0,
 "all_star":{
@@ -110,17 +110,17 @@
 "rookie":true,
 "returning":false,
 "percentiles":{
-"ts":61,
+"ts":62,
 "usage100":8,
 "ft_pct":7,
 "fg3a_rate":0,
 "fta_rate":100,
 "ast100":91,
-"tov100":46,
+"tov100":47,
 "dreb100":87,
 "oreb100":91,
 "blk100":0,
-"stl100":29
+"stl100":28
 },
 "team_name":"Lakers",
 "team_color":"#552583",

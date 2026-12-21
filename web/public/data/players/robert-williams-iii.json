@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T00:50:30.872503+00:00",
+"forecast_ts":"2026-12-21T05:25:42.902132+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__1564797b49__6a2507ece9",
-"team_run":"2026-12-21T0047Z__8298fd49da__8d38fdd9d5"
+"run_id":"2026-12-21__ebab585824__6a2507ece9",
+"team_run":"2026-12-21T0523Z__e5e6a9afd8__8d38fdd9d5"
 },
 "player":{
 "id":"4066211",
@@ -60,7 +60,7 @@
 "proj_war":[
 1.3,
 2.6,
-4.6
+4.7
 ],
 "proj_gp":[
 34,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0025,
-"any":0.0025
+"team_1":0.0031,
+"any":0.0031
 },
 "mip":0.0
 },
@@ -119,7 +119,7 @@
 "tov100":40,
 "dreb100":96,
 "oreb100":98,
-"blk100":97,
+"blk100":96,
 "stl100":58
 },
 "team_name":"Trail Blazers",
@@ -231,7 +231,7 @@
 "id":"3102529",
 "name":"Clint Capela",
 "season":2023,
-"similarity":33,
+"similarity":32,
 "seasons":[
 {
 "season":2022,
@@ -295,7 +295,7 @@
 "id":"4397424",
 "name":"Neemias Queta",
 "season":2026,
-"similarity":29,
+"similarity":28,
 "seasons":[
 {
 "season":2025,
@@ -315,7 +315,7 @@
 "id":"4348700",
 "name":"Goga Bitadze",
 "season":2025,
-"similarity":24,
+"similarity":23,
 "seasons":[
 {
 "season":2024,

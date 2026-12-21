@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T00:50:30.872503+00:00",
+"forecast_ts":"2026-12-21T05:25:42.902132+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__1564797b49__6a2507ece9",
-"team_run":"2026-12-21T0047Z__8298fd49da__8d38fdd9d5"
+"run_id":"2026-12-21__ebab585824__6a2507ece9",
+"team_run":"2026-12-21T0523Z__e5e6a9afd8__8d38fdd9d5"
 },
 "player":{
 "id":"3913174",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0009,
-"any":0.0009
+"team_1":0.0004,
+"any":0.0004
 },
 "mip":0.0
 },
@@ -112,15 +112,15 @@
 "percentiles":{
 "ts":69,
 "usage100":30,
-"ft_pct":30,
+"ft_pct":29,
 "fg3a_rate":93,
 "fta_rate":6,
-"ast100":44,
+"ast100":45,
 "tov100":7,
 "dreb100":10,
-"oreb100":29,
+"oreb100":28,
 "blk100":0,
-"stl100":7
+"stl100":8
 },
 "team_name":"Suns",
 "team_color":"#1D1160",
@@ -185,7 +185,7 @@
 "id":"2528794",
 "name":"Joe Harris",
 "season":2023,
-"similarity":70,
+"similarity":69,
 "seasons":[
 {
 "season":2022,
@@ -205,7 +205,7 @@
 "id":"2990969",
 "name":"Georges Niang",
 "season":2023,
-"similarity":66,
+"similarity":65,
 "seasons":[
 {
 "season":2022,
@@ -301,7 +301,7 @@
 "id":"2528353",
 "name":"Tony Snell",
 "season":2020,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2019,

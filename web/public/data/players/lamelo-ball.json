@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T00:50:30.872503+00:00",
+"forecast_ts":"2026-12-21T05:25:42.902132+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__1564797b49__6a2507ece9",
-"team_run":"2026-12-21T0047Z__8298fd49da__8d38fdd9d5"
+"run_id":"2026-12-21__ebab585824__6a2507ece9",
+"team_run":"2026-12-21T0523Z__e5e6a9afd8__8d38fdd9d5"
 },
 "player":{
 "id":"4432816",
@@ -63,9 +63,9 @@
 8.7
 ],
 "proj_gp":[
-44,
+43,
 64,
-73
+74
 ],
 "proj_ppg":16.6,
 "min":643,
@@ -73,21 +73,21 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.4351,
+"p65":0.4315,
 "injury":null,
 "awards":{
-"mvp":0.0004,
+"mvp":0.0008,
 "all_nba":{
-"team_1":0.0061,
-"team_2":0.0264,
-"team_3":0.0528,
-"any":0.0853
+"team_1":0.0054,
+"team_2":0.0301,
+"team_3":0.0525,
+"any":0.088
 },
-"dpoy":0.0007,
+"dpoy":0.0009,
 "all_def":{
-"team_1":0.0145,
-"team_2":0.0238,
-"any":0.0383
+"team_1":0.0163,
+"team_2":0.0263,
+"any":0.0426
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1155,
-"any":0.1155
+"team_1":0.1205,
+"any":0.1205
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":2.6,
 "team_drtg":106.6,
@@ -113,14 +113,14 @@
 "ts":24,
 "usage100":93,
 "ft_pct":57,
-"fg3a_rate":76,
+"fg3a_rate":75,
 "fta_rate":16,
 "ast100":94,
 "tov100":97,
 "dreb100":46,
-"oreb100":22,
-"blk100":6,
-"stl100":86
+"oreb100":21,
+"blk100":5,
+"stl100":85
 },
 "team_name":"Timberwolves",
 "team_color":"#0C2340",
@@ -167,7 +167,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2019,
-"similarity":29,
+"similarity":28,
 "seasons":[
 {
 "season":2018,
@@ -219,7 +219,7 @@
 "id":"3908809",
 "name":"Donovan Mitchell",
 "season":2022,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2021,
@@ -251,7 +251,7 @@
 "id":"4066421",
 "name":"Lonzo Ball",
 "season":2021,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2020,
@@ -275,7 +275,7 @@
 "id":"3907497",
 "name":"Dejounte Murray",
 "season":2024,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2023,
@@ -295,7 +295,7 @@
 },
 {
 "season":2027,
-"war":-0.4
+"war":-0.3
 }
 ]
 },

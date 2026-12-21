@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T00:50:30.872503+00:00",
+"forecast_ts":"2026-12-21T05:25:42.902132+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__1564797b49__6a2507ece9",
-"team_run":"2026-12-21T0047Z__8298fd49da__8d38fdd9d5"
+"run_id":"2026-12-21__ebab585824__6a2507ece9",
+"team_run":"2026-12-21T0523Z__e5e6a9afd8__8d38fdd9d5"
 },
 "player":{
 "id":"4873153",
@@ -63,7 +63,7 @@
 1.4
 ],
 "proj_gp":[
-55,
+54,
 74,
 81
 ],
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0009,
+"roy":0.0007,
 "all_rookie":{
-"team_1":0.0307,
-"team_2":0.1234,
-"any":0.1541
+"team_1":0.0302,
+"team_2":0.1246,
+"any":0.1548
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0008,
-"any":0.0008
+"team_1":0.0007,
+"any":0.0007
 },
 "mip":0.0
 },
@@ -115,11 +115,11 @@
 "ft_pct":40,
 "fg3a_rate":14,
 "fta_rate":50,
-"ast100":46,
+"ast100":47,
 "tov100":59,
 "dreb100":75,
 "oreb100":89,
-"blk100":56,
+"blk100":55,
 "stl100":65
 },
 "team_name":"Mavericks",
@@ -154,7 +154,7 @@
 "id":"4066297",
 "name":"Josh Jackson",
 "season":2019,
-"similarity":44,
+"similarity":43,
 "seasons":[
 {
 "season":2018,
@@ -206,7 +206,7 @@
 "id":"5104155",
 "name":"Bilal Coulibaly",
 "season":2025,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2024,
