@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
+"forecast_ts":"2026-12-21T00:50:30.872503+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__539b4592a5__6a2507ece9",
-"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-21__1564797b49__6a2507ece9",
+"team_run":"2026-12-21T0047Z__8298fd49da__8d38fdd9d5"
 },
 "player":{
 "id":"3062679",
@@ -60,34 +60,34 @@
 "proj_war":[
 1.4,
 3.8,
-6.9
+7.1
 ],
 "proj_gp":[
-45,
+46,
 67,
 76
 ],
-"proj_ppg":9.3,
+"proj_ppg":9.4,
 "min":720,
 "games_left":54,
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.599,
+"p65":0.6028,
 "injury":null,
 "awards":{
 "mvp":0.0001,
 "all_nba":{
-"team_1":0.0004,
-"team_2":0.0012,
-"team_3":0.005,
-"any":0.0066
+"team_1":0.0002,
+"team_2":0.002,
+"team_3":0.0052,
+"any":0.0074
 },
-"dpoy":0.0009,
+"dpoy":0.0006,
 "all_def":{
-"team_1":0.0122,
-"team_2":0.0255,
-"any":0.0377
+"team_1":0.0133,
+"team_2":0.0286,
+"any":0.0419
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0209,
-"any":0.0209
+"team_1":0.0236,
+"any":0.0236
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":2.4,
 "team_drtg":109.1,
@@ -118,7 +118,7 @@
 "ast100":80,
 "tov100":33,
 "dreb100":85,
-"oreb100":17,
+"oreb100":18,
 "blk100":11,
 "stl100":80
 },
@@ -185,7 +185,7 @@
 "id":"3964",
 "name":"Patrick Beverley",
 "season":2020,
-"similarity":34,
+"similarity":33,
 "seasons":[
 {
 "season":2019,
@@ -217,7 +217,7 @@
 "id":"2386",
 "name":"Andre Iguodala",
 "season":2016,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2015,
@@ -277,7 +277,7 @@
 "id":"3033",
 "name":"P.J. Tucker",
 "season":2016,
-"similarity":25,
+"similarity":24,
 "seasons":[
 {
 "season":2015,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
+"forecast_ts":"2026-12-21T00:50:30.872503+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__539b4592a5__6a2507ece9",
-"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-21__1564797b49__6a2507ece9",
+"team_run":"2026-12-21T0047Z__8298fd49da__8d38fdd9d5"
 },
 "player":{
 "id":"4683778",
@@ -58,12 +58,12 @@
 "impact_season":-0.9,
 "war":0.4,
 "proj_war":[
--1.6,
+-1.7,
 1.0,
-3.8
+3.9
 ],
 "proj_gp":[
-60,
+59,
 77,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8331,
+"p65":0.8329,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0006,
-"team_2":0.0037,
-"team_3":0.0084,
-"any":0.0127
+"team_1":0.0011,
+"team_2":0.0045,
+"team_3":0.0094,
+"any":0.015
 },
 "dpoy":0.0001,
 "all_def":{
-"team_1":0.0046,
-"team_2":0.0072,
-"any":0.0118
+"team_1":0.0048,
+"team_2":0.0087,
+"any":0.0135
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0372,
-"any":0.0372
+"team_1":0.0383,
+"any":0.0383
 },
-"mip":0.0186
+"mip":0.0209
 },
 "stocks100":1.7,
 "team_drtg":110.7,
@@ -120,7 +120,7 @@
 "dreb100":19,
 "oreb100":10,
 "blk100":22,
-"stl100":37
+"stl100":36
 },
 "team_name":"Thunder",
 "team_color":"#007AC1",
@@ -231,7 +231,7 @@
 "id":"2578213",
 "name":"Ben McLemore",
 "season":2015,
-"similarity":62,
+"similarity":61,
 "seasons":[
 {
 "season":2015,
@@ -279,7 +279,7 @@
 "id":"4277843",
 "name":"Gary Trent Jr.",
 "season":2021,
-"similarity":59,
+"similarity":58,
 "seasons":[
 {
 "season":2020,

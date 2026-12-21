@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
+"forecast_ts":"2026-12-21T00:50:30.872503+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__539b4592a5__6a2507ece9",
-"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-21__1564797b49__6a2507ece9",
+"team_run":"2026-12-21T0047Z__8298fd49da__8d38fdd9d5"
 },
 "player":{
 "id":"4278078",
@@ -63,7 +63,7 @@
 3.5
 ],
 "proj_gp":[
-43,
+45,
 65,
 74
 ],
@@ -73,7 +73,7 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.4921,
+"p65":0.4856,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-26"
@@ -82,15 +82,15 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0008,
-"team_3":0.002,
-"any":0.0028
+"team_2":0.0005,
+"team_3":0.0017,
+"any":0.0022
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0057,
-"team_2":0.0098,
-"any":0.0155
+"team_1":0.005,
+"team_2":0.0084,
+"any":0.0134
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0117,
-"any":0.0117
+"team_1":0.0126,
+"any":0.0126
 },
 "mip":0.0
 },
@@ -115,9 +115,9 @@
 "percentiles":{
 "ts":54,
 "usage100":52,
-"ft_pct":43,
+"ft_pct":42,
 "fg3a_rate":75,
-"fta_rate":52,
+"fta_rate":53,
 "ast100":4,
 "tov100":40,
 "dreb100":77,
@@ -260,7 +260,7 @@
 "id":"2327577",
 "name":"JaMychal Green",
 "season":2021,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2020,
@@ -300,7 +300,7 @@
 "id":"3554",
 "name":"Omri Casspi",
 "season":2016,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2015,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
+"forecast_ts":"2026-12-21T00:50:30.872503+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__539b4592a5__6a2507ece9",
-"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-21__1564797b49__6a2507ece9",
+"team_run":"2026-12-21T0047Z__8298fd49da__8d38fdd9d5"
 },
 "player":{
 "id":"4431736",
@@ -58,9 +58,9 @@
 "impact_season":0.3,
 "war":1.0,
 "proj_war":[
--0.0,
+-0.1,
 2.7,
-5.8
+6.0
 ],
 "proj_gp":[
 60,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8539,
+"p65":0.8462,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0006,
-"team_2":0.007,
-"team_3":0.0126,
-"any":0.0202
+"team_1":0.0007,
+"team_2":0.0044,
+"team_3":0.0154,
+"any":0.0205
 },
-"dpoy":0.0006,
+"dpoy":0.0008,
 "all_def":{
-"team_1":0.0607,
-"team_2":0.107,
-"any":0.1677
+"team_1":0.0647,
+"team_2":0.0992,
+"any":0.1639
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0589,
-"any":0.0589
+"team_1":0.0624,
+"any":0.0624
 },
-"mip":0.0008
+"mip":0.0005
 },
 "stocks100":2.3,
 "team_drtg":108.9,
@@ -118,9 +118,9 @@
 "ast100":10,
 "tov100":29,
 "dreb100":28,
-"oreb100":45,
+"oreb100":44,
 "blk100":56,
-"stl100":37
+"stl100":36
 },
 "team_name":"Trail Blazers",
 "team_color":"#E03A3E",
@@ -177,7 +177,7 @@
 "id":"4578893",
 "name":"Vit Krejci",
 "season":2026,
-"similarity":65,
+"similarity":64,
 "seasons":[
 {
 "season":2025,

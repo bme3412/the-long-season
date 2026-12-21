@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
+"forecast_ts":"2026-12-21T00:50:30.872503+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__539b4592a5__6a2507ece9",
-"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-21__1564797b49__6a2507ece9",
+"team_run":"2026-12-21T0047Z__8298fd49da__8d38fdd9d5"
 },
 "player":{
 "id":"4395712",
@@ -59,11 +59,11 @@
 "war":0.2,
 "proj_war":[
 -2.1,
-0.5,
-3.4
+0.6,
+3.5
 ],
 "proj_gp":[
-46,
+47,
 68,
 77
 ],
@@ -73,20 +73,20 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.6218,
+"p65":0.6327,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
 "team_1":0.0002,
-"team_2":0.0009,
-"team_3":0.0019,
-"any":0.003
+"team_2":0.0006,
+"team_3":0.0014,
+"any":0.0022
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0053,
-"team_2":0.0059,
+"team_1":0.0035,
+"team_2":0.0077,
 "any":0.0112
 },
 "roy":0.0,
@@ -100,7 +100,7 @@
 "team_1":0.0108,
 "any":0.0108
 },
-"mip":0.0002
+"mip":0.0
 },
 "stocks100":1.5,
 "team_drtg":112.1,
@@ -110,13 +110,13 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":18,
+"ts":17,
 "usage100":54,
 "ft_pct":60,
 "fg3a_rate":48,
 "fta_rate":48,
 "ast100":95,
-"tov100":76,
+"tov100":75,
 "dreb100":6,
 "oreb100":2,
 "blk100":11,
@@ -187,7 +187,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2017,
-"similarity":42,
+"similarity":41,
 "seasons":[
 {
 "season":2016,
@@ -267,7 +267,7 @@
 "id":"3064230",
 "name":"Cameron Payne",
 "season":2022,
-"similarity":35,
+"similarity":34,
 "seasons":[
 {
 "season":2021,

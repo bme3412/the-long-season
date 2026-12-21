@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
+"forecast_ts":"2026-12-21T00:50:30.872503+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__539b4592a5__6a2507ece9",
-"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-21__1564797b49__6a2507ece9",
+"team_run":"2026-12-21T0047Z__8298fd49da__8d38fdd9d5"
 },
 "player":{
 "id":"4432170",
@@ -63,7 +63,7 @@
 2.6
 ],
 "proj_gp":[
-55,
+54,
 74,
 81
 ],
@@ -117,12 +117,12 @@
 "usage100":45,
 "ft_pct":9,
 "fg3a_rate":9,
-"fta_rate":56,
+"fta_rate":57,
 "ast100":51,
-"tov100":67,
+"tov100":66,
 "dreb100":78,
 "oreb100":91,
-"blk100":92,
+"blk100":91,
 "stl100":96
 },
 "team_name":"Clippers",
@@ -164,7 +164,7 @@
 "id":"4684742",
 "name":"Ausar Thompson",
 "season":2025,
-"similarity":22,
+"similarity":21,
 "seasons":[
 {
 "season":2024,
@@ -204,7 +204,7 @@
 },
 {
 "season":2027,
-"war":1.7
+"war":1.5
 }
 ]
 },

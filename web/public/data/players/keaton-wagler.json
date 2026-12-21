@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
+"forecast_ts":"2026-12-21T00:50:30.872503+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__539b4592a5__6a2507ece9",
-"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-21__1564797b49__6a2507ece9",
+"team_run":"2026-12-21T0047Z__8298fd49da__8d38fdd9d5"
 },
 "player":{
 "id":"5254165",
@@ -58,13 +58,13 @@
 "impact_season":-1.9,
 "war":0.1,
 "proj_war":[
--1.8,
-0.3,
+-1.9,
+0.2,
 2.4
 ],
 "proj_gp":[
 58,
-76,
+77,
 82
 ],
 "proj_ppg":10.1,
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0032,
+"roy":0.0034,
 "all_rookie":{
-"team_1":0.1121,
-"team_2":0.3033,
-"any":0.4154
+"team_1":0.1074,
+"team_2":0.2958,
+"any":0.4032
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0015,
-"any":0.0015
+"team_1":0.0009,
+"any":0.0009
 },
 "mip":0.0
 },
@@ -116,7 +116,7 @@
 "fg3a_rate":57,
 "fta_rate":98,
 "ast100":64,
-"tov100":79,
+"tov100":78,
 "dreb100":49,
 "oreb100":40,
 "blk100":6,
@@ -234,7 +234,7 @@
 "id":"4845367",
 "name":"Stephon Castle",
 "season":2025,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2025,

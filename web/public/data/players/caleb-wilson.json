@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
+"forecast_ts":"2026-12-21T00:50:30.872503+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__539b4592a5__6a2507ece9",
-"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-21__1564797b49__6a2507ece9",
+"team_run":"2026-12-21T0047Z__8298fd49da__8d38fdd9d5"
 },
 "player":{
 "id":"5095151",
@@ -92,16 +92,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0115,
+"roy":0.0141,
 "all_rookie":{
-"team_1":0.1234,
-"team_2":0.2566,
-"any":0.38
+"team_1":0.1324,
+"team_2":0.2656,
+"any":0.398
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0015,
-"any":0.0015
+"team_1":0.003,
+"any":0.003
 },
 "mip":0.0
 },
@@ -120,7 +120,7 @@
 "fta_rate":48,
 "ast100":18,
 "tov100":84,
-"dreb100":62,
+"dreb100":61,
 "oreb100":65,
 "blk100":72,
 "stl100":93
@@ -133,7 +133,7 @@
 "id":"4683771",
 "name":"Ronald Holland II",
 "season":2026,
-"similarity":38,
+"similarity":37,
 "seasons":[
 {
 "season":2025,
@@ -153,7 +153,7 @@
 "id":"4395627",
 "name":"Cam Reddish",
 "season":2022,
-"similarity":26,
+"similarity":25,
 "seasons":[
 {
 "season":2021,
@@ -233,7 +233,7 @@
 "id":"4433192",
 "name":"Tari Eason",
 "season":2023,
-"similarity":21,
+"similarity":20,
 "seasons":[
 {
 "season":2023,
@@ -261,7 +261,7 @@
 "id":"5104155",
 "name":"Bilal Coulibaly",
 "season":2026,
-"similarity":20,
+"similarity":19,
 "seasons":[
 {
 "season":2025,
@@ -273,7 +273,7 @@
 },
 {
 "season":2027,
-"war":-0.2
+"war":-0.3
 }
 ]
 }

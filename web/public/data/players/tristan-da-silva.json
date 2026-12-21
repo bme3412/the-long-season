@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
+"forecast_ts":"2026-12-21T00:50:30.872503+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__539b4592a5__6a2507ece9",
-"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-21__1564797b49__6a2507ece9",
+"team_run":"2026-12-21T0047Z__8298fd49da__8d38fdd9d5"
 },
 "player":{
 "id":"4702382",
@@ -63,30 +63,30 @@
 5.1
 ],
 "proj_gp":[
-48,
+49,
 70,
 79
 ],
-"proj_ppg":14.3,
+"proj_ppg":14.4,
 "min":751,
 "games_left":55,
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6839,
+"p65":0.6829,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0026,
-"team_3":0.0081,
-"any":0.0109
+"team_1":0.0006,
+"team_2":0.002,
+"team_3":0.007,
+"any":0.0096
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0022,
-"team_2":0.0044,
+"team_1":0.002,
+"team_2":0.0046,
 "any":0.0066
 },
 "roy":0.0,
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.1599,
+"smoy":0.1565,
 "all_star":{
-"team_1":0.0327,
-"any":0.0327
+"team_1":0.0328,
+"any":0.0328
 },
-"mip":0.0055
+"mip":0.0045
 },
 "stocks100":1.0,
 "team_drtg":111.0,
@@ -120,7 +120,7 @@
 "dreb100":17,
 "oreb100":53,
 "blk100":11,
-"stl100":4
+"stl100":3
 },
 "team_name":"Magic",
 "team_color":"#0077C0",
@@ -175,7 +175,7 @@
 "id":"4065778",
 "name":"Max Strus",
 "season":2022,
-"similarity":59,
+"similarity":58,
 "seasons":[
 {
 "season":2021,
@@ -271,7 +271,7 @@
 "id":"3913174",
 "name":"Luke Kennard",
 "season":2022,
-"similarity":52,
+"similarity":51,
 "seasons":[
 {
 "season":2021,
@@ -303,7 +303,7 @@
 "id":"4431893",
 "name":"Jamison Battle",
 "season":2025,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2025,

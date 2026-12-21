@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
+"forecast_ts":"2026-12-21T00:50:30.872503+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__539b4592a5__6a2507ece9",
-"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-21__1564797b49__6a2507ece9",
+"team_run":"2026-12-21T0047Z__8298fd49da__8d38fdd9d5"
 },
 "player":{
 "id":"4873153",
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0006,
+"roy":0.0009,
 "all_rookie":{
-"team_1":0.0309,
-"team_2":0.1213,
-"any":0.1522
+"team_1":0.0307,
+"team_2":0.1234,
+"any":0.1541
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.001,
-"any":0.001
+"team_1":0.0008,
+"any":0.0008
 },
 "mip":0.0
 },
@@ -110,13 +110,13 @@
 "rookie":true,
 "returning":false,
 "percentiles":{
-"ts":8,
+"ts":9,
 "usage100":48,
 "ft_pct":40,
 "fg3a_rate":14,
-"fta_rate":49,
+"fta_rate":50,
 "ast100":46,
-"tov100":60,
+"tov100":59,
 "dreb100":75,
 "oreb100":89,
 "blk100":56,
@@ -130,7 +130,7 @@
 "id":"4610139",
 "name":"Jeremy Sochan",
 "season":2023,
-"similarity":58,
+"similarity":57,
 "seasons":[
 {
 "season":2023,
@@ -222,7 +222,7 @@
 },
 {
 "season":2027,
-"war":-0.2
+"war":-0.3
 }
 ]
 },

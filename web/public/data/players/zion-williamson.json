@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
+"forecast_ts":"2026-12-21T00:50:30.872503+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__539b4592a5__6a2507ece9",
-"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-21__1564797b49__6a2507ece9",
+"team_run":"2026-12-21T0047Z__8298fd49da__8d38fdd9d5"
 },
 "player":{
 "id":"4395628",
@@ -58,9 +58,9 @@
 "impact_season":1.0,
 "war":1.4,
 "proj_war":[
-1.0,
+0.9,
 3.4,
-6.7
+6.8
 ],
 "proj_gp":[
 48,
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6642,
+"p65":0.6718,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0032,
-"team_2":0.0176,
-"team_3":0.0322,
-"any":0.053
+"team_1":0.0033,
+"team_2":0.0165,
+"team_3":0.0356,
+"any":0.0554
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0157,
+"team_1":0.0149,
 "team_2":0.0265,
-"any":0.0422
+"any":0.0414
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1285,
-"any":0.1285
+"team_1":0.1352,
+"any":0.1352
 },
-"mip":0.0208
+"mip":0.0219
 },
 "stocks100":3.3,
 "team_drtg":115.7,
@@ -116,11 +116,11 @@
 "fg3a_rate":9,
 "fta_rate":97,
 "ast100":50,
-"tov100":67,
+"tov100":66,
 "dreb100":32,
-"oreb100":75,
+"oreb100":76,
 "blk100":67,
-"stl100":75
+"stl100":74
 },
 "team_name":"Pelicans",
 "team_color":"#0C2340",
@@ -199,7 +199,7 @@
 "id":"4066328",
 "name":"Jarrett Allen",
 "season":2026,
-"similarity":15,
+"similarity":14,
 "seasons":[
 {
 "season":2025,
@@ -315,7 +315,7 @@
 "id":"4396818",
 "name":"Jordan Miller",
 "season":2026,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2025,

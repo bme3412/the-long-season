@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
+"forecast_ts":"2026-12-21T00:50:30.872503+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__539b4592a5__6a2507ece9",
-"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-21__1564797b49__6a2507ece9",
+"team_run":"2026-12-21T0047Z__8298fd49da__8d38fdd9d5"
 },
 "player":{
 "id":"6578",
@@ -63,8 +63,8 @@
 1.7
 ],
 "proj_gp":[
-45,
-64,
+46,
+65,
 76
 ],
 "proj_ppg":4.8,
@@ -113,7 +113,7 @@
 "ts":13,
 "usage100":17,
 "ft_pct":19,
-"fg3a_rate":82,
+"fg3a_rate":83,
 "fta_rate":70,
 "ast100":21,
 "tov100":2,
@@ -203,7 +203,7 @@
 "id":"1006",
 "name":"Richard Jefferson",
 "season":2017,
-"similarity":31,
+"similarity":30,
 "seasons":[
 {
 "season":2016,
@@ -315,7 +315,7 @@
 "id":"4385",
 "name":"Mirza Teletovic",
 "season":2017,
-"similarity":15,
+"similarity":14,
 "seasons":[
 {
 "season":2016,

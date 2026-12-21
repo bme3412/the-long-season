@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
+"forecast_ts":"2026-12-21T00:50:30.872503+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__539b4592a5__6a2507ece9",
-"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-21__1564797b49__6a2507ece9",
+"team_run":"2026-12-21T0047Z__8298fd49da__8d38fdd9d5"
 },
 "player":{
 "id":"5214640",
@@ -63,9 +63,9 @@
 1.7
 ],
 "proj_gp":[
-32,
-53,
-70
+31,
+52,
+69
 ],
 "proj_ppg":7.3,
 "min":339,
@@ -117,10 +117,10 @@
 "fta_rate":88,
 "ast100":86,
 "tov100":91,
-"dreb100":30,
+"dreb100":31,
 "oreb100":56,
 "blk100":1,
-"stl100":68
+"stl100":69
 },
 "team_name":"Bucks",
 "team_color":"#00471B",
@@ -137,7 +137,7 @@
 "id":"4683678",
 "name":"Scoot Henderson",
 "season":2025,
-"similarity":31,
+"similarity":30,
 "seasons":[
 {
 "season":2024,
@@ -209,7 +209,7 @@
 "id":"4845367",
 "name":"Stephon Castle",
 "season":2026,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2025,
@@ -273,7 +273,7 @@
 },
 {
 "season":2027,
-"war":0.7
+"war":0.5
 }
 ]
 }

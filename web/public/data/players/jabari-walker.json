@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
+"forecast_ts":"2026-12-21T00:50:30.872503+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__539b4592a5__6a2507ece9",
-"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-21__1564797b49__6a2507ece9",
+"team_run":"2026-12-21T0047Z__8298fd49da__8d38fdd9d5"
 },
 "player":{
 "id":"4432446",
@@ -74,10 +74,7 @@
 "can_miss":-3,
 "ineligible_65":true,
 "p65":0.0,
-"injury":{
-"status":"Day-To-Day",
-"return_date":"2026-12-21"
-},
+"injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
@@ -100,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0012,
-"any":0.0012
+"team_1":0.0004,
+"any":0.0004
 },
 "mip":0.0
 },
@@ -113,13 +110,13 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":36,
+"ts":37,
 "usage100":34,
 "ft_pct":16,
 "fg3a_rate":32,
 "fta_rate":62,
 "ast100":17,
-"tov100":8,
+"tov100":7,
 "dreb100":90,
 "oreb100":85,
 "blk100":1,
@@ -210,7 +207,7 @@
 "id":"6578",
 "name":"Harrison Barnes",
 "season":2015,
-"similarity":44,
+"similarity":43,
 "seasons":[
 {
 "season":2015,

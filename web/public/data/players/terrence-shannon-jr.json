@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-20T18:16:43.279242+00:00",
+"forecast_ts":"2026-12-21T00:50:30.872503+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-20__539b4592a5__6a2507ece9",
-"team_run":"2026-12-20T1814Z__8d7280e542__8d38fdd9d5"
+"run_id":"2026-12-21__1564797b49__6a2507ece9",
+"team_run":"2026-12-21T0047Z__8298fd49da__8d38fdd9d5"
 },
 "player":{
 "id":"4432847",
@@ -63,7 +63,7 @@
 3.4
 ],
 "proj_gp":[
-40,
+39,
 63,
 74
 ],
@@ -73,7 +73,7 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.3367,
+"p65":0.3346,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-21"
@@ -81,16 +81,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0003,
-"team_2":0.0015,
-"team_3":0.0033,
-"any":0.0051
+"team_1":0.0002,
+"team_2":0.0004,
+"team_3":0.0025,
+"any":0.0031
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0019,
-"team_2":0.002,
-"any":0.0039
+"team_1":0.0008,
+"team_2":0.0012,
+"any":0.002
 },
 "roy":0.0,
 "all_rookie":{
@@ -98,12 +98,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0179,
+"smoy":0.0173,
 "all_star":{
-"team_1":0.0132,
-"any":0.0132
+"team_1":0.0113,
+"any":0.0113
 },
-"mip":0.0071
+"mip":0.0076
 },
 "stocks100":1.1,
 "team_drtg":106.6,
@@ -115,10 +115,10 @@
 "percentiles":{
 "ts":76,
 "usage100":70,
-"ft_pct":51,
+"ft_pct":50,
 "fg3a_rate":37,
 "fta_rate":93,
-"ast100":65,
+"ast100":66,
 "tov100":70,
 "dreb100":33,
 "oreb100":15,
@@ -190,7 +190,7 @@
 },
 {
 "season":2027,
-"war":0.2
+"war":0.1
 }
 ]
 },
@@ -226,7 +226,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2023,
-"similarity":39,
+"similarity":38,
 "seasons":[
 {
 "season":2022,
@@ -258,7 +258,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2026,
-"similarity":38,
+"similarity":37,
 "seasons":[
 {
 "season":2025,
