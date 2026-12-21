@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T05:25:42.902132+00:00",
+"forecast_ts":"2026-12-21T13:26:21.430143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__ebab585824__6a2507ece9",
-"team_run":"2026-12-21T0523Z__e5e6a9afd8__8d38fdd9d5"
+"run_id":"2026-12-21__d42e82a9c4__6a2507ece9",
+"team_run":"2026-12-21T1323Z__ba5d1045e2__8d38fdd9d5"
 },
 "player":{
 "id":"3917376",
@@ -65,7 +65,7 @@
 "proj_gp":[
 39,
 60,
-70
+69
 ],
 "proj_ppg":16.9,
 "min":557,
@@ -73,21 +73,21 @@
 "max_gp":71,
 "can_miss":6,
 "ineligible_65":false,
-"p65":0.2462,
+"p65":0.2386,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0003,
-"team_2":0.0026,
-"team_3":0.0077,
-"any":0.0106
+"team_1":0.0004,
+"team_2":0.0029,
+"team_3":0.0061,
+"any":0.0094
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0025,
-"team_2":0.0038,
-"any":0.0063
+"team_1":0.002,
+"team_2":0.0044,
+"any":0.0064
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0498,
-"any":0.0498
+"team_1":0.0473,
+"any":0.0473
 },
 "mip":0.0
 },
@@ -116,7 +116,7 @@
 "fg3a_rate":20,
 "fta_rate":68,
 "ast100":57,
-"tov100":63,
+"tov100":64,
 "dreb100":58,
 "oreb100":54,
 "blk100":36,
@@ -191,7 +191,7 @@
 "id":"3149673",
 "name":"Pascal Siakam",
 "season":2026,
-"similarity":65,
+"similarity":66,
 "seasons":[
 {
 "season":2025,
@@ -203,7 +203,7 @@
 },
 {
 "season":2027,
-"war":1.9
+"war":2.0
 }
 ]
 },
@@ -211,7 +211,7 @@
 "id":"2394",
 "name":"Kevin Martin",
 "season":2015,
-"similarity":52,
+"similarity":53,
 "seasons":[
 {
 "season":2015,
@@ -255,7 +255,7 @@
 "id":"4249",
 "name":"Gordon Hayward",
 "season":2021,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2020,
@@ -283,7 +283,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2025,
-"similarity":47,
+"similarity":48,
 "seasons":[
 {
 "season":2024,

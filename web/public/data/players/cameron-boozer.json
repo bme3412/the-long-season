@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T05:25:42.902132+00:00",
+"forecast_ts":"2026-12-21T13:26:21.430143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__ebab585824__6a2507ece9",
-"team_run":"2026-12-21T0523Z__e5e6a9afd8__8d38fdd9d5"
+"run_id":"2026-12-21__d42e82a9c4__6a2507ece9",
+"team_run":"2026-12-21T1323Z__ba5d1045e2__8d38fdd9d5"
 },
 "player":{
 "id":"5041935",
@@ -60,10 +60,10 @@
 "proj_war":[
 -0.8,
 1.6,
-4.5
+4.6
 ],
 "proj_gp":[
-37,
+36,
 57,
 67
 ],
@@ -73,7 +73,7 @@
 "max_gp":68,
 "can_miss":3,
 "ineligible_65":false,
-"p65":0.1865,
+"p65":0.1936,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-21"
@@ -83,25 +83,25 @@
 "all_nba":{
 "team_1":0.0001,
 "team_2":0.0008,
-"team_3":0.0025,
-"any":0.0034
+"team_3":0.0019,
+"any":0.0028
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0042,
-"team_2":0.0051,
-"any":0.0093
+"team_1":0.0043,
+"team_2":0.0049,
+"any":0.0092
 },
-"roy":0.0351,
+"roy":0.0359,
 "all_rookie":{
-"team_1":0.3855,
-"team_2":0.3665,
-"any":0.752
+"team_1":0.389,
+"team_2":0.3617,
+"any":0.7507
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0205,
-"any":0.0205
+"team_1":0.0217,
+"any":0.0217
 },
 "mip":0.0
 },
@@ -123,7 +123,7 @@
 "dreb100":96,
 "oreb100":73,
 "blk100":67,
-"stl100":28
+"stl100":29
 },
 "team_name":"Grizzlies",
 "team_color":"#5D76A9",
@@ -185,7 +185,7 @@
 "id":"4433134",
 "name":"Scottie Barnes",
 "season":2024,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2023,
@@ -241,7 +241,7 @@
 "id":"4701230",
 "name":"Jalen Johnson",
 "season":2026,
-"similarity":16,
+"similarity":17,
 "seasons":[
 {
 "season":2025,

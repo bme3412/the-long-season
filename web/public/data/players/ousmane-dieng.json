@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T05:25:42.902132+00:00",
+"forecast_ts":"2026-12-21T13:26:21.430143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__ebab585824__6a2507ece9",
-"team_run":"2026-12-21T0523Z__e5e6a9afd8__8d38fdd9d5"
+"run_id":"2026-12-21__d42e82a9c4__6a2507ece9",
+"team_run":"2026-12-21T1323Z__ba5d1045e2__8d38fdd9d5"
 },
 "player":{
 "id":"4997526",
@@ -63,7 +63,7 @@
 1.7
 ],
 "proj_gp":[
-31,
+32,
 52,
 68
 ],
@@ -111,9 +111,9 @@
 "returning":true,
 "percentiles":{
 "ts":28,
-"usage100":27,
+"usage100":26,
 "ft_pct":5,
-"fg3a_rate":64,
+"fg3a_rate":65,
 "fta_rate":44,
 "ast100":86,
 "tov100":40,
@@ -179,7 +179,7 @@
 "id":"4066372",
 "name":"Kevin Huerter",
 "season":2020,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2019,
@@ -211,7 +211,7 @@
 "id":"2581177",
 "name":"Rodney Hood",
 "season":2015,
-"similarity":32,
+"similarity":33,
 "seasons":[
 {
 "season":2015,
@@ -267,7 +267,7 @@
 "id":"2583632",
 "name":"Royce O'Neale",
 "season":2018,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2018,
@@ -295,7 +295,7 @@
 "id":"4278594",
 "name":"Naji Marshall",
 "season":2023,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2022,

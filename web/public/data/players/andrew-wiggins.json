@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T05:25:42.902132+00:00",
+"forecast_ts":"2026-12-21T13:26:21.430143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__ebab585824__6a2507ece9",
-"team_run":"2026-12-21T0523Z__e5e6a9afd8__8d38fdd9d5"
+"run_id":"2026-12-21__d42e82a9c4__6a2507ece9",
+"team_run":"2026-12-21T1323Z__ba5d1045e2__8d38fdd9d5"
 },
 "player":{
 "id":"3059319",
@@ -59,8 +59,8 @@
 "war":0.3,
 "proj_war":[
 -1.1,
-0.8,
-2.9
+0.7,
+2.8
 ],
 "proj_gp":[
 49,
@@ -73,7 +73,7 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.0705,
+"p65":0.0743,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-21"
@@ -83,14 +83,14 @@
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0002,
-"any":0.0002
+"team_3":0.0,
+"any":0.0
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0002,
-"team_2":0.0007,
-"any":0.0009
+"team_1":0.0001,
+"team_2":0.0004,
+"any":0.0005
 },
 "roy":0.0,
 "all_rookie":{
@@ -98,7 +98,7 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0003,
+"smoy":0.0001,
 "all_star":{
 "team_1":0.0029,
 "any":0.0029
@@ -262,7 +262,7 @@
 "id":"3201",
 "name":"Jared Dudley",
 "season":2019,
-"similarity":45,
+"similarity":46,
 "seasons":[
 {
 "season":2018,
@@ -342,7 +342,7 @@
 "id":"2579321",
 "name":"James Ennis III",
 "season":2020,
-"similarity":43,
+"similarity":44,
 "seasons":[
 {
 "season":2019,

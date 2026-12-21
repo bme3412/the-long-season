@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T05:25:42.902132+00:00",
+"forecast_ts":"2026-12-21T13:26:21.430143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__ebab585824__6a2507ece9",
-"team_run":"2026-12-21T0523Z__e5e6a9afd8__8d38fdd9d5"
+"run_id":"2026-12-21__d42e82a9c4__6a2507ece9",
+"team_run":"2026-12-21T1323Z__ba5d1045e2__8d38fdd9d5"
 },
 "player":{
 "id":"4432639",
@@ -73,7 +73,7 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.824,
+"p65":0.8254,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2026-12-23"
@@ -81,16 +81,16 @@
 "awards":{
 "mvp":0.0012,
 "all_nba":{
-"team_1":0.0043,
-"team_2":0.0318,
-"team_3":0.071,
-"any":0.1071
+"team_1":0.0067,
+"team_2":0.0332,
+"team_3":0.07,
+"any":0.1099
 },
-"dpoy":0.0001,
+"dpoy":0.0003,
 "all_def":{
-"team_1":0.009,
-"team_2":0.0166,
-"any":0.0256
+"team_1":0.0096,
+"team_2":0.019,
+"any":0.0286
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1777,
-"any":0.1777
+"team_1":0.1805,
+"any":0.1805
 },
-"mip":0.0007
+"mip":0.0004
 },
 "stocks100":2.1,
 "team_drtg":110.4,
@@ -113,7 +113,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":67,
+"ts":68,
 "usage100":48,
 "ft_pct":76,
 "fg3a_rate":54,
@@ -123,7 +123,7 @@
 "dreb100":71,
 "oreb100":63,
 "blk100":67,
-"stl100":8
+"stl100":9
 },
 "team_name":"Rockets",
 "team_color":"#CE1141",
@@ -222,7 +222,7 @@
 "id":"4593125",
 "name":"Santi Aldama",
 "season":2023,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2022,
@@ -254,7 +254,7 @@
 "id":"4278355",
 "name":"Obi Toppin",
 "season":2022,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2021,
@@ -286,7 +286,7 @@
 "id":"4278104",
 "name":"Michael Porter Jr.",
 "season":2023,
-"similarity":44,
+"similarity":45,
 "seasons":[
 {
 "season":2022,

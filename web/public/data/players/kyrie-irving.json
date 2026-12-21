@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T05:25:42.902132+00:00",
+"forecast_ts":"2026-12-21T13:26:21.430143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__ebab585824__6a2507ece9",
-"team_run":"2026-12-21T0523Z__e5e6a9afd8__8d38fdd9d5"
+"run_id":"2026-12-21__d42e82a9c4__6a2507ece9",
+"team_run":"2026-12-21T1323Z__ba5d1045e2__8d38fdd9d5"
 },
 "player":{
 "id":"6442",
@@ -60,11 +60,11 @@
 "proj_war":[
 2.4,
 5.3,
-8.8
+8.7
 ],
 "proj_gp":[
 43,
-64,
+63,
 73
 ],
 "proj_ppg":16.8,
@@ -73,24 +73,24 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.4673,
+"p65":0.4569,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2026-12-22"
 },
 "awards":{
-"mvp":0.0004,
+"mvp":0.0006,
 "all_nba":{
-"team_1":0.0036,
+"team_1":0.0028,
 "team_2":0.0149,
-"team_3":0.0332,
-"any":0.0517
+"team_3":0.0313,
+"any":0.049
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0069,
-"team_2":0.0114,
-"any":0.0183
+"team_1":0.0068,
+"team_2":0.0092,
+"any":0.016
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1256,
-"any":0.1256
+"team_1":0.1264,
+"any":0.1264
 },
 "mip":0.0
 },
@@ -116,11 +116,11 @@
 "ts":24,
 "usage100":86,
 "ft_pct":86,
-"fg3a_rate":56,
+"fg3a_rate":57,
 "fta_rate":36,
 "ast100":83,
 "tov100":29,
-"dreb100":21,
+"dreb100":22,
 "oreb100":25,
 "blk100":44,
 "stl100":45
@@ -228,7 +228,7 @@
 "id":"2566769",
 "name":"Malcolm Brogdon",
 "season":2024,
-"similarity":32,
+"similarity":33,
 "seasons":[
 {
 "season":2023,
@@ -272,7 +272,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2022,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2021,
@@ -324,7 +324,7 @@
 "id":"3078576",
 "name":"Derrick White",
 "season":2026,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2025,

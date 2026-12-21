@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T05:25:42.902132+00:00",
+"forecast_ts":"2026-12-21T13:26:21.430143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__ebab585824__6a2507ece9",
-"team_run":"2026-12-21T0523Z__e5e6a9afd8__8d38fdd9d5"
+"run_id":"2026-12-21__d42e82a9c4__6a2507ece9",
+"team_run":"2026-12-21T1323Z__ba5d1045e2__8d38fdd9d5"
 },
 "player":{
 "id":"4278039",
@@ -59,7 +59,7 @@
 "war":1.4,
 "proj_war":[
 1.0,
-3.6,
+3.7,
 6.8
 ],
 "proj_gp":[
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8463,
+"p65":0.8509,
 "injury":null,
 "awards":{
-"mvp":0.0005,
+"mvp":0.0003,
 "all_nba":{
-"team_1":0.0137,
-"team_2":0.0607,
-"team_3":0.1151,
-"any":0.1895
+"team_1":0.0125,
+"team_2":0.0653,
+"team_3":0.1138,
+"any":0.1916
 },
-"dpoy":0.0006,
+"dpoy":0.0002,
 "all_def":{
-"team_1":0.0222,
-"team_2":0.0359,
-"any":0.0581
+"team_1":0.019,
+"team_2":0.0403,
+"any":0.0593
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2526,
-"any":0.2526
+"team_1":0.2467,
+"any":0.2467
 },
-"mip":0.0032
+"mip":0.0028
 },
 "stocks100":2.3,
 "team_drtg":108.8,
@@ -120,7 +120,7 @@
 "dreb100":10,
 "oreb100":35,
 "blk100":44,
-"stl100":53
+"stl100":52
 },
 "team_name":"Hawks",
 "team_color":"#C8102E",
@@ -205,7 +205,7 @@
 "id":"3147657",
 "name":"Mikal Bridges",
 "season":2024,
-"similarity":61,
+"similarity":62,
 "seasons":[
 {
 "season":2023,
@@ -233,7 +233,7 @@
 "id":"6588",
 "name":"Evan Fournier",
 "season":2021,
-"similarity":57,
+"similarity":58,
 "seasons":[
 {
 "season":2020,
@@ -285,7 +285,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2020,
-"similarity":52,
+"similarity":53,
 "seasons":[
 {
 "season":2019,

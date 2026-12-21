@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T05:25:42.902132+00:00",
+"forecast_ts":"2026-12-21T13:26:21.430143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__ebab585824__6a2507ece9",
-"team_run":"2026-12-21T0523Z__e5e6a9afd8__8d38fdd9d5"
+"run_id":"2026-12-21__d42e82a9c4__6a2507ece9",
+"team_run":"2026-12-21T1323Z__ba5d1045e2__8d38fdd9d5"
 },
 "player":{
 "id":"4432810",
@@ -58,14 +58,14 @@
 "impact_season":-1.4,
 "war":0.3,
 "proj_war":[
--1.0,
+-0.9,
 0.7,
 2.5
 ],
 "proj_gp":[
 45,
 63,
-75
+74
 ],
 "proj_ppg":9.5,
 "min":458,
@@ -110,11 +110,11 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":80,
+"ts":79,
 "usage100":70,
 "ft_pct":62,
 "fg3a_rate":22,
-"fta_rate":46,
+"fta_rate":47,
 "ast100":3,
 "tov100":59,
 "dreb100":60,
@@ -231,7 +231,7 @@
 "id":"3908845",
 "name":"John Collins",
 "season":2024,
-"similarity":25,
+"similarity":26,
 "seasons":[
 {
 "season":2023,

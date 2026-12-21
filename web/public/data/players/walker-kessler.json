@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T05:25:42.902132+00:00",
+"forecast_ts":"2026-12-21T13:26:21.430143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__ebab585824__6a2507ece9",
-"team_run":"2026-12-21T0523Z__e5e6a9afd8__8d38fdd9d5"
+"run_id":"2026-12-21__d42e82a9c4__6a2507ece9",
+"team_run":"2026-12-21T1323Z__ba5d1045e2__8d38fdd9d5"
 },
 "player":{
 "id":"4433136",
@@ -59,8 +59,8 @@
 "war":1.8,
 "proj_war":[
 2.0,
-4.8,
-8.0
+4.7,
+8.1
 ],
 "proj_gp":[
 59,
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8335,
+"p65":0.8319,
 "injury":null,
 "awards":{
-"mvp":0.0006,
+"mvp":0.0009,
 "all_nba":{
-"team_1":0.0045,
-"team_2":0.0266,
-"team_3":0.0524,
-"any":0.0835
+"team_1":0.0038,
+"team_2":0.0248,
+"team_3":0.0503,
+"any":0.0789
 },
-"dpoy":0.0044,
+"dpoy":0.0036,
 "all_def":{
-"team_1":0.1461,
-"team_2":0.2008,
-"any":0.3469
+"team_1":0.1422,
+"team_2":0.1964,
+"any":0.3386
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1395,
-"any":0.1395
+"team_1":0.1365,
+"any":0.1365
 },
 "mip":0.0
 },
@@ -199,7 +199,7 @@
 "id":"4351852",
 "name":"Mitchell Robinson",
 "season":2023,
-"similarity":44,
+"similarity":45,
 "seasons":[
 {
 "season":2022,
@@ -259,7 +259,7 @@
 "id":"3134908",
 "name":"Jakob Poeltl",
 "season":2020,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2019,

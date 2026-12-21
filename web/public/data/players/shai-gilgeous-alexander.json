@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T05:25:42.902132+00:00",
+"forecast_ts":"2026-12-21T13:26:21.430143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__ebab585824__6a2507ece9",
-"team_run":"2026-12-21T0523Z__e5e6a9afd8__8d38fdd9d5"
+"run_id":"2026-12-21__d42e82a9c4__6a2507ece9",
+"team_run":"2026-12-21T1323Z__ba5d1045e2__8d38fdd9d5"
 },
 "player":{
 "id":"4278073",
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8315,
+"p65":0.8295,
 "injury":null,
 "awards":{
-"mvp":0.0973,
+"mvp":0.0967,
 "all_nba":{
-"team_1":0.7519,
-"team_2":0.0753,
-"team_3":0.0039,
-"any":0.8311
+"team_1":0.7507,
+"team_2":0.0731,
+"team_3":0.0051,
+"any":0.8289
 },
-"dpoy":0.0001,
+"dpoy":0.0004,
 "all_def":{
-"team_1":0.0336,
-"team_2":0.0609,
-"any":0.0945
+"team_1":0.0319,
+"team_2":0.0573,
+"any":0.0892
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.9859,
-"any":0.9859
+"team_1":0.9877,
+"any":0.9877
 },
-"mip":0.0005
+"mip":0.0011
 },
 "stocks100":2.5,
 "team_drtg":110.8,
@@ -120,7 +120,7 @@
 "dreb100":32,
 "oreb100":17,
 "blk100":67,
-"stl100":28
+"stl100":29
 },
 "team_name":"Thunder",
 "team_color":"#007AC1",
@@ -235,7 +235,7 @@
 "id":"4249",
 "name":"Gordon Hayward",
 "season":2017,
-"similarity":22,
+"similarity":23,
 "seasons":[
 {
 "season":2016,
@@ -267,7 +267,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2017,
-"similarity":20,
+"similarity":21,
 "seasons":[
 {
 "season":2016,
@@ -299,7 +299,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2026,
-"similarity":19,
+"similarity":20,
 "seasons":[
 {
 "season":2025,
@@ -319,7 +319,7 @@
 "id":"4065648",
 "name":"Jayson Tatum",
 "season":2024,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2023,

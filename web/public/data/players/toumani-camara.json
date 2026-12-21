@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T05:25:42.902132+00:00",
+"forecast_ts":"2026-12-21T13:26:21.430143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__ebab585824__6a2507ece9",
-"team_run":"2026-12-21T0523Z__e5e6a9afd8__8d38fdd9d5"
+"run_id":"2026-12-21__d42e82a9c4__6a2507ece9",
+"team_run":"2026-12-21T1323Z__ba5d1045e2__8d38fdd9d5"
 },
 "player":{
 "id":"4431736",
@@ -58,12 +58,12 @@
 "impact_season":0.3,
 "war":1.0,
 "proj_war":[
--0.0,
+-0.1,
 2.7,
 6.0
 ],
 "proj_gp":[
-59,
+60,
 77,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8476,
+"p65":0.846,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.001,
-"team_2":0.005,
-"team_3":0.0112,
-"any":0.0172
+"team_1":0.0009,
+"team_2":0.0064,
+"team_3":0.0152,
+"any":0.0225
 },
-"dpoy":0.0013,
+"dpoy":0.0018,
 "all_def":{
-"team_1":0.0588,
-"team_2":0.1028,
-"any":0.1616
+"team_1":0.0654,
+"team_2":0.1103,
+"any":0.1757
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0596,
-"any":0.0596
+"team_1":0.0665,
+"any":0.0665
 },
-"mip":0.0007
+"mip":0.0005
 },
 "stocks100":2.3,
 "team_drtg":108.9,
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":56,
+"ts":57,
 "usage100":38,
 "ft_pct":47,
 "fg3a_rate":90,
@@ -261,7 +261,7 @@
 "id":"2578185",
 "name":"Dorian Finney-Smith",
 "season":2022,
-"similarity":62,
+"similarity":63,
 "seasons":[
 {
 "season":2021,
@@ -293,7 +293,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2021,
-"similarity":60,
+"similarity":61,
 "seasons":[
 {
 "season":2020,

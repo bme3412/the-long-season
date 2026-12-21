@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T05:25:42.902132+00:00",
+"forecast_ts":"2026-12-21T13:26:21.430143+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__ebab585824__6a2507ece9",
-"team_run":"2026-12-21T0523Z__e5e6a9afd8__8d38fdd9d5"
+"run_id":"2026-12-21__d42e82a9c4__6a2507ece9",
+"team_run":"2026-12-21T1323Z__ba5d1045e2__8d38fdd9d5"
 },
 "player":{
 "id":"3907497",
@@ -58,22 +58,22 @@
 "impact_season":-3.3,
 "war":0.2,
 "proj_war":[
--1.9,
+-1.8,
 0.5,
 3.1
 ],
 "proj_gp":[
 36,
 58,
-68
+67
 ],
-"proj_ppg":10.9,
+"proj_ppg":11.0,
 "min":423,
 "games_left":54,
 "max_gp":68,
 "can_miss":3,
 "ineligible_65":false,
-"p65":0.0015,
+"p65":0.0024,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0031,
-"any":0.0031
+"team_1":0.0022,
+"any":0.0022
 },
 "mip":0.0
 },
@@ -114,7 +114,7 @@
 "usage100":68,
 "ft_pct":82,
 "fg3a_rate":18,
-"fta_rate":45,
+"fta_rate":46,
 "ast100":72,
 "tov100":79,
 "dreb100":52,
@@ -217,7 +217,7 @@
 "id":"2768",
 "name":"Jarrett Jack",
 "season":2015,
-"similarity":44,
+"similarity":45,
 "seasons":[
 {
 "season":2015,
@@ -281,7 +281,7 @@
 "id":"4239",
 "name":"Evan Turner",
 "season":2017,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2016,
