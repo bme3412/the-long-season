@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T22:01:43.747300+00:00",
+"forecast_ts":"2026-12-22T06:36:57.303063+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__dd0ec880c0__6a2507ece9",
-"team_run":"2026-12-21T2159Z__ba5d1045e2__8d38fdd9d5"
+"run_id":"2026-12-22__c9ab02f5a7__6a2507ece9",
+"team_run":"2026-12-22T0635Z__0d0c3c59f0__8d38fdd9d5"
 },
 "player":{
 "id":"4280151",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.002,
-"any":0.002
+"team_1":0.0011,
+"any":0.0011
 },
 "mip":0.0
 },
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":80,
-"usage100":71,
+"ts":78,
+"usage100":72,
 "ft_pct":95,
 "fg3a_rate":86,
-"fta_rate":21,
+"fta_rate":22,
 "ast100":36,
-"tov100":25,
+"tov100":23,
 "dreb100":52,
 "oreb100":63,
-"blk100":22,
-"stl100":3
+"blk100":21,
+"stl100":2
 },
 "team_name":"Hawks",
 "team_color":"#C8102E",
@@ -193,7 +193,7 @@
 "id":"4065778",
 "name":"Max Strus",
 "season":2022,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2021,
@@ -225,7 +225,7 @@
 "id":"6426",
 "name":"Davis Bertans",
 "season":2020,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2019,
@@ -257,7 +257,7 @@
 "id":"6475",
 "name":"Klay Thompson",
 "season":2016,
-"similarity":35,
+"similarity":34,
 "seasons":[
 {
 "season":2015,
@@ -285,7 +285,7 @@
 "id":"3913174",
 "name":"Luke Kennard",
 "season":2022,
-"similarity":34,
+"similarity":33,
 "seasons":[
 {
 "season":2021,
@@ -317,7 +317,7 @@
 "id":"4066383",
 "name":"Miles Bridges",
 "season":2026,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2025,
@@ -329,7 +329,7 @@
 },
 {
 "season":2027,
-"war":2.9
+"war":3.0
 }
 ]
 }

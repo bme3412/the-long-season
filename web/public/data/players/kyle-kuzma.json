@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T22:01:43.747300+00:00",
+"forecast_ts":"2026-12-22T06:36:57.303063+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__dd0ec880c0__6a2507ece9",
-"team_run":"2026-12-21T2159Z__ba5d1045e2__8d38fdd9d5"
+"run_id":"2026-12-22__c9ab02f5a7__6a2507ece9",
+"team_run":"2026-12-22T0635Z__0d0c3c59f0__8d38fdd9d5"
 },
 "player":{
 "id":"3134907",
@@ -58,22 +58,22 @@
 "impact_season":-2.3,
 "war":-0.3,
 "proj_war":[
--3.1,
+-3.2,
 -0.7,
 1.5
 ],
 "proj_gp":[
-47,
+48,
 67,
 75
 ],
 "proj_ppg":12.2,
 "min":691,
-"games_left":52,
-"max_gp":77,
-"can_miss":12,
+"games_left":51,
+"max_gp":76,
+"can_miss":11,
 "ineligible_65":false,
-"p65":0.4637,
+"p65":0.4717,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-23"
@@ -83,14 +83,14 @@
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0,
-"any":0.0
+"team_3":0.0001,
+"any":0.0001
 },
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0004,
-"team_2":0.0006,
-"any":0.001
+"team_2":0.001,
+"any":0.0014
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0014,
-"any":0.0014
+"team_1":0.0015,
+"any":0.0015
 },
-"mip":0.0001
+"mip":0.0002
 },
 "stocks100":1.9,
 "team_drtg":118.9,
@@ -113,17 +113,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":20,
-"usage100":63,
+"ts":22,
+"usage100":64,
 "ft_pct":2,
 "fg3a_rate":54,
-"fta_rate":56,
+"fta_rate":57,
 "ast100":49,
-"tov100":47,
+"tov100":46,
 "dreb100":64,
 "oreb100":40,
 "blk100":51,
-"stl100":20
+"stl100":21
 },
 "team_name":"Bucks",
 "team_color":"#00471B",
@@ -188,7 +188,7 @@
 "id":"6461",
 "name":"Markieff Morris",
 "season":2020,
-"similarity":65,
+"similarity":64,
 "seasons":[
 {
 "season":2019,
@@ -220,7 +220,7 @@
 "id":"6619",
 "name":"Terrence Ross",
 "season":2022,
-"similarity":55,
+"similarity":54,
 "seasons":[
 {
 "season":2021,
@@ -272,7 +272,7 @@
 "id":"4249",
 "name":"Gordon Hayward",
 "season":2022,
-"similarity":52,
+"similarity":51,
 "seasons":[
 {
 "season":2021,
@@ -296,7 +296,7 @@
 "id":"3999",
 "name":"James Johnson",
 "season":2019,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2018,
@@ -328,7 +328,7 @@
 "id":"2579321",
 "name":"James Ennis III",
 "season":2020,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2019,

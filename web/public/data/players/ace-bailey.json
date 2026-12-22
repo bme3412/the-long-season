@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T22:01:43.747300+00:00",
+"forecast_ts":"2026-12-22T06:36:57.303063+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__dd0ec880c0__6a2507ece9",
-"team_run":"2026-12-21T2159Z__ba5d1045e2__8d38fdd9d5"
+"run_id":"2026-12-22__c9ab02f5a7__6a2507ece9",
+"team_run":"2026-12-22T0635Z__0d0c3c59f0__8d38fdd9d5"
 },
 "player":{
 "id":"4873138",
@@ -58,12 +58,12 @@
 "impact_season":-1.0,
 "war":0.0,
 "proj_war":[
--2.7,
--0.0,
+-2.6,
+0.0,
 2.7
 ],
 "proj_gp":[
-60,
+61,
 77,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8446,
+"p65":0.8484,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0004,
-"team_3":0.0002,
-"any":0.0006
+"team_2":0.0001,
+"team_3":0.0003,
+"any":0.0004
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0078,
-"team_2":0.0132,
-"any":0.021
+"team_1":0.0082,
+"team_2":0.0157,
+"any":0.0239
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0097,
-"any":0.0097
+"team_1":0.0103,
+"any":0.0103
 },
-"mip":0.002
+"mip":0.0015
 },
 "stocks100":2.9,
 "team_drtg":114.7,
@@ -113,14 +113,14 @@
 "ts":47,
 "usage100":57,
 "ft_pct":39,
-"fg3a_rate":48,
+"fg3a_rate":49,
 "fta_rate":14,
 "ast100":24,
-"tov100":47,
+"tov100":46,
 "dreb100":45,
 "oreb100":71,
-"blk100":72,
-"stl100":52
+"blk100":73,
+"stl100":53
 },
 "team_name":"Jazz",
 "team_color":"#002B5C",
@@ -137,7 +137,7 @@
 "id":"5211175",
 "name":"Zaccharie Risacher",
 "season":2026,
-"similarity":64,
+"similarity":63,
 "seasons":[
 {
 "season":2025,
@@ -157,7 +157,7 @@
 "id":"4065648",
 "name":"Jayson Tatum",
 "season":2019,
-"similarity":55,
+"similarity":54,
 "seasons":[
 {
 "season":2018,
@@ -189,7 +189,7 @@
 "id":"4278078",
 "name":"P.J. Washington",
 "season":2020,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2020,
@@ -237,7 +237,7 @@
 "id":"4230548",
 "name":"Rodions Kurucs",
 "season":2019,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2019,
@@ -257,7 +257,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2023,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2022,
@@ -281,7 +281,7 @@
 },
 {
 "season":2027,
-"war":-0.3
+"war":-0.1
 }
 ]
 }

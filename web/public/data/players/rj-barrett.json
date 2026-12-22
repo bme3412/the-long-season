@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T22:01:43.747300+00:00",
+"forecast_ts":"2026-12-22T06:36:57.303063+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__dd0ec880c0__6a2507ece9",
-"team_run":"2026-12-21T2159Z__ba5d1045e2__8d38fdd9d5"
+"run_id":"2026-12-22__c9ab02f5a7__6a2507ece9",
+"team_run":"2026-12-22T0635Z__0d0c3c59f0__8d38fdd9d5"
 },
 "player":{
 "id":"4395625",
@@ -63,9 +63,9 @@
 4.2
 ],
 "proj_gp":[
-41,
+40,
 62,
-72
+71
 ],
 "proj_ppg":17.4,
 "min":637,
@@ -73,21 +73,21 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.3911,
+"p65":0.3868,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0003,
-"team_2":0.0021,
-"team_3":0.0061,
-"any":0.0085
+"team_1":0.0006,
+"team_2":0.0018,
+"team_3":0.0054,
+"any":0.0078
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0014,
-"team_2":0.005,
-"any":0.0064
+"team_1":0.0021,
+"team_2":0.0051,
+"any":0.0072
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0286,
-"any":0.0286
+"team_1":0.0288,
+"any":0.0288
 },
-"mip":0.0001
+"mip":0.0003
 },
 "stocks100":1.4,
 "team_drtg":112.6,
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":18,
-"usage100":87,
-"ft_pct":11,
-"fg3a_rate":23,
+"ts":19,
+"usage100":88,
+"ft_pct":10,
+"fg3a_rate":24,
 "fta_rate":73,
 "ast100":69,
-"tov100":67,
+"tov100":66,
 "dreb100":64,
-"oreb100":54,
-"blk100":30,
-"stl100":6
+"oreb100":53,
+"blk100":29,
+"stl100":5
 },
 "team_name":"Raptors",
 "team_color":"#CE1141",
@@ -193,7 +193,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2020,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2019,
@@ -225,7 +225,7 @@
 "id":"4395723",
 "name":"Keldon Johnson",
 "season":2023,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2022,
@@ -257,7 +257,7 @@
 "id":"3913176",
 "name":"Brandon Ingram",
 "season":2026,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2025,
@@ -269,7 +269,7 @@
 },
 {
 "season":2027,
-"war":-0.3
+"war":-0.4
 }
 ]
 },
@@ -277,7 +277,7 @@
 "id":"3915195",
 "name":"Shake Milton",
 "season":2021,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2020,
@@ -309,7 +309,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2021,
-"similarity":43,
+"similarity":42,
 "seasons":[
 {
 "season":2020,

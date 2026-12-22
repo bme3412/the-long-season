@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T22:01:43.747300+00:00",
+"forecast_ts":"2026-12-22T06:36:57.303063+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__dd0ec880c0__6a2507ece9",
-"team_run":"2026-12-21T2159Z__ba5d1045e2__8d38fdd9d5"
+"run_id":"2026-12-22__c9ab02f5a7__6a2507ece9",
+"team_run":"2026-12-22T0635Z__0d0c3c59f0__8d38fdd9d5"
 },
 "player":{
 "id":"4066354",
@@ -58,13 +58,13 @@
 "impact_season":1.4,
 "war":1.8,
 "proj_war":[
-2.3,
-4.7,
+2.2,
+4.6,
 7.6
 ],
 "proj_gp":[
-48,
-69,
+49,
+70,
 78
 ],
 "proj_ppg":14.1,
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.5773,
+"p65":0.5803,
 "injury":null,
 "awards":{
-"mvp":0.0009,
+"mvp":0.001,
 "all_nba":{
-"team_1":0.0048,
-"team_2":0.0262,
-"team_3":0.0541,
-"any":0.0851
+"team_1":0.0044,
+"team_2":0.0281,
+"team_3":0.0506,
+"any":0.0831
 },
-"dpoy":0.0004,
+"dpoy":0.0003,
 "all_def":{
-"team_1":0.0072,
-"team_2":0.0146,
-"any":0.0218
+"team_1":0.0066,
+"team_2":0.0127,
+"any":0.0193
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.1681,
+"smoy":0.1632,
 "all_star":{
-"team_1":0.1047,
-"any":0.1047
+"team_1":0.1027,
+"any":0.1027
 },
 "mip":0.0001
 },
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":21,
+"ts":23,
 "usage100":70,
 "ft_pct":55,
-"fg3a_rate":68,
-"fta_rate":23,
+"fg3a_rate":67,
+"fta_rate":24,
 "ast100":80,
-"tov100":40,
-"dreb100":10,
-"oreb100":33,
-"blk100":5,
-"stl100":20
+"tov100":39,
+"dreb100":9,
+"oreb100":32,
+"blk100":6,
+"stl100":21
 },
 "team_name":"Celtics",
 "team_color":"#007A33",
@@ -199,7 +199,7 @@
 "id":"4004",
 "name":"Patty Mills",
 "season":2019,
-"similarity":60,
+"similarity":59,
 "seasons":[
 {
 "season":2018,
@@ -231,7 +231,7 @@
 "id":"3064230",
 "name":"Cameron Payne",
 "season":2024,
-"similarity":57,
+"similarity":56,
 "seasons":[
 {
 "season":2023,
@@ -255,7 +255,7 @@
 "id":"2566769",
 "name":"Malcolm Brogdon",
 "season":2021,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2020,
@@ -287,7 +287,7 @@
 "id":"3133601",
 "name":"Devonte' Graham",
 "season":2022,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2021,
@@ -311,7 +311,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2024,
-"similarity":50,
+"similarity":49,
 "seasons":[
 {
 "season":2023,

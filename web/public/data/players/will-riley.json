@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T22:01:43.747300+00:00",
+"forecast_ts":"2026-12-22T06:36:57.303063+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__dd0ec880c0__6a2507ece9",
-"team_run":"2026-12-21T2159Z__ba5d1045e2__8d38fdd9d5"
+"run_id":"2026-12-22__c9ab02f5a7__6a2507ece9",
+"team_run":"2026-12-22T0635Z__0d0c3c59f0__8d38fdd9d5"
 },
 "player":{
 "id":"5144126",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 47,
-65,
+66,
 77
 ],
 "proj_ppg":5.6,
@@ -74,7 +74,10 @@
 "can_miss":-3,
 "ineligible_65":true,
 "p65":0.0,
-"injury":null,
+"injury":{
+"status":"Day-To-Day",
+"return_date":"2026-12-22"
+},
 "awards":{
 "mvp":0.0,
 "all_nba":{
@@ -111,16 +114,16 @@
 "returning":true,
 "percentiles":{
 "ts":46,
-"usage100":18,
+"usage100":19,
 "ft_pct":23,
 "fg3a_rate":48,
-"fta_rate":41,
-"ast100":5,
+"fta_rate":40,
+"ast100":6,
 "tov100":4,
 "dreb100":1,
 "oreb100":46,
-"blk100":30,
-"stl100":20
+"blk100":29,
+"stl100":21
 },
 "team_name":"Wizards",
 "team_color":"#002B5C",
@@ -165,7 +168,7 @@
 "id":"5105553",
 "name":"Julian Phillips",
 "season":2025,
-"similarity":50,
+"similarity":49,
 "seasons":[
 {
 "season":2024,
@@ -185,7 +188,7 @@
 "id":"4432181",
 "name":"Julian Strawther",
 "season":2025,
-"similarity":46,
+"similarity":45,
 "seasons":[
 {
 "season":2024,
@@ -201,7 +204,7 @@
 },
 {
 "season":2027,
-"war":0.0
+"war":0.1
 }
 ]
 },
@@ -209,7 +212,7 @@
 "id":"3137730",
 "name":"Patrick McCaw",
 "season":2017,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2017,
@@ -237,7 +240,7 @@
 "id":"5112087",
 "name":"Jaylen Wells",
 "season":2025,
-"similarity":44,
+"similarity":43,
 "seasons":[
 {
 "season":2025,
@@ -257,7 +260,7 @@
 "id":"5106258",
 "name":"Gradey Dick",
 "season":2024,
-"similarity":43,
+"similarity":42,
 "seasons":[
 {
 "season":2024,

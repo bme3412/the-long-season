@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T22:01:43.747300+00:00",
+"forecast_ts":"2026-12-22T06:36:57.303063+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__dd0ec880c0__6a2507ece9",
-"team_run":"2026-12-21T2159Z__ba5d1045e2__8d38fdd9d5"
+"run_id":"2026-12-22__c9ab02f5a7__6a2507ece9",
+"team_run":"2026-12-22T0635Z__0d0c3c59f0__8d38fdd9d5"
 },
 "player":{
 "id":"4397077",
@@ -60,10 +60,10 @@
 "proj_war":[
 0.1,
 1.9,
-4.2
+4.1
 ],
 "proj_gp":[
-49,
+48,
 69,
 77
 ],
@@ -73,7 +73,7 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.0077,
+"p65":0.0083,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -85,9 +85,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0001,
+"team_1":0.0,
 "team_2":0.0,
-"any":0.0001
+"any":0.0
 },
 "roy":0.0,
 "all_rookie":{
@@ -111,14 +111,14 @@
 "returning":true,
 "percentiles":{
 "ts":98,
-"usage100":21,
+"usage100":20,
 "ft_pct":27,
 "fg3a_rate":3,
 "fta_rate":98,
-"ast100":34,
+"ast100":33,
 "tov100":49,
-"dreb100":82,
-"oreb100":84,
+"dreb100":83,
+"oreb100":85,
 "blk100":89,
 "stl100":36
 },
@@ -173,7 +173,7 @@
 "id":"3064559",
 "name":"Damian Jones",
 "season":2022,
-"similarity":59,
+"similarity":58,
 "seasons":[
 {
 "season":2021,
@@ -197,7 +197,7 @@
 "id":"4278049",
 "name":"Daniel Gafford",
 "season":2026,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2025,
@@ -217,7 +217,7 @@
 "id":"3032976",
 "name":"Rudy Gobert",
 "season":2023,
-"similarity":26,
+"similarity":25,
 "seasons":[
 {
 "season":2022,
@@ -241,7 +241,7 @@
 },
 {
 "season":2027,
-"war":1.1
+"war":1.2
 }
 ]
 },
@@ -249,7 +249,7 @@
 "id":"4017837",
 "name":"Ivica Zubac",
 "season":2022,
-"similarity":26,
+"similarity":25,
 "seasons":[
 {
 "season":2021,
@@ -281,7 +281,7 @@
 "id":"3906665",
 "name":"Brandon Clarke",
 "season":2023,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2022,
@@ -309,7 +309,7 @@
 "id":"4278076",
 "name":"Nick Richards",
 "season":2024,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2023,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T22:01:43.747300+00:00",
+"forecast_ts":"2026-12-22T06:36:57.303063+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__dd0ec880c0__6a2507ece9",
-"team_run":"2026-12-21T2159Z__ba5d1045e2__8d38fdd9d5"
+"run_id":"2026-12-22__c9ab02f5a7__6a2507ece9",
+"team_run":"2026-12-22T0635Z__0d0c3c59f0__8d38fdd9d5"
 },
 "player":{
 "id":"4395724",
@@ -67,27 +67,27 @@
 69,
 78
 ],
-"proj_ppg":17.5,
+"proj_ppg":17.4,
 "min":812,
 "games_left":54,
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6566,
+"p65":0.6716,
 "injury":null,
 "awards":{
-"mvp":0.0007,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.0074,
-"team_2":0.0385,
-"team_3":0.07,
-"any":0.1159
+"team_1":0.0083,
+"team_2":0.0368,
+"team_3":0.0697,
+"any":0.1148
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.003,
-"team_2":0.0081,
-"any":0.0111
+"team_1":0.0032,
+"team_2":0.0055,
+"any":0.0087
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1794,
-"any":0.1794
+"team_1":0.1773,
+"any":0.1773
 },
-"mip":0.0023
+"mip":0.0019
 },
 "stocks100":1.2,
 "team_drtg":112.6,
@@ -110,16 +110,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":29,
+"ts":30,
 "usage100":76,
 "ft_pct":74,
 "fg3a_rate":64,
-"fta_rate":54,
-"ast100":95,
-"tov100":37,
-"dreb100":28,
+"fta_rate":55,
+"ast100":96,
+"tov100":36,
+"dreb100":27,
 "oreb100":17,
-"blk100":1,
+"blk100":2,
 "stl100":16
 },
 "team_name":"Raptors",
@@ -167,7 +167,7 @@
 "id":"3133601",
 "name":"Devonte' Graham",
 "season":2021,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2020,
@@ -195,7 +195,7 @@
 "id":"4066354",
 "name":"Payton Pritchard",
 "season":2026,
-"similarity":39,
+"similarity":38,
 "seasons":[
 {
 "season":2025,
@@ -215,7 +215,7 @@
 "id":"2580782",
 "name":"Spencer Dinwiddie",
 "season":2018,
-"similarity":38,
+"similarity":37,
 "seasons":[
 {
 "season":2017,
@@ -247,7 +247,7 @@
 "id":"2566769",
 "name":"Malcolm Brogdon",
 "season":2024,
-"similarity":33,
+"similarity":32,
 "seasons":[
 {
 "season":2023,
@@ -267,7 +267,7 @@
 "id":"3074752",
 "name":"Terry Rozier",
 "season":2024,
-"similarity":31,
+"similarity":30,
 "seasons":[
 {
 "season":2023,
@@ -287,7 +287,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2018,
-"similarity":29,
+"similarity":28,
 "seasons":[
 {
 "season":2017,

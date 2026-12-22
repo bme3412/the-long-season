@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T22:01:43.747300+00:00",
+"forecast_ts":"2026-12-22T06:36:57.303063+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__dd0ec880c0__6a2507ece9",
-"team_run":"2026-12-21T2159Z__ba5d1045e2__8d38fdd9d5"
+"run_id":"2026-12-22__c9ab02f5a7__6a2507ece9",
+"team_run":"2026-12-22T0635Z__0d0c3c59f0__8d38fdd9d5"
 },
 "player":{
 "id":"4351852",
@@ -60,7 +60,7 @@
 "proj_war":[
 0.9,
 2.1,
-4.1
+4.2
 ],
 "proj_gp":[
 33,
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":91,
+"ts":90,
 "usage100":5,
 "ft_pct":1,
 "fg3a_rate":0,
 "fta_rate":99,
-"ast100":7,
-"tov100":33,
+"ast100":8,
+"tov100":32,
 "dreb100":89,
 "oreb100":96,
 "blk100":96,
-"stl100":58
+"stl100":59
 },
 "team_name":"Celtics",
 "team_color":"#007A33",
@@ -211,7 +211,7 @@
 "id":"2384",
 "name":"Dwight Howard",
 "season":2016,
-"similarity":18,
+"similarity":17,
 "seasons":[
 {
 "season":2015,
@@ -243,7 +243,7 @@
 "id":"3442",
 "name":"DeAndre Jordan",
 "season":2015,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2015,
@@ -271,7 +271,7 @@
 "id":"4259",
 "name":"Ed Davis",
 "season":2016,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2015,
@@ -303,7 +303,7 @@
 "id":"4278049",
 "name":"Daniel Gafford",
 "season":2026,
-"similarity":11,
+"similarity":10,
 "seasons":[
 {
 "season":2025,
@@ -323,7 +323,7 @@
 "id":"2596107",
 "name":"Alex Len",
 "season":2018,
-"similarity":8,
+"similarity":7,
 "seasons":[
 {
 "season":2017,

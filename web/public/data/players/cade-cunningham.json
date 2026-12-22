@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-21T22:01:43.747300+00:00",
+"forecast_ts":"2026-12-22T06:36:57.303063+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-21__dd0ec880c0__6a2507ece9",
-"team_run":"2026-12-21T2159Z__ba5d1045e2__8d38fdd9d5"
+"run_id":"2026-12-22__c9ab02f5a7__6a2507ece9",
+"team_run":"2026-12-22T0635Z__0d0c3c59f0__8d38fdd9d5"
 },
 "player":{
 "id":"4432166",
@@ -63,34 +63,34 @@
 8.8
 ],
 "proj_gp":[
-36,
+35,
 55,
 65
 ],
-"proj_ppg":19.9,
+"proj_ppg":19.8,
 "min":524,
 "games_left":54,
 "max_gp":69,
 "can_miss":4,
 "ineligible_65":false,
-"p65":0.1047,
+"p65":0.1028,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-27"
 },
 "awards":{
-"mvp":0.0002,
+"mvp":0.0007,
 "all_nba":{
-"team_1":0.0043,
-"team_2":0.0167,
-"team_3":0.0193,
-"any":0.0403
+"team_1":0.0052,
+"team_2":0.0155,
+"team_3":0.0207,
+"any":0.0414
 },
-"dpoy":0.0001,
+"dpoy":0.0004,
 "all_def":{
-"team_1":0.0093,
+"team_1":0.0097,
 "team_2":0.0138,
-"any":0.0231
+"any":0.0235
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2618,
-"any":0.2618
+"team_1":0.2661,
+"any":0.2661
 },
 "mip":0.0
 },
@@ -113,16 +113,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":49,
-"usage100":94,
-"ft_pct":63,
+"ts":50,
+"usage100":95,
+"ft_pct":64,
 "fg3a_rate":25,
 "fta_rate":75,
 "ast100":97,
 "tov100":92,
-"dreb100":57,
+"dreb100":58,
 "oreb100":7,
-"blk100":67,
+"blk100":68,
 "stl100":69
 },
 "team_name":"Pistons",
@@ -184,7 +184,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2024,
-"similarity":27,
+"similarity":26,
 "seasons":[
 {
 "season":2023,
@@ -212,7 +212,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2016,
-"similarity":25,
+"similarity":24,
 "seasons":[
 {
 "season":2015,
@@ -244,7 +244,7 @@
 "id":"4279888",
 "name":"Ja Morant",
 "season":2023,
-"similarity":25,
+"similarity":24,
 "seasons":[
 {
 "season":2022,
@@ -268,7 +268,7 @@
 },
 {
 "season":2027,
-"war":0.1
+"war":0.2
 }
 ]
 },
@@ -276,7 +276,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2022,
-"similarity":24,
+"similarity":23,
 "seasons":[
 {
 "season":2021,
@@ -332,7 +332,7 @@
 },
 {
 "season":2027,
-"war":0.4
+"war":0.5
 }
 ]
 }
