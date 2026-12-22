@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-22T06:36:57.303063+00:00",
+"forecast_ts":"2026-12-22T20:19:26.213820+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-22__c9ab02f5a7__6a2507ece9",
-"team_run":"2026-12-22T0635Z__0d0c3c59f0__8d38fdd9d5"
+"run_id":"2026-12-22__2e039f623a__6a2507ece9",
+"team_run":"2026-12-22T2018Z__0d0c3c59f0__8d38fdd9d5"
 },
 "player":{
 "id":"4397020",
@@ -60,7 +60,7 @@
 "proj_war":[
 -1.4,
 0.7,
-3.1
+3.2
 ],
 "proj_gp":[
 50,
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.395,
+"p65":0.4022,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0003,
+"team_1":0.0,
 "team_2":0.0001,
-"team_3":0.001,
-"any":0.0014
+"team_3":0.0008,
+"any":0.0009
 },
-"dpoy":0.0005,
+"dpoy":0.0003,
 "all_def":{
-"team_1":0.0128,
-"team_2":0.0211,
-"any":0.0339
+"team_1":0.0125,
+"team_2":0.0233,
+"any":0.0358
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0039,
+"smoy":0.003,
 "all_star":{
-"team_1":0.0059,
-"any":0.0059
+"team_1":0.0057,
+"any":0.0057
 },
-"mip":0.0007
+"mip":0.0
 },
 "stocks100":2.7,
 "team_drtg":108.8,
@@ -173,7 +173,7 @@
 "id":"4065663",
 "name":"Josh Okogie",
 "season":2026,
-"similarity":64,
+"similarity":66,
 "seasons":[
 {
 "season":2025,
@@ -193,7 +193,7 @@
 "id":"2999547",
 "name":"Gary Harris",
 "season":2020,
-"similarity":55,
+"similarity":57,
 "seasons":[
 {
 "season":2019,
@@ -225,7 +225,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2019,
-"similarity":50,
+"similarity":52,
 "seasons":[
 {
 "season":2019,
@@ -253,7 +253,7 @@
 "id":"4023",
 "name":"Garrett Temple",
 "season":2016,
-"similarity":44,
+"similarity":47,
 "seasons":[
 {
 "season":2015,
@@ -285,7 +285,7 @@
 "id":"2488958",
 "name":"Solomon Hill",
 "season":2020,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2019,
@@ -309,7 +309,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2018,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2017,

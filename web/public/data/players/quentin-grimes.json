@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-22T06:36:57.303063+00:00",
+"forecast_ts":"2026-12-22T20:19:26.213820+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-22__c9ab02f5a7__6a2507ece9",
-"team_run":"2026-12-22T0635Z__0d0c3c59f0__8d38fdd9d5"
+"run_id":"2026-12-22__2e039f623a__6a2507ece9",
+"team_run":"2026-12-22T2018Z__0d0c3c59f0__8d38fdd9d5"
 },
 "player":{
 "id":"4397014",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 50,
-71,
+70,
 79
 ],
 "proj_ppg":12.9,
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6849,
+"p65":0.6682,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0004,
-"team_2":0.0031,
-"team_3":0.01,
-"any":0.0135
+"team_2":0.0036,
+"team_3":0.0088,
+"any":0.0128
 },
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0035,
-"team_2":0.0066,
-"any":0.0101
+"team_2":0.0064,
+"any":0.0099
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0497,
+"smoy":0.0469,
 "all_star":{
-"team_1":0.0288,
-"any":0.0288
+"team_1":0.0283,
+"any":0.0283
 },
-"mip":0.0003
+"mip":0.0002
 },
 "stocks100":1.6,
 "team_drtg":110.7,
@@ -161,7 +161,7 @@
 "id":"4601025",
 "name":"Pelle Larsson",
 "season":2026,
-"similarity":46,
+"similarity":48,
 "seasons":[
 {
 "season":2025,
@@ -181,7 +181,7 @@
 "id":"4396818",
 "name":"Jordan Miller",
 "season":2026,
-"similarity":32,
+"similarity":34,
 "seasons":[
 {
 "season":2025,
@@ -197,7 +197,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2022,
-"similarity":31,
+"similarity":34,
 "seasons":[
 {
 "season":2021,
@@ -229,7 +229,7 @@
 "id":"4066457",
 "name":"Austin Reaves",
 "season":2023,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2022,
@@ -261,7 +261,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2025,
-"similarity":26,
+"similarity":28,
 "seasons":[
 {
 "season":2024,
@@ -285,7 +285,7 @@
 "id":"6578",
 "name":"Harrison Barnes",
 "season":2021,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2020,

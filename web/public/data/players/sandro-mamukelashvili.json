@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-22T06:36:57.303063+00:00",
+"forecast_ts":"2026-12-22T20:19:26.213820+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-22__c9ab02f5a7__6a2507ece9",
-"team_run":"2026-12-22T0635Z__0d0c3c59f0__8d38fdd9d5"
+"run_id":"2026-12-22__2e039f623a__6a2507ece9",
+"team_run":"2026-12-22T2018Z__0d0c3c59f0__8d38fdd9d5"
 },
 "player":{
 "id":"4278580",
@@ -63,7 +63,7 @@
 5.1
 ],
 "proj_gp":[
-60,
+61,
 77,
 82
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0085,
-"any":0.0085
+"team_1":0.01,
+"any":0.01
 },
 "mip":0.0
 },
@@ -161,7 +161,7 @@
 "id":"2767",
 "name":"Ersan Ilyasova",
 "season":2016,
-"similarity":70,
+"similarity":72,
 "seasons":[
 {
 "season":2015,
@@ -193,7 +193,7 @@
 "id":"4341",
 "name":"Nicolo Melli",
 "season":2020,
-"similarity":70,
+"similarity":72,
 "seasons":[
 {
 "season":2020,
@@ -209,7 +209,7 @@
 "id":"4248",
 "name":"Al-Farouq Aminu",
 "season":2016,
-"similarity":70,
+"similarity":71,
 "seasons":[
 {
 "season":2015,
@@ -241,7 +241,7 @@
 "id":"2797",
 "name":"Marvin Williams",
 "season":2015,
-"similarity":68,
+"similarity":70,
 "seasons":[
 {
 "season":2015,
@@ -269,7 +269,7 @@
 "id":"3998",
 "name":"Jonas Jerebko",
 "season":2015,
-"similarity":61,
+"similarity":63,
 "seasons":[
 {
 "season":2015,
@@ -297,7 +297,7 @@
 "id":"4269",
 "name":"Nemanja Bjelica",
 "season":2017,
-"similarity":58,
+"similarity":60,
 "seasons":[
 {
 "season":2016,

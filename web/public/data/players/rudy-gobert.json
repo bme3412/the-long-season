@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-22T06:36:57.303063+00:00",
+"forecast_ts":"2026-12-22T20:19:26.213820+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-22__c9ab02f5a7__6a2507ece9",
-"team_run":"2026-12-22T0635Z__0d0c3c59f0__8d38fdd9d5"
+"run_id":"2026-12-22__2e039f623a__6a2507ece9",
+"team_run":"2026-12-22T2018Z__0d0c3c59f0__8d38fdd9d5"
 },
 "player":{
 "id":"3032976",
@@ -58,12 +58,12 @@
 "impact_season":0.3,
 "war":1.3,
 "proj_war":[
-1.0,
-3.2,
+0.9,
+3.1,
 6.1
 ],
 "proj_gp":[
-50,
+51,
 71,
 79
 ],
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6926,
+"p65":0.6901,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0001,
 "all_nba":{
 "team_1":0.0004,
-"team_2":0.0028,
-"team_3":0.0058,
-"any":0.009
+"team_2":0.002,
+"team_3":0.0055,
+"any":0.0079
 },
-"dpoy":0.0805,
+"dpoy":0.0803,
 "all_def":{
-"team_1":0.3499,
-"team_2":0.2266,
-"any":0.5765
+"team_1":0.344,
+"team_2":0.2315,
+"any":0.5755
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0223,
-"any":0.0223
+"team_1":0.0221,
+"any":0.0221
 },
-"mip":0.0002
+"mip":0.0
 },
 "stocks100":2.5,
 "team_drtg":107.0,
@@ -203,7 +203,7 @@
 "id":"984",
 "name":"Tyson Chandler",
 "season":2016,
-"similarity":5,
+"similarity":6,
 "seasons":[
 {
 "season":2015,
@@ -235,7 +235,7 @@
 "id":"2016",
 "name":"Zaza Pachulia",
 "season":2016,
-"similarity":5,
+"similarity":6,
 "seasons":[
 {
 "season":2015,
@@ -263,7 +263,7 @@
 "id":"2488653",
 "name":"Mason Plumlee",
 "season":2025,
-"similarity":4,
+"similarity":5,
 "seasons":[
 {
 "season":2024,
@@ -303,7 +303,7 @@
 "id":"2384",
 "name":"Dwight Howard",
 "season":2016,
-"similarity":2,
+"similarity":3,
 "seasons":[
 {
 "season":2015,

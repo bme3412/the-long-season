@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-22T06:36:57.303063+00:00",
+"forecast_ts":"2026-12-22T20:19:26.213820+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-22__c9ab02f5a7__6a2507ece9",
-"team_run":"2026-12-22T0635Z__0d0c3c59f0__8d38fdd9d5"
+"run_id":"2026-12-22__2e039f623a__6a2507ece9",
+"team_run":"2026-12-22T2018Z__0d0c3c59f0__8d38fdd9d5"
 },
 "player":{
 "id":"3032979",
@@ -58,13 +58,13 @@
 "impact_season":-5.1,
 "war":-0.2,
 "proj_war":[
--2.3,
+-2.4,
 -0.4,
 1.3
 ],
 "proj_gp":[
 34,
-58,
+59,
 71
 ],
 "proj_ppg":7.5,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0001,
-"any":0.0001
+"team_1":0.0004,
+"any":0.0004
 },
 "mip":0.0
 },
@@ -203,7 +203,7 @@
 "id":"6507",
 "name":"Brad Wanamaker",
 "season":2021,
-"similarity":22,
+"similarity":24,
 "seasons":[
 {
 "season":2020,
@@ -223,7 +223,7 @@
 "id":"2282205",
 "name":"Malcolm Delaney",
 "season":2017,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2017,
@@ -239,7 +239,7 @@
 "id":"3102532",
 "name":"Vasilije Micic",
 "season":2024,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2024,
@@ -255,7 +255,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2023,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2022,
@@ -279,7 +279,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2024,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2023,
@@ -307,7 +307,7 @@
 "id":"2751",
 "name":"Monta Ellis",
 "season":2017,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2016,

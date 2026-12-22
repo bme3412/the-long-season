@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-22T06:36:57.303063+00:00",
+"forecast_ts":"2026-12-22T20:19:26.213820+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-22__c9ab02f5a7__6a2507ece9",
-"team_run":"2026-12-22T0635Z__0d0c3c59f0__8d38fdd9d5"
+"run_id":"2026-12-22__2e039f623a__6a2507ece9",
+"team_run":"2026-12-22T2018Z__0d0c3c59f0__8d38fdd9d5"
 },
 "player":{
 "id":"2581018",
@@ -60,7 +60,7 @@
 "proj_war":[
 -1.7,
 0.4,
-2.7
+2.6
 ],
 "proj_gp":[
 60,
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.4499,
+"p65":0.4493,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
+"team_1":0.0,
 "team_2":0.0002,
 "team_3":0.0001,
-"any":0.0004
+"any":0.0003
 },
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0007,
-"team_2":0.0013,
-"any":0.002
+"team_2":0.0026,
+"any":0.0033
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0004,
+"smoy":0.0006,
 "all_star":{
-"team_1":0.0029,
-"any":0.0029
+"team_1":0.0026,
+"any":0.0026
 },
 "mip":0.0001
 },
@@ -203,7 +203,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2024,
-"similarity":61,
+"similarity":63,
 "seasons":[
 {
 "season":2023,
@@ -223,7 +223,7 @@
 "id":"2578185",
 "name":"Dorian Finney-Smith",
 "season":2025,
-"similarity":58,
+"similarity":60,
 "seasons":[
 {
 "season":2024,
@@ -247,7 +247,7 @@
 "id":"3201",
 "name":"Jared Dudley",
 "season":2019,
-"similarity":55,
+"similarity":57,
 "seasons":[
 {
 "season":2018,
@@ -271,7 +271,7 @@
 "id":"2444",
 "name":"JR Smith",
 "season":2018,
-"similarity":51,
+"similarity":53,
 "seasons":[
 {
 "season":2017,
@@ -295,7 +295,7 @@
 "id":"3033",
 "name":"P.J. Tucker",
 "season":2020,
-"similarity":50,
+"similarity":52,
 "seasons":[
 {
 "season":2019,
@@ -327,7 +327,7 @@
 "id":"2990962",
 "name":"Taurean Prince",
 "season":2025,
-"similarity":49,
+"similarity":51,
 "seasons":[
 {
 "season":2024,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-22T06:36:57.303063+00:00",
+"forecast_ts":"2026-12-22T20:19:26.213820+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-22__c9ab02f5a7__6a2507ece9",
-"team_run":"2026-12-22T0635Z__0d0c3c59f0__8d38fdd9d5"
+"run_id":"2026-12-22__2e039f623a__6a2507ece9",
+"team_run":"2026-12-22T2018Z__0d0c3c59f0__8d38fdd9d5"
 },
 "player":{
 "id":"4592479",
@@ -59,8 +59,8 @@
 "war":1.8,
 "proj_war":[
 1.9,
-4.4,
-7.1
+4.3,
+7.2
 ],
 "proj_gp":[
 61,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8622,
+"p65":0.8574,
 "injury":null,
 "awards":{
-"mvp":0.0008,
+"mvp":0.0002,
 "all_nba":{
 "team_1":0.0029,
-"team_2":0.0152,
-"team_3":0.0394,
-"any":0.0575
+"team_2":0.013,
+"team_3":0.037,
+"any":0.0529
 },
 "dpoy":0.0029,
 "all_def":{
-"team_1":0.0242,
-"team_2":0.0409,
-"any":0.0651
+"team_1":0.0212,
+"team_2":0.0405,
+"any":0.0617
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0926,
-"any":0.0926
+"team_1":0.088,
+"any":0.088
 },
-"mip":0.0004
+"mip":0.0001
 },
 "stocks100":2.2,
 "team_drtg":105.6,
@@ -155,7 +155,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2020,
-"similarity":67,
+"similarity":68,
 "seasons":[
 {
 "season":2020,
@@ -183,7 +183,7 @@
 "id":"3912848",
 "name":"Dean Wade",
 "season":2021,
-"similarity":62,
+"similarity":64,
 "seasons":[
 {
 "season":2020,
@@ -215,7 +215,7 @@
 "id":"4065804",
 "name":"Sam Hauser",
 "season":2023,
-"similarity":51,
+"similarity":53,
 "seasons":[
 {
 "season":2022,
@@ -247,7 +247,7 @@
 "id":"3157465",
 "name":"Duncan Robinson",
 "season":2022,
-"similarity":49,
+"similarity":52,
 "seasons":[
 {
 "season":2021,
@@ -279,7 +279,7 @@
 "id":"2578239",
 "name":"Pat Connaughton",
 "season":2021,
-"similarity":49,
+"similarity":52,
 "seasons":[
 {
 "season":2020,
@@ -311,7 +311,7 @@
 "id":"6426",
 "name":"Davis Bertans",
 "season":2018,
-"similarity":48,
+"similarity":50,
 "seasons":[
 {
 "season":2017,

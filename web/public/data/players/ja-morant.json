@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-22T06:36:57.303063+00:00",
+"forecast_ts":"2026-12-22T20:19:26.213820+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-22__c9ab02f5a7__6a2507ece9",
-"team_run":"2026-12-22T0635Z__0d0c3c59f0__8d38fdd9d5"
+"run_id":"2026-12-22__2e039f623a__6a2507ece9",
+"team_run":"2026-12-22T2018Z__0d0c3c59f0__8d38fdd9d5"
 },
 "player":{
 "id":"4279888",
@@ -60,7 +60,7 @@
 "proj_war":[
 -1.4,
 0.3,
-2.9
+3.1
 ],
 "proj_gp":[
 14,
@@ -73,24 +73,24 @@
 "max_gp":67,
 "can_miss":2,
 "ineligible_65":false,
-"p65":0.0312,
+"p65":0.0302,
 "injury":{
-"status":"Out",
+"status":"Day-To-Day",
 "return_date":"2026-12-23"
 },
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0002,
-"team_3":0.0004,
-"any":0.0006
+"team_2":0.0001,
+"team_3":0.0001,
+"any":0.0002
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0006,
-"team_2":0.0008,
-"any":0.0014
+"team_1":0.0002,
+"team_2":0.0006,
+"any":0.0008
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0072,
-"any":0.0072
+"team_1":0.0063,
+"any":0.0063
 },
 "mip":0.0
 },
@@ -176,7 +176,7 @@
 "id":"4396907",
 "name":"Darius Garland",
 "season":2026,
-"similarity":51,
+"similarity":54,
 "seasons":[
 {
 "season":2025,
@@ -196,7 +196,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2020,
-"similarity":42,
+"similarity":45,
 "seasons":[
 {
 "season":2019,
@@ -228,7 +228,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2017,
-"similarity":42,
+"similarity":44,
 "seasons":[
 {
 "season":2016,
@@ -260,7 +260,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2022,
-"similarity":40,
+"similarity":43,
 "seasons":[
 {
 "season":2021,
@@ -292,7 +292,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2025,
-"similarity":39,
+"similarity":42,
 "seasons":[
 {
 "season":2024,
@@ -316,7 +316,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2016,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2015,

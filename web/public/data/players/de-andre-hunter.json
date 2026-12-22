@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-22T06:36:57.303063+00:00",
+"forecast_ts":"2026-12-22T20:19:26.213820+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-22__c9ab02f5a7__6a2507ece9",
-"team_run":"2026-12-22T0635Z__0d0c3c59f0__8d38fdd9d5"
+"run_id":"2026-12-22__2e039f623a__6a2507ece9",
+"team_run":"2026-12-22T2018Z__0d0c3c59f0__8d38fdd9d5"
 },
 "player":{
 "id":"4065732",
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6867,
+"p65":0.6967,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0001,
-"any":0.0001
+"team_3":0.0003,
+"any":0.0003
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.001,
-"team_2":0.0039,
-"any":0.0049
+"team_1":0.0012,
+"team_2":0.0036,
+"any":0.0048
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0061,
-"any":0.0061
+"team_1":0.0062,
+"any":0.0062
 },
-"mip":0.0013
+"mip":0.001
 },
 "stocks100":1.2,
 "team_drtg":117.5,
@@ -173,7 +173,7 @@
 "id":"2595209",
 "name":"Damion Lee",
 "season":2023,
-"similarity":65,
+"similarity":67,
 "seasons":[
 {
 "season":2022,
@@ -193,7 +193,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2017,
-"similarity":59,
+"similarity":60,
 "seasons":[
 {
 "season":2016,
@@ -225,7 +225,7 @@
 "id":"6578",
 "name":"Harrison Barnes",
 "season":2020,
-"similarity":53,
+"similarity":55,
 "seasons":[
 {
 "season":2019,
@@ -257,7 +257,7 @@
 "id":"3209",
 "name":"Jeff Green",
 "season":2019,
-"similarity":52,
+"similarity":54,
 "seasons":[
 {
 "season":2018,
@@ -289,7 +289,7 @@
 "id":"2990962",
 "name":"Taurean Prince",
 "season":2023,
-"similarity":51,
+"similarity":53,
 "seasons":[
 {
 "season":2022,
@@ -321,7 +321,7 @@
 "id":"2579321",
 "name":"James Ennis III",
 "season":2020,
-"similarity":49,
+"similarity":51,
 "seasons":[
 {
 "season":2019,

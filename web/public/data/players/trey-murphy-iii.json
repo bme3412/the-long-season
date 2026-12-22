@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-22T06:36:57.303063+00:00",
+"forecast_ts":"2026-12-22T20:19:26.213820+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-22__c9ab02f5a7__6a2507ece9",
-"team_run":"2026-12-22T0635Z__0d0c3c59f0__8d38fdd9d5"
+"run_id":"2026-12-22__2e039f623a__6a2507ece9",
+"team_run":"2026-12-22T2018Z__0d0c3c59f0__8d38fdd9d5"
 },
 "player":{
 "id":"4397688",
@@ -59,38 +59,38 @@
 "war":1.7,
 "proj_war":[
 2.1,
-4.8,
-8.3
+4.9,
+8.4
 ],
 "proj_gp":[
-40,
+41,
 62,
-71
+72
 ],
-"proj_ppg":15.6,
+"proj_ppg":15.7,
 "min":662,
 "games_left":53,
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.3902,
+"p65":0.3961,
 "injury":{
-"status":"Out",
+"status":"Day-To-Day",
 "return_date":"2026-12-23"
 },
 "awards":{
-"mvp":0.0,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.0003,
-"team_2":0.0022,
-"team_3":0.0056,
-"any":0.0081
+"team_1":0.0004,
+"team_2":0.0026,
+"team_3":0.0076,
+"any":0.0106
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0039,
-"team_2":0.0081,
-"any":0.012
+"team_1":0.0047,
+"team_2":0.0095,
+"any":0.0142
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0366,
-"any":0.0366
+"team_1":0.0353,
+"any":0.0353
 },
 "mip":0.0
 },
@@ -164,7 +164,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2026,
-"similarity":54,
+"similarity":56,
 "seasons":[
 {
 "season":2025,
@@ -184,7 +184,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2023,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2022,
@@ -216,7 +216,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2017,
-"similarity":46,
+"similarity":48,
 "seasons":[
 {
 "season":2016,
@@ -248,7 +248,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2020,
-"similarity":44,
+"similarity":46,
 "seasons":[
 {
 "season":2019,
@@ -280,7 +280,7 @@
 "id":"3970",
 "name":"DeMarre Carroll",
 "season":2015,
-"similarity":43,
+"similarity":45,
 "seasons":[
 {
 "season":2015,
@@ -308,7 +308,7 @@
 "id":"6588",
 "name":"Evan Fournier",
 "season":2021,
-"similarity":42,
+"similarity":44,
 "seasons":[
 {
 "season":2020,

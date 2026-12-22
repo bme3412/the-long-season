@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-22T06:36:57.303063+00:00",
+"forecast_ts":"2026-12-22T20:19:26.213820+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-22__c9ab02f5a7__6a2507ece9",
-"team_run":"2026-12-22T0635Z__0d0c3c59f0__8d38fdd9d5"
+"run_id":"2026-12-22__2e039f623a__6a2507ece9",
+"team_run":"2026-12-22T2018Z__0d0c3c59f0__8d38fdd9d5"
 },
 "player":{
 "id":"5175643",
@@ -60,20 +60,20 @@
 "proj_war":[
 -2.1,
 -0.1,
-1.7
+1.8
 ],
 "proj_gp":[
-38,
-62,
+39,
+63,
 75
 ],
-"proj_ppg":10.4,
+"proj_ppg":10.3,
 "min":499,
 "games_left":53,
 "max_gp":71,
 "can_miss":6,
 "ineligible_65":false,
-"p65":0.001,
+"p65":0.0016,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0003,
-"any":0.0003
+"team_1":0.0008,
+"any":0.0008
 },
 "mip":0.0
 },
@@ -137,7 +137,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2022,
-"similarity":22,
+"similarity":24,
 "seasons":[
 {
 "season":2021,
@@ -165,7 +165,7 @@
 "id":"4845367",
 "name":"Stephon Castle",
 "season":2025,
-"similarity":22,
+"similarity":24,
 "seasons":[
 {
 "season":2025,
@@ -185,7 +185,7 @@
 "id":"4683678",
 "name":"Scoot Henderson",
 "season":2025,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2024,
@@ -209,7 +209,7 @@
 "id":"5174563",
 "name":"Kyshawn George",
 "season":2026,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2025,
@@ -229,7 +229,7 @@
 "id":"4432168",
 "name":"Josh Christopher",
 "season":2022,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2022,
@@ -249,7 +249,7 @@
 "id":"4432166",
 "name":"Cade Cunningham",
 "season":2022,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2022,

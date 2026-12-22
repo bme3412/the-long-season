@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-22T06:36:57.303063+00:00",
+"forecast_ts":"2026-12-22T20:19:26.213820+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-22__c9ab02f5a7__6a2507ece9",
-"team_run":"2026-12-22T0635Z__0d0c3c59f0__8d38fdd9d5"
+"run_id":"2026-12-22__2e039f623a__6a2507ece9",
+"team_run":"2026-12-22T2018Z__0d0c3c59f0__8d38fdd9d5"
 },
 "player":{
 "id":"3064290",
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.5904,
+"p65":0.6013,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0,
-"any":0.0
+"team_3":0.0002,
+"any":0.0002
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0005,
-"team_2":0.0035,
-"any":0.004
+"team_1":0.0018,
+"team_2":0.0032,
+"any":0.005
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0016,
-"any":0.0016
+"team_1":0.0017,
+"any":0.0017
 },
 "mip":0.0
 },
@@ -203,7 +203,7 @@
 "id":"3209",
 "name":"Jeff Green",
 "season":2016,
-"similarity":54,
+"similarity":56,
 "seasons":[
 {
 "season":2015,
@@ -235,7 +235,7 @@
 "id":"2579321",
 "name":"James Ennis III",
 "season":2020,
-"similarity":46,
+"similarity":48,
 "seasons":[
 {
 "season":2019,
@@ -259,7 +259,7 @@
 "id":"6461",
 "name":"Markieff Morris",
 "season":2019,
-"similarity":45,
+"similarity":47,
 "seasons":[
 {
 "season":2018,
@@ -291,7 +291,7 @@
 "id":"3194",
 "name":"Wilson Chandler",
 "season":2018,
-"similarity":44,
+"similarity":46,
 "seasons":[
 {
 "season":2017,
@@ -315,7 +315,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2025,
-"similarity":42,
+"similarity":45,
 "seasons":[
 {
 "season":2024,
@@ -339,7 +339,7 @@
 "id":"2767",
 "name":"Ersan Ilyasova",
 "season":2019,
-"similarity":41,
+"similarity":43,
 "seasons":[
 {
 "season":2018,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-22T06:36:57.303063+00:00",
+"forecast_ts":"2026-12-22T20:19:26.213820+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-22__c9ab02f5a7__6a2507ece9",
-"team_run":"2026-12-22T0635Z__0d0c3c59f0__8d38fdd9d5"
+"run_id":"2026-12-22__2e039f623a__6a2507ece9",
+"team_run":"2026-12-22T2018Z__0d0c3c59f0__8d38fdd9d5"
 },
 "player":{
 "id":"4871144",
@@ -59,35 +59,35 @@
 "war":2.7,
 "proj_war":[
 3.8,
-6.8,
-10.3
+6.7,
+10.2
 ],
 "proj_gp":[
 49,
 70,
 78
 ],
-"proj_ppg":22.6,
+"proj_ppg":22.7,
 "min":863,
 "games_left":53,
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.632,
+"p65":0.6291,
 "injury":null,
 "awards":{
-"mvp":0.0064,
+"mvp":0.007,
 "all_nba":{
-"team_1":0.0968,
-"team_2":0.2149,
-"team_3":0.1694,
-"any":0.4811
+"team_1":0.0906,
+"team_2":0.2184,
+"team_3":0.1702,
+"any":0.4792
 },
-"dpoy":0.0002,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0204,
-"team_2":0.0353,
-"any":0.0557
+"team_1":0.0188,
+"team_2":0.0344,
+"any":0.0532
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.7516,
-"any":0.7516
+"team_1":0.7534,
+"any":0.7534
 },
-"mip":0.0251
+"mip":0.0247
 },
 "stocks100":2.5,
 "team_drtg":110.4,
@@ -161,7 +161,7 @@
 "id":"3112335",
 "name":"Nikola Jokic",
 "season":2020,
-"similarity":35,
+"similarity":38,
 "seasons":[
 {
 "season":2019,
@@ -193,7 +193,7 @@
 "id":"3032977",
 "name":"Giannis Antetokounmpo",
 "season":2021,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2020,
@@ -225,7 +225,7 @@
 "id":"3155942",
 "name":"Domantas Sabonis",
 "season":2023,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2022,
@@ -257,7 +257,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2020,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2019,
@@ -289,7 +289,7 @@
 "id":"4065648",
 "name":"Jayson Tatum",
 "season":2024,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2023,
@@ -317,7 +317,7 @@
 "id":"4701230",
 "name":"Jalen Johnson",
 "season":2026,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2025,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-22T06:36:57.303063+00:00",
+"forecast_ts":"2026-12-22T20:19:26.213820+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-22__c9ab02f5a7__6a2507ece9",
-"team_run":"2026-12-22T0635Z__0d0c3c59f0__8d38fdd9d5"
+"run_id":"2026-12-22__2e039f623a__6a2507ece9",
+"team_run":"2026-12-22T2018Z__0d0c3c59f0__8d38fdd9d5"
 },
 "player":{
 "id":"4395626",
@@ -63,11 +63,11 @@
 5.9
 ],
 "proj_gp":[
-59,
+60,
 77,
 82
 ],
-"proj_ppg":11.0,
+"proj_ppg":11.1,
 "min":588,
 "games_left":53,
 "max_gp":70,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0087,
-"any":0.0087
+"team_1":0.0073,
+"any":0.0073
 },
 "mip":0.0
 },
@@ -167,7 +167,7 @@
 "id":"4015",
 "name":"Jeff Teague",
 "season":2017,
-"similarity":42,
+"similarity":44,
 "seasons":[
 {
 "season":2016,
@@ -199,7 +199,7 @@
 "id":"4238",
 "name":"Eric Bledsoe",
 "season":2017,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2016,
@@ -231,7 +231,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2015,
-"similarity":33,
+"similarity":36,
 "seasons":[
 {
 "season":2015,
@@ -259,7 +259,7 @@
 "id":"3973",
 "name":"Darren Collison",
 "season":2015,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2015,
@@ -287,7 +287,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2023,
-"similarity":28,
+"similarity":31,
 "seasons":[
 {
 "season":2022,
@@ -319,7 +319,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2016,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2015,

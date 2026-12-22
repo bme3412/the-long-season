@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-22T06:36:57.303063+00:00",
+"forecast_ts":"2026-12-22T20:19:26.213820+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-22__c9ab02f5a7__6a2507ece9",
-"team_run":"2026-12-22T0635Z__0d0c3c59f0__8d38fdd9d5"
+"run_id":"2026-12-22__2e039f623a__6a2507ece9",
+"team_run":"2026-12-22T2018Z__0d0c3c59f0__8d38fdd9d5"
 },
 "player":{
 "id":"5106262",
@@ -91,14 +91,14 @@
 },
 "roy":0.0003,
 "all_rookie":{
-"team_1":0.0108,
-"team_2":0.0496,
-"any":0.0604
+"team_1":0.0103,
+"team_2":0.0498,
+"any":0.0601
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0008,
-"any":0.0008
+"team_1":0.0006,
+"any":0.0006
 },
 "mip":0.0
 },
@@ -130,7 +130,7 @@
 "id":"4395652",
 "name":"Nassir Little",
 "season":2022,
-"similarity":68,
+"similarity":70,
 "seasons":[
 {
 "season":2021,
@@ -154,7 +154,7 @@
 "id":"4431767",
 "name":"Christian Braun",
 "season":2024,
-"similarity":59,
+"similarity":61,
 "seasons":[
 {
 "season":2023,
@@ -182,7 +182,7 @@
 "id":"4278031",
 "name":"Oshae Brissett",
 "season":2022,
-"similarity":58,
+"similarity":60,
 "seasons":[
 {
 "season":2021,
@@ -210,7 +210,7 @@
 "id":"4432810",
 "name":"Isaiah Stewart",
 "season":2023,
-"similarity":54,
+"similarity":56,
 "seasons":[
 {
 "season":2022,
@@ -242,7 +242,7 @@
 "id":"6591",
 "name":"Maurice Harkless",
 "season":2016,
-"similarity":52,
+"similarity":54,
 "seasons":[
 {
 "season":2015,
@@ -274,7 +274,7 @@
 "id":"4017839",
 "name":"Juancho Hernangomez",
 "season":2019,
-"similarity":51,
+"similarity":53,
 "seasons":[
 {
 "season":2018,
