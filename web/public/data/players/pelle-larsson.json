@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-22T20:19:26.213820+00:00",
+"forecast_ts":"2026-12-23T03:19:30.478637+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-22__2e039f623a__6a2507ece9",
-"team_run":"2026-12-22T2018Z__0d0c3c59f0__8d38fdd9d5"
+"run_id":"2026-12-23__59163f2242__6a2507ece9",
+"team_run":"2026-12-23T0318Z__ebd901190d__8d38fdd9d5"
 },
 "player":{
 "id":"4601025",
@@ -60,7 +60,7 @@
 "proj_war":[
 -3.0,
 -0.5,
-1.8
+1.7
 ],
 "proj_gp":[
 48,
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.5484,
+"p65":0.5417,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0003,
+"team_1":0.0002,
 "team_2":0.0006,
-"team_3":0.0018,
-"any":0.0027
+"team_3":0.0012,
+"any":0.002
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0023,
-"team_2":0.0035,
-"any":0.0058
+"team_1":0.002,
+"team_2":0.0036,
+"any":0.0056
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0061,
-"any":0.0061
+"team_1":0.0058,
+"any":0.0058
 },
 "mip":0.0002
 },
@@ -112,7 +112,7 @@
 "percentiles":{
 "ts":90,
 "usage100":27,
-"ft_pct":82,
+"ft_pct":81,
 "fg3a_rate":42,
 "fta_rate":87,
 "ast100":60,
@@ -195,7 +195,7 @@
 "id":"4396818",
 "name":"Jordan Miller",
 "season":2026,
-"similarity":22,
+"similarity":21,
 "seasons":[
 {
 "season":2025,
@@ -211,7 +211,7 @@
 "id":"4277811",
 "name":"Collin Sexton",
 "season":2023,
-"similarity":20,
+"similarity":19,
 "seasons":[
 {
 "season":2022,

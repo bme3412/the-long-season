@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-22T20:19:26.213820+00:00",
+"forecast_ts":"2026-12-23T03:19:30.478637+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-22__2e039f623a__6a2507ece9",
-"team_run":"2026-12-22T2018Z__0d0c3c59f0__8d38fdd9d5"
+"run_id":"2026-12-23__59163f2242__6a2507ece9",
+"team_run":"2026-12-23T0318Z__ebd901190d__8d38fdd9d5"
 },
 "player":{
 "id":"3917376",
@@ -63,31 +63,31 @@
 4.1
 ],
 "proj_gp":[
-38,
+39,
 60,
-69
+70
 ],
-"proj_ppg":17.1,
+"proj_ppg":17.0,
 "min":589,
 "games_left":53,
 "max_gp":71,
 "can_miss":6,
 "ineligible_65":false,
-"p65":0.2488,
+"p65":0.2615,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0005,
-"team_2":0.0022,
-"team_3":0.0065,
-"any":0.0092
+"team_1":0.0001,
+"team_2":0.0027,
+"team_3":0.0054,
+"any":0.0082
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0023,
-"team_2":0.0043,
-"any":0.0066
+"team_1":0.0024,
+"team_2":0.0045,
+"any":0.0069
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.049,
-"any":0.049
+"team_1":0.0474,
+"any":0.0474
 },
 "mip":0.0
 },
@@ -114,12 +114,12 @@
 "usage100":86,
 "ft_pct":22,
 "fg3a_rate":19,
-"fta_rate":71,
+"fta_rate":72,
 "ast100":57,
 "tov100":63,
 "dreb100":54,
 "oreb100":58,
-"blk100":37,
+"blk100":36,
 "stl100":59
 },
 "team_name":"76ers",
@@ -239,7 +239,7 @@
 "id":"2394",
 "name":"Kevin Martin",
 "season":2015,
-"similarity":55,
+"similarity":54,
 "seasons":[
 {
 "season":2015,
@@ -279,7 +279,7 @@
 "id":"4249",
 "name":"Gordon Hayward",
 "season":2021,
-"similarity":50,
+"similarity":49,
 "seasons":[
 {
 "season":2020,
@@ -307,7 +307,7 @@
 "id":"1975",
 "name":"Carmelo Anthony",
 "season":2017,
-"similarity":50,
+"similarity":49,
 "seasons":[
 {
 "season":2016,

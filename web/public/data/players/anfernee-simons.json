@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-22T20:19:26.213820+00:00",
+"forecast_ts":"2026-12-23T03:19:30.478637+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-22__2e039f623a__6a2507ece9",
-"team_run":"2026-12-22T2018Z__0d0c3c59f0__8d38fdd9d5"
+"run_id":"2026-12-23__59163f2242__6a2507ece9",
+"team_run":"2026-12-23T0318Z__ebd901190d__8d38fdd9d5"
 },
 "player":{
 "id":"4351851",
@@ -58,12 +58,12 @@
 "impact_season":-2.0,
 "war":0.5,
 "proj_war":[
--0.7,
+-0.8,
 1.1,
 3.2
 ],
 "proj_gp":[
-59,
+60,
 77,
 82
 ],
@@ -73,7 +73,7 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.0001,
+"p65":0.0,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0046,
-"any":0.0046
+"team_1":0.0037,
+"any":0.0037
 },
 "mip":0.0
 },
@@ -112,12 +112,12 @@
 "percentiles":{
 "ts":31,
 "usage100":46,
-"ft_pct":82,
+"ft_pct":81,
 "fg3a_rate":89,
 "fta_rate":8,
 "ast100":13,
 "tov100":4,
-"dreb100":2,
+"dreb100":1,
 "oreb100":7,
 "blk100":6,
 "stl100":11
@@ -179,7 +179,7 @@
 "id":"4277843",
 "name":"Gary Trent Jr.",
 "season":2026,
-"similarity":73,
+"similarity":72,
 "seasons":[
 {
 "season":2025,
@@ -251,7 +251,7 @@
 "id":"2531210",
 "name":"Allen Crabbe",
 "season":2019,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2018,
@@ -271,7 +271,7 @@
 "id":"2528779",
 "name":"Reggie Bullock Jr.",
 "season":2019,
-"similarity":53,
+"similarity":52,
 "seasons":[
 {
 "season":2018,

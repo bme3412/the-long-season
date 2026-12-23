@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-22T20:19:26.213820+00:00",
+"forecast_ts":"2026-12-23T03:19:30.478637+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-22__2e039f623a__6a2507ece9",
-"team_run":"2026-12-22T2018Z__0d0c3c59f0__8d38fdd9d5"
+"run_id":"2026-12-23__59163f2242__6a2507ece9",
+"team_run":"2026-12-23T0318Z__ebd901190d__8d38fdd9d5"
 },
 "player":{
 "id":"3155526",
@@ -59,13 +59,13 @@
 "war":-0.1,
 "proj_war":[
 -2.5,
--0.1,
-2.1
+-0.2,
+2.0
 ],
 "proj_gp":[
-50,
-71,
-79
+49,
+70,
+78
 ],
 "proj_ppg":17.4,
 "min":787,
@@ -73,24 +73,24 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6652,
+"p65":0.6324,
 "injury":{
-"status":"Day-To-Day",
-"return_date":"2026-12-23"
+"status":"Out",
+"return_date":"2026-12-26"
 },
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0012,
-"team_3":0.0062,
-"any":0.0075
+"team_1":0.0002,
+"team_2":0.002,
+"team_3":0.0059,
+"any":0.0081
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0004,
-"team_2":0.002,
-"any":0.0024
+"team_1":0.0007,
+"team_2":0.0019,
+"any":0.0026
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0189,
-"any":0.0189
+"team_1":0.0203,
+"any":0.0203
 },
-"mip":0.0
+"mip":0.0003
 },
 "stocks100":1.1,
 "team_drtg":114.1,
@@ -236,7 +236,7 @@
 "id":"3134907",
 "name":"Kyle Kuzma",
 "season":2026,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2025,
@@ -256,7 +256,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2024,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2023,
@@ -272,7 +272,7 @@
 "id":"2394",
 "name":"Kevin Martin",
 "season":2015,
-"similarity":39,
+"similarity":38,
 "seasons":[
 {
 "season":2015,
@@ -288,7 +288,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2026,
-"similarity":38,
+"similarity":37,
 "seasons":[
 {
 "season":2025,

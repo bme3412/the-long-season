@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-22T20:19:26.213820+00:00",
+"forecast_ts":"2026-12-23T03:19:30.478637+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-22__2e039f623a__6a2507ece9",
-"team_run":"2026-12-22T2018Z__0d0c3c59f0__8d38fdd9d5"
+"run_id":"2026-12-23__59163f2242__6a2507ece9",
+"team_run":"2026-12-23T0318Z__ebd901190d__8d38fdd9d5"
 },
 "player":{
 "id":"4600663",
@@ -59,15 +59,15 @@
 "war":0.3,
 "proj_war":[
 -0.9,
-0.8,
-2.8
+0.7,
+2.7
 ],
 "proj_gp":[
 47,
 67,
 75
 ],
-"proj_ppg":8.6,
+"proj_ppg":8.5,
 "min":514,
 "games_left":51,
 "max_gp":70,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.002,
-"any":0.002
+"team_1":0.0021,
+"any":0.0021
 },
 "mip":0.0
 },
@@ -235,7 +235,7 @@
 "id":"3134908",
 "name":"Jakob Poeltl",
 "season":2022,
-"similarity":28,
+"similarity":27,
 "seasons":[
 {
 "season":2021,
@@ -267,7 +267,7 @@
 "id":"3102529",
 "name":"Clint Capela",
 "season":2017,
-"similarity":26,
+"similarity":25,
 "seasons":[
 {
 "season":2016,

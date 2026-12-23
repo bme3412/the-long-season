@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-22T20:19:26.213820+00:00",
+"forecast_ts":"2026-12-23T03:19:30.478637+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-22__2e039f623a__6a2507ece9",
-"team_run":"2026-12-22T2018Z__0d0c3c59f0__8d38fdd9d5"
+"run_id":"2026-12-23__59163f2242__6a2507ece9",
+"team_run":"2026-12-23T0318Z__ebd901190d__8d38fdd9d5"
 },
 "player":{
 "id":"4432811",
@@ -63,7 +63,7 @@
 0.9
 ],
 "proj_gp":[
-31,
+30,
 51,
 67
 ],
@@ -113,14 +113,14 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":24,
+"ts":25,
 "usage100":1,
 "ft_pct":16,
 "fg3a_rate":75,
 "fta_rate":23,
 "ast100":10,
 "tov100":5,
-"dreb100":3,
+"dreb100":2,
 "oreb100":32,
 "blk100":29,
 "stl100":21
@@ -170,7 +170,7 @@
 "id":"6617",
 "name":"Austin Rivers",
 "season":2019,
-"similarity":58,
+"similarity":57,
 "seasons":[
 {
 "season":2018,
@@ -246,7 +246,7 @@
 "id":"4277843",
 "name":"Gary Trent Jr.",
 "season":2026,
-"similarity":43,
+"similarity":42,
 "seasons":[
 {
 "season":2025,
@@ -266,7 +266,7 @@
 "id":"2528794",
 "name":"Joe Harris",
 "season":2017,
-"similarity":40,
+"similarity":39,
 "seasons":[
 {
 "season":2016,
