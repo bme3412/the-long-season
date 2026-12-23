@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T13:38:08.549444+00:00",
+"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__2c3b1c6b5d__6a2507ece9",
-"team_run":"2026-12-23T1336Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-23__1915b7a005__6a2507ece9",
+"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
 },
 "player":{
 "id":"5104155",
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6143,
+"p65":0.619,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0001,
-"any":0.0001
+"team_3":0.0,
+"any":0.0
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0016,
-"team_2":0.0027,
-"any":0.0043
+"team_1":0.0017,
+"team_2":0.0031,
+"any":0.0048
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0003,
 "all_star":{
-"team_1":0.0007,
-"any":0.0007
+"team_1":0.0009,
+"any":0.0009
 },
 "mip":0.0
 },
@@ -149,7 +149,7 @@
 "id":"5105553",
 "name":"Julian Phillips",
 "season":2025,
-"similarity":61,
+"similarity":59,
 "seasons":[
 {
 "season":2024,
@@ -169,7 +169,7 @@
 "id":"3936099",
 "name":"Derrick Jones Jr.",
 "season":2021,
-"similarity":58,
+"similarity":56,
 "seasons":[
 {
 "season":2020,
@@ -201,7 +201,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2019,
-"similarity":52,
+"similarity":50,
 "seasons":[
 {
 "season":2018,
@@ -233,7 +233,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2024,
-"similarity":52,
+"similarity":50,
 "seasons":[
 {
 "season":2023,
@@ -261,7 +261,7 @@
 "id":"4431736",
 "name":"Toumani Camara",
 "season":2024,
-"similarity":51,
+"similarity":49,
 "seasons":[
 {
 "season":2024,
@@ -285,7 +285,7 @@
 "id":"4431671",
 "name":"Jaden McDaniels",
 "season":2022,
-"similarity":47,
+"similarity":45,
 "seasons":[
 {
 "season":2021,

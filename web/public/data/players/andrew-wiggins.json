@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T13:38:08.549444+00:00",
+"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__2c3b1c6b5d__6a2507ece9",
-"team_run":"2026-12-23T1336Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-23__1915b7a005__6a2507ece9",
+"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
 },
 "player":{
 "id":"3059319",
@@ -58,13 +58,13 @@
 "impact_season":-1.9,
 "war":0.3,
 "proj_war":[
--1.0,
+-1.1,
 0.7,
 2.8
 ],
 "proj_gp":[
-49,
-70,
+50,
+71,
 79
 ],
 "proj_ppg":8.2,
@@ -73,7 +73,7 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.0288,
+"p65":0.0265,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -86,8 +86,8 @@
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0,
-"team_2":0.0001,
-"any":0.0001
+"team_2":0.0002,
+"any":0.0002
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0032,
-"any":0.0032
+"team_1":0.003,
+"any":0.003
 },
 "mip":0.0
 },
@@ -203,7 +203,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2025,
-"similarity":64,
+"similarity":62,
 "seasons":[
 {
 "season":2024,
@@ -227,7 +227,7 @@
 "id":"4023",
 "name":"Garrett Temple",
 "season":2019,
-"similarity":58,
+"similarity":56,
 "seasons":[
 {
 "season":2018,
@@ -259,7 +259,7 @@
 "id":"3201",
 "name":"Jared Dudley",
 "season":2019,
-"similarity":50,
+"similarity":48,
 "seasons":[
 {
 "season":2018,
@@ -283,7 +283,7 @@
 "id":"4032",
 "name":"Wesley Matthews",
 "season":2019,
-"similarity":49,
+"similarity":47,
 "seasons":[
 {
 "season":2018,
@@ -315,7 +315,7 @@
 "id":"3899664",
 "name":"Simone Fontecchio",
 "season":2025,
-"similarity":48,
+"similarity":46,
 "seasons":[
 {
 "season":2024,
@@ -339,7 +339,7 @@
 "id":"3194",
 "name":"Wilson Chandler",
 "season":2018,
-"similarity":47,
+"similarity":44,
 "seasons":[
 {
 "season":2017,

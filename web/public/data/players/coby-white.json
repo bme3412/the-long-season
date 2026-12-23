@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T13:38:08.549444+00:00",
+"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__2c3b1c6b5d__6a2507ece9",
-"team_run":"2026-12-23T1336Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-23__1915b7a005__6a2507ece9",
+"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
 },
 "player":{
 "id":"4395651",
@@ -58,7 +58,7 @@
 "impact_season":-0.0,
 "war":0.4,
 "proj_war":[
--1.0,
+-0.9,
 1.2,
 3.9
 ],
@@ -73,21 +73,21 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.139,
+"p65":0.1343,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0001,
-"team_3":0.0004,
-"any":0.0007
+"team_1":0.0,
+"team_2":0.0002,
+"team_3":0.0003,
+"any":0.0005
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0007,
-"team_2":0.0009,
-"any":0.0016
+"team_1":0.0005,
+"team_2":0.0005,
+"any":0.001
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.012,
-"any":0.012
+"team_1":0.0094,
+"any":0.0094
 },
 "mip":0.0002
 },
@@ -173,7 +173,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2020,
-"similarity":53,
+"similarity":51,
 "seasons":[
 {
 "season":2019,
@@ -205,7 +205,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2025,
-"similarity":47,
+"similarity":45,
 "seasons":[
 {
 "season":2024,
@@ -229,7 +229,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2020,
-"similarity":45,
+"similarity":42,
 "seasons":[
 {
 "season":2019,
@@ -261,7 +261,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2020,
-"similarity":43,
+"similarity":41,
 "seasons":[
 {
 "season":2019,
@@ -293,7 +293,7 @@
 "id":"4279888",
 "name":"Ja Morant",
 "season":2025,
-"similarity":42,
+"similarity":40,
 "seasons":[
 {
 "season":2024,
@@ -317,7 +317,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2023,
-"similarity":34,
+"similarity":32,
 "seasons":[
 {
 "season":2022,

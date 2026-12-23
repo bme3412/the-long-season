@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T13:38:08.549444+00:00",
+"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__2c3b1c6b5d__6a2507ece9",
-"team_run":"2026-12-23T1336Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-23__1915b7a005__6a2507ece9",
+"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
 },
 "player":{
 "id":"4592691",
@@ -59,8 +59,8 @@
 "war":0.5,
 "proj_war":[
 -1.2,
-1.1,
-3.8
+1.2,
+3.7
 ],
 "proj_gp":[
 59,
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6421,
+"p65":0.6474,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0001,
-"team_2":0.0004,
-"team_3":0.0017,
-"any":0.0022
+"team_2":0.0003,
+"team_3":0.0015,
+"any":0.0019
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0115,
-"team_2":0.0167,
-"any":0.0282
+"team_1":0.0092,
+"team_2":0.0163,
+"any":0.0255
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0112,
-"any":0.0112
+"team_1":0.0085,
+"any":0.0085
 },
 "mip":0.0
 },
@@ -155,7 +155,7 @@
 "id":"3138161",
 "name":"Cody Martin",
 "season":2022,
-"similarity":81,
+"similarity":80,
 "seasons":[
 {
 "season":2021,
@@ -187,7 +187,7 @@
 "id":"4431736",
 "name":"Toumani Camara",
 "season":2025,
-"similarity":75,
+"similarity":74,
 "seasons":[
 {
 "season":2024,
@@ -211,7 +211,7 @@
 "id":"6591",
 "name":"Maurice Harkless",
 "season":2020,
-"similarity":71,
+"similarity":69,
 "seasons":[
 {
 "season":2019,
@@ -235,7 +235,7 @@
 "id":"4606840",
 "name":"Jamir Watkins",
 "season":2026,
-"similarity":67,
+"similarity":65,
 "seasons":[
 {
 "season":2026,
@@ -247,7 +247,7 @@
 "id":"3134881",
 "name":"Stanley Johnson",
 "season":2022,
-"similarity":64,
+"similarity":62,
 "seasons":[
 {
 "season":2021,
@@ -267,7 +267,7 @@
 "id":"4594326",
 "name":"Kris Murray",
 "season":2026,
-"similarity":61,
+"similarity":59,
 "seasons":[
 {
 "season":2025,

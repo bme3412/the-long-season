@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T13:38:08.549444+00:00",
+"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__2c3b1c6b5d__6a2507ece9",
-"team_run":"2026-12-23T1336Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-23__1915b7a005__6a2507ece9",
+"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
 },
 "player":{
 "id":"3945274",
@@ -58,36 +58,36 @@
 "impact_season":6.3,
 "war":4.5,
 "proj_war":[
-7.9,
-12.0,
-16.3
+8.0,
+12.1,
+16.2
 ],
 "proj_gp":[
 47,
 67,
 76
 ],
-"proj_ppg":36.7,
+"proj_ppg":36.8,
 "min":873,
 "games_left":53,
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.614,
+"p65":0.6132,
 "injury":null,
 "awards":{
-"mvp":0.2018,
+"mvp":0.2129,
 "all_nba":{
-"team_1":0.6077,
-"team_2":0.0062,
-"team_3":0.0001,
-"any":0.614
+"team_1":0.6082,
+"team_2":0.0048,
+"team_3":0.0002,
+"any":0.6132
 },
 "dpoy":0.0006,
 "all_def":{
-"team_1":0.0456,
-"team_2":0.0827,
-"any":0.1283
+"team_1":0.0507,
+"team_2":0.0754,
+"any":0.1261
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.9995,
-"any":0.9995
+"team_1":0.9996,
+"any":0.9996
 },
-"mip":0.0263
+"mip":0.025
 },
 "stocks100":3.0,
 "team_drtg":110.7,
@@ -179,7 +179,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2019,
-"similarity":50,
+"similarity":48,
 "seasons":[
 {
 "season":2018,
@@ -211,7 +211,7 @@
 "id":"1966",
 "name":"LeBron James",
 "season":2015,
-"similarity":8,
+"similarity":7,
 "seasons":[
 {
 "season":2015,
@@ -239,7 +239,7 @@
 "id":"3468",
 "name":"Russell Westbrook",
 "season":2017,
-"similarity":6,
+"similarity":5,
 "seasons":[
 {
 "season":2016,
@@ -271,7 +271,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2016,
-"similarity":4,
+"similarity":3,
 "seasons":[
 {
 "season":2015,
@@ -299,7 +299,7 @@
 "id":"6450",
 "name":"Kawhi Leonard",
 "season":2020,
-"similarity":4,
+"similarity":3,
 "seasons":[
 {
 "season":2019,

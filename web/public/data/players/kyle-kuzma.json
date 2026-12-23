@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T13:38:08.549444+00:00",
+"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__2c3b1c6b5d__6a2507ece9",
-"team_run":"2026-12-23T1336Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-23__1915b7a005__6a2507ece9",
+"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
 },
 "player":{
 "id":"3134907",
@@ -73,7 +73,7 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.4746,
+"p65":0.4749,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -86,8 +86,8 @@
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0004,
-"team_2":0.0012,
-"any":0.0016
+"team_2":0.0003,
+"any":0.0007
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0018,
-"any":0.0018
+"team_1":0.0009,
+"any":0.0009
 },
 "mip":0.0
 },
@@ -185,7 +185,7 @@
 "id":"6461",
 "name":"Markieff Morris",
 "season":2020,
-"similarity":66,
+"similarity":65,
 "seasons":[
 {
 "season":2019,
@@ -217,7 +217,7 @@
 "id":"6619",
 "name":"Terrence Ross",
 "season":2022,
-"similarity":57,
+"similarity":55,
 "seasons":[
 {
 "season":2021,
@@ -237,7 +237,7 @@
 "id":"3209",
 "name":"Jeff Green",
 "season":2017,
-"similarity":55,
+"similarity":53,
 "seasons":[
 {
 "season":2016,
@@ -269,7 +269,7 @@
 "id":"4249",
 "name":"Gordon Hayward",
 "season":2022,
-"similarity":53,
+"similarity":51,
 "seasons":[
 {
 "season":2021,
@@ -293,7 +293,7 @@
 "id":"3999",
 "name":"James Johnson",
 "season":2019,
-"similarity":53,
+"similarity":50,
 "seasons":[
 {
 "season":2018,
@@ -325,7 +325,7 @@
 "id":"2579321",
 "name":"James Ennis III",
 "season":2020,
-"similarity":51,
+"similarity":49,
 "seasons":[
 {
 "season":2019,

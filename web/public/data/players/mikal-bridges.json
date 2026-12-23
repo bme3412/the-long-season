@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T13:38:08.549444+00:00",
+"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__2c3b1c6b5d__6a2507ece9",
-"team_run":"2026-12-23T1336Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-23__1915b7a005__6a2507ece9",
+"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
 },
 "player":{
 "id":"3147657",
@@ -63,7 +63,7 @@
 6.1
 ],
 "proj_gp":[
-61,
+59,
 77,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.7076,
+"p65":0.6981,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0003,
+"team_1":0.0007,
 "team_2":0.0033,
-"team_3":0.0059,
-"any":0.0095
+"team_3":0.0094,
+"any":0.0134
 },
-"dpoy":0.0003,
+"dpoy":0.0002,
 "all_def":{
-"team_1":0.0181,
-"team_2":0.0388,
-"any":0.0569
+"team_1":0.0241,
+"team_2":0.0382,
+"any":0.0623
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0359,
-"any":0.0359
+"team_1":0.0413,
+"any":0.0413
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":2.8,
 "team_drtg":109.3,
@@ -179,7 +179,7 @@
 "id":"4032",
 "name":"Wesley Matthews",
 "season":2018,
-"similarity":60,
+"similarity":58,
 "seasons":[
 {
 "season":2017,
@@ -211,7 +211,7 @@
 "id":"4023",
 "name":"Garrett Temple",
 "season":2018,
-"similarity":58,
+"similarity":56,
 "seasons":[
 {
 "season":2017,
@@ -243,7 +243,7 @@
 "id":"2581190",
 "name":"Josh Richardson",
 "season":2023,
-"similarity":58,
+"similarity":56,
 "seasons":[
 {
 "season":2022,
@@ -267,7 +267,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2019,
-"similarity":50,
+"similarity":48,
 "seasons":[
 {
 "season":2019,
@@ -295,7 +295,7 @@
 "id":"6468",
 "name":"Iman Shumpert",
 "season":2019,
-"similarity":49,
+"similarity":47,
 "seasons":[
 {
 "season":2018,
@@ -319,7 +319,7 @@
 "id":"6619",
 "name":"Terrence Ross",
 "season":2023,
-"similarity":49,
+"similarity":47,
 "seasons":[
 {
 "season":2022,

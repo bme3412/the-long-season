@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T13:38:08.549444+00:00",
+"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__2c3b1c6b5d__6a2507ece9",
-"team_run":"2026-12-23T1336Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-23__1915b7a005__6a2507ece9",
+"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
 },
 "player":{
 "id":"4278053",
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8357,
+"p65":0.8384,
 "injury":null,
 "awards":{
-"mvp":0.0004,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.0024,
-"team_2":0.0137,
-"team_3":0.0347,
-"any":0.0508
+"team_1":0.0018,
+"team_2":0.0127,
+"team_3":0.0311,
+"any":0.0456
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0143,
-"team_2":0.0276,
-"any":0.0419
+"team_1":0.0164,
+"team_2":0.0265,
+"any":0.0429
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1262,
-"any":0.1262
+"team_1":0.1213,
+"any":0.1213
 },
-"mip":0.0149
+"mip":0.0131
 },
 "stocks100":2.2,
 "team_drtg":112.1,
@@ -161,7 +161,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2023,
-"similarity":39,
+"similarity":37,
 "seasons":[
 {
 "season":2022,
@@ -189,7 +189,7 @@
 "id":"3415",
 "name":"D.J. Augustin",
 "season":2018,
-"similarity":30,
+"similarity":28,
 "seasons":[
 {
 "season":2017,
@@ -221,7 +221,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2024,
-"similarity":29,
+"similarity":27,
 "seasons":[
 {
 "season":2023,
@@ -249,7 +249,7 @@
 "id":"3973",
 "name":"Darren Collison",
 "season":2017,
-"similarity":27,
+"similarity":24,
 "seasons":[
 {
 "season":2016,
@@ -273,7 +273,7 @@
 "id":"4396907",
 "name":"Darius Garland",
 "season":2026,
-"similarity":27,
+"similarity":24,
 "seasons":[
 {
 "season":2025,
@@ -293,7 +293,7 @@
 "id":"4238",
 "name":"Eric Bledsoe",
 "season":2020,
-"similarity":26,
+"similarity":24,
 "seasons":[
 {
 "season":2019,

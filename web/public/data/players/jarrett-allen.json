@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T13:38:08.549444+00:00",
+"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__2c3b1c6b5d__6a2507ece9",
-"team_run":"2026-12-23T1336Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-23__1915b7a005__6a2507ece9",
+"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
 },
 "player":{
 "id":"4066328",
@@ -60,11 +60,11 @@
 "proj_war":[
 1.7,
 3.9,
-6.8
+6.7
 ],
 "proj_gp":[
 49,
-70,
+69,
 78
 ],
 "proj_ppg":12.9,
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.5916,
+"p65":0.5814,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
 "team_1":0.0003,
-"team_2":0.0022,
-"team_3":0.0047,
+"team_2":0.0016,
+"team_3":0.0053,
 "any":0.0072
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0044,
-"team_2":0.0071,
-"any":0.0115
+"team_1":0.0039,
+"team_2":0.0079,
+"any":0.0118
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0203,
-"any":0.0203
+"team_1":0.0218,
+"any":0.0218
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":3.3,
 "team_drtg":115.9,
@@ -185,7 +185,7 @@
 "id":"4278049",
 "name":"Daniel Gafford",
 "season":2026,
-"similarity":61,
+"similarity":59,
 "seasons":[
 {
 "season":2025,
@@ -205,7 +205,7 @@
 "id":"3906665",
 "name":"Brandon Clarke",
 "season":2023,
-"similarity":48,
+"similarity":46,
 "seasons":[
 {
 "season":2022,
@@ -233,7 +233,7 @@
 "id":"3064559",
 "name":"Damian Jones",
 "season":2022,
-"similarity":47,
+"similarity":45,
 "seasons":[
 {
 "season":2021,
@@ -257,7 +257,7 @@
 "id":"2991055",
 "name":"Montrezl Harrell",
 "season":2022,
-"similarity":40,
+"similarity":37,
 "seasons":[
 {
 "season":2021,
@@ -277,7 +277,7 @@
 "id":"2745",
 "name":"Brandon Bass",
 "season":2016,
-"similarity":38,
+"similarity":36,
 "seasons":[
 {
 "season":2015,
@@ -297,7 +297,7 @@
 "id":"2993370",
 "name":"Richaun Holmes",
 "season":2020,
-"similarity":36,
+"similarity":33,
 "seasons":[
 {
 "season":2019,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T13:38:08.549444+00:00",
+"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__2c3b1c6b5d__6a2507ece9",
-"team_run":"2026-12-23T1336Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-23__1915b7a005__6a2507ece9",
+"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
 },
 "player":{
 "id":"5279133",
@@ -59,13 +59,13 @@
 "war":0.9,
 "proj_war":[
 0.7,
-2.1,
+2.0,
 3.9
 ],
 "proj_gp":[
-45,
-63,
-75
+44,
+62,
+74
 ],
 "proj_ppg":5.9,
 "min":439,
@@ -76,7 +76,7 @@
 "p65":0.0,
 "injury":{
 "status":"Out",
-"return_date":"2026-12-25"
+"return_date":"2026-12-27"
 },
 "awards":{
 "mvp":0.0,
@@ -140,7 +140,7 @@
 "id":"3032976",
 "name":"Rudy Gobert",
 "season":2015,
-"similarity":32,
+"similarity":29,
 "seasons":[
 {
 "season":2015,
@@ -168,7 +168,7 @@
 "id":"4351852",
 "name":"Mitchell Robinson",
 "season":2022,
-"similarity":20,
+"similarity":18,
 "seasons":[
 {
 "season":2021,
@@ -200,7 +200,7 @@
 "id":"4066328",
 "name":"Jarrett Allen",
 "season":2020,
-"similarity":15,
+"similarity":14,
 "seasons":[
 {
 "season":2019,
@@ -232,7 +232,7 @@
 "id":"4278067",
 "name":"Nic Claxton",
 "season":2023,
-"similarity":9,
+"similarity":8,
 "seasons":[
 {
 "season":2022,
@@ -264,7 +264,7 @@
 "id":"3442",
 "name":"DeAndre Jordan",
 "season":2015,
-"similarity":8,
+"similarity":7,
 "seasons":[
 {
 "season":2015,
@@ -292,7 +292,7 @@
 "id":"6427",
 "name":"Bismack Biyombo",
 "season":2016,
-"similarity":6,
+"similarity":5,
 "seasons":[
 {
 "season":2015,

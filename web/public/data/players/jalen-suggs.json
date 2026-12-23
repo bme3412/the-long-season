@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T13:38:08.549444+00:00",
+"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__2c3b1c6b5d__6a2507ece9",
-"team_run":"2026-12-23T1336Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-23__1915b7a005__6a2507ece9",
+"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
 },
 "player":{
 "id":"4432165",
@@ -58,9 +58,9 @@
 "impact_season":-1.8,
 "war":0.5,
 "proj_war":[
--0.7,
+-0.8,
 1.4,
-4.3
+4.1
 ],
 "proj_gp":[
 42,
@@ -73,21 +73,21 @@
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.4568,
+"p65":0.4392,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0002,
+"team_1":0.0003,
 "team_2":0.0007,
 "team_3":0.0015,
-"any":0.0024
+"any":0.0025
 },
-"dpoy":0.0002,
+"dpoy":0.0007,
 "all_def":{
-"team_1":0.0164,
-"team_2":0.0286,
-"any":0.045
+"team_1":0.0162,
+"team_2":0.0296,
+"any":0.0458
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0083,
-"any":0.0083
+"team_1":0.0078,
+"any":0.0078
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":2.9,
 "team_drtg":110.5,
@@ -161,7 +161,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2025,
-"similarity":47,
+"similarity":45,
 "seasons":[
 {
 "season":2025,
@@ -181,7 +181,7 @@
 "id":"3907497",
 "name":"Dejounte Murray",
 "season":2025,
-"similarity":32,
+"similarity":30,
 "seasons":[
 {
 "season":2024,
@@ -205,7 +205,7 @@
 "id":"2991043",
 "name":"Caris LeVert",
 "season":2018,
-"similarity":32,
+"similarity":29,
 "seasons":[
 {
 "season":2017,
@@ -237,7 +237,7 @@
 "id":"5107199",
 "name":"Daniss Jenkins",
 "season":2026,
-"similarity":28,
+"similarity":25,
 "seasons":[
 {
 "season":2025,
@@ -257,7 +257,7 @@
 "id":"4432809",
 "name":"Cole Anthony",
 "season":2025,
-"similarity":28,
+"similarity":25,
 "seasons":[
 {
 "season":2024,
@@ -277,7 +277,7 @@
 "id":"4299",
 "name":"Jeremy Lin",
 "season":2015,
-"similarity":24,
+"similarity":22,
 "seasons":[
 {
 "season":2015,

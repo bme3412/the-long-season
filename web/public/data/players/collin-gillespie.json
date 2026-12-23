@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T13:38:08.549444+00:00",
+"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__2c3b1c6b5d__6a2507ece9",
-"team_run":"2026-12-23T1336Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-23__1915b7a005__6a2507ece9",
+"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
 },
 "player":{
 "id":"4278585",
@@ -73,24 +73,24 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.5373,
+"p65":0.535,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-23"
 },
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0005,
-"team_2":0.0007,
-"team_3":0.0031,
-"any":0.0043
+"team_1":0.0004,
+"team_2":0.0013,
+"team_3":0.0024,
+"any":0.0041
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0027,
-"team_2":0.0041,
-"any":0.0068
+"team_1":0.0022,
+"team_2":0.0033,
+"any":0.0055
 },
 "roy":0.0,
 "all_rookie":{
@@ -98,12 +98,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0147,
+"smoy":0.0184,
 "all_star":{
-"team_1":0.0143,
-"any":0.0143
+"team_1":0.016,
+"any":0.016
 },
-"mip":0.0
+"mip":0.0002
 },
 "stocks100":2.8,
 "team_drtg":114.1,
@@ -152,7 +152,7 @@
 "id":"4277869",
 "name":"Jose Alvarado",
 "season":2026,
-"similarity":63,
+"similarity":61,
 "seasons":[
 {
 "season":2025,
@@ -172,7 +172,7 @@
 "id":"3934673",
 "name":"Donte DiVincenzo",
 "season":2025,
-"similarity":54,
+"similarity":51,
 "seasons":[
 {
 "season":2024,
@@ -192,7 +192,7 @@
 "id":"2990992",
 "name":"Marcus Smart",
 "season":2022,
-"similarity":37,
+"similarity":34,
 "seasons":[
 {
 "season":2021,
@@ -224,7 +224,7 @@
 "id":"4004",
 "name":"Patty Mills",
 "season":2017,
-"similarity":35,
+"similarity":33,
 "seasons":[
 {
 "season":2016,
@@ -256,7 +256,7 @@
 "id":"4066436",
 "name":"De'Anthony Melton",
 "season":2023,
-"similarity":30,
+"similarity":28,
 "seasons":[
 {
 "season":2022,
@@ -288,7 +288,7 @@
 "id":"3964",
 "name":"Patrick Beverley",
 "season":2016,
-"similarity":30,
+"similarity":28,
 "seasons":[
 {
 "season":2015,

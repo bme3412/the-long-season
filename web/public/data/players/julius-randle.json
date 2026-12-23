@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T13:38:08.549444+00:00",
+"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__2c3b1c6b5d__6a2507ece9",
-"team_run":"2026-12-23T1336Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-23__1915b7a005__6a2507ece9",
+"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
 },
 "player":{
 "id":"3064514",
@@ -58,7 +58,7 @@
 "impact_season":-2.5,
 "war":0.3,
 "proj_war":[
--2.2,
+-2.1,
 0.6,
 3.6
 ],
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8546,
+"p65":0.8481,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0014,
-"team_2":0.0071,
-"team_3":0.0178,
-"any":0.0263
+"team_1":0.0013,
+"team_2":0.007,
+"team_3":0.0209,
+"any":0.0292
 },
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0037,
-"team_2":0.0075,
-"any":0.0112
+"team_2":0.0074,
+"any":0.0111
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0874,
-"any":0.0874
+"team_1":0.0878,
+"any":0.0878
 },
-"mip":0.0029
+"mip":0.0032
 },
 "stocks100":1.5,
 "team_drtg":114.9,
@@ -203,7 +203,7 @@
 "id":"3917376",
 "name":"Jaylen Brown",
 "season":2026,
-"similarity":15,
+"similarity":14,
 "seasons":[
 {
 "season":2025,
@@ -223,7 +223,7 @@
 "id":"2489663",
 "name":"Kelly Olynyk",
 "season":2023,
-"similarity":13,
+"similarity":11,
 "seasons":[
 {
 "season":2022,
@@ -251,7 +251,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2023,
-"similarity":13,
+"similarity":11,
 "seasons":[
 {
 "season":2022,
@@ -271,7 +271,7 @@
 "id":"3149673",
 "name":"Pascal Siakam",
 "season":2026,
-"similarity":13,
+"similarity":11,
 "seasons":[
 {
 "season":2025,
@@ -291,7 +291,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2023,
-"similarity":12,
+"similarity":11,
 "seasons":[
 {
 "season":2022,
@@ -323,7 +323,7 @@
 "id":"3134907",
 "name":"Kyle Kuzma",
 "season":2026,
-"similarity":11,
+"similarity":10,
 "seasons":[
 {
 "season":2025,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T13:38:08.549444+00:00",
+"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__2c3b1c6b5d__6a2507ece9",
-"team_run":"2026-12-23T1336Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-23__1915b7a005__6a2507ece9",
+"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
 },
 "player":{
 "id":"6606",
@@ -59,7 +59,7 @@
 "war":1.7,
 "proj_war":[
 2.4,
-5.1,
+5.0,
 8.2
 ],
 "proj_gp":[
@@ -73,24 +73,24 @@
 "max_gp":71,
 "can_miss":6,
 "ineligible_65":false,
-"p65":0.1586,
+"p65":0.1614,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-02"
 },
 "awards":{
-"mvp":0.0002,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0009,
-"team_2":0.0052,
-"team_3":0.0104,
-"any":0.0165
+"team_1":0.0016,
+"team_2":0.0058,
+"team_3":0.0099,
+"any":0.0173
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0005,
-"team_2":0.0024,
-"any":0.0029
+"team_1":0.0019,
+"team_2":0.0027,
+"any":0.0046
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.111,
-"any":0.111
+"team_1":0.1052,
+"any":0.1052
 },
 "mip":0.0
 },
@@ -200,7 +200,7 @@
 "id":"3975",
 "name":"Stephen Curry",
 "season":2024,
-"similarity":23,
+"similarity":21,
 "seasons":[
 {
 "season":2023,
@@ -228,7 +228,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2020,
-"similarity":18,
+"similarity":16,
 "seasons":[
 {
 "season":2019,
@@ -260,7 +260,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2026,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2025,
@@ -280,7 +280,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2023,
-"similarity":12,
+"similarity":10,
 "seasons":[
 {
 "season":2022,
@@ -304,7 +304,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2017,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2016,
@@ -336,7 +336,7 @@
 "id":"3024",
 "name":"JJ Redick",
 "season":2018,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2017,

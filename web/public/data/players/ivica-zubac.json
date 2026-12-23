@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T13:38:08.549444+00:00",
+"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__2c3b1c6b5d__6a2507ece9",
-"team_run":"2026-12-23T1336Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-23__1915b7a005__6a2507ece9",
+"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
 },
 "player":{
 "id":"4017837",
@@ -63,7 +63,7 @@
 3.1
 ],
 "proj_gp":[
-47,
+46,
 67,
 76
 ],
@@ -73,7 +73,7 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.2291,
+"p65":0.2232,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2026-12-23"
@@ -81,16 +81,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0,
-"team_3":0.0001,
-"any":0.0002
+"team_1":0.0,
+"team_2":0.0002,
+"team_3":0.0002,
+"any":0.0004
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0008,
-"team_2":0.0014,
-"any":0.0022
+"team_1":0.0004,
+"team_2":0.0016,
+"any":0.002
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0043,
-"any":0.0043
+"team_1":0.0036,
+"any":0.0036
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":1.1,
 "team_drtg":112.6,
@@ -194,7 +194,7 @@
 "id":"2968439",
 "name":"Aron Baynes",
 "season":2015,
-"similarity":48,
+"similarity":46,
 "seasons":[
 {
 "season":2015,
@@ -222,7 +222,7 @@
 "id":"6477",
 "name":"Jonas Valanciunas",
 "season":2023,
-"similarity":38,
+"similarity":35,
 "seasons":[
 {
 "season":2022,
@@ -250,7 +250,7 @@
 "id":"6447",
 "name":"Enes Freedom",
 "season":2019,
-"similarity":25,
+"similarity":23,
 "seasons":[
 {
 "season":2018,
@@ -278,7 +278,7 @@
 "id":"4278076",
 "name":"Nick Richards",
 "season":2025,
-"similarity":23,
+"similarity":21,
 "seasons":[
 {
 "season":2024,
@@ -302,7 +302,7 @@
 "id":"2758",
 "name":"Marcin Gortat",
 "season":2017,
-"similarity":22,
+"similarity":20,
 "seasons":[
 {
 "season":2016,
@@ -326,7 +326,7 @@
 "id":"6474",
 "name":"Tristan Thompson",
 "season":2020,
-"similarity":21,
+"similarity":19,
 "seasons":[
 {
 "season":2019,

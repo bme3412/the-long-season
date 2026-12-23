@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T13:38:08.549444+00:00",
+"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__2c3b1c6b5d__6a2507ece9",
-"team_run":"2026-12-23T1336Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-23__1915b7a005__6a2507ece9",
+"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
 },
 "player":{
 "id":"4702656",
@@ -63,9 +63,9 @@
 1.1
 ],
 "proj_gp":[
-47,
-66,
-79
+48,
+67,
+78
 ],
 "proj_ppg":5.3,
 "min":361,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0,
-"any":0.0
+"team_1":0.0001,
+"any":0.0001
 },
 "mip":0.0
 },
@@ -137,7 +137,7 @@
 "id":"4432811",
 "name":"Josh Green",
 "season":2023,
-"similarity":25,
+"similarity":23,
 "seasons":[
 {
 "season":2022,
@@ -169,7 +169,7 @@
 "id":"4702352",
 "name":"Kobe Sanders",
 "season":2026,
-"similarity":15,
+"similarity":14,
 "seasons":[
 {
 "season":2026,
@@ -185,7 +185,7 @@
 "id":"2990962",
 "name":"Taurean Prince",
 "season":2023,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2022,
@@ -217,7 +217,7 @@
 "id":"4397183",
 "name":"Aaron Wiggins",
 "season":2023,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2022,
@@ -249,7 +249,7 @@
 "id":"4397014",
 "name":"Quentin Grimes",
 "season":2026,
-"similarity":13,
+"similarity":11,
 "seasons":[
 {
 "season":2025,
@@ -269,7 +269,7 @@
 "id":"3136777",
 "name":"Jae'Sean Tate",
 "season":2022,
-"similarity":12,
+"similarity":10,
 "seasons":[
 {
 "season":2021,
