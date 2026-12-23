@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T05:52:22.048952+00:00",
+"forecast_ts":"2026-12-23T13:38:08.549444+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__be5ddc22f4__6a2507ece9",
-"team_run":"2026-12-23T0551Z__9996900868__8d38fdd9d5"
+"run_id":"2026-12-23__2c3b1c6b5d__6a2507ece9",
+"team_run":"2026-12-23T1336Z__0df0cd1b8a__8d38fdd9d5"
 },
 "player":{
 "id":"4431680",
@@ -59,8 +59,8 @@
 "war":2.0,
 "proj_war":[
 2.4,
-5.1,
-8.2
+5.0,
+8.1
 ],
 "proj_gp":[
 59,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8467,
+"p65":0.8434,
 "injury":null,
 "awards":{
-"mvp":0.0004,
+"mvp":0.0003,
 "all_nba":{
-"team_1":0.0029,
-"team_2":0.0168,
-"team_3":0.0405,
-"any":0.0602
+"team_1":0.0024,
+"team_2":0.0157,
+"team_3":0.0388,
+"any":0.0569
 },
-"dpoy":0.0014,
+"dpoy":0.0012,
 "all_def":{
-"team_1":0.0272,
-"team_2":0.0456,
-"any":0.0728
+"team_1":0.0226,
+"team_2":0.0473,
+"any":0.0699
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1127,
-"any":0.1127
+"team_1":0.1104,
+"any":0.1104
 },
-"mip":0.0011
+"mip":0.0008
 },
 "stocks100":2.8,
 "team_drtg":108.8,
@@ -167,7 +167,7 @@
 "id":"4396971",
 "name":"Naz Reid",
 "season":2025,
-"similarity":78,
+"similarity":79,
 "seasons":[
 {
 "season":2024,
@@ -191,7 +191,7 @@
 "id":"6459",
 "name":"Nikola Mirotic",
 "season":2019,
-"similarity":57,
+"similarity":60,
 "seasons":[
 {
 "season":2019,
@@ -203,7 +203,7 @@
 "id":"4593125",
 "name":"Santi Aldama",
 "season":2026,
-"similarity":52,
+"similarity":55,
 "seasons":[
 {
 "season":2025,
@@ -215,7 +215,7 @@
 },
 {
 "season":2027,
-"war":0.1
+"war":0.2
 }
 ]
 },
@@ -223,7 +223,7 @@
 "id":"4278355",
 "name":"Obi Toppin",
 "season":2025,
-"similarity":47,
+"similarity":51,
 "seasons":[
 {
 "season":2024,
@@ -247,7 +247,7 @@
 "id":"4066268",
 "name":"Duop Reath",
 "season":2024,
-"similarity":45,
+"similarity":49,
 "seasons":[
 {
 "season":2024,
@@ -271,7 +271,7 @@
 "id":"3064482",
 "name":"Bobby Portis",
 "season":2022,
-"similarity":43,
+"similarity":47,
 "seasons":[
 {
 "season":2021,

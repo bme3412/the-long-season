@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T05:52:22.048952+00:00",
+"forecast_ts":"2026-12-23T13:38:08.549444+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__be5ddc22f4__6a2507ece9",
-"team_run":"2026-12-23T0551Z__9996900868__8d38fdd9d5"
+"run_id":"2026-12-23__2c3b1c6b5d__6a2507ece9",
+"team_run":"2026-12-23T1336Z__0df0cd1b8a__8d38fdd9d5"
 },
 "player":{
 "id":"4065663",
@@ -59,15 +59,15 @@
 "war":-0.1,
 "proj_war":[
 -1.6,
--0.2,
-1.2
+-0.1,
+1.3
 ],
 "proj_gp":[
 57,
 75,
 81
 ],
-"proj_ppg":4.3,
+"proj_ppg":4.2,
 "min":471,
 "games_left":52,
 "max_gp":63,
@@ -119,7 +119,7 @@
 "tov100":57,
 "dreb100":35,
 "oreb100":61,
-"blk100":43,
+"blk100":44,
 "stl100":91
 },
 "team_name":"Jazz",
@@ -179,7 +179,7 @@
 "id":"3138160",
 "name":"Caleb Martin",
 "season":2025,
-"similarity":14,
+"similarity":17,
 "seasons":[
 {
 "season":2024,
@@ -203,7 +203,7 @@
 "id":"6637",
 "name":"Kent Bazemore",
 "season":2020,
-"similarity":13,
+"similarity":16,
 "seasons":[
 {
 "season":2019,
@@ -227,7 +227,7 @@
 "id":"3134881",
 "name":"Stanley Johnson",
 "season":2021,
-"similarity":9,
+"similarity":12,
 "seasons":[
 {
 "season":2020,
@@ -251,7 +251,7 @@
 "id":"3450",
 "name":"O.J. Mayo",
 "season":2016,
-"similarity":9,
+"similarity":11,
 "seasons":[
 {
 "season":2015,
@@ -267,7 +267,7 @@
 "id":"3451",
 "name":"Luc Mbah a Moute",
 "season":2015,
-"similarity":7,
+"similarity":9,
 "seasons":[
 {
 "season":2015,
@@ -295,7 +295,7 @@
 "id":"4277813",
 "name":"Herbert Jones",
 "season":2026,
-"similarity":6,
+"similarity":8,
 "seasons":[
 {
 "season":2025,

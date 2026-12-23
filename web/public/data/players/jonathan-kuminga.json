@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T05:52:22.048952+00:00",
+"forecast_ts":"2026-12-23T13:38:08.549444+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__be5ddc22f4__6a2507ece9",
-"team_run":"2026-12-23T0551Z__9996900868__8d38fdd9d5"
+"run_id":"2026-12-23__2c3b1c6b5d__6a2507ece9",
+"team_run":"2026-12-23T1336Z__0df0cd1b8a__8d38fdd9d5"
 },
 "player":{
 "id":"4433247",
@@ -63,7 +63,7 @@
 3.4
 ],
 "proj_gp":[
-59,
+60,
 76,
 81
 ],
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8385,
+"p65":0.8432,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0003,
 "all_nba":{
-"team_1":0.0004,
+"team_1":0.0009,
 "team_2":0.0042,
-"team_3":0.009,
-"any":0.0136
+"team_3":0.0107,
+"any":0.0158
 },
-"dpoy":0.001,
+"dpoy":0.002,
 "all_def":{
-"team_1":0.0255,
-"team_2":0.051,
-"any":0.0765
+"team_1":0.0287,
+"team_2":0.0474,
+"any":0.0761
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0479,
-"any":0.0479
+"team_1":0.0483,
+"any":0.0483
 },
-"mip":0.0021
+"mip":0.0034
 },
 "stocks100":2.3,
 "team_drtg":107.0,
@@ -113,7 +113,7 @@
 "ts":28,
 "usage100":57,
 "ft_pct":11,
-"fg3a_rate":30,
+"fg3a_rate":29,
 "fta_rate":74,
 "ast100":39,
 "tov100":52,
@@ -161,7 +161,7 @@
 "id":"4278594",
 "name":"Naji Marshall",
 "season":2023,
-"similarity":72,
+"similarity":75,
 "seasons":[
 {
 "season":2022,
@@ -185,7 +185,7 @@
 },
 {
 "season":2027,
-"war":0.5
+"war":0.4
 }
 ]
 },
@@ -193,7 +193,7 @@
 "id":"6462",
 "name":"Marcus Morris Sr.",
 "season":2016,
-"similarity":61,
+"similarity":64,
 "seasons":[
 {
 "season":2015,
@@ -225,7 +225,7 @@
 "id":"2982340",
 "name":"Justin Anderson",
 "season":2017,
-"similarity":60,
+"similarity":63,
 "seasons":[
 {
 "season":2016,
@@ -253,7 +253,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2021,
-"similarity":58,
+"similarity":61,
 "seasons":[
 {
 "season":2020,
@@ -285,7 +285,7 @@
 "id":"4395723",
 "name":"Keldon Johnson",
 "season":2024,
-"similarity":58,
+"similarity":61,
 "seasons":[
 {
 "season":2023,
@@ -313,7 +313,7 @@
 "id":"2583632",
 "name":"Royce O'Neale",
 "season":2018,
-"similarity":52,
+"similarity":56,
 "seasons":[
 {
 "season":2018,

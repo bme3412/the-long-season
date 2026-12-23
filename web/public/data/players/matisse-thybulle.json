@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T05:52:22.048952+00:00",
+"forecast_ts":"2026-12-23T13:38:08.549444+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__be5ddc22f4__6a2507ece9",
-"team_run":"2026-12-23T0551Z__9996900868__8d38fdd9d5"
+"run_id":"2026-12-23__2c3b1c6b5d__6a2507ece9",
+"team_run":"2026-12-23T1336Z__0df0cd1b8a__8d38fdd9d5"
 },
 "player":{
 "id":"3907498",
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6817,
+"p65":0.6791,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0003,
 "all_nba":{
-"team_1":0.0003,
+"team_1":0.0006,
 "team_2":0.002,
-"team_3":0.005,
-"any":0.0073
+"team_3":0.0033,
+"any":0.0059
 },
-"dpoy":0.0016,
+"dpoy":0.0018,
 "all_def":{
-"team_1":0.0789,
-"team_2":0.119,
-"any":0.1979
+"team_1":0.0766,
+"team_2":0.1234,
+"any":0.2
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0192,
-"any":0.0192
+"team_1":0.0219,
+"any":0.0219
 },
 "mip":0.0
 },
@@ -114,12 +114,12 @@
 "usage100":6,
 "ft_pct":83,
 "fg3a_rate":94,
-"fta_rate":10,
+"fta_rate":11,
 "ast100":8,
 "tov100":25,
 "dreb100":12,
 "oreb100":20,
-"blk100":82,
+"blk100":81,
 "stl100":100
 },
 "team_name":"Lakers",
@@ -173,7 +173,7 @@
 "id":"2991350",
 "name":"Alex Caruso",
 "season":2025,
-"similarity":9,
+"similarity":11,
 "seasons":[
 {
 "season":2024,
@@ -197,7 +197,7 @@
 "id":"3134932",
 "name":"John Konchar",
 "season":2026,
-"similarity":4,
+"similarity":6,
 "seasons":[
 {
 "season":2025,
@@ -213,7 +213,7 @@
 "id":"2991139",
 "name":"Kris Dunn",
 "season":2025,
-"similarity":3,
+"similarity":5,
 "seasons":[
 {
 "season":2024,
@@ -237,7 +237,7 @@
 "id":"2596112",
 "name":"Javonte Green",
 "season":2026,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2025,
@@ -257,7 +257,7 @@
 "id":"3064447",
 "name":"Delon Wright",
 "season":2023,
-"similarity":2,
+"similarity":3,
 "seasons":[
 {
 "season":2022,

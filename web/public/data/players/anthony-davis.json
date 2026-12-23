@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T05:52:22.048952+00:00",
+"forecast_ts":"2026-12-23T13:38:08.549444+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__be5ddc22f4__6a2507ece9",
-"team_run":"2026-12-23T0551Z__9996900868__8d38fdd9d5"
+"run_id":"2026-12-23__2c3b1c6b5d__6a2507ece9",
+"team_run":"2026-12-23T1336Z__0df0cd1b8a__8d38fdd9d5"
 },
 "player":{
 "id":"6583",
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.6543,
+"p65":0.6595,
 "injury":null,
 "awards":{
-"mvp":0.0014,
+"mvp":0.0015,
 "all_nba":{
-"team_1":0.0313,
-"team_2":0.1107,
-"team_3":0.128,
-"any":0.27
+"team_1":0.0296,
+"team_2":0.1064,
+"team_3":0.1402,
+"any":0.2762
 },
-"dpoy":0.0002,
+"dpoy":0.0005,
 "all_def":{
-"team_1":0.0952,
-"team_2":0.132,
-"any":0.2272
+"team_1":0.0962,
+"team_2":0.1377,
+"any":0.2339
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.4549,
-"any":0.4549
+"team_1":0.4554,
+"any":0.4554
 },
-"mip":0.0281
+"mip":0.0266
 },
 "stocks100":3.9,
 "team_drtg":114.7,
@@ -116,7 +116,7 @@
 "fg3a_rate":10,
 "fta_rate":78,
 "ast100":32,
-"tov100":42,
+"tov100":43,
 "dreb100":96,
 "oreb100":86,
 "blk100":90,
@@ -179,7 +179,7 @@
 "id":"2983",
 "name":"LaMarcus Aldridge",
 "season":2018,
-"similarity":28,
+"similarity":32,
 "seasons":[
 {
 "season":2017,
@@ -211,7 +211,7 @@
 "id":"996",
 "name":"Pau Gasol",
 "season":2017,
-"similarity":13,
+"similarity":16,
 "seasons":[
 {
 "season":2016,
@@ -235,7 +235,7 @@
 "id":"1977",
 "name":"Chris Bosh",
 "season":2016,
-"similarity":13,
+"similarity":16,
 "seasons":[
 {
 "season":2015,
@@ -251,7 +251,7 @@
 "id":"3206",
 "name":"Marc Gasol",
 "season":2015,
-"similarity":12,
+"similarity":15,
 "seasons":[
 {
 "season":2015,
@@ -279,7 +279,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2025,
-"similarity":8,
+"similarity":11,
 "seasons":[
 {
 "season":2024,
@@ -303,7 +303,7 @@
 "id":"4257",
 "name":"Derrick Favors",
 "season":2019,
-"similarity":8,
+"similarity":11,
 "seasons":[
 {
 "season":2018,

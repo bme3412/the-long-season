@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T05:52:22.048952+00:00",
+"forecast_ts":"2026-12-23T13:38:08.549444+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__be5ddc22f4__6a2507ece9",
-"team_run":"2026-12-23T0551Z__9996900868__8d38fdd9d5"
+"run_id":"2026-12-23__2c3b1c6b5d__6a2507ece9",
+"team_run":"2026-12-23T1336Z__0df0cd1b8a__8d38fdd9d5"
 },
 "player":{
 "id":"4351851",
@@ -73,7 +73,7 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.0002,
+"p65":0.0001,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0021,
-"any":0.0021
+"team_1":0.0031,
+"any":0.0031
 },
 "mip":0.0
 },
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":31,
+"ts":32,
 "usage100":46,
 "ft_pct":81,
 "fg3a_rate":89,
@@ -179,7 +179,7 @@
 "id":"4277843",
 "name":"Gary Trent Jr.",
 "season":2026,
-"similarity":71,
+"similarity":73,
 "seasons":[
 {
 "season":2025,
@@ -199,7 +199,7 @@
 "id":"2994526",
 "name":"Bryn Forbes",
 "season":2020,
-"similarity":64,
+"similarity":67,
 "seasons":[
 {
 "season":2019,
@@ -227,7 +227,7 @@
 "id":"2489530",
 "name":"Troy Daniels",
 "season":2018,
-"similarity":55,
+"similarity":59,
 "seasons":[
 {
 "season":2017,
@@ -251,7 +251,7 @@
 "id":"2531210",
 "name":"Allen Crabbe",
 "season":2019,
-"similarity":51,
+"similarity":54,
 "seasons":[
 {
 "season":2018,
@@ -271,7 +271,7 @@
 "id":"2528779",
 "name":"Reggie Bullock Jr.",
 "season":2019,
-"similarity":50,
+"similarity":54,
 "seasons":[
 {
 "season":2018,
@@ -303,7 +303,7 @@
 "id":"4065778",
 "name":"Max Strus",
 "season":2023,
-"similarity":49,
+"similarity":52,
 "seasons":[
 {
 "season":2022,

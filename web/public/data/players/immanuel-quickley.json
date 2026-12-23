@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T05:52:22.048952+00:00",
+"forecast_ts":"2026-12-23T13:38:08.549444+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__be5ddc22f4__6a2507ece9",
-"team_run":"2026-12-23T0551Z__9996900868__8d38fdd9d5"
+"run_id":"2026-12-23__2c3b1c6b5d__6a2507ece9",
+"team_run":"2026-12-23T1336Z__0df0cd1b8a__8d38fdd9d5"
 },
 "player":{
 "id":"4395724",
@@ -58,8 +58,8 @@
 "impact_season":4.3,
 "war":3.0,
 "proj_war":[
-4.5,
-7.6,
+4.4,
+7.5,
 10.9
 ],
 "proj_gp":[
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6824,
+"p65":0.6757,
 "injury":null,
 "awards":{
-"mvp":0.0009,
+"mvp":0.001,
 "all_nba":{
-"team_1":0.0107,
-"team_2":0.0413,
-"team_3":0.0747,
-"any":0.1267
+"team_1":0.0093,
+"team_2":0.0438,
+"team_3":0.0778,
+"any":0.1309
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0041,
-"team_2":0.006,
-"any":0.0101
+"team_1":0.0042,
+"team_2":0.0067,
+"any":0.0109
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2035,
-"any":0.2035
+"team_1":0.2051,
+"any":0.2051
 },
-"mip":0.0034
+"mip":0.0042
 },
 "stocks100":1.3,
 "team_drtg":112.5,
@@ -167,7 +167,7 @@
 "id":"3133601",
 "name":"Devonte' Graham",
 "season":2021,
-"similarity":36,
+"similarity":40,
 "seasons":[
 {
 "season":2020,
@@ -195,7 +195,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2018,
-"similarity":34,
+"similarity":37,
 "seasons":[
 {
 "season":2017,
@@ -227,7 +227,7 @@
 "id":"2580782",
 "name":"Spencer Dinwiddie",
 "season":2018,
-"similarity":33,
+"similarity":36,
 "seasons":[
 {
 "season":2017,
@@ -259,7 +259,7 @@
 "id":"4066354",
 "name":"Payton Pritchard",
 "season":2026,
-"similarity":31,
+"similarity":34,
 "seasons":[
 {
 "season":2025,
@@ -279,7 +279,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2016,
-"similarity":28,
+"similarity":32,
 "seasons":[
 {
 "season":2015,
@@ -311,7 +311,7 @@
 "id":"2566769",
 "name":"Malcolm Brogdon",
 "season":2024,
-"similarity":27,
+"similarity":31,
 "seasons":[
 {
 "season":2023,

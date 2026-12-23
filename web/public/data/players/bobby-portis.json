@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T05:52:22.048952+00:00",
+"forecast_ts":"2026-12-23T13:38:08.549444+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__be5ddc22f4__6a2507ece9",
-"team_run":"2026-12-23T0551Z__9996900868__8d38fdd9d5"
+"run_id":"2026-12-23__2c3b1c6b5d__6a2507ece9",
+"team_run":"2026-12-23T1336Z__0df0cd1b8a__8d38fdd9d5"
 },
 "player":{
 "id":"3064482",
@@ -63,7 +63,7 @@
 3.7
 ],
 "proj_gp":[
-58,
+57,
 76,
 82
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0037,
-"any":0.0037
+"team_1":0.0035,
+"any":0.0035
 },
 "mip":0.0
 },
@@ -185,7 +185,7 @@
 "id":"2429",
 "name":"Luol Deng",
 "season":2017,
-"similarity":38,
+"similarity":41,
 "seasons":[
 {
 "season":2016,
@@ -209,7 +209,7 @@
 "id":"6461",
 "name":"Markieff Morris",
 "season":2021,
-"similarity":35,
+"similarity":39,
 "seasons":[
 {
 "season":2020,
@@ -241,7 +241,7 @@
 "id":"4269",
 "name":"Nemanja Bjelica",
 "season":2017,
-"similarity":31,
+"similarity":34,
 "seasons":[
 {
 "season":2016,
@@ -273,7 +273,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2025,
-"similarity":24,
+"similarity":28,
 "seasons":[
 {
 "season":2024,
@@ -293,7 +293,7 @@
 "id":"4248",
 "name":"Al-Farouq Aminu",
 "season":2018,
-"similarity":22,
+"similarity":26,
 "seasons":[
 {
 "season":2017,
@@ -321,7 +321,7 @@
 "id":"2767",
 "name":"Ersan Ilyasova",
 "season":2019,
-"similarity":21,
+"similarity":24,
 "seasons":[
 {
 "season":2018,

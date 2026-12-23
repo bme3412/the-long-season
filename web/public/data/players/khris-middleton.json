@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T05:52:22.048952+00:00",
+"forecast_ts":"2026-12-23T13:38:08.549444+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__be5ddc22f4__6a2507ece9",
-"team_run":"2026-12-23T0551Z__9996900868__8d38fdd9d5"
+"run_id":"2026-12-23__2c3b1c6b5d__6a2507ece9",
+"team_run":"2026-12-23T1336Z__0df0cd1b8a__8d38fdd9d5"
 },
 "player":{
 "id":"6609",
@@ -116,9 +116,9 @@
 "fg3a_rate":67,
 "fta_rate":50,
 "ast100":33,
-"tov100":69,
+"tov100":68,
 "dreb100":49,
-"oreb100":4,
+"oreb100":3,
 "blk100":0,
 "stl100":74
 },
@@ -203,7 +203,7 @@
 "id":"3003",
 "name":"Randy Foye",
 "season":2017,
-"similarity":6,
+"similarity":8,
 "seasons":[
 {
 "season":2016,
@@ -219,7 +219,7 @@
 "id":"3033",
 "name":"P.J. Tucker",
 "season":2021,
-"similarity":6,
+"similarity":7,
 "seasons":[
 {
 "season":2020,
@@ -251,7 +251,7 @@
 "id":"2751",
 "name":"Monta Ellis",
 "season":2017,
-"similarity":3,
+"similarity":5,
 "seasons":[
 {
 "season":2016,
@@ -267,7 +267,7 @@
 "id":"3138160",
 "name":"Caleb Martin",
 "season":2025,
-"similarity":3,
+"similarity":5,
 "seasons":[
 {
 "season":2024,
@@ -291,7 +291,7 @@
 "id":"2581018",
 "name":"Kentavious Caldwell-Pope",
 "season":2026,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2025,
@@ -311,7 +311,7 @@
 "id":"165",
 "name":"Jamal Crawford",
 "season":2017,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2016,

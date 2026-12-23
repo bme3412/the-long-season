@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T05:52:22.048952+00:00",
+"forecast_ts":"2026-12-23T13:38:08.549444+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__be5ddc22f4__6a2507ece9",
-"team_run":"2026-12-23T0551Z__9996900868__8d38fdd9d5"
+"run_id":"2026-12-23__2c3b1c6b5d__6a2507ece9",
+"team_run":"2026-12-23T1336Z__0df0cd1b8a__8d38fdd9d5"
 },
 "player":{
 "id":"3213",
@@ -54,24 +54,24 @@
 "fta100":0.2,
 "fg3a_rate":0.678,
 "fta_rate":0.017,
-"impact":1.7,
-"impact_season":1.9,
+"impact":1.6,
+"impact_season":1.7,
 "war":0.9,
 "proj_war":[
-0.9,
-2.2,
-4.1
+0.8,
+2.1,
+4.0
 ],
 "proj_gp":[
 46,
-65,
-77
+64,
+76
 ],
-"proj_ppg":5.0,
+"proj_ppg":4.9,
 "min":413,
-"games_left":54,
-"max_gp":62,
-"can_miss":-3,
+"games_left":53,
+"max_gp":61,
+"can_miss":-4,
 "ineligible_65":true,
 "p65":0.0,
 "injury":{
@@ -100,21 +100,21 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.002,
-"any":0.002
+"team_1":0.0015,
+"any":0.0015
 },
 "mip":0.0
 },
 "stocks100":3.6,
-"team_drtg":112.7,
+"team_drtg":113.3,
 "d_ppg":-4.1,
-"d_impact":-0.9,
+"d_impact":-1.1,
 "bench_share":0.92,
 "rookie":false,
 "returning":true,
 "percentiles":{
 "ts":1,
-"usage100":14,
+"usage100":13,
 "ft_pct":2,
 "fg3a_rate":88,
 "fta_rate":0,
@@ -206,7 +206,7 @@
 "id":"3448",
 "name":"Brook Lopez",
 "season":2026,
-"similarity":1,
+"similarity":2,
 "seasons":[
 {
 "season":2025,
@@ -274,7 +274,7 @@
 "id":"1765",
 "name":"Matt Barnes",
 "season":2016,
-"similarity":0,
+"similarity":1,
 "seasons":[
 {
 "season":2015,
@@ -294,7 +294,7 @@
 "id":"510",
 "name":"Shawn Marion",
 "season":2015,
-"similarity":0,
+"similarity":1,
 "seasons":[
 {
 "season":2015,
@@ -305,9 +305,13 @@
 {
 "id":"609",
 "name":"Dirk Nowitzki",
-"season":2018,
-"similarity":0,
+"season":2017,
+"similarity":1,
 "seasons":[
+{
+"season":2016,
+"war":6.2
+},
 {
 "season":2017,
 "war":2.4

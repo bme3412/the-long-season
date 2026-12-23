@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T05:52:22.048952+00:00",
+"forecast_ts":"2026-12-23T13:38:08.549444+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__be5ddc22f4__6a2507ece9",
-"team_run":"2026-12-23T0551Z__9996900868__8d38fdd9d5"
+"run_id":"2026-12-23__2c3b1c6b5d__6a2507ece9",
+"team_run":"2026-12-23T1336Z__0df0cd1b8a__8d38fdd9d5"
 },
 "player":{
 "id":"4432158",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 40,
-61,
+60,
 70
 ],
 "proj_ppg":15.1,
@@ -73,21 +73,21 @@
 "max_gp":71,
 "can_miss":6,
 "ineligible_65":false,
-"p65":0.3268,
+"p65":0.3243,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0009,
-"team_2":0.0039,
-"team_3":0.0082,
-"any":0.013
+"team_1":0.0007,
+"team_2":0.0033,
+"team_3":0.0097,
+"any":0.0137
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0054,
-"team_2":0.0089,
-"any":0.0143
+"team_1":0.0031,
+"team_2":0.0079,
+"any":0.011
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0396,
-"any":0.0396
+"team_1":0.0392,
+"any":0.0392
 },
 "mip":0.0001
 },
@@ -114,11 +114,11 @@
 "usage100":56,
 "ft_pct":4,
 "fg3a_rate":26,
-"fta_rate":72,
+"fta_rate":73,
 "ast100":57,
-"tov100":42,
+"tov100":43,
 "dreb100":83,
-"oreb100":72,
+"oreb100":71,
 "blk100":73,
 "stl100":2
 },
@@ -161,7 +161,7 @@
 "id":"4277847",
 "name":"Wendell Carter Jr.",
 "season":2023,
-"similarity":61,
+"similarity":64,
 "seasons":[
 {
 "season":2022,
@@ -193,7 +193,7 @@
 "id":"4278355",
 "name":"Obi Toppin",
 "season":2022,
-"similarity":51,
+"similarity":54,
 "seasons":[
 {
 "season":2021,
@@ -225,7 +225,7 @@
 "id":"3908845",
 "name":"John Collins",
 "season":2022,
-"similarity":46,
+"similarity":50,
 "seasons":[
 {
 "season":2021,
@@ -257,7 +257,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2022,
-"similarity":41,
+"similarity":45,
 "seasons":[
 {
 "season":2021,
@@ -285,7 +285,7 @@
 "id":"3149673",
 "name":"Pascal Siakam",
 "season":2019,
-"similarity":39,
+"similarity":43,
 "seasons":[
 {
 "season":2018,
@@ -317,7 +317,7 @@
 "id":"4277848",
 "name":"Marvin Bagley III",
 "season":2026,
-"similarity":36,
+"similarity":40,
 "seasons":[
 {
 "season":2025,

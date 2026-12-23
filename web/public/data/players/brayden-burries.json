@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T05:52:22.048952+00:00",
+"forecast_ts":"2026-12-23T13:38:08.549444+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__be5ddc22f4__6a2507ece9",
-"team_run":"2026-12-23T0551Z__9996900868__8d38fdd9d5"
+"run_id":"2026-12-23__2c3b1c6b5d__6a2507ece9",
+"team_run":"2026-12-23T1336Z__0df0cd1b8a__8d38fdd9d5"
 },
 "player":{
 "id":"5082206",
@@ -63,7 +63,7 @@
 3.6
 ],
 "proj_gp":[
-61,
+60,
 77,
 82
 ],
@@ -73,7 +73,7 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.1877,
+"p65":0.1901,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -86,19 +86,19 @@
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0,
-"team_2":0.0002,
-"any":0.0002
+"team_2":0.0,
+"any":0.0
 },
 "roy":0.0182,
 "all_rookie":{
-"team_1":0.3974,
-"team_2":0.3938,
-"any":0.7912
+"team_1":0.3883,
+"team_2":0.4002,
+"any":0.7885
 },
-"smoy":0.0095,
+"smoy":0.0111,
 "all_star":{
-"team_1":0.002,
-"any":0.002
+"team_1":0.0025,
+"any":0.0025
 },
 "mip":0.0
 },
@@ -130,7 +130,7 @@
 "id":"4709138",
 "name":"Brandin Podziemski",
 "season":2026,
-"similarity":55,
+"similarity":58,
 "seasons":[
 {
 "season":2025,
@@ -142,7 +142,7 @@
 },
 {
 "season":2027,
-"war":1.8
+"war":2.3
 }
 ]
 },
@@ -150,7 +150,7 @@
 "id":"5124612",
 "name":"VJ Edgecombe",
 "season":2026,
-"similarity":43,
+"similarity":47,
 "seasons":[
 {
 "season":2026,
@@ -166,7 +166,7 @@
 "id":"3917376",
 "name":"Jaylen Brown",
 "season":2018,
-"similarity":40,
+"similarity":44,
 "seasons":[
 {
 "season":2017,
@@ -198,7 +198,7 @@
 "id":"4432809",
 "name":"Cole Anthony",
 "season":2024,
-"similarity":38,
+"similarity":42,
 "seasons":[
 {
 "season":2023,
@@ -222,7 +222,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2017,
-"similarity":38,
+"similarity":42,
 "seasons":[
 {
 "season":2016,
@@ -254,7 +254,7 @@
 "id":"4278508",
 "name":"Troy Brown Jr.",
 "season":2020,
-"similarity":37,
+"similarity":40,
 "seasons":[
 {
 "season":2019,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T05:52:22.048952+00:00",
+"forecast_ts":"2026-12-23T13:38:08.549444+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__be5ddc22f4__6a2507ece9",
-"team_run":"2026-12-23T0551Z__9996900868__8d38fdd9d5"
+"run_id":"2026-12-23__2c3b1c6b5d__6a2507ece9",
+"team_run":"2026-12-23T1336Z__0df0cd1b8a__8d38fdd9d5"
 },
 "player":{
 "id":"4431687",
@@ -65,9 +65,9 @@
 "proj_gp":[
 39,
 63,
-75
+74
 ],
-"proj_ppg":7.0,
+"proj_ppg":7.1,
 "min":442,
 "games_left":53,
 "max_gp":66,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0004,
-"any":0.0004
+"team_1":0.0003,
+"any":0.0003
 },
 "mip":0.0
 },
@@ -110,14 +110,14 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":47,
+"ts":46,
 "usage100":18,
 "ft_pct":95,
 "fg3a_rate":62,
 "fta_rate":9,
 "ast100":33,
 "tov100":46,
-"dreb100":39,
+"dreb100":40,
 "oreb100":46,
 "blk100":73,
 "stl100":74
@@ -167,7 +167,7 @@
 "id":"4397183",
 "name":"Aaron Wiggins",
 "season":2026,
-"similarity":53,
+"similarity":56,
 "seasons":[
 {
 "season":2025,
@@ -187,7 +187,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2024,
-"similarity":51,
+"similarity":54,
 "seasons":[
 {
 "season":2023,
@@ -215,7 +215,7 @@
 "id":"6468",
 "name":"Iman Shumpert",
 "season":2017,
-"similarity":40,
+"similarity":44,
 "seasons":[
 {
 "season":2016,
@@ -247,7 +247,7 @@
 "id":"2583632",
 "name":"Royce O'Neale",
 "season":2019,
-"similarity":39,
+"similarity":43,
 "seasons":[
 {
 "season":2018,
@@ -279,7 +279,7 @@
 "id":"4291678",
 "name":"Haywood Highsmith",
 "season":2025,
-"similarity":38,
+"similarity":42,
 "seasons":[
 {
 "season":2024,
@@ -299,7 +299,7 @@
 "id":"4278078",
 "name":"P.J. Washington",
 "season":2024,
-"similarity":36,
+"similarity":40,
 "seasons":[
 {
 "season":2023,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T05:52:22.048952+00:00",
+"forecast_ts":"2026-12-23T13:38:08.549444+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__be5ddc22f4__6a2507ece9",
-"team_run":"2026-12-23T0551Z__9996900868__8d38fdd9d5"
+"run_id":"2026-12-23__2c3b1c6b5d__6a2507ece9",
+"team_run":"2026-12-23T1336Z__0df0cd1b8a__8d38fdd9d5"
 },
 "player":{
 "id":"4712896",
@@ -63,7 +63,7 @@
 3.0
 ],
 "proj_gp":[
-60,
+59,
 77,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.4563,
+"p65":0.4495,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
-"team_3":0.0002,
+"team_2":0.0001,
+"team_3":0.0001,
 "any":0.0002
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0007,
-"team_2":0.0012,
-"any":0.0019
+"team_1":0.001,
+"team_2":0.0007,
+"any":0.0017
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0014,
+"smoy":0.0011,
 "all_star":{
-"team_1":0.0016,
-"any":0.0016
+"team_1":0.0019,
+"any":0.0019
 },
 "mip":0.0001
 },
@@ -117,7 +117,7 @@
 "fta_rate":65,
 "ast100":18,
 "tov100":12,
-"dreb100":61,
+"dreb100":62,
 "oreb100":40,
 "blk100":80,
 "stl100":8
@@ -149,7 +149,7 @@
 "id":"4017839",
 "name":"Juancho Hernangomez",
 "season":2019,
-"similarity":65,
+"similarity":68,
 "seasons":[
 {
 "season":2018,
@@ -181,7 +181,7 @@
 "id":"4432639",
 "name":"Jabari Smith Jr.",
 "season":2025,
-"similarity":54,
+"similarity":57,
 "seasons":[
 {
 "season":2024,
@@ -205,7 +205,7 @@
 "id":"4395652",
 "name":"Nassir Little",
 "season":2022,
-"similarity":45,
+"similarity":48,
 "seasons":[
 {
 "season":2021,
@@ -229,7 +229,7 @@
 "id":"4593125",
 "name":"Santi Aldama",
 "season":2023,
-"similarity":43,
+"similarity":46,
 "seasons":[
 {
 "season":2022,
@@ -253,7 +253,7 @@
 },
 {
 "season":2027,
-"war":0.1
+"war":0.2
 }
 ]
 },
@@ -261,7 +261,7 @@
 "id":"2579294",
 "name":"Frank Kaminsky",
 "season":2016,
-"similarity":41,
+"similarity":45,
 "seasons":[
 {
 "season":2016,
@@ -289,7 +289,7 @@
 "id":"4592479",
 "name":"Julian Champagnie",
 "season":2024,
-"similarity":37,
+"similarity":41,
 "seasons":[
 {
 "season":2023,

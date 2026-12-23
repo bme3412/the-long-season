@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T05:52:22.048952+00:00",
+"forecast_ts":"2026-12-23T13:38:08.549444+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__be5ddc22f4__6a2507ece9",
-"team_run":"2026-12-23T0551Z__9996900868__8d38fdd9d5"
+"run_id":"2026-12-23__2c3b1c6b5d__6a2507ece9",
+"team_run":"2026-12-23T1336Z__0df0cd1b8a__8d38fdd9d5"
 },
 "player":{
 "id":"4432810",
@@ -60,7 +60,7 @@
 "proj_war":[
 -0.7,
 0.8,
-2.6
+2.7
 ],
 "proj_gp":[
 45,
@@ -110,14 +110,14 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":78,
+"ts":77,
 "usage100":70,
 "ft_pct":64,
 "fg3a_rate":21,
 "fta_rate":47,
 "ast100":3,
 "tov100":52,
-"dreb100":61,
+"dreb100":62,
 "oreb100":86,
 "blk100":95,
 "stl100":1
@@ -167,7 +167,7 @@
 "id":"3439",
 "name":"Serge Ibaka",
 "season":2017,
-"similarity":25,
+"similarity":29,
 "seasons":[
 {
 "season":2016,
@@ -199,7 +199,7 @@
 "id":"2596107",
 "name":"Alex Len",
 "season":2019,
-"similarity":24,
+"similarity":28,
 "seasons":[
 {
 "season":2018,
@@ -231,7 +231,7 @@
 "id":"4397189",
 "name":"Jalen Smith",
 "season":2023,
-"similarity":23,
+"similarity":27,
 "seasons":[
 {
 "season":2022,
@@ -263,7 +263,7 @@
 "id":"4396971",
 "name":"Naz Reid",
 "season":2021,
-"similarity":23,
+"similarity":26,
 "seasons":[
 {
 "season":2020,
@@ -295,7 +295,7 @@
 "id":"3908845",
 "name":"John Collins",
 "season":2024,
-"similarity":23,
+"similarity":26,
 "seasons":[
 {
 "season":2023,
@@ -323,7 +323,7 @@
 "id":"3133628",
 "name":"Myles Turner",
 "season":2024,
-"similarity":20,
+"similarity":23,
 "seasons":[
 {
 "season":2023,
