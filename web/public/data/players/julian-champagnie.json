@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T03:19:30.478637+00:00",
+"forecast_ts":"2026-12-23T05:52:22.048952+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__59163f2242__6a2507ece9",
-"team_run":"2026-12-23T0318Z__ebd901190d__8d38fdd9d5"
+"run_id":"2026-12-23__be5ddc22f4__6a2507ece9",
+"team_run":"2026-12-23T0551Z__9996900868__8d38fdd9d5"
 },
 "player":{
 "id":"4592479",
@@ -58,9 +58,9 @@
 "impact_season":1.7,
 "war":1.8,
 "proj_war":[
-1.9,
-4.4,
-7.2
+2.0,
+4.3,
+7.1
 ],
 "proj_gp":[
 61,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.865,
+"p65":0.8551,
 "injury":null,
 "awards":{
-"mvp":0.0007,
+"mvp":0.0006,
 "all_nba":{
-"team_1":0.0021,
-"team_2":0.0165,
-"team_3":0.0378,
-"any":0.0564
+"team_1":0.0033,
+"team_2":0.0168,
+"team_3":0.0386,
+"any":0.0587
 },
-"dpoy":0.002,
+"dpoy":0.0021,
 "all_def":{
-"team_1":0.0238,
-"team_2":0.043,
-"any":0.0668
+"team_1":0.0251,
+"team_2":0.0392,
+"any":0.0643
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0936,
-"any":0.0936
+"team_1":0.0941,
+"any":0.0941
 },
-"mip":0.0003
+"mip":0.0001
 },
 "stocks100":2.2,
 "team_drtg":105.6,
@@ -155,7 +155,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2020,
-"similarity":68,
+"similarity":66,
 "seasons":[
 {
 "season":2020,
@@ -183,7 +183,7 @@
 "id":"3912848",
 "name":"Dean Wade",
 "season":2021,
-"similarity":63,
+"similarity":61,
 "seasons":[
 {
 "season":2020,
@@ -215,7 +215,7 @@
 "id":"4065804",
 "name":"Sam Hauser",
 "season":2023,
-"similarity":53,
+"similarity":51,
 "seasons":[
 {
 "season":2022,
@@ -247,7 +247,7 @@
 "id":"3157465",
 "name":"Duncan Robinson",
 "season":2022,
-"similarity":51,
+"similarity":49,
 "seasons":[
 {
 "season":2021,
@@ -279,7 +279,7 @@
 "id":"2578239",
 "name":"Pat Connaughton",
 "season":2021,
-"similarity":51,
+"similarity":49,
 "seasons":[
 {
 "season":2020,
@@ -311,7 +311,7 @@
 "id":"6426",
 "name":"Davis Bertans",
 "season":2018,
-"similarity":50,
+"similarity":47,
 "seasons":[
 {
 "season":2017,

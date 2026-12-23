@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T03:19:30.478637+00:00",
+"forecast_ts":"2026-12-23T05:52:22.048952+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__59163f2242__6a2507ece9",
-"team_run":"2026-12-23T0318Z__ebd901190d__8d38fdd9d5"
+"run_id":"2026-12-23__be5ddc22f4__6a2507ece9",
+"team_run":"2026-12-23T0551Z__9996900868__8d38fdd9d5"
 },
 "player":{
 "id":"3112335",
@@ -58,12 +58,12 @@
 "impact_season":3.6,
 "war":4.7,
 "proj_war":[
-8.6,
-12.6,
+8.5,
+12.5,
 16.7
 ],
 "proj_gp":[
-59,
+58,
 77,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8436,
+"p65":0.834,
 "injury":null,
 "awards":{
-"mvp":0.0307,
+"mvp":0.0329,
 "all_nba":{
-"team_1":0.4874,
-"team_2":0.2773,
-"team_3":0.0587,
-"any":0.8234
+"team_1":0.4829,
+"team_2":0.2715,
+"team_3":0.0621,
+"any":0.8165
 },
-"dpoy":0.0002,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0314,
-"team_2":0.0555,
-"any":0.0869
+"team_1":0.0341,
+"team_2":0.0572,
+"any":0.0913
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.88,
-"any":0.88
+"team_1":0.874,
+"any":0.874
 },
 "mip":0.0
 },
@@ -114,7 +114,7 @@
 "usage100":89,
 "ft_pct":78,
 "fg3a_rate":16,
-"fta_rate":60,
+"fta_rate":61,
 "ast100":98,
 "tov100":95,
 "dreb100":95,
@@ -197,7 +197,7 @@
 "id":"1966",
 "name":"LeBron James",
 "season":2018,
-"similarity":42,
+"similarity":39,
 "seasons":[
 {
 "season":2017,
@@ -229,7 +229,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2021,
-"similarity":14,
+"similarity":12,
 "seasons":[
 {
 "season":2020,
@@ -261,7 +261,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2022,
-"similarity":12,
+"similarity":10,
 "seasons":[
 {
 "season":2021,
@@ -293,7 +293,7 @@
 "id":"3155942",
 "name":"Domantas Sabonis",
 "season":2024,
-"similarity":9,
+"similarity":8,
 "seasons":[
 {
 "season":2023,
@@ -321,7 +321,7 @@
 "id":"4701230",
 "name":"Jalen Johnson",
 "season":2026,
-"similarity":7,
+"similarity":6,
 "seasons":[
 {
 "season":2025,
@@ -341,7 +341,7 @@
 "id":"3983",
 "name":"Tyreke Evans",
 "season":2018,
-"similarity":7,
+"similarity":6,
 "seasons":[
 {
 "season":2017,

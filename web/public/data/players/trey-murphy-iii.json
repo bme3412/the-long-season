@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T03:19:30.478637+00:00",
+"forecast_ts":"2026-12-23T05:52:22.048952+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__59163f2242__6a2507ece9",
-"team_run":"2026-12-23T0318Z__ebd901190d__8d38fdd9d5"
+"run_id":"2026-12-23__be5ddc22f4__6a2507ece9",
+"team_run":"2026-12-23T0551Z__9996900868__8d38fdd9d5"
 },
 "player":{
 "id":"4397688",
@@ -58,12 +58,12 @@
 "impact_season":2.1,
 "war":1.7,
 "proj_war":[
-2.2,
+2.1,
 4.9,
-8.3
+8.4
 ],
 "proj_gp":[
-41,
+42,
 62,
 72
 ],
@@ -73,21 +73,21 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.4131,
+"p65":0.4181,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0003,
 "all_nba":{
-"team_1":0.0004,
-"team_2":0.0032,
-"team_3":0.0086,
-"any":0.0122
+"team_1":0.0009,
+"team_2":0.003,
+"team_3":0.0067,
+"any":0.0106
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0061,
-"team_2":0.0103,
-"any":0.0164
+"team_1":0.0049,
+"team_2":0.0096,
+"any":0.0145
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0375,
-"any":0.0375
+"team_1":0.0393,
+"any":0.0393
 },
 "mip":0.0
 },
@@ -110,11 +110,11 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":78,
+"ts":77,
 "usage100":57,
 "ft_pct":82,
 "fg3a_rate":75,
-"fta_rate":70,
+"fta_rate":71,
 "ast100":42,
 "tov100":36,
 "dreb100":38,
@@ -161,7 +161,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2026,
-"similarity":56,
+"similarity":54,
 "seasons":[
 {
 "season":2025,
@@ -181,7 +181,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2023,
-"similarity":49,
+"similarity":47,
 "seasons":[
 {
 "season":2022,
@@ -213,7 +213,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2017,
-"similarity":47,
+"similarity":45,
 "seasons":[
 {
 "season":2016,
@@ -245,7 +245,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2020,
-"similarity":46,
+"similarity":44,
 "seasons":[
 {
 "season":2019,
@@ -277,7 +277,7 @@
 "id":"3970",
 "name":"DeMarre Carroll",
 "season":2015,
-"similarity":45,
+"similarity":42,
 "seasons":[
 {
 "season":2015,
@@ -305,7 +305,7 @@
 "id":"6588",
 "name":"Evan Fournier",
 "season":2021,
-"similarity":44,
+"similarity":41,
 "seasons":[
 {
 "season":2020,

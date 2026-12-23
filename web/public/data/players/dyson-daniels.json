@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T03:19:30.478637+00:00",
+"forecast_ts":"2026-12-23T05:52:22.048952+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__59163f2242__6a2507ece9",
-"team_run":"2026-12-23T0318Z__ebd901190d__8d38fdd9d5"
+"run_id":"2026-12-23__be5ddc22f4__6a2507ece9",
+"team_run":"2026-12-23T0551Z__9996900868__8d38fdd9d5"
 },
 "player":{
 "id":"4869342",
@@ -58,36 +58,36 @@
 "impact_season":4.7,
 "war":2.8,
 "proj_war":[
-4.2,
+4.3,
 7.4,
-10.9
+10.8
 ],
 "proj_gp":[
 60,
 77,
 82
 ],
-"proj_ppg":9.5,
+"proj_ppg":9.4,
 "min":908,
 "games_left":54,
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.851,
+"p65":0.848,
 "injury":null,
 "awards":{
-"mvp":0.0006,
+"mvp":0.0008,
 "all_nba":{
-"team_1":0.0016,
-"team_2":0.0112,
-"team_3":0.023,
-"any":0.0358
+"team_1":0.0022,
+"team_2":0.0089,
+"team_3":0.0256,
+"any":0.0367
 },
-"dpoy":0.0885,
+"dpoy":0.0947,
 "all_def":{
-"team_1":0.7236,
-"team_2":0.1153,
-"any":0.8389
+"team_1":0.7232,
+"team_2":0.1134,
+"any":0.8366
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0916,
-"any":0.0916
+"team_1":0.0968,
+"any":0.0968
 },
-"mip":0.0004
+"mip":0.0007
 },
 "stocks100":4.8,
 "team_drtg":108.8,
@@ -110,13 +110,13 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":14,
+"ts":13,
 "usage100":13,
 "ft_pct":3,
 "fg3a_rate":15,
 "fta_rate":33,
 "ast100":88,
-"tov100":32,
+"tov100":33,
 "dreb100":70,
 "oreb100":88,
 "blk100":29,
@@ -155,7 +155,7 @@
 "id":"2991139",
 "name":"Kris Dunn",
 "season":2020,
-"similarity":6,
+"similarity":5,
 "seasons":[
 {
 "season":2019,
@@ -187,7 +187,7 @@
 "id":"4684742",
 "name":"Ausar Thompson",
 "season":2026,
-"similarity":5,
+"similarity":4,
 "seasons":[
 {
 "season":2025,
@@ -199,7 +199,7 @@
 },
 {
 "season":2027,
-"war":1.8
+"war":2.1
 }
 ]
 },
@@ -207,7 +207,7 @@
 "id":"6450",
 "name":"Kawhi Leonard",
 "season":2015,
-"similarity":4,
+"similarity":3,
 "seasons":[
 {
 "season":2015,
@@ -235,7 +235,7 @@
 "id":"4066993",
 "name":"Dru Smith",
 "season":2026,
-"similarity":3,
+"similarity":2,
 "seasons":[
 {
 "season":2025,
@@ -255,7 +255,7 @@
 "id":"3064447",
 "name":"Delon Wright",
 "season":2023,
-"similarity":3,
+"similarity":2,
 "seasons":[
 {
 "season":2022,

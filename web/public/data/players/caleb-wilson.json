@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T03:19:30.478637+00:00",
+"forecast_ts":"2026-12-23T05:52:22.048952+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__59163f2242__6a2507ece9",
-"team_run":"2026-12-23T0318Z__ebd901190d__8d38fdd9d5"
+"run_id":"2026-12-23__be5ddc22f4__6a2507ece9",
+"team_run":"2026-12-23T0551Z__9996900868__8d38fdd9d5"
 },
 "player":{
 "id":"5095151",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 10,
-40,
+39,
 59
 ],
 "proj_ppg":15.9,
@@ -92,16 +92,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0154,
+"roy":0.0157,
 "all_rookie":{
-"team_1":0.1454,
-"team_2":0.2754,
-"any":0.4208
+"team_1":0.1438,
+"team_2":0.2678,
+"any":0.4116
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0028,
-"any":0.0028
+"team_1":0.0024,
+"any":0.0024
 },
 "mip":0.0
 },
@@ -115,7 +115,7 @@
 "percentiles":{
 "ts":16,
 "usage100":88,
-"ft_pct":30,
+"ft_pct":31,
 "fg3a_rate":43,
 "fta_rate":48,
 "ast100":18,
@@ -133,7 +133,7 @@
 "id":"4683771",
 "name":"Ronald Holland II",
 "season":2026,
-"similarity":38,
+"similarity":35,
 "seasons":[
 {
 "season":2025,
@@ -145,7 +145,7 @@
 },
 {
 "season":2027,
-"war":0.6
+"war":0.8
 }
 ]
 },
@@ -153,7 +153,7 @@
 "id":"4395627",
 "name":"Cam Reddish",
 "season":2022,
-"similarity":26,
+"similarity":23,
 "seasons":[
 {
 "season":2021,
@@ -181,7 +181,7 @@
 "id":"4712849",
 "name":"Anthony Black",
 "season":2026,
-"similarity":23,
+"similarity":21,
 "seasons":[
 {
 "season":2025,
@@ -201,7 +201,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2023,
-"similarity":21,
+"similarity":19,
 "seasons":[
 {
 "season":2022,
@@ -233,7 +233,7 @@
 "id":"4433192",
 "name":"Tari Eason",
 "season":2023,
-"similarity":21,
+"similarity":18,
 "seasons":[
 {
 "season":2023,
@@ -261,7 +261,7 @@
 "id":"3907487",
 "name":"Marquese Chriss",
 "season":2017,
-"similarity":20,
+"similarity":18,
 "seasons":[
 {
 "season":2017,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T03:19:30.478637+00:00",
+"forecast_ts":"2026-12-23T05:52:22.048952+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__59163f2242__6a2507ece9",
-"team_run":"2026-12-23T0318Z__ebd901190d__8d38fdd9d5"
+"run_id":"2026-12-23__be5ddc22f4__6a2507ece9",
+"team_run":"2026-12-23T0551Z__9996900868__8d38fdd9d5"
 },
 "player":{
 "id":"4066383",
@@ -60,7 +60,7 @@
 "proj_war":[
 3.5,
 6.2,
-9.3
+9.4
 ],
 "proj_gp":[
 60,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8346,
+"p65":0.8403,
 "injury":null,
 "awards":{
-"mvp":0.0007,
+"mvp":0.0008,
 "all_nba":{
 "team_1":0.0033,
-"team_2":0.0196,
-"team_3":0.0409,
-"any":0.0638
+"team_2":0.0221,
+"team_3":0.0433,
+"any":0.0687
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0062,
-"team_2":0.0095,
-"any":0.0157
+"team_1":0.0063,
+"team_2":0.0123,
+"any":0.0186
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1396,
-"any":0.1396
+"team_1":0.1421,
+"any":0.1421
 },
-"mip":0.001
+"mip":0.0007
 },
 "stocks100":2.4,
 "team_drtg":114.1,
@@ -173,7 +173,7 @@
 "id":"4278580",
 "name":"Sandro Mamukelashvili",
 "season":2026,
-"similarity":61,
+"similarity":59,
 "seasons":[
 {
 "season":2025,
@@ -193,7 +193,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2021,
-"similarity":47,
+"similarity":45,
 "seasons":[
 {
 "season":2020,
@@ -225,7 +225,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2023,
-"similarity":47,
+"similarity":44,
 "seasons":[
 {
 "season":2022,
@@ -257,7 +257,7 @@
 "id":"2580365",
 "name":"Larry Nance Jr.",
 "season":2020,
-"similarity":46,
+"similarity":43,
 "seasons":[
 {
 "season":2019,
@@ -289,7 +289,7 @@
 "id":"6440",
 "name":"Tobias Harris",
 "season":2021,
-"similarity":44,
+"similarity":41,
 "seasons":[
 {
 "season":2020,
@@ -321,7 +321,7 @@
 "id":"2767",
 "name":"Ersan Ilyasova",
 "season":2015,
-"similarity":43,
+"similarity":40,
 "seasons":[
 {
 "season":2015,

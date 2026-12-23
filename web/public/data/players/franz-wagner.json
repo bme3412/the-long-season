@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T03:19:30.478637+00:00",
+"forecast_ts":"2026-12-23T05:52:22.048952+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__59163f2242__6a2507ece9",
-"team_run":"2026-12-23T0318Z__ebd901190d__8d38fdd9d5"
+"run_id":"2026-12-23__be5ddc22f4__6a2507ece9",
+"team_run":"2026-12-23T0551Z__9996900868__8d38fdd9d5"
 },
 "player":{
 "id":"4566434",
@@ -58,8 +58,8 @@
 "impact_season":1.0,
 "war":1.6,
 "proj_war":[
-1.6,
-4.0,
+1.5,
+3.9,
 7.1
 ],
 "proj_gp":[
@@ -67,30 +67,30 @@
 65,
 73
 ],
-"proj_ppg":24.5,
+"proj_ppg":24.4,
 "min":818,
 "games_left":54,
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.4752,
+"p65":0.4729,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-29"
 },
 "awards":{
-"mvp":0.0005,
+"mvp":0.0008,
 "all_nba":{
-"team_1":0.0156,
-"team_2":0.0629,
-"team_3":0.0927,
-"any":0.1712
+"team_1":0.0165,
+"team_2":0.0625,
+"team_3":0.0923,
+"any":0.1713
 },
-"dpoy":0.0,
+"dpoy":0.0002,
 "all_def":{
-"team_1":0.0114,
-"team_2":0.0184,
-"any":0.0298
+"team_1":0.0112,
+"team_2":0.0187,
+"any":0.0299
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2912,
-"any":0.2912
+"team_1":0.2932,
+"any":0.2932
 },
-"mip":0.0178
+"mip":0.0163
 },
 "stocks100":2.0,
 "team_drtg":110.5,
@@ -115,7 +115,7 @@
 "percentiles":{
 "ts":39,
 "usage100":96,
-"ft_pct":77,
+"ft_pct":76,
 "fg3a_rate":15,
 "fta_rate":68,
 "ast100":95,
@@ -123,7 +123,7 @@
 "dreb100":72,
 "oreb100":46,
 "blk100":29,
-"stl100":45
+"stl100":46
 },
 "team_name":"Magic",
 "team_color":"#0077C0",
@@ -164,7 +164,7 @@
 "id":"4701230",
 "name":"Jalen Johnson",
 "season":2026,
-"similarity":40,
+"similarity":38,
 "seasons":[
 {
 "season":2025,
@@ -184,7 +184,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2021,
-"similarity":39,
+"similarity":36,
 "seasons":[
 {
 "season":2020,
@@ -216,7 +216,7 @@
 "id":"3913176",
 "name":"Brandon Ingram",
 "season":2023,
-"similarity":37,
+"similarity":35,
 "seasons":[
 {
 "season":2022,
@@ -248,7 +248,7 @@
 "id":"4432166",
 "name":"Cade Cunningham",
 "season":2025,
-"similarity":33,
+"similarity":30,
 "seasons":[
 {
 "season":2024,
@@ -272,7 +272,7 @@
 "id":"4871144",
 "name":"Alperen Sengun",
 "season":2026,
-"similarity":29,
+"similarity":26,
 "seasons":[
 {
 "season":2025,
@@ -292,7 +292,7 @@
 "id":"3989",
 "name":"Blake Griffin",
 "season":2018,
-"similarity":27,
+"similarity":24,
 "seasons":[
 {
 "season":2017,

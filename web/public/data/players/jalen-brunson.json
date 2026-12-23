@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T03:19:30.478637+00:00",
+"forecast_ts":"2026-12-23T05:52:22.048952+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__59163f2242__6a2507ece9",
-"team_run":"2026-12-23T0318Z__ebd901190d__8d38fdd9d5"
+"run_id":"2026-12-23__be5ddc22f4__6a2507ece9",
+"team_run":"2026-12-23T0551Z__9996900868__8d38fdd9d5"
 },
 "player":{
 "id":"3934672",
@@ -59,7 +59,7 @@
 "war":2.3,
 "proj_war":[
 2.9,
-5.9,
+5.8,
 9.2
 ],
 "proj_gp":[
@@ -67,13 +67,13 @@
 76,
 81
 ],
-"proj_ppg":25.9,
+"proj_ppg":26.0,
 "min":986,
 "games_left":53,
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8358,
+"p65":0.8322,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2026-12-23"
@@ -81,16 +81,16 @@
 "awards":{
 "mvp":0.0031,
 "all_nba":{
-"team_1":0.1707,
-"team_2":0.3332,
-"team_3":0.1917,
-"any":0.6956
+"team_1":0.1818,
+"team_2":0.3173,
+"team_3":0.1929,
+"any":0.692
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.018,
-"team_2":0.0352,
-"any":0.0532
+"team_1":0.0182,
+"team_2":0.0333,
+"any":0.0515
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.7765,
-"any":0.7765
+"team_1":0.7761,
+"any":0.7761
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":1.5,
 "team_drtg":109.3,
@@ -182,7 +182,7 @@
 "id":"3456",
 "name":"Derrick Rose",
 "season":2019,
-"similarity":47,
+"similarity":45,
 "seasons":[
 {
 "season":2018,
@@ -214,7 +214,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2022,
-"similarity":46,
+"similarity":44,
 "seasons":[
 {
 "season":2021,
@@ -242,7 +242,7 @@
 "id":"2566769",
 "name":"Malcolm Brogdon",
 "season":2022,
-"similarity":43,
+"similarity":41,
 "seasons":[
 {
 "season":2021,
@@ -270,7 +270,7 @@
 "id":"2490149",
 "name":"CJ McCollum",
 "season":2023,
-"similarity":41,
+"similarity":39,
 "seasons":[
 {
 "season":2022,
@@ -302,7 +302,7 @@
 "id":"3074752",
 "name":"Terry Rozier",
 "season":2024,
-"similarity":36,
+"similarity":34,
 "seasons":[
 {
 "season":2023,
@@ -322,7 +322,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2019,
-"similarity":35,
+"similarity":32,
 "seasons":[
 {
 "season":2018,

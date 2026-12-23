@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T03:19:30.478637+00:00",
+"forecast_ts":"2026-12-23T05:52:22.048952+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__59163f2242__6a2507ece9",
-"team_run":"2026-12-23T0318Z__ebd901190d__8d38fdd9d5"
+"run_id":"2026-12-23__be5ddc22f4__6a2507ece9",
+"team_run":"2026-12-23T0551Z__9996900868__8d38fdd9d5"
 },
 "player":{
 "id":"5254165",
@@ -58,12 +58,12 @@
 "impact_season":-2.5,
 "war":0.0,
 "proj_war":[
--2.1,
+-2.0,
 0.0,
-2.2
+2.1
 ],
 "proj_gp":[
-60,
+59,
 76,
 81
 ],
@@ -92,16 +92,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0037,
+"roy":0.0038,
 "all_rookie":{
-"team_1":0.1115,
-"team_2":0.3099,
-"any":0.4214
+"team_1":0.1138,
+"team_2":0.2981,
+"any":0.4119
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0013,
-"any":0.0013
+"team_1":0.0014,
+"any":0.0014
 },
 "mip":0.0
 },
@@ -113,17 +113,17 @@
 "rookie":true,
 "returning":false,
 "percentiles":{
-"ts":13,
+"ts":12,
 "usage100":81,
 "ft_pct":82,
 "fg3a_rate":55,
 "fta_rate":96,
 "ast100":63,
-"tov100":73,
-"dreb100":48,
+"tov100":72,
+"dreb100":49,
 "oreb100":40,
 "blk100":6,
-"stl100":45
+"stl100":46
 },
 "team_name":"Clippers",
 "team_color":"#C8102E",
@@ -133,7 +133,7 @@
 "id":"4845367",
 "name":"Stephon Castle",
 "season":2025,
-"similarity":24,
+"similarity":22,
 "seasons":[
 {
 "season":2025,
@@ -153,7 +153,7 @@
 "id":"4683634",
 "name":"Bennedict Mathurin",
 "season":2026,
-"similarity":23,
+"similarity":21,
 "seasons":[
 {
 "season":2025,
@@ -173,7 +173,7 @@
 "id":"4437244",
 "name":"Jalen Green",
 "season":2023,
-"similarity":23,
+"similarity":20,
 "seasons":[
 {
 "season":2022,
@@ -205,7 +205,7 @@
 "id":"4395625",
 "name":"RJ Barrett",
 "season":2022,
-"similarity":20,
+"similarity":18,
 "seasons":[
 {
 "season":2021,
@@ -237,7 +237,7 @@
 "id":"4432573",
 "name":"Paolo Banchero",
 "season":2023,
-"similarity":19,
+"similarity":17,
 "seasons":[
 {
 "season":2023,
@@ -265,7 +265,7 @@
 "id":"4914336",
 "name":"Shaedon Sharpe",
 "season":2024,
-"similarity":18,
+"similarity":16,
 "seasons":[
 {
 "season":2023,

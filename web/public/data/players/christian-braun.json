@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T03:19:30.478637+00:00",
+"forecast_ts":"2026-12-23T05:52:22.048952+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__59163f2242__6a2507ece9",
-"team_run":"2026-12-23T0318Z__ebd901190d__8d38fdd9d5"
+"run_id":"2026-12-23__be5ddc22f4__6a2507ece9",
+"team_run":"2026-12-23T0551Z__9996900868__8d38fdd9d5"
 },
 "player":{
 "id":"4431767",
@@ -63,7 +63,7 @@
 5.3
 ],
 "proj_gp":[
-57,
+58,
 76,
 81
 ],
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8098,
+"p65":0.8165,
 "injury":null,
 "awards":{
 "mvp":0.0001,
 "all_nba":{
-"team_1":0.0003,
-"team_2":0.0029,
-"team_3":0.0052,
-"any":0.0084
+"team_1":0.0004,
+"team_2":0.0017,
+"team_3":0.0066,
+"any":0.0087
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0118,
-"team_2":0.0184,
-"any":0.0302
+"team_1":0.0108,
+"team_2":0.0216,
+"any":0.0324
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0297,
-"any":0.0297
+"team_1":0.033,
+"any":0.033
 },
-"mip":0.0009
+"mip":0.0007
 },
 "stocks100":2.8,
 "team_drtg":113.5,
@@ -112,9 +112,9 @@
 "percentiles":{
 "ts":70,
 "usage100":23,
-"ft_pct":58,
+"ft_pct":57,
 "fg3a_rate":46,
-"fta_rate":31,
+"fta_rate":30,
 "ast100":39,
 "tov100":19,
 "dreb100":39,
@@ -155,7 +155,7 @@
 "id":"4431736",
 "name":"Toumani Camara",
 "season":2025,
-"similarity":63,
+"similarity":60,
 "seasons":[
 {
 "season":2024,
@@ -179,7 +179,7 @@
 "id":"3138161",
 "name":"Cody Martin",
 "season":2022,
-"similarity":60,
+"similarity":58,
 "seasons":[
 {
 "season":2021,
@@ -211,7 +211,7 @@
 "id":"3147657",
 "name":"Mikal Bridges",
 "season":2020,
-"similarity":57,
+"similarity":55,
 "seasons":[
 {
 "season":2019,
@@ -243,7 +243,7 @@
 "id":"3936099",
 "name":"Derrick Jones Jr.",
 "season":2025,
-"similarity":56,
+"similarity":54,
 "seasons":[
 {
 "season":2024,
@@ -267,7 +267,7 @@
 "id":"4277813",
 "name":"Herbert Jones",
 "season":2024,
-"similarity":53,
+"similarity":51,
 "seasons":[
 {
 "season":2023,
@@ -295,7 +295,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2024,
-"similarity":51,
+"similarity":49,
 "seasons":[
 {
 "season":2023,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T03:19:30.478637+00:00",
+"forecast_ts":"2026-12-23T05:52:22.048952+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__59163f2242__6a2507ece9",
-"team_run":"2026-12-23T0318Z__ebd901190d__8d38fdd9d5"
+"run_id":"2026-12-23__be5ddc22f4__6a2507ece9",
+"team_run":"2026-12-23T0551Z__9996900868__8d38fdd9d5"
 },
 "player":{
 "id":"4433627",
@@ -58,8 +58,8 @@
 "impact_season":-1.6,
 "war":0.4,
 "proj_war":[
--1.9,
-0.8,
+-2.0,
+0.9,
 3.8
 ],
 "proj_gp":[
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8395,
+"p65":0.841,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0007,
-"team_2":0.0025,
-"team_3":0.0076,
-"any":0.0108
+"team_1":0.0006,
+"team_2":0.0033,
+"team_3":0.0074,
+"any":0.0113
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0053,
-"team_2":0.0096,
-"any":0.0149
+"team_1":0.0043,
+"team_2":0.0085,
+"any":0.0128
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0534,
-"any":0.0534
+"team_1":0.0514,
+"any":0.0514
 },
-"mip":0.0003
+"mip":0.0005
 },
 "stocks100":1.6,
 "team_drtg":114.7,
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":57,
+"ts":56,
 "usage100":85,
 "ft_pct":68,
 "fg3a_rate":45,
@@ -118,7 +118,7 @@
 "ast100":90,
 "tov100":97,
 "dreb100":28,
-"oreb100":3,
+"oreb100":4,
 "blk100":6,
 "stl100":36
 },
@@ -149,7 +149,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2023,
-"similarity":61,
+"similarity":59,
 "seasons":[
 {
 "season":2022,
@@ -181,7 +181,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2026,
-"similarity":53,
+"similarity":50,
 "seasons":[
 {
 "season":2025,
@@ -201,7 +201,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2019,
-"similarity":49,
+"similarity":47,
 "seasons":[
 {
 "season":2018,
@@ -233,7 +233,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2019,
-"similarity":41,
+"similarity":39,
 "seasons":[
 {
 "season":2019,
@@ -261,7 +261,7 @@
 "id":"4279888",
 "name":"Ja Morant",
 "season":2021,
-"similarity":39,
+"similarity":36,
 "seasons":[
 {
 "season":2020,
@@ -293,7 +293,7 @@
 "id":"4277811",
 "name":"Collin Sexton",
 "season":2025,
-"similarity":36,
+"similarity":34,
 "seasons":[
 {
 "season":2024,

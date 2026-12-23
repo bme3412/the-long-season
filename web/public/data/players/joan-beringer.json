@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T03:19:30.478637+00:00",
+"forecast_ts":"2026-12-23T05:52:22.048952+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__59163f2242__6a2507ece9",
-"team_run":"2026-12-23T0318Z__ebd901190d__8d38fdd9d5"
+"run_id":"2026-12-23__be5ddc22f4__6a2507ece9",
+"team_run":"2026-12-23T0551Z__9996900868__8d38fdd9d5"
 },
 "player":{
 "id":"5279133",
@@ -65,7 +65,7 @@
 "proj_gp":[
 45,
 63,
-75
+74
 ],
 "proj_ppg":5.9,
 "min":439,
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0026,
-"any":0.0026
+"team_1":0.0023,
+"any":0.0023
 },
 "mip":0.0
 },
@@ -123,7 +123,7 @@
 "dreb100":90,
 "oreb100":97,
 "blk100":99,
-"stl100":45
+"stl100":46
 },
 "team_name":"Timberwolves",
 "team_color":"#0C2340",
@@ -140,7 +140,7 @@
 "id":"3032976",
 "name":"Rudy Gobert",
 "season":2015,
-"similarity":30,
+"similarity":28,
 "seasons":[
 {
 "season":2015,
@@ -168,7 +168,7 @@
 "id":"4351852",
 "name":"Mitchell Robinson",
 "season":2022,
-"similarity":19,
+"similarity":17,
 "seasons":[
 {
 "season":2021,
@@ -200,7 +200,7 @@
 "id":"4066328",
 "name":"Jarrett Allen",
 "season":2020,
-"similarity":15,
+"similarity":13,
 "seasons":[
 {
 "season":2019,
@@ -232,7 +232,7 @@
 "id":"4278067",
 "name":"Nic Claxton",
 "season":2023,
-"similarity":8,
+"similarity":7,
 "seasons":[
 {
 "season":2022,
@@ -264,7 +264,7 @@
 "id":"3442",
 "name":"DeAndre Jordan",
 "season":2015,
-"similarity":7,
+"similarity":6,
 "seasons":[
 {
 "season":2015,
@@ -292,7 +292,7 @@
 "id":"6427",
 "name":"Bismack Biyombo",
 "season":2016,
-"similarity":5,
+"similarity":4,
 "seasons":[
 {
 "season":2015,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T03:19:30.478637+00:00",
+"forecast_ts":"2026-12-23T05:52:22.048952+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__59163f2242__6a2507ece9",
-"team_run":"2026-12-23T0318Z__ebd901190d__8d38fdd9d5"
+"run_id":"2026-12-23__be5ddc22f4__6a2507ece9",
+"team_run":"2026-12-23T0551Z__9996900868__8d38fdd9d5"
 },
 "player":{
 "id":"4395651",
@@ -60,12 +60,12 @@
 "proj_war":[
 -1.0,
 1.2,
-3.9
+4.0
 ],
 "proj_gp":[
-36,
+37,
 62,
-74
+73
 ],
 "proj_ppg":16.3,
 "min":523,
@@ -73,21 +73,21 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.1437,
+"p65":0.1468,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0001,
-"team_3":0.0008,
-"any":0.0011
+"team_1":0.0,
+"team_2":0.0003,
+"team_3":0.0006,
+"any":0.0009
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0003,
-"team_2":0.0011,
-"any":0.0014
+"team_1":0.0006,
+"team_2":0.0019,
+"any":0.0025
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.011,
-"any":0.011
+"team_1":0.0128,
+"any":0.0128
 },
-"mip":0.0002
+"mip":0.0
 },
 "stocks100":2.0,
 "team_drtg":112.7,
@@ -114,13 +114,13 @@
 "usage100":98,
 "ft_pct":98,
 "fg3a_rate":53,
-"fta_rate":57,
+"fta_rate":58,
 "ast100":87,
 "tov100":99,
-"dreb100":16,
+"dreb100":17,
 "oreb100":17,
 "blk100":36,
-"stl100":45
+"stl100":46
 },
 "team_name":"Hornets",
 "team_color":"#1D1160",
@@ -173,7 +173,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2020,
-"similarity":52,
+"similarity":50,
 "seasons":[
 {
 "season":2019,
@@ -205,7 +205,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2025,
-"similarity":46,
+"similarity":44,
 "seasons":[
 {
 "season":2024,
@@ -229,7 +229,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2020,
-"similarity":44,
+"similarity":41,
 "seasons":[
 {
 "season":2019,
@@ -261,7 +261,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2020,
-"similarity":42,
+"similarity":39,
 "seasons":[
 {
 "season":2019,
@@ -293,7 +293,7 @@
 "id":"4279888",
 "name":"Ja Morant",
 "season":2025,
-"similarity":41,
+"similarity":39,
 "seasons":[
 {
 "season":2024,
@@ -317,7 +317,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2023,
-"similarity":33,
+"similarity":31,
 "seasons":[
 {
 "season":2022,

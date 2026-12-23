@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T03:19:30.478637+00:00",
+"forecast_ts":"2026-12-23T05:52:22.048952+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__59163f2242__6a2507ece9",
-"team_run":"2026-12-23T0318Z__ebd901190d__8d38fdd9d5"
+"run_id":"2026-12-23__be5ddc22f4__6a2507ece9",
+"team_run":"2026-12-23T0551Z__9996900868__8d38fdd9d5"
 },
 "player":{
 "id":"3138160",
@@ -58,12 +58,12 @@
 "impact_season":1.9,
 "war":0.3,
 "proj_war":[
--1.1,
-0.8,
+-1.2,
+0.9,
 3.3
 ],
 "proj_gp":[
-37,
+38,
 62,
 74
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.003,
-"any":0.003
+"team_1":0.0028,
+"any":0.0028
 },
 "mip":0.0
 },
@@ -110,10 +110,10 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":51,
+"ts":50,
 "usage100":5,
 "ft_pct":83,
-"fg3a_rate":70,
+"fg3a_rate":69,
 "fta_rate":3,
 "ast100":68,
 "tov100":12,
@@ -173,7 +173,7 @@
 "id":"3201",
 "name":"Jared Dudley",
 "season":2015,
-"similarity":43,
+"similarity":40,
 "seasons":[
 {
 "season":2015,
@@ -201,7 +201,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2022,
-"similarity":39,
+"similarity":37,
 "seasons":[
 {
 "season":2021,
@@ -229,7 +229,7 @@
 "id":"4023",
 "name":"Garrett Temple",
 "season":2017,
-"similarity":39,
+"similarity":36,
 "seasons":[
 {
 "season":2016,
@@ -261,7 +261,7 @@
 "id":"3988",
 "name":"Danny Green",
 "season":2020,
-"similarity":37,
+"similarity":34,
 "seasons":[
 {
 "season":2019,
@@ -293,7 +293,7 @@
 "id":"3064447",
 "name":"Delon Wright",
 "season":2022,
-"similarity":36,
+"similarity":34,
 "seasons":[
 {
 "season":2021,
@@ -321,7 +321,7 @@
 "id":"2426",
 "name":"Trevor Ariza",
 "season":2017,
-"similarity":35,
+"similarity":33,
 "seasons":[
 {
 "season":2016,

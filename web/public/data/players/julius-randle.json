@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T03:19:30.478637+00:00",
+"forecast_ts":"2026-12-23T05:52:22.048952+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__59163f2242__6a2507ece9",
-"team_run":"2026-12-23T0318Z__ebd901190d__8d38fdd9d5"
+"run_id":"2026-12-23__be5ddc22f4__6a2507ece9",
+"team_run":"2026-12-23T0551Z__9996900868__8d38fdd9d5"
 },
 "player":{
 "id":"3064514",
@@ -60,7 +60,7 @@
 "proj_war":[
 -2.1,
 0.6,
-3.5
+3.6
 ],
 "proj_gp":[
 60,
@@ -73,20 +73,20 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8505,
+"p65":0.8537,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0014,
-"team_2":0.008,
-"team_3":0.0176,
-"any":0.027
+"team_1":0.0011,
+"team_2":0.007,
+"team_3":0.0163,
+"any":0.0244
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0041,
-"team_2":0.0065,
+"team_1":0.0029,
+"team_2":0.0077,
 "any":0.0106
 },
 "roy":0.0,
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0847,
-"any":0.0847
+"team_1":0.0882,
+"any":0.0882
 },
-"mip":0.0032
+"mip":0.0021
 },
 "stocks100":1.5,
 "team_drtg":114.9,
@@ -203,7 +203,7 @@
 "id":"3917376",
 "name":"Jaylen Brown",
 "season":2026,
-"similarity":15,
+"similarity":13,
 "seasons":[
 {
 "season":2025,
@@ -223,7 +223,7 @@
 "id":"2489663",
 "name":"Kelly Olynyk",
 "season":2023,
-"similarity":12,
+"similarity":10,
 "seasons":[
 {
 "season":2022,
@@ -251,7 +251,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2023,
-"similarity":12,
+"similarity":10,
 "seasons":[
 {
 "season":2022,
@@ -271,7 +271,7 @@
 "id":"3149673",
 "name":"Pascal Siakam",
 "season":2026,
-"similarity":12,
+"similarity":10,
 "seasons":[
 {
 "season":2025,
@@ -291,7 +291,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2023,
-"similarity":11,
+"similarity":10,
 "seasons":[
 {
 "season":2022,
@@ -323,7 +323,7 @@
 "id":"3134907",
 "name":"Kyle Kuzma",
 "season":2026,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2025,

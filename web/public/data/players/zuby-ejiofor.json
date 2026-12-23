@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T03:19:30.478637+00:00",
+"forecast_ts":"2026-12-23T05:52:22.048952+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__59163f2242__6a2507ece9",
-"team_run":"2026-12-23T0318Z__ebd901190d__8d38fdd9d5"
+"run_id":"2026-12-23__be5ddc22f4__6a2507ece9",
+"team_run":"2026-12-23T0551Z__9996900868__8d38fdd9d5"
 },
 "player":{
 "id":"5106262",
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0002,
+"roy":0.0003,
 "all_rookie":{
-"team_1":0.0101,
-"team_2":0.046,
-"any":0.0561
+"team_1":0.0118,
+"team_2":0.0531,
+"any":0.0649
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0004,
-"any":0.0004
+"team_1":0.0007,
+"any":0.0007
 },
 "mip":0.0
 },
@@ -110,11 +110,11 @@
 "rookie":true,
 "returning":false,
 "percentiles":{
-"ts":52,
+"ts":51,
 "usage100":28,
 "ft_pct":12,
 "fg3a_rate":43,
-"fta_rate":76,
+"fta_rate":75,
 "ast100":32,
 "tov100":19,
 "dreb100":47,
@@ -130,7 +130,7 @@
 "id":"4395652",
 "name":"Nassir Little",
 "season":2022,
-"similarity":70,
+"similarity":68,
 "seasons":[
 {
 "season":2021,
@@ -154,7 +154,7 @@
 "id":"4431767",
 "name":"Christian Braun",
 "season":2024,
-"similarity":61,
+"similarity":59,
 "seasons":[
 {
 "season":2023,
@@ -182,7 +182,7 @@
 "id":"4278031",
 "name":"Oshae Brissett",
 "season":2022,
-"similarity":59,
+"similarity":57,
 "seasons":[
 {
 "season":2021,
@@ -210,7 +210,7 @@
 "id":"4432810",
 "name":"Isaiah Stewart",
 "season":2023,
-"similarity":56,
+"similarity":53,
 "seasons":[
 {
 "season":2022,
@@ -242,7 +242,7 @@
 "id":"6591",
 "name":"Maurice Harkless",
 "season":2016,
-"similarity":54,
+"similarity":52,
 "seasons":[
 {
 "season":2015,
@@ -274,7 +274,7 @@
 "id":"4017839",
 "name":"Juancho Hernangomez",
 "season":2019,
-"similarity":53,
+"similarity":50,
 "seasons":[
 {
 "season":2018,

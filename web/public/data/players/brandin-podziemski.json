@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T03:19:30.478637+00:00",
+"forecast_ts":"2026-12-23T05:52:22.048952+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__59163f2242__6a2507ece9",
-"team_run":"2026-12-23T0318Z__ebd901190d__8d38fdd9d5"
+"run_id":"2026-12-23__be5ddc22f4__6a2507ece9",
+"team_run":"2026-12-23T0551Z__9996900868__8d38fdd9d5"
 },
 "player":{
 "id":"4709138",
@@ -60,34 +60,34 @@
 "proj_war":[
 1.6,
 4.1,
-7.5
+7.4
 ],
 "proj_gp":[
-50,
-71,
+49,
+70,
 79
 ],
-"proj_ppg":17.0,
+"proj_ppg":16.9,
 "min":862,
 "games_left":54,
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6994,
+"p65":0.6949,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0004,
 "all_nba":{
-"team_1":0.0016,
-"team_2":0.0133,
-"team_3":0.0277,
-"any":0.0426
+"team_1":0.0019,
+"team_2":0.0122,
+"team_3":0.0276,
+"any":0.0417
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
 "team_1":0.0073,
-"team_2":0.0142,
-"any":0.0215
+"team_2":0.0153,
+"any":0.0226
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0986,
-"any":0.0986
+"team_1":0.099,
+"any":0.099
 },
-"mip":0.0065
+"mip":0.0048
 },
 "stocks100":2.0,
 "team_drtg":112.7,
@@ -120,7 +120,7 @@
 "dreb100":45,
 "oreb100":32,
 "blk100":29,
-"stl100":45
+"stl100":46
 },
 "team_name":"Warriors",
 "team_color":"#1D428A",
@@ -149,7 +149,7 @@
 "id":"4397014",
 "name":"Quentin Grimes",
 "season":2025,
-"similarity":55,
+"similarity":52,
 "seasons":[
 {
 "season":2024,
@@ -173,7 +173,7 @@
 "id":"4395724",
 "name":"Immanuel Quickley",
 "season":2023,
-"similarity":47,
+"similarity":44,
 "seasons":[
 {
 "season":2022,
@@ -205,7 +205,7 @@
 "id":"4397002",
 "name":"Ayo Dosunmu",
 "season":2026,
-"similarity":46,
+"similarity":44,
 "seasons":[
 {
 "season":2025,
@@ -225,7 +225,7 @@
 "id":"2528210",
 "name":"Tim Hardaway Jr.",
 "season":2017,
-"similarity":46,
+"similarity":43,
 "seasons":[
 {
 "season":2016,
@@ -257,7 +257,7 @@
 "id":"4395630",
 "name":"Devin Vassell",
 "season":2024,
-"similarity":45,
+"similarity":43,
 "seasons":[
 {
 "season":2023,
@@ -285,7 +285,7 @@
 "id":"4066372",
 "name":"Kevin Huerter",
 "season":2023,
-"similarity":45,
+"similarity":42,
 "seasons":[
 {
 "season":2022,

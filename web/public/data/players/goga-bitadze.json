@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T03:19:30.478637+00:00",
+"forecast_ts":"2026-12-23T05:52:22.048952+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__59163f2242__6a2507ece9",
-"team_run":"2026-12-23T0318Z__ebd901190d__8d38fdd9d5"
+"run_id":"2026-12-23__be5ddc22f4__6a2507ece9",
+"team_run":"2026-12-23T0551Z__9996900868__8d38fdd9d5"
 },
 "player":{
 "id":"4348700",
@@ -118,7 +118,7 @@
 "ft_pct":11,
 "fg3a_rate":5,
 "fta_rate":83,
-"ast100":13,
+"ast100":12,
 "tov100":28,
 "dreb100":93,
 "oreb100":94,
@@ -176,7 +176,7 @@
 "id":"3914285",
 "name":"Drew Eubanks",
 "season":2024,
-"similarity":54,
+"similarity":52,
 "seasons":[
 {
 "season":2023,
@@ -200,7 +200,7 @@
 "id":"4017837",
 "name":"Ivica Zubac",
 "season":2023,
-"similarity":51,
+"similarity":48,
 "seasons":[
 {
 "season":2022,
@@ -232,7 +232,7 @@
 "id":"3134908",
 "name":"Jakob Poeltl",
 "season":2021,
-"similarity":41,
+"similarity":38,
 "seasons":[
 {
 "season":2020,
@@ -264,7 +264,7 @@
 "id":"4298",
 "name":"Timofey Mozgov",
 "season":2015,
-"similarity":36,
+"similarity":33,
 "seasons":[
 {
 "season":2015,
@@ -288,7 +288,7 @@
 "id":"6592",
 "name":"John Henson",
 "season":2018,
-"similarity":31,
+"similarity":29,
 "seasons":[
 {
 "season":2017,
@@ -312,7 +312,7 @@
 "id":"4278067",
 "name":"Nic Claxton",
 "season":2024,
-"similarity":30,
+"similarity":28,
 "seasons":[
 {
 "season":2023,

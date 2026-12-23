@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T03:19:30.478637+00:00",
+"forecast_ts":"2026-12-23T05:52:22.048952+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__59163f2242__6a2507ece9",
-"team_run":"2026-12-23T0318Z__ebd901190d__8d38fdd9d5"
+"run_id":"2026-12-23__be5ddc22f4__6a2507ece9",
+"team_run":"2026-12-23T0551Z__9996900868__8d38fdd9d5"
 },
 "player":{
 "id":"4397020",
@@ -58,7 +58,7 @@
 "impact_season":-1.5,
 "war":0.3,
 "proj_war":[
--1.5,
+-1.6,
 0.7,
 3.1
 ],
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.3955,
+"p65":0.3879,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0005,
-"team_3":0.0005,
-"any":0.0011
+"team_1":0.0,
+"team_2":0.0003,
+"team_3":0.0012,
+"any":0.0015
 },
-"dpoy":0.0002,
+"dpoy":0.0003,
 "all_def":{
-"team_1":0.0128,
-"team_2":0.0212,
-"any":0.034
+"team_1":0.0116,
+"team_2":0.0216,
+"any":0.0332
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0038,
+"smoy":0.0036,
 "all_star":{
-"team_1":0.0069,
-"any":0.0069
+"team_1":0.0067,
+"any":0.0067
 },
-"mip":0.0004
+"mip":0.0002
 },
 "stocks100":2.7,
 "team_drtg":108.8,
@@ -112,7 +112,7 @@
 "percentiles":{
 "ts":14,
 "usage100":39,
-"ft_pct":58,
+"ft_pct":57,
 "fg3a_rate":71,
 "fta_rate":50,
 "ast100":15,
@@ -173,7 +173,7 @@
 "id":"4065663",
 "name":"Josh Okogie",
 "season":2026,
-"similarity":66,
+"similarity":64,
 "seasons":[
 {
 "season":2025,
@@ -193,7 +193,7 @@
 "id":"2999547",
 "name":"Gary Harris",
 "season":2020,
-"similarity":57,
+"similarity":54,
 "seasons":[
 {
 "season":2019,
@@ -225,7 +225,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2019,
-"similarity":51,
+"similarity":49,
 "seasons":[
 {
 "season":2019,
@@ -253,7 +253,7 @@
 "id":"4023",
 "name":"Garrett Temple",
 "season":2016,
-"similarity":46,
+"similarity":44,
 "seasons":[
 {
 "season":2015,
@@ -285,7 +285,7 @@
 "id":"2488958",
 "name":"Solomon Hill",
 "season":2020,
-"similarity":42,
+"similarity":39,
 "seasons":[
 {
 "season":2019,
@@ -309,7 +309,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2018,
-"similarity":41,
+"similarity":38,
 "seasons":[
 {
 "season":2017,

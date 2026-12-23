@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T03:19:30.478637+00:00",
+"forecast_ts":"2026-12-23T05:52:22.048952+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__59163f2242__6a2507ece9",
-"team_run":"2026-12-23T0318Z__ebd901190d__8d38fdd9d5"
+"run_id":"2026-12-23__be5ddc22f4__6a2507ece9",
+"team_run":"2026-12-23T0551Z__9996900868__8d38fdd9d5"
 },
 "player":{
 "id":"5093267",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 39,
-64,
+63,
 75
 ],
 "proj_ppg":10.5,
@@ -73,21 +73,21 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.0508,
+"p65":0.049,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0002,
-"any":0.0002
+"team_3":0.0,
+"any":0.0
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0037,
-"team_2":0.0072,
-"any":0.0109
+"team_1":0.0043,
+"team_2":0.0065,
+"any":0.0108
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0008,
+"smoy":0.0002,
 "all_star":{
-"team_1":0.0047,
-"any":0.0047
+"team_1":0.0044,
+"any":0.0044
 },
 "mip":0.0
 },
@@ -110,13 +110,13 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":46,
+"ts":45,
 "usage100":64,
 "ft_pct":62,
 "fg3a_rate":14,
 "fta_rate":85,
 "ast100":45,
-"tov100":73,
+"tov100":72,
 "dreb100":68,
 "oreb100":83,
 "blk100":95,
@@ -137,7 +137,7 @@
 "id":"4684742",
 "name":"Ausar Thompson",
 "season":2025,
-"similarity":32,
+"similarity":29,
 "seasons":[
 {
 "season":2024,
@@ -153,7 +153,7 @@
 },
 {
 "season":2027,
-"war":1.8
+"war":2.1
 }
 ]
 },
@@ -161,7 +161,7 @@
 "id":"2991280",
 "name":"Nerlens Noel",
 "season":2016,
-"similarity":21,
+"similarity":19,
 "seasons":[
 {
 "season":2015,
@@ -193,7 +193,7 @@
 "id":"4684740",
 "name":"Amen Thompson",
 "season":2024,
-"similarity":17,
+"similarity":15,
 "seasons":[
 {
 "season":2024,
@@ -217,7 +217,7 @@
 "id":"2993874",
 "name":"Kyle Anderson",
 "season":2018,
-"similarity":9,
+"similarity":8,
 "seasons":[
 {
 "season":2017,
@@ -249,7 +249,7 @@
 "id":"4278077",
 "name":"Jarred Vanderbilt",
 "season":2021,
-"similarity":8,
+"similarity":7,
 "seasons":[
 {
 "season":2020,
@@ -281,7 +281,7 @@
 "id":"5104155",
 "name":"Bilal Coulibaly",
 "season":2026,
-"similarity":8,
+"similarity":7,
 "seasons":[
 {
 "season":2025,
