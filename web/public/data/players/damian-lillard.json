@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
+"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__1915b7a005__6a2507ece9",
-"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
+"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
 },
 "player":{
 "id":"6606",
@@ -59,13 +59,13 @@
 "war":1.7,
 "proj_war":[
 2.4,
-5.0,
-8.2
+5.1,
+8.3
 ],
 "proj_gp":[
-38,
-57,
-66
+37,
+58,
+67
 ],
 "proj_ppg":17.4,
 "min":540,
@@ -73,24 +73,24 @@
 "max_gp":71,
 "can_miss":6,
 "ineligible_65":false,
-"p65":0.1614,
+"p65":0.2056,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-02"
 },
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0016,
-"team_2":0.0058,
-"team_3":0.0099,
-"any":0.0173
+"team_1":0.0015,
+"team_2":0.006,
+"team_3":0.0155,
+"any":0.023
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0019,
-"team_2":0.0027,
-"any":0.0046
+"team_1":0.0014,
+"team_2":0.0031,
+"any":0.0045
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1052,
-"any":0.1052
+"team_1":0.117,
+"any":0.117
 },
 "mip":0.0
 },
@@ -113,11 +113,11 @@
 "rookie":false,
 "returning":false,
 "percentiles":{
-"ts":53,
+"ts":51,
 "usage100":92,
-"ft_pct":94,
+"ft_pct":95,
 "fg3a_rate":77,
-"fta_rate":90,
+"fta_rate":91,
 "ast100":76,
 "tov100":68,
 "dreb100":24,
@@ -200,7 +200,7 @@
 "id":"3975",
 "name":"Stephen Curry",
 "season":2024,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2023,
@@ -228,7 +228,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2020,
-"similarity":16,
+"similarity":17,
 "seasons":[
 {
 "season":2019,
@@ -272,7 +272,7 @@
 },
 {
 "season":2027,
-"war":1.6
+"war":1.7
 }
 ]
 },
@@ -280,7 +280,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2023,
-"similarity":10,
+"similarity":11,
 "seasons":[
 {
 "season":2022,
@@ -304,7 +304,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2017,
-"similarity":9,
+"similarity":10,
 "seasons":[
 {
 "season":2016,

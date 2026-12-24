@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
+"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__1915b7a005__6a2507ece9",
-"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
+"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
 },
 "player":{
 "id":"2580365",
@@ -64,8 +64,8 @@
 ],
 "proj_gp":[
 47,
-65,
-77
+66,
+78
 ],
 "proj_ppg":4.4,
 "min":317,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0001,
-"any":0.0001
+"team_1":0.0002,
+"any":0.0002
 },
 "mip":0.0
 },
@@ -110,16 +110,16 @@
 "rookie":false,
 "returning":false,
 "percentiles":{
-"ts":89,
+"ts":90,
 "usage100":15,
-"ft_pct":24,
+"ft_pct":25,
 "fg3a_rate":80,
 "fta_rate":35,
-"ast100":16,
+"ast100":15,
 "tov100":19,
 "dreb100":60,
 "oreb100":72,
-"blk100":51,
+"blk100":50,
 "stl100":92
 },
 "team_name":"Pacers",
@@ -197,7 +197,7 @@
 "id":"2426",
 "name":"Trevor Ariza",
 "season":2020,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2019,
@@ -221,7 +221,7 @@
 "id":"3416",
 "name":"Nicolas Batum",
 "season":2021,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2020,
@@ -253,7 +253,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2020,
-"similarity":22,
+"similarity":23,
 "seasons":[
 {
 "season":2019,
@@ -309,7 +309,7 @@
 "id":"3988",
 "name":"Danny Green",
 "season":2020,
-"similarity":20,
+"similarity":21,
 "seasons":[
 {
 "season":2019,
@@ -341,7 +341,7 @@
 "id":"2596112",
 "name":"Javonte Green",
 "season":2026,
-"similarity":19,
+"similarity":20,
 "seasons":[
 {
 "season":2025,
@@ -353,7 +353,7 @@
 },
 {
 "season":2027,
-"war":1.1
+"war":1.0
 }
 ]
 }

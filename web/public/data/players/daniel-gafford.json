@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
+"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__1915b7a005__6a2507ece9",
-"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
+"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
 },
 "player":{
 "id":"4278049",
@@ -73,21 +73,21 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.0973,
+"p65":0.0961,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0004,
-"team_3":0.0008,
-"any":0.0012
+"team_1":0.0001,
+"team_2":0.0001,
+"team_3":0.0007,
+"any":0.0009
 },
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0036,
-"team_2":0.0055,
-"any":0.0091
+"team_2":0.0057,
+"any":0.0093
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0259,
-"any":0.0259
+"team_1":0.0216,
+"any":0.0216
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":4.9,
 "team_drtg":111.7,
@@ -115,12 +115,12 @@
 "ft_pct":10,
 "fg3a_rate":8,
 "fta_rate":91,
-"ast100":46,
+"ast100":47,
 "tov100":52,
 "dreb100":76,
-"oreb100":88,
+"oreb100":87,
 "blk100":96,
-"stl100":74
+"stl100":73
 },
 "team_name":"Mavericks",
 "team_color":"#00538C",
@@ -173,7 +173,7 @@
 "id":"2991280",
 "name":"Nerlens Noel",
 "season":2020,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2019,
@@ -201,7 +201,7 @@
 "id":"2993370",
 "name":"Richaun Holmes",
 "season":2019,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2018,
@@ -233,7 +233,7 @@
 "id":"4397424",
 "name":"Neemias Queta",
 "season":2026,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2025,
@@ -253,7 +253,7 @@
 "id":"4222252",
 "name":"Isaiah Hartenstein",
 "season":2024,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2023,
@@ -281,7 +281,7 @@
 "id":"3064559",
 "name":"Damian Jones",
 "season":2022,
-"similarity":19,
+"similarity":20,
 "seasons":[
 {
 "season":2021,
@@ -305,7 +305,7 @@
 "id":"3906665",
 "name":"Brandon Clarke",
 "season":2023,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2022,

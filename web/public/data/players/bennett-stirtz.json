@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
+"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__1915b7a005__6a2507ece9",
-"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
+"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
 },
 "player":{
 "id":"5241364",
@@ -58,12 +58,12 @@
 "impact_season":3.2,
 "war":0.9,
 "proj_war":[
-0.4,
+0.5,
 2.4,
 4.7
 ],
 "proj_gp":[
-60,
+59,
 77,
 82
 ],
@@ -73,7 +73,7 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.0,
+"p65":0.0001,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0047,
+"roy":0.0053,
 "all_rookie":{
-"team_1":0.2235,
-"team_2":0.4007,
-"any":0.6242
+"team_1":0.2508,
+"team_2":0.3906,
+"any":0.6414
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0087,
-"any":0.0087
+"team_1":0.0103,
+"any":0.0103
 },
 "mip":0.0
 },
@@ -114,12 +114,12 @@
 "usage100":26,
 "ft_pct":83,
 "fg3a_rate":87,
-"fta_rate":15,
+"fta_rate":16,
 "ast100":41,
 "tov100":4,
 "dreb100":15,
 "oreb100":2,
-"blk100":21,
+"blk100":22,
 "stl100":69
 },
 "team_name":"Thunder",
@@ -130,7 +130,7 @@
 "id":"4395702",
 "name":"Isaiah Joe",
 "season":2023,
-"similarity":67,
+"similarity":68,
 "seasons":[
 {
 "season":2022,
@@ -154,7 +154,7 @@
 },
 {
 "season":2027,
-"war":1.8
+"war":1.7
 }
 ]
 },
@@ -162,7 +162,7 @@
 "id":"4431823",
 "name":"Miles McBride",
 "season":2024,
-"similarity":60,
+"similarity":61,
 "seasons":[
 {
 "season":2023,
@@ -190,7 +190,7 @@
 "id":"4066372",
 "name":"Kevin Huerter",
 "season":2023,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2022,
@@ -222,7 +222,7 @@
 "id":"4397688",
 "name":"Trey Murphy III",
 "season":2023,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2022,
@@ -254,7 +254,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2022,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2021,
@@ -286,7 +286,7 @@
 "id":"3907822",
 "name":"Malik Beasley",
 "season":2019,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2018,

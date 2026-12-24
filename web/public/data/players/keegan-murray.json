@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
+"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__1915b7a005__6a2507ece9",
-"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
+"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
 },
 "player":{
 "id":"4594327",
@@ -59,13 +59,13 @@
 "war":0.0,
 "proj_war":[
 -2.7,
-0.0,
+0.1,
 2.9
 ],
 "proj_gp":[
-38,
-59,
-69
+36,
+58,
+68
 ],
 "proj_ppg":11.5,
 "min":522,
@@ -73,10 +73,10 @@
 "max_gp":70,
 "can_miss":5,
 "ineligible_65":false,
-"p65":0.0747,
+"p65":0.0472,
 "injury":{
 "status":"Out",
-"return_date":"2026-12-27"
+"return_date":"2026-12-31"
 },
 "awards":{
 "mvp":0.0,
@@ -88,9 +88,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0005,
-"team_2":0.0005,
-"any":0.001
+"team_1":0.0003,
+"team_2":0.0001,
+"any":0.0004
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0008,
-"any":0.0008
+"team_1":0.001,
+"any":0.001
 },
 "mip":0.0
 },
@@ -115,12 +115,12 @@
 "percentiles":{
 "ts":5,
 "usage100":40,
-"ft_pct":32,
+"ft_pct":33,
 "fg3a_rate":34,
-"fta_rate":15,
+"fta_rate":16,
 "ast100":12,
 "tov100":19,
-"dreb100":43,
+"dreb100":42,
 "oreb100":46,
 "blk100":62,
 "stl100":36
@@ -158,7 +158,7 @@
 "id":"4594326",
 "name":"Kris Murray",
 "season":2025,
-"similarity":61,
+"similarity":62,
 "seasons":[
 {
 "season":2024,
@@ -182,7 +182,7 @@
 "id":"4247",
 "name":"Wesley Johnson",
 "season":2015,
-"similarity":54,
+"similarity":55,
 "seasons":[
 {
 "season":2015,
@@ -210,7 +210,7 @@
 "id":"3155526",
 "name":"Dillon Brooks",
 "season":2023,
-"similarity":51,
+"similarity":52,
 "seasons":[
 {
 "season":2022,
@@ -242,7 +242,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2026,
-"similarity":47,
+"similarity":48,
 "seasons":[
 {
 "season":2025,
@@ -262,7 +262,7 @@
 "id":"3913220",
 "name":"DaQuan Jeffries",
 "season":2025,
-"similarity":47,
+"similarity":48,
 "seasons":[
 {
 "season":2024,
@@ -282,7 +282,7 @@
 "id":"3923250",
 "name":"PJ Dozier",
 "season":2021,
-"similarity":46,
+"similarity":47,
 "seasons":[
 {
 "season":2020,

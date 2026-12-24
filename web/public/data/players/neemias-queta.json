@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
+"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__1915b7a005__6a2507ece9",
-"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
+"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
 },
 "player":{
 "id":"4397424",
@@ -60,10 +60,10 @@
 "proj_war":[
 0.2,
 2.0,
-4.3
+4.4
 ],
 "proj_gp":[
-48,
+49,
 70,
 78
 ],
@@ -73,24 +73,21 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.0896,
-"injury":{
-"status":"Day-To-Day",
-"return_date":"2026-12-23"
-},
+"p65":0.1002,
+"injury":null,
 "awards":{
 "mvp":0.0001,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0002,
-"team_3":0.0006,
-"any":0.001
+"team_1":0.0001,
+"team_2":0.0001,
+"team_3":0.001,
+"any":0.0012
 },
-"dpoy":0.0003,
+"dpoy":0.0005,
 "all_def":{
-"team_1":0.0017,
-"team_2":0.0037,
-"any":0.0054
+"team_1":0.0021,
+"team_2":0.0028,
+"any":0.0049
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.012,
-"any":0.012
+"team_1":0.0168,
+"any":0.0168
 },
 "mip":0.0001
 },
@@ -114,16 +111,16 @@
 "returning":true,
 "percentiles":{
 "ts":92,
-"usage100":51,
-"ft_pct":13,
-"fg3a_rate":8,
+"usage100":52,
+"ft_pct":14,
+"fg3a_rate":9,
 "fta_rate":91,
-"ast100":54,
+"ast100":53,
 "tov100":80,
 "dreb100":89,
-"oreb100":94,
+"oreb100":93,
 "blk100":91,
-"stl100":8
+"stl100":7
 },
 "team_name":"Celtics",
 "team_color":"#007A33",
@@ -164,7 +161,7 @@
 "id":"4017837",
 "name":"Ivica Zubac",
 "season":2022,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2021,
@@ -196,7 +193,7 @@
 "id":"3134908",
 "name":"Jakob Poeltl",
 "season":2024,
-"similarity":31,
+"similarity":32,
 "seasons":[
 {
 "season":2023,
@@ -224,7 +221,7 @@
 "id":"3064559",
 "name":"Damian Jones",
 "season":2022,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2021,
@@ -248,7 +245,7 @@
 "id":"4277848",
 "name":"Marvin Bagley III",
 "season":2026,
-"similarity":28,
+"similarity":29,
 "seasons":[
 {
 "season":2025,
@@ -268,7 +265,7 @@
 "id":"2488653",
 "name":"Mason Plumlee",
 "season":2020,
-"similarity":27,
+"similarity":28,
 "seasons":[
 {
 "season":2019,
@@ -300,7 +297,7 @@
 "id":"4298",
 "name":"Timofey Mozgov",
 "season":2015,
-"similarity":26,
+"similarity":27,
 "seasons":[
 {
 "season":2015,

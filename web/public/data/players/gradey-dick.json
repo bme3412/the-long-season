@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
+"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__1915b7a005__6a2507ece9",
-"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
+"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
 },
 "player":{
 "id":"5106258",
@@ -63,7 +63,7 @@
 1.0
 ],
 "proj_gp":[
-32,
+33,
 54,
 71
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0002,
-"any":0.0002
+"team_1":0.0,
+"any":0.0
 },
 "mip":0.0
 },
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":42,
+"ts":41,
 "usage100":40,
 "ft_pct":36,
-"fg3a_rate":21,
-"fta_rate":42,
+"fg3a_rate":22,
+"fta_rate":41,
 "ast100":14,
 "tov100":28,
-"dreb100":49,
+"dreb100":48,
 "oreb100":83,
 "blk100":12,
-"stl100":46
+"stl100":44
 },
 "team_name":"Clippers",
 "team_color":"#C8102E",
@@ -177,7 +177,7 @@
 "id":"4066648",
 "name":"Rui Hachimura",
 "season":2021,
-"similarity":64,
+"similarity":65,
 "seasons":[
 {
 "season":2020,
@@ -209,7 +209,7 @@
 "id":"4397183",
 "name":"Aaron Wiggins",
 "season":2023,
-"similarity":58,
+"similarity":59,
 "seasons":[
 {
 "season":2022,
@@ -265,7 +265,7 @@
 "id":"4432848",
 "name":"Jaime Jaquez Jr.",
 "season":2024,
-"similarity":54,
+"similarity":55,
 "seasons":[
 {
 "season":2024,
@@ -289,7 +289,7 @@
 "id":"3893016",
 "name":"Cedi Osman",
 "season":2019,
-"similarity":54,
+"similarity":55,
 "seasons":[
 {
 "season":2018,

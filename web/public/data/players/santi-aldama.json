@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
+"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__1915b7a005__6a2507ece9",
-"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
+"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
 },
 "player":{
 "id":"4593125",
@@ -58,7 +58,7 @@
 "impact_season":-0.9,
 "war":0.5,
 "proj_war":[
-0.1,
+0.2,
 1.4,
 3.4
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0018,
-"any":0.0018
+"team_1":0.0007,
+"any":0.0007
 },
 "mip":0.0
 },
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":67,
+"ts":66,
 "usage100":47,
 "ft_pct":36,
 "fg3a_rate":51,
-"fta_rate":42,
-"ast100":44,
+"fta_rate":41,
+"ast100":43,
 "tov100":49,
 "dreb100":60,
 "oreb100":81,
 "blk100":36,
-"stl100":46
+"stl100":44
 },
 "team_name":"Mavericks",
 "team_color":"#00538C",
@@ -221,7 +221,7 @@
 "id":"3554",
 "name":"Omri Casspi",
 "season":2016,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2015,
@@ -249,7 +249,7 @@
 "id":"4066336",
 "name":"Lauri Markkanen",
 "season":2020,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2019,
@@ -281,7 +281,7 @@
 "id":"4684793",
 "name":"Kyle Filipowski",
 "season":2025,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2025,
@@ -301,7 +301,7 @@
 "id":"4431680",
 "name":"Onyeka Okongwu",
 "season":2026,
-"similarity":38,
+"similarity":39,
 "seasons":[
 {
 "season":2025,
@@ -313,7 +313,7 @@
 },
 {
 "season":2027,
-"war":2.4
+"war":2.6
 }
 ]
 }

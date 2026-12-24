@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
+"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__1915b7a005__6a2507ece9",
-"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
+"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
 },
 "player":{
 "id":"4432170",
@@ -60,12 +60,12 @@
 "proj_war":[
 -0.5,
 0.8,
-2.2
+2.3
 ],
 "proj_gp":[
-47,
-65,
-77
+48,
+66,
+78
 ],
 "proj_ppg":6.6,
 "min":418,
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0006,
-"any":0.0006
+"team_1":0.0002,
+"any":0.0002
 },
 "mip":0.0
 },
@@ -114,14 +114,14 @@
 "returning":true,
 "percentiles":{
 "ts":81,
-"usage100":44,
-"ft_pct":8,
+"usage100":46,
+"ft_pct":9,
 "fg3a_rate":9,
 "fta_rate":56,
-"ast100":51,
-"tov100":63,
+"ast100":50,
+"tov100":62,
 "dreb100":78,
-"oreb100":92,
+"oreb100":91,
 "blk100":92,
 "stl100":97
 },
@@ -164,7 +164,7 @@
 "id":"4684742",
 "name":"Ausar Thompson",
 "season":2025,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2024,
@@ -180,7 +180,7 @@
 },
 {
 "season":2027,
-"war":2.1
+"war":2.2
 }
 ]
 },
@@ -188,7 +188,7 @@
 "id":"2993874",
 "name":"Kyle Anderson",
 "season":2018,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2017,
@@ -236,7 +236,7 @@
 },
 {
 "season":2027,
-"war":1.5
+"war":1.6
 }
 ]
 },
@@ -244,7 +244,7 @@
 "id":"2580365",
 "name":"Larry Nance Jr.",
 "season":2019,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2018,
@@ -308,7 +308,7 @@
 "id":"4277964",
 "name":"Xavier Tillman",
 "season":2023,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2022,

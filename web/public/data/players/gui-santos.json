@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
+"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__1915b7a005__6a2507ece9",
-"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
+"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
 },
 "player":{
 "id":"4997536",
@@ -59,8 +59,8 @@
 "war":0.2,
 "proj_war":[
 -1.5,
-0.5,
-2.5
+0.4,
+2.6
 ],
 "proj_gp":[
 49,
@@ -73,7 +73,7 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.0021,
+"p65":0.0026,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0012,
-"any":0.0012
+"team_1":0.0026,
+"any":0.0026
 },
 "mip":0.0
 },
@@ -111,11 +111,11 @@
 "returning":true,
 "percentiles":{
 "ts":55,
-"usage100":44,
-"ft_pct":32,
+"usage100":46,
+"ft_pct":33,
 "fg3a_rate":45,
-"fta_rate":88,
-"ast100":58,
+"fta_rate":89,
+"ast100":57,
 "tov100":57,
 "dreb100":48,
 "oreb100":71,
@@ -149,7 +149,7 @@
 "id":"4601025",
 "name":"Pelle Larsson",
 "season":2026,
-"similarity":59,
+"similarity":60,
 "seasons":[
 {
 "season":2025,
@@ -169,7 +169,7 @@
 "id":"4397014",
 "name":"Quentin Grimes",
 "season":2026,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2025,
@@ -189,7 +189,7 @@
 "id":"4278594",
 "name":"Naji Marshall",
 "season":2023,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2022,
@@ -221,7 +221,7 @@
 "id":"4683021",
 "name":"Deni Avdija",
 "season":2024,
-"similarity":45,
+"similarity":46,
 "seasons":[
 {
 "season":2023,
@@ -249,7 +249,7 @@
 "id":"4397227",
 "name":"Vince Williams Jr.",
 "season":2024,
-"similarity":44,
+"similarity":45,
 "seasons":[
 {
 "season":2023,
@@ -273,7 +273,7 @@
 "id":"3554",
 "name":"Omri Casspi",
 "season":2015,
-"similarity":43,
+"similarity":44,
 "seasons":[
 {
 "season":2015,

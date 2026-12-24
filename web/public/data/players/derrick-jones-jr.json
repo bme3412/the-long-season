@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
+"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__1915b7a005__6a2507ece9",
-"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
+"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
 },
 "player":{
 "id":"3936099",
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.805,
+"p65":0.8065,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0008,
-"team_3":0.0024,
-"any":0.0032
+"team_2":0.0013,
+"team_3":0.0027,
+"any":0.004
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0084,
-"team_2":0.0151,
-"any":0.0235
+"team_1":0.0104,
+"team_2":0.0145,
+"any":0.0249
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0143,
-"any":0.0143
+"team_1":0.0158,
+"any":0.0158
 },
-"mip":0.0003
+"mip":0.0002
 },
 "stocks100":3.5,
 "team_drtg":113.5,
@@ -111,16 +111,16 @@
 "returning":true,
 "percentiles":{
 "ts":91,
-"usage100":20,
-"ft_pct":11,
-"fg3a_rate":50,
+"usage100":21,
+"ft_pct":13,
+"fg3a_rate":51,
 "fta_rate":64,
 "ast100":5,
 "tov100":25,
 "dreb100":45,
 "oreb100":68,
 "blk100":80,
-"stl100":74
+"stl100":73
 },
 "team_name":"Nuggets",
 "team_color":"#0E2240",
@@ -191,7 +191,7 @@
 "id":"2596112",
 "name":"Javonte Green",
 "season":2022,
-"similarity":45,
+"similarity":46,
 "seasons":[
 {
 "season":2021,
@@ -223,7 +223,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2026,
-"similarity":43,
+"similarity":44,
 "seasons":[
 {
 "season":2025,
@@ -235,7 +235,7 @@
 },
 {
 "season":2027,
-"war":1.1
+"war":1.0
 }
 ]
 },
@@ -243,7 +243,7 @@
 "id":"3138160",
 "name":"Caleb Martin",
 "season":2022,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2021,
@@ -275,7 +275,7 @@
 "id":"4277813",
 "name":"Herbert Jones",
 "season":2024,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2023,
@@ -303,7 +303,7 @@
 "id":"2990962",
 "name":"Taurean Prince",
 "season":2022,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2021,
@@ -335,7 +335,7 @@
 "id":"3908845",
 "name":"John Collins",
 "season":2026,
-"similarity":32,
+"similarity":33,
 "seasons":[
 {
 "season":2025,
@@ -347,7 +347,7 @@
 },
 {
 "season":2027,
-"war":-0.0
+"war":0.0
 }
 ]
 }

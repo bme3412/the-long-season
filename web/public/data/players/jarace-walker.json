@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
+"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__1915b7a005__6a2507ece9",
-"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
+"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
 },
 "player":{
 "id":"5106060",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0003,
-"any":0.0003
+"team_1":0.0001,
+"any":0.0001
 },
 "mip":0.0
 },
@@ -111,16 +111,16 @@
 "returning":true,
 "percentiles":{
 "ts":2,
-"usage100":44,
-"ft_pct":11,
-"fg3a_rate":61,
-"fta_rate":67,
+"usage100":46,
+"ft_pct":12,
+"fg3a_rate":62,
+"fta_rate":66,
 "ast100":54,
-"tov100":63,
+"tov100":62,
 "dreb100":89,
 "oreb100":65,
 "blk100":66,
-"stl100":21
+"stl100":22
 },
 "team_name":"Pacers",
 "team_color":"#002D62",
@@ -149,7 +149,7 @@
 "id":"4397166",
 "name":"CJ Elleby",
 "season":2022,
-"similarity":35,
+"similarity":36,
 "seasons":[
 {
 "season":2021,
@@ -209,7 +209,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2017,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2016,
@@ -241,7 +241,7 @@
 "id":"4423545",
 "name":"Darius Bazley",
 "season":2021,
-"similarity":22,
+"similarity":23,
 "seasons":[
 {
 "season":2020,
@@ -269,7 +269,7 @@
 "id":"4066218",
 "name":"Grant Williams",
 "season":2020,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2020,

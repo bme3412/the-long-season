@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
+"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__1915b7a005__6a2507ece9",
-"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
+"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
 },
 "player":{
 "id":"3995",
@@ -60,7 +60,7 @@
 "proj_war":[
 1.5,
 3.9,
-7.1
+7.0
 ],
 "proj_gp":[
 47,
@@ -73,21 +73,21 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.6135,
+"p65":0.6203,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0004,
-"team_2":0.0039,
-"team_3":0.0091,
-"any":0.0134
+"team_1":0.0005,
+"team_2":0.0029,
+"team_3":0.0075,
+"any":0.0109
 },
-"dpoy":0.0006,
+"dpoy":0.0009,
 "all_def":{
-"team_1":0.0402,
-"team_2":0.0657,
-"any":0.1059
+"team_1":0.0384,
+"team_2":0.0656,
+"any":0.104
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.104,
+"smoy":0.0988,
 "all_star":{
-"team_1":0.0367,
-"any":0.0367
+"team_1":0.0339,
+"any":0.0339
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":2.7,
 "team_drtg":108.9,
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":51,
+"ts":50,
 "usage100":67,
-"ft_pct":75,
+"ft_pct":76,
 "fg3a_rate":68,
-"fta_rate":39,
+"fta_rate":38,
 "ast100":84,
 "tov100":77,
 "dreb100":29,
 "oreb100":53,
-"blk100":21,
-"stl100":85
+"blk100":22,
+"stl100":84
 },
 "team_name":"Trail Blazers",
 "team_color":"#E03A3E",
@@ -179,7 +179,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2022,
-"similarity":46,
+"similarity":47,
 "seasons":[
 {
 "season":2021,
@@ -211,7 +211,7 @@
 "id":"272",
 "name":"Manu Ginobili",
 "season":2016,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2015,
@@ -235,7 +235,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2026,
-"similarity":31,
+"similarity":32,
 "seasons":[
 {
 "season":2025,
@@ -315,7 +315,7 @@
 "id":"3135045",
 "name":"Grayson Allen",
 "season":2026,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2025,

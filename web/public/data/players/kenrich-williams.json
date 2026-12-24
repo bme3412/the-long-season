@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
+"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__1915b7a005__6a2507ece9",
-"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
+"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
 },
 "player":{
 "id":"3133626",
@@ -63,7 +63,7 @@
 5.5
 ],
 "proj_gp":[
-60,
+59,
 77,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.2809,
+"p65":0.2945,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0,
+"team_1":0.0001,
 "team_2":0.0003,
-"team_3":0.0009,
+"team_3":0.0008,
 "any":0.0012
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
 "team_1":0.0005,
-"team_2":0.0008,
-"any":0.0013
+"team_2":0.0019,
+"any":0.0024
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0122,
-"any":0.0122
+"team_1":0.0146,
+"any":0.0146
 },
-"mip":0.0003
+"mip":0.0004
 },
 "stocks100":2.2,
 "team_drtg":111.6,
@@ -117,10 +117,10 @@
 "fta_rate":20,
 "ast100":26,
 "tov100":3,
-"dreb100":49,
+"dreb100":48,
 "oreb100":65,
-"blk100":44,
-"stl100":46
+"blk100":43,
+"stl100":44
 },
 "team_name":"Thunder",
 "team_color":"#007AC1",
@@ -203,7 +203,7 @@
 "id":"3416",
 "name":"Nicolas Batum",
 "season":2021,
-"similarity":54,
+"similarity":55,
 "seasons":[
 {
 "season":2020,
@@ -235,7 +235,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2021,
-"similarity":48,
+"similarity":49,
 "seasons":[
 {
 "season":2020,
@@ -323,7 +323,7 @@
 "id":"3998",
 "name":"Jonas Jerebko",
 "season":2018,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2017,

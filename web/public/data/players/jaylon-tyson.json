@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
+"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__1915b7a005__6a2507ece9",
-"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
+"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
 },
 "player":{
 "id":"4683747",
@@ -64,14 +64,14 @@
 ],
 "proj_gp":[
 32,
-55,
-66
+54,
+65
 ],
 "proj_ppg":7.5,
 "min":385,
-"games_left":52,
-"max_gp":66,
-"can_miss":1,
+"games_left":51,
+"max_gp":65,
+"can_miss":0,
 "ineligible_65":false,
 "p65":0.0,
 "injury":{
@@ -100,26 +100,26 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0,
-"any":0.0
+"team_1":0.0004,
+"any":0.0004
 },
 "mip":0.0
 },
 "stocks100":2.0,
 "team_drtg":115.9,
 "d_ppg":-6.6,
-"d_impact":-5.8,
+"d_impact":-5.9,
 "bench_share":0.65,
 "rookie":false,
 "returning":true,
 "percentiles":{
 "ts":2,
-"usage100":38,
-"ft_pct":72,
+"usage100":37,
+"ft_pct":73,
 "fg3a_rate":78,
-"fta_rate":11,
+"fta_rate":10,
 "ast100":48,
-"tov100":63,
+"tov100":62,
 "dreb100":35,
 "oreb100":32,
 "blk100":36,
@@ -182,7 +182,7 @@
 "id":"4702384",
 "name":"Nique Clifford",
 "season":2026,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2026,
@@ -198,7 +198,7 @@
 "id":"4895758",
 "name":"Cody Williams",
 "season":2025,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2025,
@@ -218,7 +218,7 @@
 "id":"4397018",
 "name":"Ochai Agbaji",
 "season":2024,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2023,

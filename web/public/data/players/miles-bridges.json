@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
+"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__1915b7a005__6a2507ece9",
-"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
+"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
 },
 "player":{
 "id":"4066383",
@@ -58,9 +58,9 @@
 "impact_season":3.8,
 "war":2.4,
 "proj_war":[
-3.4,
+3.5,
 6.2,
-9.3
+9.4
 ],
 "proj_gp":[
 60,
@@ -73,24 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8433,
-"injury":{
-"status":"Day-To-Day",
-"return_date":"2026-12-23"
-},
+"p65":0.8381,
+"injury":null,
 "awards":{
-"mvp":0.0003,
+"mvp":0.0004,
 "all_nba":{
-"team_1":0.0028,
-"team_2":0.0197,
-"team_3":0.0407,
-"any":0.0632
+"team_1":0.0036,
+"team_2":0.0178,
+"team_3":0.041,
+"any":0.0624
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0046,
-"team_2":0.0103,
-"any":0.0149
+"team_1":0.0056,
+"team_2":0.0096,
+"any":0.0152
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1368,
-"any":0.1368
+"team_1":0.1438,
+"any":0.1438
 },
-"mip":0.0004
+"mip":0.0007
 },
 "stocks100":2.4,
 "team_drtg":114.1,
@@ -115,14 +112,14 @@
 "percentiles":{
 "ts":68,
 "usage100":60,
-"ft_pct":68,
+"ft_pct":69,
 "fg3a_rate":43,
 "fta_rate":39,
-"ast100":52,
-"tov100":18,
+"ast100":51,
+"tov100":17,
 "dreb100":82,
 "oreb100":55,
-"blk100":51,
+"blk100":50,
 "stl100":53
 },
 "team_name":"Suns",
@@ -176,7 +173,7 @@
 "id":"4278580",
 "name":"Sandro Mamukelashvili",
 "season":2026,
-"similarity":60,
+"similarity":61,
 "seasons":[
 {
 "season":2025,
@@ -196,7 +193,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2021,
-"similarity":46,
+"similarity":47,
 "seasons":[
 {
 "season":2020,
@@ -260,7 +257,7 @@
 "id":"2580365",
 "name":"Larry Nance Jr.",
 "season":2020,
-"similarity":44,
+"similarity":45,
 "seasons":[
 {
 "season":2019,
@@ -292,7 +289,7 @@
 "id":"6440",
 "name":"Tobias Harris",
 "season":2021,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2020,
@@ -324,7 +321,7 @@
 "id":"2767",
 "name":"Ersan Ilyasova",
 "season":2015,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2015,

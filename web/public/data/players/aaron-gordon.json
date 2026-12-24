@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
+"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__1915b7a005__6a2507ece9",
-"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
+"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
 },
 "player":{
 "id":"3064290",
@@ -63,9 +63,9 @@
 4.0
 ],
 "proj_gp":[
-47,
+48,
 69,
-77
+78
 ],
 "proj_ppg":10.1,
 "min":671,
@@ -73,7 +73,7 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.6052,
+"p65":0.6223,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -85,9 +85,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0009,
-"team_2":0.0021,
-"any":0.003
+"team_1":0.0022,
+"team_2":0.003,
+"any":0.0052
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0014,
-"any":0.0014
+"team_1":0.0023,
+"any":0.0023
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":2.3,
 "team_drtg":114.7,
@@ -111,11 +111,11 @@
 "returning":true,
 "percentiles":{
 "ts":16,
-"usage100":33,
-"ft_pct":44,
+"usage100":34,
+"ft_pct":45,
 "fg3a_rate":31,
 "fta_rate":75,
-"ast100":44,
+"ast100":43,
 "tov100":19,
 "dreb100":51,
 "oreb100":68,
@@ -203,7 +203,7 @@
 "id":"3209",
 "name":"Jeff Green",
 "season":2016,
-"similarity":54,
+"similarity":55,
 "seasons":[
 {
 "season":2015,
@@ -235,7 +235,7 @@
 "id":"2579321",
 "name":"James Ennis III",
 "season":2020,
-"similarity":47,
+"similarity":48,
 "seasons":[
 {
 "season":2019,
@@ -291,7 +291,7 @@
 "id":"3194",
 "name":"Wilson Chandler",
 "season":2018,
-"similarity":44,
+"similarity":45,
 "seasons":[
 {
 "season":2017,
@@ -315,7 +315,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2025,
-"similarity":43,
+"similarity":44,
 "seasons":[
 {
 "season":2024,
@@ -339,7 +339,7 @@
 "id":"2767",
 "name":"Ersan Ilyasova",
 "season":2019,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2018,

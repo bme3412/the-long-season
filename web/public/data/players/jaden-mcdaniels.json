@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
+"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__1915b7a005__6a2507ece9",
-"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
+"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
 },
 "player":{
 "id":"4431671",
@@ -58,12 +58,12 @@
 "impact_season":1.4,
 "war":1.5,
 "proj_war":[
-1.1,
+1.0,
 3.6,
-6.7
+6.8
 ],
 "proj_gp":[
-59,
+60,
 76,
 81
 ],
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8379,
+"p65":0.842,
 "injury":null,
 "awards":{
-"mvp":0.0007,
+"mvp":0.0004,
 "all_nba":{
-"team_1":0.006,
-"team_2":0.0331,
-"team_3":0.0667,
-"any":0.1058
+"team_1":0.0047,
+"team_2":0.0307,
+"team_3":0.0652,
+"any":0.1006
 },
-"dpoy":0.0181,
+"dpoy":0.0132,
 "all_def":{
-"team_1":0.2532,
-"team_2":0.2622,
-"any":0.5154
+"team_1":0.2584,
+"team_2":0.264,
+"any":0.5224
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2104,
-"any":0.2104
+"team_1":0.2061,
+"any":0.2061
 },
-"mip":0.0097
+"mip":0.0063
 },
 "stocks100":3.2,
 "team_drtg":107.0,
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":74,
-"usage100":63,
-"ft_pct":71,
+"ts":73,
+"usage100":64,
+"ft_pct":72,
 "fg3a_rate":23,
 "fta_rate":20,
 "ast100":62,
 "tov100":68,
-"dreb100":62,
+"dreb100":61,
 "oreb100":65,
 "blk100":68,
-"stl100":74
+"stl100":73
 },
 "team_name":"Timberwolves",
 "team_color":"#0C2340",
@@ -167,7 +167,7 @@
 "id":"4431680",
 "name":"Onyeka Okongwu",
 "season":2026,
-"similarity":43,
+"similarity":44,
 "seasons":[
 {
 "season":2025,
@@ -179,7 +179,7 @@
 },
 {
 "season":2027,
-"war":2.4
+"war":2.6
 }
 ]
 },
@@ -187,7 +187,7 @@
 "id":"4396971",
 "name":"Naz Reid",
 "season":2026,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2025,
@@ -199,7 +199,7 @@
 },
 {
 "season":2027,
-"war":-0.5
+"war":-0.4
 }
 ]
 },
@@ -207,7 +207,7 @@
 "id":"6466",
 "name":"Chandler Parsons",
 "season":2016,
-"similarity":37,
+"similarity":38,
 "seasons":[
 {
 "season":2015,
@@ -239,7 +239,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2025,
-"similarity":35,
+"similarity":36,
 "seasons":[
 {
 "season":2024,
@@ -255,7 +255,7 @@
 },
 {
 "season":2027,
-"war":2.4
+"war":2.3
 }
 ]
 },
@@ -263,7 +263,7 @@
 "id":"2489663",
 "name":"Kelly Olynyk",
 "season":2018,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2017,
@@ -295,7 +295,7 @@
 "id":"6609",
 "name":"Khris Middleton",
 "season":2018,
-"similarity":32,
+"similarity":33,
 "seasons":[
 {
 "season":2017,

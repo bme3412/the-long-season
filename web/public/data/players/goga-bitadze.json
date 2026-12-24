@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
+"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__1915b7a005__6a2507ece9",
-"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
+"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
 },
 "player":{
 "id":"4348700",
@@ -54,8 +54,8 @@
 "fta100":4.0,
 "fg3a_rate":0.021,
 "fta_rate":0.404,
-"impact":0.8,
-"impact_season":-0.8,
+"impact":0.7,
+"impact_season":-1.0,
 "war":0.8,
 "proj_war":[
 0.8,
@@ -69,9 +69,9 @@
 ],
 "proj_ppg":5.7,
 "min":473,
-"games_left":54,
-"max_gp":68,
-"can_miss":3,
+"games_left":53,
+"max_gp":67,
+"can_miss":2,
 "ineligible_65":false,
 "p65":0.0,
 "injury":{
@@ -106,24 +106,24 @@
 "mip":0.0
 },
 "stocks100":3.6,
-"team_drtg":110.5,
+"team_drtg":111.4,
 "d_ppg":-0.2,
-"d_impact":-3.4,
+"d_impact":-3.6,
 "bench_share":0.6,
 "rookie":false,
 "returning":true,
 "percentiles":{
 "ts":87,
 "usage100":7,
-"ft_pct":11,
+"ft_pct":13,
 "fg3a_rate":5,
-"fta_rate":83,
+"fta_rate":84,
 "ast100":12,
 "tov100":28,
 "dreb100":93,
-"oreb100":94,
+"oreb100":93,
 "blk100":95,
-"stl100":2
+"stl100":3
 },
 "team_name":"Magic",
 "team_color":"#0077C0",
@@ -176,7 +176,7 @@
 "id":"3914285",
 "name":"Drew Eubanks",
 "season":2024,
-"similarity":53,
+"similarity":57,
 "seasons":[
 {
 "season":2023,
@@ -200,7 +200,7 @@
 "id":"4017837",
 "name":"Ivica Zubac",
 "season":2023,
-"similarity":49,
+"similarity":52,
 "seasons":[
 {
 "season":2022,
@@ -264,7 +264,7 @@
 "id":"4298",
 "name":"Timofey Mozgov",
 "season":2015,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2015,
@@ -288,7 +288,7 @@
 "id":"6592",
 "name":"John Henson",
 "season":2018,
-"similarity":30,
+"similarity":31,
 "seasons":[
 {
 "season":2017,
@@ -309,30 +309,34 @@
 ]
 },
 {
-"id":"4278067",
-"name":"Nic Claxton",
-"season":2024,
-"similarity":29,
+"id":"2993370",
+"name":"Richaun Holmes",
+"season":2021,
+"similarity":28,
 "seasons":[
 {
-"season":2023,
-"war":7.0
-},
-{
-"season":2024,
-"war":3.9
-},
-{
-"season":2025,
+"season":2020,
 "war":2.0
 },
 {
-"season":2026,
-"war":2.4
+"season":2021,
+"war":2.5
 },
 {
-"season":2027,
+"season":2022,
 "war":0.2
+},
+{
+"season":2023,
+"war":-0.5
+},
+{
+"season":2024,
+"war":-0.6
+},
+{
+"season":2025,
+"war":0.9
 }
 ]
 }

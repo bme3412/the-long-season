@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
+"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__1915b7a005__6a2507ece9",
-"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
+"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
 },
 "player":{
 "id":"4066211",
@@ -63,8 +63,8 @@
 4.4
 ],
 "proj_gp":[
-35,
-55,
+34,
+56,
 72
 ],
 "proj_ppg":5.9,
@@ -74,10 +74,7 @@
 "can_miss":-7,
 "ineligible_65":true,
 "p65":0.0,
-"injury":{
-"status":"Day-To-Day",
-"return_date":"2026-12-23"
-},
+"injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
@@ -100,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0021,
-"any":0.0021
+"team_1":0.0019,
+"any":0.0019
 },
 "mip":0.0
 },
@@ -115,14 +112,14 @@
 "percentiles":{
 "ts":90,
 "usage100":13,
-"ft_pct":32,
+"ft_pct":33,
 "fg3a_rate":4,
 "fta_rate":48,
 "ast100":17,
-"tov100":39,
+"tov100":40,
 "dreb100":96,
 "oreb100":98,
-"blk100":96,
+"blk100":97,
 "stl100":59
 },
 "team_name":"Trail Blazers",
@@ -182,7 +179,7 @@
 "id":"4257",
 "name":"Derrick Favors",
 "season":2021,
-"similarity":65,
+"similarity":66,
 "seasons":[
 {
 "season":2020,
@@ -202,7 +199,7 @@
 "id":"3452",
 "name":"JaVale McGee",
 "season":2020,
-"similarity":38,
+"similarity":39,
 "seasons":[
 {
 "season":2019,
@@ -234,7 +231,7 @@
 "id":"2580913",
 "name":"Dewayne Dedmon",
 "season":2017,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2016,
@@ -266,7 +263,7 @@
 "id":"3102529",
 "name":"Clint Capela",
 "season":2023,
-"similarity":35,
+"similarity":36,
 "seasons":[
 {
 "season":2022,
@@ -298,7 +295,7 @@
 "id":"4397424",
 "name":"Neemias Queta",
 "season":2026,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2025,
@@ -318,7 +315,7 @@
 "id":"6615",
 "name":"Kyle O'Quinn",
 "season":2018,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2017,

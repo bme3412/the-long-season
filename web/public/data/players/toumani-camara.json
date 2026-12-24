@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
+"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__1915b7a005__6a2507ece9",
-"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
+"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
 },
 "player":{
 "id":"4431736",
@@ -60,7 +60,7 @@
 "proj_war":[
 -0.1,
 2.6,
-5.8
+5.7
 ],
 "proj_gp":[
 60,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8524,
+"p65":0.8514,
 "injury":null,
 "awards":{
 "mvp":0.0002,
 "all_nba":{
-"team_1":0.0007,
-"team_2":0.0044,
-"team_3":0.0126,
-"any":0.0177
+"team_1":0.0004,
+"team_2":0.0046,
+"team_3":0.0111,
+"any":0.0161
 },
-"dpoy":0.0014,
+"dpoy":0.001,
 "all_def":{
-"team_1":0.0628,
-"team_2":0.0956,
-"any":0.1584
+"team_1":0.0641,
+"team_2":0.0989,
+"any":0.163
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0586,
-"any":0.0586
+"team_1":0.0583,
+"any":0.0583
 },
-"mip":0.0005
+"mip":0.0007
 },
 "stocks100":2.2,
 "team_drtg":108.9,
@@ -112,13 +112,13 @@
 "percentiles":{
 "ts":58,
 "usage100":39,
-"ft_pct":51,
+"ft_pct":52,
 "fg3a_rate":90,
-"fta_rate":13,
-"ast100":10,
+"fta_rate":12,
+"ast100":9,
 "tov100":28,
 "dreb100":29,
-"oreb100":40,
+"oreb100":41,
 "blk100":55,
 "stl100":29
 },
@@ -149,7 +149,7 @@
 "id":"3899664",
 "name":"Simone Fontecchio",
 "season":2024,
-"similarity":68,
+"similarity":69,
 "seasons":[
 {
 "season":2023,
@@ -169,7 +169,7 @@
 },
 {
 "season":2027,
-"war":0.0
+"war":-0.1
 }
 ]
 },
@@ -209,7 +209,7 @@
 "id":"2991155",
 "name":"Danuel House Jr.",
 "season":2020,
-"similarity":63,
+"similarity":64,
 "seasons":[
 {
 "season":2019,
@@ -241,7 +241,7 @@
 "id":"4578893",
 "name":"Vit Krejci",
 "season":2026,
-"similarity":63,
+"similarity":64,
 "seasons":[
 {
 "season":2025,
@@ -261,7 +261,7 @@
 "id":"2578185",
 "name":"Dorian Finney-Smith",
 "season":2022,
-"similarity":61,
+"similarity":62,
 "seasons":[
 {
 "season":2021,

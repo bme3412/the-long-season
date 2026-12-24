@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
+"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__1915b7a005__6a2507ece9",
-"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
+"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
 },
 "player":{
 "id":"3134907",
@@ -73,21 +73,21 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.4749,
+"p65":0.4838,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0001,
-"any":0.0001
+"team_3":0.0,
+"any":0.0
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0004,
-"team_2":0.0003,
-"any":0.0007
+"team_1":0.0003,
+"team_2":0.0013,
+"any":0.0016
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0009,
-"any":0.0009
+"team_1":0.002,
+"any":0.002
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":1.9,
 "team_drtg":118.9,
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":22,
-"usage100":64,
+"ts":21,
+"usage100":65,
 "ft_pct":2,
-"fg3a_rate":54,
+"fg3a_rate":53,
 "fta_rate":56,
 "ast100":48,
 "tov100":46,
 "dreb100":64,
-"oreb100":40,
-"blk100":51,
-"stl100":21
+"oreb100":41,
+"blk100":50,
+"stl100":22
 },
 "team_name":"Bucks",
 "team_color":"#00471B",
@@ -217,7 +217,7 @@
 "id":"6619",
 "name":"Terrence Ross",
 "season":2022,
-"similarity":55,
+"similarity":56,
 "seasons":[
 {
 "season":2021,
@@ -237,7 +237,7 @@
 "id":"3209",
 "name":"Jeff Green",
 "season":2017,
-"similarity":53,
+"similarity":54,
 "seasons":[
 {
 "season":2016,
@@ -269,7 +269,7 @@
 "id":"4249",
 "name":"Gordon Hayward",
 "season":2022,
-"similarity":51,
+"similarity":52,
 "seasons":[
 {
 "season":2021,
@@ -293,7 +293,7 @@
 "id":"3999",
 "name":"James Johnson",
 "season":2019,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2018,
@@ -325,7 +325,7 @@
 "id":"2579321",
 "name":"James Ennis III",
 "season":2020,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2019,

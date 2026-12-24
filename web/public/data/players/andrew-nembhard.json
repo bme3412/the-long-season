@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
+"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__1915b7a005__6a2507ece9",
-"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
+"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
 },
 "player":{
 "id":"4395712",
@@ -58,13 +58,13 @@
 "impact_season":-2.1,
 "war":0.2,
 "proj_war":[
--2.1,
-0.4,
-3.2
+-2.0,
+0.5,
+3.3
 ],
 "proj_gp":[
-47,
-68,
+48,
+69,
 77
 ],
 "proj_ppg":13.5,
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.6382,
+"p65":0.6574,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0008,
-"team_3":0.0012,
-"any":0.002
+"team_1":0.0002,
+"team_2":0.0004,
+"team_3":0.002,
+"any":0.0026
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0033,
-"team_2":0.0053,
-"any":0.0086
+"team_1":0.0037,
+"team_2":0.006,
+"any":0.0097
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0117,
-"any":0.0117
+"team_1":0.0123,
+"any":0.0123
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":1.5,
 "team_drtg":112.6,
@@ -112,15 +112,15 @@
 "percentiles":{
 "ts":17,
 "usage100":59,
-"ft_pct":63,
+"ft_pct":64,
 "fg3a_rate":48,
-"fta_rate":45,
+"fta_rate":44,
 "ast100":96,
-"tov100":79,
+"tov100":78,
 "dreb100":6,
 "oreb100":3,
-"blk100":6,
-"stl100":21
+"blk100":7,
+"stl100":22
 },
 "team_name":"Pacers",
 "team_color":"#002D62",
@@ -155,7 +155,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2017,
-"similarity":44,
+"similarity":45,
 "seasons":[
 {
 "season":2016,
@@ -187,7 +187,7 @@
 "id":"2489716",
 "name":"Matthew Dellavedova",
 "season":2017,
-"similarity":43,
+"similarity":44,
 "seasons":[
 {
 "season":2016,
@@ -219,7 +219,7 @@
 "id":"3102532",
 "name":"Vasilije Micic",
 "season":2024,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2024,
@@ -235,7 +235,7 @@
 "id":"3064230",
 "name":"Cameron Payne",
 "season":2022,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2021,
@@ -267,7 +267,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2022,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2021,
@@ -299,7 +299,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2025,
-"similarity":31,
+"similarity":32,
 "seasons":[
 {
 "season":2024,

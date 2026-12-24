@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
+"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__1915b7a005__6a2507ece9",
-"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
+"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
 },
 "player":{
 "id":"4437244",
@@ -58,12 +58,12 @@
 "impact_season":-2.8,
 "war":0.1,
 "proj_war":[
--2.0,
+-2.1,
 0.2,
 2.6
 ],
 "proj_gp":[
-49,
+50,
 70,
 78
 ],
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6766,
+"p65":0.6797,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0002,
-"team_3":0.0,
-"any":0.0002
+"team_2":0.0,
+"team_3":0.001,
+"any":0.001
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0023,
-"team_2":0.0042,
-"any":0.0065
+"team_1":0.0031,
+"team_2":0.0045,
+"any":0.0076
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0035,
-"any":0.0035
+"team_1":0.0039,
+"any":0.0039
 },
 "mip":0.0
 },
@@ -111,15 +111,15 @@
 "returning":true,
 "percentiles":{
 "ts":9,
-"usage100":79,
-"ft_pct":27,
+"usage100":80,
+"ft_pct":28,
 "fg3a_rate":29,
-"fta_rate":51,
+"fta_rate":50,
 "ast100":63,
 "tov100":75,
 "dreb100":41,
 "oreb100":11,
-"blk100":44,
+"blk100":43,
 "stl100":59
 },
 "team_name":"Pelicans",
@@ -161,7 +161,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2024,
-"similarity":58,
+"similarity":59,
 "seasons":[
 {
 "season":2023,
@@ -189,7 +189,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2017,
-"similarity":58,
+"similarity":59,
 "seasons":[
 {
 "season":2016,
@@ -221,7 +221,7 @@
 "id":"4278039",
 "name":"Nickeil Alexander-Walker",
 "season":2022,
-"similarity":58,
+"similarity":59,
 "seasons":[
 {
 "season":2021,
@@ -253,7 +253,7 @@
 "id":"2581190",
 "name":"Josh Richardson",
 "season":2020,
-"similarity":56,
+"similarity":57,
 "seasons":[
 {
 "season":2019,
@@ -285,7 +285,7 @@
 "id":"4592402",
 "name":"Chris Duarte",
 "season":2022,
-"similarity":53,
+"similarity":54,
 "seasons":[
 {
 "season":2022,
@@ -309,7 +309,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2019,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2018,

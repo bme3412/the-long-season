@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
+"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__1915b7a005__6a2507ece9",
-"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
+"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
 },
 "player":{
 "id":"4431893",
@@ -63,7 +63,7 @@
 3.7
 ],
 "proj_gp":[
-50,
+49,
 71,
 79
 ],
@@ -73,10 +73,10 @@
 "max_gp":72,
 "can_miss":7,
 "ineligible_65":false,
-"p65":0.0002,
+"p65":0.0001,
 "injury":{
-"status":"Day-To-Day",
-"return_date":"2026-12-23"
+"status":"Out",
+"return_date":"2026-12-26"
 },
 "awards":{
 "mvp":0.0,
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0035,
-"any":0.0035
+"team_1":0.0045,
+"any":0.0045
 },
 "mip":0.0
 },
@@ -115,15 +115,15 @@
 "percentiles":{
 "ts":91,
 "usage100":40,
-"ft_pct":69,
+"ft_pct":70,
 "fg3a_rate":93,
 "fta_rate":16,
 "ast100":1,
 "tov100":5,
 "dreb100":40,
 "oreb100":55,
-"blk100":2,
-"stl100":21
+"blk100":1,
+"stl100":22
 },
 "team_name":"Raptors",
 "team_color":"#CE1141",
@@ -146,7 +146,7 @@
 "id":"3913174",
 "name":"Luke Kennard",
 "season":2022,
-"similarity":53,
+"similarity":54,
 "seasons":[
 {
 "season":2021,
@@ -178,7 +178,7 @@
 "id":"3157465",
 "name":"Duncan Robinson",
 "season":2021,
-"similarity":45,
+"similarity":46,
 "seasons":[
 {
 "season":2020,
@@ -210,7 +210,7 @@
 "id":"4065778",
 "name":"Max Strus",
 "season":2022,
-"similarity":44,
+"similarity":45,
 "seasons":[
 {
 "season":2021,
@@ -242,7 +242,7 @@
 "id":"4395702",
 "name":"Isaiah Joe",
 "season":2024,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2023,
@@ -262,7 +262,7 @@
 },
 {
 "season":2027,
-"war":1.8
+"war":1.7
 }
 ]
 },
@@ -270,7 +270,7 @@
 "id":"4065804",
 "name":"Sam Hauser",
 "season":2024,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2023,
@@ -298,7 +298,7 @@
 "id":"2528779",
 "name":"Reggie Bullock Jr.",
 "season":2018,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2017,

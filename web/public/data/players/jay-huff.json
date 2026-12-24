@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
+"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__1915b7a005__6a2507ece9",
-"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
+"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
 },
 "player":{
 "id":"4065731",
@@ -63,8 +63,8 @@
 2.2
 ],
 "proj_gp":[
-35,
-56,
+34,
+55,
 72
 ],
 "proj_ppg":5.3,
@@ -112,14 +112,14 @@
 "percentiles":{
 "ts":84,
 "usage100":41,
-"ft_pct":58,
-"fg3a_rate":69,
+"ft_pct":60,
+"fg3a_rate":70,
 "fta_rate":34,
 "ast100":6,
 "tov100":25,
 "dreb100":74,
 "oreb100":32,
-"blk100":87,
+"blk100":86,
 "stl100":0
 },
 "team_name":"Pacers",
@@ -161,7 +161,7 @@
 "id":"2960236",
 "name":"Maxi Kleber",
 "season":2020,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2019,
@@ -193,7 +193,7 @@
 "id":"3448",
 "name":"Brook Lopez",
 "season":2021,
-"similarity":26,
+"similarity":27,
 "seasons":[
 {
 "season":2020,
@@ -257,7 +257,7 @@
 "id":"6605",
 "name":"Meyers Leonard",
 "season":2020,
-"similarity":22,
+"similarity":23,
 "seasons":[
 {
 "season":2019,
@@ -281,7 +281,7 @@
 "id":"3146557",
 "name":"Jock Landale",
 "season":2026,
-"similarity":20,
+"similarity":21,
 "seasons":[
 {
 "season":2025,
@@ -293,7 +293,7 @@
 },
 {
 "season":2027,
-"war":0.1
+"war":0.2
 }
 ]
 },
@@ -301,7 +301,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2024,
-"similarity":20,
+"similarity":21,
 "seasons":[
 {
 "season":2023,

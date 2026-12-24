@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-23T19:55:09.773624+00:00",
+"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-23__1915b7a005__6a2507ece9",
-"team_run":"2026-12-23T1952Z__0df0cd1b8a__8d38fdd9d5"
+"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
+"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
 },
 "player":{
 "id":"5254165",
@@ -63,9 +63,9 @@
 2.2
 ],
 "proj_gp":[
-59,
-76,
-81
+58,
+77,
+82
 ],
 "proj_ppg":10.4,
 "min":606,
@@ -92,16 +92,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.003,
+"roy":0.0027,
 "all_rookie":{
-"team_1":0.1115,
-"team_2":0.2978,
-"any":0.4093
+"team_1":0.1181,
+"team_2":0.3054,
+"any":0.4235
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0015,
-"any":0.0015
+"team_1":0.001,
+"any":0.001
 },
 "mip":0.0
 },
@@ -113,17 +113,17 @@
 "rookie":true,
 "returning":false,
 "percentiles":{
-"ts":12,
+"ts":11,
 "usage100":81,
 "ft_pct":82,
 "fg3a_rate":55,
-"fta_rate":96,
+"fta_rate":97,
 "ast100":63,
-"tov100":72,
-"dreb100":49,
-"oreb100":40,
-"blk100":6,
-"stl100":46
+"tov100":71,
+"dreb100":48,
+"oreb100":41,
+"blk100":7,
+"stl100":44
 },
 "team_name":"Clippers",
 "team_color":"#C8102E",
@@ -133,7 +133,7 @@
 "id":"4845367",
 "name":"Stephon Castle",
 "season":2025,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2025,
@@ -145,7 +145,7 @@
 },
 {
 "season":2027,
-"war":2.4
+"war":2.5
 }
 ]
 },
@@ -153,7 +153,7 @@
 "id":"4683634",
 "name":"Bennedict Mathurin",
 "season":2026,
-"similarity":22,
+"similarity":23,
 "seasons":[
 {
 "season":2025,
@@ -205,7 +205,7 @@
 "id":"4395625",
 "name":"RJ Barrett",
 "season":2022,
-"similarity":19,
+"similarity":20,
 "seasons":[
 {
 "season":2021,
@@ -237,7 +237,7 @@
 "id":"4432573",
 "name":"Paolo Banchero",
 "season":2023,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2023,
