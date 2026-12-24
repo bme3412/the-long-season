@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
+"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
-"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
+"run_id":"2026-12-24__36bda10f84__6a2507ece9",
+"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
 },
 "player":{
 "id":"2991350",
@@ -63,15 +63,15 @@
 5.9
 ],
 "proj_gp":[
-37,
-61,
-72
+36,
+60,
+71
 ],
 "proj_ppg":8.7,
 "min":429,
-"games_left":53,
-"max_gp":69,
-"can_miss":4,
+"games_left":52,
+"max_gp":68,
+"can_miss":3,
 "ineligible_65":false,
 "p65":0.0,
 "injury":{
@@ -100,15 +100,15 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0066,
-"any":0.0066
+"team_1":0.0054,
+"any":0.0054
 },
 "mip":0.0
 },
 "stocks100":4.0,
-"team_drtg":111.6,
+"team_drtg":111.5,
 "d_ppg":2.6,
-"d_impact":1.1,
+"d_impact":1.0,
 "bench_share":0.75,
 "rookie":false,
 "returning":true,
@@ -116,12 +116,12 @@
 "ts":88,
 "usage100":34,
 "ft_pct":71,
-"fg3a_rate":78,
+"fg3a_rate":79,
 "fta_rate":67,
 "ast100":71,
-"tov100":60,
+"tov100":61,
 "dreb100":56,
-"oreb100":46,
+"oreb100":45,
 "blk100":72,
 "stl100":95
 },
@@ -188,7 +188,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2026,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2025,
@@ -208,7 +208,7 @@
 "id":"2386",
 "name":"Andre Iguodala",
 "season":2017,
-"similarity":14,
+"similarity":12,
 "seasons":[
 {
 "season":2016,
@@ -240,7 +240,7 @@
 "id":"2596112",
 "name":"Javonte Green",
 "season":2026,
-"similarity":14,
+"similarity":12,
 "seasons":[
 {
 "season":2025,
@@ -260,7 +260,7 @@
 "id":"3995",
 "name":"Jrue Holiday",
 "season":2021,
-"similarity":13,
+"similarity":11,
 "seasons":[
 {
 "season":2020,
@@ -292,7 +292,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2026,
-"similarity":13,
+"similarity":11,
 "seasons":[
 {
 "season":2025,
@@ -312,7 +312,7 @@
 "id":"3135045",
 "name":"Grayson Allen",
 "season":2026,
-"similarity":13,
+"similarity":11,
 "seasons":[
 {
 "season":2025,
@@ -330,16 +330,6 @@
 }
 ],
 "game_log":[
-{
-"date":"2026-11-06",
-"opp":"MEM",
-"min":20.0,
-"pts":5.0,
-"reb":6.0,
-"ast":2.0,
-"pm":23.0,
-"dnp":false
-},
 {
 "date":"2026-11-07",
 "opp":"WAS",
@@ -523,6 +513,16 @@
 {
 "date":"2026-12-22",
 "opp":"DET",
+"min":0.0,
+"pts":0.0,
+"reb":0.0,
+"ast":0.0,
+"pm":0.0,
+"dnp":true
+},
+{
+"date":"2026-12-23",
+"opp":"NOP",
 "min":0.0,
 "pts":0.0,
 "reb":0.0,

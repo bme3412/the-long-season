@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
+"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
-"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
+"run_id":"2026-12-24__36bda10f84__6a2507ece9",
+"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
 },
 "player":{
 "id":"4684742",
@@ -58,12 +58,12 @@
 "impact_season":2.2,
 "war":1.9,
 "proj_war":[
-2.1,
+2.2,
 4.6,
 7.6
 ],
 "proj_gp":[
-59,
+60,
 76,
 81
 ],
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.799,
+"p65":0.8046,
 "injury":null,
 "awards":{
 "mvp":0.0002,
 "all_nba":{
-"team_1":0.0011,
-"team_2":0.0059,
-"team_3":0.0125,
-"any":0.0195
+"team_1":0.0006,
+"team_2":0.0051,
+"team_3":0.0139,
+"any":0.0196
 },
-"dpoy":0.01,
+"dpoy":0.0066,
 "all_def":{
-"team_1":0.1884,
-"team_2":0.2246,
-"any":0.413
+"team_1":0.185,
+"team_2":0.2261,
+"any":0.4111
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0543,
-"any":0.0543
+"team_1":0.0566,
+"any":0.0566
 },
-"mip":0.0009
+"mip":0.0003
 },
 "stocks100":4.4,
 "team_drtg":110.0,
@@ -110,9 +110,9 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":48,
+"ts":49,
 "usage100":43,
-"ft_pct":27,
+"ft_pct":26,
 "fg3a_rate":6,
 "fta_rate":66,
 "ast100":91,
@@ -149,7 +149,7 @@
 "id":"4433134",
 "name":"Scottie Barnes",
 "season":2026,
-"similarity":32,
+"similarity":29,
 "seasons":[
 {
 "season":2025,
@@ -169,7 +169,7 @@
 "id":"4684740",
 "name":"Amen Thompson",
 "season":2025,
-"similarity":29,
+"similarity":26,
 "seasons":[
 {
 "season":2024,
@@ -193,7 +193,7 @@
 "id":"3907387",
 "name":"Ben Simmons",
 "season":2018,
-"similarity":27,
+"similarity":25,
 "seasons":[
 {
 "season":2018,
@@ -217,7 +217,7 @@
 "id":"2580365",
 "name":"Larry Nance Jr.",
 "season":2019,
-"similarity":25,
+"similarity":22,
 "seasons":[
 {
 "season":2018,
@@ -249,7 +249,7 @@
 "id":"6589",
 "name":"Draymond Green",
 "season":2016,
-"similarity":19,
+"similarity":17,
 "seasons":[
 {
 "season":2015,
@@ -281,7 +281,7 @@
 "id":"2993874",
 "name":"Kyle Anderson",
 "season":2018,
-"similarity":16,
+"similarity":14,
 "seasons":[
 {
 "season":2017,

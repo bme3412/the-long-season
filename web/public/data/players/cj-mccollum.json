@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
+"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
-"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
+"run_id":"2026-12-24__36bda10f84__6a2507ece9",
+"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
 },
 "player":{
 "id":"2490149",
@@ -73,7 +73,7 @@
 "max_gp":67,
 "can_miss":2,
 "ineligible_65":false,
-"p65":0.0172,
+"p65":0.0167,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-29"
@@ -88,9 +88,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0002,
-"team_2":0.0005,
-"any":0.0007
+"team_1":0.0,
+"team_2":0.0006,
+"any":0.0006
 },
 "roy":0.0,
 "all_rookie":{
@@ -120,10 +120,10 @@
 "fta_rate":34,
 "ast100":76,
 "tov100":66,
-"dreb100":19,
+"dreb100":18,
 "oreb100":20,
 "blk100":55,
-"stl100":73
+"stl100":74
 },
 "team_name":"Hawks",
 "team_color":"#C8102E",
@@ -206,7 +206,7 @@
 "id":"165",
 "name":"Jamal Crawford",
 "season":2015,
-"similarity":40,
+"similarity":38,
 "seasons":[
 {
 "season":2015,
@@ -234,7 +234,7 @@
 "id":"2382",
 "name":"Devin Harris",
 "season":2018,
-"similarity":35,
+"similarity":32,
 "seasons":[
 {
 "season":2017,
@@ -254,7 +254,7 @@
 "id":"3456",
 "name":"Derrick Rose",
 "season":2021,
-"similarity":34,
+"similarity":32,
 "seasons":[
 {
 "season":2020,
@@ -282,7 +282,7 @@
 "id":"2753",
 "name":"Raymond Felton",
 "season":2018,
-"similarity":33,
+"similarity":30,
 "seasons":[
 {
 "season":2017,
@@ -302,7 +302,7 @@
 "id":"2448",
 "name":"Beno Udrih",
 "season":2015,
-"similarity":31,
+"similarity":29,
 "seasons":[
 {
 "season":2015,
@@ -322,7 +322,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2020,
-"similarity":30,
+"similarity":28,
 "seasons":[
 {
 "season":2019,

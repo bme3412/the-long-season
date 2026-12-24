@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
+"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
-"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
+"run_id":"2026-12-24__36bda10f84__6a2507ece9",
+"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
 },
 "player":{
 "id":"4433192",
@@ -63,7 +63,7 @@
 5.6
 ],
 "proj_gp":[
-60,
+59,
 77,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.4857,
+"p65":0.485,
 "injury":null,
 "awards":{
-"mvp":0.0006,
+"mvp":0.0003,
 "all_nba":{
-"team_1":0.0003,
-"team_2":0.003,
-"team_3":0.0078,
-"any":0.0111
+"team_1":0.0005,
+"team_2":0.0033,
+"team_3":0.0105,
+"any":0.0143
 },
-"dpoy":0.0007,
+"dpoy":0.0006,
 "all_def":{
-"team_1":0.0111,
-"team_2":0.0245,
-"any":0.0356
+"team_1":0.0129,
+"team_2":0.0228,
+"any":0.0357
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0124,
+"smoy":0.012,
 "all_star":{
-"team_1":0.0377,
-"any":0.0377
+"team_1":0.0415,
+"any":0.0415
 },
-"mip":0.0007
+"mip":0.0003
 },
 "stocks100":4.1,
 "team_drtg":110.0,
@@ -116,11 +116,11 @@
 "fg3a_rate":37,
 "fta_rate":18,
 "ast100":27,
-"tov100":57,
+"tov100":56,
 "dreb100":81,
 "oreb100":72,
 "blk100":90,
-"stl100":80
+"stl100":79
 },
 "team_name":"Rockets",
 "team_color":"#CE1141",
@@ -155,7 +155,7 @@
 "id":"4396971",
 "name":"Naz Reid",
 "season":2026,
-"similarity":64,
+"similarity":61,
 "seasons":[
 {
 "season":2025,
@@ -175,7 +175,7 @@
 "id":"4431680",
 "name":"Onyeka Okongwu",
 "season":2026,
-"similarity":52,
+"similarity":49,
 "seasons":[
 {
 "season":2025,
@@ -195,7 +195,7 @@
 "id":"4432907",
 "name":"Justin Champagnie",
 "season":2025,
-"similarity":38,
+"similarity":35,
 "seasons":[
 {
 "season":2024,
@@ -219,7 +219,7 @@
 "id":"2580913",
 "name":"Dewayne Dedmon",
 "season":2019,
-"similarity":36,
+"similarity":34,
 "seasons":[
 {
 "season":2018,
@@ -251,7 +251,7 @@
 "id":"4431671",
 "name":"Jaden McDaniels",
 "season":2025,
-"similarity":34,
+"similarity":31,
 "seasons":[
 {
 "season":2024,
@@ -267,7 +267,7 @@
 },
 {
 "season":2027,
-"war":2.1
+"war":2.0
 }
 ]
 },
@@ -275,7 +275,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2021,
-"similarity":33,
+"similarity":31,
 "seasons":[
 {
 "season":2020,

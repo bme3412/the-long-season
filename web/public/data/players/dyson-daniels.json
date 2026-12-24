@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
+"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
-"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
+"run_id":"2026-12-24__36bda10f84__6a2507ece9",
+"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
 },
 "player":{
 "id":"4869342",
@@ -60,7 +60,7 @@
 "proj_war":[
 4.4,
 7.4,
-10.9
+10.8
 ],
 "proj_gp":[
 60,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8474,
+"p65":0.8505,
 "injury":null,
 "awards":{
-"mvp":0.0007,
+"mvp":0.0006,
 "all_nba":{
-"team_1":0.0018,
-"team_2":0.0121,
-"team_3":0.0243,
-"any":0.0382
+"team_1":0.0016,
+"team_2":0.0111,
+"team_3":0.0251,
+"any":0.0378
 },
-"dpoy":0.0987,
+"dpoy":0.08,
 "all_def":{
-"team_1":0.743,
-"team_2":0.0947,
-"any":0.8377
+"team_1":0.7334,
+"team_2":0.1068,
+"any":0.8402
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0951,
-"any":0.0951
+"team_1":0.0989,
+"any":0.0989
 },
-"mip":0.0001
+"mip":0.0002
 },
 "stocks100":4.8,
 "team_drtg":108.6,
@@ -119,7 +119,7 @@
 "tov100":32,
 "dreb100":70,
 "oreb100":87,
-"blk100":29,
+"blk100":30,
 "stl100":99
 },
 "team_name":"Hawks",
@@ -155,7 +155,7 @@
 "id":"2991139",
 "name":"Kris Dunn",
 "season":2020,
-"similarity":6,
+"similarity":5,
 "seasons":[
 {
 "season":2019,
@@ -187,7 +187,7 @@
 "id":"4684742",
 "name":"Ausar Thompson",
 "season":2026,
-"similarity":4,
+"similarity":3,
 "seasons":[
 {
 "season":2025,
@@ -207,7 +207,7 @@
 "id":"6450",
 "name":"Kawhi Leonard",
 "season":2015,
-"similarity":3,
+"similarity":2,
 "seasons":[
 {
 "season":2015,
@@ -235,7 +235,7 @@
 "id":"4066993",
 "name":"Dru Smith",
 "season":2026,
-"similarity":3,
+"similarity":2,
 "seasons":[
 {
 "season":2025,
@@ -255,7 +255,7 @@
 "id":"3064447",
 "name":"Delon Wright",
 "season":2023,
-"similarity":3,
+"similarity":2,
 "seasons":[
 {
 "season":2022,

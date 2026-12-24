@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
+"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
-"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
+"run_id":"2026-12-24__36bda10f84__6a2507ece9",
+"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
 },
 "player":{
 "id":"4576087",
@@ -60,12 +60,12 @@
 "proj_war":[
 -2.3,
 -0.1,
-2.0
+1.9
 ],
 "proj_gp":[
 48,
 68,
-76
+77
 ],
 "proj_ppg":10.9,
 "min":702,
@@ -73,21 +73,21 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.604,
+"p65":0.6056,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0002,
-"team_3":0.0007,
-"any":0.0009
+"team_2":0.0003,
+"team_3":0.0002,
+"any":0.0005
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0047,
-"team_2":0.0097,
-"any":0.0144
+"team_1":0.0054,
+"team_2":0.0126,
+"any":0.018
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.004,
-"any":0.004
+"team_1":0.0031,
+"any":0.0031
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":4.1,
 "team_drtg":115.9,
@@ -115,7 +115,7 @@
 "ft_pct":16,
 "fg3a_rate":36,
 "fta_rate":46,
-"ast100":34,
+"ast100":35,
 "tov100":52,
 "dreb100":44,
 "oreb100":48,
@@ -155,7 +155,7 @@
 "id":"4278078",
 "name":"P.J. Washington",
 "season":2021,
-"similarity":42,
+"similarity":39,
 "seasons":[
 {
 "season":2020,
@@ -187,7 +187,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2024,
-"similarity":34,
+"similarity":31,
 "seasons":[
 {
 "season":2023,
@@ -215,7 +215,7 @@
 "id":"2566741",
 "name":"KJ McDaniels",
 "season":2015,
-"similarity":33,
+"similarity":30,
 "seasons":[
 {
 "season":2015,
@@ -235,7 +235,7 @@
 "id":"2608891",
 "name":"JaKarr Sampson",
 "season":2015,
-"similarity":29,
+"similarity":27,
 "seasons":[
 {
 "season":2015,
@@ -259,7 +259,7 @@
 "id":"4423545",
 "name":"Darius Bazley",
 "season":2022,
-"similarity":29,
+"similarity":27,
 "seasons":[
 {
 "season":2021,
@@ -283,7 +283,7 @@
 "id":"3064517",
 "name":"Jarell Martin",
 "season":2018,
-"similarity":26,
+"similarity":24,
 "seasons":[
 {
 "season":2017,

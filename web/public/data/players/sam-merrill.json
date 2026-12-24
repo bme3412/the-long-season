@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
+"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
-"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
+"run_id":"2026-12-24__36bda10f84__6a2507ece9",
+"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
 },
 "player":{
 "id":"4066757",
@@ -65,7 +65,7 @@
 "proj_gp":[
 47,
 67,
-75
+76
 ],
 "proj_ppg":9.4,
 "min":627,
@@ -73,21 +73,21 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.3717,
+"p65":0.3793,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0005,
-"team_3":0.0007,
-"any":0.0012
+"team_2":0.0001,
+"team_3":0.001,
+"any":0.0011
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.001,
-"team_2":0.0014,
-"any":0.0024
+"team_1":0.0009,
+"team_2":0.0017,
+"any":0.0026
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,7 +95,7 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0041,
+"smoy":0.0034,
 "all_star":{
 "team_1":0.0067,
 "any":0.0067
@@ -115,12 +115,12 @@
 "ft_pct":59,
 "fg3a_rate":97,
 "fta_rate":22,
-"ast100":50,
+"ast100":49,
 "tov100":3,
 "dreb100":10,
-"oreb100":32,
-"blk100":29,
-"stl100":80
+"oreb100":31,
+"blk100":30,
+"stl100":79
 },
 "team_name":"Cavaliers",
 "team_color":"#860038",
@@ -167,7 +167,7 @@
 "id":"2999547",
 "name":"Gary Harris",
 "season":2023,
-"similarity":58,
+"similarity":55,
 "seasons":[
 {
 "season":2022,
@@ -195,7 +195,7 @@
 "id":"2595209",
 "name":"Damion Lee",
 "season":2021,
-"similarity":51,
+"similarity":48,
 "seasons":[
 {
 "season":2020,
@@ -223,7 +223,7 @@
 "id":"2578239",
 "name":"Pat Connaughton",
 "season":2022,
-"similarity":48,
+"similarity":45,
 "seasons":[
 {
 "season":2021,
@@ -255,7 +255,7 @@
 "id":"3981",
 "name":"Wayne Ellington",
 "season":2019,
-"similarity":44,
+"similarity":42,
 "seasons":[
 {
 "season":2018,
@@ -283,7 +283,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2020,
-"similarity":44,
+"similarity":42,
 "seasons":[
 {
 "season":2019,
@@ -315,7 +315,7 @@
 "id":"2528779",
 "name":"Reggie Bullock Jr.",
 "season":2021,
-"similarity":40,
+"similarity":37,
 "seasons":[
 {
 "season":2020,

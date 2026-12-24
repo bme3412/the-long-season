@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
+"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
-"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
+"run_id":"2026-12-24__36bda10f84__6a2507ece9",
+"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
 },
 "player":{
 "id":"4871145",
@@ -63,7 +63,7 @@
 4.4
 ],
 "proj_gp":[
-50,
+51,
 71,
 79
 ],
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.7199,
+"p65":0.7307,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
 "team_1":0.0001,
-"team_2":0.0003,
-"team_3":0.0009,
-"any":0.0013
+"team_2":0.0002,
+"team_3":0.0013,
+"any":0.0016
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0018,
-"team_2":0.002,
-"any":0.0038
+"team_1":0.0013,
+"team_2":0.0033,
+"any":0.0046
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0052,
-"any":0.0052
+"team_1":0.0074,
+"any":0.0074
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":1.6,
 "team_drtg":114.9,
@@ -117,9 +117,9 @@
 "fta_rate":20,
 "ast100":99,
 "tov100":96,
-"dreb100":86,
+"dreb100":85,
 "oreb100":48,
-"blk100":50,
+"blk100":52,
 "stl100":5
 },
 "team_name":"Bulls",
@@ -161,7 +161,7 @@
 "id":"2583639",
 "name":"Elfrid Payton",
 "season":2019,
-"similarity":16,
+"similarity":14,
 "seasons":[
 {
 "season":2018,
@@ -189,7 +189,7 @@
 "id":"4239",
 "name":"Evan Turner",
 "season":2015,
-"similarity":7,
+"similarity":6,
 "seasons":[
 {
 "season":2015,
@@ -217,7 +217,7 @@
 "id":"3416",
 "name":"Nicolas Batum",
 "season":2016,
-"similarity":7,
+"similarity":5,
 "seasons":[
 {
 "season":2015,
@@ -249,7 +249,7 @@
 "id":"3064230",
 "name":"Cameron Payne",
 "season":2022,
-"similarity":7,
+"similarity":5,
 "seasons":[
 {
 "season":2021,
@@ -281,7 +281,7 @@
 "id":"4066421",
 "name":"Lonzo Ball",
 "season":2020,
-"similarity":5,
+"similarity":4,
 "seasons":[
 {
 "season":2019,
@@ -305,7 +305,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2015,
-"similarity":5,
+"similarity":4,
 "seasons":[
 {
 "season":2015,

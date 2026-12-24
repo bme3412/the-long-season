@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
+"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
-"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
+"run_id":"2026-12-24__36bda10f84__6a2507ece9",
+"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
 },
 "player":{
 "id":"4397040",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 34,
-54,
+55,
 71
 ],
 "proj_ppg":9.0,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0006,
-"any":0.0006
+"team_1":0.0009,
+"any":0.0009
 },
 "mip":0.0
 },
@@ -112,15 +112,15 @@
 "percentiles":{
 "ts":23,
 "usage100":94,
-"ft_pct":68,
+"ft_pct":70,
 "fg3a_rate":23,
-"fta_rate":89,
+"fta_rate":90,
 "ast100":71,
 "tov100":81,
-"dreb100":22,
+"dreb100":23,
 "oreb100":36,
 "blk100":66,
-"stl100":73
+"stl100":74
 },
 "team_name":"Warriors",
 "team_color":"#1D428A",
@@ -155,7 +155,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2025,
-"similarity":34,
+"similarity":31,
 "seasons":[
 {
 "season":2024,
@@ -179,7 +179,7 @@
 "id":"4299",
 "name":"Jeremy Lin",
 "season":2015,
-"similarity":31,
+"similarity":28,
 "seasons":[
 {
 "season":2015,
@@ -207,7 +207,7 @@
 "id":"2527963",
 "name":"Victor Oladipo",
 "season":2021,
-"similarity":29,
+"similarity":27,
 "seasons":[
 {
 "season":2020,
@@ -231,7 +231,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2021,
-"similarity":27,
+"similarity":24,
 "seasons":[
 {
 "season":2020,
@@ -263,7 +263,7 @@
 "id":"4238",
 "name":"Eric Bledsoe",
 "season":2015,
-"similarity":27,
+"similarity":24,
 "seasons":[
 {
 "season":2015,
@@ -291,7 +291,7 @@
 "id":"4277811",
 "name":"Collin Sexton",
 "season":2026,
-"similarity":26,
+"similarity":24,
 "seasons":[
 {
 "season":2025,
@@ -303,7 +303,7 @@
 },
 {
 "season":2027,
-"war":-0.2
+"war":-0.3
 }
 ]
 }

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
+"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
-"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
+"run_id":"2026-12-24__36bda10f84__6a2507ece9",
+"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
 },
 "player":{
 "id":"4900671",
@@ -58,20 +58,20 @@
 "impact_season":0.2,
 "war":1.1,
 "proj_war":[
-1.0,
 1.1,
-1.2
+1.1,
+1.1
 ],
 "proj_gp":[
 25,
-26,
-26
+25,
+25
 ],
 "proj_ppg":17.2,
 "min":723,
-"games_left":53,
-"max_gp":78,
-"can_miss":13,
+"games_left":52,
+"max_gp":77,
+"can_miss":12,
 "ineligible_65":false,
 "p65":0.0,
 "injury":{
@@ -100,13 +100,13 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0023,
-"any":0.0023
+"team_1":0.0016,
+"any":0.0016
 },
 "mip":0.0
 },
 "stocks100":2.3,
-"team_drtg":111.6,
+"team_drtg":111.5,
 "d_ppg":3.6,
 "d_impact":-1.4,
 "bench_share":0.12,
@@ -115,14 +115,14 @@
 "percentiles":{
 "ts":40,
 "usage100":82,
-"ft_pct":60,
+"ft_pct":61,
 "fg3a_rate":15,
 "fta_rate":43,
 "ast100":75,
 "tov100":52,
-"dreb100":29,
+"dreb100":30,
 "oreb100":17,
-"blk100":29,
+"blk100":30,
 "stl100":59
 },
 "team_name":"Thunder",
@@ -146,7 +146,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2018,
-"similarity":66,
+"similarity":64,
 "seasons":[
 {
 "season":2017,
@@ -178,7 +178,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2020,
-"similarity":65,
+"similarity":63,
 "seasons":[
 {
 "season":2019,
@@ -206,7 +206,7 @@
 "id":"2490149",
 "name":"CJ McCollum",
 "season":2016,
-"similarity":62,
+"similarity":60,
 "seasons":[
 {
 "season":2015,
@@ -238,7 +238,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2018,
-"similarity":58,
+"similarity":56,
 "seasons":[
 {
 "season":2017,
@@ -270,7 +270,7 @@
 "id":"4395630",
 "name":"Devin Vassell",
 "season":2024,
-"similarity":55,
+"similarity":52,
 "seasons":[
 {
 "season":2023,
@@ -298,7 +298,7 @@
 "id":"3934672",
 "name":"Jalen Brunson",
 "season":2022,
-"similarity":52,
+"similarity":49,
 "seasons":[
 {
 "season":2021,

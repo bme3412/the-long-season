@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
+"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
-"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
+"run_id":"2026-12-24__36bda10f84__6a2507ece9",
+"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
 },
 "player":{
 "id":"3134903",
@@ -59,7 +59,7 @@
 "war":0.4,
 "proj_war":[
 -0.3,
-0.9,
+1.0,
 2.5
 ],
 "proj_gp":[
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0007,
-"any":0.0007
+"team_1":0.0006,
+"any":0.0006
 },
 "mip":0.0
 },
@@ -110,13 +110,13 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":27,
+"ts":28,
 "usage100":36,
 "ft_pct":99,
 "fg3a_rate":34,
 "fta_rate":1,
 "ast100":31,
-"tov100":49,
+"tov100":48,
 "dreb100":35,
 "oreb100":71,
 "blk100":22,
@@ -191,7 +191,7 @@
 "id":"6637",
 "name":"Kent Bazemore",
 "season":2021,
-"similarity":24,
+"similarity":22,
 "seasons":[
 {
 "season":2020,
@@ -211,7 +211,7 @@
 "id":"3244",
 "name":"Thaddeus Young",
 "season":2020,
-"similarity":19,
+"similarity":16,
 "seasons":[
 {
 "season":2019,
@@ -243,7 +243,7 @@
 "id":"2991139",
 "name":"Kris Dunn",
 "season":2026,
-"similarity":19,
+"similarity":16,
 "seasons":[
 {
 "season":2025,
@@ -255,7 +255,7 @@
 },
 {
 "season":2027,
-"war":1.1
+"war":1.4
 }
 ]
 },
@@ -263,7 +263,7 @@
 "id":"2753",
 "name":"Raymond Felton",
 "season":2017,
-"similarity":15,
+"similarity":13,
 "seasons":[
 {
 "season":2016,
@@ -287,7 +287,7 @@
 "id":"2367",
 "name":"Tony Allen",
 "season":2017,
-"similarity":15,
+"similarity":13,
 "seasons":[
 {
 "season":2016,
@@ -303,7 +303,7 @@
 "id":"4023",
 "name":"Garrett Temple",
 "season":2018,
-"similarity":13,
+"similarity":11,
 "seasons":[
 {
 "season":2017,

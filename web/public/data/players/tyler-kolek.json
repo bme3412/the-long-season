@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
+"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
-"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
+"run_id":"2026-12-24__36bda10f84__6a2507ece9",
+"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
 },
 "player":{
 "id":"4433225",
@@ -59,8 +59,8 @@
 "war":0.5,
 "proj_war":[
 0.0,
-1.0,
-2.4
+1.1,
+2.3
 ],
 "proj_gp":[
 46,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0006,
-"any":0.0006
+"team_1":0.0007,
+"any":0.0007
 },
 "mip":0.0
 },
@@ -110,16 +110,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":8,
+"ts":9,
 "usage100":33,
 "ft_pct":99,
 "fg3a_rate":58,
-"fta_rate":14,
+"fta_rate":15,
 "ast100":99,
 "tov100":43,
 "dreb100":21,
 "oreb100":61,
-"blk100":12,
+"blk100":11,
 "stl100":53
 },
 "team_name":"Knicks",
@@ -143,7 +143,7 @@
 "id":"3135046",
 "name":"Tyus Jones",
 "season":2023,
-"similarity":20,
+"similarity":18,
 "seasons":[
 {
 "season":2022,
@@ -175,7 +175,7 @@
 "id":"2580782",
 "name":"Spencer Dinwiddie",
 "season":2018,
-"similarity":20,
+"similarity":18,
 "seasons":[
 {
 "season":2017,
@@ -207,7 +207,7 @@
 "id":"2991230",
 "name":"Fred VanVleet",
 "season":2019,
-"similarity":18,
+"similarity":16,
 "seasons":[
 {
 "season":2018,
@@ -239,7 +239,7 @@
 "id":"3059310",
 "name":"Monte Morris",
 "season":2023,
-"similarity":15,
+"similarity":13,
 "seasons":[
 {
 "season":2022,
@@ -267,7 +267,7 @@
 "id":"4432241",
 "name":"Jamal Shead",
 "season":2026,
-"similarity":14,
+"similarity":12,
 "seasons":[
 {
 "season":2025,
@@ -287,7 +287,7 @@
 "id":"4303",
 "name":"Donald Sloan",
 "season":2015,
-"similarity":14,
+"similarity":12,
 "seasons":[
 {
 "season":2015,

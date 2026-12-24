@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
+"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
-"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
+"run_id":"2026-12-24__36bda10f84__6a2507ece9",
+"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
 },
 "player":{
 "id":"4395702",
@@ -59,7 +59,7 @@
 "war":1.5,
 "proj_war":[
 1.9,
-4.4,
+4.5,
 7.8
 ],
 "proj_gp":[
@@ -73,21 +73,21 @@
 "max_gp":68,
 "can_miss":3,
 "ineligible_65":false,
-"p65":0.0002,
+"p65":0.0003,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0001,
-"any":0.0001
+"team_3":0.0,
+"any":0.0
 },
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0,
-"team_2":0.0,
-"any":0.0
+"team_2":0.0001,
+"any":0.0001
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0426,
-"any":0.0426
+"team_1":0.0399,
+"any":0.0399
 },
 "mip":0.0
 },
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":63,
+"ts":64,
 "usage100":70,
-"ft_pct":75,
+"ft_pct":76,
 "fg3a_rate":91,
-"fta_rate":45,
+"fta_rate":46,
 "ast100":66,
 "tov100":37,
 "dreb100":14,
-"oreb100":3,
+"oreb100":4,
 "blk100":22,
-"stl100":84
+"stl100":85
 },
 "team_name":"Pistons",
 "team_color":"#C8102E",
@@ -167,7 +167,7 @@
 "id":"3934673",
 "name":"Donte DiVincenzo",
 "season":2024,
-"similarity":58,
+"similarity":56,
 "seasons":[
 {
 "season":2023,
@@ -191,7 +191,7 @@
 "id":"3135045",
 "name":"Grayson Allen",
 "season":2026,
-"similarity":58,
+"similarity":55,
 "seasons":[
 {
 "season":2025,
@@ -211,7 +211,7 @@
 "id":"4032",
 "name":"Wesley Matthews",
 "season":2015,
-"similarity":53,
+"similarity":50,
 "seasons":[
 {
 "season":2015,
@@ -239,7 +239,7 @@
 "id":"4395724",
 "name":"Immanuel Quickley",
 "season":2026,
-"similarity":39,
+"similarity":36,
 "seasons":[
 {
 "season":2025,
@@ -259,7 +259,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2021,
-"similarity":37,
+"similarity":34,
 "seasons":[
 {
 "season":2020,
@@ -291,7 +291,7 @@
 "id":"4592492",
 "name":"Bones Hyland",
 "season":2026,
-"similarity":35,
+"similarity":33,
 "seasons":[
 {
 "season":2025,
@@ -303,7 +303,7 @@
 },
 {
 "season":2027,
-"war":3.1
+"war":3.2
 }
 ]
 }

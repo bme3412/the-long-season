@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
+"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
-"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
+"run_id":"2026-12-24__36bda10f84__6a2507ece9",
+"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
 },
 "player":{
 "id":"3913176",
@@ -58,9 +58,9 @@
 "impact_season":-4.1,
 "war":-0.1,
 "proj_war":[
--2.5,
+-2.6,
 -0.1,
-2.0
+1.9
 ],
 "proj_gp":[
 12,
@@ -73,7 +73,7 @@
 "max_gp":65,
 "can_miss":0,
 "ineligible_65":false,
-"p65":0.0044,
+"p65":0.0046,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0014,
-"any":0.0014
+"team_1":0.0005,
+"any":0.0005
 },
 "mip":0.0
 },
@@ -112,13 +112,13 @@
 "percentiles":{
 "ts":18,
 "usage100":89,
-"ft_pct":85,
+"ft_pct":86,
 "fg3a_rate":22,
-"fta_rate":64,
+"fta_rate":65,
 "ast100":75,
 "tov100":96,
-"dreb100":71,
-"oreb100":3,
+"dreb100":72,
+"oreb100":4,
 "blk100":62,
 "stl100":44
 },
@@ -191,7 +191,7 @@
 "id":"3983",
 "name":"Tyreke Evans",
 "season":2019,
-"similarity":35,
+"similarity":33,
 "seasons":[
 {
 "season":2018,
@@ -207,7 +207,7 @@
 "id":"6461",
 "name":"Markieff Morris",
 "season":2016,
-"similarity":26,
+"similarity":24,
 "seasons":[
 {
 "season":2015,
@@ -239,7 +239,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2022,
-"similarity":25,
+"similarity":23,
 "seasons":[
 {
 "season":2021,
@@ -271,7 +271,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2024,
-"similarity":25,
+"similarity":22,
 "seasons":[
 {
 "season":2023,
@@ -299,7 +299,7 @@
 "id":"4066650",
 "name":"Zach Collins",
 "season":2024,
-"similarity":24,
+"similarity":22,
 "seasons":[
 {
 "season":2023,
@@ -327,7 +327,7 @@
 "id":"2579466",
 "name":"Jonathon Simmons",
 "season":2018,
-"similarity":22,
+"similarity":20,
 "seasons":[
 {
 "season":2017,

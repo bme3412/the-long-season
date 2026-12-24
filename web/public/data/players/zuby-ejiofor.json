@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
+"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
-"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
+"run_id":"2026-12-24__36bda10f84__6a2507ece9",
+"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
 },
 "player":{
 "id":"5106262",
@@ -63,8 +63,8 @@
 2.1
 ],
 "proj_gp":[
-35,
-56,
+34,
+55,
 72
 ],
 "proj_ppg":6.5,
@@ -91,14 +91,14 @@
 },
 "roy":0.0003,
 "all_rookie":{
-"team_1":0.0138,
-"team_2":0.0565,
-"any":0.0703
+"team_1":0.0123,
+"team_2":0.062,
+"any":0.0743
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0007,
-"any":0.0007
+"team_1":0.0004,
+"any":0.0004
 },
 "mip":0.0
 },
@@ -111,13 +111,13 @@
 "returning":false,
 "percentiles":{
 "ts":66,
-"usage100":28,
+"usage100":27,
 "ft_pct":12,
 "fg3a_rate":42,
-"fta_rate":75,
+"fta_rate":76,
 "ast100":27,
-"tov100":17,
-"dreb100":57,
+"tov100":16,
+"dreb100":58,
 "oreb100":91,
 "blk100":72,
 "stl100":16
@@ -130,7 +130,7 @@
 "id":"4395652",
 "name":"Nassir Little",
 "season":2022,
-"similarity":59,
+"similarity":57,
 "seasons":[
 {
 "season":2021,
@@ -154,7 +154,7 @@
 "id":"4277847",
 "name":"Wendell Carter Jr.",
 "season":2024,
-"similarity":50,
+"similarity":48,
 "seasons":[
 {
 "season":2023,
@@ -182,7 +182,7 @@
 "id":"4593125",
 "name":"Santi Aldama",
 "season":2023,
-"similarity":49,
+"similarity":46,
 "seasons":[
 {
 "season":2022,
@@ -214,7 +214,7 @@
 "id":"4278355",
 "name":"Obi Toppin",
 "season":2022,
-"similarity":47,
+"similarity":44,
 "seasons":[
 {
 "season":2021,
@@ -246,7 +246,7 @@
 "id":"4017839",
 "name":"Juancho Hernangomez",
 "season":2019,
-"similarity":45,
+"similarity":43,
 "seasons":[
 {
 "season":2018,
@@ -278,7 +278,7 @@
 "id":"4432639",
 "name":"Jabari Smith Jr.",
 "season":2024,
-"similarity":43,
+"similarity":41,
 "seasons":[
 {
 "season":2023,

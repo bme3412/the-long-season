@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
+"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
-"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
+"run_id":"2026-12-24__36bda10f84__6a2507ece9",
+"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
 },
 "player":{
 "id":"4432822",
@@ -67,13 +67,13 @@
 77,
 82
 ],
-"proj_ppg":8.1,
+"proj_ppg":8.2,
 "min":757,
 "games_left":52,
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.1546,
+"p65":0.158,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -85,9 +85,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0,
-"team_2":0.0001,
-"any":0.0001
+"team_1":0.0002,
+"team_2":0.0008,
+"any":0.001
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0029,
-"any":0.0029
+"team_1":0.0018,
+"any":0.0018
 },
 "mip":0.0
 },
@@ -111,15 +111,15 @@
 "returning":true,
 "percentiles":{
 "ts":53,
-"usage100":10,
+"usage100":9,
 "ft_pct":25,
 "fg3a_rate":68,
 "fta_rate":81,
 "ast100":27,
 "tov100":9,
-"dreb100":6,
+"dreb100":7,
 "oreb100":55,
-"blk100":36,
+"blk100":37,
 "stl100":44
 },
 "team_name":"Bulls",
@@ -167,7 +167,7 @@
 "id":"3134881",
 "name":"Stanley Johnson",
 "season":2022,
-"similarity":54,
+"similarity":51,
 "seasons":[
 {
 "season":2021,
@@ -187,7 +187,7 @@
 "id":"2579321",
 "name":"James Ennis III",
 "season":2017,
-"similarity":51,
+"similarity":49,
 "seasons":[
 {
 "season":2016,
@@ -219,7 +219,7 @@
 "id":"4066457",
 "name":"Austin Reaves",
 "season":2022,
-"similarity":49,
+"similarity":46,
 "seasons":[
 {
 "season":2022,
@@ -247,7 +247,7 @@
 "id":"4397020",
 "name":"Luguentz Dort",
 "season":2024,
-"similarity":48,
+"similarity":45,
 "seasons":[
 {
 "season":2023,
@@ -275,7 +275,7 @@
 "id":"3936099",
 "name":"Derrick Jones Jr.",
 "season":2024,
-"similarity":44,
+"similarity":41,
 "seasons":[
 {
 "season":2023,
@@ -295,7 +295,7 @@
 },
 {
 "season":2027,
-"war":1.0
+"war":1.1
 }
 ]
 },
@@ -303,7 +303,7 @@
 "id":"4396909",
 "name":"Aaron Nesmith",
 "season":2023,
-"similarity":39,
+"similarity":36,
 "seasons":[
 {
 "season":2022,
@@ -327,7 +327,7 @@
 },
 {
 "season":2027,
-"war":0.1
+"war":0.4
 }
 ]
 }

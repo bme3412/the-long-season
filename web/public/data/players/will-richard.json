@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
+"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
-"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
+"run_id":"2026-12-24__36bda10f84__6a2507ece9",
+"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
 },
 "player":{
 "id":"4897262",
@@ -60,11 +60,11 @@
 "proj_war":[
 -1.0,
 0.4,
-1.9
+2.0
 ],
 "proj_gp":[
 47,
-65,
+66,
 78
 ],
 "proj_ppg":6.2,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0002,
-"any":0.0002
+"team_1":0.0005,
+"any":0.0005
 },
 "mip":0.0
 },
@@ -110,16 +110,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":68,
-"usage100":13,
-"ft_pct":64,
+"ts":69,
+"usage100":14,
+"ft_pct":65,
 "fg3a_rate":69,
-"fta_rate":28,
+"fta_rate":29,
 "ast100":18,
 "tov100":19,
 "dreb100":3,
 "oreb100":77,
-"blk100":36,
+"blk100":37,
 "stl100":69
 },
 "team_name":"Warriors",
@@ -137,7 +137,7 @@
 "id":"4397020",
 "name":"Luguentz Dort",
 "season":2024,
-"similarity":69,
+"similarity":67,
 "seasons":[
 {
 "season":2023,
@@ -165,7 +165,7 @@
 "id":"4432822",
 "name":"Isaac Okoro",
 "season":2025,
-"similarity":59,
+"similarity":57,
 "seasons":[
 {
 "season":2024,
@@ -189,7 +189,7 @@
 "id":"4397018",
 "name":"Ochai Agbaji",
 "season":2025,
-"similarity":53,
+"similarity":51,
 "seasons":[
 {
 "season":2024,
@@ -209,7 +209,7 @@
 "id":"2581018",
 "name":"Kentavious Caldwell-Pope",
 "season":2020,
-"similarity":52,
+"similarity":49,
 "seasons":[
 {
 "season":2019,
@@ -241,7 +241,7 @@
 "id":"4396909",
 "name":"Aaron Nesmith",
 "season":2024,
-"similarity":51,
+"similarity":48,
 "seasons":[
 {
 "season":2023,
@@ -261,7 +261,7 @@
 },
 {
 "season":2027,
-"war":0.1
+"war":0.4
 }
 ]
 },
@@ -269,7 +269,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2019,
-"similarity":50,
+"similarity":48,
 "seasons":[
 {
 "season":2018,

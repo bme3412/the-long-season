@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
+"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
-"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
+"run_id":"2026-12-24__36bda10f84__6a2507ece9",
+"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
 },
 "player":{
 "id":"4278585",
@@ -55,25 +55,25 @@
 "fg3a_rate":0.713,
 "fta_rate":0.116,
 "impact":2.2,
-"impact_season":1.7,
+"impact_season":1.8,
 "war":1.6,
 "proj_war":[
 1.9,
 4.2,
-7.1
+7.0
 ],
 "proj_gp":[
 48,
-69,
-77
+68,
+76
 ],
 "proj_ppg":10.5,
 "min":642,
-"games_left":53,
-"max_gp":78,
-"can_miss":13,
+"games_left":52,
+"max_gp":77,
+"can_miss":12,
 "ineligible_65":false,
-"p65":0.5566,
+"p65":0.5227,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-26"
@@ -81,16 +81,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0015,
-"team_3":0.0028,
-"any":0.0045
+"team_1":0.0,
+"team_2":0.0011,
+"team_3":0.0021,
+"any":0.0032
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.003,
-"team_2":0.005,
-"any":0.008
+"team_1":0.0023,
+"team_2":0.0046,
+"any":0.0069
 },
 "roy":0.0,
 "all_rookie":{
@@ -98,15 +98,15 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0199,
+"smoy":0.0143,
 "all_star":{
-"team_1":0.0168,
-"any":0.0168
+"team_1":0.0122,
+"any":0.0122
 },
 "mip":0.0
 },
 "stocks100":2.8,
-"team_drtg":114.1,
+"team_drtg":114.2,
 "d_ppg":-2.3,
 "d_impact":-1.6,
 "bench_share":0.8,
@@ -114,15 +114,15 @@
 "returning":true,
 "percentiles":{
 "ts":47,
-"usage100":47,
+"usage100":48,
 "ft_pct":42,
 "fg3a_rate":92,
-"fta_rate":11,
+"fta_rate":12,
 "ast100":81,
 "tov100":66,
 "dreb100":26,
-"oreb100":41,
-"blk100":7,
+"oreb100":40,
+"blk100":6,
 "stl100":92
 },
 "team_name":"Suns",
@@ -152,7 +152,7 @@
 "id":"4277869",
 "name":"Jose Alvarado",
 "season":2026,
-"similarity":62,
+"similarity":60,
 "seasons":[
 {
 "season":2025,
@@ -172,7 +172,7 @@
 "id":"3934673",
 "name":"Donte DiVincenzo",
 "season":2025,
-"similarity":52,
+"similarity":50,
 "seasons":[
 {
 "season":2024,
@@ -192,7 +192,7 @@
 "id":"2990992",
 "name":"Marcus Smart",
 "season":2022,
-"similarity":35,
+"similarity":33,
 "seasons":[
 {
 "season":2021,
@@ -224,7 +224,7 @@
 "id":"4004",
 "name":"Patty Mills",
 "season":2017,
-"similarity":34,
+"similarity":31,
 "seasons":[
 {
 "season":2016,
@@ -256,7 +256,7 @@
 "id":"4066436",
 "name":"De'Anthony Melton",
 "season":2023,
-"similarity":29,
+"similarity":26,
 "seasons":[
 {
 "season":2022,
@@ -288,7 +288,7 @@
 "id":"3964",
 "name":"Patrick Beverley",
 "season":2016,
-"similarity":29,
+"similarity":26,
 "seasons":[
 {
 "season":2015,

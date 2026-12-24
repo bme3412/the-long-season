@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
+"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
-"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
+"run_id":"2026-12-24__36bda10f84__6a2507ece9",
+"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
 },
 "player":{
 "id":"4702382",
@@ -58,12 +58,12 @@
 "impact_season":0.6,
 "war":1.0,
 "proj_war":[
-0.1,
+0.0,
 2.3,
 5.1
 ],
 "proj_gp":[
-50,
+51,
 71,
 79
 ],
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.7155,
+"p65":0.718,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0005,
+"team_1":0.0004,
 "team_2":0.0014,
-"team_3":0.0054,
-"any":0.0073
+"team_3":0.0048,
+"any":0.0066
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0026,
-"team_2":0.0054,
-"any":0.008
+"team_1":0.0027,
+"team_2":0.0048,
+"any":0.0075
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.1597,
+"smoy":0.1323,
 "all_star":{
-"team_1":0.0333,
-"any":0.0333
+"team_1":0.0303,
+"any":0.0303
 },
-"mip":0.0037
+"mip":0.003
 },
 "stocks100":1.2,
 "team_drtg":111.4,
@@ -112,15 +112,15 @@
 "percentiles":{
 "ts":80,
 "usage100":44,
-"ft_pct":26,
+"ft_pct":25,
 "fg3a_rate":95,
 "fta_rate":5,
-"ast100":15,
+"ast100":16,
 "tov100":19,
-"dreb100":19,
+"dreb100":18,
 "oreb100":53,
-"blk100":12,
-"stl100":7
+"blk100":11,
+"stl100":8
 },
 "team_name":"Magic",
 "team_color":"#0077C0",
@@ -143,7 +143,7 @@
 "id":"3157465",
 "name":"Duncan Robinson",
 "season":2021,
-"similarity":77,
+"similarity":76,
 "seasons":[
 {
 "season":2020,
@@ -175,7 +175,7 @@
 "id":"2990969",
 "name":"Georges Niang",
 "season":2021,
-"similarity":64,
+"similarity":62,
 "seasons":[
 {
 "season":2020,
@@ -207,7 +207,7 @@
 "id":"4065778",
 "name":"Max Strus",
 "season":2022,
-"similarity":62,
+"similarity":59,
 "seasons":[
 {
 "season":2021,
@@ -239,7 +239,7 @@
 "id":"3913174",
 "name":"Luke Kennard",
 "season":2022,
-"similarity":61,
+"similarity":59,
 "seasons":[
 {
 "season":2021,
@@ -271,7 +271,7 @@
 "id":"4431893",
 "name":"Jamison Battle",
 "season":2025,
-"similarity":54,
+"similarity":52,
 "seasons":[
 {
 "season":2025,
@@ -283,7 +283,7 @@
 },
 {
 "season":2027,
-"war":1.0
+"war":0.9
 }
 ]
 },
@@ -291,7 +291,7 @@
 "id":"4897943",
 "name":"Dalton Knecht",
 "season":2025,
-"similarity":50,
+"similarity":47,
 "seasons":[
 {
 "season":2025,

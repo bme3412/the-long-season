@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
+"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
-"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
+"run_id":"2026-12-24__36bda10f84__6a2507ece9",
+"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
 },
 "player":{
 "id":"3059319",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 50,
-71,
+72,
 79
 ],
 "proj_ppg":8.0,
@@ -73,7 +73,7 @@
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.0063,
+"p65":0.0065,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0027,
-"any":0.0027
+"team_1":0.003,
+"any":0.003
 },
 "mip":0.0
 },
@@ -110,12 +110,12 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":25,
-"usage100":20,
-"ft_pct":93,
+"ts":26,
+"usage100":21,
+"ft_pct":92,
 "fg3a_rate":68,
 "fta_rate":52,
-"ast100":22,
+"ast100":21,
 "tov100":9,
 "dreb100":10,
 "oreb100":36,
@@ -203,7 +203,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2025,
-"similarity":63,
+"similarity":61,
 "seasons":[
 {
 "season":2024,
@@ -219,7 +219,7 @@
 },
 {
 "season":2027,
-"war":0.8
+"war":1.1
 }
 ]
 },
@@ -227,7 +227,7 @@
 "id":"4023",
 "name":"Garrett Temple",
 "season":2019,
-"similarity":54,
+"similarity":52,
 "seasons":[
 {
 "season":2018,
@@ -259,7 +259,7 @@
 "id":"4032",
 "name":"Wesley Matthews",
 "season":2019,
-"similarity":49,
+"similarity":46,
 "seasons":[
 {
 "season":2018,
@@ -291,7 +291,7 @@
 "id":"3201",
 "name":"Jared Dudley",
 "season":2019,
-"similarity":48,
+"similarity":46,
 "seasons":[
 {
 "season":2018,
@@ -315,7 +315,7 @@
 "id":"3899664",
 "name":"Simone Fontecchio",
 "season":2025,
-"similarity":47,
+"similarity":44,
 "seasons":[
 {
 "season":2024,
@@ -339,7 +339,7 @@
 "id":"2579321",
 "name":"James Ennis III",
 "season":2020,
-"similarity":44,
+"similarity":42,
 "seasons":[
 {
 "season":2019,

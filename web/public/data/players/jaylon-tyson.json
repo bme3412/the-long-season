@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
+"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
-"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
+"run_id":"2026-12-24__36bda10f84__6a2507ece9",
+"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
 },
 "player":{
 "id":"4683747",
@@ -60,7 +60,7 @@
 "proj_war":[
 -3.0,
 -0.8,
-0.9
+0.8
 ],
 "proj_gp":[
 32,
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0004,
-"any":0.0004
+"team_1":0.0003,
+"any":0.0003
 },
 "mip":0.0
 },
@@ -116,13 +116,13 @@
 "ts":2,
 "usage100":37,
 "ft_pct":73,
-"fg3a_rate":78,
-"fta_rate":10,
-"ast100":48,
-"tov100":62,
+"fg3a_rate":79,
+"fta_rate":11,
+"ast100":47,
+"tov100":63,
 "dreb100":35,
-"oreb100":32,
-"blk100":36,
+"oreb100":31,
+"blk100":37,
 "stl100":36
 },
 "team_name":"Cavaliers",
@@ -146,7 +146,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2026,
-"similarity":27,
+"similarity":24,
 "seasons":[
 {
 "season":2025,
@@ -166,7 +166,7 @@
 "id":"3059316",
 "name":"Wayne Selden",
 "season":2019,
-"similarity":26,
+"similarity":24,
 "seasons":[
 {
 "season":2018,
@@ -182,7 +182,7 @@
 "id":"4702384",
 "name":"Nique Clifford",
 "season":2026,
-"similarity":24,
+"similarity":21,
 "seasons":[
 {
 "season":2026,
@@ -198,7 +198,7 @@
 "id":"4895758",
 "name":"Cody Williams",
 "season":2025,
-"similarity":22,
+"similarity":20,
 "seasons":[
 {
 "season":2025,
@@ -218,7 +218,7 @@
 "id":"4397018",
 "name":"Ochai Agbaji",
 "season":2024,
-"similarity":18,
+"similarity":15,
 "seasons":[
 {
 "season":2023,
@@ -242,7 +242,7 @@
 "id":"4593041",
 "name":"David Roddy",
 "season":2024,
-"similarity":16,
+"similarity":14,
 "seasons":[
 {
 "season":2023,

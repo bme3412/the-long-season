@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
+"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
-"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
+"run_id":"2026-12-24__36bda10f84__6a2507ece9",
+"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
 },
 "player":{
 "id":"4431687",
@@ -58,13 +58,13 @@
 "impact_season":-2.5,
 "war":-0.3,
 "proj_war":[
--2.7,
+-2.8,
 -0.8,
 0.8
 ],
 "proj_gp":[
 38,
-62,
+61,
 73
 ],
 "proj_ppg":7.0,
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0002,
-"any":0.0002
+"team_1":0.0004,
+"any":0.0004
 },
 "mip":0.0
 },
@@ -113,17 +113,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":46,
+"ts":47,
 "usage100":19,
 "ft_pct":95,
-"fg3a_rate":63,
+"fg3a_rate":62,
 "fta_rate":8,
-"ast100":34,
+"ast100":35,
 "tov100":46,
 "dreb100":40,
-"oreb100":46,
+"oreb100":45,
 "blk100":72,
-"stl100":73
+"stl100":74
 },
 "team_name":"Bulls",
 "team_color":"#CE1141",
@@ -170,7 +170,7 @@
 "id":"4397183",
 "name":"Aaron Wiggins",
 "season":2026,
-"similarity":55,
+"similarity":53,
 "seasons":[
 {
 "season":2025,
@@ -190,7 +190,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2024,
-"similarity":53,
+"similarity":51,
 "seasons":[
 {
 "season":2023,
@@ -218,7 +218,7 @@
 "id":"6468",
 "name":"Iman Shumpert",
 "season":2017,
-"similarity":43,
+"similarity":40,
 "seasons":[
 {
 "season":2016,
@@ -250,7 +250,7 @@
 "id":"2583632",
 "name":"Royce O'Neale",
 "season":2019,
-"similarity":42,
+"similarity":39,
 "seasons":[
 {
 "season":2018,
@@ -282,7 +282,7 @@
 "id":"4291678",
 "name":"Haywood Highsmith",
 "season":2025,
-"similarity":41,
+"similarity":38,
 "seasons":[
 {
 "season":2024,
@@ -302,7 +302,7 @@
 "id":"4278078",
 "name":"P.J. Washington",
 "season":2024,
-"similarity":38,
+"similarity":36,
 "seasons":[
 {
 "season":2023,
@@ -322,7 +322,7 @@
 },
 {
 "season":2027,
-"war":0.5
+"war":0.6
 }
 ]
 }

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
+"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
-"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
+"run_id":"2026-12-24__36bda10f84__6a2507ece9",
+"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
 },
 "player":{
 "id":"4395650",
@@ -54,24 +54,24 @@
 "fta100":0.7,
 "fg3a_rate":0.651,
 "fta_rate":0.072,
-"impact":-0.1,
-"impact_season":3.6,
+"impact":-0.0,
+"impact_season":3.7,
 "war":0.5,
 "proj_war":[
--0.3,
-1.1,
-2.8
+-0.1,
+1.0,
+2.5
 ],
 "proj_gp":[
-44,
-64,
-75
+35,
+55,
+72
 ],
-"proj_ppg":4.6,
+"proj_ppg":4.5,
 "min":397,
-"games_left":54,
-"max_gp":64,
-"can_miss":-1,
+"games_left":53,
+"max_gp":63,
+"can_miss":-2,
 "ineligible_65":true,
 "p65":0.0,
 "injury":{
@@ -100,29 +100,29 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0004,
-"any":0.0004
+"team_1":0.0002,
+"any":0.0002
 },
 "mip":0.0
 },
 "stocks100":5.2,
 "team_drtg":117.5,
 "d_ppg":-3.3,
-"d_impact":7.0,
+"d_impact":7.1,
 "bench_share":0.87,
 "rookie":false,
 "returning":false,
 "percentiles":{
-"ts":8,
+"ts":9,
 "usage100":1,
 "ft_pct":17,
 "fg3a_rate":84,
-"fta_rate":3,
+"fta_rate":2,
 "ast100":38,
 "tov100":0,
-"dreb100":57,
-"oreb100":46,
-"blk100":81,
+"dreb100":58,
+"oreb100":45,
+"blk100":82,
 "stl100":98
 },
 "team_name":"Kings",
@@ -146,7 +146,7 @@
 "id":"3907498",
 "name":"Matisse Thybulle",
 "season":2024,
-"similarity":41,
+"similarity":38,
 "seasons":[
 {
 "season":2023,
@@ -166,7 +166,7 @@
 },
 {
 "season":2027,
-"war":1.9
+"war":1.8
 }
 ]
 },
@@ -174,7 +174,7 @@
 "id":"3134932",
 "name":"John Konchar",
 "season":2026,
-"similarity":15,
+"similarity":13,
 "seasons":[
 {
 "season":2025,
@@ -190,7 +190,7 @@
 "id":"2991139",
 "name":"Kris Dunn",
 "season":2025,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2024,
@@ -206,7 +206,7 @@
 },
 {
 "season":2027,
-"war":1.1
+"war":1.4
 }
 ]
 },
@@ -214,7 +214,7 @@
 "id":"2991350",
 "name":"Alex Caruso",
 "season":2025,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2024,
@@ -238,7 +238,7 @@
 "id":"4278052",
 "name":"Chuma Okeke",
 "season":2022,
-"similarity":10,
+"similarity":8,
 "seasons":[
 {
 "season":2021,
@@ -266,7 +266,7 @@
 "id":"4278402",
 "name":"Jordan Goodwin",
 "season":2026,
-"similarity":9,
+"similarity":7,
 "seasons":[
 {
 "season":2025,
@@ -278,7 +278,7 @@
 },
 {
 "season":2027,
-"war":1.9
+"war":2.0
 }
 ]
 }

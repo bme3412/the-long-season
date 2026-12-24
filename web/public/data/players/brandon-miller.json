@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
+"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
-"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
+"run_id":"2026-12-24__36bda10f84__6a2507ece9",
+"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
 },
 "player":{
 "id":"4433287",
@@ -58,9 +58,9 @@
 "impact_season":-1.3,
 "war":0.6,
 "proj_war":[
--0.8,
+-0.7,
 1.5,
-4.1
+4.2
 ],
 "proj_gp":[
 50,
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6341,
+"p65":0.6209,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0038,
-"team_3":0.0093,
-"any":0.0133
+"team_1":0.0001,
+"team_2":0.0033,
+"team_3":0.0088,
+"any":0.0122
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0071,
-"team_2":0.0118,
-"any":0.0189
+"team_1":0.0057,
+"team_2":0.0109,
+"any":0.0166
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,7 +100,7 @@
 "team_1":0.0458,
 "any":0.0458
 },
-"mip":0.0005
+"mip":0.0004
 },
 "stocks100":2.5,
 "team_drtg":113.0,
@@ -149,7 +149,7 @@
 "id":"4397885",
 "name":"Dalano Banton",
 "season":2024,
-"similarity":66,
+"similarity":64,
 "seasons":[
 {
 "season":2023,
@@ -173,7 +173,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2020,
-"similarity":47,
+"similarity":44,
 "seasons":[
 {
 "season":2019,
@@ -205,7 +205,7 @@
 "id":"4278039",
 "name":"Nickeil Alexander-Walker",
 "season":2022,
-"similarity":39,
+"similarity":36,
 "seasons":[
 {
 "season":2021,
@@ -237,7 +237,7 @@
 "id":"2990962",
 "name":"Taurean Prince",
 "season":2018,
-"similarity":38,
+"similarity":35,
 "seasons":[
 {
 "season":2017,
@@ -269,7 +269,7 @@
 "id":"2991043",
 "name":"Caris LeVert",
 "season":2020,
-"similarity":37,
+"similarity":34,
 "seasons":[
 {
 "season":2019,
@@ -301,7 +301,7 @@
 "id":"4437244",
 "name":"Jalen Green",
 "season":2025,
-"similarity":35,
+"similarity":33,
 "seasons":[
 {
 "season":2024,
@@ -317,7 +317,7 @@
 },
 {
 "season":2027,
-"war":-0.4
+"war":-0.6
 }
 ]
 }

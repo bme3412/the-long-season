@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
+"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
-"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
+"run_id":"2026-12-24__36bda10f84__6a2507ece9",
+"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
 },
 "player":{
 "id":"4432446",
@@ -58,16 +58,16 @@
 "impact_season":-1.2,
 "war":0.2,
 "proj_war":[
--0.9,
+-0.8,
 0.4,
 1.8
 ],
 "proj_gp":[
 46,
 64,
-76
+75
 ],
-"proj_ppg":5.6,
+"proj_ppg":5.5,
 "min":361,
 "games_left":52,
 "max_gp":61,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0004,
-"any":0.0004
+"team_1":0.0006,
+"any":0.0006
 },
 "mip":0.0
 },
@@ -110,12 +110,12 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":45,
+"ts":46,
 "usage100":32,
 "ft_pct":16,
 "fg3a_rate":34,
 "fta_rate":68,
-"ast100":15,
+"ast100":16,
 "tov100":12,
 "dreb100":88,
 "oreb100":84,
@@ -155,7 +155,7 @@
 "id":"4397136",
 "name":"Saddiq Bey",
 "season":2024,
-"similarity":59,
+"similarity":57,
 "seasons":[
 {
 "season":2023,
@@ -171,7 +171,7 @@
 },
 {
 "season":2027,
-"war":2.1
+"war":2.3
 }
 ]
 },
@@ -179,7 +179,7 @@
 "id":"4278031",
 "name":"Oshae Brissett",
 "season":2022,
-"similarity":51,
+"similarity":48,
 "seasons":[
 {
 "season":2021,
@@ -207,7 +207,7 @@
 "id":"3032978",
 "name":"Dario Saric",
 "season":2019,
-"similarity":44,
+"similarity":41,
 "seasons":[
 {
 "season":2018,
@@ -235,7 +235,7 @@
 "id":"3907823",
 "name":"Terance Mann",
 "season":2022,
-"similarity":44,
+"similarity":41,
 "seasons":[
 {
 "season":2021,
@@ -267,7 +267,7 @@
 "id":"4395723",
 "name":"Keldon Johnson",
 "season":2025,
-"similarity":43,
+"similarity":40,
 "seasons":[
 {
 "season":2024,
@@ -291,7 +291,7 @@
 "id":"6578",
 "name":"Harrison Barnes",
 "season":2015,
-"similarity":39,
+"similarity":37,
 "seasons":[
 {
 "season":2015,

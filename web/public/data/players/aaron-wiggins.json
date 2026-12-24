@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T03:15:44.934624+00:00",
+"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__b6a1bbdb2a__6a2507ece9",
-"team_run":"2026-12-24T0313Z__35717c1b60__8d38fdd9d5"
+"run_id":"2026-12-24__36bda10f84__6a2507ece9",
+"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
 },
 "player":{
 "id":"4397183",
@@ -73,7 +73,7 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.2907,
+"p65":0.2881,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-10"
@@ -81,16 +81,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0008,
-"team_3":0.0019,
-"any":0.0027
+"team_1":0.0001,
+"team_2":0.0005,
+"team_3":0.0014,
+"any":0.002
 },
 "dpoy":0.0001,
 "all_def":{
-"team_1":0.002,
-"team_2":0.004,
-"any":0.006
+"team_1":0.0019,
+"team_2":0.003,
+"any":0.0049
 },
 "roy":0.0,
 "all_rookie":{
@@ -98,12 +98,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0129,
+"smoy":0.0118,
 "all_star":{
-"team_1":0.0078,
-"any":0.0078
+"team_1":0.0066,
+"any":0.0066
 },
-"mip":0.0006
+"mip":0.0008
 },
 "stocks100":2.2,
 "team_drtg":108.6,
@@ -113,16 +113,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":38,
-"usage100":74,
+"ts":37,
+"usage100":73,
 "ft_pct":23,
 "fg3a_rate":72,
 "fta_rate":4,
 "ast100":43,
-"tov100":57,
-"dreb100":36,
-"oreb100":11,
-"blk100":29,
+"tov100":56,
+"dreb100":37,
+"oreb100":12,
+"blk100":30,
 "stl100":59
 },
 "team_name":"Hawks",
@@ -164,7 +164,7 @@
 "id":"2990984",
 "name":"Buddy Hield",
 "season":2022,
-"similarity":70,
+"similarity":68,
 "seasons":[
 {
 "season":2021,
@@ -196,7 +196,7 @@
 "id":"4277890",
 "name":"Lonnie Walker IV",
 "season":2024,
-"similarity":65,
+"similarity":63,
 "seasons":[
 {
 "season":2023,
@@ -216,7 +216,7 @@
 "id":"6588",
 "name":"Evan Fournier",
 "season":2022,
-"similarity":62,
+"similarity":60,
 "seasons":[
 {
 "season":2021,
@@ -240,7 +240,7 @@
 "id":"6628",
 "name":"Dion Waiters",
 "season":2019,
-"similarity":59,
+"similarity":57,
 "seasons":[
 {
 "season":2018,
@@ -260,7 +260,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2022,
-"similarity":57,
+"similarity":54,
 "seasons":[
 {
 "season":2021,
@@ -292,7 +292,7 @@
 "id":"3056247",
 "name":"Kendrick Nunn",
 "season":2021,
-"similarity":57,
+"similarity":54,
 "seasons":[
 {
 "season":2020,
