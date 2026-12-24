@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
+"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__36bda10f84__6a2507ece9",
-"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
+"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
+"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"3134907",
@@ -63,7 +63,7 @@
 1.4
 ],
 "proj_gp":[
-47,
+48,
 68,
 75
 ],
@@ -73,7 +73,7 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.5039,
+"p65":0.5141,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -85,9 +85,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0006,
-"team_2":0.0012,
-"any":0.0018
+"team_1":0.0005,
+"team_2":0.0009,
+"any":0.0014
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,7 +100,7 @@
 "team_1":0.0015,
 "any":0.0015
 },
-"mip":0.0
+"mip":0.0005
 },
 "stocks100":2.0,
 "team_drtg":118.5,
@@ -185,7 +185,7 @@
 "id":"6461",
 "name":"Markieff Morris",
 "season":2020,
-"similarity":68,
+"similarity":70,
 "seasons":[
 {
 "season":2019,
@@ -217,7 +217,7 @@
 "id":"4249",
 "name":"Gordon Hayward",
 "season":2022,
-"similarity":53,
+"similarity":56,
 "seasons":[
 {
 "season":2021,
@@ -241,7 +241,7 @@
 "id":"3999",
 "name":"James Johnson",
 "season":2019,
-"similarity":52,
+"similarity":55,
 "seasons":[
 {
 "season":2018,
@@ -273,7 +273,7 @@
 "id":"6619",
 "name":"Terrence Ross",
 "season":2021,
-"similarity":50,
+"similarity":52,
 "seasons":[
 {
 "season":2020,
@@ -297,7 +297,7 @@
 "id":"3209",
 "name":"Jeff Green",
 "season":2017,
-"similarity":50,
+"similarity":52,
 "seasons":[
 {
 "season":2016,
@@ -329,7 +329,7 @@
 "id":"6579",
 "name":"Will Barton",
 "season":2021,
-"similarity":50,
+"similarity":52,
 "seasons":[
 {
 "season":2020,

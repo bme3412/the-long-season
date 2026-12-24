@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
+"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__36bda10f84__6a2507ece9",
-"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
+"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
+"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"4251",
@@ -58,8 +58,8 @@
 "impact_season":2.3,
 "war":1.7,
 "proj_war":[
-2.0,
-4.5,
+1.9,
+4.4,
 7.6
 ],
 "proj_gp":[
@@ -73,21 +73,21 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.6018,
+"p65":0.5929,
 "injury":null,
 "awards":{
-"mvp":0.0029,
+"mvp":0.0011,
 "all_nba":{
-"team_1":0.0203,
-"team_2":0.0866,
-"team_3":0.125,
-"any":0.2319
+"team_1":0.014,
+"team_2":0.083,
+"team_3":0.1253,
+"any":0.2223
 },
-"dpoy":0.0078,
+"dpoy":0.0062,
 "all_def":{
-"team_1":0.0709,
-"team_2":0.109,
-"any":0.1799
+"team_1":0.0627,
+"team_2":0.1071,
+"any":0.1698
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.309,
-"any":0.309
+"team_1":0.3022,
+"any":0.3022
 },
-"mip":0.0034
+"mip":0.0022
 },
 "stocks100":3.4,
 "team_drtg":105.4,
@@ -113,10 +113,10 @@
 "ts":45,
 "usage100":90,
 "ft_pct":64,
-"fg3a_rate":60,
+"fg3a_rate":61,
 "fta_rate":24,
 "ast100":66,
-"tov100":87,
+"tov100":88,
 "dreb100":60,
 "oreb100":20,
 "blk100":22,
@@ -203,7 +203,7 @@
 "id":"272",
 "name":"Manu Ginobili",
 "season":2016,
-"similarity":36,
+"similarity":38,
 "seasons":[
 {
 "season":2015,
@@ -227,7 +227,7 @@
 "id":"6450",
 "name":"Kawhi Leonard",
 "season":2025,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2024,
@@ -251,7 +251,7 @@
 "id":"3995",
 "name":"Jrue Holiday",
 "season":2022,
-"similarity":5,
+"similarity":6,
 "seasons":[
 {
 "season":2021,
@@ -283,7 +283,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2022,
-"similarity":2,
+"similarity":3,
 "seasons":[
 {
 "season":2021,
@@ -315,7 +315,7 @@
 "id":"3134903",
 "name":"Gary Payton II",
 "season":2026,
-"similarity":2,
+"similarity":3,
 "seasons":[
 {
 "season":2025,
@@ -327,7 +327,7 @@
 },
 {
 "season":2027,
-"war":-0.1
+"war":-0.2
 }
 ]
 },
@@ -335,7 +335,7 @@
 "id":"3135045",
 "name":"Grayson Allen",
 "season":2026,
-"similarity":2,
+"similarity":3,
 "seasons":[
 {
 "season":2025,

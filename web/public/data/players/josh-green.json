@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
+"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__36bda10f84__6a2507ece9",
-"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
+"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
+"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"4432811",
@@ -58,9 +58,9 @@
 "impact_season":-4.1,
 "war":-0.2,
 "proj_war":[
--2.1,
+-2.0,
 -0.4,
-0.9
+0.8
 ],
 "proj_gp":[
 31,
@@ -113,7 +113,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":25,
+"ts":24,
 "usage100":1,
 "ft_pct":17,
 "fg3a_rate":75,
@@ -170,7 +170,7 @@
 "id":"6617",
 "name":"Austin Rivers",
 "season":2019,
-"similarity":54,
+"similarity":57,
 "seasons":[
 {
 "season":2018,
@@ -202,7 +202,7 @@
 "id":"3913220",
 "name":"DaQuan Jeffries",
 "season":2025,
-"similarity":51,
+"similarity":54,
 "seasons":[
 {
 "season":2024,
@@ -222,7 +222,7 @@
 "id":"6485",
 "name":"Lance Thomas",
 "season":2018,
-"similarity":44,
+"similarity":47,
 "seasons":[
 {
 "season":2017,
@@ -246,7 +246,7 @@
 "id":"4277843",
 "name":"Gary Trent Jr.",
 "season":2026,
-"similarity":39,
+"similarity":42,
 "seasons":[
 {
 "season":2025,
@@ -266,7 +266,7 @@
 "id":"2528794",
 "name":"Joe Harris",
 "season":2017,
-"similarity":36,
+"similarity":39,
 "seasons":[
 {
 "season":2016,
@@ -298,7 +298,7 @@
 "id":"2999547",
 "name":"Gary Harris",
 "season":2021,
-"similarity":36,
+"similarity":39,
 "seasons":[
 {
 "season":2020,

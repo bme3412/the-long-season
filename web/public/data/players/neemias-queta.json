@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
+"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__36bda10f84__6a2507ece9",
-"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
+"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
+"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"4397424",
@@ -73,21 +73,21 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.1205,
+"p65":0.1212,
 "injury":null,
 "awards":{
 "mvp":0.0001,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0008,
-"team_3":0.0014,
-"any":0.0023
+"team_1":0.0002,
+"team_2":0.0003,
+"team_3":0.0013,
+"any":0.0018
 },
-"dpoy":0.0005,
+"dpoy":0.001,
 "all_def":{
 "team_1":0.0026,
-"team_2":0.0047,
-"any":0.0073
+"team_2":0.0048,
+"any":0.0074
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0155,
-"any":0.0155
+"team_1":0.0134,
+"any":0.0134
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":3.1,
 "team_drtg":105.4,
@@ -116,7 +116,7 @@
 "fg3a_rate":9,
 "fta_rate":85,
 "ast100":51,
-"tov100":82,
+"tov100":83,
 "dreb100":90,
 "oreb100":95,
 "blk100":91,
@@ -161,7 +161,7 @@
 "id":"4017837",
 "name":"Ivica Zubac",
 "season":2022,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2021,
@@ -193,7 +193,7 @@
 "id":"3134908",
 "name":"Jakob Poeltl",
 "season":2024,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2023,
@@ -221,7 +221,7 @@
 "id":"3102530",
 "name":"Jusuf Nurkic",
 "season":2023,
-"similarity":25,
+"similarity":28,
 "seasons":[
 {
 "season":2022,
@@ -253,7 +253,7 @@
 "id":"4298",
 "name":"Timofey Mozgov",
 "season":2015,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2015,
@@ -277,7 +277,7 @@
 "id":"6477",
 "name":"Jonas Valanciunas",
 "season":2022,
-"similarity":24,
+"similarity":26,
 "seasons":[
 {
 "season":2021,
@@ -309,7 +309,7 @@
 "id":"3914285",
 "name":"Drew Eubanks",
 "season":2022,
-"similarity":24,
+"similarity":26,
 "seasons":[
 {
 "season":2021,

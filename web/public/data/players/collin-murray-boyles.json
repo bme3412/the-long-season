@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
+"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__36bda10f84__6a2507ece9",
-"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
+"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
+"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"5093267",
@@ -73,21 +73,21 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.0789,
+"p65":0.0778,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
-"team_3":0.0,
-"any":0.0
+"team_2":0.0001,
+"team_3":0.0003,
+"any":0.0004
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0071,
-"team_2":0.0105,
-"any":0.0176
+"team_1":0.0046,
+"team_2":0.0112,
+"any":0.0158
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0012,
+"smoy":0.001,
 "all_star":{
-"team_1":0.0044,
-"any":0.0044
+"team_1":0.0046,
+"any":0.0046
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":6.1,
 "team_drtg":113.6,
@@ -137,7 +137,7 @@
 "id":"4684742",
 "name":"Ausar Thompson",
 "season":2025,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2024,
@@ -161,7 +161,7 @@
 "id":"2991280",
 "name":"Nerlens Noel",
 "season":2016,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2015,
@@ -193,7 +193,7 @@
 "id":"4684740",
 "name":"Amen Thompson",
 "season":2024,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2024,
@@ -217,7 +217,7 @@
 "id":"2993874",
 "name":"Kyle Anderson",
 "season":2018,
-"similarity":7,
+"similarity":8,
 "seasons":[
 {
 "season":2017,
@@ -249,7 +249,7 @@
 "id":"4278077",
 "name":"Jarred Vanderbilt",
 "season":2021,
-"similarity":6,
+"similarity":7,
 "seasons":[
 {
 "season":2020,
@@ -281,7 +281,7 @@
 "id":"5104155",
 "name":"Bilal Coulibaly",
 "season":2026,
-"similarity":5,
+"similarity":7,
 "seasons":[
 {
 "season":2025,

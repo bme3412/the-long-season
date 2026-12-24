@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
+"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__36bda10f84__6a2507ece9",
-"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
+"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
+"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"4222252",
@@ -58,8 +58,8 @@
 "impact_season":0.1,
 "war":1.2,
 "proj_war":[
-0.9,
-2.9,
+0.8,
+3.0,
 5.7
 ],
 "proj_gp":[
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.5571,
+"p65":0.5641,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0007,
-"team_3":0.0017,
-"any":0.0026
+"team_1":0.0001,
+"team_2":0.0008,
+"team_3":0.0018,
+"any":0.0027
 },
 "dpoy":0.0001,
 "all_def":{
-"team_1":0.0057,
-"team_2":0.0079,
-"any":0.0136
+"team_1":0.0049,
+"team_2":0.0095,
+"any":0.0144
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0125,
-"any":0.0125
+"team_1":0.0131,
+"any":0.0131
 },
-"mip":0.0
+"mip":0.0002
 },
 "stocks100":2.5,
 "team_drtg":111.5,
@@ -112,11 +112,11 @@
 "percentiles":{
 "ts":59,
 "usage100":19,
-"ft_pct":21,
+"ft_pct":20,
 "fg3a_rate":7,
 "fta_rate":30,
 "ast100":73,
-"tov100":71,
+"tov100":72,
 "dreb100":98,
 "oreb100":91,
 "blk100":62,
@@ -179,7 +179,7 @@
 "id":"3444",
 "name":"Kosta Koufos",
 "season":2018,
-"similarity":27,
+"similarity":29,
 "seasons":[
 {
 "season":2017,
@@ -199,7 +199,7 @@
 "id":"4270",
 "name":"Trevor Booker",
 "season":2017,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2016,
@@ -219,7 +219,7 @@
 "id":"4257",
 "name":"Derrick Favors",
 "season":2020,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2019,
@@ -243,7 +243,7 @@
 "id":"2579258",
 "name":"Cody Zeller",
 "season":2021,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2020,
@@ -271,7 +271,7 @@
 "id":"6474",
 "name":"Tristan Thompson",
 "season":2019,
-"similarity":14,
+"similarity":17,
 "seasons":[
 {
 "season":2018,
@@ -299,7 +299,7 @@
 "id":"4278129",
 "name":"Deandre Ayton",
 "season":2025,
-"similarity":14,
+"similarity":17,
 "seasons":[
 {
 "season":2024,

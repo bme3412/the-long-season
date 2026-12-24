@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
+"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__36bda10f84__6a2507ece9",
-"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
+"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
+"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"5241364",
@@ -63,8 +63,8 @@
 4.7
 ],
 "proj_gp":[
-60,
-78,
+61,
+77,
 82
 ],
 "proj_ppg":8.8,
@@ -73,7 +73,7 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.0004,
+"p65":0.0007,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0078,
+"roy":0.0064,
 "all_rookie":{
-"team_1":0.2596,
-"team_2":0.4038,
-"any":0.6634
+"team_1":0.2617,
+"team_2":0.4044,
+"any":0.6661
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0093,
-"any":0.0093
+"team_1":0.011,
+"any":0.011
 },
 "mip":0.0
 },
@@ -110,8 +110,8 @@
 "rookie":true,
 "returning":false,
 "percentiles":{
-"ts":82,
-"usage100":28,
+"ts":81,
+"usage100":27,
 "ft_pct":83,
 "fg3a_rate":87,
 "fta_rate":12,
@@ -130,7 +130,7 @@
 "id":"4395702",
 "name":"Isaiah Joe",
 "season":2023,
-"similarity":68,
+"similarity":70,
 "seasons":[
 {
 "season":2022,
@@ -162,7 +162,7 @@
 "id":"4431823",
 "name":"Miles McBride",
 "season":2024,
-"similarity":64,
+"similarity":66,
 "seasons":[
 {
 "season":2023,
@@ -190,7 +190,7 @@
 "id":"4066372",
 "name":"Kevin Huerter",
 "season":2023,
-"similarity":44,
+"similarity":46,
 "seasons":[
 {
 "season":2022,
@@ -222,7 +222,7 @@
 "id":"3907822",
 "name":"Malik Beasley",
 "season":2019,
-"similarity":37,
+"similarity":40,
 "seasons":[
 {
 "season":2018,
@@ -254,7 +254,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2022,
-"similarity":36,
+"similarity":38,
 "seasons":[
 {
 "season":2021,
@@ -286,7 +286,7 @@
 "id":"4397688",
 "name":"Trey Murphy III",
 "season":2023,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2022,

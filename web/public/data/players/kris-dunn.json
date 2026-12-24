@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
+"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__36bda10f84__6a2507ece9",
-"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
+"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
+"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"2991139",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 59,
-77,
+78,
 82
 ],
 "proj_ppg":6.6,
@@ -73,21 +73,21 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.1236,
+"p65":0.1308,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
-"team_3":0.0001,
-"any":0.0001
+"team_2":0.0002,
+"team_3":0.0,
+"any":0.0002
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0015,
-"team_2":0.0046,
-"any":0.0061
+"team_1":0.0017,
+"team_2":0.0034,
+"any":0.0051
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,17 +95,17 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0,
+"smoy":0.0003,
 "all_star":{
-"team_1":0.0042,
-"any":0.0042
+"team_1":0.0054,
+"any":0.0054
 },
-"mip":0.0
+"mip":0.0002
 },
 "stocks100":4.8,
 "team_drtg":113.2,
 "d_ppg":-1.1,
-"d_impact":2.0,
+"d_impact":1.9,
 "bench_share":0.54,
 "rookie":false,
 "returning":true,
@@ -185,7 +185,7 @@
 "id":"2991350",
 "name":"Alex Caruso",
 "season":2026,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2025,
@@ -205,7 +205,7 @@
 "id":"4066993",
 "name":"Dru Smith",
 "season":2026,
-"similarity":27,
+"similarity":29,
 "seasons":[
 {
 "season":2025,
@@ -225,7 +225,7 @@
 "id":"2807",
 "name":"Ronnie Price",
 "season":2016,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2015,
@@ -245,7 +245,7 @@
 "id":"3064447",
 "name":"Delon Wright",
 "season":2022,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2021,
@@ -273,7 +273,7 @@
 "id":"3134932",
 "name":"John Konchar",
 "season":2026,
-"similarity":12,
+"similarity":14,
 "seasons":[
 {
 "season":2025,
@@ -289,7 +289,7 @@
 "id":"2367",
 "name":"Tony Allen",
 "season":2015,
-"similarity":10,
+"similarity":12,
 "seasons":[
 {
 "season":2015,

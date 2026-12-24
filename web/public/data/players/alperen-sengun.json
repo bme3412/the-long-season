@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
+"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__36bda10f84__6a2507ece9",
-"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
+"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
+"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"4871144",
@@ -60,7 +60,7 @@
 "proj_war":[
 4.0,
 6.9,
-10.1
+10.2
 ],
 "proj_gp":[
 50,
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.6489,
+"p65":0.6438,
 "injury":null,
 "awards":{
-"mvp":0.01,
+"mvp":0.0109,
 "all_nba":{
-"team_1":0.1031,
-"team_2":0.241,
-"team_3":0.1592,
-"any":0.5033
+"team_1":0.1016,
+"team_2":0.2337,
+"team_3":0.1641,
+"any":0.4994
 },
-"dpoy":0.0005,
+"dpoy":0.0009,
 "all_def":{
-"team_1":0.0207,
-"team_2":0.0348,
-"any":0.0555
+"team_1":0.0205,
+"team_2":0.0384,
+"any":0.0589
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.7723,
-"any":0.7723
+"team_1":0.7782,
+"any":0.7782
 },
-"mip":0.0221
+"mip":0.0259
 },
 "stocks100":2.4,
 "team_drtg":110.0,
@@ -111,8 +111,8 @@
 "returning":true,
 "percentiles":{
 "ts":84,
-"usage100":88,
-"ft_pct":30,
+"usage100":89,
+"ft_pct":29,
 "fg3a_rate":12,
 "fta_rate":84,
 "ast100":95,
@@ -120,7 +120,7 @@
 "dreb100":82,
 "oreb100":86,
 "blk100":66,
-"stl100":29
+"stl100":28
 },
 "team_name":"Rockets",
 "team_color":"#CE1141",
@@ -161,7 +161,7 @@
 "id":"3112335",
 "name":"Nikola Jokic",
 "season":2020,
-"similarity":35,
+"similarity":38,
 "seasons":[
 {
 "season":2019,
@@ -193,7 +193,7 @@
 "id":"3032977",
 "name":"Giannis Antetokounmpo",
 "season":2021,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2020,
@@ -225,7 +225,7 @@
 "id":"3155942",
 "name":"Domantas Sabonis",
 "season":2023,
-"similarity":18,
+"similarity":21,
 "seasons":[
 {
 "season":2022,
@@ -257,7 +257,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2020,
-"similarity":15,
+"similarity":18,
 "seasons":[
 {
 "season":2019,
@@ -289,7 +289,7 @@
 "id":"4065648",
 "name":"Jayson Tatum",
 "season":2024,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2023,
@@ -317,7 +317,7 @@
 "id":"4701230",
 "name":"Jalen Johnson",
 "season":2026,
-"similarity":12,
+"similarity":14,
 "seasons":[
 {
 "season":2025,

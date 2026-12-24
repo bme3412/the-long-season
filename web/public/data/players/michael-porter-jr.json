@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
+"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__36bda10f84__6a2507ece9",
-"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
+"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
+"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"4278104",
@@ -58,7 +58,7 @@
 "impact_season":1.6,
 "war":2.0,
 "proj_war":[
-2.2,
+2.1,
 4.6,
 7.6
 ],
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.7062,
+"p65":0.7093,
 "injury":null,
 "awards":{
 "mvp":0.0001,
 "all_nba":{
 "team_1":0.0011,
-"team_2":0.0053,
-"team_3":0.0123,
-"any":0.0187
+"team_2":0.0051,
+"team_3":0.0126,
+"any":0.0188
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0038,
-"team_2":0.0101,
-"any":0.0139
+"team_1":0.0037,
+"team_2":0.0079,
+"any":0.0116
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0622,
-"any":0.0622
+"team_1":0.0628,
+"any":0.0628
 },
-"mip":0.0001
+"mip":0.0003
 },
 "stocks100":2.0,
 "team_drtg":115.0,
@@ -112,7 +112,7 @@
 "percentiles":{
 "ts":60,
 "usage100":78,
-"ft_pct":48,
+"ft_pct":47,
 "fg3a_rate":72,
 "fta_rate":56,
 "ast100":18,
@@ -120,7 +120,7 @@
 "dreb100":85,
 "oreb100":24,
 "blk100":30,
-"stl100":44
+"stl100":45
 },
 "team_name":"Pelicans",
 "team_color":"#0C2340",
@@ -173,7 +173,7 @@
 "id":"4066336",
 "name":"Lauri Markkanen",
 "season":2025,
-"similarity":48,
+"similarity":50,
 "seasons":[
 {
 "season":2024,
@@ -197,7 +197,7 @@
 "id":"4385",
 "name":"Mirza Teletovic",
 "season":2016,
-"similarity":46,
+"similarity":48,
 "seasons":[
 {
 "season":2015,
@@ -221,7 +221,7 @@
 "id":"6466",
 "name":"Chandler Parsons",
 "season":2016,
-"similarity":46,
+"similarity":48,
 "seasons":[
 {
 "season":2015,
@@ -253,7 +253,7 @@
 "id":"2489663",
 "name":"Kelly Olynyk",
 "season":2020,
-"similarity":41,
+"similarity":44,
 "seasons":[
 {
 "season":2019,
@@ -285,7 +285,7 @@
 "id":"3554",
 "name":"Omri Casspi",
 "season":2016,
-"similarity":40,
+"similarity":43,
 "seasons":[
 {
 "season":2015,
@@ -313,7 +313,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2025,
-"similarity":40,
+"similarity":43,
 "seasons":[
 {
 "season":2024,

@@ -111,16 +111,16 @@
 "war":1.0
 },
 {
-"id":"3936099",
-"slug":"derrick-jones-jr",
-"name":"Derrick Jones Jr.",
-"jersey":"24",
+"id":"4431767",
+"slug":"christian-braun",
+"name":"Christian Braun",
+"jersey":"0",
 "team_color":"#0E2240",
 "country":"USA",
 "country_code":"us",
-"ppg":10.9,
-"impact":-0.1,
-"war":0.9
+"ppg":12.3,
+"impact":-0.5,
+"war":0.8
 }
 ],
 "OKC":[
@@ -135,18 +135,6 @@
 "ppg":30.5,
 "impact":5.9,
 "war":4.8
-},
-{
-"id":"3133626",
-"slug":"kenrich-williams",
-"name":"Kenrich Williams",
-"jersey":"34",
-"team_color":"#007AC1",
-"country":"USA",
-"country_code":"us",
-"ppg":8.9,
-"impact":1.0,
-"war":1.2
 },
 {
 "id":"2991350",
@@ -170,6 +158,18 @@
 "country_code":"us",
 "ppg":8.6,
 "impact":0.7,
+"war":1.2
+},
+{
+"id":"3133626",
+"slug":"kenrich-williams",
+"name":"Kenrich Williams",
+"jersey":"34",
+"team_color":"#007AC1",
+"country":"USA",
+"country_code":"us",
+"ppg":8.9,
+"impact":1.0,
 "war":1.2
 },
 {
@@ -223,18 +223,6 @@
 "war":1.8
 },
 {
-"id":"4066457",
-"slug":"austin-reaves",
-"name":"Austin Reaves",
-"jersey":"15",
-"team_color":"#552583",
-"country":"USA",
-"country_code":"us",
-"ppg":25.1,
-"impact":0.7,
-"war":1.4
-},
-{
 "id":"4278580",
 "slug":"sandro-mamukelashvili",
 "name":"Sandro Mamukelashvili",
@@ -244,6 +232,18 @@
 "country_code":"ge",
 "ppg":8.0,
 "impact":1.6,
+"war":1.4
+},
+{
+"id":"4066457",
+"slug":"austin-reaves",
+"name":"Austin Reaves",
+"jersey":"15",
+"team_color":"#552583",
+"country":"USA",
+"country_code":"us",
+"ppg":25.1,
+"impact":0.7,
 "war":1.4
 }
 ],
@@ -335,18 +335,6 @@
 "war":2.7
 },
 {
-"id":"4065804",
-"slug":"sam-hauser",
-"name":"Sam Hauser",
-"jersey":"30",
-"team_color":"#007A33",
-"country":"USA",
-"country_code":"us",
-"ppg":8.1,
-"impact":3.1,
-"war":1.9
-},
-{
 "id":"4066354",
 "slug":"payton-pritchard",
 "name":"Payton Pritchard",
@@ -356,6 +344,18 @@
 "country_code":"us",
 "ppg":13.6,
 "impact":2.1,
+"war":1.9
+},
+{
+"id":"4065804",
+"slug":"sam-hauser",
+"name":"Sam Hauser",
+"jersey":"30",
+"team_color":"#007A33",
+"country":"USA",
+"country_code":"us",
+"ppg":8.1,
+"impact":3.1,
 "war":1.9
 },
 {
@@ -681,66 +681,66 @@
 "war":1.8
 }
 ],
-"WAS":[
+"ATL":[
 {
-"id":"6583",
-"slug":"anthony-davis",
-"name":"Anthony Davis",
-"jersey":"23",
-"team_color":"#002B5C",
-"country":"USA",
-"country_code":"us",
-"ppg":24.3,
-"impact":3.4,
+"id":"4869342",
+"slug":"dyson-daniels",
+"name":"Dyson Daniels",
+"jersey":"5",
+"team_color":"#C8102E",
+"country":"Australia",
+"country_code":"au",
+"ppg":9.0,
+"impact":3.0,
 "war":2.9
 },
 {
-"id":"4277905",
-"slug":"trae-young",
-"name":"Trae Young",
-"jersey":"3",
-"team_color":"#002B5C",
+"id":"4431680",
+"slug":"onyeka-okongwu",
+"name":"Onyeka Okongwu",
+"jersey":"17",
+"team_color":"#C8102E",
 "country":"USA",
 "country_code":"us",
-"ppg":17.3,
-"impact":1.2,
+"ppg":14.9,
+"impact":1.9,
 "war":2.1
 },
 {
-"id":"5160992",
-"slug":"alex-sarr",
-"name":"Alex Sarr",
-"jersey":"20",
-"team_color":"#002B5C",
-"country":"France",
-"country_code":"fr",
-"ppg":10.4,
-"impact":-0.2,
-"war":0.9
+"id":"4278039",
+"slug":"nickeil-alexander-walker",
+"name":"Nickeil Alexander-Walker",
+"jersey":"7",
+"team_color":"#C8102E",
+"country":"Canada",
+"country_code":"ca",
+"ppg":20.8,
+"impact":0.7,
+"war":1.6
 },
 {
-"id":"4432907",
-"slug":"justin-champagnie",
-"name":"Justin Champagnie",
-"jersey":"9",
-"team_color":"#002B5C",
+"id":"4701230",
+"slug":"jalen-johnson",
+"name":"Jalen Johnson",
+"jersey":"1",
+"team_color":"#C8102E",
 "country":"USA",
 "country_code":"us",
-"ppg":7.2,
-"impact":1.3,
-"war":0.2
+"ppg":19.7,
+"impact":0.3,
+"war":1.0
 },
 {
-"id":"2581184",
-"slug":"anthony-gill",
-"name":"Anthony Gill",
-"jersey":"16",
-"team_color":"#002B5C",
+"id":"4397183",
+"slug":"aaron-wiggins",
+"name":"Aaron Wiggins",
+"jersey":"2",
+"team_color":"#C8102E",
 "country":"USA",
 "country_code":"us",
-"ppg":1.1,
-"impact":-2.5,
-"war":-0.0
+"ppg":13.7,
+"impact":-0.5,
+"war":0.6
 }
 ],
 "CLE":[
@@ -805,66 +805,66 @@
 "war":1.3
 }
 ],
-"ATL":[
+"WAS":[
 {
-"id":"4869342",
-"slug":"dyson-daniels",
-"name":"Dyson Daniels",
-"jersey":"5",
-"team_color":"#C8102E",
-"country":"Australia",
-"country_code":"au",
-"ppg":9.0,
-"impact":3.0,
+"id":"6583",
+"slug":"anthony-davis",
+"name":"Anthony Davis",
+"jersey":"23",
+"team_color":"#002B5C",
+"country":"USA",
+"country_code":"us",
+"ppg":24.3,
+"impact":3.4,
 "war":2.9
 },
 {
-"id":"4431680",
-"slug":"onyeka-okongwu",
-"name":"Onyeka Okongwu",
-"jersey":"17",
-"team_color":"#C8102E",
+"id":"4277905",
+"slug":"trae-young",
+"name":"Trae Young",
+"jersey":"3",
+"team_color":"#002B5C",
 "country":"USA",
 "country_code":"us",
-"ppg":14.9,
-"impact":1.9,
+"ppg":17.3,
+"impact":1.2,
 "war":2.1
 },
 {
-"id":"4278039",
-"slug":"nickeil-alexander-walker",
-"name":"Nickeil Alexander-Walker",
-"jersey":"7",
-"team_color":"#C8102E",
-"country":"Canada",
-"country_code":"ca",
-"ppg":20.8,
-"impact":0.7,
-"war":1.6
+"id":"5160992",
+"slug":"alex-sarr",
+"name":"Alex Sarr",
+"jersey":"20",
+"team_color":"#002B5C",
+"country":"France",
+"country_code":"fr",
+"ppg":10.4,
+"impact":-0.2,
+"war":0.9
 },
 {
-"id":"4701230",
-"slug":"jalen-johnson",
-"name":"Jalen Johnson",
-"jersey":"1",
-"team_color":"#C8102E",
+"id":"4432907",
+"slug":"justin-champagnie",
+"name":"Justin Champagnie",
+"jersey":"9",
+"team_color":"#002B5C",
 "country":"USA",
 "country_code":"us",
-"ppg":19.7,
-"impact":0.3,
-"war":1.0
+"ppg":7.2,
+"impact":1.3,
+"war":0.2
 },
 {
-"id":"4397183",
-"slug":"aaron-wiggins",
-"name":"Aaron Wiggins",
-"jersey":"2",
-"team_color":"#C8102E",
-"country":"USA",
-"country_code":"us",
-"ppg":13.7,
-"impact":-0.5,
-"war":0.6
+"id":"4278129",
+"slug":"deandre-ayton",
+"name":"Deandre Ayton",
+"jersey":"8",
+"team_color":"#002B5C",
+"country":"Bahamas",
+"country_code":"bs",
+"ppg":3.7,
+"impact":-1.8,
+"war":0.0
 }
 ],
 "NYK":[
@@ -927,6 +927,68 @@
 "ppg":16.1,
 "impact":0.5,
 "war":1.2
+}
+],
+"GSW":[
+{
+"id":"3975",
+"slug":"stephen-curry",
+"name":"Stephen Curry",
+"jersey":"30",
+"team_color":"#1D428A",
+"country":"USA",
+"country_code":"us",
+"ppg":29.1,
+"impact":7.1,
+"war":2.7
+},
+{
+"id":"4709138",
+"slug":"brandin-podziemski",
+"name":"Brandin Podziemski",
+"jersey":"2",
+"team_color":"#1D428A",
+"country":"USA",
+"country_code":"us",
+"ppg":17.3,
+"impact":1.5,
+"war":2.0
+},
+{
+"id":"3213",
+"slug":"al-horford",
+"name":"Al Horford",
+"jersey":"20",
+"team_color":"#1D428A",
+"country":"Dominican Republic",
+"country_code":"do",
+"ppg":4.0,
+"impact":1.4,
+"war":0.9
+},
+{
+"id":"4066436",
+"slug":"de-anthony-melton",
+"name":"De'Anthony Melton",
+"jersey":"8",
+"team_color":"#1D428A",
+"country":"USA",
+"country_code":"us",
+"ppg":10.0,
+"impact":0.1,
+"war":0.7
+},
+{
+"id":"4397886",
+"slug":"charles-bassey",
+"name":"Charles Bassey",
+"jersey":"28",
+"team_color":"#1D428A",
+"country":"Nigeria",
+"country_code":"ng",
+"ppg":9.7,
+"impact":-0.4,
+"war":0.5
 }
 ],
 "POR":[
@@ -1053,130 +1115,6 @@
 "war":0.6
 }
 ],
-"GSW":[
-{
-"id":"3975",
-"slug":"stephen-curry",
-"name":"Stephen Curry",
-"jersey":"30",
-"team_color":"#1D428A",
-"country":"USA",
-"country_code":"us",
-"ppg":28.9,
-"impact":6.8,
-"war":2.4
-},
-{
-"id":"4709138",
-"slug":"brandin-podziemski",
-"name":"Brandin Podziemski",
-"jersey":"2",
-"team_color":"#1D428A",
-"country":"USA",
-"country_code":"us",
-"ppg":17.0,
-"impact":1.5,
-"war":1.9
-},
-{
-"id":"3213",
-"slug":"al-horford",
-"name":"Al Horford",
-"jersey":"20",
-"team_color":"#1D428A",
-"country":"Dominican Republic",
-"country_code":"do",
-"ppg":4.2,
-"impact":1.6,
-"war":0.9
-},
-{
-"id":"4066436",
-"slug":"de-anthony-melton",
-"name":"De'Anthony Melton",
-"jersey":"8",
-"team_color":"#1D428A",
-"country":"USA",
-"country_code":"us",
-"ppg":10.0,
-"impact":0.1,
-"war":0.7
-},
-{
-"id":"4397886",
-"slug":"charles-bassey",
-"name":"Charles Bassey",
-"jersey":"28",
-"team_color":"#1D428A",
-"country":"Nigeria",
-"country_code":"ng",
-"ppg":9.6,
-"impact":-0.5,
-"war":0.5
-}
-],
-"MIN":[
-{
-"id":"4432816",
-"slug":"lamelo-ball",
-"name":"LaMelo Ball",
-"jersey":"1",
-"team_color":"#0C2340",
-"country":"USA",
-"country_code":"us",
-"ppg":19.1,
-"impact":2.9,
-"war":2.1
-},
-{
-"id":"4592492",
-"slug":"bones-hyland",
-"name":"Bones Hyland",
-"jersey":"8",
-"team_color":"#0C2340",
-"country":"USA",
-"country_code":"us",
-"ppg":12.9,
-"impact":4.1,
-"war":2.0
-},
-{
-"id":"4397002",
-"slug":"ayo-dosunmu",
-"name":"Ayo Dosunmu",
-"jersey":"13",
-"team_color":"#0C2340",
-"country":"USA",
-"country_code":"us",
-"ppg":18.0,
-"impact":0.6,
-"war":1.6
-},
-{
-"id":"3032976",
-"slug":"rudy-gobert",
-"name":"Rudy Gobert",
-"jersey":"27",
-"team_color":"#0C2340",
-"country":"France",
-"country_code":"fr",
-"ppg":9.4,
-"impact":0.9,
-"war":1.6
-},
-{
-"id":"4431671",
-"slug":"jaden-mcdaniels",
-"name":"Jaden McDaniels",
-"jersey":"3",
-"team_color":"#0C2340",
-"country":"USA",
-"country_code":"us",
-"ppg":17.0,
-"impact":0.3,
-"war":1.5
-}
-],
 "NOP":[
 {
 "id":"4397136",
@@ -1239,6 +1177,68 @@
 "war":0.2
 }
 ],
+"MIN":[
+{
+"id":"4432816",
+"slug":"lamelo-ball",
+"name":"LaMelo Ball",
+"jersey":"1",
+"team_color":"#0C2340",
+"country":"USA",
+"country_code":"us",
+"ppg":19.1,
+"impact":2.9,
+"war":2.1
+},
+{
+"id":"4592492",
+"slug":"bones-hyland",
+"name":"Bones Hyland",
+"jersey":"8",
+"team_color":"#0C2340",
+"country":"USA",
+"country_code":"us",
+"ppg":12.9,
+"impact":4.1,
+"war":2.0
+},
+{
+"id":"3032976",
+"slug":"rudy-gobert",
+"name":"Rudy Gobert",
+"jersey":"27",
+"team_color":"#0C2340",
+"country":"France",
+"country_code":"fr",
+"ppg":9.4,
+"impact":0.9,
+"war":1.6
+},
+{
+"id":"4397002",
+"slug":"ayo-dosunmu",
+"name":"Ayo Dosunmu",
+"jersey":"13",
+"team_color":"#0C2340",
+"country":"USA",
+"country_code":"us",
+"ppg":18.0,
+"impact":0.6,
+"war":1.6
+},
+{
+"id":"4431671",
+"slug":"jaden-mcdaniels",
+"name":"Jaden McDaniels",
+"jersey":"3",
+"team_color":"#0C2340",
+"country":"USA",
+"country_code":"us",
+"ppg":17.0,
+"impact":0.3,
+"war":1.5
+}
+],
 "ORL":[
 {
 "id":"4066320",
@@ -1289,15 +1289,15 @@
 "war":0.9
 },
 {
-"id":"6478",
-"slug":"nikola-vucevic",
-"name":"Nikola Vucevic",
-"jersey":"9",
+"id":"4348700",
+"slug":"goga-bitadze",
+"name":"Goga Bitadze",
+"jersey":"35",
 "team_color":"#0077C0",
-"country":"USA",
-"country_code":"us",
-"ppg":5.2,
-"impact":1.5,
+"country":"Georgia",
+"country_code":"ge",
+"ppg":5.7,
+"impact":0.7,
 "war":0.8
 }
 ],
@@ -1315,15 +1315,15 @@
 "war":1.9
 },
 {
-"id":"4432166",
-"slug":"cade-cunningham",
-"name":"Cade Cunningham",
-"jersey":"2",
+"id":"4395702",
+"slug":"isaiah-joe",
+"name":"Isaiah Joe",
+"jersey":"17",
 "team_color":"#C8102E",
 "country":"USA",
 "country_code":"us",
-"ppg":24.2,
-"impact":2.6,
+"ppg":13.8,
+"impact":3.0,
 "war":1.5
 },
 {
@@ -1339,15 +1339,15 @@
 "war":1.5
 },
 {
-"id":"4395702",
-"slug":"isaiah-joe",
-"name":"Isaiah Joe",
-"jersey":"17",
+"id":"4432166",
+"slug":"cade-cunningham",
+"name":"Cade Cunningham",
+"jersey":"2",
 "team_color":"#C8102E",
 "country":"USA",
 "country_code":"us",
-"ppg":13.8,
-"impact":3.0,
+"ppg":24.2,
+"impact":2.6,
 "war":1.5
 },
 {
@@ -1389,18 +1389,6 @@
 "war":1.3
 },
 {
-"id":"4702177",
-"slug":"keon-ellis",
-"name":"Keon Ellis",
-"jersey":"1",
-"team_color":"#000000",
-"country":"USA",
-"country_code":"us",
-"ppg":4.5,
-"impact":-0.3,
-"war":0.5
-},
-{
 "id":"3150844",
 "slug":"moritz-wagner",
 "name":"Moritz Wagner",
@@ -1410,6 +1398,18 @@
 "country_code":"de",
 "ppg":8.6,
 "impact":0.3,
+"war":0.5
+},
+{
+"id":"4702177",
+"slug":"keon-ellis",
+"name":"Keon Ellis",
+"jersey":"1",
+"team_color":"#000000",
+"country":"USA",
+"country_code":"us",
+"ppg":4.5,
+"impact":-0.3,
 "war":0.5
 },
 {
@@ -1439,18 +1439,6 @@
 "war":1.7
 },
 {
-"id":"4278355",
-"slug":"obi-toppin",
-"name":"Obi Toppin",
-"jersey":"1",
-"team_color":"#002D62",
-"country":"USA",
-"country_code":"us",
-"ppg":11.8,
-"impact":1.7,
-"war":1.2
-},
-{
 "id":"4396993",
 "slug":"tyrese-haliburton",
 "name":"Tyrese Haliburton",
@@ -1460,6 +1448,18 @@
 "country_code":"us",
 "ppg":19.9,
 "impact":6.7,
+"war":1.2
+},
+{
+"id":"4278355",
+"slug":"obi-toppin",
+"name":"Obi Toppin",
+"jersey":"1",
+"team_color":"#002D62",
+"country":"USA",
+"country_code":"us",
+"ppg":11.8,
+"impact":1.7,
 "war":1.2
 },
 {
@@ -1485,6 +1485,68 @@
 "ppg":7.6,
 "impact":2.1,
 "war":0.6
+}
+],
+"MIL":[
+{
+"id":"5105623",
+"slug":"kel-el-ware",
+"name":"Kel'el Ware",
+"jersey":"9",
+"team_color":"#00471B",
+"country":"USA",
+"country_code":"us",
+"ppg":11.6,
+"impact":1.5,
+"war":1.6
+},
+{
+"id":"4395725",
+"slug":"tyler-herro",
+"name":"Tyler Herro",
+"jersey":"11",
+"team_color":"#00471B",
+"country":"USA",
+"country_code":"us",
+"ppg":20.9,
+"impact":-0.1,
+"war":1.0
+},
+{
+"id":"5082206",
+"slug":"brayden-burries",
+"name":"Brayden Burries",
+"jersey":"0",
+"team_color":"#00471B",
+"country":"USA",
+"country_code":"us",
+"ppg":12.3,
+"impact":-0.9,
+"war":0.5
+},
+{
+"id":"4591725",
+"slug":"ryan-rollins",
+"name":"Ryan Rollins",
+"jersey":"13",
+"team_color":"#00471B",
+"country":"USA",
+"country_code":"us",
+"ppg":12.9,
+"impact":-1.5,
+"war":0.2
+},
+{
+"id":"4397475",
+"slug":"aj-green",
+"name":"AJ Green",
+"jersey":"20",
+"team_color":"#00471B",
+"country":"USA",
+"country_code":"us",
+"ppg":6.9,
+"impact":-1.4,
+"war":0.2
 }
 ],
 "CHA":[
@@ -1525,18 +1587,6 @@
 "war":0.7
 },
 {
-"id":"4396971",
-"slug":"naz-reid",
-"name":"Naz Reid",
-"jersey":"0",
-"team_color":"#1D1160",
-"country":"USA",
-"country_code":"us",
-"ppg":17.2,
-"impact":-1.0,
-"war":0.6
-},
-{
 "id":"4433287",
 "slug":"brandon-miller",
 "name":"Brandon Miller",
@@ -1546,6 +1596,18 @@
 "country_code":"us",
 "ppg":19.5,
 "impact":-0.7,
+"war":0.6
+},
+{
+"id":"4396971",
+"slug":"naz-reid",
+"name":"Naz Reid",
+"jersey":"0",
+"team_color":"#1D1160",
+"country":"USA",
+"country_code":"us",
+"ppg":17.2,
+"impact":-1.0,
 "war":0.6
 }
 ],
@@ -1611,68 +1673,6 @@
 "war":0.7
 }
 ],
-"MIL":[
-{
-"id":"5105623",
-"slug":"kel-el-ware",
-"name":"Kel'el Ware",
-"jersey":"9",
-"team_color":"#00471B",
-"country":"USA",
-"country_code":"us",
-"ppg":11.6,
-"impact":1.5,
-"war":1.6
-},
-{
-"id":"4395725",
-"slug":"tyler-herro",
-"name":"Tyler Herro",
-"jersey":"11",
-"team_color":"#00471B",
-"country":"USA",
-"country_code":"us",
-"ppg":20.9,
-"impact":-0.1,
-"war":1.0
-},
-{
-"id":"5082206",
-"slug":"brayden-burries",
-"name":"Brayden Burries",
-"jersey":"0",
-"team_color":"#00471B",
-"country":"USA",
-"country_code":"us",
-"ppg":12.3,
-"impact":-0.9,
-"war":0.5
-},
-{
-"id":"3133628",
-"slug":"myles-turner",
-"name":"Myles Turner",
-"jersey":"3",
-"team_color":"#00471B",
-"country":"USA",
-"country_code":"us",
-"ppg":7.9,
-"impact":-1.2,
-"war":0.2
-},
-{
-"id":"4591725",
-"slug":"ryan-rollins",
-"name":"Ryan Rollins",
-"jersey":"13",
-"team_color":"#00471B",
-"country":"USA",
-"country_code":"us",
-"ppg":12.9,
-"impact":-1.5,
-"war":0.2
-}
-],
 "LAC":[
 {
 "id":"3448",
@@ -1682,21 +1682,9 @@
 "team_color":"#C8102E",
 "country":"USA",
 "country_code":"us",
-"ppg":13.0,
-"impact":0.9,
-"war":1.2
-},
-{
-"id":"3064290",
-"slug":"aaron-gordon",
-"name":"Aaron Gordon",
-"jersey":null,
-"team_color":"#C8102E",
-"country":"USA",
-"country_code":"us",
-"ppg":10.1,
-"impact":-0.6,
-"war":0.6
+"ppg":13.2,
+"impact":1.2,
+"war":1.4
 },
 {
 "id":"4065778",
@@ -1706,8 +1694,20 @@
 "team_color":"#C8102E",
 "country":"USA",
 "country_code":"us",
-"ppg":8.0,
-"impact":-0.5,
+"ppg":8.4,
+"impact":-0.4,
+"war":0.6
+},
+{
+"id":"3064290",
+"slug":"aaron-gordon",
+"name":"Aaron Gordon",
+"jersey":null,
+"team_color":"#C8102E",
+"country":"USA",
+"country_code":"us",
+"ppg":10.5,
+"impact":-0.7,
 "war":0.5
 },
 {
@@ -1720,7 +1720,7 @@
 "country_code":"us",
 "ppg":7.1,
 "impact":-0.6,
-"war":0.4
+"war":0.3
 },
 {
 "id":"4396907",
@@ -1730,8 +1730,8 @@
 "team_color":"#C8102E",
 "country":"USA",
 "country_code":"us",
-"ppg":19.5,
-"impact":-1.7,
+"ppg":18.9,
+"impact":-1.6,
 "war":0.2
 }
 ],
@@ -1761,18 +1761,6 @@
 "war":0.7
 },
 {
-"id":"4433627",
-"slug":"keyonte-george",
-"name":"Keyonte George",
-"jersey":"3",
-"team_color":"#002B5C",
-"country":"USA",
-"country_code":"us",
-"ppg":20.3,
-"impact":-1.2,
-"war":0.5
-},
-{
 "id":"5041955",
 "slug":"darryn-peterson",
 "name":"Darryn Peterson",
@@ -1782,6 +1770,18 @@
 "country_code":"us",
 "ppg":15.6,
 "impact":-1.1,
+"war":0.5
+},
+{
+"id":"4433627",
+"slug":"keyonte-george",
+"name":"Keyonte George",
+"jersey":"3",
+"team_color":"#002B5C",
+"country":"USA",
+"country_code":"us",
+"ppg":20.3,
+"impact":-1.2,
 "war":0.5
 },
 {

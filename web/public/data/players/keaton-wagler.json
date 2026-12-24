@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
+"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__36bda10f84__6a2507ece9",
-"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
+"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
+"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"5254165",
@@ -55,23 +55,23 @@
 "fg3a_rate":0.488,
 "fta_rate":0.536,
 "impact":-2.0,
-"impact_season":-2.5,
+"impact_season":-2.6,
 "war":0.0,
 "proj_war":[
--2.2,
+-2.1,
 0.0,
-2.2
+2.1
 ],
 "proj_gp":[
 59,
-77,
-82
+76,
+81
 ],
 "proj_ppg":10.4,
 "min":606,
-"games_left":54,
-"max_gp":70,
-"can_miss":5,
+"games_left":53,
+"max_gp":69,
+"can_miss":4,
 "ineligible_65":false,
 "p65":0.0,
 "injury":{
@@ -94,9 +94,9 @@
 },
 "roy":0.0034,
 "all_rookie":{
-"team_1":0.1164,
-"team_2":0.3041,
-"any":0.4205
+"team_1":0.108,
+"team_2":0.2969,
+"any":0.4049
 },
 "smoy":0.0,
 "all_star":{
@@ -106,7 +106,7 @@
 "mip":0.0
 },
 "stocks100":1.7,
-"team_drtg":114.7,
+"team_drtg":114.5,
 "d_ppg":0.0,
 "d_impact":0.0,
 "bench_share":0.96,
@@ -119,11 +119,11 @@
 "fg3a_rate":55,
 "fta_rate":97,
 "ast100":63,
-"tov100":71,
+"tov100":72,
 "dreb100":49,
-"oreb100":40,
+"oreb100":39,
 "blk100":6,
-"stl100":44
+"stl100":45
 },
 "team_name":"Clippers",
 "team_color":"#C8102E",
@@ -133,7 +133,7 @@
 "id":"4845367",
 "name":"Stephon Castle",
 "season":2025,
-"similarity":22,
+"similarity":24,
 "seasons":[
 {
 "season":2025,
@@ -153,7 +153,7 @@
 "id":"4683634",
 "name":"Bennedict Mathurin",
 "season":2026,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2025,
@@ -173,7 +173,7 @@
 "id":"4437244",
 "name":"Jalen Green",
 "season":2023,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2022,
@@ -205,7 +205,7 @@
 "id":"4395625",
 "name":"RJ Barrett",
 "season":2022,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2021,
@@ -237,7 +237,7 @@
 "id":"4432573",
 "name":"Paolo Banchero",
 "season":2023,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2023,
@@ -265,7 +265,7 @@
 "id":"4914336",
 "name":"Shaedon Sharpe",
 "season":2024,
-"similarity":16,
+"similarity":19,
 "seasons":[
 {
 "season":2023,

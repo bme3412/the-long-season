@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
+"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__36bda10f84__6a2507ece9",
-"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
+"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
+"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"4683689",
@@ -60,12 +60,12 @@
 "proj_war":[
 -0.2,
 1.1,
-2.8
+2.7
 ],
 "proj_gp":[
-49,
+48,
 67,
-78
+79
 ],
 "proj_ppg":5.9,
 "min":431,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0028,
-"any":0.0028
+"team_1":0.0026,
+"any":0.0026
 },
 "mip":0.0
 },
@@ -149,7 +149,7 @@
 "id":"4594327",
 "name":"Keegan Murray",
 "season":2023,
-"similarity":49,
+"similarity":52,
 "seasons":[
 {
 "season":2023,
@@ -177,7 +177,7 @@
 "id":"4432817",
 "name":"Johnny Juzang",
 "season":2025,
-"similarity":49,
+"similarity":51,
 "seasons":[
 {
 "season":2024,
@@ -197,7 +197,7 @@
 "id":"3062679",
 "name":"Josh Hart",
 "season":2018,
-"similarity":48,
+"similarity":50,
 "seasons":[
 {
 "season":2018,
@@ -225,7 +225,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2020,
-"similarity":47,
+"similarity":50,
 "seasons":[
 {
 "season":2020,
@@ -253,7 +253,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2020,
-"similarity":43,
+"similarity":46,
 "seasons":[
 {
 "season":2019,
@@ -285,7 +285,7 @@
 "id":"4702382",
 "name":"Tristan da Silva",
 "season":2026,
-"similarity":43,
+"similarity":46,
 "seasons":[
 {
 "season":2025,

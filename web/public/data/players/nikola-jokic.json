@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
+"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__36bda10f84__6a2507ece9",
-"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
+"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
+"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"3112335",
@@ -58,7 +58,7 @@
 "impact_season":3.7,
 "war":4.8,
 "proj_war":[
-8.8,
+8.6,
 12.5,
 16.4
 ],
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8495,
+"p65":0.8504,
 "injury":null,
 "awards":{
-"mvp":0.0355,
+"mvp":0.0394,
 "all_nba":{
-"team_1":0.4908,
-"team_2":0.2835,
-"team_3":0.0601,
-"any":0.8344
+"team_1":0.4955,
+"team_2":0.278,
+"team_3":0.0605,
+"any":0.834
 },
-"dpoy":0.0,
+"dpoy":0.0002,
 "all_def":{
-"team_1":0.0287,
-"team_2":0.0559,
-"any":0.0846
+"team_1":0.0313,
+"team_2":0.0596,
+"any":0.0909
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.8855,
-"any":0.8855
+"team_1":0.8786,
+"any":0.8786
 },
 "mip":0.0
 },
@@ -197,7 +197,7 @@
 "id":"1966",
 "name":"LeBron James",
 "season":2018,
-"similarity":39,
+"similarity":42,
 "seasons":[
 {
 "season":2017,
@@ -229,7 +229,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2021,
-"similarity":11,
+"similarity":13,
 "seasons":[
 {
 "season":2020,
@@ -261,7 +261,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2022,
-"similarity":10,
+"similarity":12,
 "seasons":[
 {
 "season":2021,
@@ -293,7 +293,7 @@
 "id":"3155942",
 "name":"Domantas Sabonis",
 "season":2024,
-"similarity":8,
+"similarity":9,
 "seasons":[
 {
 "season":2023,
@@ -321,7 +321,7 @@
 "id":"3983",
 "name":"Tyreke Evans",
 "season":2018,
-"similarity":6,
+"similarity":7,
 "seasons":[
 {
 "season":2017,
@@ -341,7 +341,7 @@
 "id":"4701230",
 "name":"Jalen Johnson",
 "season":2026,
-"similarity":6,
+"similarity":7,
 "seasons":[
 {
 "season":2025,

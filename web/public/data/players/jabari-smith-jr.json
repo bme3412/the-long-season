@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
+"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__36bda10f84__6a2507ece9",
-"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
+"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
+"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"4432639",
@@ -73,24 +73,24 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.8196,
+"p65":0.8167,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-27"
 },
 "awards":{
-"mvp":0.0004,
+"mvp":0.001,
 "all_nba":{
-"team_1":0.0066,
-"team_2":0.0346,
-"team_3":0.0744,
-"any":0.1156
+"team_1":0.0068,
+"team_2":0.0318,
+"team_3":0.0749,
+"any":0.1135
 },
 "dpoy":0.0001,
 "all_def":{
-"team_1":0.0104,
-"team_2":0.0198,
-"any":0.0302
+"team_1":0.0098,
+"team_2":0.0189,
+"any":0.0287
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1895,
-"any":0.1895
+"team_1":0.1911,
+"any":0.1911
 },
-"mip":0.0004
+"mip":0.0009
 },
 "stocks100":2.1,
 "team_drtg":110.0,
@@ -120,8 +120,8 @@
 "fta_rate":50,
 "ast100":21,
 "tov100":7,
-"dreb100":70,
-"oreb100":64,
+"dreb100":71,
+"oreb100":63,
 "blk100":67,
 "stl100":8
 },
@@ -158,7 +158,7 @@
 "id":"4066336",
 "name":"Lauri Markkanen",
 "season":2022,
-"similarity":62,
+"similarity":64,
 "seasons":[
 {
 "season":2021,
@@ -190,7 +190,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2018,
-"similarity":54,
+"similarity":57,
 "seasons":[
 {
 "season":2017,
@@ -222,7 +222,7 @@
 "id":"4278355",
 "name":"Obi Toppin",
 "season":2022,
-"similarity":46,
+"similarity":48,
 "seasons":[
 {
 "season":2021,
@@ -254,7 +254,7 @@
 "id":"4593125",
 "name":"Santi Aldama",
 "season":2023,
-"similarity":45,
+"similarity":48,
 "seasons":[
 {
 "season":2022,
@@ -286,7 +286,7 @@
 "id":"4278104",
 "name":"Michael Porter Jr.",
 "season":2023,
-"similarity":42,
+"similarity":45,
 "seasons":[
 {
 "season":2022,
@@ -318,7 +318,7 @@
 "id":"3908845",
 "name":"John Collins",
 "season":2022,
-"similarity":36,
+"similarity":39,
 "seasons":[
 {
 "season":2021,

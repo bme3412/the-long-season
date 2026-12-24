@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
+"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__36bda10f84__6a2507ece9",
-"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
+"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
+"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"5142718",
@@ -73,32 +73,32 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.6744,
+"p65":0.6785,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0003,
-"team_3":0.001,
-"any":0.0013
+"team_1":0.0001,
+"team_2":0.0005,
+"team_3":0.0009,
+"any":0.0015
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0034,
-"team_2":0.0085,
-"any":0.0119
+"team_1":0.0048,
+"team_2":0.0096,
+"any":0.0144
 },
-"roy":0.0653,
+"roy":0.0685,
 "all_rookie":{
-"team_1":0.4826,
-"team_2":0.3656,
-"any":0.8482
+"team_1":0.4746,
+"team_2":0.3801,
+"any":0.8547
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0107,
-"any":0.0107
+"team_1":0.0115,
+"any":0.0115
 },
 "mip":0.0
 },
@@ -112,15 +112,15 @@
 "percentiles":{
 "ts":11,
 "usage100":80,
-"ft_pct":39,
+"ft_pct":38,
 "fg3a_rate":18,
 "fta_rate":73,
 "ast100":51,
-"tov100":71,
+"tov100":72,
 "dreb100":78,
 "oreb100":55,
 "blk100":37,
-"stl100":36
+"stl100":35
 },
 "team_name":"Wizards",
 "team_color":"#002B5C",
@@ -130,7 +130,7 @@
 "id":"4395625",
 "name":"RJ Barrett",
 "season":2020,
-"similarity":53,
+"similarity":56,
 "seasons":[
 {
 "season":2020,
@@ -158,7 +158,7 @@
 "id":"4610139",
 "name":"Jeremy Sochan",
 "season":2023,
-"similarity":53,
+"similarity":55,
 "seasons":[
 {
 "season":2023,
@@ -182,7 +182,7 @@
 "id":"3913176",
 "name":"Brandon Ingram",
 "season":2018,
-"similarity":44,
+"similarity":47,
 "seasons":[
 {
 "season":2017,
@@ -214,7 +214,7 @@
 "id":"4066297",
 "name":"Josh Jackson",
 "season":2018,
-"similarity":44,
+"similarity":47,
 "seasons":[
 {
 "season":2018,
@@ -242,7 +242,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2015,
-"similarity":41,
+"similarity":43,
 "seasons":[
 {
 "season":2015,
@@ -270,7 +270,7 @@
 "id":"3032978",
 "name":"Dario Saric",
 "season":2017,
-"similarity":40,
+"similarity":43,
 "seasons":[
 {
 "season":2017,

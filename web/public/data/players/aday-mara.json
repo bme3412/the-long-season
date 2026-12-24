@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
+"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__36bda10f84__6a2507ece9",
-"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
+"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
+"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"5174983",
@@ -58,7 +58,7 @@
 "impact_season":-0.2,
 "war":0.4,
 "proj_war":[
--1.1,
+-1.0,
 1.0,
 3.4
 ],
@@ -73,32 +73,32 @@
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.2657,
+"p65":0.2692,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0002,
-"team_3":0.0005,
-"any":0.0008
+"team_1":0.0,
+"team_2":0.0003,
+"team_3":0.0007,
+"any":0.001
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0076,
-"team_2":0.0115,
-"any":0.0191
+"team_1":0.0059,
+"team_2":0.0134,
+"any":0.0193
 },
-"roy":0.0103,
+"roy":0.009,
 "all_rookie":{
-"team_1":0.2216,
-"team_2":0.3732,
-"any":0.5948
+"team_1":0.2258,
+"team_2":0.3608,
+"any":0.5866
 },
-"smoy":0.0051,
+"smoy":0.0054,
 "all_star":{
-"team_1":0.0082,
-"any":0.0082
+"team_1":0.0066,
+"any":0.0066
 },
 "mip":0.0
 },
@@ -116,7 +116,7 @@
 "fg3a_rate":3,
 "fta_rate":70,
 "ast100":51,
-"tov100":71,
+"tov100":72,
 "dreb100":83,
 "oreb100":97,
 "blk100":98,
@@ -130,7 +130,7 @@
 "id":"4600663",
 "name":"Zach Edey",
 "season":2025,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2025,
@@ -150,7 +150,7 @@
 "id":"4017837",
 "name":"Ivica Zubac",
 "season":2019,
-"similarity":25,
+"similarity":28,
 "seasons":[
 {
 "season":2018,
@@ -182,7 +182,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2016,
-"similarity":21,
+"similarity":24,
 "seasons":[
 {
 "season":2016,
@@ -210,7 +210,7 @@
 "id":"3134908",
 "name":"Jakob Poeltl",
 "season":2018,
-"similarity":20,
+"similarity":23,
 "seasons":[
 {
 "season":2017,
@@ -242,7 +242,7 @@
 "id":"4278067",
 "name":"Nic Claxton",
 "season":2024,
-"similarity":18,
+"similarity":21,
 "seasons":[
 {
 "season":2023,
@@ -270,7 +270,7 @@
 "id":"4433136",
 "name":"Walker Kessler",
 "season":2025,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2024,

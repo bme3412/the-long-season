@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
+"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__36bda10f84__6a2507ece9",
-"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
+"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
+"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"4395650",
@@ -59,7 +59,7 @@
 "war":0.5,
 "proj_war":[
 -0.1,
-1.0,
+0.9,
 2.5
 ],
 "proj_gp":[
@@ -120,7 +120,7 @@
 "fta_rate":2,
 "ast100":38,
 "tov100":0,
-"dreb100":58,
+"dreb100":57,
 "oreb100":45,
 "blk100":82,
 "stl100":98
@@ -146,7 +146,7 @@
 "id":"3907498",
 "name":"Matisse Thybulle",
 "season":2024,
-"similarity":38,
+"similarity":40,
 "seasons":[
 {
 "season":2023,
@@ -174,7 +174,7 @@
 "id":"3134932",
 "name":"John Konchar",
 "season":2026,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2025,
@@ -190,7 +190,7 @@
 "id":"2991139",
 "name":"Kris Dunn",
 "season":2025,
-"similarity":9,
+"similarity":10,
 "seasons":[
 {
 "season":2024,
@@ -214,7 +214,7 @@
 "id":"2991350",
 "name":"Alex Caruso",
 "season":2025,
-"similarity":9,
+"similarity":10,
 "seasons":[
 {
 "season":2024,
@@ -238,7 +238,7 @@
 "id":"4278052",
 "name":"Chuma Okeke",
 "season":2022,
-"similarity":8,
+"similarity":10,
 "seasons":[
 {
 "season":2021,
@@ -266,7 +266,7 @@
 "id":"4278402",
 "name":"Jordan Goodwin",
 "season":2026,
-"similarity":7,
+"similarity":9,
 "seasons":[
 {
 "season":2025,

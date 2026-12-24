@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
+"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__36bda10f84__6a2507ece9",
-"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
+"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
+"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"4278076",
@@ -43,7 +43,7 @@
 "ts":0.69,
 "fg3_pct":0.5,
 "ft_pct":1.0,
-"usage100":26.6,
+"usage100":26.5,
 "ast100":2.8,
 "tov100":7.1,
 "stl100":1.4,
@@ -65,7 +65,7 @@
 "proj_gp":[
 11,
 26,
-51
+50
 ],
 "proj_ppg":1.5,
 "min":33,
@@ -111,7 +111,7 @@
 "returning":true,
 "percentiles":{
 "ts":98,
-"usage100":79,
+"usage100":78,
 "ft_pct":99,
 "fg3a_rate":14,
 "fta_rate":72,
@@ -119,8 +119,8 @@
 "tov100":100,
 "dreb100":98,
 "oreb100":0,
-"blk100":95,
-"stl100":36
+"blk100":96,
+"stl100":35
 },
 "team_name":"Heat",
 "team_color":"#98002E",

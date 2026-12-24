@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
+"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__36bda10f84__6a2507ece9",
-"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
+"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
+"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"4066262",
@@ -63,7 +63,7 @@
 1.6
 ],
 "proj_gp":[
-47,
+46,
 65,
 77
 ],
@@ -185,7 +185,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2022,
-"similarity":39,
+"similarity":42,
 "seasons":[
 {
 "season":2021,
@@ -217,7 +217,7 @@
 "id":"3102532",
 "name":"Vasilije Micic",
 "season":2024,
-"similarity":35,
+"similarity":38,
 "seasons":[
 {
 "season":2024,
@@ -233,7 +233,7 @@
 "id":"4299",
 "name":"Jeremy Lin",
 "season":2019,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2018,
@@ -249,7 +249,7 @@
 "id":"4237",
 "name":"John Wall",
 "season":2021,
-"similarity":28,
+"similarity":31,
 "seasons":[
 {
 "season":2021,
@@ -265,7 +265,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2022,
-"similarity":27,
+"similarity":30,
 "seasons":[
 {
 "season":2021,
@@ -297,7 +297,7 @@
 "id":"6454",
 "name":"Shelvin Mack",
 "season":2017,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2016,

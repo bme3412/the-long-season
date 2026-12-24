@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
+"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__36bda10f84__6a2507ece9",
-"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
+"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
+"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"2490149",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 14,
-44,
+43,
 61
 ],
 "proj_ppg":12.9,
@@ -73,7 +73,7 @@
 "max_gp":67,
 "can_miss":2,
 "ineligible_65":false,
-"p65":0.0167,
+"p65":0.0204,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-29"
@@ -83,13 +83,13 @@
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0,
-"any":0.0
+"team_3":0.0002,
+"any":0.0002
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0,
-"team_2":0.0006,
+"team_1":0.0002,
+"team_2":0.0004,
 "any":0.0006
 },
 "roy":0.0,
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0044,
-"any":0.0044
+"team_1":0.0051,
+"any":0.0051
 },
 "mip":0.0
 },
@@ -115,7 +115,7 @@
 "percentiles":{
 "ts":29,
 "usage100":78,
-"ft_pct":87,
+"ft_pct":86,
 "fg3a_rate":38,
 "fta_rate":34,
 "ast100":76,
@@ -206,7 +206,7 @@
 "id":"165",
 "name":"Jamal Crawford",
 "season":2015,
-"similarity":38,
+"similarity":40,
 "seasons":[
 {
 "season":2015,
@@ -234,7 +234,7 @@
 "id":"2382",
 "name":"Devin Harris",
 "season":2018,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2017,
@@ -254,7 +254,7 @@
 "id":"3456",
 "name":"Derrick Rose",
 "season":2021,
-"similarity":32,
+"similarity":34,
 "seasons":[
 {
 "season":2020,
@@ -282,7 +282,7 @@
 "id":"2753",
 "name":"Raymond Felton",
 "season":2018,
-"similarity":30,
+"similarity":33,
 "seasons":[
 {
 "season":2017,
@@ -302,7 +302,7 @@
 "id":"2448",
 "name":"Beno Udrih",
 "season":2015,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2015,
@@ -322,7 +322,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2020,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2019,

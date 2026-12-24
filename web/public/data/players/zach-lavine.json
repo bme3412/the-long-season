@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
+"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__36bda10f84__6a2507ece9",
-"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
+"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
+"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"3064440",
@@ -73,21 +73,21 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.4454,
+"p65":0.4321,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0004,
-"team_3":0.0007,
-"any":0.0011
+"team_1":0.0001,
+"team_2":0.0002,
+"team_3":0.0005,
+"any":0.0008
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0017,
-"team_2":0.0038,
-"any":0.0055
+"team_1":0.0011,
+"team_2":0.003,
+"any":0.0041
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0089,
-"any":0.0089
+"team_1":0.0068,
+"any":0.0068
 },
 "mip":0.0005
 },
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":86,
+"ts":87,
 "usage100":77,
 "ft_pct":67,
 "fg3a_rate":57,
@@ -119,7 +119,7 @@
 "tov100":66,
 "dreb100":33,
 "oreb100":4,
-"blk100":52,
+"blk100":51,
 "stl100":53
 },
 "team_name":"Kings",
@@ -197,7 +197,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2026,
-"similarity":61,
+"similarity":63,
 "seasons":[
 {
 "season":2025,
@@ -217,7 +217,7 @@
 "id":"4278039",
 "name":"Nickeil Alexander-Walker",
 "season":2026,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2025,
@@ -237,7 +237,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2026,
-"similarity":38,
+"similarity":41,
 "seasons":[
 {
 "season":2025,
@@ -257,7 +257,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2019,
-"similarity":37,
+"similarity":40,
 "seasons":[
 {
 "season":2018,
@@ -289,7 +289,7 @@
 "id":"6588",
 "name":"Evan Fournier",
 "season":2021,
-"similarity":36,
+"similarity":39,
 "seasons":[
 {
 "season":2020,
@@ -317,7 +317,7 @@
 "id":"3190",
 "name":"Marco Belinelli",
 "season":2018,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2017,

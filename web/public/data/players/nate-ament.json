@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
+"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__36bda10f84__6a2507ece9",
-"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
+"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
+"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"5164559",
@@ -59,7 +59,7 @@
 "war":-0.4,
 "proj_war":[
 -2.6,
--0.8,
+-0.9,
 0.6
 ],
 "proj_gp":[
@@ -94,14 +94,14 @@
 },
 "roy":0.0002,
 "all_rookie":{
-"team_1":0.0101,
-"team_2":0.054,
-"any":0.0641
+"team_1":0.01,
+"team_2":0.0496,
+"any":0.0596
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0001,
-"any":0.0001
+"team_1":0.0,
+"any":0.0
 },
 "mip":0.0
 },
@@ -133,7 +133,7 @@
 "id":"3893019",
 "name":"Timothe Luwawu-Cabarrot",
 "season":2017,
-"similarity":43,
+"similarity":46,
 "seasons":[
 {
 "season":2017,
@@ -161,7 +161,7 @@
 "id":"5104155",
 "name":"Bilal Coulibaly",
 "season":2024,
-"similarity":32,
+"similarity":34,
 "seasons":[
 {
 "season":2024,
@@ -185,7 +185,7 @@
 "id":"4278075",
 "name":"Kevin Knox II",
 "season":2019,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2019,
@@ -213,7 +213,7 @@
 "id":"4065732",
 "name":"De'Andre Hunter",
 "season":2020,
-"similarity":27,
+"similarity":30,
 "seasons":[
 {
 "season":2020,
@@ -241,7 +241,7 @@
 "id":"3917376",
 "name":"Jaylen Brown",
 "season":2017,
-"similarity":27,
+"similarity":29,
 "seasons":[
 {
 "season":2017,
@@ -269,7 +269,7 @@
 "id":"4423545",
 "name":"Darius Bazley",
 "season":2021,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2020,

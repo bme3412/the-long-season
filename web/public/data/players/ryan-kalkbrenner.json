@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
+"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__36bda10f84__6a2507ece9",
-"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
+"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
+"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"4576060",
@@ -63,7 +63,7 @@
 3.6
 ],
 "proj_gp":[
-56,
+57,
 75,
 81
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.001,
-"any":0.001
+"team_1":0.0015,
+"any":0.0015
 },
 "mip":0.0
 },
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":99,
+"ts":100,
 "usage100":3,
 "ft_pct":63,
 "fg3a_rate":4,
@@ -137,7 +137,7 @@
 "id":"4278049",
 "name":"Daniel Gafford",
 "season":2023,
-"similarity":37,
+"similarity":40,
 "seasons":[
 {
 "season":2022,
@@ -169,7 +169,7 @@
 "id":"3914285",
 "name":"Drew Eubanks",
 "season":2023,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2022,
@@ -197,7 +197,7 @@
 "id":"4397077",
 "name":"Jaxson Hayes",
 "season":2025,
-"similarity":28,
+"similarity":31,
 "seasons":[
 {
 "season":2024,
@@ -221,7 +221,7 @@
 "id":"4431680",
 "name":"Onyeka Okongwu",
 "season":2023,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2022,
@@ -253,7 +253,7 @@
 "id":"4433136",
 "name":"Walker Kessler",
 "season":2025,
-"similarity":20,
+"similarity":23,
 "seasons":[
 {
 "season":2024,
@@ -277,7 +277,7 @@
 "id":"4351852",
 "name":"Mitchell Robinson",
 "season":2022,
-"similarity":18,
+"similarity":21,
 "seasons":[
 {
 "season":2021,

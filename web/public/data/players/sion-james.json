@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
+"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__36bda10f84__6a2507ece9",
-"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
+"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
+"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"4602025",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0004,
-"any":0.0004
+"team_1":0.0002,
+"any":0.0002
 },
 "mip":0.0
 },
@@ -120,7 +120,7 @@
 "dreb100":52,
 "oreb100":31,
 "blk100":1,
-"stl100":29
+"stl100":28
 },
 "team_name":"Hornets",
 "team_color":"#1D1160",
@@ -137,7 +137,7 @@
 "id":"2594816",
 "name":"P.J. Hairston",
 "season":2016,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2015,
@@ -153,7 +153,7 @@
 "id":"3893019",
 "name":"Timothe Luwawu-Cabarrot",
 "season":2021,
-"similarity":30,
+"similarity":33,
 "seasons":[
 {
 "season":2020,
@@ -173,7 +173,7 @@
 "id":"2578185",
 "name":"Dorian Finney-Smith",
 "season":2017,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2017,
@@ -201,7 +201,7 @@
 "id":"4594326",
 "name":"Kris Murray",
 "season":2025,
-"similarity":24,
+"similarity":27,
 "seasons":[
 {
 "season":2024,
@@ -225,7 +225,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2026,
-"similarity":24,
+"similarity":26,
 "seasons":[
 {
 "season":2025,
@@ -245,7 +245,7 @@
 "id":"2488826",
 "name":"Rodney McGruder",
 "season":2017,
-"similarity":20,
+"similarity":23,
 "seasons":[
 {
 "season":2017,

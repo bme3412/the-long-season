@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
+"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__36bda10f84__6a2507ece9",
-"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
+"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
+"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"5106060",
@@ -65,7 +65,7 @@
 "proj_gp":[
 35,
 55,
-72
+71
 ],
 "proj_ppg":4.6,
 "min":358,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0001,
-"any":0.0001
+"team_1":0.0002,
+"any":0.0002
 },
 "mip":0.0
 },
@@ -111,7 +111,7 @@
 "returning":true,
 "percentiles":{
 "ts":2,
-"usage100":45,
+"usage100":46,
 "ft_pct":12,
 "fg3a_rate":63,
 "fta_rate":66,
@@ -149,7 +149,7 @@
 "id":"4397166",
 "name":"CJ Elleby",
 "season":2022,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2021,
@@ -165,7 +165,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2017,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2016,
@@ -197,7 +197,7 @@
 "id":"4594326",
 "name":"Kris Murray",
 "season":2025,
-"similarity":26,
+"similarity":29,
 "seasons":[
 {
 "season":2024,
@@ -221,7 +221,7 @@
 "id":"5211176",
 "name":"Tidjane Salaun",
 "season":2025,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2025,
@@ -241,7 +241,7 @@
 "id":"4701234",
 "name":"Ricky Council IV",
 "season":2025,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2024,
@@ -257,7 +257,7 @@
 "id":"4066218",
 "name":"Grant Williams",
 "season":2020,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2020,

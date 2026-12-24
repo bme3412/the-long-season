@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
+"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__36bda10f84__6a2507ece9",
-"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
+"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
+"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"3913174",
@@ -65,7 +65,7 @@
 "proj_gp":[
 45,
 63,
-75
+74
 ],
 "proj_ppg":6.7,
 "min":406,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0009,
-"any":0.0009
+"team_1":0.0011,
+"any":0.0011
 },
 "mip":0.0
 },
@@ -110,11 +110,11 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":66,
+"ts":67,
 "usage100":31,
 "ft_pct":29,
 "fg3a_rate":91,
-"fta_rate":5,
+"fta_rate":4,
 "ast100":43,
 "tov100":7,
 "dreb100":12,
@@ -185,7 +185,7 @@
 "id":"2528779",
 "name":"Reggie Bullock Jr.",
 "season":2021,
-"similarity":70,
+"similarity":71,
 "seasons":[
 {
 "season":2020,
@@ -213,7 +213,7 @@
 "id":"2528794",
 "name":"Joe Harris",
 "season":2023,
-"similarity":68,
+"similarity":70,
 "seasons":[
 {
 "season":2022,
@@ -233,7 +233,7 @@
 "id":"2990969",
 "name":"Georges Niang",
 "season":2023,
-"similarity":62,
+"similarity":65,
 "seasons":[
 {
 "season":2022,
@@ -253,7 +253,7 @@
 },
 {
 "season":2027,
-"war":-1.0
+"war":-1.1
 }
 ]
 },
@@ -261,7 +261,7 @@
 "id":"4066757",
 "name":"Sam Merrill",
 "season":2026,
-"similarity":55,
+"similarity":57,
 "seasons":[
 {
 "season":2025,
@@ -281,7 +281,7 @@
 "id":"3981",
 "name":"Wayne Ellington",
 "season":2017,
-"similarity":53,
+"similarity":56,
 "seasons":[
 {
 "season":2016,
@@ -313,7 +313,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2023,
-"similarity":51,
+"similarity":54,
 "seasons":[
 {
 "season":2022,

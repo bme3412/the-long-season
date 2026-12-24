@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
+"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__36bda10f84__6a2507ece9",
-"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
+"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
+"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"4591725",
@@ -73,21 +73,21 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.376,
+"p65":0.3829,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0001,
-"team_3":0.0002,
-"any":0.0003
+"team_3":0.0001,
+"any":0.0002
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.001,
-"team_2":0.0018,
-"any":0.0028
+"team_1":0.0008,
+"team_2":0.0013,
+"any":0.0021
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0029,
-"any":0.0029
+"team_1":0.0018,
+"any":0.0018
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":2.9,
 "team_drtg":118.5,
@@ -116,9 +116,9 @@
 "fg3a_rate":43,
 "fta_rate":12,
 "ast100":84,
-"tov100":90,
+"tov100":91,
 "dreb100":52,
-"oreb100":40,
+"oreb100":39,
 "blk100":30,
 "stl100":88
 },
@@ -155,7 +155,7 @@
 "id":"2968361",
 "name":"Raul Neto",
 "season":2016,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2016,
@@ -183,7 +183,7 @@
 "id":"4432809",
 "name":"Cole Anthony",
 "season":2025,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2024,
@@ -203,7 +203,7 @@
 "id":"6454",
 "name":"Shelvin Mack",
 "season":2017,
-"similarity":33,
+"similarity":36,
 "seasons":[
 {
 "season":2016,
@@ -227,7 +227,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2024,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2023,
@@ -255,7 +255,7 @@
 "id":"6448",
 "name":"Brandon Knight",
 "season":2016,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2015,
@@ -283,7 +283,7 @@
 "id":"2991139",
 "name":"Kris Dunn",
 "season":2019,
-"similarity":28,
+"similarity":31,
 "seasons":[
 {
 "season":2019,

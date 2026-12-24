@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T05:56:59.967485+00:00",
+"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__36bda10f84__6a2507ece9",
-"team_run":"2026-12-24T0555Z__40074b8168__8d38fdd9d5"
+"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
+"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"5037871",
@@ -58,13 +58,13 @@
 "impact_season":1.7,
 "war":1.4,
 "proj_war":[
-1.3,
+1.2,
 3.2,
 5.9
 ],
 "proj_gp":[
-43,
-65,
+44,
+64,
 74
 ],
 "proj_ppg":19.2,
@@ -73,21 +73,21 @@
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.4413,
+"p65":0.4237,
 "injury":null,
 "awards":{
 "mvp":0.0012,
 "all_nba":{
-"team_1":0.0105,
-"team_2":0.051,
-"team_3":0.0827,
-"any":0.1442
+"team_1":0.0113,
+"team_2":0.0495,
+"team_3":0.0767,
+"any":0.1375
 },
-"dpoy":0.0001,
+"dpoy":0.0005,
 "all_def":{
-"team_1":0.0064,
-"team_2":0.0131,
-"any":0.0195
+"team_1":0.0068,
+"team_2":0.0108,
+"any":0.0176
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2022,
-"any":0.2022
+"team_1":0.1972,
+"any":0.1972
 },
-"mip":0.025
+"mip":0.028
 },
 "stocks100":1.4,
 "team_drtg":105.4,
@@ -120,7 +120,7 @@
 "dreb100":59,
 "oreb100":31,
 "blk100":1,
-"stl100":29
+"stl100":28
 },
 "team_name":"Spurs",
 "team_color":"#2F3B45",
@@ -137,7 +137,7 @@
 "id":"4593803",
 "name":"Jalen Williams",
 "season":2024,
-"similarity":42,
+"similarity":45,
 "seasons":[
 {
 "season":2023,
@@ -165,7 +165,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2020,
-"similarity":40,
+"similarity":43,
 "seasons":[
 {
 "season":2019,
@@ -193,7 +193,7 @@
 "id":"4395630",
 "name":"Devin Vassell",
 "season":2024,
-"similarity":33,
+"similarity":36,
 "seasons":[
 {
 "season":2023,
@@ -221,7 +221,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2020,
-"similarity":32,
+"similarity":34,
 "seasons":[
 {
 "season":2019,
@@ -253,7 +253,7 @@
 "id":"4431678",
 "name":"Tyrese Maxey",
 "season":2023,
-"similarity":31,
+"similarity":34,
 "seasons":[
 {
 "season":2022,
@@ -285,7 +285,7 @@
 "id":"4432809",
 "name":"Cole Anthony",
 "season":2023,
-"similarity":30,
+"similarity":33,
 "seasons":[
 {
 "season":2022,
