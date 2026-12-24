@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
+"forecast_ts":"2026-12-24T19:54:27.524027+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
-"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-24__11d5010b94__6a2507ece9",
+"team_run":"2026-12-24T1953Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"4395628",
@@ -60,7 +60,7 @@
 "proj_war":[
 0.8,
 3.1,
-6.1
+6.0
 ],
 "proj_gp":[
 50,
@@ -73,24 +73,24 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.6806,
+"p65":0.6741,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-26"
 },
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.001,
-"team_2":0.0081,
-"team_3":0.0179,
-"any":0.027
+"team_1":0.0016,
+"team_2":0.0073,
+"team_3":0.0185,
+"any":0.0274
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0192,
-"team_2":0.0313,
-"any":0.0505
+"team_1":0.0184,
+"team_2":0.0333,
+"any":0.0517
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0812,
-"any":0.0812
+"team_1":0.0834,
+"any":0.0834
 },
-"mip":0.0088
+"mip":0.0095
 },
 "stocks100":3.4,
 "team_drtg":115.0,
@@ -170,7 +170,7 @@
 "id":"2991055",
 "name":"Montrezl Harrell",
 "season":2019,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2018,
@@ -202,7 +202,7 @@
 "id":"4396818",
 "name":"Jordan Miller",
 "season":2026,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2025,
@@ -218,7 +218,7 @@
 "id":"3978",
 "name":"DeMar DeRozan",
 "season":2016,
-"similarity":15,
+"similarity":14,
 "seasons":[
 {
 "season":2015,
@@ -250,7 +250,7 @@
 "id":"4066261",
 "name":"Bam Adebayo",
 "season":2022,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2021,
@@ -282,7 +282,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2023,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2022,
@@ -314,7 +314,7 @@
 "id":"4066328",
 "name":"Jarrett Allen",
 "season":2026,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2025,

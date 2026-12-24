@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
+"forecast_ts":"2026-12-24T19:54:27.524027+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
-"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-24__11d5010b94__6a2507ece9",
+"team_run":"2026-12-24T1953Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"3945274",
@@ -58,7 +58,7 @@
 "impact_season":6.0,
 "war":4.5,
 "proj_war":[
-7.6,
+7.7,
 11.7,
 15.7
 ],
@@ -73,24 +73,24 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.6358,
+"p65":0.6321,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2026-12-25"
 },
 "awards":{
-"mvp":0.1791,
+"mvp":0.1792,
 "all_nba":{
-"team_1":0.6255,
-"team_2":0.0101,
+"team_1":0.62,
+"team_2":0.0119,
 "team_3":0.0002,
-"any":0.6358
+"any":0.6321
 },
-"dpoy":0.0004,
+"dpoy":0.0003,
 "all_def":{
-"team_1":0.0384,
-"team_2":0.0649,
-"any":0.1033
+"team_1":0.0407,
+"team_2":0.0659,
+"any":0.1066
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.9989,
-"any":0.9989
+"team_1":0.998,
+"any":0.998
 },
-"mip":0.0155
+"mip":0.0131
 },
 "stocks100":3.0,
 "team_drtg":111.3,
@@ -214,7 +214,7 @@
 "id":"1966",
 "name":"LeBron James",
 "season":2015,
-"similarity":8,
+"similarity":7,
 "seasons":[
 {
 "season":2015,
@@ -274,7 +274,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2016,
-"similarity":3,
+"similarity":2,
 "seasons":[
 {
 "season":2015,
@@ -302,7 +302,7 @@
 "id":"6450",
 "name":"Kawhi Leonard",
 "season":2020,
-"similarity":3,
+"similarity":2,
 "seasons":[
 {
 "season":2019,

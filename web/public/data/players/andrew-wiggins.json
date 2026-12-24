@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
+"forecast_ts":"2026-12-24T19:54:27.524027+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
-"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-24__11d5010b94__6a2507ece9",
+"team_run":"2026-12-24T1953Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"3059319",
@@ -73,21 +73,21 @@
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.0061,
+"p65":0.0057,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0,
-"any":0.0
+"team_3":0.0001,
+"any":0.0001
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0,
+"team_1":0.0001,
 "team_2":0.0,
-"any":0.0
+"any":0.0001
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0025,
-"any":0.0025
+"team_1":0.0027,
+"any":0.0027
 },
 "mip":0.0
 },
@@ -203,7 +203,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2025,
-"similarity":63,
+"similarity":62,
 "seasons":[
 {
 "season":2024,
@@ -227,7 +227,7 @@
 "id":"4023",
 "name":"Garrett Temple",
 "season":2019,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2018,
@@ -259,7 +259,7 @@
 "id":"4032",
 "name":"Wesley Matthews",
 "season":2019,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2018,
@@ -291,7 +291,7 @@
 "id":"3201",
 "name":"Jared Dudley",
 "season":2019,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2018,
@@ -315,7 +315,7 @@
 "id":"3899664",
 "name":"Simone Fontecchio",
 "season":2025,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2024,

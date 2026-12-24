@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
+"forecast_ts":"2026-12-24T19:54:27.524027+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
-"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-24__11d5010b94__6a2507ece9",
+"team_run":"2026-12-24T1953Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"4702382",
@@ -58,12 +58,12 @@
 "impact_season":0.6,
 "war":1.0,
 "proj_war":[
-0.1,
+0.0,
 2.3,
 5.1
 ],
 "proj_gp":[
-50,
+51,
 71,
 79
 ],
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.7142,
+"p65":0.7214,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0003,
 "all_nba":{
-"team_1":0.0005,
-"team_2":0.0023,
-"team_3":0.0056,
-"any":0.0084
+"team_1":0.0006,
+"team_2":0.0017,
+"team_3":0.0055,
+"any":0.0078
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.003,
-"team_2":0.0075,
-"any":0.0105
+"team_1":0.0024,
+"team_2":0.0056,
+"any":0.008
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.1379,
+"smoy":0.1321,
 "all_star":{
-"team_1":0.0333,
-"any":0.0333
+"team_1":0.0307,
+"any":0.0307
 },
-"mip":0.0051
+"mip":0.0055
 },
 "stocks100":1.2,
 "team_drtg":111.4,
@@ -175,7 +175,7 @@
 "id":"2990969",
 "name":"Georges Niang",
 "season":2021,
-"similarity":64,
+"similarity":63,
 "seasons":[
 {
 "season":2020,
@@ -207,7 +207,7 @@
 "id":"4065778",
 "name":"Max Strus",
 "season":2022,
-"similarity":62,
+"similarity":61,
 "seasons":[
 {
 "season":2021,
@@ -271,7 +271,7 @@
 "id":"4431893",
 "name":"Jamison Battle",
 "season":2025,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2025,
@@ -291,7 +291,7 @@
 "id":"4897943",
 "name":"Dalton Knecht",
 "season":2025,
-"similarity":50,
+"similarity":49,
 "seasons":[
 {
 "season":2025,

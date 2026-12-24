@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
+"forecast_ts":"2026-12-24T19:54:27.524027+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
-"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-24__11d5010b94__6a2507ece9",
+"team_run":"2026-12-24T1953Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"4432848",
@@ -63,7 +63,7 @@
 2.1
 ],
 "proj_gp":[
-39,
+40,
 62,
 73
 ],
@@ -73,7 +73,7 @@
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.4208,
+"p65":0.4161,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-27"
@@ -83,13 +83,13 @@
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0,
-"any":0.0
+"team_3":0.0001,
+"any":0.0001
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0,
-"team_2":0.0003,
+"team_1":0.0001,
+"team_2":0.0002,
 "any":0.0003
 },
 "roy":0.0,
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0013,
-"any":0.0013
+"team_1":0.0012,
+"any":0.0012
 },
 "mip":0.0
 },
@@ -180,7 +180,7 @@
 "id":"2488689",
 "name":"Sean Kilpatrick",
 "season":2017,
-"similarity":60,
+"similarity":59,
 "seasons":[
 {
 "season":2016,
@@ -260,7 +260,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2022,
-"similarity":55,
+"similarity":54,
 "seasons":[
 {
 "season":2021,
@@ -292,7 +292,7 @@
 "id":"4397014",
 "name":"Quentin Grimes",
 "season":2026,
-"similarity":55,
+"similarity":54,
 "seasons":[
 {
 "season":2025,

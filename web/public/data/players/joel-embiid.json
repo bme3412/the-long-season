@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
+"forecast_ts":"2026-12-24T19:54:27.524027+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
-"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-24__11d5010b94__6a2507ece9",
+"team_run":"2026-12-24T1953Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"3059318",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 39,
-60,
+61,
 70
 ],
 "proj_ppg":17.6,
@@ -73,7 +73,7 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.3232,
+"p65":0.3279,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-29"
@@ -81,16 +81,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0006,
-"team_2":0.0028,
-"team_3":0.0072,
-"any":0.0106
+"team_1":0.0005,
+"team_2":0.003,
+"team_3":0.0089,
+"any":0.0124
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0051,
-"team_2":0.0124,
-"any":0.0175
+"team_1":0.0058,
+"team_2":0.0105,
+"any":0.0163
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0366,
-"any":0.0366
+"team_1":0.0346,
+"any":0.0346
 },
 "mip":0.0
 },
@@ -194,7 +194,7 @@
 "id":"1713",
 "name":"Nene ",
 "season":2016,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2015,
@@ -222,7 +222,7 @@
 "id":"3206",
 "name":"Marc Gasol",
 "season":2018,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2017,
@@ -270,7 +270,7 @@
 "id":"3102530",
 "name":"Jusuf Nurkic",
 "season":2023,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2022,
@@ -334,7 +334,7 @@
 "id":"3015",
 "name":"Paul Millsap",
 "season":2017,
-"similarity":9,
+"similarity":8,
 "seasons":[
 {
 "season":2016,

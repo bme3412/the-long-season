@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
+"forecast_ts":"2026-12-24T19:54:27.524027+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
-"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-24__11d5010b94__6a2507ece9",
+"team_run":"2026-12-24T1953Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"4683678",
@@ -58,8 +58,8 @@
 "impact_season":-4.5,
 "war":-0.8,
 "proj_war":[
--4.7,
--2.1,
+-4.6,
+-2.0,
 0.3
 ],
 "proj_gp":[
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6989,
+"p65":0.7058,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0002,
-"team_3":0.0004,
-"any":0.0006
+"team_2":0.0003,
+"team_3":0.0013,
+"any":0.0016
 },
-"dpoy":0.0001,
+"dpoy":0.0003,
 "all_def":{
-"team_1":0.0035,
-"team_2":0.007,
-"any":0.0105
+"team_1":0.0042,
+"team_2":0.0074,
+"any":0.0116
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0098,
+"smoy":0.0113,
 "all_star":{
-"team_1":0.0049,
-"any":0.0049
+"team_1":0.0051,
+"any":0.0051
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":1.8,
 "team_drtg":108.5,
@@ -149,7 +149,7 @@
 "id":"2578213",
 "name":"Ben McLemore",
 "season":2016,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2015,
@@ -257,7 +257,7 @@
 "id":"4683027",
 "name":"Theo Maledon",
 "season":2021,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2021,
@@ -281,7 +281,7 @@
 "id":"3102528",
 "name":"Dante Exum",
 "season":2017,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2017,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
+"forecast_ts":"2026-12-24T19:54:27.524027+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
-"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-24__11d5010b94__6a2507ece9",
+"team_run":"2026-12-24T1953Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"4066372",
@@ -58,13 +58,13 @@
 "impact_season":-1.7,
 "war":0.6,
 "proj_war":[
--0.8,
+-0.7,
 1.4,
 3.9
 ],
 "proj_gp":[
-60,
-77,
+59,
+76,
 81
 ],
 "proj_ppg":10.3,
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6694,
+"p65":0.6613,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0001,
-"team_2":0.001,
-"team_3":0.0024,
-"any":0.0035
+"team_2":0.0005,
+"team_3":0.0015,
+"any":0.0021
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0077,
-"team_2":0.0116,
-"any":0.0193
+"team_1":0.0066,
+"team_2":0.0133,
+"any":0.0199
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0073,
+"smoy":0.0064,
 "all_star":{
-"team_1":0.0114,
-"any":0.0114
+"team_1":0.0081,
+"any":0.0081
 },
 "mip":0.0
 },
@@ -179,7 +179,7 @@
 "id":"6579",
 "name":"Will Barton",
 "season":2021,
-"similarity":66,
+"similarity":65,
 "seasons":[
 {
 "season":2020,
@@ -235,7 +235,7 @@
 "id":"2581190",
 "name":"Josh Richardson",
 "season":2021,
-"similarity":55,
+"similarity":54,
 "seasons":[
 {
 "season":2020,
@@ -267,7 +267,7 @@
 "id":"3138160",
 "name":"Caleb Martin",
 "season":2024,
-"similarity":52,
+"similarity":51,
 "seasons":[
 {
 "season":2023,

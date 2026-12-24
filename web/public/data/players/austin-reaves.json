@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
+"forecast_ts":"2026-12-24T19:54:27.524027+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
-"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-24__11d5010b94__6a2507ece9",
+"team_run":"2026-12-24T1953Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"4066457",
@@ -60,7 +60,7 @@
 "proj_war":[
 1.1,
 3.6,
-7.0
+6.9
 ],
 "proj_gp":[
 46,
@@ -73,21 +73,21 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.5964,
+"p65":0.5862,
 "injury":null,
 "awards":{
-"mvp":0.0022,
+"mvp":0.0019,
 "all_nba":{
-"team_1":0.0579,
-"team_2":0.1652,
-"team_3":0.1564,
-"any":0.3795
+"team_1":0.0615,
+"team_2":0.1615,
+"team_3":0.1484,
+"any":0.3714
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0084,
-"team_2":0.0173,
-"any":0.0257
+"team_1":0.0103,
+"team_2":0.0183,
+"any":0.0286
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.4828,
-"any":0.4828
+"team_1":0.477,
+"any":0.477
 },
-"mip":0.0081
+"mip":0.0078
 },
 "stocks100":1.7,
 "team_drtg":111.3,
@@ -161,7 +161,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2025,
-"similarity":68,
+"similarity":67,
 "seasons":[
 {
 "season":2024,
@@ -217,7 +217,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2021,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2020,
@@ -249,7 +249,7 @@
 "id":"2580782",
 "name":"Spencer Dinwiddie",
 "season":2019,
-"similarity":40,
+"similarity":39,
 "seasons":[
 {
 "season":2018,
@@ -281,7 +281,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2023,
-"similarity":40,
+"similarity":39,
 "seasons":[
 {
 "season":2022,
@@ -313,7 +313,7 @@
 "id":"4277811",
 "name":"Collin Sexton",
 "season":2024,
-"similarity":38,
+"similarity":37,
 "seasons":[
 {
 "season":2023,

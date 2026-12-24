@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
+"forecast_ts":"2026-12-24T19:54:27.524027+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
-"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-24__11d5010b94__6a2507ece9",
+"team_run":"2026-12-24T1953Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"3934672",
@@ -59,35 +59,35 @@
 "war":2.2,
 "proj_war":[
 2.7,
-5.6,
-8.9
+5.5,
+8.8
 ],
 "proj_gp":[
-59,
+60,
 76,
 81
 ],
-"proj_ppg":26.0,
+"proj_ppg":25.9,
 "min":1024,
 "games_left":52,
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8366,
+"p65":0.8398,
 "injury":null,
 "awards":{
-"mvp":0.0027,
+"mvp":0.0029,
 "all_nba":{
-"team_1":0.1455,
-"team_2":0.3096,
-"team_3":0.2016,
-"any":0.6567
+"team_1":0.1463,
+"team_2":0.2987,
+"team_3":0.2106,
+"any":0.6556
 },
-"dpoy":0.0002,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0174,
-"team_2":0.029,
-"any":0.0464
+"team_1":0.0147,
+"team_2":0.0268,
+"any":0.0415
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.7388,
-"any":0.7388
+"team_1":0.74,
+"any":0.74
 },
-"mip":0.0004
+"mip":0.0
 },
 "stocks100":1.5,
 "team_drtg":109.9,
@@ -179,7 +179,7 @@
 "id":"3456",
 "name":"Derrick Rose",
 "season":2019,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2018,
@@ -211,7 +211,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2022,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2021,
@@ -239,7 +239,7 @@
 "id":"2566769",
 "name":"Malcolm Brogdon",
 "season":2022,
-"similarity":43,
+"similarity":42,
 "seasons":[
 {
 "season":2021,
@@ -267,7 +267,7 @@
 "id":"2490149",
 "name":"CJ McCollum",
 "season":2023,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2022,
@@ -299,7 +299,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2019,
-"similarity":38,
+"similarity":37,
 "seasons":[
 {
 "season":2018,

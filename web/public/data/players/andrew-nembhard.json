@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
+"forecast_ts":"2026-12-24T19:54:27.524027+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
-"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-24__11d5010b94__6a2507ece9",
+"team_run":"2026-12-24T1953Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"4395712",
@@ -60,10 +60,10 @@
 "proj_war":[
 -1.6,
 0.8,
-3.5
+3.3
 ],
 "proj_gp":[
-49,
+48,
 69,
 77
 ],
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.6722,
+"p65":0.6718,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0008,
-"team_3":0.0013,
-"any":0.0022
+"team_1":0.0,
+"team_2":0.0001,
+"team_3":0.001,
+"any":0.0011
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0052,
-"team_2":0.0081,
-"any":0.0133
+"team_1":0.003,
+"team_2":0.0072,
+"any":0.0102
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0129,
-"any":0.0129
+"team_1":0.0091,
+"any":0.0091
 },
 "mip":0.0
 },
@@ -155,7 +155,7 @@
 "id":"2489716",
 "name":"Matthew Dellavedova",
 "season":2016,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2015,
@@ -187,7 +187,7 @@
 "id":"3064230",
 "name":"Cameron Payne",
 "season":2022,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2021,
@@ -219,7 +219,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2017,
-"similarity":43,
+"similarity":42,
 "seasons":[
 {
 "season":2016,
@@ -251,7 +251,7 @@
 "id":"4395695",
 "name":"Jared Butler",
 "season":2025,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2024,
@@ -267,7 +267,7 @@
 "id":"3415",
 "name":"D.J. Augustin",
 "season":2015,
-"similarity":35,
+"similarity":34,
 "seasons":[
 {
 "season":2015,
@@ -295,7 +295,7 @@
 "id":"3102532",
 "name":"Vasilije Micic",
 "season":2024,
-"similarity":34,
+"similarity":33,
 "seasons":[
 {
 "season":2024,

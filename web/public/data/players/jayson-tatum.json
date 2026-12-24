@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
+"forecast_ts":"2026-12-24T19:54:27.524027+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
-"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-24__11d5010b94__6a2507ece9",
+"team_run":"2026-12-24T1953Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"4065648",
@@ -60,34 +60,34 @@
 "proj_war":[
 5.3,
 8.6,
-12.1
+12.3
 ],
 "proj_gp":[
-49,
+50,
 70,
 78
 ],
-"proj_ppg":28.2,
+"proj_ppg":28.1,
 "min":951,
 "games_left":52,
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.696,
+"p65":0.699,
 "injury":null,
 "awards":{
-"mvp":0.0454,
+"mvp":0.043,
 "all_nba":{
-"team_1":0.4992,
-"team_2":0.1733,
-"team_3":0.0203,
-"any":0.6928
+"team_1":0.5034,
+"team_2":0.1682,
+"team_3":0.0233,
+"any":0.6949
 },
-"dpoy":0.0056,
+"dpoy":0.0065,
 "all_def":{
-"team_1":0.0723,
-"team_2":0.1151,
-"any":0.1874
+"team_1":0.0739,
+"team_2":0.1124,
+"any":0.1863
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.9468,
-"any":0.9468
+"team_1":0.9516,
+"any":0.9516
 },
-"mip":0.0108
+"mip":0.0117
 },
 "stocks100":2.3,
 "team_drtg":105.4,
@@ -185,7 +185,7 @@
 "id":"1966",
 "name":"LeBron James",
 "season":2015,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2015,
@@ -213,7 +213,7 @@
 "id":"3989",
 "name":"Blake Griffin",
 "season":2019,
-"similarity":24,
+"similarity":23,
 "seasons":[
 {
 "season":2018,
@@ -245,7 +245,7 @@
 "id":"3983",
 "name":"Tyreke Evans",
 "season":2018,
-"similarity":22,
+"similarity":21,
 "seasons":[
 {
 "season":2017,
@@ -265,7 +265,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2021,
-"similarity":21,
+"similarity":20,
 "seasons":[
 {
 "season":2020,
@@ -297,7 +297,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2024,
-"similarity":20,
+"similarity":19,
 "seasons":[
 {
 "season":2023,
@@ -325,7 +325,7 @@
 "id":"3945274",
 "name":"Luka Doncic",
 "season":2025,
-"similarity":18,
+"similarity":17,
 "seasons":[
 {
 "season":2024,

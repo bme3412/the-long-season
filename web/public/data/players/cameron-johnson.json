@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
+"forecast_ts":"2026-12-24T19:54:27.524027+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
-"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-24__11d5010b94__6a2507ece9",
+"team_run":"2026-12-24T1953Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"3138196",
@@ -60,10 +60,10 @@
 "proj_war":[
 0.5,
 2.6,
-5.3
+5.2
 ],
 "proj_gp":[
-48,
+49,
 70,
 78
 ],
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.5801,
+"p65":0.5845,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0015,
-"team_3":0.0042,
-"any":0.0057
+"team_2":0.0005,
+"team_3":0.0041,
+"any":0.0046
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0034,
-"team_2":0.0051,
-"any":0.0085
+"team_1":0.0017,
+"team_2":0.0049,
+"any":0.0066
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0158,
-"any":0.0158
+"team_1":0.0131,
+"any":0.0131
 },
-"mip":0.0004
+"mip":0.0
 },
 "stocks100":2.5,
 "team_drtg":113.2,
@@ -173,7 +173,7 @@
 "id":"2426",
 "name":"Trevor Ariza",
 "season":2016,
-"similarity":56,
+"similarity":55,
 "seasons":[
 {
 "season":2015,
@@ -205,7 +205,7 @@
 "id":"2581018",
 "name":"Kentavious Caldwell-Pope",
 "season":2023,
-"similarity":53,
+"similarity":52,
 "seasons":[
 {
 "season":2022,
@@ -237,7 +237,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2024,
-"similarity":50,
+"similarity":49,
 "seasons":[
 {
 "season":2023,
@@ -265,7 +265,7 @@
 "id":"2581190",
 "name":"Josh Richardson",
 "season":2023,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2022,
@@ -289,7 +289,7 @@
 "id":"3133603",
 "name":"Kelly Oubre Jr.",
 "season":2026,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2025,
@@ -309,7 +309,7 @@
 "id":"3133626",
 "name":"Kenrich Williams",
 "season":2025,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2024,

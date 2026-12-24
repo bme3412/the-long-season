@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T13:43:20.310434+00:00",
+"forecast_ts":"2026-12-24T19:54:27.524027+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__2a29fc3bb5__6a2507ece9",
-"team_run":"2026-12-24T1342Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-24__11d5010b94__6a2507ece9",
+"team_run":"2026-12-24T1953Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"6583",
@@ -73,24 +73,24 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.6482,
+"p65":0.6389,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-26"
 },
 "awards":{
-"mvp":0.0007,
+"mvp":0.001,
 "all_nba":{
-"team_1":0.0241,
-"team_2":0.0944,
-"team_3":0.1286,
-"any":0.2471
+"team_1":0.0265,
+"team_2":0.0938,
+"team_3":0.1274,
+"any":0.2477
 },
-"dpoy":0.0002,
+"dpoy":0.0003,
 "all_def":{
-"team_1":0.0843,
-"team_2":0.1294,
-"any":0.2137
+"team_1":0.084,
+"team_2":0.1272,
+"any":0.2112
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.432,
-"any":0.432
+"team_1":0.4249,
+"any":0.4249
 },
-"mip":0.022
+"mip":0.0252
 },
 "stocks100":3.9,
 "team_drtg":115.1,
@@ -214,7 +214,7 @@
 "id":"996",
 "name":"Pau Gasol",
 "season":2017,
-"similarity":15,
+"similarity":14,
 "seasons":[
 {
 "season":2016,
@@ -238,7 +238,7 @@
 "id":"1977",
 "name":"Chris Bosh",
 "season":2016,
-"similarity":15,
+"similarity":14,
 "seasons":[
 {
 "season":2015,
@@ -306,7 +306,7 @@
 "id":"4257",
 "name":"Derrick Favors",
 "season":2019,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2018,
