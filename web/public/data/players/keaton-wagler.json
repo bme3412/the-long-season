@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T19:54:27.524027+00:00",
+"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__11d5010b94__6a2507ece9",
-"team_run":"2026-12-24T1953Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__050d92a76c__6a2507ece9",
+"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"5254165",
@@ -63,8 +63,8 @@
 2.1
 ],
 "proj_gp":[
-59,
-77,
+58,
+76,
 81
 ],
 "proj_ppg":10.4,
@@ -75,7 +75,7 @@
 "ineligible_65":false,
 "p65":0.0,
 "injury":{
-"status":"Out",
+"status":"Day-To-Day",
 "return_date":"2026-12-26"
 },
 "awards":{
@@ -92,11 +92,11 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.003,
+"roy":0.0035,
 "all_rookie":{
-"team_1":0.1119,
-"team_2":0.2883,
-"any":0.4002
+"team_1":0.1121,
+"team_2":0.2895,
+"any":0.4016
 },
 "smoy":0.0,
 "all_star":{
@@ -133,7 +133,7 @@
 "id":"4845367",
 "name":"Stephon Castle",
 "season":2025,
-"similarity":24,
+"similarity":23,
 "seasons":[
 {
 "season":2025,
@@ -153,7 +153,7 @@
 "id":"4683634",
 "name":"Bennedict Mathurin",
 "season":2026,
-"similarity":23,
+"similarity":21,
 "seasons":[
 {
 "season":2025,
@@ -173,7 +173,7 @@
 "id":"4437244",
 "name":"Jalen Green",
 "season":2023,
-"similarity":22,
+"similarity":21,
 "seasons":[
 {
 "season":2022,
@@ -205,7 +205,7 @@
 "id":"4395625",
 "name":"RJ Barrett",
 "season":2022,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2021,
@@ -237,7 +237,7 @@
 "id":"4432573",
 "name":"Paolo Banchero",
 "season":2023,
-"similarity":18,
+"similarity":17,
 "seasons":[
 {
 "season":2023,
@@ -265,7 +265,7 @@
 "id":"4914336",
 "name":"Shaedon Sharpe",
 "season":2024,
-"similarity":18,
+"similarity":17,
 "seasons":[
 {
 "season":2023,

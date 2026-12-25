@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T19:54:27.524027+00:00",
+"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__11d5010b94__6a2507ece9",
-"team_run":"2026-12-24T1953Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__050d92a76c__6a2507ece9",
+"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"6583",
@@ -58,7 +58,7 @@
 "impact_season":3.7,
 "war":2.9,
 "proj_war":[
-4.3,
+4.2,
 7.3,
 10.8
 ],
@@ -67,30 +67,30 @@
 68,
 76
 ],
-"proj_ppg":24.8,
+"proj_ppg":24.7,
 "min":900,
 "games_left":51,
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.6389,
+"p65":0.6395,
 "injury":{
-"status":"Out",
+"status":"Day-To-Day",
 "return_date":"2026-12-26"
 },
 "awards":{
-"mvp":0.001,
+"mvp":0.0017,
 "all_nba":{
-"team_1":0.0265,
-"team_2":0.0938,
-"team_3":0.1274,
-"any":0.2477
+"team_1":0.0257,
+"team_2":0.0909,
+"team_3":0.1305,
+"any":0.2471
 },
-"dpoy":0.0003,
+"dpoy":0.0008,
 "all_def":{
-"team_1":0.084,
-"team_2":0.1272,
-"any":0.2112
+"team_1":0.0823,
+"team_2":0.1298,
+"any":0.2121
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.4249,
-"any":0.4249
+"team_1":0.419,
+"any":0.419
 },
-"mip":0.0252
+"mip":0.0228
 },
 "stocks100":3.9,
 "team_drtg":115.1,
@@ -182,7 +182,7 @@
 "id":"2983",
 "name":"LaMarcus Aldridge",
 "season":2018,
-"similarity":31,
+"similarity":29,
 "seasons":[
 {
 "season":2017,
@@ -238,7 +238,7 @@
 "id":"1977",
 "name":"Chris Bosh",
 "season":2016,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2015,
@@ -254,7 +254,7 @@
 "id":"3206",
 "name":"Marc Gasol",
 "season":2015,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2015,
@@ -282,7 +282,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2025,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2024,

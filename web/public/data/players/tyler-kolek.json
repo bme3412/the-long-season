@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T19:54:27.524027+00:00",
+"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__11d5010b94__6a2507ece9",
-"team_run":"2026-12-24T1953Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__050d92a76c__6a2507ece9",
+"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"4433225",
@@ -58,7 +58,7 @@
 "impact_season":3.0,
 "war":0.5,
 "proj_war":[
-0.1,
+0.0,
 1.1,
 2.4
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0004,
-"any":0.0004
+"team_1":0.0006,
+"any":0.0006
 },
 "mip":0.0
 },
@@ -143,7 +143,7 @@
 "id":"3135046",
 "name":"Tyus Jones",
 "season":2023,
-"similarity":20,
+"similarity":19,
 "seasons":[
 {
 "season":2022,
@@ -175,7 +175,7 @@
 "id":"2580782",
 "name":"Spencer Dinwiddie",
 "season":2018,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2017,
@@ -207,7 +207,7 @@
 "id":"2991230",
 "name":"Fred VanVleet",
 "season":2019,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2018,
@@ -239,7 +239,7 @@
 "id":"3059310",
 "name":"Monte Morris",
 "season":2023,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2022,
@@ -287,7 +287,7 @@
 "id":"4303",
 "name":"Donald Sloan",
 "season":2015,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2015,

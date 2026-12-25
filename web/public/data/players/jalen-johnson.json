@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T19:54:27.524027+00:00",
+"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__11d5010b94__6a2507ece9",
-"team_run":"2026-12-24T1953Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__050d92a76c__6a2507ece9",
+"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"4701230",
@@ -58,7 +58,7 @@
 "impact_season":-0.8,
 "war":1.0,
 "proj_war":[
-0.4,
+0.3,
 2.5,
 5.5
 ],
@@ -67,13 +67,13 @@
 61,
 71
 ],
-"proj_ppg":17.4,
+"proj_ppg":17.3,
 "min":694,
 "games_left":53,
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.287,
+"p65":0.2808,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-29"
@@ -82,15 +82,15 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0015,
-"team_2":0.0085,
-"team_3":0.0174,
-"any":0.0274
+"team_2":0.009,
+"team_3":0.0183,
+"any":0.0288
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0044,
-"team_2":0.0077,
-"any":0.0121
+"team_1":0.0056,
+"team_2":0.0097,
+"any":0.0153
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0657,
-"any":0.0657
+"team_1":0.0664,
+"any":0.0664
 },
 "mip":0.0
 },
@@ -164,7 +164,7 @@
 "id":"4395625",
 "name":"RJ Barrett",
 "season":2025,
-"similarity":57,
+"similarity":56,
 "seasons":[
 {
 "season":2024,
@@ -188,7 +188,7 @@
 "id":"3913176",
 "name":"Brandon Ingram",
 "season":2022,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2021,
@@ -220,7 +220,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2022,
-"similarity":46,
+"similarity":45,
 "seasons":[
 {
 "season":2021,
@@ -252,7 +252,7 @@
 "id":"4432573",
 "name":"Paolo Banchero",
 "season":2026,
-"similarity":35,
+"similarity":33,
 "seasons":[
 {
 "season":2025,
@@ -272,7 +272,7 @@
 "id":"3155942",
 "name":"Domantas Sabonis",
 "season":2021,
-"similarity":33,
+"similarity":32,
 "seasons":[
 {
 "season":2020,
@@ -304,7 +304,7 @@
 "id":"3989",
 "name":"Blake Griffin",
 "season":2018,
-"similarity":33,
+"similarity":32,
 "seasons":[
 {
 "season":2017,

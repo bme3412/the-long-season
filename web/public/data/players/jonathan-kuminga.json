@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T19:54:27.524027+00:00",
+"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__11d5010b94__6a2507ece9",
-"team_run":"2026-12-24T1953Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__050d92a76c__6a2507ece9",
+"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"4433247",
@@ -60,12 +60,12 @@
 "proj_war":[
 -1.7,
 0.8,
-3.6
+3.5
 ],
 "proj_gp":[
-61,
-77,
-81
+59,
+75,
+80
 ],
 "proj_ppg":14.8,
 "min":963,
@@ -73,21 +73,24 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8572,
-"injury":null,
-"awards":{
-"mvp":0.0001,
-"all_nba":{
-"team_1":0.0008,
-"team_2":0.0061,
-"team_3":0.0138,
-"any":0.0207
+"p65":0.8352,
+"injury":{
+"status":"Out",
+"return_date":"2026-12-27"
 },
-"dpoy":0.001,
+"awards":{
+"mvp":0.0,
+"all_nba":{
+"team_1":0.0006,
+"team_2":0.0033,
+"team_3":0.0098,
+"any":0.0137
+},
+"dpoy":0.0011,
 "all_def":{
-"team_1":0.0307,
-"team_2":0.0548,
-"any":0.0855
+"team_1":0.0317,
+"team_2":0.0575,
+"any":0.0892
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0587,
-"any":0.0587
+"team_1":0.0555,
+"any":0.0555
 },
-"mip":0.0043
+"mip":0.0036
 },
 "stocks100":2.3,
 "team_drtg":106.7,
@@ -161,7 +164,7 @@
 "id":"4278594",
 "name":"Naji Marshall",
 "season":2023,
-"similarity":71,
+"similarity":70,
 "seasons":[
 {
 "season":2022,
@@ -193,7 +196,7 @@
 "id":"2982340",
 "name":"Justin Anderson",
 "season":2017,
-"similarity":61,
+"similarity":60,
 "seasons":[
 {
 "season":2016,
@@ -221,7 +224,7 @@
 "id":"4395723",
 "name":"Keldon Johnson",
 "season":2024,
-"similarity":61,
+"similarity":60,
 "seasons":[
 {
 "season":2023,
@@ -249,7 +252,7 @@
 "id":"6462",
 "name":"Marcus Morris Sr.",
 "season":2016,
-"similarity":61,
+"similarity":59,
 "seasons":[
 {
 "season":2015,
@@ -281,7 +284,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2021,
-"similarity":57,
+"similarity":55,
 "seasons":[
 {
 "season":2020,
@@ -313,7 +316,7 @@
 "id":"3917376",
 "name":"Jaylen Brown",
 "season":2018,
-"similarity":56,
+"similarity":55,
 "seasons":[
 {
 "season":2017,

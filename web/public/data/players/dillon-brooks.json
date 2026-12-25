@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T19:54:27.524027+00:00",
+"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__11d5010b94__6a2507ece9",
-"team_run":"2026-12-24T1953Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__050d92a76c__6a2507ece9",
+"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"3155526",
@@ -63,7 +63,7 @@
 2.0
 ],
 "proj_gp":[
-48,
+49,
 68,
 76
 ],
@@ -73,7 +73,7 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.5791,
+"p65":0.5872,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-30"
@@ -81,16 +81,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0005,
-"team_2":0.0015,
-"team_3":0.0041,
-"any":0.0061
+"team_1":0.0,
+"team_2":0.0018,
+"team_3":0.0037,
+"any":0.0055
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0008,
-"team_2":0.0022,
-"any":0.003
+"team_1":0.0009,
+"team_2":0.0013,
+"any":0.0022
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0157,
-"any":0.0157
+"team_1":0.0141,
+"any":0.0141
 },
-"mip":0.0003
+"mip":0.0
 },
 "stocks100":1.1,
 "team_drtg":114.2,
@@ -188,7 +188,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2026,
-"similarity":62,
+"similarity":61,
 "seasons":[
 {
 "season":2025,
@@ -208,7 +208,7 @@
 "id":"6622",
 "name":"Mike Scott",
 "season":2018,
-"similarity":53,
+"similarity":52,
 "seasons":[
 {
 "season":2017,
@@ -236,7 +236,7 @@
 "id":"3134907",
 "name":"Kyle Kuzma",
 "season":2026,
-"similarity":47,
+"similarity":45,
 "seasons":[
 {
 "season":2025,
@@ -256,7 +256,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2021,
-"similarity":44,
+"similarity":43,
 "seasons":[
 {
 "season":2020,
@@ -284,7 +284,7 @@
 "id":"2394",
 "name":"Kevin Martin",
 "season":2015,
-"similarity":38,
+"similarity":37,
 "seasons":[
 {
 "season":2015,
@@ -300,7 +300,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2026,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2025,

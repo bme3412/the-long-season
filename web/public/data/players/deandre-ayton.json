@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T19:54:27.524027+00:00",
+"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__11d5010b94__6a2507ece9",
-"team_run":"2026-12-24T1953Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__050d92a76c__6a2507ece9",
+"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"4278129",
@@ -65,7 +65,7 @@
 "proj_gp":[
 35,
 55,
-71
+72
 ],
 "proj_ppg":4.0,
 "min":308,
@@ -179,7 +179,7 @@
 "id":"2968439",
 "name":"Aron Baynes",
 "season":2015,
-"similarity":22,
+"similarity":21,
 "seasons":[
 {
 "season":2015,
@@ -207,7 +207,7 @@
 "id":"6631",
 "name":"Tyler Zeller",
 "season":2018,
-"similarity":20,
+"similarity":19,
 "seasons":[
 {
 "season":2017,
@@ -231,7 +231,7 @@
 "id":"4298",
 "name":"Timofey Mozgov",
 "season":2016,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2015,
@@ -255,7 +255,7 @@
 "id":"4017837",
 "name":"Ivica Zubac",
 "season":2026,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2025,
@@ -275,7 +275,7 @@
 "id":"2993370",
 "name":"Richaun Holmes",
 "season":2022,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2021,
@@ -303,7 +303,7 @@
 "id":"2758",
 "name":"Marcin Gortat",
 "season":2017,
-"similarity":11,
+"similarity":10,
 "seasons":[
 {
 "season":2016,

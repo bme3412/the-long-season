@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T19:54:27.524027+00:00",
+"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__11d5010b94__6a2507ece9",
-"team_run":"2026-12-24T1953Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__050d92a76c__6a2507ece9",
+"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"3150844",
@@ -59,12 +59,12 @@
 "war":0.5,
 "proj_war":[
 0.0,
-0.9,
+1.0,
 2.4
 ],
 "proj_gp":[
-32,
-52,
+33,
+53,
 69
 ],
 "proj_ppg":7.3,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0002,
-"any":0.0002
+"team_1":0.0006,
+"any":0.0006
 },
 "mip":0.0
 },
@@ -179,7 +179,7 @@
 "id":"2489663",
 "name":"Kelly Olynyk",
 "season":2023,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2022,
@@ -207,7 +207,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2026,
-"similarity":21,
+"similarity":20,
 "seasons":[
 {
 "season":2025,
@@ -227,7 +227,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2025,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2024,
@@ -251,7 +251,7 @@
 "id":"3032978",
 "name":"Dario Saric",
 "season":2024,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2023,
@@ -275,7 +275,7 @@
 "id":"6578",
 "name":"Harrison Barnes",
 "season":2021,
-"similarity":15,
+"similarity":14,
 "seasons":[
 {
 "season":2020,
@@ -307,7 +307,7 @@
 "id":"4249",
 "name":"Gordon Hayward",
 "season":2021,
-"similarity":15,
+"similarity":14,
 "seasons":[
 {
 "season":2020,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T19:54:27.524027+00:00",
+"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__11d5010b94__6a2507ece9",
-"team_run":"2026-12-24T1953Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__050d92a76c__6a2507ece9",
+"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"5104155",
@@ -58,13 +58,13 @@
 "impact_season":-2.1,
 "war":-0.1,
 "proj_war":[
--2.2,
+-2.1,
 -0.2,
-1.8
+1.7
 ],
 "proj_gp":[
-60,
-77,
+59,
+76,
 81
 ],
 "proj_ppg":7.1,
@@ -73,7 +73,7 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.656,
+"p65":0.633,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -85,8 +85,8 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0025,
-"team_2":0.0035,
+"team_1":0.0017,
+"team_2":0.0043,
 "any":0.006
 },
 "roy":0.0,
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0005,
+"smoy":0.0002,
 "all_star":{
-"team_1":0.001,
-"any":0.001
+"team_1":0.0008,
+"any":0.0008
 },
 "mip":0.0
 },
@@ -149,7 +149,7 @@
 "id":"3936099",
 "name":"Derrick Jones Jr.",
 "season":2021,
-"similarity":67,
+"similarity":66,
 "seasons":[
 {
 "season":2020,
@@ -181,7 +181,7 @@
 "id":"5105553",
 "name":"Julian Phillips",
 "season":2025,
-"similarity":55,
+"similarity":54,
 "seasons":[
 {
 "season":2024,
@@ -205,7 +205,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2023,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2022,
@@ -237,7 +237,7 @@
 "id":"4592479",
 "name":"Julian Champagnie",
 "season":2024,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2023,
@@ -265,7 +265,7 @@
 "id":"4684806",
 "name":"Taylor Hendricks",
 "season":2026,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2025,
@@ -285,7 +285,7 @@
 "id":"6591",
 "name":"Maurice Harkless",
 "season":2017,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2016,

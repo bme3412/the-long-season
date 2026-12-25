@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T19:54:27.524027+00:00",
+"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__11d5010b94__6a2507ece9",
-"team_run":"2026-12-24T1953Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__050d92a76c__6a2507ece9",
+"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"2991350",
@@ -59,13 +59,13 @@
 "war":1.2,
 "proj_war":[
 1.4,
-3.2,
+3.3,
 5.8
 ],
 "proj_gp":[
-35,
-59,
-70
+37,
+60,
+71
 ],
 "proj_ppg":8.7,
 "min":429,
@@ -74,10 +74,7 @@
 "can_miss":3,
 "ineligible_65":false,
 "p65":0.0,
-"injury":{
-"status":"Out",
-"return_date":"2026-12-27"
-},
+"injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
@@ -100,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0049,
-"any":0.0049
+"team_1":0.0065,
+"any":0.0065
 },
 "mip":0.0
 },
@@ -188,7 +185,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2026,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2025,
@@ -208,7 +205,7 @@
 "id":"2386",
 "name":"Andre Iguodala",
 "season":2017,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2016,
@@ -240,7 +237,7 @@
 "id":"2596112",
 "name":"Javonte Green",
 "season":2026,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2025,
@@ -260,7 +257,7 @@
 "id":"3995",
 "name":"Jrue Holiday",
 "season":2021,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2020,
@@ -292,7 +289,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2026,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2025,
@@ -312,7 +309,7 @@
 "id":"3135045",
 "name":"Grayson Allen",
 "season":2026,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2025,

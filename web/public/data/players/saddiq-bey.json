@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T19:54:27.524027+00:00",
+"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__11d5010b94__6a2507ece9",
-"team_run":"2026-12-24T1953Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__050d92a76c__6a2507ece9",
+"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"4397136",
@@ -63,8 +63,8 @@
 7.1
 ],
 "proj_gp":[
-62,
-78,
+61,
+77,
 82
 ],
 "proj_ppg":13.7,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8386,
+"p65":0.8275,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0004,
-"team_3":0.0018,
-"any":0.0022
+"team_1":0.0002,
+"team_2":0.001,
+"team_3":0.0014,
+"any":0.0026
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0016,
-"team_2":0.0045,
-"any":0.0061
+"team_1":0.0019,
+"team_2":0.0041,
+"any":0.006
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.1612,
+"smoy":0.1553,
 "all_star":{
-"team_1":0.0161,
-"any":0.0161
+"team_1":0.0175,
+"any":0.0175
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":2.1,
 "team_drtg":115.0,
@@ -161,7 +161,7 @@
 "id":"6466",
 "name":"Chandler Parsons",
 "season":2015,
-"similarity":69,
+"similarity":68,
 "seasons":[
 {
 "season":2015,
@@ -189,7 +189,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2024,
-"similarity":66,
+"similarity":65,
 "seasons":[
 {
 "season":2023,
@@ -217,7 +217,7 @@
 "id":"2778",
 "name":"CJ Miles",
 "season":2015,
-"similarity":56,
+"similarity":55,
 "seasons":[
 {
 "season":2015,
@@ -245,7 +245,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2019,
-"similarity":56,
+"similarity":55,
 "seasons":[
 {
 "season":2018,
@@ -277,7 +277,7 @@
 "id":"6619",
 "name":"Terrence Ross",
 "season":2019,
-"similarity":56,
+"similarity":54,
 "seasons":[
 {
 "season":2018,
@@ -309,7 +309,7 @@
 "id":"2528210",
 "name":"Tim Hardaway Jr.",
 "season":2022,
-"similarity":55,
+"similarity":54,
 "seasons":[
 {
 "season":2021,

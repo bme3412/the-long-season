@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T19:54:27.524027+00:00",
+"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__11d5010b94__6a2507ece9",
-"team_run":"2026-12-24T1953Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__050d92a76c__6a2507ece9",
+"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"3936299",
@@ -59,35 +59,35 @@
 "war":3.7,
 "proj_war":[
 6.2,
-9.6,
-13.3
+9.5,
+13.2
 ],
 "proj_gp":[
 59,
 76,
 81
 ],
-"proj_ppg":25.9,
+"proj_ppg":25.8,
 "min":963,
 "games_left":54,
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8364,
+"p65":0.8289,
 "injury":null,
 "awards":{
-"mvp":0.0208,
+"mvp":0.0187,
 "all_nba":{
-"team_1":0.293,
-"team_2":0.3363,
-"team_3":0.1331,
-"any":0.7624
+"team_1":0.2899,
+"team_2":0.3331,
+"team_3":0.135,
+"any":0.758
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0313,
-"team_2":0.0566,
-"any":0.0879
+"team_1":0.0336,
+"team_2":0.0545,
+"any":0.0881
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.8598,
-"any":0.8598
+"team_1":0.8552,
+"any":0.8552
 },
-"mip":0.0059
+"mip":0.0056
 },
 "stocks100":3.0,
 "team_drtg":113.2,
@@ -185,7 +185,7 @@
 "id":"6442",
 "name":"Kyrie Irving",
 "season":2023,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2022,
@@ -213,7 +213,7 @@
 "id":"3908809",
 "name":"Donovan Mitchell",
 "season":2026,
-"similarity":32,
+"similarity":30,
 "seasons":[
 {
 "season":2025,
@@ -233,7 +233,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2019,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2018,
@@ -265,7 +265,7 @@
 "id":"3975",
 "name":"Stephen Curry",
 "season":2019,
-"similarity":28,
+"similarity":27,
 "seasons":[
 {
 "season":2018,
@@ -297,7 +297,7 @@
 "id":"6450",
 "name":"Kawhi Leonard",
 "season":2023,
-"similarity":27,
+"similarity":25,
 "seasons":[
 {
 "season":2023,
@@ -325,7 +325,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2024,
-"similarity":26,
+"similarity":25,
 "seasons":[
 {
 "season":2023,

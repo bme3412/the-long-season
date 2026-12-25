@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T19:54:27.524027+00:00",
+"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__11d5010b94__6a2507ece9",
-"team_run":"2026-12-24T1953Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__050d92a76c__6a2507ece9",
+"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"4398207",
@@ -65,7 +65,7 @@
 "proj_gp":[
 48,
 66,
-77
+78
 ],
 "proj_ppg":4.7,
 "min":388,
@@ -143,7 +143,7 @@
 "id":"3999",
 "name":"James Johnson",
 "season":2015,
-"similarity":15,
+"similarity":14,
 "seasons":[
 {
 "season":2015,
@@ -203,7 +203,7 @@
 "id":"4277813",
 "name":"Herbert Jones",
 "season":2024,
-"similarity":12,
+"similarity":11,
 "seasons":[
 {
 "season":2023,
@@ -231,7 +231,7 @@
 "id":"2531367",
 "name":"Dwight Powell",
 "season":2018,
-"similarity":12,
+"similarity":11,
 "seasons":[
 {
 "season":2017,
@@ -263,7 +263,7 @@
 "id":"2580365",
 "name":"Larry Nance Jr.",
 "season":2024,
-"similarity":11,
+"similarity":10,
 "seasons":[
 {
 "season":2023,
@@ -291,7 +291,7 @@
 "id":"2534781",
 "name":"Gorgui Dieng",
 "season":2020,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2019,

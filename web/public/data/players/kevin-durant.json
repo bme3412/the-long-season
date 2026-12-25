@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T19:54:27.524027+00:00",
+"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__11d5010b94__6a2507ece9",
-"team_run":"2026-12-24T1953Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__050d92a76c__6a2507ece9",
+"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"3202",
@@ -60,7 +60,7 @@
 "proj_war":[
 2.2,
 4.8,
-7.9
+7.8
 ],
 "proj_gp":[
 61,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8577,
+"p65":0.8561,
 "injury":null,
 "awards":{
-"mvp":0.0036,
+"mvp":0.0031,
 "all_nba":{
-"team_1":0.0878,
-"team_2":0.2677,
-"team_3":0.2382,
-"any":0.5937
+"team_1":0.0874,
+"team_2":0.27,
+"team_3":0.2396,
+"any":0.597
 },
-"dpoy":0.0003,
+"dpoy":0.0002,
 "all_def":{
-"team_1":0.0128,
-"team_2":0.0276,
-"any":0.0404
+"team_1":0.0134,
+"team_2":0.0261,
+"any":0.0395
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.6788,
-"any":0.6788
+"team_1":0.6801,
+"any":0.6801
 },
 "mip":0.0
 },
@@ -197,7 +197,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2023,
-"similarity":7,
+"similarity":6,
 "seasons":[
 {
 "season":2022,
@@ -217,7 +217,7 @@
 "id":"3978",
 "name":"DeMar DeRozan",
 "season":2024,
-"similarity":6,
+"similarity":5,
 "seasons":[
 {
 "season":2023,
@@ -265,7 +265,7 @@
 "id":"1966",
 "name":"LeBron James",
 "season":2026,
-"similarity":5,
+"similarity":4,
 "seasons":[
 {
 "season":2025,
@@ -285,7 +285,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2026,
-"similarity":4,
+"similarity":3,
 "seasons":[
 {
 "season":2025,
@@ -305,7 +305,7 @@
 "id":"609",
 "name":"Dirk Nowitzki",
 "season":2015,
-"similarity":4,
+"similarity":3,
 "seasons":[
 {
 "season":2015,

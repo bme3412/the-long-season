@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T19:54:27.524027+00:00",
+"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__11d5010b94__6a2507ece9",
-"team_run":"2026-12-24T1953Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__050d92a76c__6a2507ece9",
+"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"4397077",
@@ -63,9 +63,9 @@
 3.9
 ],
 "proj_gp":[
-50,
+49,
 69,
-77
+78
 ],
 "proj_ppg":9.5,
 "min":622,
@@ -73,7 +73,7 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.0188,
+"p65":0.0166,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -85,9 +85,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0,
+"team_1":0.0001,
 "team_2":0.0002,
-"any":0.0002
+"any":0.0003
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0001,
+"smoy":0.0,
 "all_star":{
-"team_1":0.0014,
-"any":0.0014
+"team_1":0.0021,
+"any":0.0021
 },
 "mip":0.0
 },
@@ -173,7 +173,7 @@
 "id":"3064559",
 "name":"Damian Jones",
 "season":2022,
-"similarity":57,
+"similarity":56,
 "seasons":[
 {
 "season":2021,
@@ -197,7 +197,7 @@
 "id":"4278049",
 "name":"Daniel Gafford",
 "season":2026,
-"similarity":43,
+"similarity":42,
 "seasons":[
 {
 "season":2025,
@@ -217,7 +217,7 @@
 "id":"4017837",
 "name":"Ivica Zubac",
 "season":2022,
-"similarity":26,
+"similarity":25,
 "seasons":[
 {
 "season":2021,
@@ -249,7 +249,7 @@
 "id":"3032976",
 "name":"Rudy Gobert",
 "season":2023,
-"similarity":25,
+"similarity":24,
 "seasons":[
 {
 "season":2022,
@@ -281,7 +281,7 @@
 "id":"4278076",
 "name":"Nick Richards",
 "season":2024,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2023,
@@ -309,7 +309,7 @@
 "id":"2596107",
 "name":"Alex Len",
 "season":2018,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2017,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T19:54:27.524027+00:00",
+"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__11d5010b94__6a2507ece9",
-"team_run":"2026-12-24T1953Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__050d92a76c__6a2507ece9",
+"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"4873153",
@@ -59,11 +59,11 @@
 "war":-0.2,
 "proj_war":[
 -2.5,
--0.3,
-1.6
+-0.4,
+1.7
 ],
 "proj_gp":[
-55,
+56,
 75,
 81
 ],
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0009,
+"roy":0.0012,
 "all_rookie":{
-"team_1":0.0464,
-"team_2":0.1622,
-"any":0.2086
+"team_1":0.041,
+"team_2":0.1641,
+"any":0.2051
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0014,
-"any":0.0014
+"team_1":0.0015,
+"any":0.0015
 },
 "mip":0.0
 },
@@ -130,7 +130,7 @@
 "id":"4066392",
 "name":"Isaiah Roby",
 "season":2021,
-"similarity":50,
+"similarity":48,
 "seasons":[
 {
 "season":2020,
@@ -154,7 +154,7 @@
 "id":"4610139",
 "name":"Jeremy Sochan",
 "season":2023,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2023,
@@ -178,7 +178,7 @@
 "id":"4683021",
 "name":"Deni Avdija",
 "season":2023,
-"similarity":37,
+"similarity":36,
 "seasons":[
 {
 "season":2022,
@@ -210,7 +210,7 @@
 "id":"5104155",
 "name":"Bilal Coulibaly",
 "season":2025,
-"similarity":36,
+"similarity":34,
 "seasons":[
 {
 "season":2024,
@@ -234,7 +234,7 @@
 "id":"4684742",
 "name":"Ausar Thompson",
 "season":2024,
-"similarity":34,
+"similarity":33,
 "seasons":[
 {
 "season":2024,
@@ -258,7 +258,7 @@
 "id":"6647",
 "name":"Henry Sims",
 "season":2015,
-"similarity":33,
+"similarity":32,
 "seasons":[
 {
 "season":2015,

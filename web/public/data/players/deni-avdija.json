@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-24T19:54:27.524027+00:00",
+"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-24__11d5010b94__6a2507ece9",
-"team_run":"2026-12-24T1953Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__050d92a76c__6a2507ece9",
+"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
 },
 "player":{
 "id":"4683021",
@@ -59,35 +59,35 @@
 "war":2.1,
 "proj_war":[
 2.4,
-5.0,
-8.4
+5.1,
+8.5
 ],
 "proj_gp":[
 50,
 71,
 79
 ],
-"proj_ppg":24.3,
+"proj_ppg":24.4,
 "min":941,
 "games_left":52,
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6925,
+"p65":0.6968,
 "injury":null,
 "awards":{
-"mvp":0.0015,
+"mvp":0.0017,
 "all_nba":{
-"team_1":0.0337,
-"team_2":0.1235,
-"team_3":0.1614,
-"any":0.3186
+"team_1":0.0385,
+"team_2":0.1294,
+"team_3":0.1539,
+"any":0.3218
 },
-"dpoy":0.0007,
+"dpoy":0.0006,
 "all_def":{
-"team_1":0.0287,
-"team_2":0.0513,
-"any":0.08
+"team_1":0.0258,
+"team_2":0.0516,
+"any":0.0774
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.4863,
-"any":0.4863
+"team_1":0.4898,
+"any":0.4898
 },
 "mip":0.0066
 },
@@ -167,7 +167,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2016,
-"similarity":29,
+"similarity":27,
 "seasons":[
 {
 "season":2015,
@@ -199,7 +199,7 @@
 "id":"4701230",
 "name":"Jalen Johnson",
 "season":2026,
-"similarity":25,
+"similarity":23,
 "seasons":[
 {
 "season":2025,
@@ -219,7 +219,7 @@
 "id":"3989",
 "name":"Blake Griffin",
 "season":2019,
-"similarity":24,
+"similarity":23,
 "seasons":[
 {
 "season":2018,
@@ -251,7 +251,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2021,
-"similarity":24,
+"similarity":23,
 "seasons":[
 {
 "season":2020,
@@ -283,7 +283,7 @@
 "id":"4249",
 "name":"Gordon Hayward",
 "season":2015,
-"similarity":22,
+"similarity":21,
 "seasons":[
 {
 "season":2015,
@@ -311,7 +311,7 @@
 "id":"4432573",
 "name":"Paolo Banchero",
 "season":2025,
-"similarity":20,
+"similarity":19,
 "seasons":[
 {
 "season":2024,
