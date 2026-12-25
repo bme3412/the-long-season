@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
+"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__050d92a76c__6a2507ece9",
-"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__38ce30318a__6a2507ece9",
+"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
 },
 "player":{
 "id":"4397688",
@@ -63,7 +63,7 @@
 8.1
 ],
 "proj_gp":[
-40,
+39,
 62,
 72
 ],
@@ -76,18 +76,18 @@
 "p65":0.4008,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0007,
-"team_2":0.0029,
-"team_3":0.0066,
-"any":0.0102
+"team_1":0.0004,
+"team_2":0.002,
+"team_3":0.0056,
+"any":0.008
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0053,
-"team_2":0.0079,
-"any":0.0132
+"team_1":0.0039,
+"team_2":0.0104,
+"any":0.0143
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0366,
-"any":0.0366
+"team_1":0.0343,
+"any":0.0343
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":2.4,
 "team_drtg":114.5,
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":78,
+"ts":77,
 "usage100":55,
-"ft_pct":83,
-"fg3a_rate":76,
+"ft_pct":84,
+"fg3a_rate":75,
 "fta_rate":69,
 "ast100":38,
 "tov100":32,
 "dreb100":37,
 "oreb100":31,
-"blk100":22,
-"stl100":74
+"blk100":21,
+"stl100":75
 },
 "team_name":"Nets",
 "team_color":"#000000",
@@ -161,7 +161,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2017,
-"similarity":53,
+"similarity":55,
 "seasons":[
 {
 "season":2016,
@@ -193,7 +193,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2026,
-"similarity":52,
+"similarity":54,
 "seasons":[
 {
 "season":2025,
@@ -213,7 +213,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2023,
-"similarity":48,
+"similarity":51,
 "seasons":[
 {
 "season":2022,
@@ -245,7 +245,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2020,
-"similarity":45,
+"similarity":48,
 "seasons":[
 {
 "season":2019,
@@ -277,7 +277,7 @@
 "id":"3893016",
 "name":"Cedi Osman",
 "season":2022,
-"similarity":45,
+"similarity":48,
 "seasons":[
 {
 "season":2021,
@@ -301,7 +301,7 @@
 "id":"3970",
 "name":"DeMarre Carroll",
 "season":2015,
-"similarity":44,
+"similarity":46,
 "seasons":[
 {
 "season":2015,

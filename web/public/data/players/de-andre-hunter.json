@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
+"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__050d92a76c__6a2507ece9",
-"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__38ce30318a__6a2507ece9",
+"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
 },
 "player":{
 "id":"4065732",
@@ -58,9 +58,9 @@
 "impact_season":-2.9,
 "war":-0.2,
 "proj_war":[
--3.2,
+-3.3,
 -0.5,
-2.0
+2.1
 ],
 "proj_gp":[
 50,
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.714,
+"p65":0.7231,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0002,
-"team_3":0.0001,
+"team_2":0.0001,
+"team_3":0.0002,
 "any":0.0003
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0011,
-"team_2":0.0015,
-"any":0.0026
+"team_1":0.0012,
+"team_2":0.0031,
+"any":0.0043
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0043,
-"any":0.0043
+"team_1":0.0046,
+"any":0.0046
 },
-"mip":0.0004
+"mip":0.0007
 },
 "stocks100":1.2,
 "team_drtg":117.5,
@@ -119,7 +119,7 @@
 "tov100":32,
 "dreb100":37,
 "oreb100":24,
-"blk100":22,
+"blk100":21,
 "stl100":5
 },
 "team_name":"Kings",
@@ -173,7 +173,7 @@
 "id":"2595209",
 "name":"Damion Lee",
 "season":2023,
-"similarity":65,
+"similarity":67,
 "seasons":[
 {
 "season":2022,
@@ -193,7 +193,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2017,
-"similarity":57,
+"similarity":59,
 "seasons":[
 {
 "season":2016,
@@ -225,7 +225,7 @@
 "id":"2990962",
 "name":"Taurean Prince",
 "season":2023,
-"similarity":55,
+"similarity":57,
 "seasons":[
 {
 "season":2022,
@@ -257,7 +257,7 @@
 "id":"2579321",
 "name":"James Ennis III",
 "season":2020,
-"similarity":49,
+"similarity":51,
 "seasons":[
 {
 "season":2019,
@@ -281,7 +281,7 @@
 "id":"6578",
 "name":"Harrison Barnes",
 "season":2020,
-"similarity":48,
+"similarity":50,
 "seasons":[
 {
 "season":2019,
@@ -313,7 +313,7 @@
 "id":"3209",
 "name":"Jeff Green",
 "season":2019,
-"similarity":47,
+"similarity":50,
 "seasons":[
 {
 "season":2018,

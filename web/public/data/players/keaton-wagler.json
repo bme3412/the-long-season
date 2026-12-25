@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
+"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__050d92a76c__6a2507ece9",
-"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__38ce30318a__6a2507ece9",
+"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
 },
 "player":{
 "id":"5254165",
@@ -59,7 +59,7 @@
 "war":0.0,
 "proj_war":[
 -2.1,
-0.0,
+-0.0,
 2.1
 ],
 "proj_gp":[
@@ -92,16 +92,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0035,
+"roy":0.0025,
 "all_rookie":{
-"team_1":0.1121,
-"team_2":0.2895,
-"any":0.4016
+"team_1":0.1094,
+"team_2":0.2901,
+"any":0.3995
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.001,
-"any":0.001
+"team_1":0.0008,
+"any":0.0008
 },
 "mip":0.0
 },
@@ -115,7 +115,7 @@
 "percentiles":{
 "ts":11,
 "usage100":81,
-"ft_pct":82,
+"ft_pct":83,
 "fg3a_rate":55,
 "fta_rate":97,
 "ast100":63,
@@ -123,7 +123,7 @@
 "dreb100":49,
 "oreb100":39,
 "blk100":6,
-"stl100":45
+"stl100":44
 },
 "team_name":"Clippers",
 "team_color":"#C8102E",
@@ -133,7 +133,7 @@
 "id":"4845367",
 "name":"Stephon Castle",
 "season":2025,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2025,
@@ -145,7 +145,7 @@
 },
 {
 "season":2027,
-"war":2.5
+"war":2.3
 }
 ]
 },
@@ -153,7 +153,7 @@
 "id":"4683634",
 "name":"Bennedict Mathurin",
 "season":2026,
-"similarity":21,
+"similarity":24,
 "seasons":[
 {
 "season":2025,
@@ -173,7 +173,7 @@
 "id":"4437244",
 "name":"Jalen Green",
 "season":2023,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2022,
@@ -205,7 +205,7 @@
 "id":"4395625",
 "name":"RJ Barrett",
 "season":2022,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2021,
@@ -237,7 +237,7 @@
 "id":"4432573",
 "name":"Paolo Banchero",
 "season":2023,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2023,
@@ -265,7 +265,7 @@
 "id":"4914336",
 "name":"Shaedon Sharpe",
 "season":2024,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2023,

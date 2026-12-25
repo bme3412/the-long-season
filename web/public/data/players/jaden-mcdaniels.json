@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
+"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__050d92a76c__6a2507ece9",
-"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__38ce30318a__6a2507ece9",
+"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
 },
 "player":{
 "id":"4431671",
@@ -60,11 +60,11 @@
 "proj_war":[
 1.0,
 3.6,
-6.7
+6.5
 ],
 "proj_gp":[
 60,
-76,
+77,
 81
 ],
 "proj_ppg":17.3,
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8462,
+"p65":0.8489,
 "injury":null,
 "awards":{
-"mvp":0.0006,
+"mvp":0.0003,
 "all_nba":{
-"team_1":0.0055,
-"team_2":0.0288,
-"team_3":0.0645,
-"any":0.0988
+"team_1":0.0039,
+"team_2":0.0294,
+"team_3":0.0633,
+"any":0.0966
 },
-"dpoy":0.0192,
+"dpoy":0.0136,
 "all_def":{
-"team_1":0.2672,
-"team_2":0.2737,
-"any":0.5409
+"team_1":0.2576,
+"team_2":0.281,
+"any":0.5386
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2058,
-"any":0.2058
+"team_1":0.2086,
+"any":0.2086
 },
-"mip":0.0066
+"mip":0.0061
 },
 "stocks100":3.2,
 "team_drtg":106.7,
@@ -112,12 +112,12 @@
 "percentiles":{
 "ts":68,
 "usage100":64,
-"ft_pct":67,
+"ft_pct":68,
 "fg3a_rate":23,
 "fta_rate":20,
 "ast100":61,
 "tov100":66,
-"dreb100":62,
+"dreb100":61,
 "oreb100":63,
 "blk100":67,
 "stl100":69
@@ -167,7 +167,7 @@
 "id":"4431680",
 "name":"Onyeka Okongwu",
 "season":2026,
-"similarity":49,
+"similarity":51,
 "seasons":[
 {
 "season":2025,
@@ -187,7 +187,7 @@
 "id":"4396971",
 "name":"Naz Reid",
 "season":2026,
-"similarity":45,
+"similarity":48,
 "seasons":[
 {
 "season":2025,
@@ -207,7 +207,7 @@
 "id":"6466",
 "name":"Chandler Parsons",
 "season":2016,
-"similarity":42,
+"similarity":44,
 "seasons":[
 {
 "season":2015,
@@ -239,7 +239,7 @@
 "id":"2489663",
 "name":"Kelly Olynyk",
 "season":2016,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2015,
@@ -271,7 +271,7 @@
 "id":"6609",
 "name":"Khris Middleton",
 "season":2018,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2017,
@@ -303,7 +303,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2025,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2024,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
+"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__050d92a76c__6a2507ece9",
-"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__38ce30318a__6a2507ece9",
+"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
 },
 "player":{
 "id":"4277905",
@@ -58,9 +58,9 @@
 "impact_season":1.8,
 "war":2.1,
 "proj_war":[
-2.2,
+2.3,
 4.8,
-7.8
+7.9
 ],
 "proj_gp":[
 61,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.861,
+"p65":0.8637,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0009,
-"team_2":0.0047,
-"team_3":0.0126,
-"any":0.0182
+"team_1":0.0011,
+"team_2":0.0059,
+"team_3":0.0146,
+"any":0.0216
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0043,
-"team_2":0.0093,
-"any":0.0136
+"team_1":0.0039,
+"team_2":0.0095,
+"any":0.0134
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.111,
-"any":0.111
+"team_1":0.1143,
+"any":0.1143
 },
 "mip":0.0
 },
@@ -179,7 +179,7 @@
 "id":"4015",
 "name":"Jeff Teague",
 "season":2017,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2016,
@@ -211,7 +211,7 @@
 "id":"4000",
 "name":"Ty Lawson",
 "season":2015,
-"similarity":19,
+"similarity":22,
 "seasons":[
 {
 "season":2015,
@@ -231,7 +231,7 @@
 "id":"3415",
 "name":"D.J. Augustin",
 "season":2016,
-"similarity":18,
+"similarity":21,
 "seasons":[
 {
 "season":2015,
@@ -263,7 +263,7 @@
 "id":"2580782",
 "name":"Spencer Dinwiddie",
 "season":2020,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2019,
@@ -295,7 +295,7 @@
 "id":"4395712",
 "name":"Andrew Nembhard",
 "season":2026,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2025,
@@ -315,7 +315,7 @@
 "id":"2798",
 "name":"Deron Williams",
 "season":2015,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2015,

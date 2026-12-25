@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
+"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__050d92a76c__6a2507ece9",
-"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__38ce30318a__6a2507ece9",
+"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
 },
 "player":{
 "id":"2990969",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0002,
-"any":0.0002
+"team_1":0.0003,
+"any":0.0003
 },
 "mip":0.0
 },
@@ -112,14 +112,14 @@
 "percentiles":{
 "ts":3,
 "usage100":51,
-"ft_pct":21,
+"ft_pct":20,
 "fg3a_rate":80,
 "fta_rate":4,
 "ast100":41,
 "tov100":56,
-"dreb100":33,
+"dreb100":32,
 "oreb100":52,
-"blk100":22,
+"blk100":21,
 "stl100":16
 },
 "team_name":"Warriors",
@@ -185,7 +185,7 @@
 "id":"3003",
 "name":"Randy Foye",
 "season":2016,
-"similarity":27,
+"similarity":29,
 "seasons":[
 {
 "season":2015,
@@ -205,7 +205,7 @@
 "id":"1007",
 "name":"Joe Johnson",
 "season":2018,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2017,
@@ -225,7 +225,7 @@
 "id":"6619",
 "name":"Terrence Ross",
 "season":2022,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2021,
@@ -245,7 +245,7 @@
 "id":"4240",
 "name":"Avery Bradley",
 "season":2019,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2018,
@@ -273,7 +273,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2023,
-"similarity":12,
+"similarity":14,
 "seasons":[
 {
 "season":2022,
@@ -297,7 +297,7 @@
 "id":"2167",
 "name":"Boris Diaw",
 "season":2017,
-"similarity":12,
+"similarity":14,
 "seasons":[
 {
 "season":2016,

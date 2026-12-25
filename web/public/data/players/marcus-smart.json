@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
+"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__050d92a76c__6a2507ece9",
-"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__38ce30318a__6a2507ece9",
+"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
 },
 "player":{
 "id":"2990992",
@@ -58,8 +58,8 @@
 "impact_season":-4.0,
 "war":-0.2,
 "proj_war":[
--2.6,
--0.4,
+-2.7,
+-0.5,
 1.6
 ],
 "proj_gp":[
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.003,
-"any":0.003
+"team_1":0.0028,
+"any":0.0028
 },
 "mip":0.0
 },
@@ -113,14 +113,14 @@
 "ts":13,
 "usage100":43,
 "ft_pct":45,
-"fg3a_rate":82,
+"fg3a_rate":83,
 "fta_rate":47,
 "ast100":72,
 "tov100":83,
 "dreb100":24,
 "oreb100":31,
-"blk100":55,
-"stl100":45
+"blk100":56,
+"stl100":44
 },
 "team_name":"Rockets",
 "team_color":"#CE1141",
@@ -203,7 +203,7 @@
 "id":"3003",
 "name":"Randy Foye",
 "season":2017,
-"similarity":44,
+"similarity":46,
 "seasons":[
 {
 "season":2016,
@@ -219,7 +219,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2023,
-"similarity":30,
+"similarity":33,
 "seasons":[
 {
 "season":2022,
@@ -243,7 +243,7 @@
 "id":"2751",
 "name":"Monta Ellis",
 "season":2017,
-"similarity":22,
+"similarity":25,
 "seasons":[
 {
 "season":2016,
@@ -259,7 +259,7 @@
 "id":"2581018",
 "name":"Kentavious Caldwell-Pope",
 "season":2026,
-"similarity":21,
+"similarity":24,
 "seasons":[
 {
 "season":2025,
@@ -279,7 +279,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2021,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2020,
@@ -303,7 +303,7 @@
 "id":"6589",
 "name":"Draymond Green",
 "season":2026,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2025,

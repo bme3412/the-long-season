@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
+"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__050d92a76c__6a2507ece9",
-"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__38ce30318a__6a2507ece9",
+"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
 },
 "player":{
 "id":"3934723",
@@ -59,7 +59,7 @@
 "war":0.7,
 "proj_war":[
 0.6,
-1.6,
+1.5,
 3.1
 ],
 "proj_gp":[
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0004,
-"any":0.0004
+"team_1":0.001,
+"any":0.001
 },
 "mip":0.0
 },
@@ -112,14 +112,14 @@
 "percentiles":{
 "ts":83,
 "usage100":52,
-"ft_pct":35,
+"ft_pct":36,
 "fg3a_rate":76,
 "fta_rate":86,
 "ast100":7,
 "tov100":3,
 "dreb100":88,
 "oreb100":77,
-"blk100":55,
+"blk100":56,
 "stl100":3
 },
 "team_name":"Cavaliers",
@@ -185,7 +185,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2026,
-"similarity":32,
+"similarity":34,
 "seasons":[
 {
 "season":2025,
@@ -205,7 +205,7 @@
 "id":"3428",
 "name":"Danilo Gallinari",
 "season":2021,
-"similarity":27,
+"similarity":29,
 "seasons":[
 {
 "season":2020,
@@ -229,7 +229,7 @@
 "id":"6459",
 "name":"Nikola Mirotic",
 "season":2019,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2019,
@@ -241,7 +241,7 @@
 "id":"3449",
 "name":"Kevin Love",
 "season":2018,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2017,
@@ -273,7 +273,7 @@
 "id":"2797",
 "name":"Marvin Williams",
 "season":2016,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2015,
@@ -305,7 +305,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2017,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2016,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
+"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__050d92a76c__6a2507ece9",
-"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__38ce30318a__6a2507ece9",
+"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
 },
 "player":{
 "id":"5175643",
@@ -63,17 +63,17 @@
 1.8
 ],
 "proj_gp":[
-39,
+40,
 63,
 74
 ],
-"proj_ppg":10.3,
+"proj_ppg":10.4,
 "min":520,
 "games_left":52,
 "max_gp":71,
 "can_miss":6,
 "ineligible_65":false,
-"p65":0.0023,
+"p65":0.001,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0005,
-"any":0.0005
+"team_1":0.0007,
+"any":0.0007
 },
 "mip":0.0
 },
@@ -120,7 +120,7 @@
 "dreb100":9,
 "oreb100":20,
 "blk100":44,
-"stl100":74
+"stl100":75
 },
 "team_name":"Nets",
 "team_color":"#000000",
@@ -137,7 +137,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2022,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2021,
@@ -165,7 +165,7 @@
 "id":"4845367",
 "name":"Stephon Castle",
 "season":2025,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2025,
@@ -177,7 +177,7 @@
 },
 {
 "season":2027,
-"war":2.5
+"war":2.3
 }
 ]
 },
@@ -185,7 +185,7 @@
 "id":"4432168",
 "name":"Josh Christopher",
 "season":2022,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2022,
@@ -205,7 +205,7 @@
 "id":"4683678",
 "name":"Scoot Henderson",
 "season":2025,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2024,
@@ -229,7 +229,7 @@
 "id":"5174563",
 "name":"Kyshawn George",
 "season":2026,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2025,
@@ -249,7 +249,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2016,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2016,

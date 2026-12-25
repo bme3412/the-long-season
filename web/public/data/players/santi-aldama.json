@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
+"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__050d92a76c__6a2507ece9",
-"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__38ce30318a__6a2507ece9",
+"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
 },
 "player":{
 "id":"4593125",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0015,
-"any":0.0015
+"team_1":0.0008,
+"any":0.0008
 },
 "mip":0.0
 },
@@ -112,12 +112,12 @@
 "percentiles":{
 "ts":59,
 "usage100":42,
-"ft_pct":36,
+"ft_pct":37,
 "fg3a_rate":54,
 "fta_rate":39,
 "ast100":43,
 "tov100":48,
-"dreb100":60,
+"dreb100":59,
 "oreb100":81,
 "blk100":37,
 "stl100":53
@@ -161,7 +161,7 @@
 "id":"2489663",
 "name":"Kelly Olynyk",
 "season":2017,
-"similarity":65,
+"similarity":66,
 "seasons":[
 {
 "season":2016,
@@ -193,7 +193,7 @@
 "id":"3032978",
 "name":"Dario Saric",
 "season":2020,
-"similarity":64,
+"similarity":65,
 "seasons":[
 {
 "season":2019,
@@ -221,7 +221,7 @@
 "id":"3554",
 "name":"Omri Casspi",
 "season":2016,
-"similarity":48,
+"similarity":50,
 "seasons":[
 {
 "season":2015,
@@ -249,7 +249,7 @@
 "id":"4066336",
 "name":"Lauri Markkanen",
 "season":2020,
-"similarity":42,
+"similarity":44,
 "seasons":[
 {
 "season":2019,
@@ -281,7 +281,7 @@
 "id":"4432813",
 "name":"Jeremiah Robinson-Earl",
 "season":2025,
-"similarity":39,
+"similarity":42,
 "seasons":[
 {
 "season":2024,
@@ -301,7 +301,7 @@
 "id":"4066731",
 "name":"Jalen McDaniels",
 "season":2023,
-"similarity":39,
+"similarity":42,
 "seasons":[
 {
 "season":2022,

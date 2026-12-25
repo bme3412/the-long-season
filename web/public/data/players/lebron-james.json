@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
+"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__050d92a76c__6a2507ece9",
-"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__38ce30318a__6a2507ece9",
+"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
 },
 "player":{
 "id":"1966",
@@ -59,11 +59,11 @@
 "war":2.0,
 "proj_war":[
 2.4,
-5.1,
-8.4
+5.0,
+8.3
 ],
 "proj_gp":[
-42,
+41,
 64,
 74
 ],
@@ -73,24 +73,21 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.4881,
-"injury":{
-"status":"Day-To-Day",
-"return_date":"2026-12-25"
-},
+"p65":0.4694,
+"injury":null,
 "awards":{
-"mvp":0.0005,
+"mvp":0.0004,
 "all_nba":{
-"team_1":0.0067,
-"team_2":0.0367,
-"team_3":0.0581,
-"any":0.1015
+"team_1":0.0064,
+"team_2":0.033,
+"team_3":0.0592,
+"any":0.0986
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.006,
-"team_2":0.0121,
-"any":0.0181
+"team_1":0.0057,
+"team_2":0.0117,
+"any":0.0174
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2058,
-"any":0.2058
+"team_1":0.1982,
+"any":0.1982
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":2.4,
 "team_drtg":113.3,
@@ -113,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":70,
+"ts":71,
 "usage100":75,
 "ft_pct":32,
 "fg3a_rate":26,
@@ -123,7 +120,7 @@
 "dreb100":82,
 "oreb100":7,
 "blk100":51,
-"stl100":45
+"stl100":44
 },
 "team_name":"76ers",
 "team_color":"#006BB6",
@@ -206,7 +203,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2026,
-"similarity":7,
+"similarity":8,
 "seasons":[
 {
 "season":2025,
@@ -226,7 +223,7 @@
 "id":"272",
 "name":"Manu Ginobili",
 "season":2016,
-"similarity":5,
+"similarity":6,
 "seasons":[
 {
 "season":2015,
@@ -250,7 +247,7 @@
 "id":"662",
 "name":"Paul Pierce",
 "season":2015,
-"similarity":4,
+"similarity":5,
 "seasons":[
 {
 "season":2015,
@@ -270,7 +267,7 @@
 "id":"3995",
 "name":"Jrue Holiday",
 "season":2026,
-"similarity":2,
+"similarity":3,
 "seasons":[
 {
 "season":2025,
@@ -310,7 +307,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2026,
-"similarity":1,
+"similarity":2,
 "seasons":[
 {
 "season":2025,

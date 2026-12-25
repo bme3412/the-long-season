@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
+"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__050d92a76c__6a2507ece9",
-"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__38ce30318a__6a2507ece9",
+"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
 },
 "player":{
 "id":"3032976",
@@ -58,7 +58,7 @@
 "impact_season":0.9,
 "war":1.6,
 "proj_war":[
-1.5,
+1.4,
 3.7,
 6.6
 ],
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.7116,
+"p65":0.708,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0001,
 "all_nba":{
 "team_1":0.0004,
-"team_2":0.0032,
-"team_3":0.0059,
-"any":0.0095
+"team_2":0.003,
+"team_3":0.006,
+"any":0.0094
 },
-"dpoy":0.0875,
+"dpoy":0.0803,
 "all_def":{
-"team_1":0.4041,
-"team_2":0.2282,
-"any":0.6323
+"team_1":0.3933,
+"team_2":0.2294,
+"any":0.6227
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0317,
-"any":0.0317
+"team_1":0.0289,
+"any":0.0289
 },
 "mip":0.0001
 },
@@ -203,7 +203,7 @@
 "id":"2488653",
 "name":"Mason Plumlee",
 "season":2025,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2024,
@@ -227,7 +227,7 @@
 "id":"3991",
 "name":"Tyler Hansbrough",
 "season":2015,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2015,
@@ -243,7 +243,7 @@
 "id":"984",
 "name":"Tyson Chandler",
 "season":2016,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2015,
@@ -275,7 +275,7 @@
 "id":"2384",
 "name":"Dwight Howard",
 "season":2016,
-"similarity":2,
+"similarity":3,
 "seasons":[
 {
 "season":2015,
@@ -307,7 +307,7 @@
 "id":"2016",
 "name":"Zaza Pachulia",
 "season":2016,
-"similarity":2,
+"similarity":3,
 "seasons":[
 {
 "season":2015,
@@ -335,7 +335,7 @@
 "id":"1135",
 "name":"Chris Andersen",
 "season":2015,
-"similarity":1,
+"similarity":2,
 "seasons":[
 {
 "season":2015,

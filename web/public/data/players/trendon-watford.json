@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
+"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__050d92a76c__6a2507ece9",
-"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__38ce30318a__6a2507ece9",
+"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
 },
 "player":{
 "id":"4431675",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0001,
-"any":0.0001
+"team_1":0.0002,
+"any":0.0002
 },
 "mip":0.0
 },
@@ -120,7 +120,7 @@
 "dreb100":71,
 "oreb100":58,
 "blk100":62,
-"stl100":45
+"stl100":44
 },
 "team_name":"Pelicans",
 "team_color":"#0C2340",
@@ -161,7 +161,7 @@
 "id":"2531367",
 "name":"Dwight Powell",
 "season":2020,
-"similarity":10,
+"similarity":12,
 "seasons":[
 {
 "season":2019,
@@ -193,7 +193,7 @@
 "id":"3064559",
 "name":"Damian Jones",
 "season":2022,
-"similarity":6,
+"similarity":7,
 "seasons":[
 {
 "season":2021,
@@ -217,7 +217,7 @@
 "id":"4066457",
 "name":"Austin Reaves",
 "season":2023,
-"similarity":5,
+"similarity":7,
 "seasons":[
 {
 "season":2022,
@@ -249,7 +249,7 @@
 "id":"6578",
 "name":"Harrison Barnes",
 "season":2022,
-"similarity":5,
+"similarity":6,
 "seasons":[
 {
 "season":2021,
@@ -281,7 +281,7 @@
 "id":"4277847",
 "name":"Wendell Carter Jr.",
 "season":2026,
-"similarity":5,
+"similarity":6,
 "seasons":[
 {
 "season":2025,
@@ -301,7 +301,7 @@
 "id":"4396818",
 "name":"Jordan Miller",
 "season":2026,
-"similarity":4,
+"similarity":5,
 "seasons":[
 {
 "season":2025,

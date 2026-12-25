@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
+"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__050d92a76c__6a2507ece9",
-"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__38ce30318a__6a2507ece9",
+"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
 },
 "player":{
 "id":"4066457",
@@ -58,12 +58,12 @@
 "impact_season":0.2,
 "war":1.4,
 "proj_war":[
-1.2,
+1.1,
 3.7,
 6.9
 ],
 "proj_gp":[
-47,
+46,
 67,
 75
 ],
@@ -73,21 +73,21 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.605,
+"p65":0.599,
 "injury":null,
 "awards":{
-"mvp":0.0029,
+"mvp":0.0021,
 "all_nba":{
-"team_1":0.0639,
-"team_2":0.1677,
-"team_3":0.1553,
-"any":0.3869
+"team_1":0.0618,
+"team_2":0.169,
+"team_3":0.147,
+"any":0.3778
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0123,
-"team_2":0.0187,
-"any":0.031
+"team_1":0.0093,
+"team_2":0.0202,
+"any":0.0295
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.4841,
-"any":0.4841
+"team_1":0.4831,
+"any":0.4831
 },
-"mip":0.0091
+"mip":0.0093
 },
 "stocks100":1.7,
 "team_drtg":111.3,
@@ -110,15 +110,15 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":73,
+"ts":74,
 "usage100":92,
-"ft_pct":90,
+"ft_pct":91,
 "fg3a_rate":31,
-"fta_rate":81,
+"fta_rate":82,
 "ast100":77,
-"tov100":88,
+"tov100":87,
 "dreb100":24,
-"oreb100":12,
+"oreb100":11,
 "blk100":11,
 "stl100":28
 },
@@ -161,7 +161,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2025,
-"similarity":66,
+"similarity":68,
 "seasons":[
 {
 "season":2024,
@@ -185,7 +185,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2023,
-"similarity":57,
+"similarity":59,
 "seasons":[
 {
 "season":2022,
@@ -217,7 +217,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2021,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2020,
@@ -249,7 +249,7 @@
 "id":"2580782",
 "name":"Spencer Dinwiddie",
 "season":2019,
-"similarity":38,
+"similarity":40,
 "seasons":[
 {
 "season":2018,
@@ -281,7 +281,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2023,
-"similarity":38,
+"similarity":40,
 "seasons":[
 {
 "season":2022,
@@ -313,7 +313,7 @@
 "id":"4277811",
 "name":"Collin Sexton",
 "season":2024,
-"similarity":36,
+"similarity":38,
 "seasons":[
 {
 "season":2023,

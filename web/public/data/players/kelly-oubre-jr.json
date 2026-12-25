@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
+"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__050d92a76c__6a2507ece9",
-"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__38ce30318a__6a2507ece9",
+"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
 },
 "player":{
 "id":"3133603",
@@ -65,7 +65,7 @@
 "proj_gp":[
 51,
 71,
-79
+80
 ],
 "proj_ppg":13.5,
 "min":736,
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6406,
+"p65":0.643,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0011,
+"team_1":0.0005,
+"team_2":0.001,
 "team_3":0.003,
-"any":0.0042
+"any":0.0045
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0125,
-"team_2":0.0184,
-"any":0.0309
+"team_1":0.0106,
+"team_2":0.0211,
+"any":0.0317
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0197,
-"any":0.0197
+"team_1":0.0184,
+"any":0.0184
 },
 "mip":0.0004
 },
@@ -197,7 +197,7 @@
 "id":"2797",
 "name":"Marvin Williams",
 "season":2018,
-"similarity":36,
+"similarity":39,
 "seasons":[
 {
 "season":2017,
@@ -221,7 +221,7 @@
 "id":"6440",
 "name":"Tobias Harris",
 "season":2025,
-"similarity":32,
+"similarity":34,
 "seasons":[
 {
 "season":2024,
@@ -237,7 +237,7 @@
 },
 {
 "season":2027,
-"war":0.1
+"war":0.3
 }
 ]
 },
@@ -245,7 +245,7 @@
 "id":"3948153",
 "name":"Chris Boucher",
 "season":2023,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2022,
@@ -273,7 +273,7 @@
 "id":"3936099",
 "name":"Derrick Jones Jr.",
 "season":2026,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2025,
@@ -293,7 +293,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2025,
-"similarity":27,
+"similarity":30,
 "seasons":[
 {
 "season":2024,
@@ -317,7 +317,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2026,
-"similarity":27,
+"similarity":29,
 "seasons":[
 {
 "season":2025,
@@ -329,7 +329,7 @@
 },
 {
 "season":2027,
-"war":0.0
+"war":-0.1
 }
 ]
 }

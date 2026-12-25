@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
+"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__050d92a76c__6a2507ece9",
-"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__38ce30318a__6a2507ece9",
+"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
 },
 "player":{
 "id":"6583",
@@ -58,39 +58,39 @@
 "impact_season":3.7,
 "war":2.9,
 "proj_war":[
-4.2,
+4.3,
 7.3,
-10.8
+10.7
 ],
 "proj_gp":[
 48,
 68,
 76
 ],
-"proj_ppg":24.7,
+"proj_ppg":24.8,
 "min":900,
 "games_left":51,
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.6395,
+"p65":0.6342,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2026-12-26"
 },
 "awards":{
-"mvp":0.0017,
+"mvp":0.0008,
 "all_nba":{
-"team_1":0.0257,
-"team_2":0.0909,
-"team_3":0.1305,
-"any":0.2471
+"team_1":0.0258,
+"team_2":0.0919,
+"team_3":0.1277,
+"any":0.2454
 },
-"dpoy":0.0008,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0823,
-"team_2":0.1298,
-"any":0.2121
+"team_1":0.0851,
+"team_2":0.1231,
+"any":0.2082
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.419,
-"any":0.419
+"team_1":0.4307,
+"any":0.4307
 },
-"mip":0.0228
+"mip":0.0231
 },
 "stocks100":3.9,
 "team_drtg":115.1,
@@ -115,7 +115,7 @@
 "percentiles":{
 "ts":64,
 "usage100":91,
-"ft_pct":65,
+"ft_pct":66,
 "fg3a_rate":10,
 "fta_rate":78,
 "ast100":32,
@@ -182,7 +182,7 @@
 "id":"2983",
 "name":"LaMarcus Aldridge",
 "season":2018,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2017,
@@ -214,7 +214,7 @@
 "id":"996",
 "name":"Pau Gasol",
 "season":2017,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2016,
@@ -238,7 +238,7 @@
 "id":"1977",
 "name":"Chris Bosh",
 "season":2016,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2015,
@@ -254,7 +254,7 @@
 "id":"3206",
 "name":"Marc Gasol",
 "season":2015,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2015,
@@ -282,7 +282,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2025,
-"similarity":9,
+"similarity":10,
 "seasons":[
 {
 "season":2024,
@@ -298,7 +298,7 @@
 },
 {
 "season":2027,
-"war":3.5
+"war":3.6
 }
 ]
 },
@@ -306,7 +306,7 @@
 "id":"4257",
 "name":"Derrick Favors",
 "season":2019,
-"similarity":9,
+"similarity":10,
 "seasons":[
 {
 "season":2018,

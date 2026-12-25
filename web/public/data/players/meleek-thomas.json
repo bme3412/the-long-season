@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
+"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__050d92a76c__6a2507ece9",
-"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__38ce30318a__6a2507ece9",
+"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
 },
 "player":{
 "id":"5041951",
@@ -58,12 +58,12 @@
 "impact_season":-0.6,
 "war":0.3,
 "proj_war":[
--1.0,
+-1.1,
 0.7,
-2.5
+2.6
 ],
 "proj_gp":[
-48,
+49,
 68,
 76
 ],
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0021,
+"roy":0.0025,
 "all_rookie":{
-"team_1":0.0865,
-"team_2":0.2637,
-"any":0.3502
+"team_1":0.0888,
+"team_2":0.2733,
+"any":0.3621
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0023,
-"any":0.0023
+"team_1":0.0022,
+"any":0.0022
 },
 "mip":0.0
 },
@@ -110,13 +110,13 @@
 "rookie":true,
 "returning":false,
 "percentiles":{
-"ts":43,
+"ts":44,
 "usage100":69,
 "ft_pct":31,
-"fg3a_rate":65,
-"fta_rate":1,
-"ast100":35,
-"tov100":37,
+"fg3a_rate":66,
+"fta_rate":2,
+"ast100":34,
+"tov100":36,
 "dreb100":15,
 "oreb100":48,
 "blk100":11,
@@ -130,7 +130,7 @@
 "id":"3919454",
 "name":"Terence Davis",
 "season":2021,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2020,
@@ -158,7 +158,7 @@
 "id":"2999547",
 "name":"Gary Harris",
 "season":2016,
-"similarity":41,
+"similarity":44,
 "seasons":[
 {
 "season":2015,
@@ -190,7 +190,7 @@
 "id":"4683778",
 "name":"Jared McCain",
 "season":2026,
-"similarity":38,
+"similarity":41,
 "seasons":[
 {
 "season":2025,
@@ -210,7 +210,7 @@
 "id":"3907822",
 "name":"Malik Beasley",
 "season":2020,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2019,
@@ -242,7 +242,7 @@
 "id":"5124612",
 "name":"VJ Edgecombe",
 "season":2026,
-"similarity":34,
+"similarity":37,
 "seasons":[
 {
 "season":2026,
@@ -258,7 +258,7 @@
 "id":"4395630",
 "name":"Devin Vassell",
 "season":2025,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2024,

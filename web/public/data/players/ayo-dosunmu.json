@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
+"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__050d92a76c__6a2507ece9",
-"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__38ce30318a__6a2507ece9",
+"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
 },
 "player":{
 "id":"4397002",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 61,
-77,
+78,
 82
 ],
 "proj_ppg":18.4,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8619,
+"p65":0.8595,
 "injury":null,
 "awards":{
-"mvp":0.0014,
+"mvp":0.0008,
 "all_nba":{
-"team_1":0.0095,
-"team_2":0.0486,
-"team_3":0.0919,
-"any":0.15
+"team_1":0.0092,
+"team_2":0.0427,
+"team_3":0.0937,
+"any":0.1456
 },
-"dpoy":0.0016,
+"dpoy":0.001,
 "all_def":{
-"team_1":0.0464,
-"team_2":0.0797,
-"any":0.1261
+"team_1":0.0409,
+"team_2":0.0761,
+"any":0.117
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2418,
-"any":0.2418
+"team_1":0.241,
+"any":0.241
 },
-"mip":0.0067
+"mip":0.0065
 },
 "stocks100":2.4,
 "team_drtg":106.7,
@@ -161,7 +161,7 @@
 "id":"3056247",
 "name":"Kendrick Nunn",
 "season":2021,
-"similarity":56,
+"similarity":58,
 "seasons":[
 {
 "season":2020,
@@ -181,7 +181,7 @@
 "id":"4278039",
 "name":"Nickeil Alexander-Walker",
 "season":2026,
-"similarity":53,
+"similarity":55,
 "seasons":[
 {
 "season":2025,
@@ -201,7 +201,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2021,
-"similarity":53,
+"similarity":55,
 "seasons":[
 {
 "season":2020,
@@ -229,7 +229,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2020,
-"similarity":52,
+"similarity":54,
 "seasons":[
 {
 "season":2019,
@@ -261,7 +261,7 @@
 "id":"2990984",
 "name":"Buddy Hield",
 "season":2018,
-"similarity":51,
+"similarity":53,
 "seasons":[
 {
 "season":2017,
@@ -293,7 +293,7 @@
 "id":"6588",
 "name":"Evan Fournier",
 "season":2020,
-"similarity":50,
+"similarity":52,
 "seasons":[
 {
 "season":2019,

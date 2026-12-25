@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
+"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__050d92a76c__6a2507ece9",
-"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__38ce30318a__6a2507ece9",
+"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
 },
 "player":{
 "id":"4397233",
@@ -58,7 +58,7 @@
 "impact_season":-4.1,
 "war":-0.0,
 "proj_war":[
--1.7,
+-1.8,
 -0.0,
 1.5
 ],
@@ -110,9 +110,9 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":40,
+"ts":41,
 "usage100":5,
-"ft_pct":67,
+"ft_pct":68,
 "fg3a_rate":89,
 "fta_rate":25,
 "ast100":32,
@@ -149,7 +149,7 @@
 "id":"4066218",
 "name":"Grant Williams",
 "season":2024,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2023,
@@ -177,7 +177,7 @@
 "id":"4280151",
 "name":"Corey Kispert",
 "season":2025,
-"similarity":35,
+"similarity":38,
 "seasons":[
 {
 "season":2024,
@@ -201,7 +201,7 @@
 "id":"6634",
 "name":"Hollis Thompson",
 "season":2016,
-"similarity":35,
+"similarity":38,
 "seasons":[
 {
 "season":2015,
@@ -221,7 +221,7 @@
 "id":"4431714",
 "name":"Jalen Wilson",
 "season":2025,
-"similarity":31,
+"similarity":33,
 "seasons":[
 {
 "season":2024,
@@ -245,7 +245,7 @@
 "id":"2528794",
 "name":"Joe Harris",
 "season":2017,
-"similarity":30,
+"similarity":33,
 "seasons":[
 {
 "season":2016,
@@ -277,7 +277,7 @@
 "id":"2990962",
 "name":"Taurean Prince",
 "season":2024,
-"similarity":27,
+"similarity":29,
 "seasons":[
 {
 "season":2023,

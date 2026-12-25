@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
+"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__050d92a76c__6a2507ece9",
-"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__38ce30318a__6a2507ece9",
+"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
 },
 "player":{
 "id":"5106058",
@@ -58,7 +58,7 @@
 "impact_season":-3.4,
 "war":-0.1,
 "proj_war":[
--1.9,
+-2.0,
 -0.2,
 1.5
 ],
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0003,
+"roy":0.0002,
 "all_rookie":{
-"team_1":0.0168,
-"team_2":0.0755,
-"any":0.0923
+"team_1":0.0141,
+"team_2":0.0764,
+"any":0.0905
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0001,
-"any":0.0001
+"team_1":0.0,
+"any":0.0
 },
 "mip":0.0
 },
@@ -118,7 +118,7 @@
 "ast100":9,
 "tov100":19,
 "dreb100":4,
-"oreb100":12,
+"oreb100":11,
 "blk100":44,
 "stl100":92
 },
@@ -130,7 +130,7 @@
 "id":"4432811",
 "name":"Josh Green",
 "season":2025,
-"similarity":27,
+"similarity":29,
 "seasons":[
 {
 "season":2024,
@@ -154,7 +154,7 @@
 "id":"3134881",
 "name":"Stanley Johnson",
 "season":2021,
-"similarity":23,
+"similarity":26,
 "seasons":[
 {
 "season":2020,
@@ -178,7 +178,7 @@
 "id":"5099752",
 "name":"Rayan Rupert",
 "season":2026,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2025,
@@ -198,7 +198,7 @@
 "id":"2999547",
 "name":"Gary Harris",
 "season":2020,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2019,
@@ -230,7 +230,7 @@
 "id":"4897262",
 "name":"Will Richard",
 "season":2026,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2026,
@@ -246,7 +246,7 @@
 "id":"4711297",
 "name":"Justin Edwards",
 "season":2025,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2025,

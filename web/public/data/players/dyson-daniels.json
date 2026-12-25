@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
+"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__050d92a76c__6a2507ece9",
-"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__38ce30318a__6a2507ece9",
+"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
 },
 "player":{
 "id":"4869342",
@@ -58,9 +58,9 @@
 "impact_season":4.7,
 "war":2.9,
 "proj_war":[
-4.4,
+4.3,
 7.4,
-10.9
+10.8
 ],
 "proj_gp":[
 60,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8494,
+"p65":0.8442,
 "injury":null,
 "awards":{
-"mvp":0.0007,
+"mvp":0.0005,
 "all_nba":{
-"team_1":0.002,
-"team_2":0.0105,
-"team_3":0.0261,
-"any":0.0386
+"team_1":0.001,
+"team_2":0.0094,
+"team_3":0.0251,
+"any":0.0355
 },
-"dpoy":0.0776,
+"dpoy":0.0693,
 "all_def":{
-"team_1":0.7287,
-"team_2":0.1096,
-"any":0.8383
+"team_1":0.7247,
+"team_2":0.1109,
+"any":0.8356
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0985,
-"any":0.0985
+"team_1":0.0961,
+"any":0.0961
 },
-"mip":0.0001
+"mip":0.0002
 },
 "stocks100":4.8,
 "team_drtg":108.6,
@@ -155,7 +155,7 @@
 "id":"2991139",
 "name":"Kris Dunn",
 "season":2020,
-"similarity":5,
+"similarity":6,
 "seasons":[
 {
 "season":2019,
@@ -235,7 +235,7 @@
 "id":"4066993",
 "name":"Dru Smith",
 "season":2026,
-"similarity":2,
+"similarity":3,
 "seasons":[
 {
 "season":2025,
@@ -247,7 +247,7 @@
 },
 {
 "season":2027,
-"war":-0.2
+"war":-0.3
 }
 ]
 },
@@ -255,7 +255,7 @@
 "id":"3064447",
 "name":"Delon Wright",
 "season":2023,
-"similarity":2,
+"similarity":3,
 "seasons":[
 {
 "season":2022,

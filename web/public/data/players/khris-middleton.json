@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
+"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__050d92a76c__6a2507ece9",
-"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__38ce30318a__6a2507ece9",
+"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
 },
 "player":{
 "id":"6609",
@@ -59,11 +59,11 @@
 "war":-0.4,
 "proj_war":[
 -2.0,
--0.8,
+-0.7,
 0.1
 ],
 "proj_gp":[
-35,
+34,
 54,
 70
 ],
@@ -120,7 +120,7 @@
 "dreb100":49,
 "oreb100":4,
 "blk100":0,
-"stl100":74
+"stl100":75
 },
 "team_name":"Wizards",
 "team_color":"#002B5C",
@@ -203,7 +203,7 @@
 "id":"3033",
 "name":"P.J. Tucker",
 "season":2021,
-"similarity":5,
+"similarity":6,
 "seasons":[
 {
 "season":2020,
@@ -235,7 +235,7 @@
 "id":"3003",
 "name":"Randy Foye",
 "season":2017,
-"similarity":4,
+"similarity":5,
 "seasons":[
 {
 "season":2016,
@@ -251,7 +251,7 @@
 "id":"3138160",
 "name":"Caleb Martin",
 "season":2025,
-"similarity":2,
+"similarity":3,
 "seasons":[
 {
 "season":2024,
@@ -275,7 +275,7 @@
 "id":"2751",
 "name":"Monta Ellis",
 "season":2017,
-"similarity":2,
+"similarity":3,
 "seasons":[
 {
 "season":2016,

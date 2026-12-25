@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
+"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__050d92a76c__6a2507ece9",
-"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__38ce30318a__6a2507ece9",
+"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
 },
 "player":{
 "id":"3978",
@@ -58,13 +58,13 @@
 "impact_season":-3.2,
 "war":0.3,
 "proj_war":[
--0.8,
+-0.9,
 0.7,
 2.5
 ],
 "proj_gp":[
 48,
-67,
+68,
 75
 ],
 "proj_ppg":8.9,
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0015,
-"any":0.0015
+"team_1":0.0013,
+"any":0.0013
 },
 "mip":0.0
 },
@@ -120,10 +120,10 @@
 "fta_rate":96,
 "ast100":59,
 "tov100":32,
-"dreb100":33,
+"dreb100":32,
 "oreb100":2,
-"blk100":22,
-"stl100":45
+"blk100":21,
+"stl100":44
 },
 "team_name":"Nuggets",
 "team_color":"#0E2240",
@@ -206,7 +206,7 @@
 "id":"2394",
 "name":"Kevin Martin",
 "season":2016,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2015,
@@ -222,7 +222,7 @@
 "id":"4249",
 "name":"Gordon Hayward",
 "season":2024,
-"similarity":12,
+"similarity":14,
 "seasons":[
 {
 "season":2023,
@@ -238,7 +238,7 @@
 "id":"3209",
 "name":"Jeff Green",
 "season":2023,
-"similarity":12,
+"similarity":14,
 "seasons":[
 {
 "season":2022,
@@ -266,7 +266,7 @@
 "id":"165",
 "name":"Jamal Crawford",
 "season":2016,
-"similarity":10,
+"similarity":12,
 "seasons":[
 {
 "season":2015,
@@ -298,7 +298,7 @@
 "id":"2382",
 "name":"Devin Harris",
 "season":2018,
-"similarity":6,
+"similarity":7,
 "seasons":[
 {
 "season":2017,
@@ -318,7 +318,7 @@
 "id":"1006",
 "name":"Richard Jefferson",
 "season":2015,
-"similarity":5,
+"similarity":6,
 "seasons":[
 {
 "season":2015,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
+"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__050d92a76c__6a2507ece9",
-"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__38ce30318a__6a2507ece9",
+"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
 },
 "player":{
 "id":"4066211",
@@ -58,12 +58,12 @@
 "impact_season":2.7,
 "war":1.2,
 "proj_war":[
-1.5,
+1.4,
 2.9,
 4.9
 ],
 "proj_gp":[
-44,
+45,
 63,
 74
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0029,
-"any":0.0029
+"team_1":0.0021,
+"any":0.0021
 },
 "mip":0.0
 },
@@ -116,7 +116,7 @@
 "fg3a_rate":4,
 "fta_rate":55,
 "ast100":16,
-"tov100":37,
+"tov100":36,
 "dreb100":97,
 "oreb100":98,
 "blk100":97,
@@ -179,7 +179,7 @@
 "id":"4257",
 "name":"Derrick Favors",
 "season":2021,
-"similarity":74,
+"similarity":75,
 "seasons":[
 {
 "season":2020,
@@ -199,7 +199,7 @@
 "id":"3452",
 "name":"JaVale McGee",
 "season":2020,
-"similarity":39,
+"similarity":42,
 "seasons":[
 {
 "season":2019,
@@ -231,7 +231,7 @@
 "id":"2580913",
 "name":"Dewayne Dedmon",
 "season":2017,
-"similarity":36,
+"similarity":38,
 "seasons":[
 {
 "season":2016,
@@ -263,7 +263,7 @@
 "id":"3102529",
 "name":"Clint Capela",
 "season":2023,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2022,
@@ -295,7 +295,7 @@
 "id":"4397424",
 "name":"Neemias Queta",
 "season":2026,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2025,
@@ -307,7 +307,7 @@
 },
 {
 "season":2027,
-"war":0.3
+"war":0.5
 }
 ]
 },
@@ -315,7 +315,7 @@
 "id":"4348700",
 "name":"Goga Bitadze",
 "season":2025,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2024,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T19:42:15.711070+00:00",
+"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__050d92a76c__6a2507ece9",
-"team_run":"2026-12-25T1940Z__33d4f1c8c0__8d38fdd9d5"
+"run_id":"2026-12-25__38ce30318a__6a2507ece9",
+"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
 },
 "player":{
 "id":"4437244",
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6919,
+"p65":0.6908,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0001,
-"team_2":0.0001,
-"team_3":0.0002,
-"any":0.0004
+"team_2":0.0002,
+"team_3":0.0005,
+"any":0.0008
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0023,
-"team_2":0.0044,
-"any":0.0067
+"team_1":0.0025,
+"team_2":0.0049,
+"any":0.0074
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0033,
-"any":0.0033
+"team_1":0.0042,
+"any":0.0042
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":2.3,
 "team_drtg":115.0,
@@ -118,7 +118,7 @@
 "ast100":63,
 "tov100":75,
 "dreb100":37,
-"oreb100":12,
+"oreb100":11,
 "blk100":44,
 "stl100":53
 },
@@ -161,7 +161,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2024,
-"similarity":62,
+"similarity":64,
 "seasons":[
 {
 "season":2023,
@@ -189,7 +189,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2017,
-"similarity":59,
+"similarity":61,
 "seasons":[
 {
 "season":2016,
@@ -221,7 +221,7 @@
 "id":"4278039",
 "name":"Nickeil Alexander-Walker",
 "season":2022,
-"similarity":58,
+"similarity":60,
 "seasons":[
 {
 "season":2021,
@@ -253,7 +253,7 @@
 "id":"2581190",
 "name":"Josh Richardson",
 "season":2020,
-"similarity":54,
+"similarity":56,
 "seasons":[
 {
 "season":2019,
@@ -285,7 +285,7 @@
 "id":"3892818",
 "name":"Emmanuel Mudiay",
 "season":2019,
-"similarity":51,
+"similarity":53,
 "seasons":[
 {
 "season":2018,
@@ -309,7 +309,7 @@
 "id":"4592402",
 "name":"Chris Duarte",
 "season":2022,
-"similarity":50,
+"similarity":53,
 "seasons":[
 {
 "season":2022,
