@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T12:00:09.487015+00:00",
+"forecast_ts":"2026-12-26T18:45:22.741007+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__31113f618b__6a2507ece9",
-"team_run":"2026-12-26T1158Z__00f1e6efef__8d38fdd9d5"
+"run_id":"2026-12-26__588b174c9a__6a2507ece9",
+"team_run":"2026-12-26T1844Z__00f1e6efef__8d38fdd9d5"
 },
 "player":{
 "id":"2990992",
@@ -60,7 +60,7 @@
 "proj_war":[
 -2.6,
 -0.4,
-1.6
+1.5
 ],
 "proj_gp":[
 47,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0028,
-"any":0.0028
+"team_1":0.0019,
+"any":0.0019
 },
 "mip":0.0
 },
@@ -203,7 +203,7 @@
 "id":"3003",
 "name":"Randy Foye",
 "season":2017,
-"similarity":44,
+"similarity":46,
 "seasons":[
 {
 "season":2016,
@@ -219,7 +219,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2023,
-"similarity":31,
+"similarity":32,
 "seasons":[
 {
 "season":2022,
@@ -243,7 +243,7 @@
 "id":"2751",
 "name":"Monta Ellis",
 "season":2017,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2016,
@@ -259,7 +259,7 @@
 "id":"2581018",
 "name":"Kentavious Caldwell-Pope",
 "season":2026,
-"similarity":22,
+"similarity":23,
 "seasons":[
 {
 "season":2025,
@@ -279,7 +279,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2021,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2020,
@@ -303,7 +303,7 @@
 "id":"6589",
 "name":"Draymond Green",
 "season":2026,
-"similarity":20,
+"similarity":21,
 "seasons":[
 {
 "season":2025,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T12:00:09.487015+00:00",
+"forecast_ts":"2026-12-26T18:45:22.741007+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__31113f618b__6a2507ece9",
-"team_run":"2026-12-26T1158Z__00f1e6efef__8d38fdd9d5"
+"run_id":"2026-12-26__588b174c9a__6a2507ece9",
+"team_run":"2026-12-26T1844Z__00f1e6efef__8d38fdd9d5"
 },
 "player":{
 "id":"5149077",
@@ -58,9 +58,9 @@
 "impact_season":-4.4,
 "war":-0.3,
 "proj_war":[
--3.5,
+-3.6,
 -0.9,
-1.4
+1.5
 ],
 "proj_gp":[
 48,
@@ -73,32 +73,32 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.1671,
+"p65":0.1717,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0001,
-"team_3":0.0004,
+"team_2":0.0,
+"team_3":0.0005,
 "any":0.0005
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0013,
-"team_2":0.0029,
-"any":0.0042
+"team_1":0.001,
+"team_2":0.0018,
+"any":0.0028
 },
-"roy":0.0057,
+"roy":0.0034,
 "all_rookie":{
-"team_1":0.097,
-"team_2":0.2338,
-"any":0.3308
+"team_1":0.0884,
+"team_2":0.2367,
+"any":0.3251
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0048,
-"any":0.0048
+"team_1":0.0035,
+"any":0.0035
 },
 "mip":0.0
 },
@@ -130,7 +130,7 @@
 "id":"4845374",
 "name":"Bub Carrington",
 "season":2026,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2025,
@@ -150,7 +150,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2015,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2015,
@@ -174,7 +174,7 @@
 "id":"4432809",
 "name":"Cole Anthony",
 "season":2021,
-"similarity":31,
+"similarity":33,
 "seasons":[
 {
 "season":2021,
@@ -202,7 +202,7 @@
 "id":"4896372",
 "name":"Walter Clayton Jr.",
 "season":2026,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2026,
@@ -218,7 +218,7 @@
 "id":"3892818",
 "name":"Emmanuel Mudiay",
 "season":2017,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2016,
@@ -246,7 +246,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2018,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2018,

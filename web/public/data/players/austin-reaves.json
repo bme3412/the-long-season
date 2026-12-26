@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T12:00:09.487015+00:00",
+"forecast_ts":"2026-12-26T18:45:22.741007+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__31113f618b__6a2507ece9",
-"team_run":"2026-12-26T1158Z__00f1e6efef__8d38fdd9d5"
+"run_id":"2026-12-26__588b174c9a__6a2507ece9",
+"team_run":"2026-12-26T1844Z__00f1e6efef__8d38fdd9d5"
 },
 "player":{
 "id":"4066457",
@@ -63,7 +63,7 @@
 6.4
 ],
 "proj_gp":[
-48,
+47,
 67,
 75
 ],
@@ -73,21 +73,21 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.6053,
+"p65":0.6056,
 "injury":null,
 "awards":{
-"mvp":0.0014,
+"mvp":0.0009,
 "all_nba":{
-"team_1":0.0408,
-"team_2":0.1345,
-"team_3":0.1448,
-"any":0.3201
+"team_1":0.0383,
+"team_2":0.1409,
+"team_3":0.1582,
+"any":0.3374
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0081,
-"team_2":0.016,
-"any":0.0241
+"team_1":0.0088,
+"team_2":0.0133,
+"any":0.0221
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.4067,
-"any":0.4067
+"team_1":0.4243,
+"any":0.4243
 },
-"mip":0.0064
+"mip":0.0059
 },
 "stocks100":1.6,
 "team_drtg":111.8,
@@ -161,7 +161,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2025,
-"similarity":64,
+"similarity":66,
 "seasons":[
 {
 "season":2024,
@@ -185,7 +185,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2023,
-"similarity":45,
+"similarity":47,
 "seasons":[
 {
 "season":2022,
@@ -217,7 +217,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2026,
-"similarity":44,
+"similarity":45,
 "seasons":[
 {
 "season":2025,
@@ -237,7 +237,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2023,
-"similarity":43,
+"similarity":44,
 "seasons":[
 {
 "season":2022,
@@ -265,7 +265,7 @@
 "id":"2580782",
 "name":"Spencer Dinwiddie",
 "season":2019,
-"similarity":38,
+"similarity":40,
 "seasons":[
 {
 "season":2018,
@@ -297,7 +297,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2017,
-"similarity":32,
+"similarity":34,
 "seasons":[
 {
 "season":2016,

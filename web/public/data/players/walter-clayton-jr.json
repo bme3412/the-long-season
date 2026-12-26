@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T12:00:09.487015+00:00",
+"forecast_ts":"2026-12-26T18:45:22.741007+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__31113f618b__6a2507ece9",
-"team_run":"2026-12-26T1158Z__00f1e6efef__8d38fdd9d5"
+"run_id":"2026-12-26__588b174c9a__6a2507ece9",
+"team_run":"2026-12-26T1844Z__00f1e6efef__8d38fdd9d5"
 },
 "player":{
 "id":"4896372",
@@ -63,7 +63,7 @@
 1.1
 ],
 "proj_gp":[
-56,
+57,
 75,
 81
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0006,
-"any":0.0006
+"team_1":0.0007,
+"any":0.0007
 },
 "mip":0.0
 },
@@ -137,7 +137,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2022,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2021,
@@ -165,7 +165,7 @@
 "id":"4433627",
 "name":"Keyonte George",
 "season":2025,
-"similarity":38,
+"similarity":40,
 "seasons":[
 {
 "season":2024,
@@ -189,7 +189,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2023,
-"similarity":38,
+"similarity":39,
 "seasons":[
 {
 "season":2022,
@@ -221,7 +221,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2025,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2024,
@@ -245,7 +245,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2022,
-"similarity":30,
+"similarity":31,
 "seasons":[
 {
 "season":2021,
@@ -277,7 +277,7 @@
 "id":"4397014",
 "name":"Quentin Grimes",
 "season":2025,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2024,

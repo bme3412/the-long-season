@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T12:00:09.487015+00:00",
+"forecast_ts":"2026-12-26T18:45:22.741007+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__31113f618b__6a2507ece9",
-"team_run":"2026-12-26T1158Z__00f1e6efef__8d38fdd9d5"
+"run_id":"2026-12-26__588b174c9a__6a2507ece9",
+"team_run":"2026-12-26T1844Z__00f1e6efef__8d38fdd9d5"
 },
 "player":{
 "id":"4709138",
@@ -58,12 +58,12 @@
 "impact_season":2.3,
 "war":2.1,
 "proj_war":[
-2.4,
-5.0,
-8.1
+2.5,
+4.9,
+8.0
 ],
 "proj_gp":[
-52,
+51,
 71,
 79
 ],
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.7185,
+"p65":0.7258,
 "injury":null,
 "awards":{
-"mvp":0.0007,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.0034,
-"team_2":0.0125,
-"team_3":0.0314,
-"any":0.0473
+"team_1":0.0021,
+"team_2":0.0143,
+"team_3":0.0329,
+"any":0.0493
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0073,
-"team_2":0.0113,
-"any":0.0186
+"team_1":0.0061,
+"team_2":0.0121,
+"any":0.0182
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1176,
-"any":0.1176
+"team_1":0.1189,
+"any":0.1189
 },
-"mip":0.0085
+"mip":0.0073
 },
 "stocks100":1.9,
 "team_drtg":113.5,
@@ -149,7 +149,7 @@
 "id":"4395724",
 "name":"Immanuel Quickley",
 "season":2023,
-"similarity":52,
+"similarity":54,
 "seasons":[
 {
 "season":2022,
@@ -181,7 +181,7 @@
 "id":"4066372",
 "name":"Kevin Huerter",
 "season":2023,
-"similarity":46,
+"similarity":48,
 "seasons":[
 {
 "season":2022,
@@ -213,7 +213,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2017,
-"similarity":43,
+"similarity":44,
 "seasons":[
 {
 "season":2016,
@@ -245,7 +245,7 @@
 "id":"4397002",
 "name":"Ayo Dosunmu",
 "season":2026,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2025,
@@ -265,7 +265,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2023,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2022,
@@ -297,7 +297,7 @@
 "id":"5061575",
 "name":"Kon Knueppel",
 "season":2026,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2026,

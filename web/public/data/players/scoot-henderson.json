@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T12:00:09.487015+00:00",
+"forecast_ts":"2026-12-26T18:45:22.741007+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__31113f618b__6a2507ece9",
-"team_run":"2026-12-26T1158Z__00f1e6efef__8d38fdd9d5"
+"run_id":"2026-12-26__588b174c9a__6a2507ece9",
+"team_run":"2026-12-26T1844Z__00f1e6efef__8d38fdd9d5"
 },
 "player":{
 "id":"4683678",
@@ -58,12 +58,12 @@
 "impact_season":-4.5,
 "war":-0.8,
 "proj_war":[
--4.6,
+-4.7,
 -2.0,
 0.3
 ],
 "proj_gp":[
-61,
+60,
 77,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.7105,
+"p65":0.7088,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0002,
-"team_3":0.0005,
-"any":0.0008
+"team_1":0.0,
+"team_2":0.0001,
+"team_3":0.001,
+"any":0.0011
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0033,
-"team_2":0.0066,
-"any":0.0099
+"team_1":0.0039,
+"team_2":0.0063,
+"any":0.0102
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,7 +95,7 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0109,
+"smoy":0.0121,
 "all_star":{
 "team_1":0.0046,
 "any":0.0046
@@ -149,7 +149,7 @@
 "id":"2578213",
 "name":"Ben McLemore",
 "season":2016,
-"similarity":52,
+"similarity":54,
 "seasons":[
 {
 "season":2015,
@@ -181,7 +181,7 @@
 "id":"4914336",
 "name":"Shaedon Sharpe",
 "season":2024,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2023,
@@ -205,7 +205,7 @@
 "id":"4590530",
 "name":"R.J. Hampton",
 "season":2022,
-"similarity":48,
+"similarity":49,
 "seasons":[
 {
 "season":2021,
@@ -229,7 +229,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2020,
-"similarity":48,
+"similarity":49,
 "seasons":[
 {
 "season":2020,
@@ -257,7 +257,7 @@
 "id":"4683027",
 "name":"Theo Maledon",
 "season":2021,
-"similarity":46,
+"similarity":48,
 "seasons":[
 {
 "season":2021,
@@ -281,7 +281,7 @@
 "id":"3102528",
 "name":"Dante Exum",
 "season":2017,
-"similarity":43,
+"similarity":45,
 "seasons":[
 {
 "season":2017,
