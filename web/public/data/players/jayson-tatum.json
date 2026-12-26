@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
+"forecast_ts":"2026-12-26T12:00:09.487015+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
-"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
+"run_id":"2026-12-26__31113f618b__6a2507ece9",
+"team_run":"2026-12-26T1158Z__00f1e6efef__8d38fdd9d5"
 },
 "player":{
 "id":"4065648",
@@ -58,36 +58,36 @@
 "impact_season":4.8,
 "war":3.8,
 "proj_war":[
-5.8,
+5.9,
 9.1,
 12.6
 ],
 "proj_gp":[
-50,
+51,
 70,
 78
 ],
-"proj_ppg":28.3,
+"proj_ppg":28.2,
 "min":981,
 "games_left":51,
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6946,
+"p65":0.7053,
 "injury":null,
 "awards":{
-"mvp":0.0571,
+"mvp":0.0551,
 "all_nba":{
-"team_1":0.5401,
-"team_2":0.1411,
-"team_3":0.0123,
-"any":0.6935
+"team_1":0.547,
+"team_2":0.1419,
+"team_3":0.0143,
+"any":0.7032
 },
-"dpoy":0.0133,
+"dpoy":0.0103,
 "all_def":{
-"team_1":0.0958,
-"team_2":0.141,
-"any":0.2368
+"team_1":0.0929,
+"team_2":0.1413,
+"any":0.2342
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.9657,
-"any":0.9657
+"team_1":0.9681,
+"any":0.9681
 },
-"mip":0.0163
+"mip":0.0142
 },
 "stocks100":2.5,
 "team_drtg":104.8,
@@ -113,10 +113,10 @@
 "ts":46,
 "usage100":99,
 "ft_pct":66,
-"fg3a_rate":41,
+"fg3a_rate":40,
 "fta_rate":80,
 "ast100":91,
-"tov100":96,
+"tov100":95,
 "dreb100":80,
 "oreb100":28,
 "blk100":56,
@@ -185,7 +185,7 @@
 "id":"1966",
 "name":"LeBron James",
 "season":2016,
-"similarity":34,
+"similarity":35,
 "seasons":[
 {
 "season":2015,
@@ -217,7 +217,7 @@
 "id":"3945274",
 "name":"Luka Doncic",
 "season":2025,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2024,
@@ -241,7 +241,7 @@
 "id":"3983",
 "name":"Tyreke Evans",
 "season":2018,
-"similarity":20,
+"similarity":21,
 "seasons":[
 {
 "season":2017,
@@ -261,7 +261,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2020,
-"similarity":20,
+"similarity":21,
 "seasons":[
 {
 "season":2019,
@@ -293,7 +293,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2016,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2015,
@@ -325,7 +325,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2016,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2015,

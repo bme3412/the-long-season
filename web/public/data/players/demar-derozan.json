@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
+"forecast_ts":"2026-12-26T12:00:09.487015+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
-"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
+"run_id":"2026-12-26__31113f618b__6a2507ece9",
+"team_run":"2026-12-26T1158Z__00f1e6efef__8d38fdd9d5"
 },
 "player":{
 "id":"3978",
@@ -60,20 +60,20 @@
 "proj_war":[
 -0.9,
 0.7,
-2.6
+2.5
 ],
 "proj_gp":[
 48,
 68,
-77
+76
 ],
 "proj_ppg":8.9,
 "min":538,
-"games_left":54,
-"max_gp":74,
-"can_miss":9,
+"games_left":53,
+"max_gp":73,
+"can_miss":8,
 "ineligible_65":false,
-"p65":0.0,
+"p65":0.0001,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-02"
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0011,
-"any":0.0011
+"team_1":0.0019,
+"any":0.0019
 },
 "mip":0.0
 },
@@ -122,7 +122,7 @@
 "tov100":32,
 "dreb100":32,
 "oreb100":2,
-"blk100":21,
+"blk100":22,
 "stl100":44
 },
 "team_name":"Nuggets",
@@ -206,7 +206,7 @@
 "id":"2394",
 "name":"Kevin Martin",
 "season":2016,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2015,
@@ -238,7 +238,7 @@
 "id":"3209",
 "name":"Jeff Green",
 "season":2023,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2022,
@@ -318,7 +318,7 @@
 "id":"1006",
 "name":"Richard Jefferson",
 "season":2015,
-"similarity":4,
+"similarity":5,
 "seasons":[
 {
 "season":2015,

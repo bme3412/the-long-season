@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
+"forecast_ts":"2026-12-26T12:00:09.487015+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
-"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
+"run_id":"2026-12-26__31113f618b__6a2507ece9",
+"team_run":"2026-12-26T1158Z__00f1e6efef__8d38fdd9d5"
 },
 "player":{
 "id":"4278104",
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.7118,
+"p65":0.6976,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0008,
-"team_2":0.0052,
-"team_3":0.0151,
-"any":0.0211
+"team_1":0.0013,
+"team_2":0.0045,
+"team_3":0.0143,
+"any":0.0201
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0047,
-"team_2":0.0087,
-"any":0.0134
+"team_1":0.0041,
+"team_2":0.0071,
+"any":0.0112
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0688,
-"any":0.0688
+"team_1":0.0589,
+"any":0.0589
 },
-"mip":0.0003
+"mip":0.0002
 },
 "stocks100":2.0,
 "team_drtg":115.0,
@@ -117,7 +117,7 @@
 "fta_rate":56,
 "ast100":18,
 "tov100":52,
-"dreb100":85,
+"dreb100":84,
 "oreb100":24,
 "blk100":30,
 "stl100":44
@@ -173,7 +173,7 @@
 "id":"4066336",
 "name":"Lauri Markkanen",
 "season":2025,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2024,
@@ -197,7 +197,7 @@
 "id":"4385",
 "name":"Mirza Teletovic",
 "season":2016,
-"similarity":45,
+"similarity":46,
 "seasons":[
 {
 "season":2015,
@@ -221,7 +221,7 @@
 "id":"6466",
 "name":"Chandler Parsons",
 "season":2016,
-"similarity":45,
+"similarity":46,
 "seasons":[
 {
 "season":2015,
@@ -253,7 +253,7 @@
 "id":"2489663",
 "name":"Kelly Olynyk",
 "season":2020,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2019,
@@ -285,7 +285,7 @@
 "id":"3554",
 "name":"Omri Casspi",
 "season":2016,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2015,
@@ -313,7 +313,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2025,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2024,
@@ -329,7 +329,7 @@
 },
 {
 "season":2027,
-"war":1.0
+"war":1.1
 }
 ]
 }

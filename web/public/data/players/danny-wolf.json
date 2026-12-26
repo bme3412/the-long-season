@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
+"forecast_ts":"2026-12-26T12:00:09.487015+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
-"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
+"run_id":"2026-12-26__31113f618b__6a2507ece9",
+"team_run":"2026-12-26T1158Z__00f1e6efef__8d38fdd9d5"
 },
 "player":{
 "id":"5107173",
@@ -58,7 +58,7 @@
 "impact_season":-1.6,
 "war":0.2,
 "proj_war":[
--1.7,
+-1.6,
 0.4,
 2.6
 ],
@@ -67,13 +67,13 @@
 68,
 77
 ],
-"proj_ppg":9.2,
+"proj_ppg":9.3,
 "min":598,
 "games_left":52,
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.0418,
+"p65":0.0428,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -85,9 +85,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0,
-"team_2":0.0003,
-"any":0.0003
+"team_1":0.0001,
+"team_2":0.0,
+"any":0.0001
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0011,
-"any":0.0011
+"team_1":0.0015,
+"any":0.0015
 },
 "mip":0.0
 },
@@ -112,7 +112,7 @@
 "percentiles":{
 "ts":59,
 "usage100":36,
-"ft_pct":32,
+"ft_pct":33,
 "fg3a_rate":81,
 "fta_rate":32,
 "ast100":47,
@@ -137,7 +137,7 @@
 "id":"6605",
 "name":"Meyers Leonard",
 "season":2016,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2015,
@@ -169,7 +169,7 @@
 "id":"3032978",
 "name":"Dario Saric",
 "season":2019,
-"similarity":37,
+"similarity":38,
 "seasons":[
 {
 "season":2018,
@@ -197,7 +197,7 @@
 "id":"4277883",
 "name":"Jordan Nwora",
 "season":2023,
-"similarity":36,
+"similarity":38,
 "seasons":[
 {
 "season":2022,
@@ -217,7 +217,7 @@
 "id":"4684793",
 "name":"Kyle Filipowski",
 "season":2025,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2025,
@@ -237,7 +237,7 @@
 "id":"4432810",
 "name":"Isaiah Stewart",
 "season":2024,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2023,
@@ -265,7 +265,7 @@
 "id":"4593016",
 "name":"Quinten Post",
 "season":2026,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2025,

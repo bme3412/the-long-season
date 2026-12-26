@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
+"forecast_ts":"2026-12-26T12:00:09.487015+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
-"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
+"run_id":"2026-12-26__31113f618b__6a2507ece9",
+"team_run":"2026-12-26T1158Z__00f1e6efef__8d38fdd9d5"
 },
 "player":{
 "id":"4433137",
@@ -63,7 +63,7 @@
 4.0
 ],
 "proj_gp":[
-50,
+51,
 70,
 79
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0089,
-"any":0.0089
+"team_1":0.0059,
+"any":0.0059
 },
 "mip":0.0
 },
@@ -111,7 +111,7 @@
 "returning":true,
 "percentiles":{
 "ts":96,
-"usage100":13,
+"usage100":14,
 "ft_pct":53,
 "fg3a_rate":81,
 "fta_rate":27,
@@ -119,8 +119,8 @@
 "tov100":7,
 "dreb100":24,
 "oreb100":24,
-"blk100":21,
-"stl100":75
+"blk100":22,
+"stl100":74
 },
 "team_name":"Lakers",
 "team_color":"#552583",
@@ -161,7 +161,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2022,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2021,
@@ -193,7 +193,7 @@
 "id":"4578893",
 "name":"Vit Krejci",
 "season":2026,
-"similarity":35,
+"similarity":36,
 "seasons":[
 {
 "season":2025,
@@ -213,7 +213,7 @@
 "id":"2595209",
 "name":"Damion Lee",
 "season":2021,
-"similarity":35,
+"similarity":36,
 "seasons":[
 {
 "season":2020,
@@ -241,7 +241,7 @@
 "id":"4397688",
 "name":"Trey Murphy III",
 "season":2023,
-"similarity":32,
+"similarity":33,
 "seasons":[
 {
 "season":2022,
@@ -273,7 +273,7 @@
 "id":"3147657",
 "name":"Mikal Bridges",
 "season":2022,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2021,
@@ -305,7 +305,7 @@
 "id":"2528779",
 "name":"Reggie Bullock Jr.",
 "season":2018,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2017,

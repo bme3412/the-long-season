@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
+"forecast_ts":"2026-12-26T12:00:09.487015+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
-"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
+"run_id":"2026-12-26__31113f618b__6a2507ece9",
+"team_run":"2026-12-26T1158Z__00f1e6efef__8d38fdd9d5"
 },
 "player":{
 "id":"5174983",
@@ -59,7 +59,7 @@
 "war":0.4,
 "proj_war":[
 -1.0,
-1.1,
+1.0,
 3.4
 ],
 "proj_gp":[
@@ -73,32 +73,32 @@
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.2989,
+"p65":0.297,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0006,
-"team_3":0.0009,
-"any":0.0016
+"team_1":0.0,
+"team_2":0.0002,
+"team_3":0.001,
+"any":0.0012
 },
 "dpoy":0.0001,
 "all_def":{
-"team_1":0.0082,
-"team_2":0.0123,
-"any":0.0205
+"team_1":0.0074,
+"team_2":0.0143,
+"any":0.0217
 },
-"roy":0.0083,
+"roy":0.0089,
 "all_rookie":{
-"team_1":0.2293,
-"team_2":0.3745,
-"any":0.6038
+"team_1":0.2242,
+"team_2":0.3746,
+"any":0.5988
 },
-"smoy":0.0053,
+"smoy":0.0059,
 "all_star":{
-"team_1":0.0075,
-"any":0.0075
+"team_1":0.008,
+"any":0.008
 },
 "mip":0.0
 },
@@ -130,7 +130,7 @@
 "id":"4600663",
 "name":"Zach Edey",
 "season":2025,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2025,
@@ -150,7 +150,7 @@
 "id":"4017837",
 "name":"Ivica Zubac",
 "season":2019,
-"similarity":26,
+"similarity":27,
 "seasons":[
 {
 "season":2018,
@@ -182,7 +182,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2016,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2016,
@@ -210,7 +210,7 @@
 "id":"3134908",
 "name":"Jakob Poeltl",
 "season":2018,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2017,
@@ -242,7 +242,7 @@
 "id":"4278067",
 "name":"Nic Claxton",
 "season":2024,
-"similarity":20,
+"similarity":21,
 "seasons":[
 {
 "season":2023,
@@ -270,7 +270,7 @@
 "id":"4433136",
 "name":"Walker Kessler",
 "season":2025,
-"similarity":19,
+"similarity":20,
 "seasons":[
 {
 "season":2024,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
+"forecast_ts":"2026-12-26T12:00:09.487015+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
-"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
+"run_id":"2026-12-26__31113f618b__6a2507ece9",
+"team_run":"2026-12-26T1158Z__00f1e6efef__8d38fdd9d5"
 },
 "player":{
 "id":"4873138",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 61,
-78,
+77,
 82
 ],
 "proj_ppg":15.1,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8537,
+"p65":0.8561,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0002,
-"team_3":0.001,
-"any":0.0012
+"team_1":0.0001,
+"team_2":0.0003,
+"team_3":0.0006,
+"any":0.001
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0083,
-"team_2":0.0145,
-"any":0.0228
+"team_1":0.0074,
+"team_2":0.0188,
+"any":0.0262
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.013,
-"any":0.013
+"team_1":0.0115,
+"any":0.0115
 },
-"mip":0.0024
+"mip":0.0015
 },
 "stocks100":2.9,
 "team_drtg":114.6,
@@ -110,15 +110,15 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":53,
+"ts":52,
 "usage100":58,
 "ft_pct":44,
 "fg3a_rate":48,
 "fta_rate":15,
 "ast100":21,
 "tov100":46,
-"dreb100":43,
-"oreb100":70,
+"dreb100":44,
+"oreb100":69,
 "blk100":72,
 "stl100":53
 },
@@ -137,7 +137,7 @@
 "id":"5211175",
 "name":"Zaccharie Risacher",
 "season":2026,
-"similarity":59,
+"similarity":60,
 "seasons":[
 {
 "season":2025,
@@ -157,7 +157,7 @@
 "id":"4065648",
 "name":"Jayson Tatum",
 "season":2019,
-"similarity":53,
+"similarity":54,
 "seasons":[
 {
 "season":2018,
@@ -189,7 +189,7 @@
 "id":"4278078",
 "name":"P.J. Washington",
 "season":2020,
-"similarity":46,
+"similarity":47,
 "seasons":[
 {
 "season":2020,
@@ -217,7 +217,7 @@
 "id":"4684806",
 "name":"Taylor Hendricks",
 "season":2026,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2025,
@@ -237,7 +237,7 @@
 "id":"4431671",
 "name":"Jaden McDaniels",
 "season":2023,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2022,
@@ -269,7 +269,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2023,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2022,

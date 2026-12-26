@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
+"forecast_ts":"2026-12-26T12:00:09.487015+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
-"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
+"run_id":"2026-12-26__31113f618b__6a2507ece9",
+"team_run":"2026-12-26T1158Z__00f1e6efef__8d38fdd9d5"
 },
 "player":{
 "id":"5082206",
@@ -58,12 +58,12 @@
 "impact_season":-0.4,
 "war":0.5,
 "proj_war":[
--1.0,
+-0.9,
 1.2,
-3.7
+3.6
 ],
 "proj_gp":[
-61,
+62,
 78,
 82
 ],
@@ -73,7 +73,7 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.2377,
+"p65":0.2274,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -86,19 +86,19 @@
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0002,
-"team_2":0.0007,
-"any":0.0009
+"team_2":0.0005,
+"any":0.0007
 },
-"roy":0.025,
+"roy":0.0237,
 "all_rookie":{
-"team_1":0.4491,
-"team_2":0.3776,
-"any":0.8267
+"team_1":0.4461,
+"team_2":0.3841,
+"any":0.8302
 },
-"smoy":0.0122,
+"smoy":0.0133,
 "all_star":{
-"team_1":0.0038,
-"any":0.0038
+"team_1":0.0044,
+"any":0.0044
 },
 "mip":0.0
 },
@@ -116,7 +116,7 @@
 "fg3a_rate":32,
 "fta_rate":68,
 "ast100":63,
-"tov100":48,
+"tov100":49,
 "dreb100":65,
 "oreb100":83,
 "blk100":11,
@@ -130,7 +130,7 @@
 "id":"4709138",
 "name":"Brandin Podziemski",
 "season":2026,
-"similarity":44,
+"similarity":46,
 "seasons":[
 {
 "season":2025,
@@ -142,7 +142,7 @@
 },
 {
 "season":2027,
-"war":2.3
+"war":2.5
 }
 ]
 },
@@ -150,7 +150,7 @@
 "id":"5124612",
 "name":"VJ Edgecombe",
 "season":2026,
-"similarity":42,
+"similarity":44,
 "seasons":[
 {
 "season":2026,
@@ -166,7 +166,7 @@
 "id":"4278508",
 "name":"Troy Brown Jr.",
 "season":2020,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2019,
@@ -198,7 +198,7 @@
 "id":"3917376",
 "name":"Jaylen Brown",
 "season":2018,
-"similarity":38,
+"similarity":40,
 "seasons":[
 {
 "season":2017,
@@ -230,7 +230,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2017,
-"similarity":37,
+"similarity":38,
 "seasons":[
 {
 "season":2016,
@@ -262,7 +262,7 @@
 "id":"2982340",
 "name":"Justin Anderson",
 "season":2017,
-"similarity":36,
+"similarity":38,
 "seasons":[
 {
 "season":2016,

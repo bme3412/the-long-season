@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
+"forecast_ts":"2026-12-26T12:00:09.487015+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
-"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
+"run_id":"2026-12-26__31113f618b__6a2507ece9",
+"team_run":"2026-12-26T1158Z__00f1e6efef__8d38fdd9d5"
 },
 "player":{
 "id":"3059318",
@@ -60,7 +60,7 @@
 "proj_war":[
 0.3,
 2.4,
-5.2
+5.3
 ],
 "proj_gp":[
 38,
@@ -73,24 +73,24 @@
 "max_gp":72,
 "can_miss":7,
 "ineligible_65":false,
-"p65":0.314,
+"p65":0.3298,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-29"
 },
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0008,
-"team_2":0.0059,
-"team_3":0.0114,
-"any":0.0181
+"team_1":0.0013,
+"team_2":0.0052,
+"team_3":0.0113,
+"any":0.0178
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0081,
-"team_2":0.0129,
-"any":0.021
+"team_1":0.0074,
+"team_2":0.0121,
+"any":0.0195
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0422,
-"any":0.0422
+"team_1":0.0412,
+"any":0.0412
 },
 "mip":0.0
 },
@@ -113,7 +113,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":22,
+"ts":23,
 "usage100":93,
 "ft_pct":88,
 "fg3a_rate":14,
@@ -122,7 +122,7 @@
 "tov100":87,
 "dreb100":92,
 "oreb100":72,
-"blk100":82,
+"blk100":81,
 "stl100":59
 },
 "team_name":"76ers",
@@ -222,7 +222,7 @@
 "id":"3206",
 "name":"Marc Gasol",
 "season":2018,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2017,
@@ -250,7 +250,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2026,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2025,
@@ -302,7 +302,7 @@
 "id":"2488653",
 "name":"Mason Plumlee",
 "season":2020,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2019,

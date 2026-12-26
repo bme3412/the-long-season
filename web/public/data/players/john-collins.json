@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
+"forecast_ts":"2026-12-26T12:00:09.487015+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
-"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
+"run_id":"2026-12-26__31113f618b__6a2507ece9",
+"team_run":"2026-12-26T1158Z__00f1e6efef__8d38fdd9d5"
 },
 "player":{
 "id":"3908845",
@@ -58,9 +58,9 @@
 "impact_season":-2.0,
 "war":0.3,
 "proj_war":[
--1.6,
+-1.7,
 0.6,
-2.9
+3.0
 ],
 "proj_gp":[
 60,
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.7696,
+"p65":0.7666,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0013,
-"team_3":0.0036,
-"any":0.0051
+"team_1":0.0,
+"team_2":0.0016,
+"team_3":0.0043,
+"any":0.0059
 },
-"dpoy":0.0003,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0082,
-"team_2":0.0111,
-"any":0.0193
+"team_1":0.0079,
+"team_2":0.0128,
+"any":0.0207
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0138,
-"any":0.0138
+"team_1":0.0158,
+"any":0.0158
 },
-"mip":0.0002
+"mip":0.0001
 },
 "stocks100":2.9,
 "team_drtg":110.0,
@@ -113,12 +113,12 @@
 "ts":76,
 "usage100":59,
 "ft_pct":27,
-"fg3a_rate":40,
+"fg3a_rate":39,
 "fta_rate":46,
 "ast100":5,
 "tov100":56,
 "dreb100":76,
-"oreb100":69,
+"oreb100":68,
 "blk100":84,
 "stl100":22
 },
@@ -185,7 +185,7 @@
 "id":"2327577",
 "name":"JaMychal Green",
 "season":2019,
-"similarity":43,
+"similarity":44,
 "seasons":[
 {
 "season":2018,
@@ -217,7 +217,7 @@
 "id":"6461",
 "name":"Markieff Morris",
 "season":2018,
-"similarity":38,
+"similarity":40,
 "seasons":[
 {
 "season":2017,
@@ -249,7 +249,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2022,
-"similarity":34,
+"similarity":35,
 "seasons":[
 {
 "season":2021,
@@ -281,7 +281,7 @@
 "id":"3439",
 "name":"Serge Ibaka",
 "season":2020,
-"similarity":34,
+"similarity":35,
 "seasons":[
 {
 "season":2019,
@@ -309,7 +309,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2023,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2022,
@@ -337,7 +337,7 @@
 "id":"3146557",
 "name":"Jock Landale",
 "season":2026,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2025,

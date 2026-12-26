@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
+"forecast_ts":"2026-12-26T12:00:09.487015+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
-"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
+"run_id":"2026-12-26__31113f618b__6a2507ece9",
+"team_run":"2026-12-26T1158Z__00f1e6efef__8d38fdd9d5"
 },
 "player":{
 "id":"3059319",
@@ -63,7 +63,7 @@
 2.5
 ],
 "proj_gp":[
-52,
+51,
 71,
 80
 ],
@@ -73,7 +73,7 @@
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.0123,
+"p65":0.0113,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":28,
+"ts":29,
 "usage100":20,
 "ft_pct":80,
 "fg3a_rate":67,
@@ -119,8 +119,8 @@
 "tov100":10,
 "dreb100":10,
 "oreb100":39,
-"blk100":67,
-"stl100":34
+"blk100":68,
+"stl100":35
 },
 "team_name":"Heat",
 "team_color":"#98002E",
@@ -203,7 +203,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2025,
-"similarity":57,
+"similarity":58,
 "seasons":[
 {
 "season":2024,
@@ -227,7 +227,7 @@
 "id":"4023",
 "name":"Garrett Temple",
 "season":2019,
-"similarity":53,
+"similarity":54,
 "seasons":[
 {
 "season":2018,
@@ -259,7 +259,7 @@
 "id":"4032",
 "name":"Wesley Matthews",
 "season":2019,
-"similarity":46,
+"similarity":47,
 "seasons":[
 {
 "season":2018,
@@ -291,7 +291,7 @@
 "id":"3201",
 "name":"Jared Dudley",
 "season":2019,
-"similarity":46,
+"similarity":47,
 "seasons":[
 {
 "season":2018,
@@ -315,7 +315,7 @@
 "id":"3899664",
 "name":"Simone Fontecchio",
 "season":2025,
-"similarity":45,
+"similarity":47,
 "seasons":[
 {
 "season":2024,
@@ -339,7 +339,7 @@
 "id":"2579321",
 "name":"James Ennis III",
 "season":2020,
-"similarity":44,
+"similarity":46,
 "seasons":[
 {
 "season":2019,

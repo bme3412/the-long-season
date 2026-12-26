@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
+"forecast_ts":"2026-12-26T12:00:09.487015+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
-"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
+"run_id":"2026-12-26__31113f618b__6a2507ece9",
+"team_run":"2026-12-26T1158Z__00f1e6efef__8d38fdd9d5"
 },
 "player":{
 "id":"3934719",
@@ -60,7 +60,7 @@
 "proj_war":[
 0.6,
 2.8,
-5.7
+5.6
 ],
 "proj_gp":[
 47,
@@ -73,21 +73,21 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.6047,
+"p65":0.608,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0008,
-"team_2":0.0047,
-"team_3":0.0145,
-"any":0.02
+"team_1":0.0004,
+"team_2":0.0057,
+"team_3":0.0137,
+"any":0.0198
 },
-"dpoy":0.001,
+"dpoy":0.0013,
 "all_def":{
-"team_1":0.0709,
-"team_2":0.106,
-"any":0.1769
+"team_1":0.0687,
+"team_2":0.1078,
+"any":0.1765
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.052,
-"any":0.052
+"team_1":0.0516,
+"any":0.0516
 },
-"mip":0.0003
+"mip":0.0002
 },
 "stocks100":2.9,
 "team_drtg":109.4,
@@ -112,14 +112,14 @@
 "percentiles":{
 "ts":37,
 "usage100":66,
-"ft_pct":78,
+"ft_pct":79,
 "fg3a_rate":65,
 "fta_rate":79,
 "ast100":28,
 "tov100":43,
 "dreb100":50,
 "oreb100":61,
-"blk100":67,
+"blk100":68,
 "stl100":59
 },
 "team_name":"Knicks",
@@ -185,7 +185,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2025,
-"similarity":63,
+"similarity":64,
 "seasons":[
 {
 "season":2024,
@@ -209,7 +209,7 @@
 "id":"3970",
 "name":"DeMarre Carroll",
 "season":2018,
-"similarity":48,
+"similarity":49,
 "seasons":[
 {
 "season":2017,
@@ -233,7 +233,7 @@
 "id":"3133603",
 "name":"Kelly Oubre Jr.",
 "season":2026,
-"similarity":43,
+"similarity":45,
 "seasons":[
 {
 "season":2025,
@@ -253,7 +253,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2022,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2021,
@@ -285,7 +285,7 @@
 "id":"6462",
 "name":"Marcus Morris Sr.",
 "season":2020,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2019,
@@ -317,7 +317,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2020,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2019,

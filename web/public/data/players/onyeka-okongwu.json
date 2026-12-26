@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
+"forecast_ts":"2026-12-26T12:00:09.487015+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
-"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
+"run_id":"2026-12-26__31113f618b__6a2507ece9",
+"team_run":"2026-12-26T1158Z__00f1e6efef__8d38fdd9d5"
 },
 "player":{
 "id":"4431680",
@@ -60,10 +60,10 @@
 "proj_war":[
 2.6,
 5.2,
-8.3
+8.4
 ],
 "proj_gp":[
-60,
+61,
 77,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8503,
+"p65":0.8566,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0003,
 "all_nba":{
 "team_1":0.0034,
-"team_2":0.0205,
-"team_3":0.0467,
-"any":0.0706
+"team_2":0.0213,
+"team_3":0.0478,
+"any":0.0725
 },
-"dpoy":0.0008,
+"dpoy":0.0009,
 "all_def":{
-"team_1":0.0257,
-"team_2":0.0471,
-"any":0.0728
+"team_1":0.0258,
+"team_2":0.048,
+"any":0.0738
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1308,
-"any":0.1308
+"team_1":0.1346,
+"any":0.1346
 },
-"mip":0.0009
+"mip":0.0011
 },
 "stocks100":2.8,
 "team_drtg":108.6,
@@ -115,12 +115,12 @@
 "ft_pct":32,
 "fg3a_rate":62,
 "fta_rate":32,
-"ast100":46,
+"ast100":47,
 "tov100":28,
 "dreb100":86,
 "oreb100":72,
 "blk100":78,
-"stl100":34
+"stl100":35
 },
 "team_name":"Hawks",
 "team_color":"#C8102E",
@@ -191,7 +191,7 @@
 "id":"6459",
 "name":"Nikola Mirotic",
 "season":2019,
-"similarity":61,
+"similarity":62,
 "seasons":[
 {
 "season":2019,
@@ -203,7 +203,7 @@
 "id":"4278580",
 "name":"Sandro Mamukelashvili",
 "season":2026,
-"similarity":51,
+"similarity":52,
 "seasons":[
 {
 "season":2025,
@@ -223,7 +223,7 @@
 "id":"4278355",
 "name":"Obi Toppin",
 "season":2025,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2024,
@@ -247,7 +247,7 @@
 "id":"4593125",
 "name":"Santi Aldama",
 "season":2026,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2025,
@@ -267,7 +267,7 @@
 "id":"2797",
 "name":"Marvin Williams",
 "season":2016,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2015,

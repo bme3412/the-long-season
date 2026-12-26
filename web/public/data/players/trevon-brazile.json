@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
+"forecast_ts":"2026-12-26T12:00:09.487015+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
-"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
+"run_id":"2026-12-26__31113f618b__6a2507ece9",
+"team_run":"2026-12-26T1158Z__00f1e6efef__8d38fdd9d5"
 },
 "player":{
 "id":"4698719",
@@ -60,19 +60,19 @@
 "proj_war":[
 -1.0,
 0.5,
-2.3
+2.2
 ],
 "proj_gp":[
-47,
-66,
+46,
+65,
 77
 ],
 "proj_ppg":6.4,
 "min":450,
-"games_left":54,
-"max_gp":65,
-"can_miss":0,
-"ineligible_65":false,
+"games_left":53,
+"max_gp":64,
+"can_miss":-1,
+"ineligible_65":true,
 "p65":0.0,
 "injury":{
 "status":"Out",
@@ -92,11 +92,11 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0005,
+"roy":0.0002,
 "all_rookie":{
-"team_1":0.0225,
-"team_2":0.097,
-"any":0.1195
+"team_1":0.0203,
+"team_2":0.0963,
+"any":0.1166
 },
 "smoy":0.0,
 "all_star":{
@@ -114,7 +114,7 @@
 "returning":false,
 "percentiles":{
 "ts":96,
-"usage100":6,
+"usage100":5,
 "ft_pct":6,
 "fg3a_rate":45,
 "fta_rate":49,
@@ -133,7 +133,7 @@
 "id":"4431680",
 "name":"Onyeka Okongwu",
 "season":2024,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2023,
@@ -161,7 +161,7 @@
 "id":"4066218",
 "name":"Grant Williams",
 "season":2022,
-"similarity":30,
+"similarity":31,
 "seasons":[
 {
 "season":2021,
@@ -193,7 +193,7 @@
 "id":"3908845",
 "name":"John Collins",
 "season":2023,
-"similarity":25,
+"similarity":26,
 "seasons":[
 {
 "season":2022,
@@ -225,7 +225,7 @@
 "id":"4278355",
 "name":"Obi Toppin",
 "season":2024,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2023,
@@ -253,7 +253,7 @@
 "id":"2960236",
 "name":"Maxi Kleber",
 "season":2018,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2018,
@@ -281,7 +281,7 @@
 "id":"4017839",
 "name":"Juancho Hernangomez",
 "season":2019,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2018,

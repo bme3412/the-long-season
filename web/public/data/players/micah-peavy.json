@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
+"forecast_ts":"2026-12-26T12:00:09.487015+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
-"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
+"run_id":"2026-12-26__31113f618b__6a2507ece9",
+"team_run":"2026-12-26T1158Z__00f1e6efef__8d38fdd9d5"
 },
 "player":{
 "id":"4432185",
@@ -65,7 +65,7 @@
 "proj_gp":[
 31,
 51,
-67
+68
 ],
 "proj_ppg":4.4,
 "min":324,
@@ -137,7 +137,7 @@
 "id":"2578185",
 "name":"Dorian Finney-Smith",
 "season":2017,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2017,
@@ -165,7 +165,7 @@
 "id":"4594326",
 "name":"Kris Murray",
 "season":2025,
-"similarity":27,
+"similarity":28,
 "seasons":[
 {
 "season":2024,
@@ -189,7 +189,7 @@
 "id":"2594816",
 "name":"P.J. Hairston",
 "season":2016,
-"similarity":20,
+"similarity":21,
 "seasons":[
 {
 "season":2015,
@@ -205,7 +205,7 @@
 "id":"3133626",
 "name":"Kenrich Williams",
 "season":2019,
-"similarity":16,
+"similarity":17,
 "seasons":[
 {
 "season":2019,
@@ -233,7 +233,7 @@
 "id":"3056602",
 "name":"Semi Ojeleye",
 "season":2018,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2018,
@@ -261,7 +261,7 @@
 "id":"2488958",
 "name":"Solomon Hill",
 "season":2021,
-"similarity":10,
+"similarity":11,
 "seasons":[
 {
 "season":2020,

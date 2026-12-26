@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
+"forecast_ts":"2026-12-26T12:00:09.487015+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
-"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
+"run_id":"2026-12-26__31113f618b__6a2507ece9",
+"team_run":"2026-12-26T1158Z__00f1e6efef__8d38fdd9d5"
 },
 "player":{
 "id":"4896372",
@@ -58,7 +58,7 @@
 "impact_season":-1.8,
 "war":-0.2,
 "proj_war":[
--1.8,
+-1.9,
 -0.3,
 1.1
 ],
@@ -67,7 +67,7 @@
 75,
 81
 ],
-"proj_ppg":6.4,
+"proj_ppg":6.3,
 "min":459,
 "games_left":53,
 "max_gp":65,
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":62,
+"ts":63,
 "usage100":57,
 "ft_pct":73,
 "fg3a_rate":76,
@@ -119,7 +119,7 @@
 "tov100":89,
 "dreb100":35,
 "oreb100":11,
-"blk100":21,
+"blk100":22,
 "stl100":44
 },
 "team_name":"Mavericks",
@@ -137,7 +137,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2022,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2021,
@@ -165,7 +165,7 @@
 "id":"4433627",
 "name":"Keyonte George",
 "season":2025,
-"similarity":37,
+"similarity":38,
 "seasons":[
 {
 "season":2024,
@@ -189,7 +189,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2023,
-"similarity":36,
+"similarity":38,
 "seasons":[
 {
 "season":2022,
@@ -221,7 +221,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2025,
-"similarity":32,
+"similarity":33,
 "seasons":[
 {
 "season":2024,
@@ -245,7 +245,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2022,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2021,
@@ -277,7 +277,7 @@
 "id":"4397014",
 "name":"Quentin Grimes",
 "season":2025,
-"similarity":28,
+"similarity":29,
 "seasons":[
 {
 "season":2024,

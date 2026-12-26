@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
+"forecast_ts":"2026-12-26T12:00:09.487015+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
-"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
+"run_id":"2026-12-26__31113f618b__6a2507ece9",
+"team_run":"2026-12-26T1158Z__00f1e6efef__8d38fdd9d5"
 },
 "player":{
 "id":"4712849",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 48,
-69,
+68,
 77
 ],
 "proj_ppg":13.2,
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.6309,
+"p65":0.6191,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
 "team_1":0.0001,
-"team_2":0.0007,
-"team_3":0.0023,
-"any":0.0031
+"team_2":0.0015,
+"team_3":0.004,
+"any":0.0056
 },
-"dpoy":0.0002,
+"dpoy":0.0003,
 "all_def":{
-"team_1":0.0221,
-"team_2":0.0418,
-"any":0.0639
+"team_1":0.0235,
+"team_2":0.0403,
+"any":0.0638
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0184,
-"any":0.0184
+"team_1":0.0211,
+"any":0.0211
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":3.7,
 "team_drtg":111.4,
@@ -112,14 +112,14 @@
 "percentiles":{
 "ts":27,
 "usage100":65,
-"ft_pct":29,
+"ft_pct":30,
 "fg3a_rate":35,
 "fta_rate":77,
 "ast100":84,
 "tov100":81,
-"dreb100":52,
+"dreb100":53,
 "oreb100":48,
-"blk100":67,
+"blk100":68,
 "stl100":91
 },
 "team_name":"Magic",
@@ -149,7 +149,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2023,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2022,
@@ -181,7 +181,7 @@
 "id":"2991043",
 "name":"Caris LeVert",
 "season":2018,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2017,
@@ -213,7 +213,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2023,
-"similarity":32,
+"similarity":33,
 "seasons":[
 {
 "season":2022,
@@ -241,7 +241,7 @@
 "id":"4433134",
 "name":"Scottie Barnes",
 "season":2025,
-"similarity":31,
+"similarity":33,
 "seasons":[
 {
 "season":2024,
@@ -265,7 +265,7 @@
 "id":"4396991",
 "name":"Talen Horton-Tucker",
 "season":2021,
-"similarity":30,
+"similarity":31,
 "seasons":[
 {
 "season":2020,
@@ -297,7 +297,7 @@
 "id":"5107199",
 "name":"Daniss Jenkins",
 "season":2026,
-"similarity":30,
+"similarity":31,
 "seasons":[
 {
 "season":2025,

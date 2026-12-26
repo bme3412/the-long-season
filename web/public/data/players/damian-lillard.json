@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
+"forecast_ts":"2026-12-26T12:00:09.487015+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
-"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
+"run_id":"2026-12-26__31113f618b__6a2507ece9",
+"team_run":"2026-12-26T1158Z__00f1e6efef__8d38fdd9d5"
 },
 "player":{
 "id":"6606",
@@ -59,11 +59,11 @@
 "war":1.7,
 "proj_war":[
 2.3,
-5.0,
-8.2
+4.9,
+8.1
 ],
 "proj_gp":[
-35,
+34,
 56,
 66
 ],
@@ -73,24 +73,24 @@
 "max_gp":70,
 "can_miss":5,
 "ineligible_65":false,
-"p65":0.1524,
+"p65":0.1576,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-02"
 },
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
 "team_1":0.0009,
-"team_2":0.0054,
-"team_3":0.0105,
-"any":0.0168
+"team_2":0.0044,
+"team_3":0.0122,
+"any":0.0175
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0014,
-"team_2":0.0029,
-"any":0.0043
+"team_1":0.001,
+"team_2":0.0021,
+"any":0.0031
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1063,
-"any":0.1063
+"team_1":0.1097,
+"any":0.1097
 },
 "mip":0.0
 },
@@ -123,7 +123,7 @@
 "dreb100":24,
 "oreb100":4,
 "blk100":11,
-"stl100":16
+"stl100":17
 },
 "team_name":"Trail Blazers",
 "team_color":"#E03A3E",
@@ -200,7 +200,7 @@
 "id":"3975",
 "name":"Stephen Curry",
 "season":2024,
-"similarity":19,
+"similarity":20,
 "seasons":[
 {
 "season":2023,
@@ -220,7 +220,7 @@
 },
 {
 "season":2027,
-"war":4.2
+"war":4.1
 }
 ]
 },
@@ -228,7 +228,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2020,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2019,
@@ -260,7 +260,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2026,
-"similarity":10,
+"similarity":11,
 "seasons":[
 {
 "season":2025,
@@ -280,7 +280,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2023,
-"similarity":9,
+"similarity":10,
 "seasons":[
 {
 "season":2022,

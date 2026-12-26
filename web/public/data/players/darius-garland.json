@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
+"forecast_ts":"2026-12-26T12:00:09.487015+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
-"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
+"run_id":"2026-12-26__31113f618b__6a2507ece9",
+"team_run":"2026-12-26T1158Z__00f1e6efef__8d38fdd9d5"
 },
 "player":{
 "id":"4396907",
@@ -73,7 +73,7 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.8061,
+"p65":0.8016,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-27"
@@ -81,16 +81,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0012,
-"team_3":0.0022,
-"any":0.0034
+"team_1":0.0001,
+"team_2":0.001,
+"team_3":0.0025,
+"any":0.0036
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0018,
-"team_2":0.0032,
-"any":0.005
+"team_1":0.0025,
+"team_2":0.0033,
+"any":0.0058
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0164,
-"any":0.0164
+"team_1":0.018,
+"any":0.018
 },
 "mip":0.0004
 },
@@ -123,7 +123,7 @@
 "dreb100":1,
 "oreb100":4,
 "blk100":11,
-"stl100":16
+"stl100":17
 },
 "team_name":"Clippers",
 "team_color":"#C8102E",
@@ -176,7 +176,7 @@
 "id":"4277811",
 "name":"Collin Sexton",
 "season":2025,
-"similarity":26,
+"similarity":27,
 "seasons":[
 {
 "season":2024,
@@ -200,7 +200,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2017,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2016,
@@ -232,7 +232,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2022,
-"similarity":19,
+"similarity":20,
 "seasons":[
 {
 "season":2021,
@@ -264,7 +264,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2023,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2022,
@@ -296,7 +296,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2017,
-"similarity":15,
+"similarity":16,
 "seasons":[
 {
 "season":2016,
@@ -328,7 +328,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2026,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2025,

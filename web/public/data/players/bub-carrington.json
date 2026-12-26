@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
+"forecast_ts":"2026-12-26T12:00:09.487015+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
-"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
+"run_id":"2026-12-26__31113f618b__6a2507ece9",
+"team_run":"2026-12-26T1158Z__00f1e6efef__8d38fdd9d5"
 },
 "player":{
 "id":"4845374",
@@ -63,9 +63,9 @@
 0.4
 ],
 "proj_gp":[
-46,
+45,
 63,
-75
+74
 ],
 "proj_ppg":4.0,
 "min":355,
@@ -143,7 +143,7 @@
 "id":"4230546",
 "name":"Terrance Ferguson",
 "season":2019,
-"similarity":45,
+"similarity":46,
 "seasons":[
 {
 "season":2018,
@@ -167,7 +167,7 @@
 "id":"4280151",
 "name":"Corey Kispert",
 "season":2022,
-"similarity":45,
+"similarity":46,
 "seasons":[
 {
 "season":2022,
@@ -195,7 +195,7 @@
 "id":"4433076",
 "name":"Ben Sheppard",
 "season":2026,
-"similarity":44,
+"similarity":45,
 "seasons":[
 {
 "season":2025,
@@ -215,7 +215,7 @@
 "id":"4066372",
 "name":"Kevin Huerter",
 "season":2019,
-"similarity":43,
+"similarity":44,
 "seasons":[
 {
 "season":2019,
@@ -243,7 +243,7 @@
 "id":"3914044",
 "name":"Landry Shamet",
 "season":2021,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2020,
@@ -275,7 +275,7 @@
 "id":"4432811",
 "name":"Josh Green",
 "season":2024,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2023,
