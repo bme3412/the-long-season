@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
+"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
-"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
+"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
+"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
 },
 "player":{
 "id":"4709138",
@@ -58,7 +58,7 @@
 "impact_season":2.1,
 "war":2.0,
 "proj_war":[
-2.1,
+2.2,
 4.7,
 7.9
 ],
@@ -67,27 +67,27 @@
 71,
 79
 ],
-"proj_ppg":17.6,
+"proj_ppg":17.7,
 "min":932,
 "games_left":52,
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.7105,
+"p65":0.7161,
 "injury":null,
 "awards":{
 "mvp":0.0003,
 "all_nba":{
-"team_1":0.0027,
-"team_2":0.0139,
-"team_3":0.0345,
-"any":0.0511
+"team_1":0.0019,
+"team_2":0.0158,
+"team_3":0.0338,
+"any":0.0515
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0064,
-"team_2":0.0132,
-"any":0.0196
+"team_1":0.0066,
+"team_2":0.0114,
+"any":0.018
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1245,
-"any":0.1245
+"team_1":0.1191,
+"any":0.1191
 },
-"mip":0.0095
+"mip":0.0089
 },
 "stocks100":1.9,
 "team_drtg":113.3,
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":84,
+"ts":85,
 "usage100":62,
 "ft_pct":25,
 "fg3a_rate":73,
@@ -149,7 +149,7 @@
 "id":"4395724",
 "name":"Immanuel Quickley",
 "season":2023,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2022,
@@ -181,7 +181,7 @@
 "id":"4066372",
 "name":"Kevin Huerter",
 "season":2023,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2022,
@@ -213,7 +213,7 @@
 "id":"4397002",
 "name":"Ayo Dosunmu",
 "season":2026,
-"similarity":44,
+"similarity":43,
 "seasons":[
 {
 "season":2025,
@@ -225,7 +225,7 @@
 },
 {
 "season":2027,
-"war":1.9
+"war":1.8
 }
 ]
 },
@@ -233,7 +233,7 @@
 "id":"5061575",
 "name":"Kon Knueppel",
 "season":2026,
-"similarity":43,
+"similarity":42,
 "seasons":[
 {
 "season":2026,
@@ -249,7 +249,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2023,
-"similarity":42,
+"similarity":41,
 "seasons":[
 {
 "season":2022,

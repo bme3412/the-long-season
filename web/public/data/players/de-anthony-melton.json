@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
+"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
-"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
+"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
+"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
 },
 "player":{
 "id":"4066436",
@@ -58,7 +58,7 @@
 "impact_season":1.3,
 "war":0.7,
 "proj_war":[
--0.1,
+-0.2,
 1.8,
 4.2
 ],
@@ -73,7 +73,7 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.0749,
+"p65":0.0754,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-27"
@@ -83,14 +83,14 @@
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0002,
-"any":0.0002
+"team_3":0.0,
+"any":0.0
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.001,
-"team_2":0.0019,
-"any":0.0029
+"team_1":0.0019,
+"team_2":0.0012,
+"any":0.0031
 },
 "roy":0.0,
 "all_rookie":{
@@ -98,10 +98,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0005,
+"smoy":0.0014,
 "all_star":{
-"team_1":0.0052,
-"any":0.0052
+"team_1":0.005,
+"any":0.005
 },
 "mip":0.0
 },
@@ -182,7 +182,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2026,
-"similarity":24,
+"similarity":23,
 "seasons":[
 {
 "season":2025,
@@ -202,7 +202,7 @@
 "id":"2990992",
 "name":"Marcus Smart",
 "season":2022,
-"similarity":23,
+"similarity":22,
 "seasons":[
 {
 "season":2021,
@@ -234,7 +234,7 @@
 "id":"6637",
 "name":"Kent Bazemore",
 "season":2018,
-"similarity":23,
+"similarity":22,
 "seasons":[
 {
 "season":2017,
@@ -266,7 +266,7 @@
 "id":"2991350",
 "name":"Alex Caruso",
 "season":2024,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2023,
@@ -286,7 +286,7 @@
 },
 {
 "season":2027,
-"war":1.4
+"war":1.2
 }
 ]
 },
@@ -294,7 +294,7 @@
 "id":"4277869",
 "name":"Jose Alvarado",
 "season":2025,
-"similarity":18,
+"similarity":17,
 "seasons":[
 {
 "season":2024,
@@ -318,7 +318,7 @@
 "id":"4066421",
 "name":"Lonzo Ball",
 "season":2022,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2021,

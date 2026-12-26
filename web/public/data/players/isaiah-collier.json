@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
+"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
-"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
+"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
+"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
 },
 "player":{
 "id":"4683766",
@@ -60,12 +60,12 @@
 "proj_war":[
 -1.8,
 -0.4,
-0.8
+0.7
 ],
 "proj_gp":[
-32,
+31,
 51,
-67
+68
 ],
 "proj_ppg":6.4,
 "min":314,
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":44,
+"ts":43,
 "usage100":58,
 "ft_pct":7,
 "fg3a_rate":16,
@@ -143,7 +143,7 @@
 "id":"4279888",
 "name":"Ja Morant",
 "season":2021,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2020,
@@ -175,7 +175,7 @@
 "id":"4845367",
 "name":"Stephon Castle",
 "season":2026,
-"similarity":9,
+"similarity":8,
 "seasons":[
 {
 "season":2025,
@@ -195,7 +195,7 @@
 "id":"4433218",
 "name":"Jaden Ivey",
 "season":2023,
-"similarity":8,
+"similarity":7,
 "seasons":[
 {
 "season":2023,
@@ -247,7 +247,7 @@
 "id":"4683678",
 "name":"Scoot Henderson",
 "season":2025,
-"similarity":4,
+"similarity":3,
 "seasons":[
 {
 "season":2024,
@@ -271,7 +271,7 @@
 "id":"4433627",
 "name":"Keyonte George",
 "season":2025,
-"similarity":4,
+"similarity":3,
 "seasons":[
 {
 "season":2024,

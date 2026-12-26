@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
+"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
-"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
+"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
+"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
 },
 "player":{
 "id":"2991139",
@@ -60,7 +60,7 @@
 "proj_war":[
 0.7,
 2.6,
-4.9
+4.8
 ],
 "proj_gp":[
 59,
@@ -73,21 +73,21 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.1331,
+"p65":0.1296,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
-"team_3":0.0002,
+"team_2":0.0001,
+"team_3":0.0001,
 "any":0.0002
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0017,
-"team_2":0.0044,
-"any":0.0061
+"team_1":0.0015,
+"team_2":0.004,
+"any":0.0055
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0001,
+"smoy":0.0,
 "all_star":{
-"team_1":0.0057,
-"any":0.0057
+"team_1":0.0048,
+"any":0.0048
 },
 "mip":0.0
 },
@@ -185,7 +185,7 @@
 "id":"2991350",
 "name":"Alex Caruso",
 "season":2026,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2025,
@@ -197,7 +197,7 @@
 },
 {
 "season":2027,
-"war":1.4
+"war":1.2
 }
 ]
 },
@@ -205,7 +205,7 @@
 "id":"4066993",
 "name":"Dru Smith",
 "season":2026,
-"similarity":27,
+"similarity":26,
 "seasons":[
 {
 "season":2025,
@@ -225,7 +225,7 @@
 "id":"2807",
 "name":"Ronnie Price",
 "season":2016,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2015,
@@ -273,7 +273,7 @@
 "id":"3134932",
 "name":"John Konchar",
 "season":2026,
-"similarity":12,
+"similarity":11,
 "seasons":[
 {
 "season":2025,

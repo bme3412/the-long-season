@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
+"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
-"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
+"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
+"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
 },
 "player":{
 "id":"5124612",
@@ -63,7 +63,7 @@
 6.1
 ],
 "proj_gp":[
-60,
+61,
 77,
 81
 ],
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8445,
+"p65":0.8484,
 "injury":null,
 "awards":{
 "mvp":0.0001,
 "all_nba":{
-"team_1":0.0006,
-"team_2":0.0042,
-"team_3":0.0123,
-"any":0.0171
+"team_1":0.0005,
+"team_2":0.0052,
+"team_3":0.0102,
+"any":0.0159
 },
 "dpoy":0.0001,
 "all_def":{
-"team_1":0.0249,
-"team_2":0.0445,
-"any":0.0694
+"team_1":0.0233,
+"team_2":0.0418,
+"any":0.0651
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0666,
-"any":0.0666
+"team_1":0.0627,
+"any":0.0627
 },
-"mip":0.0004
+"mip":0.0002
 },
 "stocks100":3.0,
 "team_drtg":113.0,
@@ -116,7 +116,7 @@
 "fg3a_rate":33,
 "fta_rate":22,
 "ast100":73,
-"tov100":26,
+"tov100":25,
 "dreb100":50,
 "oreb100":52,
 "blk100":37,
@@ -193,7 +193,7 @@
 "id":"4278508",
 "name":"Troy Brown Jr.",
 "season":2020,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2019,
@@ -225,7 +225,7 @@
 "id":"4278402",
 "name":"Jordan Goodwin",
 "season":2023,
-"similarity":46,
+"similarity":45,
 "seasons":[
 {
 "season":2022,
@@ -257,7 +257,7 @@
 "id":"4066372",
 "name":"Kevin Huerter",
 "season":2021,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2020,
@@ -289,7 +289,7 @@
 "id":"4869342",
 "name":"Dyson Daniels",
 "season":2024,
-"similarity":44,
+"similarity":43,
 "seasons":[
 {
 "season":2023,

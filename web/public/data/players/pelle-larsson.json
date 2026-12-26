@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
+"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
-"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
+"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
+"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
 },
 "player":{
 "id":"4601025",
@@ -63,7 +63,7 @@
 1.5
 ],
 "proj_gp":[
-49,
+50,
 69,
 78
 ],
@@ -73,21 +73,21 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.4775,
+"p65":0.4763,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0007,
-"team_3":0.0007,
-"any":0.0014
+"team_2":0.0004,
+"team_3":0.0005,
+"any":0.0009
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0015,
-"team_2":0.002,
-"any":0.0035
+"team_1":0.0008,
+"team_2":0.0021,
+"any":0.0029
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0044,
-"any":0.0044
+"team_1":0.0034,
+"any":0.0034
 },
 "mip":0.0
 },
@@ -116,7 +116,7 @@
 "fg3a_rate":42,
 "fta_rate":84,
 "ast100":59,
-"tov100":63,
+"tov100":62,
 "dreb100":9,
 "oreb100":48,
 "blk100":6,
@@ -175,7 +175,7 @@
 "id":"4397014",
 "name":"Quentin Grimes",
 "season":2026,
-"similarity":26,
+"similarity":25,
 "seasons":[
 {
 "season":2025,
@@ -243,7 +243,7 @@
 "id":"4592691",
 "name":"Jake LaRavia",
 "season":2025,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2024,
@@ -267,7 +267,7 @@
 "id":"4431675",
 "name":"Trendon Watford",
 "season":2023,
-"similarity":15,
+"similarity":14,
 "seasons":[
 {
 "season":2022,

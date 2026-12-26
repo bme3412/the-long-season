@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
+"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
-"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
+"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
+"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
 },
 "player":{
 "id":"3978",
@@ -60,7 +60,7 @@
 "proj_war":[
 -0.9,
 0.7,
-2.5
+2.6
 ],
 "proj_gp":[
 48,
@@ -73,7 +73,7 @@
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.0001,
+"p65":0.0,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-02"
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0017,
-"any":0.0017
+"team_1":0.0011,
+"any":0.0011
 },
 "mip":0.0
 },
@@ -113,7 +113,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":17,
+"ts":18,
 "usage100":68,
 "ft_pct":80,
 "fg3a_rate":11,
@@ -206,7 +206,7 @@
 "id":"2394",
 "name":"Kevin Martin",
 "season":2016,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2015,
@@ -238,7 +238,7 @@
 "id":"3209",
 "name":"Jeff Green",
 "season":2023,
-"similarity":12,
+"similarity":11,
 "seasons":[
 {
 "season":2022,
@@ -318,7 +318,7 @@
 "id":"1006",
 "name":"Richard Jefferson",
 "season":2015,
-"similarity":5,
+"similarity":4,
 "seasons":[
 {
 "season":2015,

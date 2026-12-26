@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
+"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
-"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
+"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
+"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
 },
 "player":{
 "id":"5105565",
@@ -60,7 +60,7 @@
 "proj_war":[
 4.2,
 6.8,
-9.8
+9.9
 ],
 "proj_gp":[
 61,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8494,
+"p65":0.8482,
 "injury":null,
 "awards":{
-"mvp":0.0005,
+"mvp":0.0003,
 "all_nba":{
-"team_1":0.0011,
-"team_2":0.0084,
-"team_3":0.02,
-"any":0.0295
+"team_1":0.002,
+"team_2":0.008,
+"team_3":0.0178,
+"any":0.0278
 },
-"dpoy":0.009,
+"dpoy":0.0081,
 "all_def":{
-"team_1":0.0921,
-"team_2":0.1426,
-"any":0.2347
+"team_1":0.0895,
+"team_2":0.142,
+"any":0.2315
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0685,
-"any":0.0685
+"team_1":0.0655,
+"any":0.0655
 },
-"mip":0.0003
+"mip":0.0001
 },
 "stocks100":4.5,
 "team_drtg":108.5,
@@ -120,7 +120,7 @@
 "dreb100":97,
 "oreb100":97,
 "blk100":98,
-"stl100":11
+"stl100":12
 },
 "team_name":"Trail Blazers",
 "team_color":"#E03A3E",
@@ -143,7 +143,7 @@
 "id":"4433255",
 "name":"Chet Holmgren",
 "season":2024,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2024,
@@ -167,7 +167,7 @@
 "id":"4433136",
 "name":"Walker Kessler",
 "season":2025,
-"similarity":24,
+"similarity":23,
 "seasons":[
 {
 "season":2024,
@@ -191,7 +191,7 @@
 "id":"5105623",
 "name":"Kel'el Ware",
 "season":2026,
-"similarity":18,
+"similarity":17,
 "seasons":[
 {
 "season":2025,
@@ -243,7 +243,7 @@
 "id":"4278067",
 "name":"Nic Claxton",
 "season":2024,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2023,
@@ -271,7 +271,7 @@
 "id":"3102529",
 "name":"Clint Capela",
 "season":2018,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2017,

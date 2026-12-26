@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
+"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
-"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
+"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
+"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
 },
 "player":{
 "id":"4684806",
@@ -59,7 +59,7 @@
 "war":0.4,
 "proj_war":[
 -0.4,
-1.0,
+0.9,
 2.6
 ],
 "proj_gp":[
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0015,
-"any":0.0015
+"team_1":0.0024,
+"any":0.0024
 },
 "mip":0.0
 },
@@ -118,7 +118,7 @@
 "ast100":7,
 "tov100":32,
 "dreb100":69,
-"oreb100":63,
+"oreb100":64,
 "blk100":61,
 "stl100":22
 },
@@ -181,7 +181,7 @@
 "id":"4277847",
 "name":"Wendell Carter Jr.",
 "season":2024,
-"similarity":60,
+"similarity":59,
 "seasons":[
 {
 "season":2023,
@@ -209,7 +209,7 @@
 "id":"6440",
 "name":"Tobias Harris",
 "season":2016,
-"similarity":53,
+"similarity":52,
 "seasons":[
 {
 "season":2015,
@@ -241,7 +241,7 @@
 "id":"3133603",
 "name":"Kelly Oubre Jr.",
 "season":2020,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2019,
@@ -273,7 +273,7 @@
 "id":"4593125",
 "name":"Santi Aldama",
 "season":2023,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2022,
@@ -305,7 +305,7 @@
 "id":"4432639",
 "name":"Jabari Smith Jr.",
 "season":2026,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2025,

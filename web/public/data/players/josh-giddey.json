@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
+"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
-"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
+"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
+"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
 },
 "player":{
 "id":"4871145",
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.7152,
+"p65":0.7182,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
 "team_1":0.0001,
-"team_2":0.0006,
-"team_3":0.001,
+"team_2":0.0003,
+"team_3":0.0013,
 "any":0.0017
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0017,
-"team_2":0.0023,
-"any":0.004
+"team_1":0.0015,
+"team_2":0.0028,
+"any":0.0043
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0056,
-"any":0.0056
+"team_1":0.0064,
+"any":0.0064
 },
 "mip":0.0
 },
@@ -161,7 +161,7 @@
 "id":"2583639",
 "name":"Elfrid Payton",
 "season":2019,
-"similarity":15,
+"similarity":14,
 "seasons":[
 {
 "season":2018,
@@ -217,7 +217,7 @@
 "id":"3416",
 "name":"Nicolas Batum",
 "season":2016,
-"similarity":6,
+"similarity":5,
 "seasons":[
 {
 "season":2015,
@@ -249,7 +249,7 @@
 "id":"3064230",
 "name":"Cameron Payne",
 "season":2022,
-"similarity":6,
+"similarity":5,
 "seasons":[
 {
 "season":2021,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
+"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
-"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
+"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
+"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
 },
 "player":{
 "id":"4433225",
@@ -58,14 +58,14 @@
 "impact_season":2.8,
 "war":0.5,
 "proj_war":[
-0.1,
+0.0,
 1.0,
 2.2
 ],
 "proj_gp":[
 47,
-64,
-75
+65,
+76
 ],
 "proj_ppg":4.1,
 "min":320,
@@ -113,7 +113,7 @@
 "ts":9,
 "usage100":33,
 "ft_pct":99,
-"fg3a_rate":58,
+"fg3a_rate":57,
 "fta_rate":14,
 "ast100":99,
 "tov100":46,
@@ -175,7 +175,7 @@
 "id":"3135046",
 "name":"Tyus Jones",
 "season":2020,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2019,
@@ -207,7 +207,7 @@
 "id":"2991230",
 "name":"Fred VanVleet",
 "season":2019,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2018,
@@ -259,7 +259,7 @@
 "id":"4303",
 "name":"Donald Sloan",
 "season":2015,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2015,
@@ -275,7 +275,7 @@
 "id":"2489716",
 "name":"Matthew Dellavedova",
 "season":2016,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2015,

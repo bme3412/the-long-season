@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
+"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
-"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
+"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
+"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
 },
 "player":{
 "id":"5105623",
@@ -59,21 +59,21 @@
 "war":1.6,
 "proj_war":[
 1.8,
-4.0,
-6.6
+4.1,
+6.8
 ],
 "proj_gp":[
 62,
 78,
 82
 ],
-"proj_ppg":12.8,
+"proj_ppg":12.9,
 "min":748,
 "games_left":50,
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.0041,
+"p65":0.0049,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0003,
+"smoy":0.0008,
 "all_star":{
-"team_1":0.0069,
-"any":0.0069
+"team_1":0.0081,
+"any":0.0081
 },
-"mip":0.0
+"mip":0.0002
 },
 "stocks100":4.1,
 "team_drtg":118.5,
@@ -118,7 +118,7 @@
 "ast100":17,
 "tov100":43,
 "dreb100":95,
-"oreb100":93,
+"oreb100":92,
 "blk100":92,
 "stl100":53
 },
@@ -143,7 +143,7 @@
 "id":"4278562",
 "name":"Paul Reed",
 "season":2024,
-"similarity":29,
+"similarity":28,
 "seasons":[
 {
 "season":2023,
@@ -171,7 +171,7 @@
 "id":"4277919",
 "name":"Mo Bamba",
 "season":2022,
-"similarity":29,
+"similarity":28,
 "seasons":[
 {
 "season":2021,
@@ -203,7 +203,7 @@
 "id":"5160992",
 "name":"Alex Sarr",
 "season":2026,
-"similarity":26,
+"similarity":25,
 "seasons":[
 {
 "season":2025,
@@ -223,7 +223,7 @@
 "id":"3102531",
 "name":"Kristaps Porzingis",
 "season":2017,
-"similarity":25,
+"similarity":24,
 "seasons":[
 {
 "season":2016,
@@ -279,7 +279,7 @@
 "id":"4432158",
 "name":"Evan Mobley",
 "season":2023,
-"similarity":24,
+"similarity":23,
 "seasons":[
 {
 "season":2022,

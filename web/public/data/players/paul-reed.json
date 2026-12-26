@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
+"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
-"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
+"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
+"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
 },
 "player":{
 "id":"4278562",
@@ -73,21 +73,21 @@
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.1613,
+"p65":0.1672,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0004,
-"team_3":0.0011,
-"any":0.0015
+"team_2":0.0003,
+"team_3":0.0009,
+"any":0.0012
 },
 "dpoy":0.0002,
 "all_def":{
-"team_1":0.0045,
-"team_2":0.0076,
-"any":0.0121
+"team_1":0.0035,
+"team_2":0.0071,
+"any":0.0106
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0031,
+"smoy":0.0015,
 "all_star":{
-"team_1":0.009,
-"any":0.009
+"team_1":0.0101,
+"any":0.0101
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":4.3,
 "team_drtg":110.0,
@@ -118,9 +118,9 @@
 "ast100":43,
 "tov100":52,
 "dreb100":78,
-"oreb100":93,
+"oreb100":92,
 "blk100":84,
-"stl100":92
+"stl100":93
 },
 "team_name":"Pistons",
 "team_color":"#C8102E",
@@ -167,7 +167,7 @@
 "id":"2534781",
 "name":"Gorgui Dieng",
 "season":2019,
-"similarity":70,
+"similarity":69,
 "seasons":[
 {
 "season":2018,
@@ -199,7 +199,7 @@
 "id":"4260",
 "name":"Greg Monroe",
 "season":2017,
-"similarity":37,
+"similarity":36,
 "seasons":[
 {
 "season":2016,
@@ -223,7 +223,7 @@
 "id":"2991235",
 "name":"Steven Adams",
 "season":2019,
-"similarity":29,
+"similarity":28,
 "seasons":[
 {
 "season":2018,
@@ -255,7 +255,7 @@
 "id":"3244",
 "name":"Thaddeus Young",
 "season":2016,
-"similarity":26,
+"similarity":25,
 "seasons":[
 {
 "season":2015,
@@ -287,7 +287,7 @@
 "id":"4066261",
 "name":"Bam Adebayo",
 "season":2025,
-"similarity":24,
+"similarity":23,
 "seasons":[
 {
 "season":2024,

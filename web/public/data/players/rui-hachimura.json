@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
+"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
-"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
+"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
+"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
 },
 "player":{
 "id":"4066648",
@@ -59,38 +59,38 @@
 "war":0.6,
 "proj_war":[
 -0.9,
-1.4,
-4.2
+1.5,
+4.1
 ],
 "proj_gp":[
 49,
-70,
+69,
 78
 ],
-"proj_ppg":14.2,
+"proj_ppg":14.3,
 "min":738,
 "games_left":54,
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6576,
+"p65":0.6474,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-27"
 },
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0005,
-"team_2":0.0015,
-"team_3":0.0072,
-"any":0.0092
+"team_1":0.0002,
+"team_2":0.0008,
+"team_3":0.0065,
+"any":0.0075
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0021,
-"team_2":0.0041,
-"any":0.0062
+"team_1":0.001,
+"team_2":0.0043,
+"any":0.0053
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.027,
-"any":0.027
+"team_1":0.0251,
+"any":0.0251
 },
-"mip":0.0027
+"mip":0.0016
 },
 "stocks100":1.8,
 "team_drtg":113.2,
@@ -118,8 +118,8 @@
 "ft_pct":23,
 "fg3a_rate":51,
 "fta_rate":25,
-"ast100":15,
-"tov100":26,
+"ast100":14,
+"tov100":25,
 "dreb100":80,
 "oreb100":31,
 "blk100":21,
@@ -208,7 +208,7 @@
 "id":"2767",
 "name":"Ersan Ilyasova",
 "season":2017,
-"similarity":69,
+"similarity":68,
 "seasons":[
 {
 "season":2016,
@@ -264,7 +264,7 @@
 "id":"3554",
 "name":"Omri Casspi",
 "season":2016,
-"similarity":66,
+"similarity":65,
 "seasons":[
 {
 "season":2015,
@@ -292,7 +292,7 @@
 "id":"6622",
 "name":"Mike Scott",
 "season":2016,
-"similarity":60,
+"similarity":59,
 "seasons":[
 {
 "season":2015,
@@ -324,7 +324,7 @@
 "id":"2595209",
 "name":"Damion Lee",
 "season":2022,
-"similarity":58,
+"similarity":57,
 "seasons":[
 {
 "season":2021,

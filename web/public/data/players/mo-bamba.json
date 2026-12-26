@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
+"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
-"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
+"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
+"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
 },
 "player":{
 "id":"4277919",
@@ -63,7 +63,7 @@
 2.7
 ],
 "proj_gp":[
-31,
+30,
 50,
 66
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0006,
-"any":0.0006
+"team_1":0.0002,
+"any":0.0002
 },
 "mip":0.0
 },
@@ -116,7 +116,7 @@
 "fg3a_rate":13,
 "fta_rate":57,
 "ast100":12,
-"tov100":26,
+"tov100":25,
 "dreb100":92,
 "oreb100":89,
 "blk100":99,
@@ -179,7 +179,7 @@
 "id":"4257",
 "name":"Derrick Favors",
 "season":2021,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2020,
@@ -199,7 +199,7 @@
 "id":"3452",
 "name":"JaVale McGee",
 "season":2020,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2019,
@@ -231,7 +231,7 @@
 "id":"3064560",
 "name":"Luke Kornet",
 "season":2025,
-"similarity":18,
+"similarity":17,
 "seasons":[
 {
 "season":2024,
@@ -255,7 +255,7 @@
 "id":"4278049",
 "name":"Daniel Gafford",
 "season":2022,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2021,
@@ -287,7 +287,7 @@
 "id":"2993370",
 "name":"Richaun Holmes",
 "season":2021,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2020,

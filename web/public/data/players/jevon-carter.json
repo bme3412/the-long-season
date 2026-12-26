@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
+"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
-"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
+"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
+"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
 },
 "player":{
 "id":"3133635",
@@ -60,7 +60,7 @@
 "proj_war":[
 0.2,
 1.0,
-2.3
+2.2
 ],
 "proj_gp":[
 35,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0003,
-"any":0.0003
+"team_1":0.0005,
+"any":0.0005
 },
 "mip":0.0
 },
@@ -112,7 +112,7 @@
 "percentiles":{
 "ts":32,
 "usage100":16,
-"ft_pct":77,
+"ft_pct":78,
 "fg3a_rate":99,
 "fta_rate":4,
 "ast100":66,
@@ -179,7 +179,7 @@
 "id":"2991230",
 "name":"Fred VanVleet",
 "season":2025,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2024,
@@ -199,7 +199,7 @@
 "id":"3981",
 "name":"Wayne Ellington",
 "season":2019,
-"similarity":29,
+"similarity":28,
 "seasons":[
 {
 "season":2018,
@@ -227,7 +227,7 @@
 "id":"3934673",
 "name":"Donte DiVincenzo",
 "season":2026,
-"similarity":23,
+"similarity":22,
 "seasons":[
 {
 "season":2025,
@@ -236,6 +236,10 @@
 {
 "season":2026,
 "war":6.1
+},
+{
+"season":2027,
+"war":0.1
 }
 ]
 },
@@ -243,7 +247,7 @@
 "id":"3964",
 "name":"Patrick Beverley",
 "season":2020,
-"similarity":21,
+"similarity":20,
 "seasons":[
 {
 "season":2019,
@@ -275,7 +279,7 @@
 "id":"4066757",
 "name":"Sam Merrill",
 "season":2025,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2024,

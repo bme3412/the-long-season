@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
+"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
-"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
+"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
+"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
 },
 "player":{
 "id":"4066372",
@@ -59,7 +59,7 @@
 "war":0.6,
 "proj_war":[
 -0.7,
-1.5,
+1.4,
 3.9
 ],
 "proj_gp":[
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6687,
+"p65":0.6781,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0007,
-"team_3":0.0015,
-"any":0.0022
+"team_1":0.0003,
+"team_2":0.0008,
+"team_3":0.0027,
+"any":0.0038
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0069,
-"team_2":0.0135,
-"any":0.0204
+"team_1":0.0065,
+"team_2":0.0145,
+"any":0.021
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0065,
+"smoy":0.0073,
 "all_star":{
-"team_1":0.0105,
-"any":0.0105
+"team_1":0.0113,
+"any":0.0113
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":2.8,
 "team_drtg":110.0,
@@ -116,7 +116,7 @@
 "fg3a_rate":56,
 "fta_rate":16,
 "ast100":68,
-"tov100":61,
+"tov100":60,
 "dreb100":32,
 "oreb100":11,
 "blk100":72,
@@ -179,7 +179,7 @@
 "id":"6579",
 "name":"Will Barton",
 "season":2021,
-"similarity":64,
+"similarity":63,
 "seasons":[
 {
 "season":2020,
@@ -235,7 +235,7 @@
 "id":"2581190",
 "name":"Josh Richardson",
 "season":2021,
-"similarity":53,
+"similarity":52,
 "seasons":[
 {
 "season":2020,
@@ -267,7 +267,7 @@
 "id":"3138160",
 "name":"Caleb Martin",
 "season":2024,
-"similarity":50,
+"similarity":49,
 "seasons":[
 {
 "season":2023,
@@ -295,7 +295,7 @@
 "id":"4397183",
 "name":"Aaron Wiggins",
 "season":2026,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2025,
@@ -315,7 +315,7 @@
 "id":"4244",
 "name":"Lance Stephenson",
 "season":2019,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2018,

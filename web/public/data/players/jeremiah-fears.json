@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
+"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
-"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
+"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
+"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
 },
 "player":{
 "id":"5144091",
@@ -58,7 +58,7 @@
 "impact_season":-3.0,
 "war":-0.6,
 "proj_war":[
--3.9,
+-3.8,
 -1.2,
 1.1
 ],
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8655,
+"p65":0.868,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0001,
-"team_3":0.0004,
-"any":0.0005
+"team_2":0.0,
+"team_3":0.0001,
+"any":0.0001
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0068,
-"team_2":0.0114,
-"any":0.0182
+"team_1":0.0065,
+"team_2":0.0109,
+"any":0.0174
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0066,
-"any":0.0066
+"team_1":0.0062,
+"any":0.0062
 },
-"mip":0.0005
+"mip":0.0008
 },
 "stocks100":2.7,
 "team_drtg":115.0,
@@ -112,7 +112,7 @@
 "percentiles":{
 "ts":7,
 "usage100":80,
-"ft_pct":64,
+"ft_pct":63,
 "fg3a_rate":19,
 "fta_rate":50,
 "ast100":85,
@@ -137,7 +137,7 @@
 "id":"3892818",
 "name":"Emmanuel Mudiay",
 "season":2017,
-"similarity":61,
+"similarity":60,
 "seasons":[
 {
 "season":2016,
@@ -165,7 +165,7 @@
 "id":"4065697",
 "name":"Dennis Smith Jr.",
 "season":2019,
-"similarity":56,
+"similarity":55,
 "seasons":[
 {
 "season":2018,
@@ -197,7 +197,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2016,
-"similarity":56,
+"similarity":55,
 "seasons":[
 {
 "season":2016,
@@ -225,7 +225,7 @@
 "id":"4066636",
 "name":"Markelle Fultz",
 "season":2020,
-"similarity":53,
+"similarity":52,
 "seasons":[
 {
 "season":2019,
@@ -257,7 +257,7 @@
 "id":"4396991",
 "name":"Talen Horton-Tucker",
 "season":2023,
-"similarity":52,
+"similarity":51,
 "seasons":[
 {
 "season":2022,
@@ -281,7 +281,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2018,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2018,

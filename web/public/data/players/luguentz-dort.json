@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
+"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
-"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
+"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
+"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
 },
 "player":{
 "id":"4397020",
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.4386,
+"p65":0.4373,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0004,
-"team_3":0.0014,
-"any":0.0018
+"team_1":0.0004,
+"team_2":0.0007,
+"team_3":0.002,
+"any":0.0031
 },
-"dpoy":0.0002,
+"dpoy":0.0004,
 "all_def":{
-"team_1":0.0132,
-"team_2":0.0245,
-"any":0.0377
+"team_1":0.0144,
+"team_2":0.0241,
+"any":0.0385
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0041,
+"smoy":0.004,
 "all_star":{
-"team_1":0.0092,
-"any":0.0092
+"team_1":0.0093,
+"any":0.0093
 },
-"mip":0.0001
+"mip":0.0008
 },
 "stocks100":2.6,
 "team_drtg":108.6,
@@ -173,7 +173,7 @@
 "id":"4065663",
 "name":"Josh Okogie",
 "season":2026,
-"similarity":68,
+"similarity":67,
 "seasons":[
 {
 "season":2025,
@@ -193,7 +193,7 @@
 "id":"4003",
 "name":"Jodie Meeks",
 "season":2015,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2015,
@@ -221,7 +221,7 @@
 "id":"2581018",
 "name":"Kentavious Caldwell-Pope",
 "season":2022,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2021,
@@ -253,7 +253,7 @@
 "id":"2595209",
 "name":"Damion Lee",
 "season":2020,
-"similarity":42,
+"similarity":41,
 "seasons":[
 {
 "season":2019,
@@ -281,7 +281,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2019,
-"similarity":42,
+"similarity":41,
 "seasons":[
 {
 "season":2019,
@@ -309,7 +309,7 @@
 "id":"2999547",
 "name":"Gary Harris",
 "season":2020,
-"similarity":42,
+"similarity":41,
 "seasons":[
 {
 "season":2019,

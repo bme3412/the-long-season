@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
+"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
-"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
+"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
+"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
 },
 "player":{
 "id":"4433083",
@@ -58,12 +58,12 @@
 "impact_season":6.2,
 "war":3.3,
 "proj_war":[
-5.4,
+5.5,
 8.2,
 11.3
 ],
 "proj_gp":[
-62,
+61,
 78,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.4049,
+"p65":0.4087,
 "injury":null,
 "awards":{
-"mvp":0.001,
+"mvp":0.0012,
 "all_nba":{
-"team_1":0.0046,
-"team_2":0.029,
-"team_3":0.0549,
-"any":0.0885
+"team_1":0.0054,
+"team_2":0.0274,
+"team_3":0.0525,
+"any":0.0853
 },
-"dpoy":0.0004,
+"dpoy":0.0003,
 "all_def":{
-"team_1":0.0063,
-"team_2":0.0114,
-"any":0.0177
+"team_1":0.0078,
+"team_2":0.0125,
+"any":0.0203
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.2331,
+"smoy":0.2346,
 "all_star":{
-"team_1":0.2665,
-"any":0.2665
+"team_1":0.269,
+"any":0.269
 },
-"mip":0.0062
+"mip":0.0068
 },
 "stocks100":2.4,
 "team_drtg":109.1,
@@ -143,7 +143,7 @@
 "id":"3975",
 "name":"Stephen Curry",
 "season":2017,
-"similarity":23,
+"similarity":22,
 "seasons":[
 {
 "season":2016,
@@ -175,7 +175,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2017,
-"similarity":21,
+"similarity":20,
 "seasons":[
 {
 "season":2016,
@@ -231,7 +231,7 @@
 "id":"6442",
 "name":"Kyrie Irving",
 "season":2019,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2018,
@@ -263,7 +263,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2017,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2016,

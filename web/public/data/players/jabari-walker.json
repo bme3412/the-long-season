@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
+"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
-"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
+"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
+"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
 },
 "player":{
 "id":"4432446",
@@ -64,8 +64,8 @@
 ],
 "proj_gp":[
 46,
-64,
-76
+65,
+75
 ],
 "proj_ppg":5.2,
 "min":366,
@@ -155,7 +155,7 @@
 "id":"4397136",
 "name":"Saddiq Bey",
 "season":2024,
-"similarity":57,
+"similarity":56,
 "seasons":[
 {
 "season":2023,
@@ -179,7 +179,7 @@
 "id":"4278031",
 "name":"Oshae Brissett",
 "season":2022,
-"similarity":50,
+"similarity":49,
 "seasons":[
 {
 "season":2021,
@@ -207,7 +207,7 @@
 "id":"3907823",
 "name":"Terance Mann",
 "season":2022,
-"similarity":42,
+"similarity":41,
 "seasons":[
 {
 "season":2021,
@@ -239,7 +239,7 @@
 "id":"3032978",
 "name":"Dario Saric",
 "season":2019,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2018,
@@ -267,7 +267,7 @@
 "id":"6578",
 "name":"Harrison Barnes",
 "season":2015,
-"similarity":39,
+"similarity":38,
 "seasons":[
 {
 "season":2015,

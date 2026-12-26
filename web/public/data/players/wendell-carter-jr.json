@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
+"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
-"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
+"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
+"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
 },
 "player":{
 "id":"4277847",
@@ -59,11 +59,11 @@
 "war":0.9,
 "proj_war":[
 -0.2,
-2.4,
-5.2
+2.3,
+5.1
 ],
 "proj_gp":[
-59,
+60,
 76,
 81
 ],
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8383,
+"p65":0.836,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0003,
-"team_2":0.0011,
-"team_3":0.0034,
-"any":0.0048
+"team_1":0.0001,
+"team_2":0.0018,
+"team_3":0.0041,
+"any":0.006
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0114,
-"team_2":0.0209,
-"any":0.0323
+"team_1":0.0112,
+"team_2":0.0179,
+"any":0.0291
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.025,
-"any":0.025
+"team_1":0.0239,
+"any":0.0239
 },
-"mip":0.0003
+"mip":0.0001
 },
 "stocks100":2.5,
 "team_drtg":111.4,
@@ -179,7 +179,7 @@
 "id":"2327577",
 "name":"JaMychal Green",
 "season":2017,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2016,
@@ -211,7 +211,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2022,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2021,
@@ -239,7 +239,7 @@
 "id":"4277848",
 "name":"Marvin Bagley III",
 "season":2026,
-"similarity":39,
+"similarity":38,
 "seasons":[
 {
 "season":2025,
@@ -259,7 +259,7 @@
 "id":"4277951",
 "name":"Luka Garza",
 "season":2026,
-"similarity":39,
+"similarity":38,
 "seasons":[
 {
 "season":2025,
@@ -279,7 +279,7 @@
 "id":"2531367",
 "name":"Dwight Powell",
 "season":2020,
-"similarity":38,
+"similarity":37,
 "seasons":[
 {
 "season":2019,
@@ -311,7 +311,7 @@
 "id":"2579258",
 "name":"Cody Zeller",
 "season":2019,
-"similarity":37,
+"similarity":36,
 "seasons":[
 {
 "season":2018,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
+"forecast_ts":"2026-12-26T05:44:07.131951+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
-"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
+"run_id":"2026-12-26__a36a4ac47a__6a2507ece9",
+"team_run":"2026-12-26T0541Z__1b33bbda4c__8d38fdd9d5"
 },
 "player":{
 "id":"3912848",
@@ -58,12 +58,12 @@
 "impact_season":-0.3,
 "war":0.7,
 "proj_war":[
--0.1,
+-0.0,
 1.8,
 4.3
 ],
 "proj_gp":[
-35,
+34,
 58,
 69
 ],
@@ -73,21 +73,21 @@
 "max_gp":70,
 "can_miss":5,
 "ineligible_65":false,
-"p65":0.1025,
+"p65":0.0991,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0001,
-"team_3":0.0003,
-"any":0.0005
+"team_1":0.0,
+"team_2":0.0,
+"team_3":0.0,
+"any":0.0
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0012,
-"team_2":0.0009,
-"any":0.0021
+"team_1":0.0002,
+"team_2":0.001,
+"any":0.0012
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0004,
+"smoy":0.0,
 "all_star":{
-"team_1":0.004,
-"any":0.004
+"team_1":0.0023,
+"any":0.0023
 },
-"mip":0.0002
+"mip":0.0
 },
 "stocks100":2.8,
 "team_drtg":113.0,
@@ -118,7 +118,7 @@
 "ast100":32,
 "tov100":1,
 "dreb100":45,
-"oreb100":63,
+"oreb100":64,
 "blk100":61,
 "stl100":65
 },
@@ -173,7 +173,7 @@
 "id":"4264",
 "name":"Patrick Patterson",
 "season":2018,
-"similarity":52,
+"similarity":51,
 "seasons":[
 {
 "season":2017,
@@ -201,7 +201,7 @@
 "id":"2583632",
 "name":"Royce O'Neale",
 "season":2022,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2021,
@@ -233,7 +233,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2021,
-"similarity":38,
+"similarity":37,
 "seasons":[
 {
 "season":2020,
@@ -261,7 +261,7 @@
 "id":"2797",
 "name":"Marvin Williams",
 "season":2020,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2019,
@@ -277,7 +277,7 @@
 "id":"2578185",
 "name":"Dorian Finney-Smith",
 "season":2025,
-"similarity":33,
+"similarity":32,
 "seasons":[
 {
 "season":2024,
@@ -301,7 +301,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2025,
-"similarity":31,
+"similarity":30,
 "seasons":[
 {
 "season":2024,
@@ -313,7 +313,7 @@
 },
 {
 "season":2027,
-"war":1.4
+"war":1.5
 }
 ]
 }
