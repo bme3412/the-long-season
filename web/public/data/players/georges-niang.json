@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
+"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__38ce30318a__6a2507ece9",
-"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
+"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
+"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
 },
 "player":{
 "id":"2990969",
@@ -63,7 +63,7 @@
 0.6
 ],
 "proj_gp":[
-57,
+58,
 76,
 82
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0003,
-"any":0.0003
+"team_1":0.0004,
+"any":0.0004
 },
 "mip":0.0
 },
@@ -185,7 +185,7 @@
 "id":"3003",
 "name":"Randy Foye",
 "season":2016,
-"similarity":29,
+"similarity":27,
 "seasons":[
 {
 "season":2015,
@@ -205,7 +205,7 @@
 "id":"1007",
 "name":"Joe Johnson",
 "season":2018,
-"similarity":23,
+"similarity":21,
 "seasons":[
 {
 "season":2017,
@@ -225,7 +225,7 @@
 "id":"6619",
 "name":"Terrence Ross",
 "season":2022,
-"similarity":17,
+"similarity":15,
 "seasons":[
 {
 "season":2021,
@@ -245,7 +245,7 @@
 "id":"4240",
 "name":"Avery Bradley",
 "season":2019,
-"similarity":15,
+"similarity":13,
 "seasons":[
 {
 "season":2018,
@@ -273,7 +273,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2023,
-"similarity":14,
+"similarity":12,
 "seasons":[
 {
 "season":2022,
@@ -297,7 +297,7 @@
 "id":"2167",
 "name":"Boris Diaw",
 "season":2017,
-"similarity":14,
+"similarity":12,
 "seasons":[
 {
 "season":2016,

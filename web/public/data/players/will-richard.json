@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
+"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__38ce30318a__6a2507ece9",
-"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
+"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
+"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
 },
 "player":{
 "id":"4897262",
@@ -58,7 +58,7 @@
 "impact_season":-2.0,
 "war":0.1,
 "proj_war":[
--1.0,
+-1.1,
 0.3,
 1.8
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0004,
-"any":0.0004
+"team_1":0.0006,
+"any":0.0006
 },
 "mip":0.0
 },
@@ -111,10 +111,10 @@
 "returning":true,
 "percentiles":{
 "ts":66,
-"usage100":14,
+"usage100":13,
 "ft_pct":65,
 "fg3a_rate":70,
-"fta_rate":28,
+"fta_rate":29,
 "ast100":18,
 "tov100":23,
 "dreb100":3,
@@ -137,7 +137,7 @@
 "id":"4397020",
 "name":"Luguentz Dort",
 "season":2024,
-"similarity":67,
+"similarity":66,
 "seasons":[
 {
 "season":2023,
@@ -165,7 +165,7 @@
 "id":"4432822",
 "name":"Isaac Okoro",
 "season":2025,
-"similarity":57,
+"similarity":55,
 "seasons":[
 {
 "season":2024,
@@ -189,7 +189,7 @@
 "id":"6468",
 "name":"Iman Shumpert",
 "season":2017,
-"similarity":55,
+"similarity":53,
 "seasons":[
 {
 "season":2016,
@@ -221,7 +221,7 @@
 "id":"4432811",
 "name":"Josh Green",
 "season":2024,
-"similarity":54,
+"similarity":52,
 "seasons":[
 {
 "season":2023,
@@ -249,7 +249,7 @@
 "id":"4396909",
 "name":"Aaron Nesmith",
 "season":2023,
-"similarity":51,
+"similarity":49,
 "seasons":[
 {
 "season":2022,
@@ -281,7 +281,7 @@
 "id":"2581018",
 "name":"Kentavious Caldwell-Pope",
 "season":2020,
-"similarity":50,
+"similarity":48,
 "seasons":[
 {
 "season":2019,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
+"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__38ce30318a__6a2507ece9",
-"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
+"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
+"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
 },
 "player":{
 "id":"3135045",
@@ -63,17 +63,17 @@
 6.9
 ],
 "proj_gp":[
-48,
+49,
 69,
 77
 ],
-"proj_ppg":13.1,
+"proj_ppg":13.2,
 "min":704,
 "games_left":53,
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.5359,
+"p65":0.5376,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2026-12-26"
@@ -82,14 +82,14 @@
 "mvp":0.0001,
 "all_nba":{
 "team_1":0.0002,
-"team_2":0.0012,
-"team_3":0.0032,
-"any":0.0046
+"team_2":0.0008,
+"team_3":0.0028,
+"any":0.0038
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0029,
-"team_2":0.0062,
+"team_1":0.0027,
+"team_2":0.0064,
 "any":0.0091
 },
 "roy":0.0,
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0232,
-"any":0.0232
+"team_1":0.0227,
+"any":0.0227
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":2.3,
 "team_drtg":113.0,
@@ -115,7 +115,7 @@
 "percentiles":{
 "ts":89,
 "usage100":64,
-"ft_pct":88,
+"ft_pct":89,
 "fg3a_rate":90,
 "fta_rate":60,
 "ast100":63,
@@ -182,7 +182,7 @@
 "id":"2990984",
 "name":"Buddy Hield",
 "season":2023,
-"similarity":34,
+"similarity":32,
 "seasons":[
 {
 "season":2022,
@@ -214,7 +214,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2023,
-"similarity":30,
+"similarity":27,
 "seasons":[
 {
 "season":2022,
@@ -238,7 +238,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2025,
-"similarity":28,
+"similarity":26,
 "seasons":[
 {
 "season":2024,
@@ -262,7 +262,7 @@
 "id":"6588",
 "name":"Evan Fournier",
 "season":2021,
-"similarity":28,
+"similarity":25,
 "seasons":[
 {
 "season":2020,
@@ -290,7 +290,7 @@
 "id":"4278039",
 "name":"Nickeil Alexander-Walker",
 "season":2026,
-"similarity":25,
+"similarity":22,
 "seasons":[
 {
 "season":2025,
@@ -310,7 +310,7 @@
 "id":"3277",
 "name":"C.J. Watson",
 "season":2015,
-"similarity":24,
+"similarity":21,
 "seasons":[
 {
 "season":2015,

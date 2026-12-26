@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
+"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__38ce30318a__6a2507ece9",
-"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
+"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
+"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
 },
 "player":{
 "id":"4592479",
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.875,
+"p65":0.8724,
 "injury":null,
 "awards":{
-"mvp":0.001,
+"mvp":0.0007,
 "all_nba":{
 "team_1":0.0021,
-"team_2":0.019,
-"team_3":0.0394,
-"any":0.0605
+"team_2":0.0169,
+"team_3":0.0384,
+"any":0.0574
 },
-"dpoy":0.0031,
+"dpoy":0.0027,
 "all_def":{
-"team_1":0.0289,
-"team_2":0.0494,
-"any":0.0783
+"team_1":0.0278,
+"team_2":0.0513,
+"any":0.0791
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1,
-"any":0.1
+"team_1":0.103,
+"any":0.103
 },
-"mip":0.0003
+"mip":0.0002
 },
 "stocks100":2.2,
 "team_drtg":105.0,
@@ -112,9 +112,9 @@
 "percentiles":{
 "ts":55,
 "usage100":20,
-"ft_pct":50,
+"ft_pct":51,
 "fg3a_rate":99,
-"fta_rate":20,
+"fta_rate":19,
 "ast100":18,
 "tov100":7,
 "dreb100":64,
@@ -155,7 +155,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2020,
-"similarity":68,
+"similarity":66,
 "seasons":[
 {
 "season":2020,
@@ -183,7 +183,7 @@
 "id":"3912848",
 "name":"Dean Wade",
 "season":2021,
-"similarity":64,
+"similarity":62,
 "seasons":[
 {
 "season":2020,
@@ -215,7 +215,7 @@
 "id":"4065804",
 "name":"Sam Hauser",
 "season":2023,
-"similarity":52,
+"similarity":50,
 "seasons":[
 {
 "season":2022,
@@ -247,7 +247,7 @@
 "id":"4578893",
 "name":"Vit Krejci",
 "season":2026,
-"similarity":51,
+"similarity":49,
 "seasons":[
 {
 "season":2025,
@@ -267,7 +267,7 @@
 "id":"2578239",
 "name":"Pat Connaughton",
 "season":2021,
-"similarity":51,
+"similarity":49,
 "seasons":[
 {
 "season":2020,
@@ -299,7 +299,7 @@
 "id":"2583632",
 "name":"Royce O'Neale",
 "season":2020,
-"similarity":51,
+"similarity":48,
 "seasons":[
 {
 "season":2019,

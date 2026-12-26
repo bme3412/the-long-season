@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
+"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__38ce30318a__6a2507ece9",
-"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
+"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
+"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
 },
 "player":{
 "id":"5107199",
@@ -63,7 +63,7 @@
 4.7
 ],
 "proj_gp":[
-61,
+60,
 77,
 82
 ],
@@ -73,20 +73,20 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8468,
+"p65":0.8388,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
 "team_1":0.001,
-"team_2":0.0069,
-"team_3":0.0155,
-"any":0.0234
+"team_2":0.0064,
+"team_3":0.0175,
+"any":0.0249
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0068,
-"team_2":0.0141,
+"team_1":0.0079,
+"team_2":0.013,
 "any":0.0209
 },
 "roy":0.0,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0684,
-"any":0.0684
+"team_1":0.0728,
+"any":0.0728
 },
 "mip":0.0118
 },
@@ -115,12 +115,12 @@
 "ft_pct":92,
 "fg3a_rate":58,
 "fta_rate":30,
-"ast100":78,
+"ast100":79,
 "tov100":61,
 "dreb100":12,
 "oreb100":36,
 "blk100":6,
-"stl100":35
+"stl100":34
 },
 "team_name":"Pistons",
 "team_color":"#C8102E",
@@ -143,7 +143,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2018,
-"similarity":72,
+"similarity":71,
 "seasons":[
 {
 "season":2018,
@@ -171,7 +171,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2025,
-"similarity":68,
+"similarity":66,
 "seasons":[
 {
 "season":2024,
@@ -195,7 +195,7 @@
 "id":"2566769",
 "name":"Malcolm Brogdon",
 "season":2018,
-"similarity":61,
+"similarity":59,
 "seasons":[
 {
 "season":2017,
@@ -227,7 +227,7 @@
 "id":"3074752",
 "name":"Terry Rozier",
 "season":2020,
-"similarity":61,
+"similarity":59,
 "seasons":[
 {
 "season":2019,
@@ -259,7 +259,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2022,
-"similarity":61,
+"similarity":59,
 "seasons":[
 {
 "season":2021,
@@ -291,7 +291,7 @@
 "id":"4066457",
 "name":"Austin Reaves",
 "season":2024,
-"similarity":61,
+"similarity":59,
 "seasons":[
 {
 "season":2023,
@@ -311,7 +311,7 @@
 },
 {
 "season":2027,
-"war":1.1
+"war":1.0
 }
 ]
 }

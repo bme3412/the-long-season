@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
+"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__38ce30318a__6a2507ece9",
-"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
+"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
+"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
 },
 "player":{
 "id":"3136195",
@@ -59,11 +59,11 @@
 "war":3.0,
 "proj_war":[
 4.2,
-6.9,
-10.1
+7.0,
+10.2
 ],
 "proj_gp":[
-51,
+52,
 71,
 79
 ],
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.7272,
+"p65":0.7289,
 "injury":null,
 "awards":{
-"mvp":0.0017,
+"mvp":0.0018,
 "all_nba":{
-"team_1":0.0342,
-"team_2":0.1399,
-"team_3":0.1714,
-"any":0.3455
+"team_1":0.0368,
+"team_2":0.1375,
+"team_3":0.1729,
+"any":0.3472
 },
 "dpoy":0.0013,
 "all_def":{
-"team_1":0.026,
-"team_2":0.0473,
-"any":0.0733
+"team_1":0.0273,
+"team_2":0.0486,
+"any":0.0759
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.5904,
-"any":0.5904
+"team_1":0.5869,
+"any":0.5869
 },
-"mip":0.0035
+"mip":0.003
 },
 "stocks100":2.5,
 "team_drtg":109.4,
@@ -197,7 +197,7 @@
 "id":"3155942",
 "name":"Domantas Sabonis",
 "season":2025,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2024,
@@ -221,7 +221,7 @@
 "id":"3449",
 "name":"Kevin Love",
 "season":2018,
-"similarity":13,
+"similarity":11,
 "seasons":[
 {
 "season":2017,
@@ -253,7 +253,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2021,
-"similarity":8,
+"similarity":6,
 "seasons":[
 {
 "season":2021,
@@ -281,7 +281,7 @@
 "id":"3032977",
 "name":"Giannis Antetokounmpo",
 "season":2024,
-"similarity":8,
+"similarity":6,
 "seasons":[
 {
 "season":2023,
@@ -309,7 +309,7 @@
 "id":"3102531",
 "name":"Kristaps Porzingis",
 "season":2023,
-"similarity":6,
+"similarity":5,
 "seasons":[
 {
 "season":2022,
@@ -337,7 +337,7 @@
 "id":"6583",
 "name":"Anthony Davis",
 "season":2023,
-"similarity":6,
+"similarity":5,
 "seasons":[
 {
 "season":2022,

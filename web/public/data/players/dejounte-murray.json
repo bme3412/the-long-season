@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
+"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__38ce30318a__6a2507ece9",
-"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
+"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
+"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
 },
 "player":{
 "id":"3907497",
@@ -58,7 +58,7 @@
 "impact_season":-4.7,
 "war":0.0,
 "proj_war":[
--2.1,
+-2.2,
 0.0,
 2.2
 ],
@@ -73,7 +73,7 @@
 "max_gp":67,
 "can_miss":2,
 "ineligible_65":false,
-"p65":0.0,
+"p65":0.0001,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0013,
-"any":0.0013
+"team_1":0.0014,
+"any":0.0014
 },
 "mip":0.0
 },
@@ -113,11 +113,11 @@
 "ts":11,
 "usage100":73,
 "ft_pct":88,
-"fg3a_rate":19,
+"fg3a_rate":20,
 "fta_rate":44,
 "ast100":74,
-"tov100":91,
-"dreb100":54,
+"tov100":90,
+"dreb100":55,
 "oreb100":11,
 "blk100":30,
 "stl100":75
@@ -185,7 +185,7 @@
 "id":"3983",
 "name":"Tyreke Evans",
 "season":2019,
-"similarity":50,
+"similarity":48,
 "seasons":[
 {
 "season":2018,
@@ -201,7 +201,7 @@
 "id":"2751",
 "name":"Monta Ellis",
 "season":2017,
-"similarity":45,
+"similarity":43,
 "seasons":[
 {
 "season":2016,
@@ -217,7 +217,7 @@
 "id":"6507",
 "name":"Brad Wanamaker",
 "season":2021,
-"similarity":29,
+"similarity":27,
 "seasons":[
 {
 "season":2020,
@@ -237,7 +237,7 @@
 "id":"6454",
 "name":"Shelvin Mack",
 "season":2017,
-"similarity":29,
+"similarity":26,
 "seasons":[
 {
 "season":2016,
@@ -261,7 +261,7 @@
 "id":"2768",
 "name":"Jarrett Jack",
 "season":2015,
-"similarity":27,
+"similarity":25,
 "seasons":[
 {
 "season":2015,
@@ -281,7 +281,7 @@
 "id":"4065635",
 "name":"Ky Bowman",
 "season":2020,
-"similarity":24,
+"similarity":22,
 "seasons":[
 {
 "season":2020,

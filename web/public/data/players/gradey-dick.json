@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
+"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__38ce30318a__6a2507ece9",
-"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
+"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
+"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
 },
 "player":{
 "id":"5106258",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 34,
-55,
+54,
 71
 ],
 "proj_ppg":5.9,
@@ -149,7 +149,7 @@
 "id":"4066405",
 "name":"Lamar Stevens",
 "season":2022,
-"similarity":64,
+"similarity":62,
 "seasons":[
 {
 "season":2021,
@@ -177,7 +177,7 @@
 "id":"4432848",
 "name":"Jaime Jaquez Jr.",
 "season":2024,
-"similarity":63,
+"similarity":61,
 "seasons":[
 {
 "season":2024,
@@ -201,7 +201,7 @@
 "id":"3917376",
 "name":"Jaylen Brown",
 "season":2019,
-"similarity":62,
+"similarity":60,
 "seasons":[
 {
 "season":2018,
@@ -233,7 +233,7 @@
 "id":"4066731",
 "name":"Jalen McDaniels",
 "season":2023,
-"similarity":61,
+"similarity":59,
 "seasons":[
 {
 "season":2022,
@@ -257,7 +257,7 @@
 "id":"4431736",
 "name":"Toumani Camara",
 "season":2024,
-"similarity":61,
+"similarity":59,
 "seasons":[
 {
 "season":2024,
@@ -281,7 +281,7 @@
 "id":"4431767",
 "name":"Christian Braun",
 "season":2023,
-"similarity":56,
+"similarity":53,
 "seasons":[
 {
 "season":2023,

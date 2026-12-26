@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
+"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__38ce30318a__6a2507ece9",
-"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
+"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
+"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
 },
 "player":{
 "id":"4278594",
@@ -63,9 +63,9 @@
 3.2
 ],
 "proj_gp":[
-48,
+49,
 69,
-77
+78
 ],
 "proj_ppg":9.3,
 "min":564,
@@ -73,7 +73,7 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.0036,
+"p65":0.003,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2026-12-26"
@@ -83,14 +83,14 @@
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0001,
-"any":0.0001
+"team_3":0.0,
+"any":0.0
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0001,
+"team_1":0.0,
 "team_2":0.0,
-"any":0.0001
+"any":0.0
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0037,
-"any":0.0037
+"team_1":0.0033,
+"any":0.0033
 },
 "mip":0.0
 },
@@ -117,7 +117,7 @@
 "usage100":65,
 "ft_pct":45,
 "fg3a_rate":30,
-"fta_rate":54,
+"fta_rate":53,
 "ast100":68,
 "tov100":69,
 "dreb100":10,
@@ -170,7 +170,7 @@
 "id":"3191",
 "name":"Corey Brewer",
 "season":2015,
-"similarity":35,
+"similarity":32,
 "seasons":[
 {
 "season":2015,
@@ -198,7 +198,7 @@
 "id":"4066436",
 "name":"De'Anthony Melton",
 "season":2026,
-"similarity":33,
+"similarity":31,
 "seasons":[
 {
 "season":2025,
@@ -218,7 +218,7 @@
 "id":"2751",
 "name":"Monta Ellis",
 "season":2016,
-"similarity":29,
+"similarity":27,
 "seasons":[
 {
 "season":2015,
@@ -238,7 +238,7 @@
 "id":"6637",
 "name":"Kent Bazemore",
 "season":2018,
-"similarity":29,
+"similarity":27,
 "seasons":[
 {
 "season":2017,
@@ -270,7 +270,7 @@
 "id":"2991350",
 "name":"Alex Caruso",
 "season":2022,
-"similarity":27,
+"similarity":25,
 "seasons":[
 {
 "season":2021,
@@ -302,7 +302,7 @@
 "id":"3419",
 "name":"Mario Chalmers",
 "season":2015,
-"similarity":22,
+"similarity":20,
 "seasons":[
 {
 "season":2015,

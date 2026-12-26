@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
+"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__38ce30318a__6a2507ece9",
-"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
+"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
+"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
 },
 "player":{
 "id":"4278039",
@@ -60,10 +60,10 @@
 "proj_war":[
 1.3,
 3.9,
-7.0
+7.1
 ],
 "proj_gp":[
-61,
+60,
 77,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8581,
+"p65":0.8521,
 "injury":null,
 "awards":{
-"mvp":0.0013,
+"mvp":0.001,
 "all_nba":{
-"team_1":0.0164,
-"team_2":0.0809,
-"team_3":0.1269,
-"any":0.2242
+"team_1":0.0146,
+"team_2":0.0733,
+"team_3":0.1366,
+"any":0.2245
 },
 "dpoy":0.0003,
 "all_def":{
-"team_1":0.024,
-"team_2":0.0431,
-"any":0.0671
+"team_1":0.0249,
+"team_2":0.0437,
+"any":0.0686
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.3007,
-"any":0.3007
+"team_1":0.3008,
+"any":0.3008
 },
-"mip":0.0027
+"mip":0.003
 },
 "stocks100":2.4,
 "team_drtg":108.6,
@@ -173,7 +173,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2020,
-"similarity":64,
+"similarity":62,
 "seasons":[
 {
 "season":2019,
@@ -205,7 +205,7 @@
 "id":"6588",
 "name":"Evan Fournier",
 "season":2021,
-"similarity":62,
+"similarity":60,
 "seasons":[
 {
 "season":2020,
@@ -233,7 +233,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2020,
-"similarity":57,
+"similarity":55,
 "seasons":[
 {
 "season":2019,
@@ -265,7 +265,7 @@
 "id":"3147657",
 "name":"Mikal Bridges",
 "season":2024,
-"similarity":56,
+"similarity":54,
 "seasons":[
 {
 "season":2023,
@@ -293,7 +293,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2025,
-"similarity":53,
+"similarity":51,
 "seasons":[
 {
 "season":2024,
@@ -317,7 +317,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2020,
-"similarity":49,
+"similarity":47,
 "seasons":[
 {
 "season":2019,

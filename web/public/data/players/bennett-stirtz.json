@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
+"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__38ce30318a__6a2507ece9",
-"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
+"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
+"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
 },
 "player":{
 "id":"5241364",
@@ -63,7 +63,7 @@
 4.7
 ],
 "proj_gp":[
-60,
+61,
 77,
 82
 ],
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0065,
+"roy":0.0049,
 "all_rookie":{
-"team_1":0.2569,
-"team_2":0.4113,
-"any":0.6682
+"team_1":0.2526,
+"team_2":0.4058,
+"any":0.6584
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0111,
-"any":0.0111
+"team_1":0.0082,
+"any":0.0082
 },
 "mip":0.0
 },
@@ -130,7 +130,7 @@
 "id":"4395702",
 "name":"Isaiah Joe",
 "season":2023,
-"similarity":70,
+"similarity":69,
 "seasons":[
 {
 "season":2022,
@@ -162,7 +162,7 @@
 "id":"4431823",
 "name":"Miles McBride",
 "season":2024,
-"similarity":66,
+"similarity":64,
 "seasons":[
 {
 "season":2023,
@@ -190,7 +190,7 @@
 "id":"4066372",
 "name":"Kevin Huerter",
 "season":2023,
-"similarity":47,
+"similarity":44,
 "seasons":[
 {
 "season":2022,
@@ -222,7 +222,7 @@
 "id":"3907822",
 "name":"Malik Beasley",
 "season":2019,
-"similarity":40,
+"similarity":37,
 "seasons":[
 {
 "season":2018,
@@ -254,7 +254,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2022,
-"similarity":39,
+"similarity":36,
 "seasons":[
 {
 "season":2021,
@@ -286,7 +286,7 @@
 "id":"4397688",
 "name":"Trey Murphy III",
 "season":2023,
-"similarity":35,
+"similarity":33,
 "seasons":[
 {
 "season":2022,

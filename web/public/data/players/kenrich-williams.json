@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
+"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__38ce30318a__6a2507ece9",
-"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
+"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
+"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
 },
 "player":{
 "id":"3133626",
@@ -63,7 +63,7 @@
 5.7
 ],
 "proj_gp":[
-59,
+61,
 77,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.3151,
+"p65":0.3322,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0004,
-"team_3":0.001,
-"any":0.0014
+"team_1":0.0001,
+"team_2":0.0005,
+"team_3":0.0011,
+"any":0.0017
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0009,
-"team_2":0.0018,
-"any":0.0027
+"team_1":0.001,
+"team_2":0.0026,
+"any":0.0036
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0151,
-"any":0.0151
+"team_1":0.0165,
+"any":0.0165
 },
-"mip":0.0007
+"mip":0.0008
 },
 "stocks100":2.1,
 "team_drtg":111.5,
@@ -117,7 +117,7 @@
 "fta_rate":18,
 "ast100":30,
 "tov100":2,
-"dreb100":54,
+"dreb100":55,
 "oreb100":63,
 "blk100":37,
 "stl100":44
@@ -179,7 +179,7 @@
 "id":"2797",
 "name":"Marvin Williams",
 "season":2018,
-"similarity":63,
+"similarity":62,
 "seasons":[
 {
 "season":2017,
@@ -203,7 +203,7 @@
 "id":"3416",
 "name":"Nicolas Batum",
 "season":2021,
-"similarity":54,
+"similarity":51,
 "seasons":[
 {
 "season":2020,
@@ -235,7 +235,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2021,
-"similarity":49,
+"similarity":46,
 "seasons":[
 {
 "season":2020,
@@ -267,7 +267,7 @@
 "id":"6440",
 "name":"Tobias Harris",
 "season":2023,
-"similarity":47,
+"similarity":45,
 "seasons":[
 {
 "season":2022,
@@ -299,7 +299,7 @@
 "id":"3998",
 "name":"Jonas Jerebko",
 "season":2018,
-"similarity":44,
+"similarity":41,
 "seasons":[
 {
 "season":2017,
@@ -319,7 +319,7 @@
 "id":"3243",
 "name":"Nick Young",
 "season":2017,
-"similarity":42,
+"similarity":40,
 "seasons":[
 {
 "season":2016,

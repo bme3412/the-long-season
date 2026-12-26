@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
+"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__38ce30318a__6a2507ece9",
-"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
+"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
+"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
 },
 "player":{
 "id":"4431680",
@@ -59,11 +59,11 @@
 "war":2.1,
 "proj_war":[
 2.6,
-5.2,
-8.3
+5.3,
+8.4
 ],
 "proj_gp":[
-60,
+61,
 77,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8478,
+"p65":0.8577,
 "injury":null,
 "awards":{
-"mvp":0.0008,
+"mvp":0.001,
 "all_nba":{
-"team_1":0.0027,
-"team_2":0.0209,
-"team_3":0.0487,
-"any":0.0723
+"team_1":0.005,
+"team_2":0.0196,
+"team_3":0.0472,
+"any":0.0718
 },
-"dpoy":0.0008,
+"dpoy":0.001,
 "all_def":{
-"team_1":0.0237,
-"team_2":0.0469,
-"any":0.0706
+"team_1":0.0247,
+"team_2":0.0485,
+"any":0.0732
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1357,
-"any":0.1357
+"team_1":0.1398,
+"any":0.1398
 },
-"mip":0.0012
+"mip":0.0013
 },
 "stocks100":2.8,
 "team_drtg":108.6,
@@ -120,7 +120,7 @@
 "dreb100":86,
 "oreb100":72,
 "blk100":78,
-"stl100":35
+"stl100":34
 },
 "team_name":"Hawks",
 "team_color":"#C8102E",
@@ -167,7 +167,7 @@
 "id":"4396971",
 "name":"Naz Reid",
 "season":2025,
-"similarity":75,
+"similarity":73,
 "seasons":[
 {
 "season":2024,
@@ -191,7 +191,7 @@
 "id":"6459",
 "name":"Nikola Mirotic",
 "season":2019,
-"similarity":63,
+"similarity":61,
 "seasons":[
 {
 "season":2019,
@@ -203,7 +203,7 @@
 "id":"4278580",
 "name":"Sandro Mamukelashvili",
 "season":2026,
-"similarity":55,
+"similarity":52,
 "seasons":[
 {
 "season":2025,
@@ -223,7 +223,7 @@
 "id":"4278355",
 "name":"Obi Toppin",
 "season":2025,
-"similarity":52,
+"similarity":50,
 "seasons":[
 {
 "season":2024,
@@ -247,7 +247,7 @@
 "id":"4593125",
 "name":"Santi Aldama",
 "season":2026,
-"similarity":51,
+"similarity":48,
 "seasons":[
 {
 "season":2025,
@@ -267,7 +267,7 @@
 "id":"2797",
 "name":"Marvin Williams",
 "season":2016,
-"similarity":43,
+"similarity":40,
 "seasons":[
 {
 "season":2015,

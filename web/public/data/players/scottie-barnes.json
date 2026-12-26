@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
+"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__38ce30318a__6a2507ece9",
-"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
+"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
+"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
 },
 "player":{
 "id":"4433134",
@@ -58,22 +58,22 @@
 "impact_season":2.2,
 "war":1.6,
 "proj_war":[
-1.8,
+1.7,
 4.3,
-7.8
+7.7
 ],
 "proj_gp":[
-38,
+37,
 60,
 70
 ],
-"proj_ppg":23.6,
+"proj_ppg":23.7,
 "min":699,
 "games_left":52,
 "max_gp":72,
 "can_miss":7,
 "ineligible_65":false,
-"p65":0.3258,
+"p65":0.3151,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-28"
@@ -81,16 +81,16 @@
 "awards":{
 "mvp":0.0004,
 "all_nba":{
-"team_1":0.0066,
-"team_2":0.0272,
-"team_3":0.0397,
-"any":0.0735
+"team_1":0.0054,
+"team_2":0.0236,
+"team_3":0.0381,
+"any":0.0671
 },
 "dpoy":0.0002,
 "all_def":{
-"team_1":0.0564,
-"team_2":0.0791,
-"any":0.1355
+"team_1":0.0518,
+"team_2":0.07,
+"any":0.1218
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.268,
-"any":0.268
+"team_1":0.2657,
+"any":0.2657
 },
-"mip":0.0148
+"mip":0.0131
 },
 "stocks100":3.8,
 "team_drtg":113.6,
@@ -164,7 +164,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2022,
-"similarity":31,
+"similarity":29,
 "seasons":[
 {
 "season":2021,
@@ -196,7 +196,7 @@
 "id":"4566434",
 "name":"Franz Wagner",
 "season":2025,
-"similarity":30,
+"similarity":27,
 "seasons":[
 {
 "season":2024,
@@ -220,7 +220,7 @@
 "id":"4593803",
 "name":"Jalen Williams",
 "season":2025,
-"similarity":26,
+"similarity":23,
 "seasons":[
 {
 "season":2024,
@@ -244,7 +244,7 @@
 "id":"3149673",
 "name":"Pascal Siakam",
 "season":2022,
-"similarity":23,
+"similarity":21,
 "seasons":[
 {
 "season":2021,
@@ -276,7 +276,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2017,
-"similarity":22,
+"similarity":20,
 "seasons":[
 {
 "season":2016,
@@ -308,7 +308,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2019,
-"similarity":20,
+"similarity":18,
 "seasons":[
 {
 "season":2018,

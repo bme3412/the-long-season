@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
+"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__38ce30318a__6a2507ece9",
-"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
+"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
+"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
 },
 "player":{
 "id":"4432816",
@@ -58,9 +58,9 @@
 "impact_season":2.3,
 "war":2.1,
 "proj_war":[
-2.8,
+2.7,
 5.5,
-8.8
+8.6
 ],
 "proj_gp":[
 41,
@@ -73,21 +73,21 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.4404,
+"p65":0.4471,
 "injury":null,
 "awards":{
-"mvp":0.001,
+"mvp":0.0007,
 "all_nba":{
-"team_1":0.0082,
-"team_2":0.0361,
-"team_3":0.0611,
-"any":0.1054
+"team_1":0.0067,
+"team_2":0.0318,
+"team_3":0.0605,
+"any":0.099
 },
-"dpoy":0.0005,
+"dpoy":0.0008,
 "all_def":{
-"team_1":0.0164,
-"team_2":0.0287,
-"any":0.0451
+"team_1":0.0162,
+"team_2":0.0278,
+"any":0.044
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1412,
-"any":0.1412
+"team_1":0.1404,
+"any":0.1404
 },
 "mip":0.0
 },
@@ -167,7 +167,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2019,
-"similarity":34,
+"similarity":32,
 "seasons":[
 {
 "season":2018,
@@ -199,7 +199,7 @@
 "id":"3907497",
 "name":"Dejounte Murray",
 "season":2024,
-"similarity":17,
+"similarity":15,
 "seasons":[
 {
 "season":2023,
@@ -227,7 +227,7 @@
 "id":"3908809",
 "name":"Donovan Mitchell",
 "season":2022,
-"similarity":17,
+"similarity":15,
 "seasons":[
 {
 "season":2021,
@@ -259,7 +259,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2026,
-"similarity":16,
+"similarity":14,
 "seasons":[
 {
 "season":2025,
@@ -279,7 +279,7 @@
 "id":"3995",
 "name":"Jrue Holiday",
 "season":2019,
-"similarity":15,
+"similarity":13,
 "seasons":[
 {
 "season":2019,
@@ -307,7 +307,7 @@
 "id":"4066421",
 "name":"Lonzo Ball",
 "season":2021,
-"similarity":14,
+"similarity":12,
 "seasons":[
 {
 "season":2020,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
+"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__38ce30318a__6a2507ece9",
-"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
+"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
+"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
 },
 "player":{
 "id":"3147657",
@@ -63,31 +63,31 @@
 6.1
 ],
 "proj_gp":[
-61,
-78,
+60,
+77,
 82
 ],
-"proj_ppg":12.2,
+"proj_ppg":12.1,
 "min":945,
 "games_left":51,
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.7327,
+"p65":0.7284,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0004,
-"team_2":0.0023,
-"team_3":0.0081,
-"any":0.0108
+"team_2":0.002,
+"team_3":0.0072,
+"any":0.0096
 },
-"dpoy":0.0001,
+"dpoy":0.0004,
 "all_def":{
-"team_1":0.0229,
-"team_2":0.0457,
-"any":0.0686
+"team_1":0.0246,
+"team_2":0.0421,
+"any":0.0667
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0373,
-"any":0.0373
+"team_1":0.0395,
+"any":0.0395
 },
 "mip":0.0
 },
@@ -111,7 +111,7 @@
 "returning":true,
 "percentiles":{
 "ts":18,
-"usage100":42,
+"usage100":41,
 "ft_pct":20,
 "fg3a_rate":57,
 "fta_rate":1,
@@ -119,7 +119,7 @@
 "tov100":28,
 "dreb100":26,
 "oreb100":36,
-"blk100":62,
+"blk100":61,
 "stl100":65
 },
 "team_name":"Knicks",
@@ -179,7 +179,7 @@
 "id":"4032",
 "name":"Wesley Matthews",
 "season":2018,
-"similarity":59,
+"similarity":57,
 "seasons":[
 {
 "season":2017,
@@ -211,7 +211,7 @@
 "id":"4023",
 "name":"Garrett Temple",
 "season":2018,
-"similarity":56,
+"similarity":53,
 "seasons":[
 {
 "season":2017,
@@ -243,7 +243,7 @@
 "id":"2581190",
 "name":"Josh Richardson",
 "season":2023,
-"similarity":54,
+"similarity":52,
 "seasons":[
 {
 "season":2022,
@@ -267,7 +267,7 @@
 "id":"6619",
 "name":"Terrence Ross",
 "season":2023,
-"similarity":50,
+"similarity":48,
 "seasons":[
 {
 "season":2022,
@@ -283,7 +283,7 @@
 "id":"6468",
 "name":"Iman Shumpert",
 "season":2019,
-"similarity":50,
+"similarity":48,
 "seasons":[
 {
 "season":2018,
@@ -307,7 +307,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2019,
-"similarity":48,
+"similarity":46,
 "seasons":[
 {
 "season":2019,

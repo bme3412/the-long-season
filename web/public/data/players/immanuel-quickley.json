@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
+"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__38ce30318a__6a2507ece9",
-"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
+"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
+"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
 },
 "player":{
 "id":"4395724",
@@ -63,7 +63,7 @@
 10.5
 ],
 "proj_gp":[
-49,
+50,
 70,
 78
 ],
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6919,
+"p65":0.6947,
 "injury":null,
 "awards":{
-"mvp":0.0007,
+"mvp":0.0004,
 "all_nba":{
-"team_1":0.0049,
-"team_2":0.0302,
-"team_3":0.0599,
-"any":0.095
+"team_1":0.006,
+"team_2":0.0288,
+"team_3":0.0569,
+"any":0.0917
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0026,
+"team_1":0.0021,
 "team_2":0.0052,
-"any":0.0078
+"any":0.0073
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1714,
-"any":0.1714
+"team_1":0.171,
+"any":0.171
 },
-"mip":0.0028
+"mip":0.0033
 },
 "stocks100":1.2,
 "team_drtg":113.6,
@@ -167,7 +167,7 @@
 "id":"3133601",
 "name":"Devonte' Graham",
 "season":2021,
-"similarity":40,
+"similarity":37,
 "seasons":[
 {
 "season":2020,
@@ -195,7 +195,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2018,
-"similarity":37,
+"similarity":34,
 "seasons":[
 {
 "season":2017,
@@ -227,7 +227,7 @@
 "id":"2580782",
 "name":"Spencer Dinwiddie",
 "season":2018,
-"similarity":35,
+"similarity":33,
 "seasons":[
 {
 "season":2017,
@@ -259,7 +259,7 @@
 "id":"4066354",
 "name":"Payton Pritchard",
 "season":2026,
-"similarity":34,
+"similarity":32,
 "seasons":[
 {
 "season":2025,
@@ -279,7 +279,7 @@
 "id":"2566769",
 "name":"Malcolm Brogdon",
 "season":2024,
-"similarity":31,
+"similarity":28,
 "seasons":[
 {
 "season":2023,
@@ -299,7 +299,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2016,
-"similarity":29,
+"similarity":26,
 "seasons":[
 {
 "season":2015,

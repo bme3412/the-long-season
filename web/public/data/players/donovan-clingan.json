@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
+"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__38ce30318a__6a2507ece9",
-"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
+"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
+"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
 },
 "player":{
 "id":"5105565",
@@ -60,34 +60,34 @@
 "proj_war":[
 4.2,
 6.8,
-9.9
+9.8
 ],
 "proj_gp":[
-60,
+61,
 77,
 82
 ],
-"proj_ppg":11.4,
+"proj_ppg":11.3,
 "min":826,
 "games_left":52,
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8473,
+"p65":0.8494,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0005,
 "all_nba":{
-"team_1":0.0014,
+"team_1":0.0011,
 "team_2":0.0084,
-"team_3":0.022,
-"any":0.0318
+"team_3":0.02,
+"any":0.0295
 },
-"dpoy":0.0073,
+"dpoy":0.009,
 "all_def":{
-"team_1":0.0916,
-"team_2":0.1443,
-"any":0.2359
+"team_1":0.0921,
+"team_2":0.1426,
+"any":0.2347
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0691,
-"any":0.0691
+"team_1":0.0685,
+"any":0.0685
 },
-"mip":0.0002
+"mip":0.0003
 },
 "stocks100":4.5,
 "team_drtg":108.5,
@@ -143,7 +143,7 @@
 "id":"4433255",
 "name":"Chet Holmgren",
 "season":2024,
-"similarity":32,
+"similarity":30,
 "seasons":[
 {
 "season":2024,
@@ -167,7 +167,7 @@
 "id":"4433136",
 "name":"Walker Kessler",
 "season":2025,
-"similarity":26,
+"similarity":24,
 "seasons":[
 {
 "season":2024,
@@ -191,7 +191,7 @@
 "id":"5105623",
 "name":"Kel'el Ware",
 "season":2026,
-"similarity":20,
+"similarity":18,
 "seasons":[
 {
 "season":2025,
@@ -211,7 +211,7 @@
 "id":"4277919",
 "name":"Mo Bamba",
 "season":2022,
-"similarity":17,
+"similarity":15,
 "seasons":[
 {
 "season":2021,
@@ -243,7 +243,7 @@
 "id":"4278067",
 "name":"Nic Claxton",
 "season":2024,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2023,
@@ -271,7 +271,7 @@
 "id":"3102529",
 "name":"Clint Capela",
 "season":2018,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2017,

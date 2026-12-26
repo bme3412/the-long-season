@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
+"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__38ce30318a__6a2507ece9",
-"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
+"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
+"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
 },
 "player":{
 "id":"4683678",
@@ -58,13 +58,13 @@
 "impact_season":-4.5,
 "war":-0.8,
 "proj_war":[
--4.6,
--2.0,
+-4.7,
+-2.1,
 0.3
 ],
 "proj_gp":[
 61,
-77,
+78,
 82
 ],
 "proj_ppg":12.3,
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.7046,
+"p65":0.7132,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0002,
-"team_3":0.0007,
-"any":0.0009
+"team_2":0.0004,
+"team_3":0.0006,
+"any":0.001
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0037,
+"team_1":0.0038,
 "team_2":0.0071,
-"any":0.0108
+"any":0.0109
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0121,
+"smoy":0.0125,
 "all_star":{
-"team_1":0.0049,
-"any":0.0049
+"team_1":0.0042,
+"any":0.0042
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":1.8,
 "team_drtg":108.5,
@@ -120,7 +120,7 @@
 "dreb100":15,
 "oreb100":17,
 "blk100":21,
-"stl100":35
+"stl100":34
 },
 "team_name":"Trail Blazers",
 "team_color":"#E03A3E",
@@ -149,7 +149,7 @@
 "id":"2578213",
 "name":"Ben McLemore",
 "season":2016,
-"similarity":54,
+"similarity":52,
 "seasons":[
 {
 "season":2015,
@@ -181,7 +181,7 @@
 "id":"4914336",
 "name":"Shaedon Sharpe",
 "season":2024,
-"similarity":52,
+"similarity":49,
 "seasons":[
 {
 "season":2023,
@@ -205,7 +205,7 @@
 "id":"4590530",
 "name":"R.J. Hampton",
 "season":2022,
-"similarity":50,
+"similarity":47,
 "seasons":[
 {
 "season":2021,
@@ -229,7 +229,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2020,
-"similarity":50,
+"similarity":47,
 "seasons":[
 {
 "season":2020,
@@ -257,7 +257,7 @@
 "id":"4683027",
 "name":"Theo Maledon",
 "season":2021,
-"similarity":48,
+"similarity":46,
 "seasons":[
 {
 "season":2021,
@@ -281,7 +281,7 @@
 "id":"3102528",
 "name":"Dante Exum",
 "season":2017,
-"similarity":45,
+"similarity":43,
 "seasons":[
 {
 "season":2017,

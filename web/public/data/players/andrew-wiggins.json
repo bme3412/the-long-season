@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-25T22:50:37.932921+00:00",
+"forecast_ts":"2026-12-26T02:43:36.787424+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-25__38ce30318a__6a2507ece9",
-"team_run":"2026-12-25T2247Z__d55fa6f0f0__8d38fdd9d5"
+"run_id":"2026-12-26__06ebbb6f62__6a2507ece9",
+"team_run":"2026-12-26T0241Z__616a5e9f78__8d38fdd9d5"
 },
 "player":{
 "id":"3059319",
@@ -58,14 +58,14 @@
 "impact_season":-2.1,
 "war":0.3,
 "proj_war":[
--1.1,
+-1.0,
 0.6,
 2.5
 ],
 "proj_gp":[
 51,
 71,
-79
+80
 ],
 "proj_ppg":8.1,
 "min":686,
@@ -73,21 +73,21 @@
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.0105,
+"p65":0.0138,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0001,
-"any":0.0001
+"team_3":0.0,
+"any":0.0
 },
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0,
-"team_2":0.0001,
-"any":0.0001
+"team_2":0.0,
+"any":0.0
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0021,
-"any":0.0021
+"team_1":0.0015,
+"any":0.0015
 },
 "mip":0.0
 },
@@ -116,11 +116,11 @@
 "fg3a_rate":67,
 "fta_rate":53,
 "ast100":18,
-"tov100":9,
+"tov100":10,
 "dreb100":10,
 "oreb100":39,
 "blk100":67,
-"stl100":35
+"stl100":34
 },
 "team_name":"Heat",
 "team_color":"#98002E",
@@ -203,7 +203,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2025,
-"similarity":60,
+"similarity":57,
 "seasons":[
 {
 "season":2024,
@@ -227,7 +227,7 @@
 "id":"4023",
 "name":"Garrett Temple",
 "season":2019,
-"similarity":56,
+"similarity":54,
 "seasons":[
 {
 "season":2018,
@@ -259,7 +259,7 @@
 "id":"4032",
 "name":"Wesley Matthews",
 "season":2019,
-"similarity":50,
+"similarity":47,
 "seasons":[
 {
 "season":2018,
@@ -291,7 +291,7 @@
 "id":"3201",
 "name":"Jared Dudley",
 "season":2019,
-"similarity":49,
+"similarity":47,
 "seasons":[
 {
 "season":2018,
@@ -315,7 +315,7 @@
 "id":"3899664",
 "name":"Simone Fontecchio",
 "season":2025,
-"similarity":49,
+"similarity":46,
 "seasons":[
 {
 "season":2024,
@@ -339,7 +339,7 @@
 "id":"2579321",
 "name":"James Ennis III",
 "season":2020,
-"similarity":48,
+"similarity":45,
 "seasons":[
 {
 "season":2019,
