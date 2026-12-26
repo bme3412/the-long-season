@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T18:45:22.741007+00:00",
+"forecast_ts":"2026-12-26T21:46:29.032798+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__588b174c9a__6a2507ece9",
-"team_run":"2026-12-26T1844Z__00f1e6efef__8d38fdd9d5"
+"run_id":"2026-12-26__3b51fcf502__6a2507ece9",
+"team_run":"2026-12-26T2143Z__efe0b2788e__8d38fdd9d5"
 },
 "player":{
 "id":"3913176",
@@ -64,8 +64,8 @@
 ],
 "proj_gp":[
 13,
-44,
-61
+45,
+62
 ],
 "proj_ppg":14.3,
 "min":387,
@@ -73,7 +73,7 @@
 "max_gp":65,
 "can_miss":0,
 "ineligible_65":false,
-"p65":0.0054,
+"p65":0.0049,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0009,
-"any":0.0009
+"team_1":0.0012,
+"any":0.0012
 },
 "mip":0.0
 },
@@ -191,7 +191,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2024,
-"similarity":28,
+"similarity":27,
 "seasons":[
 {
 "season":2023,
@@ -219,7 +219,7 @@
 "id":"3983",
 "name":"Tyreke Evans",
 "season":2019,
-"similarity":27,
+"similarity":26,
 "seasons":[
 {
 "season":2018,
@@ -235,7 +235,7 @@
 "id":"3134907",
 "name":"Kyle Kuzma",
 "season":2025,
-"similarity":25,
+"similarity":24,
 "seasons":[
 {
 "season":2024,
@@ -259,7 +259,7 @@
 "id":"6461",
 "name":"Markieff Morris",
 "season":2016,
-"similarity":23,
+"similarity":22,
 "seasons":[
 {
 "season":2015,
@@ -291,7 +291,7 @@
 "id":"2579466",
 "name":"Jonathon Simmons",
 "season":2018,
-"similarity":22,
+"similarity":21,
 "seasons":[
 {
 "season":2017,
@@ -311,7 +311,7 @@
 "id":"4066650",
 "name":"Zach Collins",
 "season":2024,
-"similarity":20,
+"similarity":19,
 "seasons":[
 {
 "season":2023,

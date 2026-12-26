@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T18:45:22.741007+00:00",
+"forecast_ts":"2026-12-26T21:46:29.032798+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__588b174c9a__6a2507ece9",
-"team_run":"2026-12-26T1844Z__00f1e6efef__8d38fdd9d5"
+"run_id":"2026-12-26__3b51fcf502__6a2507ece9",
+"team_run":"2026-12-26T2143Z__efe0b2788e__8d38fdd9d5"
 },
 "player":{
 "id":"4683778",
@@ -59,11 +59,11 @@
 "war":0.7,
 "proj_war":[
 -0.8,
-1.5,
+1.6,
 4.2
 ],
 "proj_gp":[
-62,
+61,
 77,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8601,
+"p65":0.8562,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0013,
-"team_2":0.0068,
-"team_3":0.0138,
-"any":0.0219
+"team_1":0.0009,
+"team_2":0.0066,
+"team_3":0.0156,
+"any":0.0231
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
 "team_1":0.0043,
-"team_2":0.009,
-"any":0.0133
+"team_2":0.0077,
+"any":0.012
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0619,
-"any":0.0619
+"team_1":0.0645,
+"any":0.0645
 },
-"mip":0.0442
+"mip":0.0422
 },
 "stocks100":1.7,
 "team_drtg":111.3,
@@ -143,7 +143,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2017,
-"similarity":74,
+"similarity":73,
 "seasons":[
 {
 "season":2016,
@@ -171,7 +171,7 @@
 "id":"3907822",
 "name":"Malik Beasley",
 "season":2021,
-"similarity":72,
+"similarity":71,
 "seasons":[
 {
 "season":2020,
@@ -203,7 +203,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2022,
-"similarity":64,
+"similarity":63,
 "seasons":[
 {
 "season":2021,
@@ -235,7 +235,7 @@
 "id":"4277890",
 "name":"Lonnie Walker IV",
 "season":2023,
-"similarity":57,
+"similarity":56,
 "seasons":[
 {
 "season":2022,
@@ -259,7 +259,7 @@
 "id":"2528210",
 "name":"Tim Hardaway Jr.",
 "season":2017,
-"similarity":55,
+"similarity":54,
 "seasons":[
 {
 "season":2016,
@@ -291,7 +291,7 @@
 "id":"4066354",
 "name":"Payton Pritchard",
 "season":2021,
-"similarity":53,
+"similarity":52,
 "seasons":[
 {
 "season":2021,

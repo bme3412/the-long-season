@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T18:45:22.741007+00:00",
+"forecast_ts":"2026-12-26T21:46:29.032798+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__588b174c9a__6a2507ece9",
-"team_run":"2026-12-26T1844Z__00f1e6efef__8d38fdd9d5"
+"run_id":"2026-12-26__3b51fcf502__6a2507ece9",
+"team_run":"2026-12-26T2143Z__efe0b2788e__8d38fdd9d5"
 },
 "player":{
 "id":"3112335",
@@ -58,8 +58,8 @@
 "impact_season":3.9,
 "war":5.0,
 "proj_war":[
-9.0,
-12.7,
+8.8,
+12.6,
 16.5
 ],
 "proj_gp":[
@@ -67,27 +67,27 @@
 77,
 82
 ],
-"proj_ppg":23.0,
+"proj_ppg":23.1,
 "min":1042,
 "games_left":53,
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8527,
+"p65":0.8448,
 "injury":null,
 "awards":{
-"mvp":0.039,
+"mvp":0.0374,
 "all_nba":{
-"team_1":0.5237,
-"team_2":0.2679,
-"team_3":0.0489,
-"any":0.8405
+"team_1":0.5137,
+"team_2":0.271,
+"team_3":0.0476,
+"any":0.8323
 },
-"dpoy":0.0002,
+"dpoy":0.0003,
 "all_def":{
-"team_1":0.0349,
-"team_2":0.064,
-"any":0.0989
+"team_1":0.035,
+"team_2":0.0636,
+"any":0.0986
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.9008,
-"any":0.9008
+"team_1":0.9001,
+"any":0.9001
 },
 "mip":0.0
 },
@@ -112,7 +112,7 @@
 "percentiles":{
 "ts":76,
 "usage100":87,
-"ft_pct":75,
+"ft_pct":74,
 "fg3a_rate":16,
 "fta_rate":64,
 "ast100":98,
@@ -197,7 +197,7 @@
 "id":"1966",
 "name":"LeBron James",
 "season":2018,
-"similarity":44,
+"similarity":43,
 "seasons":[
 {
 "season":2017,
@@ -229,7 +229,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2021,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2020,
@@ -261,7 +261,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2022,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2021,
@@ -293,7 +293,7 @@
 "id":"3155942",
 "name":"Domantas Sabonis",
 "season":2024,
-"similarity":8,
+"similarity":7,
 "seasons":[
 {
 "season":2023,
@@ -321,7 +321,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2021,
-"similarity":7,
+"similarity":6,
 "seasons":[
 {
 "season":2020,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T18:45:22.741007+00:00",
+"forecast_ts":"2026-12-26T21:46:29.032798+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__588b174c9a__6a2507ece9",
-"team_run":"2026-12-26T1844Z__00f1e6efef__8d38fdd9d5"
+"run_id":"2026-12-26__3b51fcf502__6a2507ece9",
+"team_run":"2026-12-26T2143Z__efe0b2788e__8d38fdd9d5"
 },
 "player":{
 "id":"4997526",
@@ -64,10 +64,10 @@
 ],
 "proj_gp":[
 33,
-53,
-68
+52,
+69
 ],
-"proj_ppg":6.7,
+"proj_ppg":6.6,
 "min":394,
 "games_left":50,
 "max_gp":62,
@@ -114,7 +114,7 @@
 "usage100":27,
 "ft_pct":8,
 "fg3a_rate":59,
-"fta_rate":41,
+"fta_rate":42,
 "ast100":87,
 "tov100":49,
 "dreb100":44,
@@ -155,7 +155,7 @@
 "id":"4278594",
 "name":"Naji Marshall",
 "season":2023,
-"similarity":35,
+"similarity":33,
 "seasons":[
 {
 "season":2022,
@@ -187,7 +187,7 @@
 "id":"4066372",
 "name":"Kevin Huerter",
 "season":2020,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2019,
@@ -219,7 +219,7 @@
 "id":"4683021",
 "name":"Deni Avdija",
 "season":2023,
-"similarity":32,
+"similarity":30,
 "seasons":[
 {
 "season":2022,
@@ -243,7 +243,7 @@
 },
 {
 "season":2027,
-"war":2.5
+"war":2.4
 }
 ]
 },
@@ -251,7 +251,7 @@
 "id":"4433134",
 "name":"Scottie Barnes",
 "season":2023,
-"similarity":31,
+"similarity":30,
 "seasons":[
 {
 "season":2022,
@@ -283,7 +283,7 @@
 "id":"3135047",
 "name":"Justise Winslow",
 "season":2019,
-"similarity":31,
+"similarity":30,
 "seasons":[
 {
 "season":2018,
@@ -315,7 +315,7 @@
 "id":"3893016",
 "name":"Cedi Osman",
 "season":2020,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2019,

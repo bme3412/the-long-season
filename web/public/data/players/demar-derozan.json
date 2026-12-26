@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T18:45:22.741007+00:00",
+"forecast_ts":"2026-12-26T21:46:29.032798+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__588b174c9a__6a2507ece9",
-"team_run":"2026-12-26T1844Z__00f1e6efef__8d38fdd9d5"
+"run_id":"2026-12-26__3b51fcf502__6a2507ece9",
+"team_run":"2026-12-26T2143Z__efe0b2788e__8d38fdd9d5"
 },
 "player":{
 "id":"3978",
@@ -63,7 +63,7 @@
 2.5
 ],
 "proj_gp":[
-48,
+47,
 67,
 76
 ],
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0009,
-"any":0.0009
+"team_1":0.0016,
+"any":0.0016
 },
 "mip":0.0
 },
@@ -206,7 +206,7 @@
 "id":"2394",
 "name":"Kevin Martin",
 "season":2016,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2015,
@@ -222,7 +222,7 @@
 "id":"4249",
 "name":"Gordon Hayward",
 "season":2024,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2023,
@@ -298,7 +298,7 @@
 "id":"2382",
 "name":"Devin Harris",
 "season":2018,
-"similarity":7,
+"similarity":6,
 "seasons":[
 {
 "season":2017,

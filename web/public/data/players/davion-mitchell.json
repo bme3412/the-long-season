@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T18:45:22.741007+00:00",
+"forecast_ts":"2026-12-26T21:46:29.032798+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__588b174c9a__6a2507ece9",
-"team_run":"2026-12-26T1844Z__00f1e6efef__8d38fdd9d5"
+"run_id":"2026-12-26__3b51fcf502__6a2507ece9",
+"team_run":"2026-12-26T2143Z__efe0b2788e__8d38fdd9d5"
 },
 "player":{
 "id":"4278053",
@@ -59,7 +59,7 @@
 "war":1.0,
 "proj_war":[
 -0.1,
-2.4,
+2.3,
 5.2
 ],
 "proj_gp":[
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8465,
+"p65":0.8452,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0003,
 "all_nba":{
-"team_1":0.0012,
-"team_2":0.0047,
-"team_3":0.0134,
-"any":0.0193
+"team_1":0.0011,
+"team_2":0.0045,
+"team_3":0.012,
+"any":0.0176
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0088,
-"team_2":0.0176,
-"any":0.0264
+"team_1":0.0072,
+"team_2":0.0147,
+"any":0.0219
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0722,
-"any":0.0722
+"team_1":0.0652,
+"any":0.0652
 },
-"mip":0.0065
+"mip":0.0078
 },
 "stocks100":2.1,
 "team_drtg":113.5,
@@ -110,10 +110,10 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":65,
+"ts":64,
 "usage100":49,
 "ft_pct":27,
-"fg3a_rate":42,
+"fg3a_rate":43,
 "fta_rate":42,
 "ast100":97,
 "tov100":77,
@@ -161,7 +161,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2024,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2023,
@@ -189,7 +189,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2023,
-"similarity":35,
+"similarity":34,
 "seasons":[
 {
 "season":2022,
@@ -217,7 +217,7 @@
 "id":"3415",
 "name":"D.J. Augustin",
 "season":2016,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2015,
@@ -249,7 +249,7 @@
 "id":"3973",
 "name":"Darren Collison",
 "season":2017,
-"similarity":28,
+"similarity":27,
 "seasons":[
 {
 "season":2016,
@@ -273,7 +273,7 @@
 "id":"4395712",
 "name":"Andrew Nembhard",
 "season":2026,
-"similarity":27,
+"similarity":26,
 "seasons":[
 {
 "season":2025,
@@ -293,7 +293,7 @@
 "id":"4396907",
 "name":"Darius Garland",
 "season":2026,
-"similarity":26,
+"similarity":25,
 "seasons":[
 {
 "season":2025,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T18:45:22.741007+00:00",
+"forecast_ts":"2026-12-26T21:46:29.032798+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__588b174c9a__6a2507ece9",
-"team_run":"2026-12-26T1844Z__00f1e6efef__8d38fdd9d5"
+"run_id":"2026-12-26__3b51fcf502__6a2507ece9",
+"team_run":"2026-12-26T2143Z__efe0b2788e__8d38fdd9d5"
 },
 "player":{
 "id":"5124612",
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.851,
+"p65":0.8476,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0007,
-"team_2":0.0033,
-"team_3":0.0103,
-"any":0.0143
+"team_1":0.0004,
+"team_2":0.0047,
+"team_3":0.0125,
+"any":0.0176
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0218,
-"team_2":0.0426,
-"any":0.0644
+"team_1":0.0261,
+"team_2":0.0409,
+"any":0.067
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0623,
-"any":0.0623
+"team_1":0.0669,
+"any":0.0669
 },
-"mip":0.0003
+"mip":0.0
 },
 "stocks100":3.0,
 "team_drtg":113.0,
@@ -114,7 +114,7 @@
 "usage100":43,
 "ft_pct":50,
 "fg3a_rate":33,
-"fta_rate":22,
+"fta_rate":21,
 "ast100":73,
 "tov100":25,
 "dreb100":50,
@@ -137,7 +137,7 @@
 "id":"4709138",
 "name":"Brandin Podziemski",
 "season":2025,
-"similarity":58,
+"similarity":57,
 "seasons":[
 {
 "season":2024,
@@ -161,7 +161,7 @@
 "id":"3934673",
 "name":"Donte DiVincenzo",
 "season":2020,
-"similarity":52,
+"similarity":51,
 "seasons":[
 {
 "season":2019,
@@ -193,7 +193,7 @@
 "id":"4278508",
 "name":"Troy Brown Jr.",
 "season":2020,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2019,
@@ -225,7 +225,7 @@
 "id":"4278402",
 "name":"Jordan Goodwin",
 "season":2023,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2022,
@@ -257,7 +257,7 @@
 "id":"4066372",
 "name":"Kevin Huerter",
 "season":2021,
-"similarity":46,
+"similarity":45,
 "seasons":[
 {
 "season":2020,
@@ -289,7 +289,7 @@
 "id":"4869342",
 "name":"Dyson Daniels",
 "season":2024,
-"similarity":46,
+"similarity":45,
 "seasons":[
 {
 "season":2023,

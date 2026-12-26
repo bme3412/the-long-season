@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T18:45:22.741007+00:00",
+"forecast_ts":"2026-12-26T21:46:29.032798+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__588b174c9a__6a2507ece9",
-"team_run":"2026-12-26T1844Z__00f1e6efef__8d38fdd9d5"
+"run_id":"2026-12-26__3b51fcf502__6a2507ece9",
+"team_run":"2026-12-26T2143Z__efe0b2788e__8d38fdd9d5"
 },
 "player":{
 "id":"4278562",
@@ -63,7 +63,7 @@
 5.5
 ],
 "proj_gp":[
-47,
+46,
 67,
 76
 ],
@@ -73,21 +73,21 @@
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.1664,
+"p65":0.1622,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0003,
-"team_3":0.0008,
-"any":0.0012
+"team_1":0.0003,
+"team_2":0.0004,
+"team_3":0.0016,
+"any":0.0023
 },
-"dpoy":0.0003,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0043,
-"team_2":0.0077,
-"any":0.012
+"team_1":0.0047,
+"team_2":0.0071,
+"any":0.0118
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.002,
+"smoy":0.0029,
 "all_star":{
-"team_1":0.0103,
-"any":0.0103
+"team_1":0.0105,
+"any":0.0105
 },
-"mip":0.0001
+"mip":0.0002
 },
 "stocks100":4.3,
 "team_drtg":110.0,
@@ -117,7 +117,7 @@
 "fta_rate":52,
 "ast100":42,
 "tov100":52,
-"dreb100":78,
+"dreb100":79,
 "oreb100":92,
 "blk100":84,
 "stl100":93
@@ -167,7 +167,7 @@
 "id":"2534781",
 "name":"Gorgui Dieng",
 "season":2019,
-"similarity":71,
+"similarity":70,
 "seasons":[
 {
 "season":2018,
@@ -199,7 +199,7 @@
 "id":"4260",
 "name":"Greg Monroe",
 "season":2017,
-"similarity":39,
+"similarity":38,
 "seasons":[
 {
 "season":2016,
@@ -223,7 +223,7 @@
 "id":"2991235",
 "name":"Steven Adams",
 "season":2019,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2018,
@@ -255,7 +255,7 @@
 "id":"3244",
 "name":"Thaddeus Young",
 "season":2016,
-"similarity":27,
+"similarity":26,
 "seasons":[
 {
 "season":2015,
@@ -287,7 +287,7 @@
 "id":"4066261",
 "name":"Bam Adebayo",
 "season":2025,
-"similarity":25,
+"similarity":24,
 "seasons":[
 {
 "season":2024,
@@ -311,7 +311,7 @@
 "id":"3906665",
 "name":"Brandon Clarke",
 "season":2025,
-"similarity":25,
+"similarity":24,
 "seasons":[
 {
 "season":2024,

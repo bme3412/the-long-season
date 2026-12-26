@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T18:45:22.741007+00:00",
+"forecast_ts":"2026-12-26T21:46:29.032798+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__588b174c9a__6a2507ece9",
-"team_run":"2026-12-26T1844Z__00f1e6efef__8d38fdd9d5"
+"run_id":"2026-12-26__3b51fcf502__6a2507ece9",
+"team_run":"2026-12-26T2143Z__efe0b2788e__8d38fdd9d5"
 },
 "player":{
 "id":"4066328",
@@ -60,7 +60,7 @@
 "proj_war":[
 1.9,
 4.1,
-6.9
+6.8
 ],
 "proj_gp":[
 51,
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.6118,
+"p65":0.6127,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0003,
-"team_2":0.0025,
-"team_3":0.0045,
-"any":0.0073
+"team_1":0.0,
+"team_2":0.0016,
+"team_3":0.0066,
+"any":0.0082
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0041,
-"team_2":0.0069,
-"any":0.011
+"team_1":0.0042,
+"team_2":0.0081,
+"any":0.0123
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0211,
-"any":0.0211
+"team_1":0.0259,
+"any":0.0259
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":3.3,
 "team_drtg":115.9,
@@ -111,12 +111,12 @@
 "returning":true,
 "percentiles":{
 "ts":98,
-"usage100":33,
+"usage100":32,
 "ft_pct":25,
 "fg3a_rate":6,
 "fta_rate":96,
 "ast100":26,
-"tov100":28,
+"tov100":29,
 "dreb100":88,
 "oreb100":87,
 "blk100":90,
@@ -185,7 +185,7 @@
 "id":"4278049",
 "name":"Daniel Gafford",
 "season":2026,
-"similarity":53,
+"similarity":52,
 "seasons":[
 {
 "season":2025,
@@ -205,7 +205,7 @@
 "id":"3906665",
 "name":"Brandon Clarke",
 "season":2023,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2022,
@@ -233,7 +233,7 @@
 "id":"2991055",
 "name":"Montrezl Harrell",
 "season":2022,
-"similarity":43,
+"similarity":42,
 "seasons":[
 {
 "season":2021,
@@ -253,7 +253,7 @@
 "id":"3064559",
 "name":"Damian Jones",
 "season":2022,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2021,
@@ -277,7 +277,7 @@
 "id":"2531367",
 "name":"Dwight Powell",
 "season":2019,
-"similarity":38,
+"similarity":37,
 "seasons":[
 {
 "season":2018,
@@ -309,7 +309,7 @@
 "id":"2993370",
 "name":"Richaun Holmes",
 "season":2020,
-"similarity":33,
+"similarity":32,
 "seasons":[
 {
 "season":2019,

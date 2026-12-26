@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T18:45:22.741007+00:00",
+"forecast_ts":"2026-12-26T21:46:29.032798+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__588b174c9a__6a2507ece9",
-"team_run":"2026-12-26T1844Z__00f1e6efef__8d38fdd9d5"
+"run_id":"2026-12-26__3b51fcf502__6a2507ece9",
+"team_run":"2026-12-26T2143Z__efe0b2788e__8d38fdd9d5"
 },
 "player":{
 "id":"3908809",
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8486,
+"p65":0.8519,
 "injury":null,
 "awards":{
-"mvp":0.003,
+"mvp":0.0024,
 "all_nba":{
-"team_1":0.105,
-"team_2":0.2826,
-"team_3":0.2287,
-"any":0.6163
+"team_1":0.108,
+"team_2":0.283,
+"team_3":0.2252,
+"any":0.6162
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0125,
-"team_2":0.0205,
-"any":0.033
+"team_1":0.0129,
+"team_2":0.0226,
+"any":0.0355
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.6975,
-"any":0.6975
+"team_1":0.7017,
+"any":0.7017
 },
-"mip":0.0002
+"mip":0.0001
 },
 "stocks100":2.8,
 "team_drtg":115.9,
@@ -110,13 +110,13 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":65,
+"ts":64,
 "usage100":94,
 "ft_pct":59,
 "fg3a_rate":34,
 "fta_rate":59,
 "ast100":81,
-"tov100":83,
+"tov100":82,
 "dreb100":40,
 "oreb100":7,
 "blk100":30,
@@ -185,7 +185,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2018,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2017,
@@ -217,7 +217,7 @@
 "id":"6442",
 "name":"Kyrie Irving",
 "season":2025,
-"similarity":40,
+"similarity":39,
 "seasons":[
 {
 "season":2024,
@@ -237,7 +237,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2026,
-"similarity":37,
+"similarity":36,
 "seasons":[
 {
 "season":2025,
@@ -257,7 +257,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2017,
-"similarity":37,
+"similarity":36,
 "seasons":[
 {
 "season":2016,
@@ -289,7 +289,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2019,
-"similarity":35,
+"similarity":34,
 "seasons":[
 {
 "season":2018,
@@ -321,7 +321,7 @@
 "id":"3995",
 "name":"Jrue Holiday",
 "season":2022,
-"similarity":33,
+"similarity":32,
 "seasons":[
 {
 "season":2021,

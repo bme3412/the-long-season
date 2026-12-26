@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T18:45:22.741007+00:00",
+"forecast_ts":"2026-12-26T21:46:29.032798+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__588b174c9a__6a2507ece9",
-"team_run":"2026-12-26T1844Z__00f1e6efef__8d38fdd9d5"
+"run_id":"2026-12-26__3b51fcf502__6a2507ece9",
+"team_run":"2026-12-26T2143Z__efe0b2788e__8d38fdd9d5"
 },
 "player":{
 "id":"6606",
@@ -55,11 +55,11 @@
 "fg3a_rate":0.605,
 "fta_rate":0.439,
 "impact":3.2,
-"impact_season":3.8,
+"impact_season":3.7,
 "war":1.7,
 "proj_war":[
 2.3,
-5.0,
+4.9,
 8.2
 ],
 "proj_gp":[
@@ -69,9 +69,9 @@
 ],
 "proj_ppg":17.5,
 "min":540,
-"games_left":52,
-"max_gp":70,
-"can_miss":5,
+"games_left":51,
+"max_gp":69,
+"can_miss":4,
 "ineligible_65":false,
 "p65":0.1587,
 "injury":{
@@ -79,18 +79,18 @@
 "return_date":"2027-01-02"
 },
 "awards":{
-"mvp":0.0002,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0008,
-"team_2":0.0051,
-"team_3":0.0119,
-"any":0.0178
+"team_1":0.0003,
+"team_2":0.0047,
+"team_3":0.0099,
+"any":0.0149
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0014,
-"team_2":0.0035,
-"any":0.0049
+"team_1":0.0009,
+"team_2":0.0032,
+"any":0.0041
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,13 +100,13 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.108,
-"any":0.108
+"team_1":0.1024,
+"any":0.1024
 },
 "mip":0.0
 },
 "stocks100":1.4,
-"team_drtg":108.5,
+"team_drtg":108.6,
 "d_ppg":0.0,
 "d_impact":0.0,
 "bench_share":0.0,
@@ -123,7 +123,7 @@
 "dreb100":24,
 "oreb100":4,
 "blk100":11,
-"stl100":17
+"stl100":16
 },
 "team_name":"Trail Blazers",
 "team_color":"#E03A3E",
@@ -200,7 +200,7 @@
 "id":"3975",
 "name":"Stephen Curry",
 "season":2024,
-"similarity":22,
+"similarity":21,
 "seasons":[
 {
 "season":2023,
@@ -228,7 +228,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2020,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2019,
@@ -280,7 +280,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2023,
-"similarity":11,
+"similarity":10,
 "seasons":[
 {
 "season":2022,

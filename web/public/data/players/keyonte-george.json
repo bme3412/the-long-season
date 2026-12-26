@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T18:45:22.741007+00:00",
+"forecast_ts":"2026-12-26T21:46:29.032798+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__588b174c9a__6a2507ece9",
-"team_run":"2026-12-26T1844Z__00f1e6efef__8d38fdd9d5"
+"run_id":"2026-12-26__3b51fcf502__6a2507ece9",
+"team_run":"2026-12-26T2143Z__efe0b2788e__8d38fdd9d5"
 },
 "player":{
 "id":"4433627",
@@ -60,10 +60,10 @@
 "proj_war":[
 -1.4,
 1.2,
-4.1
+4.2
 ],
 "proj_gp":[
-60,
+59,
 76,
 81
 ],
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8477,
+"p65":0.8419,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0029,
-"team_3":0.0074,
-"any":0.0105
+"team_1":0.0003,
+"team_2":0.0028,
+"team_3":0.0079,
+"any":0.011
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0053,
-"team_2":0.0086,
-"any":0.0139
+"team_1":0.0048,
+"team_2":0.0084,
+"any":0.0132
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0629,
-"any":0.0629
+"team_1":0.0583,
+"any":0.0583
 },
-"mip":0.0003
+"mip":0.0001
 },
 "stocks100":1.7,
 "team_drtg":114.6,
@@ -117,7 +117,7 @@
 "fta_rate":80,
 "ast100":93,
 "tov100":97,
-"dreb100":27,
+"dreb100":28,
 "oreb100":4,
 "blk100":6,
 "stl100":44
@@ -149,7 +149,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2023,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2022,
@@ -181,7 +181,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2026,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2025,
@@ -201,7 +201,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2019,
-"similarity":42,
+"similarity":41,
 "seasons":[
 {
 "season":2018,
@@ -233,7 +233,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2023,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2022,
@@ -261,7 +261,7 @@
 "id":"4279888",
 "name":"Ja Morant",
 "season":2021,
-"similarity":39,
+"similarity":38,
 "seasons":[
 {
 "season":2020,
@@ -293,7 +293,7 @@
 "id":"4277905",
 "name":"Trae Young",
 "season":2019,
-"similarity":38,
+"similarity":37,
 "seasons":[
 {
 "season":2019,
