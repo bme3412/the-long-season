@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T21:46:29.032798+00:00",
+"forecast_ts":"2026-12-27T01:05:58.417552+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__3b51fcf502__6a2507ece9",
-"team_run":"2026-12-26T2143Z__efe0b2788e__8d38fdd9d5"
+"run_id":"2026-12-27__b12b52c5c1__6a2507ece9",
+"team_run":"2026-12-27T0103Z__ca8c30f490__8d38fdd9d5"
 },
 "player":{
 "id":"4351851",
@@ -63,8 +63,8 @@
 3.4
 ],
 "proj_gp":[
-61,
-78,
+60,
+77,
 82
 ],
 "proj_ppg":8.9,
@@ -73,7 +73,7 @@
 "max_gp":72,
 "can_miss":7,
 "ineligible_65":false,
-"p65":0.0,
+"p65":0.0001,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0037,
-"any":0.0037
+"team_1":0.0033,
+"any":0.0033
 },
 "mip":0.0
 },
@@ -114,7 +114,7 @@
 "usage100":43,
 "ft_pct":86,
 "fg3a_rate":90,
-"fta_rate":9,
+"fta_rate":10,
 "ast100":17,
 "tov100":3,
 "dreb100":2,
@@ -263,7 +263,7 @@
 "id":"2528779",
 "name":"Reggie Bullock Jr.",
 "season":2019,
-"similarity":63,
+"similarity":62,
 "seasons":[
 {
 "season":2018,
@@ -295,7 +295,7 @@
 "id":"2990969",
 "name":"Georges Niang",
 "season":2022,
-"similarity":59,
+"similarity":58,
 "seasons":[
 {
 "season":2021,

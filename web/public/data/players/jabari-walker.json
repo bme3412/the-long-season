@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T21:46:29.032798+00:00",
+"forecast_ts":"2026-12-27T01:05:58.417552+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__3b51fcf502__6a2507ece9",
-"team_run":"2026-12-26T2143Z__efe0b2788e__8d38fdd9d5"
+"run_id":"2026-12-27__b12b52c5c1__6a2507ece9",
+"team_run":"2026-12-27T0103Z__ca8c30f490__8d38fdd9d5"
 },
 "player":{
 "id":"4432446",
@@ -63,9 +63,9 @@
 1.7
 ],
 "proj_gp":[
-47,
+46,
 64,
-75
+76
 ],
 "proj_ppg":5.2,
 "min":366,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0003,
-"any":0.0003
+"team_1":0.0002,
+"any":0.0002
 },
 "mip":0.0
 },
@@ -112,15 +112,15 @@
 "percentiles":{
 "ts":44,
 "usage100":32,
-"ft_pct":16,
+"ft_pct":15,
 "fg3a_rate":37,
-"fta_rate":67,
+"fta_rate":68,
 "ast100":15,
 "tov100":11,
 "dreb100":88,
 "oreb100":85,
 "blk100":1,
-"stl100":22
+"stl100":21
 },
 "team_name":"76ers",
 "team_color":"#006BB6",
@@ -267,7 +267,7 @@
 "id":"6578",
 "name":"Harrison Barnes",
 "season":2015,
-"similarity":40,
+"similarity":39,
 "seasons":[
 {
 "season":2015,

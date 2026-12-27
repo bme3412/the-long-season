@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T21:46:29.032798+00:00",
+"forecast_ts":"2026-12-27T01:05:58.417552+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__3b51fcf502__6a2507ece9",
-"team_run":"2026-12-26T2143Z__efe0b2788e__8d38fdd9d5"
+"run_id":"2026-12-27__b12b52c5c1__6a2507ece9",
+"team_run":"2026-12-27T0103Z__ca8c30f490__8d38fdd9d5"
 },
 "player":{
 "id":"4432847",
@@ -60,7 +60,7 @@
 "proj_war":[
 -1.1,
 0.8,
-3.2
+3.1
 ],
 "proj_gp":[
 38,
@@ -73,7 +73,7 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.2699,
+"p65":0.2694,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2026-12-27"
@@ -83,14 +83,14 @@
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0004,
-"team_3":0.0021,
-"any":0.0025
+"team_3":0.0009,
+"any":0.0013
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0006,
-"team_2":0.0023,
-"any":0.0029
+"team_1":0.001,
+"team_2":0.0012,
+"any":0.0022
 },
 "roy":0.0,
 "all_rookie":{
@@ -98,12 +98,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0133,
+"smoy":0.0101,
 "all_star":{
-"team_1":0.0101,
-"any":0.0101
+"team_1":0.0073,
+"any":0.0073
 },
-"mip":0.005
+"mip":0.0043
 },
 "stocks100":1.1,
 "team_drtg":106.9,
@@ -118,8 +118,8 @@
 "ft_pct":46,
 "fg3a_rate":36,
 "fta_rate":94,
-"ast100":65,
-"tov100":69,
+"ast100":64,
+"tov100":70,
 "dreb100":30,
 "oreb100":11,
 "blk100":1,
@@ -178,7 +178,7 @@
 "id":"4395625",
 "name":"RJ Barrett",
 "season":2026,
-"similarity":37,
+"similarity":36,
 "seasons":[
 {
 "season":2025,
@@ -198,7 +198,7 @@
 "id":"4396818",
 "name":"Jordan Miller",
 "season":2026,
-"similarity":34,
+"similarity":33,
 "seasons":[
 {
 "season":2025,
@@ -214,7 +214,7 @@
 "id":"4066457",
 "name":"Austin Reaves",
 "season":2024,
-"similarity":33,
+"similarity":32,
 "seasons":[
 {
 "season":2023,

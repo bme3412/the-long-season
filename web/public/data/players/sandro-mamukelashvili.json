@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T21:46:29.032798+00:00",
+"forecast_ts":"2026-12-27T01:05:58.417552+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__3b51fcf502__6a2507ece9",
-"team_run":"2026-12-26T2143Z__efe0b2788e__8d38fdd9d5"
+"run_id":"2026-12-27__b12b52c5c1__6a2507ece9",
+"team_run":"2026-12-27T0103Z__ca8c30f490__8d38fdd9d5"
 },
 "player":{
 "id":"4278580",
@@ -58,13 +58,13 @@
 "impact_season":0.3,
 "war":1.3,
 "proj_war":[
-1.3,
-2.8,
+1.4,
+2.9,
 4.7
 ],
 "proj_gp":[
-59,
-76,
+61,
+77,
 82
 ],
 "proj_ppg":7.3,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0052,
-"any":0.0052
+"team_1":0.0049,
+"any":0.0049
 },
 "mip":0.0
 },
@@ -114,11 +114,11 @@
 "usage100":39,
 "ft_pct":56,
 "fg3a_rate":55,
-"fta_rate":31,
+"fta_rate":32,
 "ast100":26,
-"tov100":19,
+"tov100":20,
 "dreb100":68,
-"oreb100":58,
+"oreb100":59,
 "blk100":68,
 "stl100":44
 },
@@ -193,7 +193,7 @@
 "id":"4341",
 "name":"Nicolo Melli",
 "season":2020,
-"similarity":73,
+"similarity":72,
 "seasons":[
 {
 "season":2020,
@@ -241,7 +241,7 @@
 "id":"2797",
 "name":"Marvin Williams",
 "season":2015,
-"similarity":65,
+"similarity":64,
 "seasons":[
 {
 "season":2015,
@@ -269,7 +269,7 @@
 "id":"4066268",
 "name":"Duop Reath",
 "season":2024,
-"similarity":64,
+"similarity":63,
 "seasons":[
 {
 "season":2024,

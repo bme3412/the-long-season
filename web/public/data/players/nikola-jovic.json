@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T21:46:29.032798+00:00",
+"forecast_ts":"2026-12-27T01:05:58.417552+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__3b51fcf502__6a2507ece9",
-"team_run":"2026-12-26T2143Z__efe0b2788e__8d38fdd9d5"
+"run_id":"2026-12-27__b12b52c5c1__6a2507ece9",
+"team_run":"2026-12-27T0103Z__ca8c30f490__8d38fdd9d5"
 },
 "player":{
 "id":"4997528",
@@ -58,12 +58,12 @@
 "impact_season":-1.0,
 "war":0.1,
 "proj_war":[
--1.0,
+-1.1,
 0.2,
-1.6
+1.7
 ],
 "proj_gp":[
-33,
+34,
 53,
 69
 ],
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":75,
+"ts":76,
 "usage100":23,
 "ft_pct":22,
 "fg3a_rate":84,
@@ -179,7 +179,7 @@
 },
 {
 "season":2027,
-"war":0.4
+"war":0.2
 }
 ]
 },
@@ -187,7 +187,7 @@
 "id":"4066790",
 "name":"Anthony Lamb",
 "season":2023,
-"similarity":22,
+"similarity":21,
 "seasons":[
 {
 "season":2022,
@@ -259,7 +259,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2023,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2022,

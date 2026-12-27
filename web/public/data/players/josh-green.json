@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T21:46:29.032798+00:00",
+"forecast_ts":"2026-12-27T01:05:58.417552+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__3b51fcf502__6a2507ece9",
-"team_run":"2026-12-26T2143Z__efe0b2788e__8d38fdd9d5"
+"run_id":"2026-12-27__b12b52c5c1__6a2507ece9",
+"team_run":"2026-12-27T0103Z__ca8c30f490__8d38fdd9d5"
 },
 "player":{
 "id":"4432811",
@@ -58,21 +58,21 @@
 "impact_season":-4.1,
 "war":-0.2,
 "proj_war":[
--2.0,
--0.4,
+-2.1,
+-0.5,
 0.8
 ],
 "proj_gp":[
 31,
 50,
-65
+66
 ],
 "proj_ppg":5.6,
 "min":397,
-"games_left":51,
-"max_gp":65,
-"can_miss":0,
-"ineligible_65":false,
+"games_left":50,
+"max_gp":64,
+"can_miss":-1,
+"ineligible_65":true,
 "p65":0.0,
 "injury":{
 "status":"Out",
@@ -100,13 +100,13 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0,
-"any":0.0
+"team_1":0.0001,
+"any":0.0001
 },
 "mip":0.0
 },
 "stocks100":1.7,
-"team_drtg":114.6,
+"team_drtg":114.7,
 "d_ppg":0.1,
 "d_impact":-2.5,
 "bench_share":0.35,
@@ -117,13 +117,13 @@
 "usage100":1,
 "ft_pct":17,
 "fg3a_rate":75,
-"fta_rate":21,
+"fta_rate":22,
 "ast100":9,
 "tov100":5,
 "dreb100":2,
 "oreb100":31,
 "blk100":30,
-"stl100":22
+"stl100":21
 },
 "team_name":"Jazz",
 "team_color":"#002B5C",
@@ -170,7 +170,7 @@
 "id":"6617",
 "name":"Austin Rivers",
 "season":2019,
-"similarity":56,
+"similarity":55,
 "seasons":[
 {
 "season":2018,
@@ -222,7 +222,7 @@
 "id":"6485",
 "name":"Lance Thomas",
 "season":2018,
-"similarity":46,
+"similarity":45,
 "seasons":[
 {
 "season":2017,
@@ -246,7 +246,7 @@
 "id":"4277843",
 "name":"Gary Trent Jr.",
 "season":2026,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2025,
@@ -266,7 +266,7 @@
 "id":"2528794",
 "name":"Joe Harris",
 "season":2017,
-"similarity":38,
+"similarity":37,
 "seasons":[
 {
 "season":2016,

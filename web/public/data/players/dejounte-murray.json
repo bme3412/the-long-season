@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T21:46:29.032798+00:00",
+"forecast_ts":"2026-12-27T01:05:58.417552+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__3b51fcf502__6a2507ece9",
-"team_run":"2026-12-26T2143Z__efe0b2788e__8d38fdd9d5"
+"run_id":"2026-12-27__b12b52c5c1__6a2507ece9",
+"team_run":"2026-12-27T0103Z__ca8c30f490__8d38fdd9d5"
 },
 "player":{
 "id":"3907497",
@@ -58,13 +58,13 @@
 "impact_season":-4.7,
 "war":0.0,
 "proj_war":[
--2.1,
+-2.2,
 0.0,
-2.2
+2.1
 ],
 "proj_gp":[
-32,
-57,
+33,
+58,
 68
 ],
 "proj_ppg":10.7,
@@ -73,7 +73,7 @@
 "max_gp":67,
 "can_miss":2,
 "ineligible_65":false,
-"p65":0.0003,
+"p65":0.0001,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0013,
-"any":0.0013
+"team_1":0.0009,
+"any":0.0009
 },
 "mip":0.0
 },
@@ -117,7 +117,7 @@
 "fta_rate":44,
 "ast100":74,
 "tov100":90,
-"dreb100":55,
+"dreb100":56,
 "oreb100":11,
 "blk100":30,
 "stl100":74
@@ -185,7 +185,7 @@
 "id":"3983",
 "name":"Tyreke Evans",
 "season":2019,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2018,

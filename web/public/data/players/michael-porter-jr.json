@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T21:46:29.032798+00:00",
+"forecast_ts":"2026-12-27T01:05:58.417552+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__3b51fcf502__6a2507ece9",
-"team_run":"2026-12-26T2143Z__efe0b2788e__8d38fdd9d5"
+"run_id":"2026-12-27__b12b52c5c1__6a2507ece9",
+"team_run":"2026-12-27T0103Z__ca8c30f490__8d38fdd9d5"
 },
 "player":{
 "id":"4278104",
@@ -58,7 +58,7 @@
 "impact_season":1.6,
 "war":2.0,
 "proj_war":[
-2.2,
+2.1,
 4.6,
 7.6
 ],
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.7056,
+"p65":0.7055,
 "injury":null,
 "awards":{
 "mvp":0.0001,
 "all_nba":{
-"team_1":0.0014,
-"team_2":0.0039,
-"team_3":0.0139,
-"any":0.0192
+"team_1":0.0008,
+"team_2":0.0061,
+"team_3":0.0156,
+"any":0.0225
 },
-"dpoy":0.0002,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0031,
-"team_2":0.0078,
-"any":0.0109
+"team_1":0.005,
+"team_2":0.0074,
+"any":0.0124
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0643,
-"any":0.0643
+"team_1":0.0662,
+"any":0.0662
 },
 "mip":0.0003
 },
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":60,
+"ts":61,
 "usage100":78,
 "ft_pct":48,
 "fg3a_rate":72,
@@ -189,7 +189,7 @@
 },
 {
 "season":2027,
-"war":1.1
+"war":1.3
 }
 ]
 },
@@ -285,7 +285,7 @@
 "id":"3554",
 "name":"Omri Casspi",
 "season":2016,
-"similarity":42,
+"similarity":41,
 "seasons":[
 {
 "season":2015,
@@ -313,7 +313,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2025,
-"similarity":42,
+"similarity":41,
 "seasons":[
 {
 "season":2024,

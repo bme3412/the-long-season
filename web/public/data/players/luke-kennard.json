@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T21:46:29.032798+00:00",
+"forecast_ts":"2026-12-27T01:05:58.417552+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__3b51fcf502__6a2507ece9",
-"team_run":"2026-12-26T2143Z__efe0b2788e__8d38fdd9d5"
+"run_id":"2026-12-27__b12b52c5c1__6a2507ece9",
+"team_run":"2026-12-27T0103Z__ca8c30f490__8d38fdd9d5"
 },
 "player":{
 "id":"3913174",
@@ -58,14 +58,14 @@
 "impact_season":0.7,
 "war":0.6,
 "proj_war":[
-0.1,
+0.2,
 1.5,
 3.2
 ],
 "proj_gp":[
 45,
 63,
-74
+75
 ],
 "proj_ppg":6.7,
 "min":406,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0015,
-"any":0.0015
+"team_1":0.001,
+"any":0.001
 },
 "mip":0.0
 },
@@ -113,14 +113,14 @@
 "ts":67,
 "usage100":31,
 "ft_pct":29,
-"fg3a_rate":91,
+"fg3a_rate":92,
 "fta_rate":5,
-"ast100":42,
+"ast100":43,
 "tov100":7,
 "dreb100":12,
 "oreb100":24,
 "blk100":0,
-"stl100":16
+"stl100":17
 },
 "team_name":"Suns",
 "team_color":"#1D1160",
@@ -185,7 +185,7 @@
 "id":"2528779",
 "name":"Reggie Bullock Jr.",
 "season":2021,
-"similarity":71,
+"similarity":70,
 "seasons":[
 {
 "season":2020,
@@ -233,7 +233,7 @@
 "id":"2990969",
 "name":"Georges Niang",
 "season":2023,
-"similarity":64,
+"similarity":63,
 "seasons":[
 {
 "season":2022,

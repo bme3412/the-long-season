@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T21:46:29.032798+00:00",
+"forecast_ts":"2026-12-27T01:05:58.417552+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__3b51fcf502__6a2507ece9",
-"team_run":"2026-12-26T2143Z__efe0b2788e__8d38fdd9d5"
+"run_id":"2026-12-27__b12b52c5c1__6a2507ece9",
+"team_run":"2026-12-27T0103Z__ca8c30f490__8d38fdd9d5"
 },
 "player":{
 "id":"4432822",
@@ -63,7 +63,7 @@
 2.2
 ],
 "proj_gp":[
-61,
+59,
 77,
 82
 ],
@@ -73,20 +73,20 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.1653,
+"p65":0.1613,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
+"team_2":0.0001,
 "team_3":0.0,
-"any":0.0
+"any":0.0001
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0,
-"team_2":0.0008,
+"team_1":0.0007,
+"team_2":0.0001,
 "any":0.0008
 },
 "roy":0.0,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0024,
-"any":0.0024
+"team_1":0.002,
+"any":0.002
 },
 "mip":0.0
 },
@@ -115,11 +115,11 @@
 "ft_pct":24,
 "fg3a_rate":69,
 "fta_rate":81,
-"ast100":28,
+"ast100":27,
 "tov100":9,
 "dreb100":6,
 "oreb100":55,
-"blk100":37,
+"blk100":36,
 "stl100":44
 },
 "team_name":"Bulls",
@@ -167,7 +167,7 @@
 "id":"3134881",
 "name":"Stanley Johnson",
 "season":2022,
-"similarity":53,
+"similarity":52,
 "seasons":[
 {
 "season":2021,
@@ -219,7 +219,7 @@
 "id":"4066457",
 "name":"Austin Reaves",
 "season":2022,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2022,
@@ -247,7 +247,7 @@
 "id":"4397020",
 "name":"Luguentz Dort",
 "season":2024,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2023,
@@ -267,7 +267,7 @@
 },
 {
 "season":2027,
-"war":0.5
+"war":0.6
 }
 ]
 },
@@ -275,7 +275,7 @@
 "id":"3936099",
 "name":"Derrick Jones Jr.",
 "season":2024,
-"similarity":43,
+"similarity":42,
 "seasons":[
 {
 "season":2023,
@@ -303,7 +303,7 @@
 "id":"4396909",
 "name":"Aaron Nesmith",
 "season":2023,
-"similarity":38,
+"similarity":37,
 "seasons":[
 {
 "season":2022,
@@ -327,7 +327,7 @@
 },
 {
 "season":2027,
-"war":0.4
+"war":0.3
 }
 ]
 }

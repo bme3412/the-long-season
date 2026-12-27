@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-26T21:46:29.032798+00:00",
+"forecast_ts":"2026-12-27T01:05:58.417552+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-26__3b51fcf502__6a2507ece9",
-"team_run":"2026-12-26T2143Z__efe0b2788e__8d38fdd9d5"
+"run_id":"2026-12-27__b12b52c5c1__6a2507ece9",
+"team_run":"2026-12-27T0103Z__ca8c30f490__8d38fdd9d5"
 },
 "player":{
 "id":"4896372",
@@ -63,11 +63,11 @@
 1.1
 ],
 "proj_gp":[
-56,
-75,
+59,
+76,
 81
 ],
-"proj_ppg":6.4,
+"proj_ppg":6.3,
 "min":459,
 "games_left":53,
 "max_gp":65,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0007,
-"any":0.0007
+"team_1":0.0005,
+"any":0.0005
 },
 "mip":0.0
 },
@@ -115,11 +115,11 @@
 "ft_pct":73,
 "fg3a_rate":76,
 "fta_rate":51,
-"ast100":87,
+"ast100":86,
 "tov100":89,
 "dreb100":35,
 "oreb100":11,
-"blk100":22,
+"blk100":21,
 "stl100":44
 },
 "team_name":"Mavericks",
@@ -181,7 +181,7 @@
 },
 {
 "season":2027,
-"war":0.5
+"war":0.3
 }
 ]
 },
@@ -221,7 +221,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2025,
-"similarity":34,
+"similarity":33,
 "seasons":[
 {
 "season":2024,
@@ -277,7 +277,7 @@
 "id":"4397014",
 "name":"Quentin Grimes",
 "season":2025,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2024,
