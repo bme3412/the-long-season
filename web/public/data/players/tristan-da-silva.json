@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
+"forecast_ts":"2026-12-27T18:49:25.953819+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
-"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
+"run_id":"2026-12-27__faacd07fb5__6a2507ece9",
+"team_run":"2026-12-27T1846Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"4702382",
@@ -58,36 +58,36 @@
 "impact_season":0.4,
 "war":0.9,
 "proj_war":[
--0.0,
+0.1,
 2.2,
-4.9
+4.8
 ],
 "proj_gp":[
-51,
+50,
 71,
 79
 ],
-"proj_ppg":14.4,
+"proj_ppg":14.5,
 "min":856,
 "games_left":52,
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.7232,
+"p65":0.7168,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0004,
-"team_2":0.0024,
-"team_3":0.006,
-"any":0.0088
+"team_1":0.0002,
+"team_2":0.0014,
+"team_3":0.005,
+"any":0.0066
 },
-"dpoy":0.0,
+"dpoy":0.0002,
 "all_def":{
-"team_1":0.0037,
-"team_2":0.0066,
-"any":0.0103
+"team_1":0.0031,
+"team_2":0.0059,
+"any":0.009
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.1321,
+"smoy":0.1273,
 "all_star":{
-"team_1":0.0343,
-"any":0.0343
+"team_1":0.0316,
+"any":0.0316
 },
-"mip":0.004
+"mip":0.0027
 },
 "stocks100":1.2,
 "team_drtg":110.5,
@@ -143,7 +143,7 @@
 "id":"3157465",
 "name":"Duncan Robinson",
 "season":2021,
-"similarity":78,
+"similarity":77,
 "seasons":[
 {
 "season":2020,
@@ -175,7 +175,7 @@
 "id":"2990969",
 "name":"Georges Niang",
 "season":2021,
-"similarity":67,
+"similarity":66,
 "seasons":[
 {
 "season":2020,
@@ -207,7 +207,7 @@
 "id":"3913174",
 "name":"Luke Kennard",
 "season":2022,
-"similarity":58,
+"similarity":57,
 "seasons":[
 {
 "season":2021,
@@ -239,7 +239,7 @@
 "id":"4065778",
 "name":"Max Strus",
 "season":2022,
-"similarity":57,
+"similarity":56,
 "seasons":[
 {
 "season":2021,
@@ -271,7 +271,7 @@
 "id":"4431893",
 "name":"Jamison Battle",
 "season":2025,
-"similarity":53,
+"similarity":52,
 "seasons":[
 {
 "season":2025,
@@ -291,7 +291,7 @@
 "id":"2528794",
 "name":"Joe Harris",
 "season":2018,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2017,

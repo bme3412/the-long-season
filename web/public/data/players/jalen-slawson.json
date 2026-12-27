@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
+"forecast_ts":"2026-12-27T18:49:25.953819+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
-"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
+"run_id":"2026-12-27__faacd07fb5__6a2507ece9",
+"team_run":"2026-12-27T1846Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"4398207",
@@ -143,7 +143,7 @@
 "id":"3999",
 "name":"James Johnson",
 "season":2015,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2015,
@@ -171,7 +171,7 @@
 "id":"2993874",
 "name":"Kyle Anderson",
 "season":2018,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2017,
@@ -203,7 +203,7 @@
 "id":"2534781",
 "name":"Gorgui Dieng",
 "season":2020,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2019,
@@ -231,7 +231,7 @@
 "id":"4277813",
 "name":"Herbert Jones",
 "season":2024,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2023,
@@ -259,7 +259,7 @@
 "id":"2531367",
 "name":"Dwight Powell",
 "season":2018,
-"similarity":12,
+"similarity":11,
 "seasons":[
 {
 "season":2017,
@@ -291,7 +291,7 @@
 "id":"2580913",
 "name":"Dewayne Dedmon",
 "season":2019,
-"similarity":12,
+"similarity":11,
 "seasons":[
 {
 "season":2018,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
+"forecast_ts":"2026-12-27T18:49:25.953819+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
-"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
+"run_id":"2026-12-27__faacd07fb5__6a2507ece9",
+"team_run":"2026-12-27T1846Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"5075626",
@@ -63,9 +63,9 @@
 1.8
 ],
 "proj_gp":[
-44,
+45,
 63,
-74
+75
 ],
 "proj_ppg":6.2,
 "min":309,
@@ -89,11 +89,11 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0001,
+"roy":0.0002,
 "all_rookie":{
-"team_1":0.0105,
-"team_2":0.0507,
-"any":0.0612
+"team_1":0.0091,
+"team_2":0.0527,
+"any":0.0618
 },
 "smoy":0.0,
 "all_star":{
@@ -130,7 +130,7 @@
 "id":"4871144",
 "name":"Alperen Sengun",
 "season":2022,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2022,
@@ -158,7 +158,7 @@
 "id":"3907487",
 "name":"Marquese Chriss",
 "season":2020,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2019,
@@ -182,7 +182,7 @@
 "id":"2596107",
 "name":"Alex Len",
 "season":2017,
-"similarity":12,
+"similarity":11,
 "seasons":[
 {
 "season":2016,
@@ -214,7 +214,7 @@
 "id":"3032977",
 "name":"Giannis Antetokounmpo",
 "season":2015,
-"similarity":12,
+"similarity":11,
 "seasons":[
 {
 "season":2015,
@@ -274,7 +274,7 @@
 "id":"4066328",
 "name":"Jarrett Allen",
 "season":2018,
-"similarity":11,
+"similarity":10,
 "seasons":[
 {
 "season":2018,

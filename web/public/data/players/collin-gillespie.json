@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
+"forecast_ts":"2026-12-27T18:49:25.953819+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
-"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
+"run_id":"2026-12-27__faacd07fb5__6a2507ece9",
+"team_run":"2026-12-27T1846Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"4278585",
@@ -58,36 +58,36 @@
 "impact_season":2.0,
 "war":1.7,
 "proj_war":[
-2.1,
+2.0,
 4.3,
-7.1
+6.9
 ],
 "proj_gp":[
 48,
 68,
 76
 ],
-"proj_ppg":10.6,
+"proj_ppg":10.5,
 "min":669,
 "games_left":51,
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.532,
+"p65":0.524,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
 "team_1":0.0001,
-"team_2":0.0014,
-"team_3":0.0022,
-"any":0.0037
+"team_2":0.001,
+"team_3":0.002,
+"any":0.0031
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0029,
+"team_1":0.0022,
 "team_2":0.0044,
-"any":0.0073
+"any":0.0066
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0135,
+"smoy":0.0134,
 "all_star":{
-"team_1":0.0159,
-"any":0.0159
+"team_1":0.0132,
+"any":0.0132
 },
 "mip":0.0
 },
@@ -149,7 +149,7 @@
 "id":"4277869",
 "name":"Jose Alvarado",
 "season":2026,
-"similarity":61,
+"similarity":59,
 "seasons":[
 {
 "season":2025,
@@ -169,7 +169,7 @@
 "id":"3934673",
 "name":"Donte DiVincenzo",
 "season":2025,
-"similarity":58,
+"similarity":57,
 "seasons":[
 {
 "season":2024,
@@ -193,7 +193,7 @@
 "id":"4004",
 "name":"Patty Mills",
 "season":2017,
-"similarity":37,
+"similarity":35,
 "seasons":[
 {
 "season":2016,
@@ -225,7 +225,7 @@
 "id":"2990992",
 "name":"Marcus Smart",
 "season":2022,
-"similarity":34,
+"similarity":32,
 "seasons":[
 {
 "season":2021,
@@ -257,7 +257,7 @@
 "id":"2991230",
 "name":"Fred VanVleet",
 "season":2022,
-"similarity":31,
+"similarity":30,
 "seasons":[
 {
 "season":2021,
@@ -285,7 +285,7 @@
 "id":"4066436",
 "name":"De'Anthony Melton",
 "season":2023,
-"similarity":29,
+"similarity":27,
 "seasons":[
 {
 "season":2022,

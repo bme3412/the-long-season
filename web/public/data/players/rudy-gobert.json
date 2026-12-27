@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
+"forecast_ts":"2026-12-27T18:49:25.953819+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
-"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
+"run_id":"2026-12-27__faacd07fb5__6a2507ece9",
+"team_run":"2026-12-27T1846Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"3032976",
@@ -58,9 +58,9 @@
 "impact_season":0.4,
 "war":1.5,
 "proj_war":[
-1.1,
+1.2,
 3.3,
-6.1
+6.2
 ],
 "proj_gp":[
 52,
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.7197,
+"p65":0.718,
 "injury":null,
 "awards":{
-"mvp":0.0005,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.0006,
-"team_2":0.0024,
-"team_3":0.0051,
-"any":0.0081
+"team_1":0.0003,
+"team_2":0.0019,
+"team_3":0.0062,
+"any":0.0084
 },
-"dpoy":0.0674,
+"dpoy":0.0786,
 "all_def":{
-"team_1":0.3798,
-"team_2":0.2353,
-"any":0.6151
+"team_1":0.3822,
+"team_2":0.2333,
+"any":0.6155
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0245,
-"any":0.0245
+"team_1":0.0263,
+"any":0.0263
 },
 "mip":0.0001
 },
@@ -203,7 +203,7 @@
 "id":"2488653",
 "name":"Mason Plumlee",
 "season":2025,
-"similarity":5,
+"similarity":4,
 "seasons":[
 {
 "season":2024,
@@ -287,7 +287,7 @@
 "id":"2384",
 "name":"Dwight Howard",
 "season":2016,
-"similarity":4,
+"similarity":3,
 "seasons":[
 {
 "season":2015,
@@ -335,7 +335,7 @@
 "id":"1135",
 "name":"Chris Andersen",
 "season":2015,
-"similarity":2,
+"similarity":1,
 "seasons":[
 {
 "season":2015,

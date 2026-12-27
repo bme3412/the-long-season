@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
+"forecast_ts":"2026-12-27T18:49:25.953819+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
-"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
+"run_id":"2026-12-27__faacd07fb5__6a2507ece9",
+"team_run":"2026-12-27T1846Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"5060701",
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0005,
+"roy":0.0007,
 "all_rookie":{
-"team_1":0.032,
-"team_2":0.1371,
-"any":0.1691
+"team_1":0.0326,
+"team_2":0.1352,
+"any":0.1678
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0013,
-"any":0.0013
+"team_1":0.0012,
+"any":0.0012
 },
 "mip":0.0
 },
@@ -130,7 +130,7 @@
 "id":"4432107",
 "name":"Marcus Sasser",
 "season":2024,
-"similarity":35,
+"similarity":34,
 "seasons":[
 {
 "season":2024,
@@ -154,7 +154,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2021,
-"similarity":34,
+"similarity":33,
 "seasons":[
 {
 "season":2020,
@@ -186,7 +186,7 @@
 "id":"4351851",
 "name":"Anfernee Simons",
 "season":2022,
-"similarity":26,
+"similarity":25,
 "seasons":[
 {
 "season":2021,
@@ -218,7 +218,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2022,
-"similarity":26,
+"similarity":25,
 "seasons":[
 {
 "season":2021,
@@ -250,7 +250,7 @@
 "id":"3919454",
 "name":"Terence Davis",
 "season":2020,
-"similarity":23,
+"similarity":22,
 "seasons":[
 {
 "season":2020,
@@ -274,7 +274,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2018,
-"similarity":21,
+"similarity":20,
 "seasons":[
 {
 "season":2017,

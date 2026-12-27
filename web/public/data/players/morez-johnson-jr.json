@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
+"forecast_ts":"2026-12-27T18:49:25.953819+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
-"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
+"run_id":"2026-12-27__faacd07fb5__6a2507ece9",
+"team_run":"2026-12-27T1846Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"4873153",
@@ -60,14 +60,14 @@
 "proj_war":[
 -2.6,
 -0.4,
-1.7
+1.6
 ],
 "proj_gp":[
 59,
-77,
+76,
 81
 ],
-"proj_ppg":8.0,
+"proj_ppg":7.9,
 "min":581,
 "games_left":52,
 "max_gp":65,
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0013,
+"roy":0.0014,
 "all_rookie":{
-"team_1":0.0486,
-"team_2":0.1818,
-"any":0.2304
+"team_1":0.0485,
+"team_2":0.1798,
+"any":0.2283
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.002,
-"any":0.002
+"team_1":0.0015,
+"any":0.0015
 },
 "mip":0.0
 },
@@ -130,7 +130,7 @@
 "id":"4610139",
 "name":"Jeremy Sochan",
 "season":2023,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2023,
@@ -154,7 +154,7 @@
 "id":"4066392",
 "name":"Isaiah Roby",
 "season":2021,
-"similarity":49,
+"similarity":47,
 "seasons":[
 {
 "season":2020,
@@ -178,7 +178,7 @@
 "id":"4683021",
 "name":"Deni Avdija",
 "season":2023,
-"similarity":40,
+"similarity":38,
 "seasons":[
 {
 "season":2022,
@@ -210,7 +210,7 @@
 "id":"4431679",
 "name":"Precious Achiuwa",
 "season":2022,
-"similarity":39,
+"similarity":37,
 "seasons":[
 {
 "season":2021,
@@ -242,7 +242,7 @@
 "id":"3078284",
 "name":"Noah Vonleh",
 "season":2017,
-"similarity":37,
+"similarity":36,
 "seasons":[
 {
 "season":2016,
@@ -274,7 +274,7 @@
 "id":"6647",
 "name":"Henry Sims",
 "season":2015,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2015,

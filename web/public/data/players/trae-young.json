@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
+"forecast_ts":"2026-12-27T18:49:25.953819+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
-"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
+"run_id":"2026-12-27__faacd07fb5__6a2507ece9",
+"team_run":"2026-12-27T1846Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"4277905",
@@ -63,7 +63,7 @@
 7.9
 ],
 "proj_gp":[
-62,
+61,
 78,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8698,
+"p65":0.8641,
 "injury":null,
 "awards":{
 "mvp":0.0001,
 "all_nba":{
-"team_1":0.0011,
-"team_2":0.0056,
-"team_3":0.0133,
-"any":0.02
+"team_1":0.0005,
+"team_2":0.0052,
+"team_3":0.0114,
+"any":0.0171
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0063,
-"team_2":0.0117,
-"any":0.018
+"team_1":0.0044,
+"team_2":0.0106,
+"any":0.015
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1297,
-"any":0.1297
+"team_1":0.111,
+"any":0.111
 },
 "mip":0.0
 },
@@ -179,7 +179,7 @@
 "id":"4015",
 "name":"Jeff Teague",
 "season":2017,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2016,
@@ -211,7 +211,7 @@
 "id":"4000",
 "name":"Ty Lawson",
 "season":2015,
-"similarity":22,
+"similarity":20,
 "seasons":[
 {
 "season":2015,
@@ -231,7 +231,7 @@
 "id":"4011",
 "name":"Ricky Rubio",
 "season":2020,
-"similarity":20,
+"similarity":19,
 "seasons":[
 {
 "season":2019,
@@ -259,7 +259,7 @@
 "id":"3415",
 "name":"D.J. Augustin",
 "season":2016,
-"similarity":20,
+"similarity":18,
 "seasons":[
 {
 "season":2015,
@@ -291,7 +291,7 @@
 "id":"4238",
 "name":"Eric Bledsoe",
 "season":2017,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2016,
@@ -323,7 +323,7 @@
 "id":"3277",
 "name":"C.J. Watson",
 "season":2015,
-"similarity":18,
+"similarity":17,
 "seasons":[
 {
 "season":2015,

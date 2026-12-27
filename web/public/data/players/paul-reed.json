@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
+"forecast_ts":"2026-12-27T18:49:25.953819+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
-"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
+"run_id":"2026-12-27__faacd07fb5__6a2507ece9",
+"team_run":"2026-12-27T1846Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"4278562",
@@ -63,7 +63,7 @@
 5.4
 ],
 "proj_gp":[
-48,
+47,
 67,
 76
 ],
@@ -73,21 +73,21 @@
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.1713,
+"p65":0.1742,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0001,
-"team_3":0.0007,
-"any":0.0008
+"team_2":0.0003,
+"team_3":0.0009,
+"any":0.0012
 },
-"dpoy":0.0002,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0032,
-"team_2":0.0088,
-"any":0.012
+"team_1":0.0049,
+"team_2":0.0064,
+"any":0.0113
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0013,
+"smoy":0.0025,
 "all_star":{
-"team_1":0.0081,
-"any":0.0081
+"team_1":0.0084,
+"any":0.0084
 },
 "mip":0.0
 },
@@ -167,7 +167,7 @@
 "id":"2534781",
 "name":"Gorgui Dieng",
 "season":2019,
-"similarity":70,
+"similarity":69,
 "seasons":[
 {
 "season":2018,
@@ -199,7 +199,7 @@
 "id":"4260",
 "name":"Greg Monroe",
 "season":2017,
-"similarity":38,
+"similarity":37,
 "seasons":[
 {
 "season":2016,
@@ -223,7 +223,7 @@
 "id":"2991235",
 "name":"Steven Adams",
 "season":2019,
-"similarity":29,
+"similarity":28,
 "seasons":[
 {
 "season":2018,
@@ -255,7 +255,7 @@
 "id":"3015",
 "name":"Paul Millsap",
 "season":2015,
-"similarity":27,
+"similarity":26,
 "seasons":[
 {
 "season":2015,
@@ -283,7 +283,7 @@
 "id":"2580365",
 "name":"Larry Nance Jr.",
 "season":2019,
-"similarity":26,
+"similarity":25,
 "seasons":[
 {
 "season":2018,
@@ -315,7 +315,7 @@
 "id":"3244",
 "name":"Thaddeus Young",
 "season":2016,
-"similarity":26,
+"similarity":24,
 "seasons":[
 {
 "season":2015,

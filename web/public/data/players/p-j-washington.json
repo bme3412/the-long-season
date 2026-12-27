@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
+"forecast_ts":"2026-12-27T18:49:25.953819+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
-"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
+"run_id":"2026-12-27__faacd07fb5__6a2507ece9",
+"team_run":"2026-12-27T1846Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"4278078",
@@ -63,8 +63,8 @@
 3.5
 ],
 "proj_gp":[
-37,
-62,
+39,
+63,
 73
 ],
 "proj_ppg":12.9,
@@ -73,7 +73,7 @@
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.3805,
+"p65":0.3894,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-29"
@@ -81,16 +81,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0008,
-"team_3":0.0016,
-"any":0.0026
+"team_1":0.0003,
+"team_2":0.0006,
+"team_3":0.0023,
+"any":0.0032
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0037,
-"team_2":0.0077,
-"any":0.0114
+"team_1":0.0039,
+"team_2":0.0066,
+"any":0.0105
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0129,
-"any":0.0129
+"team_1":0.0126,
+"any":0.0126
 },
-"mip":0.0001
+"mip":0.0005
 },
 "stocks100":2.5,
 "team_drtg":111.9,
@@ -176,7 +176,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2023,
-"similarity":72,
+"similarity":71,
 "seasons":[
 {
 "season":2022,
@@ -204,7 +204,7 @@
 "id":"4066268",
 "name":"Duop Reath",
 "season":2024,
-"similarity":57,
+"similarity":56,
 "seasons":[
 {
 "season":2024,
@@ -228,7 +228,7 @@
 "id":"6462",
 "name":"Marcus Morris Sr.",
 "season":2019,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2018,
@@ -260,7 +260,7 @@
 "id":"2327577",
 "name":"JaMychal Green",
 "season":2021,
-"similarity":50,
+"similarity":49,
 "seasons":[
 {
 "season":2020,
@@ -284,7 +284,7 @@
 "id":"4017844",
 "name":"Guerschon Yabusele",
 "season":2025,
-"similarity":48,
+"similarity":46,
 "seasons":[
 {
 "season":2025,
@@ -300,7 +300,7 @@
 "id":"3554",
 "name":"Omri Casspi",
 "season":2016,
-"similarity":47,
+"similarity":45,
 "seasons":[
 {
 "season":2015,

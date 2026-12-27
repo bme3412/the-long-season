@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
+"forecast_ts":"2026-12-27T18:49:25.953819+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
-"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
+"run_id":"2026-12-27__faacd07fb5__6a2507ece9",
+"team_run":"2026-12-27T1846Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"5041955",
@@ -58,12 +58,12 @@
 "impact_season":-0.7,
 "war":0.5,
 "proj_war":[
--1.0,
+-1.1,
 1.0,
 3.3
 ],
 "proj_gp":[
-47,
+48,
 65,
 72
 ],
@@ -73,35 +73,35 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.3666,
+"p65":0.3756,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-04"
 },
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
+"team_1":0.0,
 "team_2":0.0001,
-"team_3":0.0007,
-"any":0.0009
+"team_3":0.0006,
+"any":0.0007
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0041,
-"team_2":0.0065,
-"any":0.0106
+"team_1":0.0042,
+"team_2":0.0088,
+"any":0.013
 },
-"roy":0.0473,
+"roy":0.0492,
 "all_rookie":{
-"team_1":0.5088,
-"team_2":0.3603,
-"any":0.8691
+"team_1":0.5148,
+"team_2":0.3597,
+"any":0.8745
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0061,
-"any":0.0061
+"team_1":0.008,
+"any":0.008
 },
 "mip":0.0
 },
@@ -133,7 +133,7 @@
 "id":"4712849",
 "name":"Anthony Black",
 "season":2026,
-"similarity":63,
+"similarity":62,
 "seasons":[
 {
 "season":2025,
@@ -153,7 +153,7 @@
 "id":"4396991",
 "name":"Talen Horton-Tucker",
 "season":2021,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2020,
@@ -185,7 +185,7 @@
 "id":"5124612",
 "name":"VJ Edgecombe",
 "season":2026,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2026,
@@ -201,7 +201,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2023,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2022,
@@ -233,7 +233,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2019,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2019,
@@ -261,7 +261,7 @@
 "id":"5104155",
 "name":"Bilal Coulibaly",
 "season":2026,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2025,

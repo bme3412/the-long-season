@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
+"forecast_ts":"2026-12-27T18:49:25.953819+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
-"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
+"run_id":"2026-12-27__faacd07fb5__6a2507ece9",
+"team_run":"2026-12-27T1846Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"3908845",
@@ -58,14 +58,14 @@
 "impact_season":-2.1,
 "war":0.2,
 "proj_war":[
--1.5,
+-1.6,
 0.5,
-2.7
+2.6
 ],
 "proj_gp":[
-61,
-78,
-82
+60,
+77,
+81
 ],
 "proj_ppg":12.2,
 "min":784,
@@ -73,24 +73,24 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.7343,
+"p65":0.7012,
 "injury":{
-"status":"Day-To-Day",
-"return_date":"2026-12-27"
+"status":"Out",
+"return_date":"2026-12-30"
 },
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0009,
-"team_3":0.003,
-"any":0.0039
+"team_1":0.0002,
+"team_2":0.001,
+"team_3":0.0033,
+"any":0.0045
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.006,
-"team_2":0.0102,
-"any":0.0162
+"team_1":0.0064,
+"team_2":0.0095,
+"any":0.0159
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0115,
-"any":0.0115
+"team_1":0.0107,
+"any":0.0107
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":2.9,
 "team_drtg":110.0,
@@ -188,7 +188,7 @@
 "id":"2327577",
 "name":"JaMychal Green",
 "season":2019,
-"similarity":46,
+"similarity":45,
 "seasons":[
 {
 "season":2018,
@@ -220,7 +220,7 @@
 "id":"6461",
 "name":"Markieff Morris",
 "season":2018,
-"similarity":42,
+"similarity":41,
 "seasons":[
 {
 "season":2017,
@@ -252,7 +252,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2022,
-"similarity":37,
+"similarity":36,
 "seasons":[
 {
 "season":2021,
@@ -284,7 +284,7 @@
 "id":"3439",
 "name":"Serge Ibaka",
 "season":2020,
-"similarity":37,
+"similarity":36,
 "seasons":[
 {
 "season":2019,
@@ -312,7 +312,7 @@
 "id":"3134907",
 "name":"Kyle Kuzma",
 "season":2026,
-"similarity":37,
+"similarity":35,
 "seasons":[
 {
 "season":2025,
@@ -332,7 +332,7 @@
 "id":"3146557",
 "name":"Jock Landale",
 "season":2026,
-"similarity":36,
+"similarity":34,
 "seasons":[
 {
 "season":2025,

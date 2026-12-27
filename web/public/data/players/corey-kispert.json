@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
+"forecast_ts":"2026-12-27T18:49:25.953819+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
-"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
+"run_id":"2026-12-27__faacd07fb5__6a2507ece9",
+"team_run":"2026-12-27T1846Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"4280151",
@@ -63,7 +63,7 @@
 2.7
 ],
 "proj_gp":[
-35,
+34,
 55,
 71
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0015,
-"any":0.0015
+"team_1":0.0027,
+"any":0.0027
 },
 "mip":0.0
 },
@@ -161,7 +161,7 @@
 "id":"2528210",
 "name":"Tim Hardaway Jr.",
 "season":2021,
-"similarity":67,
+"similarity":66,
 "seasons":[
 {
 "season":2020,
@@ -193,7 +193,7 @@
 "id":"4065778",
 "name":"Max Strus",
 "season":2022,
-"similarity":55,
+"similarity":54,
 "seasons":[
 {
 "season":2021,
@@ -225,7 +225,7 @@
 "id":"2528588",
 "name":"Doug McDermott",
 "season":2020,
-"similarity":50,
+"similarity":49,
 "seasons":[
 {
 "season":2019,
@@ -257,7 +257,7 @@
 "id":"3913174",
 "name":"Luke Kennard",
 "season":2022,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2021,
@@ -289,7 +289,7 @@
 "id":"3412",
 "name":"Ryan Anderson",
 "season":2017,
-"similarity":42,
+"similarity":41,
 "seasons":[
 {
 "season":2017,
@@ -313,7 +313,7 @@
 "id":"3893016",
 "name":"Cedi Osman",
 "season":2023,
-"similarity":39,
+"similarity":38,
 "seasons":[
 {
 "season":2022,

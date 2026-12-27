@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
+"forecast_ts":"2026-12-27T18:49:25.953819+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
-"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
+"run_id":"2026-12-27__faacd07fb5__6a2507ece9",
+"team_run":"2026-12-27T1846Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"4351851",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0032,
-"any":0.0032
+"team_1":0.0041,
+"any":0.0041
 },
 "mip":0.0
 },
@@ -179,7 +179,7 @@
 "id":"2994526",
 "name":"Bryn Forbes",
 "season":2020,
-"similarity":70,
+"similarity":69,
 "seasons":[
 {
 "season":2019,
@@ -207,7 +207,7 @@
 "id":"2489530",
 "name":"Troy Daniels",
 "season":2018,
-"similarity":66,
+"similarity":65,
 "seasons":[
 {
 "season":2017,
@@ -231,7 +231,7 @@
 "id":"4065778",
 "name":"Max Strus",
 "season":2023,
-"similarity":64,
+"similarity":63,
 "seasons":[
 {
 "season":2022,
@@ -263,7 +263,7 @@
 "id":"2528779",
 "name":"Reggie Bullock Jr.",
 "season":2019,
-"similarity":64,
+"similarity":63,
 "seasons":[
 {
 "season":2018,
@@ -295,7 +295,7 @@
 "id":"2990969",
 "name":"Georges Niang",
 "season":2022,
-"similarity":60,
+"similarity":59,
 "seasons":[
 {
 "season":2021,
@@ -323,7 +323,7 @@
 "id":"3907822",
 "name":"Malik Beasley",
 "season":2024,
-"similarity":60,
+"similarity":58,
 "seasons":[
 {
 "season":2023,

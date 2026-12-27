@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
+"forecast_ts":"2026-12-27T18:49:25.953819+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
-"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
+"run_id":"2026-12-27__faacd07fb5__6a2507ece9",
+"team_run":"2026-12-27T1846Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"5142620",
@@ -60,11 +60,11 @@
 "proj_war":[
 -2.7,
 0.2,
-3.3
+3.2
 ],
 "proj_gp":[
-61,
-78,
+60,
+77,
 82
 ],
 "proj_ppg":24.7,
@@ -73,32 +73,32 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8585,
+"p65":0.8516,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0002,
-"team_2":0.0028,
-"team_3":0.0061,
-"any":0.0091
+"team_2":0.0019,
+"team_3":0.006,
+"any":0.0081
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0032,
-"team_2":0.006,
-"any":0.0092
+"team_1":0.0031,
+"team_2":0.0053,
+"any":0.0084
 },
-"roy":0.6234,
+"roy":0.6245,
 "all_rookie":{
-"team_1":0.9588,
-"team_2":0.0399,
-"any":0.9987
+"team_1":0.9578,
+"team_2":0.0408,
+"any":0.9986
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.072,
-"any":0.072
+"team_1":0.0757,
+"any":0.0757
 },
 "mip":0.0
 },
@@ -130,7 +130,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2018,
-"similarity":43,
+"similarity":42,
 "seasons":[
 {
 "season":2017,
@@ -162,7 +162,7 @@
 "id":"4432809",
 "name":"Cole Anthony",
 "season":2022,
-"similarity":40,
+"similarity":38,
 "seasons":[
 {
 "season":2021,
@@ -194,7 +194,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2017,
-"similarity":34,
+"similarity":33,
 "seasons":[
 {
 "season":2016,
@@ -226,7 +226,7 @@
 "id":"4432166",
 "name":"Cade Cunningham",
 "season":2024,
-"similarity":31,
+"similarity":29,
 "seasons":[
 {
 "season":2023,
@@ -254,7 +254,7 @@
 "id":"4433627",
 "name":"Keyonte George",
 "season":2025,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2024,
@@ -278,7 +278,7 @@
 "id":"4396907",
 "name":"Darius Garland",
 "season":2021,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2020,
