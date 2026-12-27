@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T01:05:58.417552+00:00",
+"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__b12b52c5c1__6a2507ece9",
-"team_run":"2026-12-27T0103Z__ca8c30f490__8d38fdd9d5"
+"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
+"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
 },
 "player":{
 "id":"4066261",
@@ -58,12 +58,12 @@
 "impact_season":3.6,
 "war":3.2,
 "proj_war":[
-4.6,
-7.4,
+4.5,
+7.3,
 10.5
 ],
 "proj_gp":[
-62,
+61,
 78,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8615,
+"p65":0.8554,
 "injury":null,
 "awards":{
-"mvp":0.0018,
+"mvp":0.0032,
 "all_nba":{
-"team_1":0.0203,
-"team_2":0.104,
-"team_3":0.1663,
-"any":0.2906
+"team_1":0.0219,
+"team_2":0.0985,
+"team_3":0.1596,
+"any":0.28
 },
 "dpoy":0.0013,
 "all_def":{
-"team_1":0.1459,
-"team_2":0.2131,
-"any":0.359
+"team_1":0.1446,
+"team_2":0.2158,
+"any":0.3604
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.425,
-"any":0.425
+"team_1":0.4125,
+"any":0.4125
 },
-"mip":0.0012
+"mip":0.0015
 },
 "stocks100":3.2,
 "team_drtg":113.5,
@@ -115,9 +115,9 @@
 "ft_pct":34,
 "fg3a_rate":18,
 "fta_rate":98,
-"ast100":56,
-"tov100":37,
-"dreb100":84,
+"ast100":55,
+"tov100":36,
+"dreb100":83,
 "oreb100":75,
 "blk100":62,
 "stl100":84
@@ -185,7 +185,7 @@
 "id":"6430",
 "name":"Jimmy Butler III",
 "season":2018,
-"similarity":25,
+"similarity":23,
 "seasons":[
 {
 "season":2018,
@@ -213,7 +213,7 @@
 "id":"3015",
 "name":"Paul Millsap",
 "season":2015,
-"similarity":16,
+"similarity":14,
 "seasons":[
 {
 "season":2015,
@@ -241,7 +241,7 @@
 "id":"2531367",
 "name":"Dwight Powell",
 "season":2018,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2017,
@@ -273,7 +273,7 @@
 "id":"4066328",
 "name":"Jarrett Allen",
 "season":2026,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2025,
@@ -293,7 +293,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2023,
-"similarity":12,
+"similarity":11,
 "seasons":[
 {
 "season":2022,
@@ -325,7 +325,7 @@
 "id":"3428",
 "name":"Danilo Gallinari",
 "season":2019,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2018,

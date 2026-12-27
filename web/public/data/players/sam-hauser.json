@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T01:05:58.417552+00:00",
+"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__b12b52c5c1__6a2507ece9",
-"team_run":"2026-12-27T0103Z__ca8c30f490__8d38fdd9d5"
+"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
+"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
 },
 "player":{
 "id":"4065804",
@@ -60,7 +60,7 @@
 "proj_war":[
 2.6,
 4.5,
-6.7
+6.6
 ],
 "proj_gp":[
 61,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0359,
-"any":0.0359
+"team_1":0.0371,
+"any":0.0371
 },
 "mip":0.0
 },
@@ -112,7 +112,7 @@
 "percentiles":{
 "ts":83,
 "usage100":14,
-"ft_pct":78,
+"ft_pct":77,
 "fg3a_rate":98,
 "fta_rate":0,
 "ast100":26,
@@ -161,7 +161,7 @@
 "id":"2578239",
 "name":"Pat Connaughton",
 "season":2022,
-"similarity":34,
+"similarity":32,
 "seasons":[
 {
 "season":2021,
@@ -193,7 +193,7 @@
 "id":"4066757",
 "name":"Sam Merrill",
 "season":2024,
-"similarity":29,
+"similarity":27,
 "seasons":[
 {
 "season":2023,
@@ -221,7 +221,7 @@
 "id":"3157465",
 "name":"Duncan Robinson",
 "season":2026,
-"similarity":26,
+"similarity":24,
 "seasons":[
 {
 "season":2025,
@@ -233,7 +233,7 @@
 },
 {
 "season":2027,
-"war":1.7
+"war":1.8
 }
 ]
 },
@@ -241,7 +241,7 @@
 "id":"3981",
 "name":"Wayne Ellington",
 "season":2018,
-"similarity":26,
+"similarity":24,
 "seasons":[
 {
 "season":2017,
@@ -273,7 +273,7 @@
 "id":"2528779",
 "name":"Reggie Bullock Jr.",
 "season":2021,
-"similarity":23,
+"similarity":21,
 "seasons":[
 {
 "season":2020,
@@ -301,7 +301,7 @@
 "id":"2778",
 "name":"CJ Miles",
 "season":2017,
-"similarity":23,
+"similarity":21,
 "seasons":[
 {
 "season":2016,

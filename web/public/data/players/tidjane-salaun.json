@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T01:05:58.417552+00:00",
+"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__b12b52c5c1__6a2507ece9",
-"team_run":"2026-12-27T0103Z__ca8c30f490__8d38fdd9d5"
+"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
+"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
 },
 "player":{
 "id":"5211176",
@@ -65,7 +65,7 @@
 "proj_gp":[
 47,
 65,
-77
+76
 ],
 "proj_ppg":5.1,
 "min":344,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0005,
-"any":0.0005
+"team_1":0.0011,
+"any":0.0011
 },
 "mip":0.0
 },
@@ -114,13 +114,13 @@
 "usage100":21,
 "ft_pct":37,
 "fg3a_rate":95,
-"fta_rate":38,
+"fta_rate":37,
 "ast100":2,
-"tov100":11,
+"tov100":12,
 "dreb100":77,
 "oreb100":78,
-"blk100":80,
-"stl100":64
+"blk100":79,
+"stl100":65
 },
 "team_name":"Hornets",
 "team_color":"#1D1160",
@@ -143,7 +143,7 @@
 "id":"4397688",
 "name":"Trey Murphy III",
 "season":2023,
-"similarity":26,
+"similarity":24,
 "seasons":[
 {
 "season":2022,
@@ -167,7 +167,7 @@
 },
 {
 "season":2027,
-"war":1.7
+"war":1.9
 }
 ]
 },
@@ -175,7 +175,7 @@
 "id":"4278104",
 "name":"Michael Porter Jr.",
 "season":2021,
-"similarity":17,
+"similarity":15,
 "seasons":[
 {
 "season":2020,
@@ -207,7 +207,7 @@
 "id":"2594922",
 "name":"Otto Porter Jr.",
 "season":2017,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2016,
@@ -239,7 +239,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2022,
-"similarity":13,
+"similarity":11,
 "seasons":[
 {
 "season":2021,
@@ -271,7 +271,7 @@
 "id":"4592479",
 "name":"Julian Champagnie",
 "season":2026,
-"similarity":11,
+"similarity":10,
 "seasons":[
 {
 "season":2025,
@@ -291,7 +291,7 @@
 "id":"4278580",
 "name":"Sandro Mamukelashvili",
 "season":2026,
-"similarity":11,
+"similarity":10,
 "seasons":[
 {
 "season":2025,

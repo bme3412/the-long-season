@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T01:05:58.417552+00:00",
+"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__b12b52c5c1__6a2507ece9",
-"team_run":"2026-12-27T0103Z__ca8c30f490__8d38fdd9d5"
+"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
+"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
 },
 "player":{
 "id":"5041955",
@@ -73,7 +73,7 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.3738,
+"p65":0.3604,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-04"
@@ -81,27 +81,27 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0,
-"team_3":0.0004,
-"any":0.0004
+"team_1":0.0001,
+"team_2":0.0003,
+"team_3":0.0007,
+"any":0.0011
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0043,
-"team_2":0.0064,
-"any":0.0107
+"team_1":0.0047,
+"team_2":0.0099,
+"any":0.0146
 },
-"roy":0.0458,
+"roy":0.051,
 "all_rookie":{
-"team_1":0.5057,
-"team_2":0.3553,
-"any":0.861
+"team_1":0.5017,
+"team_2":0.3632,
+"any":0.8649
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0064,
-"any":0.0064
+"team_1":0.0088,
+"any":0.0088
 },
 "mip":0.0
 },
@@ -115,13 +115,13 @@
 "percentiles":{
 "ts":16,
 "usage100":77,
-"ft_pct":54,
+"ft_pct":55,
 "fg3a_rate":37,
 "fta_rate":65,
 "ast100":68,
 "tov100":62,
 "dreb100":26,
-"oreb100":39,
+"oreb100":40,
 "blk100":73,
 "stl100":69
 },
@@ -133,7 +133,7 @@
 "id":"4712849",
 "name":"Anthony Black",
 "season":2026,
-"similarity":61,
+"similarity":59,
 "seasons":[
 {
 "season":2025,
@@ -145,7 +145,7 @@
 },
 {
 "season":2027,
-"war":1.1
+"war":1.0
 }
 ]
 },
@@ -153,7 +153,7 @@
 "id":"4396991",
 "name":"Talen Horton-Tucker",
 "season":2021,
-"similarity":45,
+"similarity":43,
 "seasons":[
 {
 "season":2020,
@@ -185,7 +185,7 @@
 "id":"5124612",
 "name":"VJ Edgecombe",
 "season":2026,
-"similarity":45,
+"similarity":43,
 "seasons":[
 {
 "season":2026,
@@ -201,7 +201,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2023,
-"similarity":44,
+"similarity":42,
 "seasons":[
 {
 "season":2022,
@@ -225,7 +225,7 @@
 },
 {
 "season":2027,
-"war":0.3
+"war":0.1
 }
 ]
 },
@@ -233,7 +233,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2019,
-"similarity":43,
+"similarity":41,
 "seasons":[
 {
 "season":2019,
@@ -261,7 +261,7 @@
 "id":"5104155",
 "name":"Bilal Coulibaly",
 "season":2026,
-"similarity":43,
+"similarity":41,
 "seasons":[
 {
 "season":2025,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T01:05:58.417552+00:00",
+"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__b12b52c5c1__6a2507ece9",
-"team_run":"2026-12-27T0103Z__ca8c30f490__8d38fdd9d5"
+"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
+"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
 },
 "player":{
 "id":"4395630",
@@ -58,13 +58,13 @@
 "impact_season":2.8,
 "war":2.2,
 "proj_war":[
-2.6,
-5.0,
-7.9
+2.7,
+5.1,
+8.0
 ],
 "proj_gp":[
 52,
-70,
+71,
 78
 ],
 "proj_ppg":12.4,
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.7161,
+"p65":0.7245,
 "injury":null,
 "awards":{
 "mvp":0.0012,
 "all_nba":{
 "team_1":0.0049,
-"team_2":0.0287,
-"team_3":0.0598,
-"any":0.0934
+"team_2":0.0291,
+"team_3":0.0631,
+"any":0.0971
 },
-"dpoy":0.0074,
+"dpoy":0.0075,
 "all_def":{
-"team_1":0.0918,
-"team_2":0.1377,
-"any":0.2295
+"team_1":0.093,
+"team_2":0.1419,
+"any":0.2349
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1426,
-"any":0.1426
+"team_1":0.1512,
+"any":0.1512
 },
-"mip":0.0004
+"mip":0.0002
 },
 "stocks100":3.2,
 "team_drtg":105.0,
@@ -117,9 +117,9 @@
 "fta_rate":35,
 "ast100":50,
 "tov100":5,
-"dreb100":32,
+"dreb100":33,
 "oreb100":15,
-"blk100":51,
+"blk100":52,
 "stl100":90
 },
 "team_name":"Spurs",
@@ -167,7 +167,7 @@
 "id":"4066436",
 "name":"De'Anthony Melton",
 "season":2024,
-"similarity":54,
+"similarity":52,
 "seasons":[
 {
 "season":2023,
@@ -195,7 +195,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2016,
-"similarity":45,
+"similarity":43,
 "seasons":[
 {
 "season":2015,
@@ -227,7 +227,7 @@
 "id":"2581018",
 "name":"Kentavious Caldwell-Pope",
 "season":2018,
-"similarity":44,
+"similarity":42,
 "seasons":[
 {
 "season":2017,
@@ -259,7 +259,7 @@
 "id":"6619",
 "name":"Terrence Ross",
 "season":2017,
-"similarity":39,
+"similarity":37,
 "seasons":[
 {
 "season":2016,
@@ -291,7 +291,7 @@
 "id":"4431823",
 "name":"Miles McBride",
 "season":2025,
-"similarity":37,
+"similarity":35,
 "seasons":[
 {
 "season":2024,
@@ -315,7 +315,7 @@
 "id":"2594922",
 "name":"Otto Porter Jr.",
 "season":2019,
-"similarity":36,
+"similarity":34,
 "seasons":[
 {
 "season":2018,

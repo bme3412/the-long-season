@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T01:05:58.417552+00:00",
+"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__b12b52c5c1__6a2507ece9",
-"team_run":"2026-12-27T0103Z__ca8c30f490__8d38fdd9d5"
+"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
+"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
 },
 "player":{
 "id":"4431736",
@@ -60,11 +60,11 @@
 "proj_war":[
 0.3,
 2.9,
-5.9
+6.0
 ],
 "proj_gp":[
 61,
-77,
+78,
 82
 ],
 "proj_ppg":14.5,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8639,
+"p65":0.8614,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0008,
-"team_2":0.0031,
-"team_3":0.0132,
-"any":0.0171
+"team_1":0.001,
+"team_2":0.005,
+"team_3":0.0113,
+"any":0.0173
 },
-"dpoy":0.0013,
+"dpoy":0.0006,
 "all_def":{
-"team_1":0.0716,
-"team_2":0.1096,
-"any":0.1812
+"team_1":0.0675,
+"team_2":0.1191,
+"any":0.1866
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0639,
-"any":0.0639
+"team_1":0.0641,
+"any":0.0641
 },
-"mip":0.001
+"mip":0.0016
 },
 "stocks100":2.2,
 "team_drtg":108.6,
@@ -112,14 +112,14 @@
 "percentiles":{
 "ts":56,
 "usage100":40,
-"ft_pct":39,
+"ft_pct":40,
 "fg3a_rate":89,
 "fta_rate":13,
 "ast100":9,
-"tov100":25,
+"tov100":24,
 "dreb100":35,
-"oreb100":39,
-"blk100":51,
+"oreb100":40,
+"blk100":52,
 "stl100":34
 },
 "team_name":"Trail Blazers",
@@ -149,7 +149,7 @@
 "id":"2991155",
 "name":"Danuel House Jr.",
 "season":2020,
-"similarity":64,
+"similarity":63,
 "seasons":[
 {
 "season":2019,
@@ -181,7 +181,7 @@
 "id":"3899664",
 "name":"Simone Fontecchio",
 "season":2024,
-"similarity":64,
+"similarity":62,
 "seasons":[
 {
 "season":2023,
@@ -209,7 +209,7 @@
 "id":"4578893",
 "name":"Vit Krejci",
 "season":2026,
-"similarity":64,
+"similarity":62,
 "seasons":[
 {
 "season":2025,
@@ -229,7 +229,7 @@
 "id":"2990969",
 "name":"Georges Niang",
 "season":2021,
-"similarity":64,
+"similarity":62,
 "seasons":[
 {
 "season":2020,
@@ -261,7 +261,7 @@
 "id":"2578185",
 "name":"Dorian Finney-Smith",
 "season":2022,
-"similarity":64,
+"similarity":62,
 "seasons":[
 {
 "season":2021,
@@ -293,7 +293,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2021,
-"similarity":63,
+"similarity":61,
 "seasons":[
 {
 "season":2020,

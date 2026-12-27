@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T01:05:58.417552+00:00",
+"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__b12b52c5c1__6a2507ece9",
-"team_run":"2026-12-27T0103Z__ca8c30f490__8d38fdd9d5"
+"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
+"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
 },
 "player":{
 "id":"5041951",
@@ -58,12 +58,12 @@
 "impact_season":-0.6,
 "war":0.3,
 "proj_war":[
--1.0,
+-1.1,
 0.7,
 2.6
 ],
 "proj_gp":[
-48,
+49,
 68,
 77
 ],
@@ -73,7 +73,7 @@
 "max_gp":71,
 "can_miss":6,
 "ineligible_65":false,
-"p65":0.0004,
+"p65":0.0001,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0036,
+"roy":0.0021,
 "all_rookie":{
-"team_1":0.0933,
-"team_2":0.2663,
-"any":0.3596
+"team_1":0.0888,
+"team_2":0.2659,
+"any":0.3547
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0019,
-"any":0.0019
+"team_1":0.0014,
+"any":0.0014
 },
 "mip":0.0
 },
@@ -116,10 +116,10 @@
 "fg3a_rate":65,
 "fta_rate":2,
 "ast100":34,
-"tov100":37,
-"dreb100":15,
+"tov100":36,
+"dreb100":16,
 "oreb100":49,
-"blk100":11,
+"blk100":10,
 "stl100":84
 },
 "team_name":"Cavaliers",
@@ -130,7 +130,7 @@
 "id":"3919454",
 "name":"Terence Davis",
 "season":2021,
-"similarity":48,
+"similarity":46,
 "seasons":[
 {
 "season":2020,
@@ -158,7 +158,7 @@
 "id":"2999547",
 "name":"Gary Harris",
 "season":2016,
-"similarity":42,
+"similarity":40,
 "seasons":[
 {
 "season":2015,
@@ -190,7 +190,7 @@
 "id":"4683778",
 "name":"Jared McCain",
 "season":2026,
-"similarity":39,
+"similarity":37,
 "seasons":[
 {
 "season":2025,
@@ -210,7 +210,7 @@
 "id":"3907822",
 "name":"Malik Beasley",
 "season":2020,
-"similarity":35,
+"similarity":33,
 "seasons":[
 {
 "season":2019,
@@ -242,7 +242,7 @@
 "id":"5124612",
 "name":"VJ Edgecombe",
 "season":2026,
-"similarity":35,
+"similarity":33,
 "seasons":[
 {
 "season":2026,
@@ -258,7 +258,7 @@
 "id":"4395630",
 "name":"Devin Vassell",
 "season":2025,
-"similarity":34,
+"similarity":32,
 "seasons":[
 {
 "season":2024,

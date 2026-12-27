@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T01:05:58.417552+00:00",
+"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__b12b52c5c1__6a2507ece9",
-"team_run":"2026-12-27T0103Z__ca8c30f490__8d38fdd9d5"
+"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
+"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
 },
 "player":{
 "id":"4702352",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0003,
-"any":0.0003
+"team_1":0.0002,
+"any":0.0002
 },
 "mip":0.0
 },
@@ -111,15 +111,15 @@
 "returning":true,
 "percentiles":{
 "ts":24,
-"usage100":29,
+"usage100":30,
 "ft_pct":96,
 "fg3a_rate":74,
 "fta_rate":22,
 "ast100":43,
-"tov100":37,
+"tov100":36,
 "dreb100":19,
 "oreb100":24,
-"blk100":11,
+"blk100":10,
 "stl100":58
 },
 "team_name":"Clippers",
@@ -137,7 +137,7 @@
 "id":"3893016",
 "name":"Cedi Osman",
 "season":2020,
-"similarity":69,
+"similarity":68,
 "seasons":[
 {
 "season":2019,
@@ -169,7 +169,7 @@
 "id":"3133602",
 "name":"Svi Mykhailiuk",
 "season":2021,
-"similarity":62,
+"similarity":60,
 "seasons":[
 {
 "season":2020,
@@ -201,7 +201,7 @@
 "id":"4432811",
 "name":"Josh Green",
 "season":2025,
-"similarity":61,
+"similarity":59,
 "seasons":[
 {
 "season":2024,
@@ -225,7 +225,7 @@
 "id":"2528794",
 "name":"Joe Harris",
 "season":2017,
-"similarity":57,
+"similarity":55,
 "seasons":[
 {
 "season":2016,
@@ -257,7 +257,7 @@
 "id":"3893019",
 "name":"Timothe Luwawu-Cabarrot",
 "season":2021,
-"similarity":55,
+"similarity":53,
 "seasons":[
 {
 "season":2020,
@@ -277,7 +277,7 @@
 "id":"4433076",
 "name":"Ben Sheppard",
 "season":2026,
-"similarity":53,
+"similarity":51,
 "seasons":[
 {
 "season":2025,

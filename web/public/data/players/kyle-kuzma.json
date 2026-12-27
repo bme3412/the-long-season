@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T01:05:58.417552+00:00",
+"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__b12b52c5c1__6a2507ece9",
-"team_run":"2026-12-27T0103Z__ca8c30f490__8d38fdd9d5"
+"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
+"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
 },
 "player":{
 "id":"3134907",
@@ -58,13 +58,13 @@
 "impact_season":-2.3,
 "war":-0.3,
 "proj_war":[
--3.0,
+-3.1,
 -0.7,
-1.4
+1.3
 ],
 "proj_gp":[
 47,
-66,
+67,
 75
 ],
 "proj_ppg":13.2,
@@ -73,7 +73,7 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.463,
+"p65":0.4671,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-29"
@@ -83,14 +83,14 @@
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0,
-"any":0.0
+"team_3":0.0001,
+"any":0.0001
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0003,
-"team_2":0.0006,
-"any":0.0009
+"team_1":0.0002,
+"team_2":0.0009,
+"any":0.0011
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0007,
-"any":0.0007
+"team_1":0.0009,
+"any":0.0009
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":2.0,
 "team_drtg":118.5,
@@ -113,14 +113,14 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":22,
+"ts":23,
 "usage100":68,
 "ft_pct":2,
 "fg3a_rate":50,
-"fta_rate":53,
+"fta_rate":52,
 "ast100":49,
 "tov100":52,
-"dreb100":62,
+"dreb100":61,
 "oreb100":45,
 "blk100":44,
 "stl100":21
@@ -188,7 +188,7 @@
 "id":"6461",
 "name":"Markieff Morris",
 "season":2020,
-"similarity":69,
+"similarity":67,
 "seasons":[
 {
 "season":2019,
@@ -220,7 +220,7 @@
 "id":"4249",
 "name":"Gordon Hayward",
 "season":2022,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2021,
@@ -244,7 +244,7 @@
 "id":"3999",
 "name":"James Johnson",
 "season":2019,
-"similarity":53,
+"similarity":52,
 "seasons":[
 {
 "season":2018,
@@ -276,7 +276,7 @@
 "id":"6619",
 "name":"Terrence Ross",
 "season":2021,
-"similarity":51,
+"similarity":49,
 "seasons":[
 {
 "season":2020,
@@ -300,7 +300,7 @@
 "id":"3209",
 "name":"Jeff Green",
 "season":2017,
-"similarity":51,
+"similarity":49,
 "seasons":[
 {
 "season":2016,
@@ -332,7 +332,7 @@
 "id":"6579",
 "name":"Will Barton",
 "season":2021,
-"similarity":51,
+"similarity":49,
 "seasons":[
 {
 "season":2020,

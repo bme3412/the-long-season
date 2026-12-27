@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T01:05:58.417552+00:00",
+"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__b12b52c5c1__6a2507ece9",
-"team_run":"2026-12-27T0103Z__ca8c30f490__8d38fdd9d5"
+"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
+"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
 },
 "player":{
 "id":"3448",
@@ -59,11 +59,11 @@
 "war":1.4,
 "proj_war":[
 1.3,
-3.3,
-5.8
+3.4,
+5.7
 ],
 "proj_gp":[
-61,
+60,
 77,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.5884,
+"p65":0.5809,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
 "team_1":0.0001,
-"team_2":0.0,
-"team_3":0.0009,
-"any":0.001
+"team_2":0.0001,
+"team_3":0.0002,
+"any":0.0004
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0011,
-"team_2":0.0024,
-"any":0.0035
+"team_1":0.0013,
+"team_2":0.0032,
+"any":0.0045
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0068,
-"any":0.0068
+"team_1":0.0056,
+"any":0.0056
 },
-"mip":0.001
+"mip":0.0016
 },
 "stocks100":2.8,
 "team_drtg":114.5,
@@ -112,14 +112,14 @@
 "percentiles":{
 "ts":86,
 "usage100":64,
-"ft_pct":42,
+"ft_pct":43,
 "fg3a_rate":48,
 "fta_rate":47,
 "ast100":30,
 "tov100":29,
-"dreb100":76,
+"dreb100":75,
 "oreb100":55,
-"blk100":87,
+"blk100":86,
 "stl100":12
 },
 "team_name":"Clippers",
@@ -203,7 +203,7 @@
 "id":"609",
 "name":"Dirk Nowitzki",
 "season":2016,
-"similarity":27,
+"similarity":25,
 "seasons":[
 {
 "season":2015,
@@ -231,7 +231,7 @@
 "id":"2754",
 "name":"Channing Frye",
 "season":2017,
-"similarity":17,
+"similarity":15,
 "seasons":[
 {
 "season":2016,
@@ -255,7 +255,7 @@
 "id":"2983",
 "name":"LaMarcus Aldridge",
 "season":2020,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2019,
@@ -279,7 +279,7 @@
 "id":"1975",
 "name":"Carmelo Anthony",
 "season":2022,
-"similarity":13,
+"similarity":11,
 "seasons":[
 {
 "season":2021,
@@ -295,7 +295,7 @@
 "id":"996",
 "name":"Pau Gasol",
 "season":2017,
-"similarity":12,
+"similarity":11,
 "seasons":[
 {
 "season":2016,
@@ -319,7 +319,7 @@
 "id":"6478",
 "name":"Nikola Vucevic",
 "season":2025,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2024,
@@ -335,7 +335,7 @@
 },
 {
 "season":2027,
-"war":0.8
+"war":0.9
 }
 ]
 }

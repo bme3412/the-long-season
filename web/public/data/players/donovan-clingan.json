@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T01:05:58.417552+00:00",
+"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__b12b52c5c1__6a2507ece9",
-"team_run":"2026-12-27T0103Z__ca8c30f490__8d38fdd9d5"
+"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
+"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
 },
 "player":{
 "id":"5105565",
@@ -63,7 +63,7 @@
 9.9
 ],
 "proj_gp":[
-61,
+60,
 78,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8495,
+"p65":0.85,
 "injury":null,
 "awards":{
-"mvp":0.0003,
+"mvp":0.0006,
 "all_nba":{
-"team_1":0.0004,
-"team_2":0.0059,
-"team_3":0.0183,
-"any":0.0246
+"team_1":0.0015,
+"team_2":0.0072,
+"team_3":0.0197,
+"any":0.0284
 },
-"dpoy":0.007,
+"dpoy":0.0097,
 "all_def":{
-"team_1":0.0887,
-"team_2":0.1435,
-"any":0.2322
+"team_1":0.0941,
+"team_2":0.141,
+"any":0.2351
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0664,
-"any":0.0664
+"team_1":0.0695,
+"any":0.0695
 },
 "mip":0.0001
 },
@@ -115,12 +115,12 @@
 "ft_pct":6,
 "fg3a_rate":19,
 "fta_rate":44,
-"ast100":31,
+"ast100":32,
 "tov100":32,
 "dreb100":97,
 "oreb100":97,
 "blk100":98,
-"stl100":17
+"stl100":18
 },
 "team_name":"Trail Blazers",
 "team_color":"#E03A3E",
@@ -143,7 +143,7 @@
 "id":"4433255",
 "name":"Chet Holmgren",
 "season":2024,
-"similarity":28,
+"similarity":26,
 "seasons":[
 {
 "season":2024,
@@ -167,7 +167,7 @@
 "id":"4433136",
 "name":"Walker Kessler",
 "season":2025,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2024,
@@ -191,7 +191,7 @@
 "id":"5105623",
 "name":"Kel'el Ware",
 "season":2026,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2025,
@@ -211,7 +211,7 @@
 "id":"4277919",
 "name":"Mo Bamba",
 "season":2022,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2021,
@@ -243,7 +243,7 @@
 "id":"3102529",
 "name":"Clint Capela",
 "season":2018,
-"similarity":12,
+"similarity":11,
 "seasons":[
 {
 "season":2017,
@@ -275,7 +275,7 @@
 "id":"3133628",
 "name":"Myles Turner",
 "season":2019,
-"similarity":12,
+"similarity":10,
 "seasons":[
 {
 "season":2018,
