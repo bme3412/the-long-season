@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
+"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
-"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
+"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
+"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"5104155",
@@ -73,7 +73,7 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.557,
+"p65":0.5604,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -85,9 +85,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0027,
-"team_2":0.0037,
-"any":0.0064
+"team_1":0.0023,
+"team_2":0.0042,
+"any":0.0065
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0005,
+"smoy":0.0,
 "all_star":{
-"team_1":0.001,
-"any":0.001
+"team_1":0.0006,
+"any":0.0006
 },
 "mip":0.0
 },
@@ -149,7 +149,7 @@
 "id":"3936099",
 "name":"Derrick Jones Jr.",
 "season":2021,
-"similarity":55,
+"similarity":58,
 "seasons":[
 {
 "season":2020,
@@ -181,7 +181,7 @@
 "id":"5105553",
 "name":"Julian Phillips",
 "season":2025,
-"similarity":48,
+"similarity":52,
 "seasons":[
 {
 "season":2024,
@@ -205,7 +205,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2023,
-"similarity":48,
+"similarity":52,
 "seasons":[
 {
 "season":2022,
@@ -237,7 +237,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2019,
-"similarity":46,
+"similarity":49,
 "seasons":[
 {
 "season":2018,
@@ -269,7 +269,7 @@
 "id":"4431671",
 "name":"Jaden McDaniels",
 "season":2022,
-"similarity":44,
+"similarity":48,
 "seasons":[
 {
 "season":2021,
@@ -301,7 +301,7 @@
 "id":"4592479",
 "name":"Julian Champagnie",
 "season":2024,
-"similarity":44,
+"similarity":47,
 "seasons":[
 {
 "season":2023,

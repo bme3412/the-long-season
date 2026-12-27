@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
+"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
-"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
+"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
+"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"4900671",
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.002,
-"any":0.002
+"team_1":0.0016,
+"any":0.0016
 },
 "mip":0.0
 },
@@ -113,13 +113,13 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":41,
+"ts":42,
 "usage100":82,
 "ft_pct":62,
 "fg3a_rate":15,
 "fta_rate":44,
 "ast100":75,
-"tov100":52,
+"tov100":53,
 "dreb100":30,
 "oreb100":18,
 "blk100":30,
@@ -146,7 +146,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2018,
-"similarity":63,
+"similarity":66,
 "seasons":[
 {
 "season":2017,
@@ -178,7 +178,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2020,
-"similarity":62,
+"similarity":65,
 "seasons":[
 {
 "season":2019,
@@ -206,7 +206,7 @@
 "id":"2490149",
 "name":"CJ McCollum",
 "season":2016,
-"similarity":59,
+"similarity":63,
 "seasons":[
 {
 "season":2015,
@@ -238,7 +238,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2018,
-"similarity":55,
+"similarity":58,
 "seasons":[
 {
 "season":2017,
@@ -270,7 +270,7 @@
 "id":"4395630",
 "name":"Devin Vassell",
 "season":2024,
-"similarity":52,
+"similarity":55,
 "seasons":[
 {
 "season":2023,
@@ -298,7 +298,7 @@
 "id":"3934672",
 "name":"Jalen Brunson",
 "season":2022,
-"similarity":49,
+"similarity":52,
 "seasons":[
 {
 "season":2021,

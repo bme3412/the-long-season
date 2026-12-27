@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
+"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
-"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
+"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
+"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"4066457",
@@ -73,21 +73,21 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.606,
+"p65":0.6048,
 "injury":null,
 "awards":{
-"mvp":0.0015,
+"mvp":0.0013,
 "all_nba":{
-"team_1":0.0383,
-"team_2":0.1393,
-"team_3":0.1515,
-"any":0.3291
+"team_1":0.0388,
+"team_2":0.1392,
+"team_3":0.1506,
+"any":0.3286
 },
 "dpoy":0.0001,
 "all_def":{
-"team_1":0.0088,
-"team_2":0.016,
-"any":0.0248
+"team_1":0.0062,
+"team_2":0.0146,
+"any":0.0208
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.4121,
-"any":0.4121
+"team_1":0.4065,
+"any":0.4065
 },
-"mip":0.0059
+"mip":0.0058
 },
 "stocks100":1.6,
 "team_drtg":111.8,
@@ -119,7 +119,7 @@
 "tov100":90,
 "dreb100":26,
 "oreb100":15,
-"blk100":10,
+"blk100":11,
 "stl100":28
 },
 "team_name":"Lakers",
@@ -161,7 +161,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2025,
-"similarity":63,
+"similarity":66,
 "seasons":[
 {
 "season":2024,
@@ -185,7 +185,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2023,
-"similarity":43,
+"similarity":47,
 "seasons":[
 {
 "season":2022,
@@ -217,7 +217,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2026,
-"similarity":42,
+"similarity":46,
 "seasons":[
 {
 "season":2025,
@@ -237,7 +237,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2023,
-"similarity":41,
+"similarity":45,
 "seasons":[
 {
 "season":2022,
@@ -265,7 +265,7 @@
 "id":"2580782",
 "name":"Spencer Dinwiddie",
 "season":2019,
-"similarity":37,
+"similarity":41,
 "seasons":[
 {
 "season":2018,
@@ -297,7 +297,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2017,
-"similarity":31,
+"similarity":35,
 "seasons":[
 {
 "season":2016,

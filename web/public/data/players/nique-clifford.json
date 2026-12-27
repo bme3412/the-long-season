@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
+"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
-"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
+"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
+"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"4702384",
@@ -63,9 +63,9 @@
 0.1
 ],
 "proj_gp":[
-49,
+48,
 66,
-77
+78
 ],
 "proj_ppg":4.3,
 "min":354,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0,
-"any":0.0
+"team_1":0.0001,
+"any":0.0001
 },
 "mip":0.0
 },
@@ -118,9 +118,9 @@
 "ast100":14,
 "tov100":9,
 "dreb100":44,
-"oreb100":62,
-"blk100":10,
-"stl100":21
+"oreb100":61,
+"blk100":11,
+"stl100":22
 },
 "team_name":"Thunder",
 "team_color":"#007AC1",
@@ -137,7 +137,7 @@
 "id":"3907821",
 "name":"Dwayne Bacon",
 "season":2021,
-"similarity":46,
+"similarity":49,
 "seasons":[
 {
 "season":2020,
@@ -153,7 +153,7 @@
 "id":"4066405",
 "name":"Lamar Stevens",
 "season":2023,
-"similarity":45,
+"similarity":48,
 "seasons":[
 {
 "season":2022,
@@ -177,7 +177,7 @@
 "id":"4397183",
 "name":"Aaron Wiggins",
 "season":2022,
-"similarity":45,
+"similarity":48,
 "seasons":[
 {
 "season":2022,
@@ -205,7 +205,7 @@
 "id":"2488826",
 "name":"Rodney McGruder",
 "season":2017,
-"similarity":44,
+"similarity":48,
 "seasons":[
 {
 "season":2017,
@@ -233,7 +233,7 @@
 "id":"2999547",
 "name":"Gary Harris",
 "season":2021,
-"similarity":41,
+"similarity":45,
 "seasons":[
 {
 "season":2020,
@@ -265,7 +265,7 @@
 "id":"4593041",
 "name":"David Roddy",
 "season":2024,
-"similarity":39,
+"similarity":43,
 "seasons":[
 {
 "season":2023,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
+"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
-"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
+"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
+"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"3913174",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0007,
-"any":0.0007
+"team_1":0.0009,
+"any":0.0009
 },
 "mip":0.0
 },
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":57,
+"ts":58,
 "usage100":31,
 "ft_pct":29,
 "fg3a_rate":92,
@@ -120,7 +120,7 @@
 "dreb100":10,
 "oreb100":31,
 "blk100":0,
-"stl100":12
+"stl100":13
 },
 "team_name":"Suns",
 "team_color":"#1D1160",
@@ -185,7 +185,7 @@
 "id":"2528794",
 "name":"Joe Harris",
 "season":2023,
-"similarity":69,
+"similarity":72,
 "seasons":[
 {
 "season":2022,
@@ -205,7 +205,7 @@
 "id":"2990969",
 "name":"Georges Niang",
 "season":2023,
-"similarity":67,
+"similarity":69,
 "seasons":[
 {
 "season":2022,
@@ -233,7 +233,7 @@
 "id":"2528779",
 "name":"Reggie Bullock Jr.",
 "season":2022,
-"similarity":57,
+"similarity":60,
 "seasons":[
 {
 "season":2021,
@@ -257,7 +257,7 @@
 "id":"2581190",
 "name":"Josh Richardson",
 "season":2024,
-"similarity":56,
+"similarity":59,
 "seasons":[
 {
 "season":2023,
@@ -277,7 +277,7 @@
 "id":"3157465",
 "name":"Duncan Robinson",
 "season":2025,
-"similarity":55,
+"similarity":58,
 "seasons":[
 {
 "season":2024,
@@ -301,7 +301,7 @@
 "id":"2528353",
 "name":"Tony Snell",
 "season":2020,
-"similarity":52,
+"similarity":56,
 "seasons":[
 {
 "season":2019,

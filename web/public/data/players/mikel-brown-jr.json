@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
+"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
-"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
+"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
+"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"5101761",
@@ -58,12 +58,12 @@
 "impact_season":-1.6,
 "war":0.2,
 "proj_war":[
--1.9,
+-1.8,
 0.4,
-2.9
+3.0
 ],
 "proj_gp":[
-48,
+49,
 68,
 77
 ],
@@ -73,32 +73,32 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.5996,
+"p65":0.6026,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0003,
-"team_3":0.0013,
-"any":0.0016
+"team_2":0.0006,
+"team_3":0.0012,
+"any":0.0018
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0015,
-"team_2":0.0017,
-"any":0.0032
+"team_1":0.0014,
+"team_2":0.0023,
+"any":0.0037
 },
-"roy":0.0264,
+"roy":0.0283,
 "all_rookie":{
-"team_1":0.3564,
-"team_2":0.3814,
-"any":0.7378
+"team_1":0.3698,
+"team_2":0.3784,
+"any":0.7482
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0066,
-"any":0.0066
+"team_1":0.0075,
+"any":0.0075
 },
 "mip":0.0
 },
@@ -110,17 +110,17 @@
 "rookie":true,
 "returning":false,
 "percentiles":{
-"ts":35,
+"ts":36,
 "usage100":85,
 "ft_pct":66,
-"fg3a_rate":68,
+"fg3a_rate":69,
 "fta_rate":38,
 "ast100":79,
 "tov100":87,
 "dreb100":17,
 "oreb100":1,
 "blk100":1,
-"stl100":44
+"stl100":45
 },
 "team_name":"Nets",
 "team_color":"#000000",
@@ -130,7 +130,7 @@
 "id":"4433627",
 "name":"Keyonte George",
 "season":2025,
-"similarity":53,
+"similarity":57,
 "seasons":[
 {
 "season":2024,
@@ -154,7 +154,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2016,
-"similarity":50,
+"similarity":53,
 "seasons":[
 {
 "season":2015,
@@ -182,7 +182,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2022,
-"similarity":48,
+"similarity":52,
 "seasons":[
 {
 "season":2021,
@@ -210,7 +210,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2018,
-"similarity":45,
+"similarity":49,
 "seasons":[
 {
 "season":2017,
@@ -238,7 +238,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2021,
-"similarity":40,
+"similarity":44,
 "seasons":[
 {
 "season":2020,
@@ -270,7 +270,7 @@
 "id":"4437244",
 "name":"Jalen Green",
 "season":2024,
-"similarity":40,
+"similarity":44,
 "seasons":[
 {
 "season":2023,

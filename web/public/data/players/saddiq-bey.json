@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
+"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
-"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
+"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
+"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"4397136",
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8464,
+"p65":0.8458,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0003,
-"team_3":0.0015,
-"any":0.0019
+"team_1":0.0002,
+"team_2":0.0007,
+"team_3":0.0013,
+"any":0.0022
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0018,
-"team_2":0.0034,
-"any":0.0052
+"team_1":0.0024,
+"team_2":0.0036,
+"any":0.006
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.1513,
+"smoy":0.1491,
 "all_star":{
-"team_1":0.0164,
-"any":0.0164
+"team_1":0.0155,
+"any":0.0155
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":2.1,
 "team_drtg":115.1,
@@ -114,7 +114,7 @@
 "usage100":63,
 "ft_pct":76,
 "fg3a_rate":60,
-"fta_rate":49,
+"fta_rate":48,
 "ast100":41,
 "tov100":7,
 "dreb100":44,
@@ -161,7 +161,7 @@
 "id":"6466",
 "name":"Chandler Parsons",
 "season":2015,
-"similarity":62,
+"similarity":65,
 "seasons":[
 {
 "season":2015,
@@ -189,7 +189,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2024,
-"similarity":58,
+"similarity":62,
 "seasons":[
 {
 "season":2023,
@@ -217,7 +217,7 @@
 "id":"3428",
 "name":"Danilo Gallinari",
 "season":2015,
-"similarity":54,
+"similarity":57,
 "seasons":[
 {
 "season":2015,
@@ -245,7 +245,7 @@
 "id":"2778",
 "name":"CJ Miles",
 "season":2015,
-"similarity":53,
+"similarity":56,
 "seasons":[
 {
 "season":2015,
@@ -273,7 +273,7 @@
 "id":"6619",
 "name":"Terrence Ross",
 "season":2019,
-"similarity":51,
+"similarity":54,
 "seasons":[
 {
 "season":2018,
@@ -305,7 +305,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2019,
-"similarity":47,
+"similarity":51,
 "seasons":[
 {
 "season":2018,

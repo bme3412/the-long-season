@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
+"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
-"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
+"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
+"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"5142718",
@@ -58,12 +58,12 @@
 "impact_season":-3.5,
 "war":-0.4,
 "proj_war":[
--3.5,
--0.8,
+-3.4,
+-0.9,
 1.5
 ],
 "proj_gp":[
-49,
+51,
 69,
 77
 ],
@@ -73,32 +73,32 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.6816,
+"p65":0.6844,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0001,
-"team_3":0.0014,
-"any":0.0016
+"team_1":0.0,
+"team_2":0.0008,
+"team_3":0.0011,
+"any":0.0019
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0051,
-"team_2":0.0095,
-"any":0.0146
+"team_1":0.0053,
+"team_2":0.0096,
+"any":0.0149
 },
-"roy":0.0695,
+"roy":0.0694,
 "all_rookie":{
-"team_1":0.5053,
-"team_2":0.3571,
-"any":0.8624
+"team_1":0.5231,
+"team_2":0.3544,
+"any":0.8775
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0148,
-"any":0.0148
+"team_1":0.0126,
+"any":0.0126
 },
 "mip":0.0
 },
@@ -111,16 +111,16 @@
 "returning":false,
 "percentiles":{
 "ts":15,
-"usage100":79,
-"ft_pct":47,
+"usage100":80,
+"ft_pct":46,
 "fg3a_rate":18,
 "fta_rate":79,
-"ast100":52,
+"ast100":53,
 "tov100":74,
 "dreb100":77,
 "oreb100":55,
 "blk100":44,
-"stl100":34
+"stl100":35
 },
 "team_name":"Wizards",
 "team_color":"#002B5C",
@@ -130,7 +130,7 @@
 "id":"3913176",
 "name":"Brandon Ingram",
 "season":2018,
-"similarity":51,
+"similarity":55,
 "seasons":[
 {
 "season":2017,
@@ -162,7 +162,7 @@
 "id":"4395625",
 "name":"RJ Barrett",
 "season":2020,
-"similarity":46,
+"similarity":50,
 "seasons":[
 {
 "season":2020,
@@ -190,7 +190,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2015,
-"similarity":45,
+"similarity":49,
 "seasons":[
 {
 "season":2015,
@@ -218,7 +218,7 @@
 "id":"4432573",
 "name":"Paolo Banchero",
 "season":2023,
-"similarity":44,
+"similarity":48,
 "seasons":[
 {
 "season":2023,
@@ -246,7 +246,7 @@
 "id":"4610139",
 "name":"Jeremy Sochan",
 "season":2023,
-"similarity":39,
+"similarity":43,
 "seasons":[
 {
 "season":2023,
@@ -270,7 +270,7 @@
 "id":"4066297",
 "name":"Josh Jackson",
 "season":2018,
-"similarity":38,
+"similarity":42,
 "seasons":[
 {
 "season":2018,

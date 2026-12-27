@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
+"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
-"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
+"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
+"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"4431823",
@@ -63,9 +63,9 @@
 3.5
 ],
 "proj_gp":[
-33,
+32,
 52,
-68
+67
 ],
 "proj_ppg":6.6,
 "min":378,
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0013,
-"any":0.0013
+"team_1":0.0007,
+"any":0.0007
 },
 "mip":0.0
 },
@@ -113,7 +113,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":36,
+"ts":37,
 "usage100":28,
 "ft_pct":47,
 "fg3a_rate":98,
@@ -164,7 +164,7 @@
 "id":"4066757",
 "name":"Sam Merrill",
 "season":2025,
-"similarity":55,
+"similarity":59,
 "seasons":[
 {
 "season":2024,
@@ -188,7 +188,7 @@
 "id":"4397020",
 "name":"Luguentz Dort",
 "season":2025,
-"similarity":41,
+"similarity":45,
 "seasons":[
 {
 "season":2024,
@@ -212,7 +212,7 @@
 "id":"3907822",
 "name":"Malik Beasley",
 "season":2022,
-"similarity":31,
+"similarity":35,
 "seasons":[
 {
 "season":2021,
@@ -240,7 +240,7 @@
 "id":"3135045",
 "name":"Grayson Allen",
 "season":2022,
-"similarity":30,
+"similarity":34,
 "seasons":[
 {
 "season":2021,
@@ -272,7 +272,7 @@
 "id":"4395702",
 "name":"Isaiah Joe",
 "season":2025,
-"similarity":30,
+"similarity":33,
 "seasons":[
 {
 "season":2024,
@@ -296,7 +296,7 @@
 "id":"4277843",
 "name":"Gary Trent Jr.",
 "season":2025,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2024,

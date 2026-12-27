@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
+"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
-"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
+"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
+"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"4395702",
@@ -60,7 +60,7 @@
 "proj_war":[
 2.1,
 4.7,
-8.0
+7.9
 ],
 "proj_gp":[
 35,
@@ -73,7 +73,7 @@
 "max_gp":68,
 "can_miss":3,
 "ineligible_65":false,
-"p65":0.0005,
+"p65":0.0003,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -111,14 +111,14 @@
 "returning":true,
 "percentiles":{
 "ts":74,
-"usage100":70,
-"ft_pct":77,
-"fg3a_rate":91,
+"usage100":71,
+"ft_pct":78,
+"fg3a_rate":92,
 "fta_rate":43,
 "ast100":66,
-"tov100":32,
+"tov100":33,
 "dreb100":9,
-"oreb100":4,
+"oreb100":3,
 "blk100":21,
 "stl100":82
 },
@@ -167,7 +167,7 @@
 "id":"3934673",
 "name":"Donte DiVincenzo",
 "season":2024,
-"similarity":56,
+"similarity":60,
 "seasons":[
 {
 "season":2023,
@@ -195,7 +195,7 @@
 "id":"4032",
 "name":"Wesley Matthews",
 "season":2015,
-"similarity":48,
+"similarity":51,
 "seasons":[
 {
 "season":2015,
@@ -223,7 +223,7 @@
 "id":"3135045",
 "name":"Grayson Allen",
 "season":2026,
-"similarity":44,
+"similarity":48,
 "seasons":[
 {
 "season":2025,
@@ -243,7 +243,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2021,
-"similarity":40,
+"similarity":43,
 "seasons":[
 {
 "season":2020,
@@ -275,7 +275,7 @@
 "id":"4395724",
 "name":"Immanuel Quickley",
 "season":2026,
-"similarity":31,
+"similarity":35,
 "seasons":[
 {
 "season":2025,
@@ -295,7 +295,7 @@
 "id":"4397688",
 "name":"Trey Murphy III",
 "season":2026,
-"similarity":28,
+"similarity":32,
 "seasons":[
 {
 "season":2025,

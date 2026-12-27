@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
+"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
-"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
+"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
+"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"4888725",
@@ -58,7 +58,7 @@
 "impact_season":0.9,
 "war":0.5,
 "proj_war":[
--0.4,
+-0.5,
 1.2,
 3.1
 ],
@@ -113,7 +113,7 @@
 "ts":54,
 "usage100":2,
 "ft_pct":1,
-"fg3a_rate":46,
+"fg3a_rate":47,
 "fta_rate":36,
 "ast100":26,
 "tov100":5,
@@ -143,7 +143,7 @@
 "id":"2530596",
 "name":"Andre Roberson",
 "season":2016,
-"similarity":61,
+"similarity":64,
 "seasons":[
 {
 "season":2015,
@@ -171,7 +171,7 @@
 "id":"4683689",
 "name":"Jordan Walsh",
 "season":2026,
-"similarity":59,
+"similarity":62,
 "seasons":[
 {
 "season":2025,
@@ -191,7 +191,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2020,
-"similarity":49,
+"similarity":53,
 "seasons":[
 {
 "season":2019,
@@ -223,7 +223,7 @@
 "id":"4432907",
 "name":"Justin Champagnie",
 "season":2026,
-"similarity":48,
+"similarity":52,
 "seasons":[
 {
 "season":2025,
@@ -243,7 +243,7 @@
 "id":"3134932",
 "name":"John Konchar",
 "season":2022,
-"similarity":48,
+"similarity":52,
 "seasons":[
 {
 "season":2021,
@@ -275,7 +275,7 @@
 "id":"4701230",
 "name":"Jalen Johnson",
 "season":2023,
-"similarity":43,
+"similarity":47,
 "seasons":[
 {
 "season":2022,

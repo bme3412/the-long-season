@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
+"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
-"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
+"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
+"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"4602025",
@@ -58,8 +58,8 @@
 "impact_season":-2.4,
 "war":0.1,
 "proj_war":[
--1.2,
-0.1,
+-1.1,
+0.2,
 1.5
 ],
 "proj_gp":[
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0004,
-"any":0.0004
+"team_1":0.0003,
+"any":0.0003
 },
 "mip":0.0
 },
@@ -113,14 +113,14 @@
 "ts":3,
 "usage100":10,
 "ft_pct":16,
-"fg3a_rate":85,
+"fg3a_rate":86,
 "fta_rate":24,
 "ast100":60,
-"tov100":32,
+"tov100":33,
 "dreb100":50,
-"oreb100":28,
+"oreb100":27,
 "blk100":1,
-"stl100":34
+"stl100":35
 },
 "team_name":"Hornets",
 "team_color":"#1D1160",
@@ -137,7 +137,7 @@
 "id":"3893019",
 "name":"Timothe Luwawu-Cabarrot",
 "season":2021,
-"similarity":45,
+"similarity":49,
 "seasons":[
 {
 "season":2020,
@@ -157,7 +157,7 @@
 "id":"2594816",
 "name":"P.J. Hairston",
 "season":2016,
-"similarity":38,
+"similarity":42,
 "seasons":[
 {
 "season":2015,
@@ -173,7 +173,7 @@
 "id":"2578185",
 "name":"Dorian Finney-Smith",
 "season":2017,
-"similarity":35,
+"similarity":38,
 "seasons":[
 {
 "season":2017,
@@ -201,7 +201,7 @@
 "id":"2488826",
 "name":"Rodney McGruder",
 "season":2017,
-"similarity":34,
+"similarity":38,
 "seasons":[
 {
 "season":2017,
@@ -229,7 +229,7 @@
 "id":"3929325",
 "name":"Furkan Korkmaz",
 "season":2022,
-"similarity":34,
+"similarity":38,
 "seasons":[
 {
 "season":2021,
@@ -253,7 +253,7 @@
 "id":"3893016",
 "name":"Cedi Osman",
 "season":2021,
-"similarity":32,
+"similarity":36,
 "seasons":[
 {
 "season":2020,

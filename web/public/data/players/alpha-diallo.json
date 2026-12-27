@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
+"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
-"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
+"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
+"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"4065813",
@@ -65,7 +65,7 @@
 "proj_gp":[
 11,
 26,
-52
+51
 ],
 "proj_ppg":1.9,
 "min":75,
@@ -91,9 +91,9 @@
 },
 "roy":0.0,
 "all_rookie":{
-"team_1":0.0001,
+"team_1":0.0,
 "team_2":0.0003,
-"any":0.0004
+"any":0.0003
 },
 "smoy":0.0,
 "all_star":{
@@ -119,7 +119,7 @@
 "tov100":67,
 "dreb100":48,
 "oreb100":24,
-"blk100":89,
+"blk100":88,
 "stl100":28
 },
 "team_name":"Nuggets",

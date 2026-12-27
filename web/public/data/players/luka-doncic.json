@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
+"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
-"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
+"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
+"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"3945274",
@@ -58,12 +58,12 @@
 "impact_season":6.0,
 "war":4.5,
 "proj_war":[
-7.6,
+7.7,
 11.5,
 15.4
 ],
 "proj_gp":[
-47,
+48,
 67,
 75
 ],
@@ -73,24 +73,24 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.6107,
+"p65":0.6085,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2026-12-27"
 },
 "awards":{
-"mvp":0.142,
+"mvp":0.1386,
 "all_nba":{
-"team_1":0.5905,
-"team_2":0.02,
+"team_1":0.591,
+"team_2":0.0173,
 "team_3":0.0002,
-"any":0.6107
+"any":0.6085
 },
-"dpoy":0.0003,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0339,
-"team_2":0.0609,
-"any":0.0948
+"team_1":0.0347,
+"team_2":0.0587,
+"any":0.0934
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.9985,
-"any":0.9985
+"team_1":0.9974,
+"any":0.9974
 },
-"mip":0.0149
+"mip":0.0136
 },
 "stocks100":3.0,
 "team_drtg":111.8,
@@ -115,13 +115,13 @@
 "percentiles":{
 "ts":73,
 "usage100":100,
-"ft_pct":75,
-"fg3a_rate":63,
+"ft_pct":76,
+"fg3a_rate":64,
 "fta_rate":80,
 "ast100":93,
 "tov100":99,
 "dreb100":77,
-"oreb100":4,
+"oreb100":3,
 "blk100":44,
 "stl100":84
 },
@@ -182,7 +182,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2019,
-"similarity":46,
+"similarity":50,
 "seasons":[
 {
 "season":2018,
@@ -214,7 +214,7 @@
 "id":"1966",
 "name":"LeBron James",
 "season":2015,
-"similarity":6,
+"similarity":8,
 "seasons":[
 {
 "season":2015,
@@ -242,7 +242,7 @@
 "id":"3468",
 "name":"Russell Westbrook",
 "season":2017,
-"similarity":4,
+"similarity":6,
 "seasons":[
 {
 "season":2016,
@@ -274,7 +274,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2016,
-"similarity":2,
+"similarity":3,
 "seasons":[
 {
 "season":2015,
@@ -302,7 +302,7 @@
 "id":"6450",
 "name":"Kawhi Leonard",
 "season":2020,
-"similarity":2,
+"similarity":3,
 "seasons":[
 {
 "season":2019,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
+"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
-"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
+"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
+"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"4066648",
@@ -63,7 +63,7 @@
 4.2
 ],
 "proj_gp":[
-49,
+48,
 69,
 77
 ],
@@ -73,23 +73,23 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.6317,
+"p65":0.6247,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2026-12-27"
 },
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0003,
-"team_2":0.0029,
-"team_3":0.0057,
-"any":0.0089
+"team_1":0.0005,
+"team_2":0.0028,
+"team_3":0.0071,
+"any":0.0104
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0019,
-"team_2":0.0041,
+"team_1":0.003,
+"team_2":0.003,
 "any":0.006
 },
 "roy":0.0,
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.025,
-"any":0.025
+"team_1":0.0268,
+"any":0.0268
 },
-"mip":0.0017
+"mip":0.0015
 },
 "stocks100":1.8,
 "team_drtg":113.2,
@@ -113,17 +113,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":41,
+"ts":42,
 "usage100":60,
 "ft_pct":24,
-"fg3a_rate":51,
+"fg3a_rate":52,
 "fta_rate":25,
 "ast100":14,
-"tov100":24,
+"tov100":25,
 "dreb100":80,
 "oreb100":31,
 "blk100":21,
-"stl100":34
+"stl100":35
 },
 "team_name":"Nuggets",
 "team_color":"#0E2240",
@@ -176,7 +176,7 @@
 "id":"6462",
 "name":"Marcus Morris Sr.",
 "season":2019,
-"similarity":79,
+"similarity":81,
 "seasons":[
 {
 "season":2018,
@@ -208,7 +208,7 @@
 "id":"2767",
 "name":"Ersan Ilyasova",
 "season":2017,
-"similarity":68,
+"similarity":71,
 "seasons":[
 {
 "season":2016,
@@ -240,7 +240,7 @@
 "id":"3194",
 "name":"Wilson Chandler",
 "season":2017,
-"similarity":66,
+"similarity":69,
 "seasons":[
 {
 "season":2017,
@@ -264,7 +264,7 @@
 "id":"3554",
 "name":"Omri Casspi",
 "season":2016,
-"similarity":64,
+"similarity":67,
 "seasons":[
 {
 "season":2015,
@@ -292,7 +292,7 @@
 "id":"6622",
 "name":"Mike Scott",
 "season":2016,
-"similarity":59,
+"similarity":62,
 "seasons":[
 {
 "season":2015,
@@ -324,7 +324,7 @@
 "id":"2595209",
 "name":"Damion Lee",
 "season":2022,
-"similarity":56,
+"similarity":60,
 "seasons":[
 {
 "season":2021,

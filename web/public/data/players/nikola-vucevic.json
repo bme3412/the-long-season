@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
+"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
-"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
+"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
+"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"6478",
@@ -58,14 +58,14 @@
 "impact_season":1.6,
 "war":0.9,
 "proj_war":[
-0.7,
+0.8,
 2.1,
-4.1
+4.0
 ],
 "proj_gp":[
-47,
+48,
 66,
-77
+78
 ],
 "proj_ppg":6.0,
 "min":417,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0024,
-"any":0.0024
+"team_1":0.0025,
+"any":0.0025
 },
 "mip":0.0
 },
@@ -112,7 +112,7 @@
 "percentiles":{
 "ts":8,
 "usage100":34,
-"ft_pct":61,
+"ft_pct":60,
 "fg3a_rate":49,
 "fta_rate":21,
 "ast100":55,
@@ -203,7 +203,7 @@
 "id":"3213",
 "name":"Al Horford",
 "season":2020,
-"similarity":21,
+"similarity":25,
 "seasons":[
 {
 "season":2019,
@@ -235,7 +235,7 @@
 "id":"3005",
 "name":"Rudy Gay",
 "season":2022,
-"similarity":20,
+"similarity":24,
 "seasons":[
 {
 "season":2021,
@@ -255,7 +255,7 @@
 "id":"3449",
 "name":"Kevin Love",
 "season":2023,
-"similarity":19,
+"similarity":22,
 "seasons":[
 {
 "season":2022,
@@ -283,7 +283,7 @@
 "id":"3206",
 "name":"Marc Gasol",
 "season":2020,
-"similarity":16,
+"similarity":20,
 "seasons":[
 {
 "season":2019,
@@ -303,7 +303,7 @@
 "id":"609",
 "name":"Dirk Nowitzki",
 "season":2017,
-"similarity":15,
+"similarity":18,
 "seasons":[
 {
 "season":2016,
@@ -327,7 +327,7 @@
 "id":"1767",
 "name":"Rasual Butler",
 "season":2015,
-"similarity":11,
+"similarity":13,
 "seasons":[
 {
 "season":2015,

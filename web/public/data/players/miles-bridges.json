@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
+"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
-"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
+"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
+"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"4066383",
@@ -58,7 +58,7 @@
 "impact_season":3.4,
 "war":2.5,
 "proj_war":[
-3.4,
+3.5,
 6.0,
 9.0
 ],
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8587,
+"p65":0.8624,
 "injury":null,
 "awards":{
-"mvp":0.0005,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.0028,
-"team_2":0.014,
-"team_3":0.0282,
-"any":0.045
+"team_1":0.0016,
+"team_2":0.011,
+"team_3":0.0292,
+"any":0.0418
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0054,
-"team_2":0.0094,
-"any":0.0148
+"team_1":0.005,
+"team_2":0.0109,
+"any":0.0159
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1127,
-"any":0.1127
+"team_1":0.117,
+"any":0.117
 },
-"mip":0.0007
+"mip":0.0005
 },
 "stocks100":2.3,
 "team_drtg":114.6,
@@ -112,10 +112,10 @@
 "percentiles":{
 "ts":65,
 "usage100":58,
-"ft_pct":72,
+"ft_pct":71,
 "fg3a_rate":41,
 "fta_rate":39,
-"ast100":50,
+"ast100":51,
 "tov100":16,
 "dreb100":80,
 "oreb100":52,
@@ -173,7 +173,7 @@
 "id":"4278580",
 "name":"Sandro Mamukelashvili",
 "season":2026,
-"similarity":54,
+"similarity":58,
 "seasons":[
 {
 "season":2025,
@@ -193,7 +193,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2021,
-"similarity":52,
+"similarity":56,
 "seasons":[
 {
 "season":2020,
@@ -225,7 +225,7 @@
 "id":"2767",
 "name":"Ersan Ilyasova",
 "season":2015,
-"similarity":46,
+"similarity":50,
 "seasons":[
 {
 "season":2015,
@@ -253,7 +253,7 @@
 "id":"2580365",
 "name":"Larry Nance Jr.",
 "season":2020,
-"similarity":46,
+"similarity":49,
 "seasons":[
 {
 "season":2019,
@@ -285,7 +285,7 @@
 "id":"6440",
 "name":"Tobias Harris",
 "season":2021,
-"similarity":42,
+"similarity":46,
 "seasons":[
 {
 "season":2020,
@@ -317,7 +317,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2023,
-"similarity":42,
+"similarity":46,
 "seasons":[
 {
 "season":2022,

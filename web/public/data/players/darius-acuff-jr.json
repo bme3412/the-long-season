@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
+"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
-"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
+"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
+"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"5142620",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 61,
-77,
+78,
 82
 ],
 "proj_ppg":24.7,
@@ -73,32 +73,32 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8596,
+"p65":0.8585,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0004,
+"team_1":0.0002,
 "team_2":0.0028,
-"team_3":0.0077,
-"any":0.0109
+"team_3":0.0061,
+"any":0.0091
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0034,
-"team_2":0.0072,
-"any":0.0106
+"team_1":0.0032,
+"team_2":0.006,
+"any":0.0092
 },
-"roy":0.6237,
+"roy":0.6234,
 "all_rookie":{
-"team_1":0.96,
-"team_2":0.0387,
+"team_1":0.9588,
+"team_2":0.0399,
 "any":0.9987
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.077,
-"any":0.077
+"team_1":0.072,
+"any":0.072
 },
 "mip":0.0
 },
@@ -112,7 +112,7 @@
 "percentiles":{
 "ts":7,
 "usage100":97,
-"ft_pct":73,
+"ft_pct":74,
 "fg3a_rate":33,
 "fta_rate":28,
 "ast100":91,
@@ -120,7 +120,7 @@
 "dreb100":21,
 "oreb100":1,
 "blk100":21,
-"stl100":12
+"stl100":13
 },
 "team_name":"Kings",
 "team_color":"#5A2D81",
@@ -130,7 +130,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2018,
-"similarity":39,
+"similarity":43,
 "seasons":[
 {
 "season":2017,
@@ -162,7 +162,7 @@
 "id":"4432809",
 "name":"Cole Anthony",
 "season":2022,
-"similarity":36,
+"similarity":40,
 "seasons":[
 {
 "season":2021,
@@ -194,7 +194,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2017,
-"similarity":30,
+"similarity":34,
 "seasons":[
 {
 "season":2016,
@@ -226,7 +226,7 @@
 "id":"4432166",
 "name":"Cade Cunningham",
 "season":2024,
-"similarity":27,
+"similarity":31,
 "seasons":[
 {
 "season":2023,
@@ -254,7 +254,7 @@
 "id":"4433627",
 "name":"Keyonte George",
 "season":2025,
-"similarity":26,
+"similarity":30,
 "seasons":[
 {
 "season":2024,
@@ -278,7 +278,7 @@
 "id":"4396907",
 "name":"Darius Garland",
 "season":2021,
-"similarity":26,
+"similarity":30,
 "seasons":[
 {
 "season":2020,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
+"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
-"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
+"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
+"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"3062679",
@@ -63,7 +63,7 @@
 6.5
 ],
 "proj_gp":[
-48,
+49,
 68,
 76
 ],
@@ -73,21 +73,21 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.6376,
+"p65":0.6417,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0009,
-"team_3":0.002,
-"any":0.003
+"team_1":0.0,
+"team_2":0.001,
+"team_3":0.0019,
+"any":0.0029
 },
-"dpoy":0.0004,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0135,
-"team_2":0.0263,
-"any":0.0398
+"team_1":0.0155,
+"team_2":0.0247,
+"any":0.0402
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0169,
-"any":0.0169
+"team_1":0.0137,
+"any":0.0137
 },
 "mip":0.0
 },
@@ -115,7 +115,7 @@
 "ft_pct":11,
 "fg3a_rate":75,
 "fta_rate":17,
-"ast100":79,
+"ast100":80,
 "tov100":39,
 "dreb100":85,
 "oreb100":20,
@@ -185,7 +185,7 @@
 "id":"3964",
 "name":"Patrick Beverley",
 "season":2020,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2019,
@@ -217,7 +217,7 @@
 "id":"2386",
 "name":"Andre Iguodala",
 "season":2016,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2015,
@@ -249,7 +249,7 @@
 "id":"2426",
 "name":"Trevor Ariza",
 "season":2019,
-"similarity":27,
+"similarity":31,
 "seasons":[
 {
 "season":2018,
@@ -277,7 +277,7 @@
 "id":"3033",
 "name":"P.J. Tucker",
 "season":2016,
-"similarity":25,
+"similarity":29,
 "seasons":[
 {
 "season":2015,
@@ -309,7 +309,7 @@
 "id":"3138161",
 "name":"Cody Martin",
 "season":2025,
-"similarity":24,
+"similarity":28,
 "seasons":[
 {
 "season":2024,
@@ -329,7 +329,7 @@
 "id":"4023",
 "name":"Garrett Temple",
 "season":2017,
-"similarity":23,
+"similarity":27,
 "seasons":[
 {
 "season":2016,

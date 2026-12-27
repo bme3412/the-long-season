@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
+"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
-"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
+"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
+"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"4066436",
@@ -63,7 +63,7 @@
 3.9
 ],
 "proj_gp":[
-39,
+40,
 63,
 73
 ],
@@ -73,7 +73,7 @@
 "max_gp":72,
 "can_miss":7,
 "ineligible_65":false,
-"p65":0.0204,
+"p65":0.021,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-28"
@@ -88,9 +88,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0001,
-"team_2":0.0008,
-"any":0.0009
+"team_1":0.0002,
+"team_2":0.0004,
+"any":0.0006
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0001,
 "all_star":{
-"team_1":0.0033,
-"any":0.0033
+"team_1":0.004,
+"any":0.004
 },
 "mip":0.0
 },
@@ -113,7 +113,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":36,
+"ts":37,
 "usage100":62,
 "ft_pct":71,
 "fg3a_rate":86,
@@ -182,7 +182,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2026,
-"similarity":23,
+"similarity":27,
 "seasons":[
 {
 "season":2025,
@@ -202,7 +202,7 @@
 "id":"2990992",
 "name":"Marcus Smart",
 "season":2022,
-"similarity":22,
+"similarity":25,
 "seasons":[
 {
 "season":2021,
@@ -234,7 +234,7 @@
 "id":"6637",
 "name":"Kent Bazemore",
 "season":2018,
-"similarity":21,
+"similarity":25,
 "seasons":[
 {
 "season":2017,
@@ -266,7 +266,7 @@
 "id":"2991350",
 "name":"Alex Caruso",
 "season":2024,
-"similarity":18,
+"similarity":21,
 "seasons":[
 {
 "season":2023,
@@ -294,7 +294,7 @@
 "id":"4277869",
 "name":"Jose Alvarado",
 "season":2025,
-"similarity":17,
+"similarity":20,
 "seasons":[
 {
 "season":2024,
@@ -318,7 +318,7 @@
 "id":"4066421",
 "name":"Lonzo Ball",
 "season":2022,
-"similarity":15,
+"similarity":19,
 "seasons":[
 {
 "season":2021,

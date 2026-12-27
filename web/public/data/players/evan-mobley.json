@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
+"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
-"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
+"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
+"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"4432158",
@@ -63,7 +63,7 @@
 6.9
 ],
 "proj_gp":[
-37,
+36,
 60,
 70
 ],
@@ -73,21 +73,21 @@
 "max_gp":71,
 "can_miss":6,
 "ineligible_65":false,
-"p65":0.3259,
+"p65":0.3154,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.0007,
-"team_2":0.0031,
-"team_3":0.0083,
-"any":0.0121
+"team_1":0.0004,
+"team_2":0.0036,
+"team_3":0.0093,
+"any":0.0133
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0047,
-"team_2":0.0075,
-"any":0.0122
+"team_1":0.0036,
+"team_2":0.0074,
+"any":0.011
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0398,
-"any":0.0398
+"team_1":0.037,
+"any":0.037
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":2.0,
 "team_drtg":115.9,
@@ -118,7 +118,7 @@
 "ast100":57,
 "tov100":39,
 "dreb100":83,
-"oreb100":71,
+"oreb100":72,
 "blk100":73,
 "stl100":3
 },
@@ -161,7 +161,7 @@
 "id":"4277847",
 "name":"Wendell Carter Jr.",
 "season":2023,
-"similarity":57,
+"similarity":60,
 "seasons":[
 {
 "season":2022,
@@ -193,7 +193,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2022,
-"similarity":49,
+"similarity":53,
 "seasons":[
 {
 "season":2021,
@@ -221,7 +221,7 @@
 "id":"4278355",
 "name":"Obi Toppin",
 "season":2022,
-"similarity":45,
+"similarity":49,
 "seasons":[
 {
 "season":2021,
@@ -253,7 +253,7 @@
 "id":"3908845",
 "name":"John Collins",
 "season":2022,
-"similarity":43,
+"similarity":46,
 "seasons":[
 {
 "season":2021,
@@ -285,7 +285,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2023,
-"similarity":38,
+"similarity":42,
 "seasons":[
 {
 "season":2022,
@@ -309,7 +309,7 @@
 },
 {
 "season":2027,
-"war":-0.1
+"war":-0.2
 }
 ]
 },
@@ -317,7 +317,7 @@
 "id":"3149673",
 "name":"Pascal Siakam",
 "season":2019,
-"similarity":37,
+"similarity":41,
 "seasons":[
 {
 "season":2018,

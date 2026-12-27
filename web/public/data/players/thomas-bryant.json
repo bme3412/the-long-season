@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
+"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
-"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
+"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
+"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"3934723",
@@ -59,12 +59,12 @@
 "war":0.7,
 "proj_war":[
 0.6,
-1.6,
-3.1
+1.5,
+3.2
 ],
 "proj_gp":[
-33,
-54,
+34,
+53,
 69
 ],
 "proj_ppg":6.9,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0007,
-"any":0.0007
+"team_1":0.001,
+"any":0.001
 },
 "mip":0.0
 },
@@ -185,7 +185,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2026,
-"similarity":30,
+"similarity":34,
 "seasons":[
 {
 "season":2025,
@@ -197,7 +197,7 @@
 },
 {
 "season":2027,
-"war":-0.1
+"war":-0.2
 }
 ]
 },
@@ -205,7 +205,7 @@
 "id":"3428",
 "name":"Danilo Gallinari",
 "season":2021,
-"similarity":26,
+"similarity":29,
 "seasons":[
 {
 "season":2020,
@@ -229,7 +229,7 @@
 "id":"6459",
 "name":"Nikola Mirotic",
 "season":2019,
-"similarity":21,
+"similarity":25,
 "seasons":[
 {
 "season":2019,
@@ -241,7 +241,7 @@
 "id":"3449",
 "name":"Kevin Love",
 "season":2018,
-"similarity":15,
+"similarity":18,
 "seasons":[
 {
 "season":2017,
@@ -273,7 +273,7 @@
 "id":"2797",
 "name":"Marvin Williams",
 "season":2016,
-"similarity":13,
+"similarity":16,
 "seasons":[
 {
 "season":2015,
@@ -305,7 +305,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2017,
-"similarity":11,
+"similarity":13,
 "seasons":[
 {
 "season":2016,

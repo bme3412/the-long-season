@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
+"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
-"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
+"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
+"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"2580365",
@@ -63,7 +63,7 @@
 2.0
 ],
 "proj_gp":[
-48,
+49,
 66,
 78
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0002,
-"any":0.0002
+"team_1":0.0001,
+"any":0.0001
 },
 "mip":0.0
 },
@@ -110,13 +110,13 @@
 "rookie":false,
 "returning":false,
 "percentiles":{
-"ts":91,
+"ts":92,
 "usage100":15,
 "ft_pct":33,
 "fg3a_rate":78,
 "fta_rate":38,
 "ast100":12,
-"tov100":24,
+"tov100":25,
 "dreb100":60,
 "oreb100":70,
 "blk100":52,
@@ -197,7 +197,7 @@
 "id":"2426",
 "name":"Trevor Ariza",
 "season":2020,
-"similarity":38,
+"similarity":42,
 "seasons":[
 {
 "season":2019,
@@ -221,7 +221,7 @@
 "id":"3416",
 "name":"Nicolas Batum",
 "season":2021,
-"similarity":28,
+"similarity":32,
 "seasons":[
 {
 "season":2020,
@@ -253,7 +253,7 @@
 "id":"3451",
 "name":"Luc Mbah a Moute",
 "season":2018,
-"similarity":25,
+"similarity":29,
 "seasons":[
 {
 "season":2017,
@@ -277,7 +277,7 @@
 "id":"3988",
 "name":"Danny Green",
 "season":2019,
-"similarity":19,
+"similarity":22,
 "seasons":[
 {
 "season":2018,
@@ -309,7 +309,7 @@
 "id":"2797",
 "name":"Marvin Williams",
 "season":2018,
-"similarity":18,
+"similarity":22,
 "seasons":[
 {
 "season":2017,
@@ -333,7 +333,7 @@
 "id":"3201",
 "name":"Jared Dudley",
 "season":2016,
-"similarity":18,
+"similarity":21,
 "seasons":[
 {
 "season":2015,

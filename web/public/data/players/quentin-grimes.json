@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
+"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
-"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
+"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
+"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"4397014",
@@ -63,7 +63,7 @@
 3.1
 ],
 "proj_gp":[
-51,
+52,
 71,
 79
 ],
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.7063,
+"p65":0.7174,
 "injury":null,
 "awards":{
-"mvp":0.0003,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0009,
-"team_2":0.002,
-"team_3":0.0043,
-"any":0.0072
+"team_1":0.0004,
+"team_2":0.0025,
+"team_3":0.005,
+"any":0.0079
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0034,
-"team_2":0.004,
-"any":0.0074
+"team_1":0.0042,
+"team_2":0.0047,
+"any":0.0089
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0369,
+"smoy":0.0352,
 "all_star":{
-"team_1":0.0195,
-"any":0.0195
+"team_1":0.0226,
+"any":0.0226
 },
-"mip":0.0004
+"mip":0.0002
 },
 "stocks100":1.5,
 "team_drtg":111.8,
@@ -112,15 +112,15 @@
 "percentiles":{
 "ts":79,
 "usage100":42,
-"ft_pct":47,
+"ft_pct":46,
 "fg3a_rate":70,
 "fta_rate":91,
 "ast100":58,
 "tov100":56,
 "dreb100":13,
-"oreb100":28,
+"oreb100":27,
 "blk100":21,
-"stl100":18
+"stl100":17
 },
 "team_name":"Lakers",
 "team_color":"#552583",
@@ -161,7 +161,7 @@
 "id":"4601025",
 "name":"Pelle Larsson",
 "season":2026,
-"similarity":48,
+"similarity":52,
 "seasons":[
 {
 "season":2025,
@@ -181,7 +181,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2022,
-"similarity":24,
+"similarity":28,
 "seasons":[
 {
 "season":2021,
@@ -213,7 +213,7 @@
 "id":"4396818",
 "name":"Jordan Miller",
 "season":2026,
-"similarity":23,
+"similarity":27,
 "seasons":[
 {
 "season":2025,
@@ -229,7 +229,7 @@
 "id":"4066457",
 "name":"Austin Reaves",
 "season":2024,
-"similarity":23,
+"similarity":27,
 "seasons":[
 {
 "season":2023,
@@ -257,7 +257,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2025,
-"similarity":22,
+"similarity":26,
 "seasons":[
 {
 "season":2024,
@@ -281,7 +281,7 @@
 "id":"4065732",
 "name":"De'Andre Hunter",
 "season":2024,
-"similarity":22,
+"similarity":26,
 "seasons":[
 {
 "season":2023,

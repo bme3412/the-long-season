@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
+"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
-"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
+"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
+"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"3112335",
@@ -63,7 +63,7 @@
 16.5
 ],
 "proj_gp":[
-61,
+60,
 77,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8581,
+"p65":0.8484,
 "injury":null,
 "awards":{
-"mvp":0.0375,
+"mvp":0.0374,
 "all_nba":{
-"team_1":0.5152,
-"team_2":0.2777,
-"team_3":0.0543,
-"any":0.8472
+"team_1":0.5116,
+"team_2":0.2739,
+"team_3":0.0525,
+"any":0.838
 },
-"dpoy":0.0002,
+"dpoy":0.0003,
 "all_def":{
-"team_1":0.0336,
-"team_2":0.0587,
-"any":0.0923
+"team_1":0.0338,
+"team_2":0.058,
+"any":0.0918
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.9035,
-"any":0.9035
+"team_1":0.9014,
+"any":0.9014
 },
 "mip":0.0
 },
@@ -114,7 +114,7 @@
 "usage100":87,
 "ft_pct":74,
 "fg3a_rate":16,
-"fta_rate":64,
+"fta_rate":63,
 "ast100":98,
 "tov100":93,
 "dreb100":94,
@@ -197,7 +197,7 @@
 "id":"1966",
 "name":"LeBron James",
 "season":2018,
-"similarity":40,
+"similarity":44,
 "seasons":[
 {
 "season":2017,
@@ -229,7 +229,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2021,
-"similarity":8,
+"similarity":10,
 "seasons":[
 {
 "season":2020,
@@ -261,7 +261,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2022,
-"similarity":8,
+"similarity":10,
 "seasons":[
 {
 "season":2021,
@@ -293,7 +293,7 @@
 "id":"3155942",
 "name":"Domantas Sabonis",
 "season":2024,
-"similarity":6,
+"similarity":8,
 "seasons":[
 {
 "season":2023,
@@ -321,7 +321,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2021,
-"similarity":5,
+"similarity":7,
 "seasons":[
 {
 "season":2020,
@@ -353,7 +353,7 @@
 "id":"4701230",
 "name":"Jalen Johnson",
 "season":2026,
-"similarity":5,
+"similarity":6,
 "seasons":[
 {
 "season":2025,

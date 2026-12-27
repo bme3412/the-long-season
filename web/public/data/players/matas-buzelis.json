@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
+"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
-"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
+"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
+"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"4711294",
@@ -67,27 +67,27 @@
 78,
 82
 ],
-"proj_ppg":15.4,
+"proj_ppg":15.5,
 "min":868,
 "games_left":51,
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8579,
+"p65":0.8623,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0003,
-"team_2":0.0014,
-"team_3":0.0021,
-"any":0.0038
+"team_1":0.0001,
+"team_2":0.0012,
+"team_3":0.0022,
+"any":0.0035
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0038,
-"team_2":0.0045,
-"any":0.0083
+"team_1":0.0027,
+"team_2":0.0052,
+"any":0.0079
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0107,
-"any":0.0107
+"team_1":0.0111,
+"any":0.0111
 },
 "mip":0.0004
 },
@@ -114,10 +114,10 @@
 "usage100":73,
 "ft_pct":91,
 "fg3a_rate":59,
-"fta_rate":72,
+"fta_rate":71,
 "ast100":32,
 "tov100":79,
-"dreb100":65,
+"dreb100":66,
 "oreb100":24,
 "blk100":86,
 "stl100":5
@@ -143,7 +143,7 @@
 "id":"5105550",
 "name":"GG Jackson",
 "season":2026,
-"similarity":57,
+"similarity":60,
 "seasons":[
 {
 "season":2025,
@@ -163,7 +163,7 @@
 "id":"4576087",
 "name":"Peyton Watson",
 "season":2026,
-"similarity":28,
+"similarity":32,
 "seasons":[
 {
 "season":2025,
@@ -183,7 +183,7 @@
 "id":"4433247",
 "name":"Jonathan Kuminga",
 "season":2023,
-"similarity":23,
+"similarity":27,
 "seasons":[
 {
 "season":2022,
@@ -215,7 +215,7 @@
 "id":"4683021",
 "name":"Deni Avdija",
 "season":2024,
-"similarity":20,
+"similarity":23,
 "seasons":[
 {
 "season":2023,
@@ -243,7 +243,7 @@
 "id":"4395625",
 "name":"RJ Barrett",
 "season":2024,
-"similarity":19,
+"similarity":23,
 "seasons":[
 {
 "season":2023,
@@ -271,7 +271,7 @@
 "id":"4712896",
 "name":"Noah Clowney",
 "season":2026,
-"similarity":19,
+"similarity":22,
 "seasons":[
 {
 "season":2025,

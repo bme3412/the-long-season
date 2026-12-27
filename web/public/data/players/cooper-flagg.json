@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
+"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
-"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
+"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
+"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"5041939",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 60,
-76,
+77,
 81
 ],
 "proj_ppg":28.7,
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8316,
+"p65":0.8351,
 "injury":null,
 "awards":{
-"mvp":0.0255,
+"mvp":0.0283,
 "all_nba":{
-"team_1":0.3235,
-"team_2":0.3424,
+"team_1":0.3283,
+"team_2":0.3351,
 "team_3":0.1169,
-"any":0.7828
+"any":0.7803
 },
-"dpoy":0.001,
+"dpoy":0.0008,
 "all_def":{
-"team_1":0.1494,
-"team_2":0.2009,
-"any":0.3503
+"team_1":0.1468,
+"team_2":0.1987,
+"any":0.3455
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.9419,
-"any":0.9419
+"team_1":0.9396,
+"any":0.9396
 },
-"mip":0.4332
+"mip":0.4263
 },
 "stocks100":4.2,
 "team_drtg":111.9,
@@ -137,7 +137,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2015,
-"similarity":12,
+"similarity":15,
 "seasons":[
 {
 "season":2015,
@@ -165,7 +165,7 @@
 "id":"3945274",
 "name":"Luka Doncic",
 "season":2023,
-"similarity":12,
+"similarity":15,
 "seasons":[
 {
 "season":2022,
@@ -197,7 +197,7 @@
 "id":"3032977",
 "name":"Giannis Antetokounmpo",
 "season":2017,
-"similarity":6,
+"similarity":8,
 "seasons":[
 {
 "season":2016,
@@ -229,7 +229,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2024,
-"similarity":3,
+"similarity":5,
 "seasons":[
 {
 "season":2023,
@@ -257,7 +257,7 @@
 "id":"4432166",
 "name":"Cade Cunningham",
 "season":2026,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2025,
@@ -277,7 +277,7 @@
 "id":"6450",
 "name":"Kawhi Leonard",
 "season":2017,
-"similarity":2,
+"similarity":3,
 "seasons":[
 {
 "season":2016,

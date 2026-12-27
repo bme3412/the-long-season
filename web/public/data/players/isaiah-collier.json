@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
+"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
-"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
+"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
+"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"4683766",
@@ -59,15 +59,15 @@
 "war":-0.2,
 "proj_war":[
 -1.6,
--0.3,
-0.7
+-0.4,
+0.6
 ],
 "proj_gp":[
 32,
 52,
-67
+68
 ],
-"proj_ppg":6.1,
+"proj_ppg":6.0,
 "min":320,
 "games_left":50,
 "max_gp":57,
@@ -111,7 +111,7 @@
 "returning":true,
 "percentiles":{
 "ts":45,
-"usage100":57,
+"usage100":58,
 "ft_pct":7,
 "fg3a_rate":16,
 "fta_rate":97,
@@ -143,7 +143,7 @@
 "id":"4279888",
 "name":"Ja Morant",
 "season":2021,
-"similarity":19,
+"similarity":22,
 "seasons":[
 {
 "season":2020,
@@ -175,7 +175,7 @@
 "id":"4845367",
 "name":"Stephon Castle",
 "season":2026,
-"similarity":10,
+"similarity":12,
 "seasons":[
 {
 "season":2025,
@@ -195,7 +195,7 @@
 "id":"4433218",
 "name":"Jaden Ivey",
 "season":2023,
-"similarity":7,
+"similarity":9,
 "seasons":[
 {
 "season":2023,
@@ -219,7 +219,7 @@
 "id":"4277905",
 "name":"Trae Young",
 "season":2019,
-"similarity":7,
+"similarity":9,
 "seasons":[
 {
 "season":2019,
@@ -247,7 +247,7 @@
 "id":"4433627",
 "name":"Keyonte George",
 "season":2025,
-"similarity":4,
+"similarity":6,
 "seasons":[
 {
 "season":2024,
@@ -271,7 +271,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2015,
-"similarity":4,
+"similarity":5,
 "seasons":[
 {
 "season":2015,

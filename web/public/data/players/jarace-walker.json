@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
+"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
-"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
+"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
+"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"5106060",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0,
-"any":0.0
+"team_1":0.0001,
+"any":0.0001
 },
 "mip":0.0
 },
@@ -113,14 +113,14 @@
 "ts":2,
 "usage100":44,
 "ft_pct":12,
-"fg3a_rate":63,
-"fta_rate":66,
-"ast100":52,
+"fg3a_rate":64,
+"fta_rate":65,
+"ast100":53,
 "tov100":60,
 "dreb100":89,
 "oreb100":66,
 "blk100":66,
-"stl100":21
+"stl100":22
 },
 "team_name":"Pacers",
 "team_color":"#002D62",
@@ -149,7 +149,7 @@
 "id":"4397166",
 "name":"CJ Elleby",
 "season":2022,
-"similarity":33,
+"similarity":36,
 "seasons":[
 {
 "season":2021,
@@ -165,7 +165,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2017,
-"similarity":29,
+"similarity":33,
 "seasons":[
 {
 "season":2016,
@@ -197,7 +197,7 @@
 "id":"4594326",
 "name":"Kris Murray",
 "season":2025,
-"similarity":25,
+"similarity":29,
 "seasons":[
 {
 "season":2024,
@@ -213,7 +213,7 @@
 },
 {
 "season":2027,
-"war":1.0
+"war":0.9
 }
 ]
 },
@@ -221,7 +221,7 @@
 "id":"4701234",
 "name":"Ricky Council IV",
 "season":2025,
-"similarity":24,
+"similarity":28,
 "seasons":[
 {
 "season":2024,
@@ -237,7 +237,7 @@
 "id":"5211176",
 "name":"Tidjane Salaun",
 "season":2025,
-"similarity":24,
+"similarity":28,
 "seasons":[
 {
 "season":2025,
@@ -257,7 +257,7 @@
 "id":"4066218",
 "name":"Grant Williams",
 "season":2020,
-"similarity":22,
+"similarity":25,
 "seasons":[
 {
 "season":2020,

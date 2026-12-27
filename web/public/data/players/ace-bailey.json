@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
+"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
-"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
+"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
+"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"4873138",
@@ -63,7 +63,7 @@
 2.5
 ],
 "proj_gp":[
-61,
+62,
 78,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8591,
+"p65":0.8635,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
-"team_3":0.0007,
-"any":0.0007
+"team_2":0.0003,
+"team_3":0.0003,
+"any":0.0006
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0079,
-"team_2":0.0156,
-"any":0.0235
+"team_1":0.009,
+"team_2":0.015,
+"any":0.024
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.01,
-"any":0.01
+"team_1":0.0127,
+"any":0.0127
 },
-"mip":0.0008
+"mip":0.0015
 },
 "stocks100":2.9,
 "team_drtg":114.7,
@@ -110,15 +110,15 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":46,
+"ts":47,
 "usage100":60,
 "ft_pct":44,
 "fg3a_rate":49,
 "fta_rate":14,
 "ast100":21,
 "tov100":45,
-"dreb100":43,
-"oreb100":71,
+"dreb100":42,
+"oreb100":72,
 "blk100":73,
 "stl100":53
 },
@@ -137,7 +137,7 @@
 "id":"5211175",
 "name":"Zaccharie Risacher",
 "season":2026,
-"similarity":63,
+"similarity":66,
 "seasons":[
 {
 "season":2025,
@@ -157,7 +157,7 @@
 "id":"4065648",
 "name":"Jayson Tatum",
 "season":2019,
-"similarity":54,
+"similarity":57,
 "seasons":[
 {
 "season":2018,
@@ -189,7 +189,7 @@
 "id":"4278078",
 "name":"P.J. Washington",
 "season":2020,
-"similarity":49,
+"similarity":53,
 "seasons":[
 {
 "season":2020,
@@ -217,7 +217,7 @@
 "id":"4684806",
 "name":"Taylor Hendricks",
 "season":2026,
-"similarity":44,
+"similarity":47,
 "seasons":[
 {
 "season":2025,
@@ -229,7 +229,7 @@
 },
 {
 "season":2027,
-"war":0.8
+"war":1.0
 }
 ]
 },
@@ -237,7 +237,7 @@
 "id":"4230548",
 "name":"Rodions Kurucs",
 "season":2019,
-"similarity":42,
+"similarity":45,
 "seasons":[
 {
 "season":2019,
@@ -257,7 +257,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2023,
-"similarity":41,
+"similarity":45,
 "seasons":[
 {
 "season":2022,

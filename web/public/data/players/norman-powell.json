@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
+"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
-"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
+"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
+"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"2595516",
@@ -73,20 +73,20 @@
 "max_gp":72,
 "can_miss":7,
 "ineligible_65":false,
-"p65":0.3642,
+"p65":0.3655,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0001,
-"team_2":0.0021,
-"team_3":0.0038,
+"team_2":0.0014,
+"team_3":0.0045,
 "any":0.006
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0017,
-"team_2":0.0016,
+"team_1":0.0012,
+"team_2":0.0021,
 "any":0.0033
 },
 "roy":0.0,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0206,
-"any":0.0206
+"team_1":0.0202,
+"any":0.0202
 },
 "mip":0.0
 },
@@ -113,13 +113,13 @@
 "ts":53,
 "usage100":92,
 "ft_pct":55,
-"fg3a_rate":38,
+"fg3a_rate":39,
 "fta_rate":89,
 "ast100":30,
-"tov100":62,
+"tov100":63,
 "dreb100":7,
 "oreb100":2,
-"blk100":10,
+"blk100":11,
 "stl100":65
 },
 "team_name":"Bulls",
@@ -197,7 +197,7 @@
 "id":"165",
 "name":"Jamal Crawford",
 "season":2015,
-"similarity":27,
+"similarity":31,
 "seasons":[
 {
 "season":2015,
@@ -225,7 +225,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2026,
-"similarity":25,
+"similarity":29,
 "seasons":[
 {
 "season":2025,
@@ -237,7 +237,7 @@
 },
 {
 "season":2027,
-"war":1.1
+"war":1.3
 }
 ]
 },
@@ -245,7 +245,7 @@
 "id":"2394",
 "name":"Kevin Martin",
 "season":2015,
-"similarity":24,
+"similarity":28,
 "seasons":[
 {
 "season":2015,
@@ -261,7 +261,7 @@
 "id":"2382",
 "name":"Devin Harris",
 "season":2018,
-"similarity":22,
+"similarity":25,
 "seasons":[
 {
 "season":2017,
@@ -281,7 +281,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2023,
-"similarity":19,
+"similarity":22,
 "seasons":[
 {
 "season":2022,
@@ -301,7 +301,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2026,
-"similarity":14,
+"similarity":18,
 "seasons":[
 {
 "season":2025,

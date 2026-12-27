@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
+"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
-"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
+"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
+"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"3064514",
@@ -59,11 +59,11 @@
 "war":0.4,
 "proj_war":[
 -1.6,
-0.9,
-3.8
+1.0,
+3.7
 ],
 "proj_gp":[
-61,
+62,
 78,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8623,
+"p65":0.8694,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0005,
-"team_2":0.0109,
-"team_3":0.0205,
-"any":0.0319
+"team_1":0.0012,
+"team_2":0.0083,
+"team_3":0.0201,
+"any":0.0296
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0041,
-"team_2":0.0087,
-"any":0.0128
+"team_1":0.0048,
+"team_2":0.0079,
+"any":0.0127
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1045,
-"any":0.1045
+"team_1":0.1066,
+"any":0.1066
 },
-"mip":0.0026
+"mip":0.0029
 },
 "stocks100":1.5,
 "team_drtg":114.5,
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":62,
+"ts":63,
 "usage100":93,
 "ft_pct":59,
 "fg3a_rate":25,
@@ -118,9 +118,9 @@
 "ast100":70,
 "tov100":95,
 "dreb100":70,
-"oreb100":58,
+"oreb100":59,
 "blk100":1,
-"stl100":34
+"stl100":35
 },
 "team_name":"Nets",
 "team_color":"#000000",
@@ -203,7 +203,7 @@
 "id":"3917376",
 "name":"Jaylen Brown",
 "season":2026,
-"similarity":15,
+"similarity":19,
 "seasons":[
 {
 "season":2025,
@@ -223,7 +223,7 @@
 "id":"3149673",
 "name":"Pascal Siakam",
 "season":2026,
-"similarity":14,
+"similarity":17,
 "seasons":[
 {
 "season":2025,
@@ -243,7 +243,7 @@
 "id":"6609",
 "name":"Khris Middleton",
 "season":2022,
-"similarity":12,
+"similarity":15,
 "seasons":[
 {
 "season":2021,
@@ -275,7 +275,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2023,
-"similarity":12,
+"similarity":15,
 "seasons":[
 {
 "season":2022,
@@ -295,7 +295,7 @@
 "id":"3989",
 "name":"Blake Griffin",
 "season":2019,
-"similarity":11,
+"similarity":14,
 "seasons":[
 {
 "season":2018,
@@ -327,7 +327,7 @@
 "id":"2489663",
 "name":"Kelly Olynyk",
 "season":2023,
-"similarity":11,
+"similarity":14,
 "seasons":[
 {
 "season":2022,

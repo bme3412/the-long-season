@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
+"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
-"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
+"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
+"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"5107199",
@@ -59,7 +59,7 @@
 "war":0.9,
 "proj_war":[
 -0.4,
-2.0,
+2.1,
 4.8
 ],
 "proj_gp":[
@@ -67,27 +67,27 @@
 78,
 82
 ],
-"proj_ppg":15.5,
+"proj_ppg":15.4,
 "min":977,
 "games_left":51,
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8577,
+"p65":0.8582,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0003,
 "all_nba":{
-"team_1":0.0003,
-"team_2":0.006,
+"team_1":0.0009,
+"team_2":0.0087,
 "team_3":0.0181,
-"any":0.0244
+"any":0.0277
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0061,
-"team_2":0.0141,
-"any":0.0202
+"team_1":0.0073,
+"team_2":0.0142,
+"any":0.0215
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0766,
-"any":0.0766
+"team_1":0.074,
+"any":0.074
 },
-"mip":0.0095
+"mip":0.0106
 },
 "stocks100":1.6,
 "team_drtg":110.0,
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":51,
+"ts":52,
 "usage100":66,
 "ft_pct":93,
-"fg3a_rate":56,
-"fta_rate":32,
+"fg3a_rate":57,
+"fta_rate":31,
 "ast100":81,
 "tov100":56,
-"dreb100":15,
+"dreb100":14,
 "oreb100":36,
 "blk100":6,
-"stl100":34
+"stl100":35
 },
 "team_name":"Pistons",
 "team_color":"#C8102E",
@@ -143,7 +143,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2018,
-"similarity":70,
+"similarity":73,
 "seasons":[
 {
 "season":2018,
@@ -171,7 +171,7 @@
 "id":"4351851",
 "name":"Anfernee Simons",
 "season":2025,
-"similarity":60,
+"similarity":64,
 "seasons":[
 {
 "season":2024,
@@ -195,7 +195,7 @@
 "id":"4397002",
 "name":"Ayo Dosunmu",
 "season":2025,
-"similarity":59,
+"similarity":62,
 "seasons":[
 {
 "season":2024,
@@ -219,7 +219,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2024,
-"similarity":59,
+"similarity":62,
 "seasons":[
 {
 "season":2023,
@@ -247,7 +247,7 @@
 "id":"2566769",
 "name":"Malcolm Brogdon",
 "season":2018,
-"similarity":58,
+"similarity":61,
 "seasons":[
 {
 "season":2017,
@@ -279,7 +279,7 @@
 "id":"4066457",
 "name":"Austin Reaves",
 "season":2024,
-"similarity":57,
+"similarity":61,
 "seasons":[
 {
 "season":2023,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
+"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
-"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
+"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
+"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"5105623",
@@ -63,17 +63,17 @@
 6.8
 ],
 "proj_gp":[
-61,
+62,
 78,
 82
 ],
-"proj_ppg":12.8,
+"proj_ppg":12.9,
 "min":748,
 "games_left":50,
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.0042,
+"p65":0.0051,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2026-12-27"
@@ -89,8 +89,8 @@
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0,
-"team_2":0.0,
-"any":0.0
+"team_2":0.0001,
+"any":0.0001
 },
 "roy":0.0,
 "all_rookie":{
@@ -98,10 +98,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0002,
+"smoy":0.001,
 "all_star":{
-"team_1":0.0076,
-"any":0.0076
+"team_1":0.0078,
+"any":0.0078
 },
 "mip":0.0
 },
@@ -113,16 +113,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":40,
+"ts":41,
 "usage100":67,
 "ft_pct":39,
 "fg3a_rate":24,
-"fta_rate":34,
+"fta_rate":35,
 "ast100":17,
 "tov100":42,
 "dreb100":95,
 "oreb100":92,
-"blk100":91,
+"blk100":92,
 "stl100":53
 },
 "team_name":"Bucks",
@@ -146,7 +146,7 @@
 "id":"4278562",
 "name":"Paul Reed",
 "season":2024,
-"similarity":28,
+"similarity":32,
 "seasons":[
 {
 "season":2023,
@@ -174,7 +174,7 @@
 "id":"4277919",
 "name":"Mo Bamba",
 "season":2022,
-"similarity":27,
+"similarity":31,
 "seasons":[
 {
 "season":2021,
@@ -206,7 +206,7 @@
 "id":"5160992",
 "name":"Alex Sarr",
 "season":2026,
-"similarity":25,
+"similarity":29,
 "seasons":[
 {
 "season":2025,
@@ -226,7 +226,7 @@
 "id":"3102531",
 "name":"Kristaps Porzingis",
 "season":2017,
-"similarity":23,
+"similarity":27,
 "seasons":[
 {
 "season":2016,
@@ -254,7 +254,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2016,
-"similarity":23,
+"similarity":27,
 "seasons":[
 {
 "season":2016,
@@ -282,7 +282,7 @@
 "id":"4432158",
 "name":"Evan Mobley",
 "season":2023,
-"similarity":23,
+"similarity":27,
 "seasons":[
 {
 "season":2022,

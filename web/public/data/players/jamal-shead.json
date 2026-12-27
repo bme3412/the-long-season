@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
+"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
-"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
+"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
+"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"4432241",
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.5088,
+"p65":0.5199,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0001,
-"team_3":0.0002,
+"team_2":0.0002,
+"team_3":0.0001,
 "any":0.0003
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0021,
-"team_2":0.003,
-"any":0.0051
+"team_1":0.0013,
+"team_2":0.0021,
+"any":0.0034
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0008,
+"smoy":0.0009,
 "all_star":{
-"team_1":0.0025,
-"any":0.0025
+"team_1":0.0022,
+"any":0.0022
 },
-"mip":0.0001
+"mip":0.0002
 },
 "stocks100":2.4,
 "team_drtg":113.0,
@@ -113,8 +113,8 @@
 "ts":5,
 "usage100":44,
 "ft_pct":55,
-"fg3a_rate":46,
-"fta_rate":62,
+"fg3a_rate":47,
+"fta_rate":61,
 "ast100":98,
 "tov100":77,
 "dreb100":3,
@@ -143,7 +143,7 @@
 "id":"3997",
 "name":"Brandon Jennings",
 "season":2017,
-"similarity":46,
+"similarity":49,
 "seasons":[
 {
 "season":2016,
@@ -163,7 +163,7 @@
 "id":"2990992",
 "name":"Marcus Smart",
 "season":2018,
-"similarity":33,
+"similarity":37,
 "seasons":[
 {
 "season":2017,
@@ -195,7 +195,7 @@
 "id":"2583639",
 "name":"Elfrid Payton",
 "season":2019,
-"similarity":30,
+"similarity":34,
 "seasons":[
 {
 "season":2018,
@@ -223,7 +223,7 @@
 "id":"5107199",
 "name":"Daniss Jenkins",
 "season":2026,
-"similarity":27,
+"similarity":31,
 "seasons":[
 {
 "season":2025,
@@ -243,7 +243,7 @@
 "id":"2991018",
 "name":"Yogi Ferrell",
 "season":2017,
-"similarity":21,
+"similarity":25,
 "seasons":[
 {
 "season":2017,
@@ -271,7 +271,7 @@
 "id":"3415",
 "name":"D.J. Augustin",
 "season":2015,
-"similarity":21,
+"similarity":25,
 "seasons":[
 {
 "season":2015,

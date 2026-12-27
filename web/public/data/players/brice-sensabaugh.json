@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T05:32:25.187676+00:00",
+"forecast_ts":"2026-12-27T12:12:01.551713+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__e477ba50c2__6a2507ece9",
-"team_run":"2026-12-27T0531Z__66dbc1b1e7__8d38fdd9d5"
+"run_id":"2026-12-27__0e98e4dcd0__6a2507ece9",
+"team_run":"2026-12-27T1210Z__bc2e141250__8d38fdd9d5"
 },
 "player":{
 "id":"5105839",
@@ -60,14 +60,14 @@
 "proj_war":[
 -1.2,
 0.8,
-3.0
+2.9
 ],
 "proj_gp":[
 61,
 78,
 82
 ],
-"proj_ppg":11.5,
+"proj_ppg":11.6,
 "min":673,
 "games_left":50,
 "max_gp":69,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0027,
-"any":0.0027
+"team_1":0.0029,
+"any":0.0029
 },
 "mip":0.0
 },
@@ -113,14 +113,14 @@
 "ts":71,
 "usage100":75,
 "ft_pct":54,
-"fg3a_rate":62,
+"fg3a_rate":63,
 "fta_rate":16,
 "ast100":38,
 "tov100":67,
-"dreb100":64,
+"dreb100":65,
 "oreb100":36,
 "blk100":37,
-"stl100":34
+"stl100":35
 },
 "team_name":"Jazz",
 "team_color":"#002B5C",
@@ -149,7 +149,7 @@
 "id":"4683747",
 "name":"Jaylon Tyson",
 "season":2026,
-"similarity":67,
+"similarity":70,
 "seasons":[
 {
 "season":2025,
@@ -169,7 +169,7 @@
 "id":"3919454",
 "name":"Terence Davis",
 "season":2020,
-"similarity":57,
+"similarity":61,
 "seasons":[
 {
 "season":2020,
@@ -193,7 +193,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2022,
-"similarity":52,
+"similarity":56,
 "seasons":[
 {
 "season":2021,
@@ -225,7 +225,7 @@
 "id":"4395725",
 "name":"Tyler Herro",
 "season":2023,
-"similarity":49,
+"similarity":53,
 "seasons":[
 {
 "season":2022,
@@ -257,7 +257,7 @@
 "id":"4397014",
 "name":"Quentin Grimes",
 "season":2025,
-"similarity":46,
+"similarity":49,
 "seasons":[
 {
 "season":2024,
@@ -281,7 +281,7 @@
 "id":"3917376",
 "name":"Jaylen Brown",
 "season":2020,
-"similarity":45,
+"similarity":49,
 "seasons":[
 {
 "season":2019,
