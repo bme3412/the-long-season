@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T02:20:16.526155+00:00",
+"forecast_ts":"2026-12-28T06:07:45.976002+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__8c76addddb__6a2507ece9",
-"team_run":"2026-12-28T0218Z__37c4d808f5__8d38fdd9d5"
+"run_id":"2026-12-28__7b4c695a19__6a2507ece9",
+"team_run":"2026-12-28T0605Z__c3f0b7d3ba__8d38fdd9d5"
 },
 "player":{
 "id":"5144091",
@@ -58,36 +58,36 @@
 "impact_season":-2.9,
 "war":-0.6,
 "proj_war":[
--3.8,
+-3.7,
 -1.2,
-1.1
+1.0
 ],
 "proj_gp":[
-63,
+62,
 78,
 82
 ],
-"proj_ppg":15.4,
+"proj_ppg":15.3,
 "min":1030,
 "games_left":49,
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8825,
+"p65":0.8732,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0002,
-"team_3":0.0002,
-"any":0.0004
+"team_2":0.0001,
+"team_3":0.0004,
+"any":0.0005
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0062,
-"team_2":0.0125,
-"any":0.0187
+"team_1":0.0063,
+"team_2":0.0108,
+"any":0.0171
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0073,
-"any":0.0073
+"team_1":0.0055,
+"any":0.0055
 },
-"mip":0.0004
+"mip":0.0007
 },
 "stocks100":2.6,
 "team_drtg":115.1,
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":6,
+"ts":7,
 "usage100":80,
 "ft_pct":65,
-"fg3a_rate":19,
+"fg3a_rate":20,
 "fta_rate":54,
-"ast100":85,
+"ast100":84,
 "tov100":82,
 "dreb100":41,
 "oreb100":36,
 "blk100":45,
-"stl100":69
+"stl100":68
 },
 "team_name":"Pelicans",
 "team_color":"#0C2340",
@@ -137,7 +137,7 @@
 "id":"3892818",
 "name":"Emmanuel Mudiay",
 "season":2017,
-"similarity":66,
+"similarity":67,
 "seasons":[
 {
 "season":2016,
@@ -165,7 +165,7 @@
 "id":"4396991",
 "name":"Talen Horton-Tucker",
 "season":2023,
-"similarity":55,
+"similarity":56,
 "seasons":[
 {
 "season":2022,
@@ -189,7 +189,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2016,
-"similarity":54,
+"similarity":55,
 "seasons":[
 {
 "season":2016,
@@ -217,7 +217,7 @@
 "id":"4065697",
 "name":"Dennis Smith Jr.",
 "season":2019,
-"similarity":53,
+"similarity":54,
 "seasons":[
 {
 "season":2018,
@@ -249,7 +249,7 @@
 "id":"4066636",
 "name":"Markelle Fultz",
 "season":2020,
-"similarity":53,
+"similarity":54,
 "seasons":[
 {
 "season":2019,
@@ -281,7 +281,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2018,
-"similarity":48,
+"similarity":49,
 "seasons":[
 {
 "season":2018,

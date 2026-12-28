@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T02:20:16.526155+00:00",
+"forecast_ts":"2026-12-28T06:07:45.976002+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__8c76addddb__6a2507ece9",
-"team_run":"2026-12-28T0218Z__37c4d808f5__8d38fdd9d5"
+"run_id":"2026-12-28__7b4c695a19__6a2507ece9",
+"team_run":"2026-12-28T0605Z__c3f0b7d3ba__8d38fdd9d5"
 },
 "player":{
 "id":"4397183",
@@ -73,7 +73,7 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.2897,
+"p65":0.2825,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-10"
@@ -81,16 +81,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0004,
-"team_3":0.0013,
-"any":0.0018
+"team_1":0.0,
+"team_2":0.0002,
+"team_3":0.0018,
+"any":0.002
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0014,
-"team_2":0.0035,
-"any":0.0049
+"team_1":0.001,
+"team_2":0.0027,
+"any":0.0037
 },
 "roy":0.0,
 "all_rookie":{
@@ -98,12 +98,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0088,
+"smoy":0.0075,
 "all_star":{
-"team_1":0.0066,
-"any":0.0066
+"team_1":0.0062,
+"any":0.0062
 },
-"mip":0.0007
+"mip":0.0004
 },
 "stocks100":2.2,
 "team_drtg":109.7,
@@ -113,7 +113,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":40,
+"ts":39,
 "usage100":73,
 "ft_pct":23,
 "fg3a_rate":73,
@@ -121,7 +121,7 @@
 "ast100":44,
 "tov100":57,
 "dreb100":36,
-"oreb100":11,
+"oreb100":12,
 "blk100":30,
 "stl100":60
 },
@@ -164,7 +164,7 @@
 "id":"2990984",
 "name":"Buddy Hield",
 "season":2022,
-"similarity":70,
+"similarity":71,
 "seasons":[
 {
 "season":2021,
@@ -196,7 +196,7 @@
 "id":"4277890",
 "name":"Lonnie Walker IV",
 "season":2024,
-"similarity":63,
+"similarity":64,
 "seasons":[
 {
 "season":2023,
@@ -216,7 +216,7 @@
 "id":"6588",
 "name":"Evan Fournier",
 "season":2022,
-"similarity":59,
+"similarity":60,
 "seasons":[
 {
 "season":2021,
@@ -240,7 +240,7 @@
 "id":"6628",
 "name":"Dion Waiters",
 "season":2019,
-"similarity":57,
+"similarity":58,
 "seasons":[
 {
 "season":2018,
@@ -260,7 +260,7 @@
 "id":"3056247",
 "name":"Kendrick Nunn",
 "season":2021,
-"similarity":54,
+"similarity":55,
 "seasons":[
 {
 "season":2020,
@@ -280,7 +280,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2018,
-"similarity":54,
+"similarity":55,
 "seasons":[
 {
 "season":2018,

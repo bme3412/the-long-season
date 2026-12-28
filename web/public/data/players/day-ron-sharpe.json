@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T02:20:16.526155+00:00",
+"forecast_ts":"2026-12-28T06:07:45.976002+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__8c76addddb__6a2507ece9",
-"team_run":"2026-12-28T0218Z__37c4d808f5__8d38fdd9d5"
+"run_id":"2026-12-28__7b4c695a19__6a2507ece9",
+"team_run":"2026-12-28T0605Z__c3f0b7d3ba__8d38fdd9d5"
 },
 "player":{
 "id":"4432194",
@@ -59,8 +59,8 @@
 "war":1.4,
 "proj_war":[
 1.2,
-3.3,
-6.0
+3.4,
+5.9
 ],
 "proj_gp":[
 60,
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.76,
+"p65":0.7657,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0,
-"team_3":0.0007,
-"any":0.0008
+"team_1":0.0002,
+"team_2":0.0005,
+"team_3":0.0009,
+"any":0.0016
 },
 "dpoy":0.0001,
 "all_def":{
-"team_1":0.0152,
+"team_1":0.0151,
 "team_2":0.0229,
-"any":0.0381
+"any":0.038
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0082,
-"any":0.0082
+"team_1":0.0088,
+"any":0.0088
 },
-"mip":0.0004
+"mip":0.0006
 },
 "stocks100":4.2,
 "team_drtg":114.6,
@@ -110,9 +110,9 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":78,
+"ts":79,
 "usage100":20,
-"ft_pct":38,
+"ft_pct":39,
 "fg3a_rate":12,
 "fta_rate":80,
 "ast100":80,
@@ -120,7 +120,7 @@
 "dreb100":74,
 "oreb100":98,
 "blk100":90,
-"stl100":78
+"stl100":77
 },
 "team_name":"Nets",
 "team_color":"#000000",
@@ -161,7 +161,7 @@
 "id":"4222252",
 "name":"Isaiah Hartenstein",
 "season":2026,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2025,
@@ -181,7 +181,7 @@
 "id":"4348700",
 "name":"Goga Bitadze",
 "season":2025,
-"similarity":31,
+"similarity":33,
 "seasons":[
 {
 "season":2024,
@@ -205,7 +205,7 @@
 "id":"2991235",
 "name":"Steven Adams",
 "season":2020,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2019,
@@ -233,7 +233,7 @@
 "id":"4684740",
 "name":"Amen Thompson",
 "season":2025,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2024,
@@ -257,7 +257,7 @@
 "id":"2488653",
 "name":"Mason Plumlee",
 "season":2019,
-"similarity":28,
+"similarity":29,
 "seasons":[
 {
 "season":2018,
@@ -289,7 +289,7 @@
 "id":"3134908",
 "name":"Jakob Poeltl",
 "season":2023,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2022,

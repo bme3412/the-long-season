@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T02:20:16.526155+00:00",
+"forecast_ts":"2026-12-28T06:07:45.976002+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__8c76addddb__6a2507ece9",
-"team_run":"2026-12-28T0218Z__37c4d808f5__8d38fdd9d5"
+"run_id":"2026-12-28__7b4c695a19__6a2507ece9",
+"team_run":"2026-12-28T0605Z__c3f0b7d3ba__8d38fdd9d5"
 },
 "player":{
 "id":"4278078",
@@ -63,7 +63,7 @@
 3.5
 ],
 "proj_gp":[
-40,
+39,
 63,
 73
 ],
@@ -73,7 +73,7 @@
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.3949,
+"p65":0.3901,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-29"
@@ -81,16 +81,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0009,
-"team_3":0.002,
-"any":0.0031
+"team_1":0.0001,
+"team_2":0.0005,
+"team_3":0.0024,
+"any":0.003
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0038,
-"team_2":0.0055,
-"any":0.0093
+"team_1":0.0029,
+"team_2":0.0078,
+"any":0.0107
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0126,
-"any":0.0126
+"team_1":0.0121,
+"any":0.0121
 },
-"mip":0.0002
+"mip":0.0
 },
 "stocks100":2.5,
 "team_drtg":111.9,
@@ -115,14 +115,14 @@
 "percentiles":{
 "ts":52,
 "usage100":52,
-"ft_pct":42,
+"ft_pct":43,
 "fg3a_rate":75,
-"fta_rate":53,
+"fta_rate":54,
 "ast100":4,
 "tov100":40,
 "dreb100":78,
-"oreb100":63,
-"blk100":73,
+"oreb100":65,
+"blk100":72,
 "stl100":22
 },
 "team_name":"Mavericks",
@@ -176,7 +176,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2023,
-"similarity":71,
+"similarity":72,
 "seasons":[
 {
 "season":2022,
@@ -204,7 +204,7 @@
 "id":"4066268",
 "name":"Duop Reath",
 "season":2024,
-"similarity":56,
+"similarity":57,
 "seasons":[
 {
 "season":2024,
@@ -228,7 +228,7 @@
 "id":"6462",
 "name":"Marcus Morris Sr.",
 "season":2019,
-"similarity":53,
+"similarity":55,
 "seasons":[
 {
 "season":2018,
@@ -260,7 +260,7 @@
 "id":"2327577",
 "name":"JaMychal Green",
 "season":2021,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2020,
@@ -284,7 +284,7 @@
 "id":"4017844",
 "name":"Guerschon Yabusele",
 "season":2025,
-"similarity":47,
+"similarity":48,
 "seasons":[
 {
 "season":2025,
@@ -300,7 +300,7 @@
 "id":"3554",
 "name":"Omri Casspi",
 "season":2016,
-"similarity":45,
+"similarity":47,
 "seasons":[
 {
 "season":2015,

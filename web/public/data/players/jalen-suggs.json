@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T02:20:16.526155+00:00",
+"forecast_ts":"2026-12-28T06:07:45.976002+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__8c76addddb__6a2507ece9",
-"team_run":"2026-12-28T0218Z__37c4d808f5__8d38fdd9d5"
+"run_id":"2026-12-28__7b4c695a19__6a2507ece9",
+"team_run":"2026-12-28T0605Z__c3f0b7d3ba__8d38fdd9d5"
 },
 "player":{
 "id":"4432165",
@@ -63,31 +63,31 @@
 4.1
 ],
 "proj_gp":[
-40,
+39,
 63,
 73
 ],
-"proj_ppg":12.4,
+"proj_ppg":12.5,
 "min":670,
 "games_left":51,
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.4458,
+"p65":0.45,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0003,
-"team_2":0.0009,
-"team_3":0.002,
-"any":0.0032
+"team_1":0.0001,
+"team_2":0.0008,
+"team_3":0.0025,
+"any":0.0034
 },
-"dpoy":0.0004,
+"dpoy":0.0011,
 "all_def":{
-"team_1":0.0286,
-"team_2":0.0444,
-"any":0.073
+"team_1":0.0298,
+"team_2":0.047,
+"any":0.0768
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0091,
-"any":0.0091
+"team_1":0.0092,
+"any":0.0092
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":3.2,
 "team_drtg":110.1,
@@ -110,14 +110,14 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":14,
+"ts":13,
 "usage100":78,
 "ft_pct":52,
-"fg3a_rate":56,
-"fta_rate":50,
+"fg3a_rate":57,
+"fta_rate":52,
 "ast100":88,
 "tov100":98,
-"dreb100":72,
+"dreb100":73,
 "oreb100":45,
 "blk100":37,
 "stl100":93
@@ -161,7 +161,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2025,
-"similarity":48,
+"similarity":50,
 "seasons":[
 {
 "season":2025,
@@ -181,7 +181,7 @@
 "id":"3907497",
 "name":"Dejounte Murray",
 "season":2025,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2024,
@@ -205,7 +205,7 @@
 "id":"2991043",
 "name":"Caris LeVert",
 "season":2018,
-"similarity":28,
+"similarity":29,
 "seasons":[
 {
 "season":2017,
@@ -237,7 +237,7 @@
 "id":"2990992",
 "name":"Marcus Smart",
 "season":2018,
-"similarity":26,
+"similarity":27,
 "seasons":[
 {
 "season":2017,
@@ -269,7 +269,7 @@
 "id":"5107199",
 "name":"Daniss Jenkins",
 "season":2026,
-"similarity":25,
+"similarity":26,
 "seasons":[
 {
 "season":2025,
@@ -281,7 +281,7 @@
 },
 {
 "season":2027,
-"war":1.0
+"war":0.9
 }
 ]
 },
@@ -289,7 +289,7 @@
 "id":"4011",
 "name":"Ricky Rubio",
 "season":2018,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2017,

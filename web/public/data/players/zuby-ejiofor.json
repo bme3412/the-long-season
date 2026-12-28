@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T02:20:16.526155+00:00",
+"forecast_ts":"2026-12-28T06:07:45.976002+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__8c76addddb__6a2507ece9",
-"team_run":"2026-12-28T0218Z__37c4d808f5__8d38fdd9d5"
+"run_id":"2026-12-28__7b4c695a19__6a2507ece9",
+"team_run":"2026-12-28T0605Z__c3f0b7d3ba__8d38fdd9d5"
 },
 "player":{
 "id":"5106262",
@@ -64,10 +64,10 @@
 ],
 "proj_gp":[
 45,
-63,
+64,
 75
 ],
-"proj_ppg":6.8,
+"proj_ppg":6.9,
 "min":405,
 "games_left":51,
 "max_gp":60,
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0004,
+"roy":0.0006,
 "all_rookie":{
-"team_1":0.0235,
-"team_2":0.0917,
-"any":0.1152
+"team_1":0.0246,
+"team_2":0.094,
+"any":0.1186
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.001,
-"any":0.001
+"team_1":0.0014,
+"any":0.0014
 },
 "mip":0.0
 },
@@ -114,13 +114,13 @@
 "usage100":29,
 "ft_pct":14,
 "fg3a_rate":44,
-"fta_rate":72,
-"ast100":31,
-"tov100":19,
+"fta_rate":73,
+"ast100":30,
+"tov100":18,
 "dreb100":64,
 "oreb100":90,
 "blk100":68,
-"stl100":17
+"stl100":16
 },
 "team_name":"Hawks",
 "team_color":"#C8102E",
@@ -130,7 +130,7 @@
 "id":"4395652",
 "name":"Nassir Little",
 "season":2022,
-"similarity":67,
+"similarity":68,
 "seasons":[
 {
 "season":2021,
@@ -154,7 +154,7 @@
 "id":"4432810",
 "name":"Isaiah Stewart",
 "season":2023,
-"similarity":55,
+"similarity":56,
 "seasons":[
 {
 "season":2022,
@@ -178,7 +178,7 @@
 },
 {
 "season":2027,
-"war":0.3
+"war":0.5
 }
 ]
 },
@@ -186,7 +186,7 @@
 "id":"4017839",
 "name":"Juancho Hernangomez",
 "season":2019,
-"similarity":51,
+"similarity":52,
 "seasons":[
 {
 "season":2018,
@@ -218,7 +218,7 @@
 "id":"4431767",
 "name":"Christian Braun",
 "season":2024,
-"similarity":51,
+"similarity":52,
 "seasons":[
 {
 "season":2023,
@@ -238,7 +238,7 @@
 },
 {
 "season":2027,
-"war":0.7
+"war":0.8
 }
 ]
 },
@@ -246,7 +246,7 @@
 "id":"3078284",
 "name":"Noah Vonleh",
 "season":2019,
-"similarity":51,
+"similarity":52,
 "seasons":[
 {
 "season":2018,
@@ -274,7 +274,7 @@
 "id":"4278031",
 "name":"Oshae Brissett",
 "season":2022,
-"similarity":51,
+"similarity":52,
 "seasons":[
 {
 "season":2021,

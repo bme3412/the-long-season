@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T02:20:16.526155+00:00",
+"forecast_ts":"2026-12-28T06:07:45.976002+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__8c76addddb__6a2507ece9",
-"team_run":"2026-12-28T0218Z__37c4d808f5__8d38fdd9d5"
+"run_id":"2026-12-28__7b4c695a19__6a2507ece9",
+"team_run":"2026-12-28T0605Z__c3f0b7d3ba__8d38fdd9d5"
 },
 "player":{
 "id":"5093267",
@@ -63,9 +63,9 @@
 4.4
 ],
 "proj_gp":[
-46,
+47,
 67,
-76
+75
 ],
 "proj_ppg":11.0,
 "min":616,
@@ -73,7 +73,7 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.0952,
+"p65":0.0989,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -83,11 +83,11 @@
 "team_3":0.0001,
 "any":0.0001
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0091,
-"team_2":0.0151,
-"any":0.0242
+"team_1":0.0121,
+"team_2":0.0178,
+"any":0.0299
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0008,
+"smoy":0.0016,
 "all_star":{
-"team_1":0.0049,
-"any":0.0049
+"team_1":0.0046,
+"any":0.0046
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":6.3,
 "team_drtg":113.0,
@@ -111,15 +111,15 @@
 "returning":true,
 "percentiles":{
 "ts":50,
-"usage100":64,
-"ft_pct":59,
-"fg3a_rate":14,
-"fta_rate":82,
+"usage100":63,
+"ft_pct":60,
+"fg3a_rate":15,
+"fta_rate":83,
 "ast100":47,
 "tov100":74,
 "dreb100":69,
 "oreb100":84,
-"blk100":95,
+"blk100":94,
 "stl100":98
 },
 "team_name":"Raptors",
@@ -137,7 +137,7 @@
 "id":"4684742",
 "name":"Ausar Thompson",
 "season":2025,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2024,
@@ -161,7 +161,7 @@
 "id":"2991280",
 "name":"Nerlens Noel",
 "season":2016,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2015,
@@ -193,7 +193,7 @@
 "id":"4684740",
 "name":"Amen Thompson",
 "season":2024,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2024,
@@ -217,7 +217,7 @@
 "id":"2993874",
 "name":"Kyle Anderson",
 "season":2018,
-"similarity":7,
+"similarity":8,
 "seasons":[
 {
 "season":2017,

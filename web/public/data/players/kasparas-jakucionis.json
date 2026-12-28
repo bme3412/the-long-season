@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T02:20:16.526155+00:00",
+"forecast_ts":"2026-12-28T06:07:45.976002+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__8c76addddb__6a2507ece9",
-"team_run":"2026-12-28T0218Z__37c4d808f5__8d38fdd9d5"
+"run_id":"2026-12-28__7b4c695a19__6a2507ece9",
+"team_run":"2026-12-28T0605Z__c3f0b7d3ba__8d38fdd9d5"
 },
 "player":{
 "id":"5214640",
@@ -60,12 +60,12 @@
 "proj_war":[
 -0.7,
 0.4,
-1.7
+1.8
 ],
 "proj_gp":[
 33,
 52,
-68
+67
 ],
 "proj_ppg":7.6,
 "min":379,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0,
-"any":0.0
+"team_1":0.0002,
+"any":0.0002
 },
 "mip":0.0
 },
@@ -114,13 +114,13 @@
 "usage100":67,
 "ft_pct":77,
 "fg3a_rate":65,
-"fta_rate":88,
+"fta_rate":89,
 "ast100":86,
 "tov100":89,
 "dreb100":32,
 "oreb100":59,
-"blk100":1,
-"stl100":87
+"blk100":2,
+"stl100":86
 },
 "team_name":"Bucks",
 "team_color":"#00471B",
@@ -137,7 +137,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2023,
-"similarity":34,
+"similarity":35,
 "seasons":[
 {
 "season":2022,
@@ -165,7 +165,7 @@
 "id":"4683678",
 "name":"Scoot Henderson",
 "season":2025,
-"similarity":28,
+"similarity":29,
 "seasons":[
 {
 "season":2024,
@@ -181,7 +181,7 @@
 },
 {
 "season":2027,
-"war":-1.3
+"war":-1.2
 }
 ]
 },
@@ -189,7 +189,7 @@
 "id":"4396991",
 "name":"Talen Horton-Tucker",
 "season":2021,
-"similarity":19,
+"similarity":20,
 "seasons":[
 {
 "season":2020,
@@ -221,7 +221,7 @@
 "id":"4845367",
 "name":"Stephon Castle",
 "season":2026,
-"similarity":19,
+"similarity":20,
 "seasons":[
 {
 "season":2025,
@@ -241,7 +241,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2017,
-"similarity":19,
+"similarity":20,
 "seasons":[
 {
 "season":2016,
@@ -273,7 +273,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2023,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2022,

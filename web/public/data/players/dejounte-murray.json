@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T02:20:16.526155+00:00",
+"forecast_ts":"2026-12-28T06:07:45.976002+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__8c76addddb__6a2507ece9",
-"team_run":"2026-12-28T0218Z__37c4d808f5__8d38fdd9d5"
+"run_id":"2026-12-28__7b4c695a19__6a2507ece9",
+"team_run":"2026-12-28T0605Z__c3f0b7d3ba__8d38fdd9d5"
 },
 "player":{
 "id":"3907497",
@@ -22,7 +22,7 @@
 "name":"Dejounte Murray",
 "team":"PHX",
 "pos":"G",
-"jersey":null,
+"jersey":"4",
 "dob":"1996-09-19",
 "height_in":76.0,
 "weight_lb":180.0,
@@ -63,7 +63,7 @@
 2.0
 ],
 "proj_gp":[
-34,
+35,
 58,
 68
 ],
@@ -73,7 +73,7 @@
 "max_gp":67,
 "can_miss":2,
 "ineligible_65":false,
-"p65":0.0001,
+"p65":0.0002,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.001,
-"any":0.001
+"team_1":0.0016,
+"any":0.0016
 },
 "mip":0.0
 },
@@ -116,11 +116,11 @@
 "fg3a_rate":20,
 "fta_rate":41,
 "ast100":72,
-"tov100":91,
-"dreb100":51,
-"oreb100":11,
+"tov100":90,
+"dreb100":49,
+"oreb100":12,
 "blk100":30,
-"stl100":78
+"stl100":77
 },
 "team_name":"Suns",
 "team_color":"#1D1160",
@@ -185,7 +185,7 @@
 "id":"3983",
 "name":"Tyreke Evans",
 "season":2019,
-"similarity":45,
+"similarity":46,
 "seasons":[
 {
 "season":2018,
@@ -201,7 +201,7 @@
 "id":"2751",
 "name":"Monta Ellis",
 "season":2017,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2016,
@@ -217,7 +217,7 @@
 "id":"4065635",
 "name":"Ky Bowman",
 "season":2020,
-"similarity":25,
+"similarity":26,
 "seasons":[
 {
 "season":2020,
@@ -229,7 +229,7 @@
 "id":"6454",
 "name":"Shelvin Mack",
 "season":2017,
-"similarity":25,
+"similarity":26,
 "seasons":[
 {
 "season":2016,
@@ -253,7 +253,7 @@
 "id":"6507",
 "name":"Brad Wanamaker",
 "season":2021,
-"similarity":25,
+"similarity":26,
 "seasons":[
 {
 "season":2020,
@@ -273,7 +273,7 @@
 "id":"4240",
 "name":"Avery Bradley",
 "season":2018,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2017,

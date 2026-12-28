@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T02:20:16.526155+00:00",
+"forecast_ts":"2026-12-28T06:07:45.976002+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__8c76addddb__6a2507ece9",
-"team_run":"2026-12-28T0218Z__37c4d808f5__8d38fdd9d5"
+"run_id":"2026-12-28__7b4c695a19__6a2507ece9",
+"team_run":"2026-12-28T0605Z__c3f0b7d3ba__8d38fdd9d5"
 },
 "player":{
 "id":"5174983",
@@ -60,7 +60,7 @@
 "proj_war":[
 -0.9,
 1.0,
-3.4
+3.3
 ],
 "proj_gp":[
 48,
@@ -73,32 +73,32 @@
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.3151,
+"p65":0.3237,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0001,
-"team_2":0.0001,
-"team_3":0.0017,
-"any":0.0019
+"team_2":0.0006,
+"team_3":0.0011,
+"any":0.0018
 },
-"dpoy":0.0002,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0102,
-"team_2":0.0157,
-"any":0.0259
+"team_1":0.0096,
+"team_2":0.0179,
+"any":0.0275
 },
-"roy":0.0089,
+"roy":0.0111,
 "all_rookie":{
-"team_1":0.2397,
-"team_2":0.3651,
-"any":0.6048
+"team_1":0.2413,
+"team_2":0.3686,
+"any":0.6099
 },
-"smoy":0.006,
+"smoy":0.0067,
 "all_star":{
-"team_1":0.0091,
-"any":0.0091
+"team_1":0.0104,
+"any":0.0104
 },
 "mip":0.0
 },
@@ -110,12 +110,12 @@
 "rookie":true,
 "returning":false,
 "percentiles":{
-"ts":82,
+"ts":83,
 "usage100":57,
 "ft_pct":2,
 "fg3a_rate":5,
 "fta_rate":68,
-"ast100":49,
+"ast100":48,
 "tov100":72,
 "dreb100":83,
 "oreb100":96,
@@ -130,7 +130,7 @@
 "id":"4600663",
 "name":"Zach Edey",
 "season":2025,
-"similarity":38,
+"similarity":39,
 "seasons":[
 {
 "season":2025,
@@ -142,7 +142,7 @@
 },
 {
 "season":2027,
-"war":0.4
+"war":0.5
 }
 ]
 },
@@ -150,7 +150,7 @@
 "id":"4017837",
 "name":"Ivica Zubac",
 "season":2019,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2018,
@@ -182,7 +182,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2016,
-"similarity":26,
+"similarity":27,
 "seasons":[
 {
 "season":2016,
@@ -210,7 +210,7 @@
 "id":"3134908",
 "name":"Jakob Poeltl",
 "season":2018,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2017,
@@ -242,7 +242,7 @@
 "id":"4278067",
 "name":"Nic Claxton",
 "season":2024,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2023,
@@ -270,7 +270,7 @@
 "id":"5105565",
 "name":"Donovan Clingan",
 "season":2025,
-"similarity":20,
+"similarity":21,
 "seasons":[
 {
 "season":2025,
@@ -282,7 +282,7 @@
 },
 {
 "season":2027,
-"war":3.2
+"war":3.3
 }
 ]
 }

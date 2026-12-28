@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T02:20:16.526155+00:00",
+"forecast_ts":"2026-12-28T06:07:45.976002+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__8c76addddb__6a2507ece9",
-"team_run":"2026-12-28T0218Z__37c4d808f5__8d38fdd9d5"
+"run_id":"2026-12-28__7b4c695a19__6a2507ece9",
+"team_run":"2026-12-28T0605Z__c3f0b7d3ba__8d38fdd9d5"
 },
 "player":{
 "id":"6583",
@@ -60,11 +60,11 @@
 "proj_war":[
 4.0,
 6.9,
-10.1
+10.0
 ],
 "proj_gp":[
-49,
-68,
+48,
+67,
 75
 ],
 "proj_ppg":24.6,
@@ -73,21 +73,21 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.634,
+"p65":0.6211,
 "injury":null,
 "awards":{
-"mvp":0.0007,
+"mvp":0.0009,
 "all_nba":{
 "team_1":0.02,
-"team_2":0.0832,
-"team_3":0.1218,
-"any":0.225
+"team_2":0.0841,
+"team_3":0.1176,
+"any":0.2217
 },
-"dpoy":0.0004,
+"dpoy":0.0007,
 "all_def":{
-"team_1":0.0817,
-"team_2":0.1136,
-"any":0.1953
+"team_1":0.0759,
+"team_2":0.1192,
+"any":0.1951
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.3878,
-"any":0.3878
+"team_1":0.3923,
+"any":0.3923
 },
-"mip":0.017
+"mip":0.0154
 },
 "stocks100":3.8,
 "team_drtg":114.8,
@@ -111,7 +111,7 @@
 "returning":true,
 "percentiles":{
 "ts":64,
-"usage100":90,
+"usage100":91,
 "ft_pct":66,
 "fg3a_rate":10,
 "fta_rate":75,
@@ -120,7 +120,7 @@
 "dreb100":96,
 "oreb100":86,
 "blk100":90,
-"stl100":53
+"stl100":52
 },
 "team_name":"Wizards",
 "team_color":"#002B5C",
@@ -179,7 +179,7 @@
 "id":"2983",
 "name":"LaMarcus Aldridge",
 "season":2018,
-"similarity":37,
+"similarity":38,
 "seasons":[
 {
 "season":2017,
@@ -211,7 +211,7 @@
 "id":"996",
 "name":"Pau Gasol",
 "season":2017,
-"similarity":16,
+"similarity":17,
 "seasons":[
 {
 "season":2016,
@@ -235,7 +235,7 @@
 "id":"1977",
 "name":"Chris Bosh",
 "season":2016,
-"similarity":15,
+"similarity":16,
 "seasons":[
 {
 "season":2015,
@@ -251,7 +251,7 @@
 "id":"3206",
 "name":"Marc Gasol",
 "season":2015,
-"similarity":15,
+"similarity":16,
 "seasons":[
 {
 "season":2015,
@@ -303,7 +303,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2025,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2024,

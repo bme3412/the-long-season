@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T02:20:16.526155+00:00",
+"forecast_ts":"2026-12-28T06:07:45.976002+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__8c76addddb__6a2507ece9",
-"team_run":"2026-12-28T0218Z__37c4d808f5__8d38fdd9d5"
+"run_id":"2026-12-28__7b4c695a19__6a2507ece9",
+"team_run":"2026-12-28T0605Z__c3f0b7d3ba__8d38fdd9d5"
 },
 "player":{
 "id":"3032977",
@@ -59,7 +59,7 @@
 "war":4.0,
 "proj_war":[
 5.8,
-8.9,
+8.8,
 12.1
 ],
 "proj_gp":[
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.7267,
+"p65":0.7317,
 "injury":null,
 "awards":{
-"mvp":0.0125,
+"mvp":0.0101,
 "all_nba":{
-"team_1":0.2686,
-"team_2":0.3178,
-"team_3":0.1024,
-"any":0.6888
+"team_1":0.2629,
+"team_2":0.3169,
+"team_3":0.1156,
+"any":0.6954
 },
-"dpoy":0.0003,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.016,
-"team_2":0.0294,
-"any":0.0454
+"team_1":0.0151,
+"team_2":0.0271,
+"any":0.0422
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.8569,
-"any":0.8569
+"team_1":0.8592,
+"any":0.8592
 },
-"mip":0.0005
+"mip":0.0001
 },
 "stocks100":3.4,
 "team_drtg":114.2,
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":86,
+"ts":85,
 "usage100":97,
 "ft_pct":9,
 "fg3a_rate":11,
 "fta_rate":95,
 "ast100":81,
-"tov100":91,
+"tov100":90,
 "dreb100":98,
 "oreb100":89,
 "blk100":88,
-"stl100":35
+"stl100":34
 },
 "team_name":"Heat",
 "team_color":"#98002E",
@@ -203,7 +203,7 @@
 "id":"3059318",
 "name":"Joel Embiid",
 "season":2022,
-"similarity":20,
+"similarity":21,
 "seasons":[
 {
 "season":2021,
@@ -235,7 +235,7 @@
 "id":"6583",
 "name":"Anthony Davis",
 "season":2025,
-"similarity":15,
+"similarity":16,
 "seasons":[
 {
 "season":2024,
@@ -259,7 +259,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2021,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2021,
@@ -339,7 +339,7 @@
 "id":"4258",
 "name":"DeMarcus Cousins",
 "season":2017,
-"similarity":4,
+"similarity":5,
 "seasons":[
 {
 "season":2016,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T02:20:16.526155+00:00",
+"forecast_ts":"2026-12-28T06:07:45.976002+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__8c76addddb__6a2507ece9",
-"team_run":"2026-12-28T0218Z__37c4d808f5__8d38fdd9d5"
+"run_id":"2026-12-28__7b4c695a19__6a2507ece9",
+"team_run":"2026-12-28T0605Z__c3f0b7d3ba__8d38fdd9d5"
 },
 "player":{
 "id":"4278585",
@@ -58,7 +58,7 @@
 "impact_season":2.0,
 "war":1.7,
 "proj_war":[
-2.0,
+2.1,
 4.3,
 7.0
 ],
@@ -73,21 +73,21 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.5319,
+"p65":0.5262,
 "injury":null,
 "awards":{
 "mvp":0.0001,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0016,
-"team_3":0.0022,
-"any":0.0038
+"team_1":0.0001,
+"team_2":0.0006,
+"team_3":0.0015,
+"any":0.0022
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0034,
+"team_1":0.0022,
 "team_2":0.0044,
-"any":0.0078
+"any":0.0066
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0129,
+"smoy":0.0116,
 "all_star":{
-"team_1":0.0143,
-"any":0.0143
+"team_1":0.0131,
+"any":0.0131
 },
 "mip":0.0
 },
@@ -112,11 +112,11 @@
 "percentiles":{
 "ts":48,
 "usage100":49,
-"ft_pct":42,
-"fg3a_rate":94,
+"ft_pct":43,
+"fg3a_rate":93,
 "fta_rate":11,
 "ast100":81,
-"tov100":64,
+"tov100":62,
 "dreb100":25,
 "oreb100":40,
 "blk100":6,
@@ -149,7 +149,7 @@
 "id":"4277869",
 "name":"Jose Alvarado",
 "season":2026,
-"similarity":60,
+"similarity":61,
 "seasons":[
 {
 "season":2025,
@@ -169,7 +169,7 @@
 "id":"3934673",
 "name":"Donte DiVincenzo",
 "season":2025,
-"similarity":57,
+"similarity":58,
 "seasons":[
 {
 "season":2024,
@@ -193,7 +193,7 @@
 "id":"4004",
 "name":"Patty Mills",
 "season":2017,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2016,
@@ -225,7 +225,7 @@
 "id":"2990992",
 "name":"Marcus Smart",
 "season":2022,
-"similarity":32,
+"similarity":34,
 "seasons":[
 {
 "season":2021,
@@ -257,7 +257,7 @@
 "id":"2991230",
 "name":"Fred VanVleet",
 "season":2022,
-"similarity":30,
+"similarity":31,
 "seasons":[
 {
 "season":2021,
@@ -285,7 +285,7 @@
 "id":"4066436",
 "name":"De'Anthony Melton",
 "season":2023,
-"similarity":28,
+"similarity":29,
 "seasons":[
 {
 "season":2022,

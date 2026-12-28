@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T02:20:16.526155+00:00",
+"forecast_ts":"2026-12-28T06:07:45.976002+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__8c76addddb__6a2507ece9",
-"team_run":"2026-12-28T0218Z__37c4d808f5__8d38fdd9d5"
+"run_id":"2026-12-28__7b4c695a19__6a2507ece9",
+"team_run":"2026-12-28T0605Z__c3f0b7d3ba__8d38fdd9d5"
 },
 "player":{
 "id":"3135045",
@@ -58,12 +58,12 @@
 "impact_season":2.0,
 "war":1.6,
 "proj_war":[
-1.8,
+1.7,
 4.0,
 6.8
 ],
 "proj_gp":[
-48,
+49,
 68,
 76
 ],
@@ -73,21 +73,21 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.5169,
+"p65":0.5192,
 "injury":null,
 "awards":{
 "mvp":0.0001,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0021,
-"team_3":0.0049,
-"any":0.0072
+"team_1":0.0003,
+"team_2":0.0014,
+"team_3":0.0045,
+"any":0.0062
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0028,
-"team_2":0.0057,
-"any":0.0085
+"team_1":0.0025,
+"team_2":0.0049,
+"any":0.0074
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0283,
-"any":0.0283
+"team_1":0.0256,
+"any":0.0256
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":2.2,
 "team_drtg":113.6,
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":90,
+"ts":89,
 "usage100":64,
 "ft_pct":82,
 "fg3a_rate":90,
-"fta_rate":64,
+"fta_rate":65,
 "ast100":62,
 "tov100":72,
 "dreb100":28,
 "oreb100":20,
 "blk100":11,
-"stl100":65
+"stl100":64
 },
 "team_name":"Hornets",
 "team_color":"#1D1160",
@@ -179,7 +179,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2023,
-"similarity":32,
+"similarity":34,
 "seasons":[
 {
 "season":2022,
@@ -203,7 +203,7 @@
 "id":"2990984",
 "name":"Buddy Hield",
 "season":2023,
-"similarity":31,
+"similarity":32,
 "seasons":[
 {
 "season":2022,
@@ -235,7 +235,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2025,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2024,
@@ -259,7 +259,7 @@
 "id":"6588",
 "name":"Evan Fournier",
 "season":2021,
-"similarity":26,
+"similarity":27,
 "seasons":[
 {
 "season":2020,
@@ -287,7 +287,7 @@
 "id":"4278039",
 "name":"Nickeil Alexander-Walker",
 "season":2026,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2025,
@@ -307,7 +307,7 @@
 "id":"2566769",
 "name":"Malcolm Brogdon",
 "season":2023,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2022,

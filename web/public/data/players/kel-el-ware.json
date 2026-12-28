@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T02:20:16.526155+00:00",
+"forecast_ts":"2026-12-28T06:07:45.976002+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__8c76addddb__6a2507ece9",
-"team_run":"2026-12-28T0218Z__37c4d808f5__8d38fdd9d5"
+"run_id":"2026-12-28__7b4c695a19__6a2507ece9",
+"team_run":"2026-12-28T0605Z__c3f0b7d3ba__8d38fdd9d5"
 },
 "player":{
 "id":"5105623",
@@ -73,7 +73,7 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.0089,
+"p65":0.0086,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -86,8 +86,8 @@
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0,
-"team_2":0.0002,
-"any":0.0002
+"team_2":0.0001,
+"any":0.0001
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0002,
+"smoy":0.0004,
 "all_star":{
-"team_1":0.0083,
-"any":0.0083
+"team_1":0.0084,
+"any":0.0084
 },
 "mip":0.0
 },
@@ -120,7 +120,7 @@
 "dreb100":95,
 "oreb100":93,
 "blk100":91,
-"stl100":53
+"stl100":52
 },
 "team_name":"Bucks",
 "team_color":"#00471B",
@@ -143,7 +143,7 @@
 "id":"3102531",
 "name":"Kristaps Porzingis",
 "season":2017,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2016,
@@ -171,7 +171,7 @@
 "id":"5160992",
 "name":"Alex Sarr",
 "season":2026,
-"similarity":28,
+"similarity":29,
 "seasons":[
 {
 "season":2025,
@@ -191,7 +191,7 @@
 "id":"4432158",
 "name":"Evan Mobley",
 "season":2023,
-"similarity":27,
+"similarity":28,
 "seasons":[
 {
 "season":2022,
@@ -223,7 +223,7 @@
 "id":"4278562",
 "name":"Paul Reed",
 "season":2024,
-"similarity":27,
+"similarity":28,
 "seasons":[
 {
 "season":2023,
@@ -243,7 +243,7 @@
 },
 {
 "season":2027,
-"war":0.9
+"war":1.0
 }
 ]
 },
@@ -251,7 +251,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2016,
-"similarity":27,
+"similarity":28,
 "seasons":[
 {
 "season":2016,
@@ -279,7 +279,7 @@
 "id":"4396971",
 "name":"Naz Reid",
 "season":2022,
-"similarity":26,
+"similarity":28,
 "seasons":[
 {
 "season":2021,

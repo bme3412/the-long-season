@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T02:20:16.526155+00:00",
+"forecast_ts":"2026-12-28T06:07:45.976002+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__8c76addddb__6a2507ece9",
-"team_run":"2026-12-28T0218Z__37c4d808f5__8d38fdd9d5"
+"run_id":"2026-12-28__7b4c695a19__6a2507ece9",
+"team_run":"2026-12-28T0605Z__c3f0b7d3ba__8d38fdd9d5"
 },
 "player":{
 "id":"5211175",
@@ -59,12 +59,12 @@
 "war":0.3,
 "proj_war":[
 -1.3,
-0.9,
-3.2
+0.8,
+3.1
 ],
 "proj_gp":[
-61,
-77,
+60,
+78,
 82
 ],
 "proj_ppg":9.7,
@@ -73,21 +73,21 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.3304,
+"p65":0.3355,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
+"team_1":0.0001,
 "team_2":0.0001,
-"team_3":0.0006,
+"team_3":0.0005,
 "any":0.0007
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0039,
-"team_2":0.0077,
-"any":0.0116
+"team_1":0.0028,
+"team_2":0.0063,
+"any":0.0091
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0017,
+"smoy":0.0014,
 "all_star":{
-"team_1":0.0086,
-"any":0.0086
+"team_1":0.0089,
+"any":0.0089
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":3.6,
 "team_drtg":111.9,
@@ -113,14 +113,14 @@
 "ts":37,
 "usage100":36,
 "ft_pct":16,
-"fg3a_rate":40,
+"fg3a_rate":41,
 "fta_rate":16,
-"ast100":8,
-"tov100":19,
-"dreb100":45,
-"oreb100":72,
-"blk100":85,
-"stl100":69
+"ast100":9,
+"tov100":18,
+"dreb100":46,
+"oreb100":71,
+"blk100":84,
+"stl100":68
 },
 "team_name":"Mavericks",
 "team_color":"#00538C",
@@ -143,7 +143,7 @@
 "id":"4066383",
 "name":"Miles Bridges",
 "season":2019,
-"similarity":72,
+"similarity":73,
 "seasons":[
 {
 "season":2019,
@@ -167,7 +167,7 @@
 "id":"6591",
 "name":"Maurice Harkless",
 "season":2017,
-"similarity":63,
+"similarity":64,
 "seasons":[
 {
 "season":2016,
@@ -199,7 +199,7 @@
 "id":"4684806",
 "name":"Taylor Hendricks",
 "season":2026,
-"similarity":59,
+"similarity":60,
 "seasons":[
 {
 "season":2025,
@@ -219,7 +219,7 @@
 "id":"4431671",
 "name":"Jaden McDaniels",
 "season":2025,
-"similarity":58,
+"similarity":59,
 "seasons":[
 {
 "season":2024,
@@ -243,7 +243,7 @@
 "id":"4888725",
 "name":"Ryan Dunn",
 "season":2026,
-"similarity":52,
+"similarity":53,
 "seasons":[
 {
 "season":2025,
@@ -263,7 +263,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2023,
-"similarity":48,
+"similarity":49,
 "seasons":[
 {
 "season":2022,

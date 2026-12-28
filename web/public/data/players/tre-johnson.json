@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T02:20:16.526155+00:00",
+"forecast_ts":"2026-12-28T06:07:45.976002+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__8c76addddb__6a2507ece9",
-"team_run":"2026-12-28T0218Z__37c4d808f5__8d38fdd9d5"
+"run_id":"2026-12-28__7b4c695a19__6a2507ece9",
+"team_run":"2026-12-28T0605Z__c3f0b7d3ba__8d38fdd9d5"
 },
 "player":{
 "id":"5238230",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0002,
-"any":0.0002
+"team_1":0.0001,
+"any":0.0001
 },
 "mip":0.0
 },
@@ -110,16 +110,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":7,
+"ts":8,
 "usage100":65,
 "ft_pct":83,
 "fg3a_rate":77,
 "fta_rate":9,
 "ast100":12,
-"tov100":29,
-"dreb100":4,
-"oreb100":27,
-"blk100":1,
+"tov100":28,
+"dreb100":3,
+"oreb100":28,
+"blk100":2,
 "stl100":12
 },
 "team_name":"Wizards",
@@ -137,7 +137,7 @@
 "id":"4351851",
 "name":"Anfernee Simons",
 "season":2020,
-"similarity":58,
+"similarity":59,
 "seasons":[
 {
 "season":2019,
@@ -169,7 +169,7 @@
 "id":"5106258",
 "name":"Gradey Dick",
 "season":2024,
-"similarity":57,
+"similarity":58,
 "seasons":[
 {
 "season":2024,
@@ -185,7 +185,7 @@
 },
 {
 "season":2027,
-"war":-0.1
+"war":-0.0
 }
 ]
 },
@@ -193,7 +193,7 @@
 "id":"4565201",
 "name":"Malaki Branham",
 "season":2023,
-"similarity":57,
+"similarity":58,
 "seasons":[
 {
 "season":2023,
@@ -217,7 +217,7 @@
 "id":"4277890",
 "name":"Lonnie Walker IV",
 "season":2021,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2020,
@@ -249,7 +249,7 @@
 "id":"4683750",
 "name":"Jordan Hawkins",
 "season":2025,
-"similarity":47,
+"similarity":48,
 "seasons":[
 {
 "season":2024,
@@ -273,7 +273,7 @@
 "id":"4065651",
 "name":"Frank Jackson",
 "season":2019,
-"similarity":46,
+"similarity":48,
 "seasons":[
 {
 "season":2019,

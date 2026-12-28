@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T02:20:16.526155+00:00",
+"forecast_ts":"2026-12-28T06:07:45.976002+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__8c76addddb__6a2507ece9",
-"team_run":"2026-12-28T0218Z__37c4d808f5__8d38fdd9d5"
+"run_id":"2026-12-28__7b4c695a19__6a2507ece9",
+"team_run":"2026-12-28T0605Z__c3f0b7d3ba__8d38fdd9d5"
 },
 "player":{
 "id":"4351852",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0036,
-"any":0.0036
+"team_1":0.0052,
+"any":0.0052
 },
 "mip":0.0
 },
@@ -116,11 +116,11 @@
 "fg3a_rate":0,
 "fta_rate":99,
 "ast100":7,
-"tov100":29,
+"tov100":28,
 "dreb100":91,
 "oreb100":97,
 "blk100":96,
-"stl100":75
+"stl100":74
 },
 "team_name":"Celtics",
 "team_color":"#007A33",
@@ -179,7 +179,7 @@
 "id":"3442",
 "name":"DeAndre Jordan",
 "season":2015,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2015,
@@ -207,7 +207,7 @@
 "id":"2384",
 "name":"Dwight Howard",
 "season":2016,
-"similarity":15,
+"similarity":16,
 "seasons":[
 {
 "season":2015,
@@ -239,7 +239,7 @@
 "id":"4259",
 "name":"Ed Davis",
 "season":2016,
-"similarity":15,
+"similarity":16,
 "seasons":[
 {
 "season":2015,
@@ -271,7 +271,7 @@
 "id":"3032976",
 "name":"Rudy Gobert",
 "season":2018,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2017,
@@ -303,7 +303,7 @@
 "id":"2488653",
 "name":"Mason Plumlee",
 "season":2015,
-"similarity":7,
+"similarity":8,
 "seasons":[
 {
 "season":2015,
