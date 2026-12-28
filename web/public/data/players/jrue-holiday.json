@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T06:07:45.976002+00:00",
+"forecast_ts":"2026-12-28T23:44:42.191931+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__7b4c695a19__6a2507ece9",
-"team_run":"2026-12-28T0605Z__c3f0b7d3ba__8d38fdd9d5"
+"run_id":"2026-12-28__026c38ff18__6a2507ece9",
+"team_run":"2026-12-28T2343Z__c3f0b7d3ba__8d38fdd9d5"
 },
 "player":{
 "id":"3995",
@@ -58,9 +58,9 @@
 "impact_season":2.2,
 "war":1.6,
 "proj_war":[
-1.6,
+1.7,
 3.9,
-6.8
+6.7
 ],
 "proj_gp":[
 49,
@@ -73,21 +73,21 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.6393,
+"p65":0.6528,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0008,
-"team_2":0.0047,
-"team_3":0.012,
-"any":0.0175
+"team_1":0.0009,
+"team_2":0.0035,
+"team_3":0.0112,
+"any":0.0156
 },
-"dpoy":0.0012,
+"dpoy":0.0018,
 "all_def":{
-"team_1":0.054,
-"team_2":0.08,
-"any":0.134
+"team_1":0.0517,
+"team_2":0.0896,
+"any":0.1413
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.1286,
+"smoy":0.1304,
 "all_star":{
-"team_1":0.0442,
-"any":0.0442
+"team_1":0.0405,
+"any":0.0405
 },
-"mip":0.0001
+"mip":0.0003
 },
 "stocks100":2.9,
 "team_drtg":108.4,
@@ -179,7 +179,7 @@
 "id":"272",
 "name":"Manu Ginobili",
 "season":2016,
-"similarity":48,
+"similarity":46,
 "seasons":[
 {
 "season":2015,
@@ -203,7 +203,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2022,
-"similarity":38,
+"similarity":36,
 "seasons":[
 {
 "season":2021,
@@ -235,7 +235,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2026,
-"similarity":29,
+"similarity":27,
 "seasons":[
 {
 "season":2025,
@@ -255,7 +255,7 @@
 "id":"2382",
 "name":"Devin Harris",
 "season":2015,
-"similarity":18,
+"similarity":16,
 "seasons":[
 {
 "season":2015,
@@ -283,7 +283,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2022,
-"similarity":17,
+"similarity":15,
 "seasons":[
 {
 "season":2021,
@@ -315,7 +315,7 @@
 "id":"2968436",
 "name":"Joe Ingles",
 "season":2019,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2018,

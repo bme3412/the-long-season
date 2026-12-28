@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T06:07:45.976002+00:00",
+"forecast_ts":"2026-12-28T23:44:42.191931+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__7b4c695a19__6a2507ece9",
-"team_run":"2026-12-28T0605Z__c3f0b7d3ba__8d38fdd9d5"
+"run_id":"2026-12-28__026c38ff18__6a2507ece9",
+"team_run":"2026-12-28T2343Z__c3f0b7d3ba__8d38fdd9d5"
 },
 "player":{
 "id":"4066259",
@@ -59,12 +59,12 @@
 "war":0.9,
 "proj_war":[
 0.4,
-2.1,
+2.2,
 4.6
 ],
 "proj_gp":[
-36,
-56,
+37,
+57,
 65
 ],
 "proj_ppg":12.3,
@@ -73,7 +73,7 @@
 "max_gp":70,
 "can_miss":5,
 "ineligible_65":false,
-"p65":0.071,
+"p65":0.0697,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-06"
@@ -81,16 +81,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0009,
-"team_3":0.0033,
-"any":0.0042
+"team_1":0.0001,
+"team_2":0.0015,
+"team_3":0.003,
+"any":0.0046
 },
-"dpoy":0.0003,
+"dpoy":0.0004,
 "all_def":{
-"team_1":0.0023,
-"team_2":0.0029,
-"any":0.0052
+"team_1":0.0024,
+"team_2":0.0036,
+"any":0.006
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0275,
-"any":0.0275
+"team_1":0.0319,
+"any":0.0319
 },
 "mip":0.0
 },
@@ -188,7 +188,7 @@
 "id":"4015",
 "name":"Jeff Teague",
 "season":2020,
-"similarity":59,
+"similarity":57,
 "seasons":[
 {
 "season":2019,
@@ -208,7 +208,7 @@
 "id":"4299",
 "name":"Jeremy Lin",
 "season":2019,
-"similarity":56,
+"similarity":54,
 "seasons":[
 {
 "season":2018,
@@ -224,7 +224,7 @@
 "id":"3231",
 "name":"Ramon Sessions",
 "season":2016,
-"similarity":51,
+"similarity":49,
 "seasons":[
 {
 "season":2015,
@@ -248,7 +248,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2021,
-"similarity":39,
+"similarity":36,
 "seasons":[
 {
 "season":2020,
@@ -280,7 +280,7 @@
 "id":"4238",
 "name":"Eric Bledsoe",
 "season":2020,
-"similarity":33,
+"similarity":30,
 "seasons":[
 {
 "season":2019,
@@ -304,7 +304,7 @@
 "id":"4397040",
 "name":"Brandon Williams",
 "season":2026,
-"similarity":32,
+"similarity":30,
 "seasons":[
 {
 "season":2025,

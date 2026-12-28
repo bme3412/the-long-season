@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T06:07:45.976002+00:00",
+"forecast_ts":"2026-12-28T23:44:42.191931+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__7b4c695a19__6a2507ece9",
-"team_run":"2026-12-28T0605Z__c3f0b7d3ba__8d38fdd9d5"
+"run_id":"2026-12-28__026c38ff18__6a2507ece9",
+"team_run":"2026-12-28T2343Z__c3f0b7d3ba__8d38fdd9d5"
 },
 "player":{
 "id":"2991070",
@@ -73,7 +73,7 @@
 "max_gp":71,
 "can_miss":6,
 "ineligible_65":false,
-"p65":0.0461,
+"p65":0.055,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -85,9 +85,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0003,
-"team_2":0.0007,
-"any":0.001
+"team_1":0.0004,
+"team_2":0.0003,
+"any":0.0007
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0001,
+"smoy":0.0002,
 "all_star":{
-"team_1":0.0032,
-"any":0.0032
+"team_1":0.0033,
+"any":0.0033
 },
 "mip":0.0
 },
@@ -203,7 +203,7 @@
 "id":"2991043",
 "name":"Caris LeVert",
 "season":2025,
-"similarity":35,
+"similarity":33,
 "seasons":[
 {
 "season":2024,
@@ -227,7 +227,7 @@
 "id":"2797",
 "name":"Marvin Williams",
 "season":2018,
-"similarity":31,
+"similarity":28,
 "seasons":[
 {
 "season":2017,
@@ -251,7 +251,7 @@
 "id":"3078576",
 "name":"Derrick White",
 "season":2023,
-"similarity":26,
+"similarity":24,
 "seasons":[
 {
 "season":2022,
@@ -283,7 +283,7 @@
 "id":"3209",
 "name":"Jeff Green",
 "season":2021,
-"similarity":26,
+"similarity":24,
 "seasons":[
 {
 "season":2020,
@@ -315,7 +315,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2026,
-"similarity":25,
+"similarity":23,
 "seasons":[
 {
 "season":2025,
@@ -335,7 +335,7 @@
 "id":"6440",
 "name":"Tobias Harris",
 "season":2025,
-"similarity":24,
+"similarity":22,
 "seasons":[
 {
 "season":2024,

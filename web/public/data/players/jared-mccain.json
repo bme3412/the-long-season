@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T06:07:45.976002+00:00",
+"forecast_ts":"2026-12-28T23:44:42.191931+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__7b4c695a19__6a2507ece9",
-"team_run":"2026-12-28T0605Z__c3f0b7d3ba__8d38fdd9d5"
+"run_id":"2026-12-28__026c38ff18__6a2507ece9",
+"team_run":"2026-12-28T2343Z__c3f0b7d3ba__8d38fdd9d5"
 },
 "player":{
 "id":"4683778",
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8602,
+"p65":0.8605,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.001,
-"team_2":0.0088,
-"team_3":0.0236,
-"any":0.0334
+"team_1":0.0005,
+"team_2":0.0093,
+"team_3":0.0222,
+"any":0.032
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0041,
-"team_2":0.0087,
-"any":0.0128
+"team_1":0.0043,
+"team_2":0.0063,
+"any":0.0106
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0839,
-"any":0.0839
+"team_1":0.0872,
+"any":0.0872
 },
-"mip":0.0582
+"mip":0.0588
 },
 "stocks100":1.6,
 "team_drtg":111.1,
@@ -143,7 +143,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2017,
-"similarity":73,
+"similarity":71,
 "seasons":[
 {
 "season":2016,
@@ -171,7 +171,7 @@
 "id":"3907822",
 "name":"Malik Beasley",
 "season":2021,
-"similarity":67,
+"similarity":65,
 "seasons":[
 {
 "season":2020,
@@ -203,7 +203,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2022,
-"similarity":64,
+"similarity":62,
 "seasons":[
 {
 "season":2021,
@@ -235,7 +235,7 @@
 "id":"2528210",
 "name":"Tim Hardaway Jr.",
 "season":2017,
-"similarity":62,
+"similarity":60,
 "seasons":[
 {
 "season":2016,
@@ -267,7 +267,7 @@
 "id":"4395630",
 "name":"Devin Vassell",
 "season":2024,
-"similarity":53,
+"similarity":51,
 "seasons":[
 {
 "season":2023,
@@ -295,7 +295,7 @@
 "id":"4351851",
 "name":"Anfernee Simons",
 "season":2023,
-"similarity":53,
+"similarity":51,
 "seasons":[
 {
 "season":2022,

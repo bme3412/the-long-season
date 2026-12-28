@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T06:07:45.976002+00:00",
+"forecast_ts":"2026-12-28T23:44:42.191931+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__7b4c695a19__6a2507ece9",
-"team_run":"2026-12-28T0605Z__c3f0b7d3ba__8d38fdd9d5"
+"run_id":"2026-12-28__026c38ff18__6a2507ece9",
+"team_run":"2026-12-28T2343Z__c3f0b7d3ba__8d38fdd9d5"
 },
 "player":{
 "id":"4433083",
@@ -58,9 +58,9 @@
 "impact_season":6.3,
 "war":3.6,
 "proj_war":[
-5.8,
+5.7,
 8.5,
-11.6
+11.5
 ],
 "proj_gp":[
 62,
@@ -73,21 +73,21 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.4821,
+"p65":0.4669,
 "injury":null,
 "awards":{
-"mvp":0.0006,
+"mvp":0.0016,
 "all_nba":{
 "team_1":0.0075,
-"team_2":0.0421,
-"team_3":0.071,
-"any":0.1206
+"team_2":0.04,
+"team_3":0.0628,
+"any":0.1103
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0076,
-"team_2":0.0141,
-"any":0.0217
+"team_1":0.0075,
+"team_2":0.0159,
+"any":0.0234
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.2822,
+"smoy":0.2734,
 "all_star":{
-"team_1":0.3025,
-"any":0.3025
+"team_1":0.2939,
+"any":0.2939
 },
-"mip":0.0089
+"mip":0.0088
 },
 "stocks100":2.4,
 "team_drtg":108.9,
@@ -143,7 +143,7 @@
 "id":"3975",
 "name":"Stephen Curry",
 "season":2017,
-"similarity":26,
+"similarity":24,
 "seasons":[
 {
 "season":2016,
@@ -175,7 +175,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2017,
-"similarity":24,
+"similarity":22,
 "seasons":[
 {
 "season":2016,
@@ -207,7 +207,7 @@
 "id":"4065733",
 "name":"Ty Jerome",
 "season":2025,
-"similarity":22,
+"similarity":20,
 "seasons":[
 {
 "season":2024,
@@ -231,7 +231,7 @@
 "id":"4396993",
 "name":"Tyrese Haliburton",
 "season":2025,
-"similarity":21,
+"similarity":19,
 "seasons":[
 {
 "season":2024,
@@ -251,7 +251,7 @@
 "id":"6442",
 "name":"Kyrie Irving",
 "season":2019,
-"similarity":20,
+"similarity":18,
 "seasons":[
 {
 "season":2018,
@@ -283,7 +283,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2017,
-"similarity":19,
+"similarity":17,
 "seasons":[
 {
 "season":2016,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T06:07:45.976002+00:00",
+"forecast_ts":"2026-12-28T23:44:42.191931+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__7b4c695a19__6a2507ece9",
-"team_run":"2026-12-28T0605Z__c3f0b7d3ba__8d38fdd9d5"
+"run_id":"2026-12-28__026c38ff18__6a2507ece9",
+"team_run":"2026-12-28T2343Z__c3f0b7d3ba__8d38fdd9d5"
 },
 "player":{
 "id":"4683678",
@@ -60,7 +60,7 @@
 "proj_war":[
 -4.4,
 -1.9,
-0.2
+0.1
 ],
 "proj_gp":[
 61,
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6633,
+"p65":0.6659,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0002,
-"team_3":0.0004,
-"any":0.0006
+"team_2":0.0003,
+"team_3":0.0005,
+"any":0.0008
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0029,
-"team_2":0.007,
-"any":0.0099
+"team_1":0.0038,
+"team_2":0.0069,
+"any":0.0107
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0056,
+"smoy":0.0063,
 "all_star":{
-"team_1":0.0039,
-"any":0.0039
+"team_1":0.0037,
+"any":0.0037
 },
 "mip":0.0
 },
@@ -149,7 +149,7 @@
 "id":"2578213",
 "name":"Ben McLemore",
 "season":2016,
-"similarity":52,
+"similarity":50,
 "seasons":[
 {
 "season":2015,
@@ -181,7 +181,7 @@
 "id":"4914336",
 "name":"Shaedon Sharpe",
 "season":2024,
-"similarity":51,
+"similarity":49,
 "seasons":[
 {
 "season":2023,
@@ -205,7 +205,7 @@
 "id":"4590530",
 "name":"R.J. Hampton",
 "season":2022,
-"similarity":48,
+"similarity":46,
 "seasons":[
 {
 "season":2021,
@@ -229,7 +229,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2020,
-"similarity":47,
+"similarity":45,
 "seasons":[
 {
 "season":2020,
@@ -257,7 +257,7 @@
 "id":"4397020",
 "name":"Luguentz Dort",
 "season":2021,
-"similarity":45,
+"similarity":43,
 "seasons":[
 {
 "season":2020,
@@ -289,7 +289,7 @@
 "id":"4683027",
 "name":"Theo Maledon",
 "season":2021,
-"similarity":44,
+"similarity":42,
 "seasons":[
 {
 "season":2021,

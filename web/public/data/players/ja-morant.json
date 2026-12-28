@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T06:07:45.976002+00:00",
+"forecast_ts":"2026-12-28T23:44:42.191931+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__7b4c695a19__6a2507ece9",
-"team_run":"2026-12-28T0605Z__c3f0b7d3ba__8d38fdd9d5"
+"run_id":"2026-12-28__026c38ff18__6a2507ece9",
+"team_run":"2026-12-28T2343Z__c3f0b7d3ba__8d38fdd9d5"
 },
 "player":{
 "id":"4279888",
@@ -58,7 +58,7 @@
 "impact_season":-1.2,
 "war":0.3,
 "proj_war":[
--1.7,
+-1.6,
 0.8,
 3.7
 ],
@@ -67,27 +67,27 @@
 55,
 65
 ],
-"proj_ppg":16.7,
+"proj_ppg":16.6,
 "min":492,
 "games_left":50,
 "max_gp":66,
 "can_miss":1,
 "ineligible_65":false,
-"p65":0.0395,
+"p65":0.0365,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0005,
-"team_3":0.0005,
-"any":0.0011
+"team_1":0.0,
+"team_2":0.0001,
+"team_3":0.0007,
+"any":0.0008
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0008,
-"team_2":0.0012,
-"any":0.002
+"team_1":0.0003,
+"team_2":0.0008,
+"any":0.0011
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,7 +100,7 @@
 "team_1":0.0168,
 "any":0.0168
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":1.8,
 "team_drtg":108.4,
@@ -173,7 +173,7 @@
 "id":"4396907",
 "name":"Darius Garland",
 "season":2026,
-"similarity":57,
+"similarity":55,
 "seasons":[
 {
 "season":2025,
@@ -193,7 +193,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2020,
-"similarity":51,
+"similarity":48,
 "seasons":[
 {
 "season":2019,
@@ -225,7 +225,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2022,
-"similarity":47,
+"similarity":45,
 "seasons":[
 {
 "season":2021,
@@ -257,7 +257,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2018,
-"similarity":47,
+"similarity":45,
 "seasons":[
 {
 "season":2017,
@@ -289,7 +289,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2025,
-"similarity":44,
+"similarity":42,
 "seasons":[
 {
 "season":2024,
@@ -313,7 +313,7 @@
 "id":"4015",
 "name":"Jeff Teague",
 "season":2016,
-"similarity":44,
+"similarity":42,
 "seasons":[
 {
 "season":2015,

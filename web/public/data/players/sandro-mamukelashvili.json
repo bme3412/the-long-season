@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T06:07:45.976002+00:00",
+"forecast_ts":"2026-12-28T23:44:42.191931+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__7b4c695a19__6a2507ece9",
-"team_run":"2026-12-28T0605Z__c3f0b7d3ba__8d38fdd9d5"
+"run_id":"2026-12-28__026c38ff18__6a2507ece9",
+"team_run":"2026-12-28T2343Z__c3f0b7d3ba__8d38fdd9d5"
 },
 "player":{
 "id":"4278580",
@@ -58,16 +58,16 @@
 "impact_season":0.5,
 "war":1.4,
 "proj_war":[
-1.5,
-3.0,
+1.4,
+2.9,
 4.7
 ],
 "proj_gp":[
-61,
+62,
 77,
 82
 ],
-"proj_ppg":7.3,
+"proj_ppg":7.2,
 "min":634,
 "games_left":50,
 "max_gp":69,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0067,
-"any":0.0067
+"team_1":0.0065,
+"any":0.0065
 },
 "mip":0.0
 },
@@ -161,7 +161,7 @@
 "id":"2767",
 "name":"Ersan Ilyasova",
 "season":2016,
-"similarity":75,
+"similarity":73,
 "seasons":[
 {
 "season":2015,
@@ -193,7 +193,7 @@
 "id":"4341",
 "name":"Nicolo Melli",
 "season":2020,
-"similarity":72,
+"similarity":70,
 "seasons":[
 {
 "season":2020,
@@ -209,7 +209,7 @@
 "id":"4248",
 "name":"Al-Farouq Aminu",
 "season":2016,
-"similarity":71,
+"similarity":69,
 "seasons":[
 {
 "season":2015,
@@ -241,7 +241,7 @@
 "id":"2797",
 "name":"Marvin Williams",
 "season":2015,
-"similarity":67,
+"similarity":66,
 "seasons":[
 {
 "season":2015,
@@ -269,7 +269,7 @@
 "id":"4066268",
 "name":"Duop Reath",
 "season":2024,
-"similarity":65,
+"similarity":64,
 "seasons":[
 {
 "season":2024,
@@ -293,7 +293,7 @@
 "id":"3998",
 "name":"Jonas Jerebko",
 "season":2015,
-"similarity":64,
+"similarity":62,
 "seasons":[
 {
 "season":2015,

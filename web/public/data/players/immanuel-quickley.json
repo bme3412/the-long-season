@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T06:07:45.976002+00:00",
+"forecast_ts":"2026-12-28T23:44:42.191931+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__7b4c695a19__6a2507ece9",
-"team_run":"2026-12-28T0605Z__c3f0b7d3ba__8d38fdd9d5"
+"run_id":"2026-12-28__026c38ff18__6a2507ece9",
+"team_run":"2026-12-28T2343Z__c3f0b7d3ba__8d38fdd9d5"
 },
 "player":{
 "id":"4395724",
@@ -59,8 +59,8 @@
 "war":3.0,
 "proj_war":[
 4.3,
-7.0,
-10.1
+7.1,
+10.2
 ],
 "proj_gp":[
 50,
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6956,
+"p65":0.6977,
 "injury":null,
 "awards":{
-"mvp":0.0006,
+"mvp":0.0004,
 "all_nba":{
-"team_1":0.0044,
-"team_2":0.0277,
-"team_3":0.0529,
-"any":0.085
+"team_1":0.0047,
+"team_2":0.0273,
+"team_3":0.0587,
+"any":0.0907
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.004,
-"team_2":0.0066,
-"any":0.0106
+"team_1":0.0047,
+"team_2":0.0051,
+"any":0.0098
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.15,
-"any":0.15
+"team_1":0.1559,
+"any":0.1559
 },
-"mip":0.0019
+"mip":0.0021
 },
 "stocks100":1.4,
 "team_drtg":113.0,
@@ -167,7 +167,7 @@
 "id":"3133601",
 "name":"Devonte' Graham",
 "season":2021,
-"similarity":46,
+"similarity":44,
 "seasons":[
 {
 "season":2020,
@@ -195,7 +195,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2018,
-"similarity":43,
+"similarity":41,
 "seasons":[
 {
 "season":2017,
@@ -227,7 +227,7 @@
 "id":"2580782",
 "name":"Spencer Dinwiddie",
 "season":2018,
-"similarity":41,
+"similarity":39,
 "seasons":[
 {
 "season":2017,
@@ -259,7 +259,7 @@
 "id":"3074752",
 "name":"Terry Rozier",
 "season":2024,
-"similarity":37,
+"similarity":35,
 "seasons":[
 {
 "season":2023,
@@ -279,7 +279,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2016,
-"similarity":36,
+"similarity":34,
 "seasons":[
 {
 "season":2015,
@@ -311,7 +311,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2023,
-"similarity":34,
+"similarity":32,
 "seasons":[
 {
 "season":2023,

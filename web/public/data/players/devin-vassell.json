@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T06:07:45.976002+00:00",
+"forecast_ts":"2026-12-28T23:44:42.191931+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__7b4c695a19__6a2507ece9",
-"team_run":"2026-12-28T0605Z__c3f0b7d3ba__8d38fdd9d5"
+"run_id":"2026-12-28__026c38ff18__6a2507ece9",
+"team_run":"2026-12-28T2343Z__c3f0b7d3ba__8d38fdd9d5"
 },
 "player":{
 "id":"4395630",
@@ -60,7 +60,7 @@
 "proj_war":[
 2.8,
 5.1,
-7.8
+7.9
 ],
 "proj_gp":[
 52,
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.719,
+"p65":0.7239,
 "injury":null,
 "awards":{
-"mvp":0.0006,
+"mvp":0.0019,
 "all_nba":{
-"team_1":0.004,
-"team_2":0.0317,
-"team_3":0.0691,
-"any":0.1048
+"team_1":0.0077,
+"team_2":0.0327,
+"team_3":0.0679,
+"any":0.1083
 },
-"dpoy":0.0099,
+"dpoy":0.011,
 "all_def":{
-"team_1":0.0969,
-"team_2":0.129,
-"any":0.2259
+"team_1":0.0974,
+"team_2":0.1406,
+"any":0.238
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1548,
-"any":0.1548
+"team_1":0.1603,
+"any":0.1603
 },
-"mip":0.0
+"mip":0.0003
 },
 "stocks100":3.2,
 "team_drtg":104.8,
@@ -167,7 +167,7 @@
 "id":"4066436",
 "name":"De'Anthony Melton",
 "season":2024,
-"similarity":52,
+"similarity":50,
 "seasons":[
 {
 "season":2023,
@@ -195,7 +195,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2016,
-"similarity":46,
+"similarity":44,
 "seasons":[
 {
 "season":2015,
@@ -227,7 +227,7 @@
 "id":"2581018",
 "name":"Kentavious Caldwell-Pope",
 "season":2018,
-"similarity":45,
+"similarity":43,
 "seasons":[
 {
 "season":2017,
@@ -259,7 +259,7 @@
 "id":"6619",
 "name":"Terrence Ross",
 "season":2017,
-"similarity":39,
+"similarity":37,
 "seasons":[
 {
 "season":2016,
@@ -291,7 +291,7 @@
 "id":"4431823",
 "name":"Miles McBride",
 "season":2025,
-"similarity":39,
+"similarity":37,
 "seasons":[
 {
 "season":2024,
@@ -315,7 +315,7 @@
 "id":"3201",
 "name":"Jared Dudley",
 "season":2015,
-"similarity":38,
+"similarity":36,
 "seasons":[
 {
 "season":2015,

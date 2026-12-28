@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T06:07:45.976002+00:00",
+"forecast_ts":"2026-12-28T23:44:42.191931+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__7b4c695a19__6a2507ece9",
-"team_run":"2026-12-28T0605Z__c3f0b7d3ba__8d38fdd9d5"
+"run_id":"2026-12-28__026c38ff18__6a2507ece9",
+"team_run":"2026-12-28T2343Z__c3f0b7d3ba__8d38fdd9d5"
 },
 "player":{
 "id":"1966",
@@ -59,11 +59,11 @@
 "war":2.1,
 "proj_war":[
 2.6,
-5.2,
+5.1,
 8.3
 ],
 "proj_gp":[
-41,
+42,
 63,
 73
 ],
@@ -73,24 +73,24 @@
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.4449,
+"p65":0.45,
 "injury":{
-"status":"Out",
+"status":"Day-To-Day",
 "return_date":"2026-12-29"
 },
 "awards":{
-"mvp":0.0003,
+"mvp":0.0006,
 "all_nba":{
-"team_1":0.0085,
-"team_2":0.0435,
-"team_3":0.0774,
-"any":0.1294
+"team_1":0.0092,
+"team_2":0.0427,
+"team_3":0.0728,
+"any":0.1247
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0061,
-"team_2":0.0109,
-"any":0.017
+"team_1":0.0053,
+"team_2":0.0112,
+"any":0.0165
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2489,
-"any":0.2489
+"team_1":0.2371,
+"any":0.2371
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":2.3,
 "team_drtg":113.1,
@@ -206,7 +206,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2026,
-"similarity":9,
+"similarity":7,
 "seasons":[
 {
 "season":2025,
@@ -226,7 +226,7 @@
 "id":"272",
 "name":"Manu Ginobili",
 "season":2016,
-"similarity":5,
+"similarity":4,
 "seasons":[
 {
 "season":2015,
@@ -250,7 +250,7 @@
 "id":"662",
 "name":"Paul Pierce",
 "season":2015,
-"similarity":5,
+"similarity":4,
 "seasons":[
 {
 "season":2015,
@@ -270,7 +270,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2026,
-"similarity":3,
+"similarity":2,
 "seasons":[
 {
 "season":2025,
@@ -290,7 +290,7 @@
 "id":"3995",
 "name":"Jrue Holiday",
 "season":2026,
-"similarity":3,
+"similarity":2,
 "seasons":[
 {
 "season":2025,
@@ -310,7 +310,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2026,
-"similarity":2,
+"similarity":1,
 "seasons":[
 {
 "season":2025,

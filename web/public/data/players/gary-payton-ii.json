@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T06:07:45.976002+00:00",
+"forecast_ts":"2026-12-28T23:44:42.191931+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__7b4c695a19__6a2507ece9",
-"team_run":"2026-12-28T0605Z__c3f0b7d3ba__8d38fdd9d5"
+"run_id":"2026-12-28__026c38ff18__6a2507ece9",
+"team_run":"2026-12-28T2343Z__c3f0b7d3ba__8d38fdd9d5"
 },
 "player":{
 "id":"3134903",
@@ -59,7 +59,7 @@
 "war":0.4,
 "proj_war":[
 -0.5,
-0.7,
+0.8,
 2.2
 ],
 "proj_gp":[
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0007,
-"any":0.0007
+"team_1":0.0005,
+"any":0.0005
 },
 "mip":0.0
 },
@@ -191,7 +191,7 @@
 "id":"2367",
 "name":"Tony Allen",
 "season":2017,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2016,
@@ -207,7 +207,7 @@
 "id":"3244",
 "name":"Thaddeus Young",
 "season":2020,
-"similarity":16,
+"similarity":14,
 "seasons":[
 {
 "season":2019,
@@ -239,7 +239,7 @@
 "id":"6637",
 "name":"Kent Bazemore",
 "season":2021,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2020,
@@ -259,7 +259,7 @@
 "id":"2753",
 "name":"Raymond Felton",
 "season":2017,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2016,
@@ -283,7 +283,7 @@
 "id":"2527963",
 "name":"Victor Oladipo",
 "season":2023,
-"similarity":12,
+"similarity":11,
 "seasons":[
 {
 "season":2022,
@@ -299,7 +299,7 @@
 "id":"2581018",
 "name":"Kentavious Caldwell-Pope",
 "season":2026,
-"similarity":9,
+"similarity":8,
 "seasons":[
 {
 "season":2025,

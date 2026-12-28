@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T06:07:45.976002+00:00",
+"forecast_ts":"2026-12-28T23:44:42.191931+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__7b4c695a19__6a2507ece9",
-"team_run":"2026-12-28T0605Z__c3f0b7d3ba__8d38fdd9d5"
+"run_id":"2026-12-28__026c38ff18__6a2507ece9",
+"team_run":"2026-12-28T2343Z__c3f0b7d3ba__8d38fdd9d5"
 },
 "player":{
 "id":"3908845",
@@ -63,7 +63,7 @@
 2.6
 ],
 "proj_gp":[
-61,
+60,
 77,
 81
 ],
@@ -73,24 +73,24 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6994,
+"p65":0.7057,
 "injury":{
-"status":"Out",
+"status":"Day-To-Day",
 "return_date":"2026-12-30"
 },
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.001,
-"team_3":0.0029,
-"any":0.0039
+"team_1":0.0002,
+"team_2":0.0006,
+"team_3":0.0032,
+"any":0.004
 },
-"dpoy":0.0003,
+"dpoy":0.0001,
 "all_def":{
 "team_1":0.0061,
-"team_2":0.0113,
-"any":0.0174
+"team_2":0.0094,
+"any":0.0155
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0117,
-"any":0.0117
+"team_1":0.0102,
+"any":0.0102
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":2.9,
 "team_drtg":109.5,
@@ -188,7 +188,7 @@
 "id":"2327577",
 "name":"JaMychal Green",
 "season":2019,
-"similarity":46,
+"similarity":44,
 "seasons":[
 {
 "season":2018,
@@ -220,7 +220,7 @@
 "id":"6461",
 "name":"Markieff Morris",
 "season":2018,
-"similarity":43,
+"similarity":40,
 "seasons":[
 {
 "season":2017,
@@ -252,7 +252,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2022,
-"similarity":37,
+"similarity":35,
 "seasons":[
 {
 "season":2021,
@@ -284,7 +284,7 @@
 "id":"3439",
 "name":"Serge Ibaka",
 "season":2020,
-"similarity":37,
+"similarity":35,
 "seasons":[
 {
 "season":2019,
@@ -312,7 +312,7 @@
 "id":"3134907",
 "name":"Kyle Kuzma",
 "season":2026,
-"similarity":37,
+"similarity":35,
 "seasons":[
 {
 "season":2025,
@@ -332,7 +332,7 @@
 "id":"3146557",
 "name":"Jock Landale",
 "season":2026,
-"similarity":36,
+"similarity":33,
 "seasons":[
 {
 "season":2025,

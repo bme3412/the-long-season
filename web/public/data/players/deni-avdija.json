@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T06:07:45.976002+00:00",
+"forecast_ts":"2026-12-28T23:44:42.191931+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__7b4c695a19__6a2507ece9",
-"team_run":"2026-12-28T0605Z__c3f0b7d3ba__8d38fdd9d5"
+"run_id":"2026-12-28__026c38ff18__6a2507ece9",
+"team_run":"2026-12-28T2343Z__c3f0b7d3ba__8d38fdd9d5"
 },
 "player":{
 "id":"4683021",
@@ -67,27 +67,27 @@
 71,
 79
 ],
-"proj_ppg":23.4,
+"proj_ppg":23.5,
 "min":1010,
 "games_left":50,
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.7186,
+"p65":0.7185,
 "injury":null,
 "awards":{
-"mvp":0.0009,
+"mvp":0.0008,
 "all_nba":{
-"team_1":0.017,
-"team_2":0.0733,
-"team_3":0.1321,
-"any":0.2224
+"team_1":0.0158,
+"team_2":0.0812,
+"team_3":0.1271,
+"any":0.2241
 },
-"dpoy":0.0009,
+"dpoy":0.0004,
 "all_def":{
-"team_1":0.0271,
-"team_2":0.0476,
-"any":0.0747
+"team_1":0.0293,
+"team_2":0.0501,
+"any":0.0794
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.3649,
-"any":0.3649
+"team_1":0.3717,
+"any":0.3717
 },
-"mip":0.0021
+"mip":0.0022
 },
 "stocks100":2.3,
 "team_drtg":108.4,
@@ -167,7 +167,7 @@
 "id":"3989",
 "name":"Blake Griffin",
 "season":2019,
-"similarity":26,
+"similarity":24,
 "seasons":[
 {
 "season":2018,
@@ -199,7 +199,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2021,
-"similarity":24,
+"similarity":22,
 "seasons":[
 {
 "season":2020,
@@ -231,7 +231,7 @@
 "id":"4432573",
 "name":"Paolo Banchero",
 "season":2026,
-"similarity":24,
+"similarity":22,
 "seasons":[
 {
 "season":2025,
@@ -251,7 +251,7 @@
 "id":"4249",
 "name":"Gordon Hayward",
 "season":2015,
-"similarity":22,
+"similarity":20,
 "seasons":[
 {
 "season":2015,
@@ -279,7 +279,7 @@
 "id":"4701230",
 "name":"Jalen Johnson",
 "season":2026,
-"similarity":21,
+"similarity":19,
 "seasons":[
 {
 "season":2025,
@@ -299,7 +299,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2016,
-"similarity":20,
+"similarity":18,
 "seasons":[
 {
 "season":2015,

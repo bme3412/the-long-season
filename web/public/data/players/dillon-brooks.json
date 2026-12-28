@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T06:07:45.976002+00:00",
+"forecast_ts":"2026-12-28T23:44:42.191931+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__7b4c695a19__6a2507ece9",
-"team_run":"2026-12-28T0605Z__c3f0b7d3ba__8d38fdd9d5"
+"run_id":"2026-12-28__026c38ff18__6a2507ece9",
+"team_run":"2026-12-28T2343Z__c3f0b7d3ba__8d38fdd9d5"
 },
 "player":{
 "id":"3155526",
@@ -58,39 +58,39 @@
 "impact_season":-2.7,
 "war":-0.1,
 "proj_war":[
--2.4,
+-2.3,
 -0.2,
-2.0
+1.9
 ],
 "proj_gp":[
 49,
-69,
+68,
 76
 ],
-"proj_ppg":17.4,
+"proj_ppg":17.3,
 "min":787,
 "games_left":51,
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.5947,
+"p65":0.5901,
 "injury":{
 "status":"Out",
 "return_date":"2026-12-30"
 },
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0003,
-"team_2":0.0013,
-"team_3":0.0032,
-"any":0.0048
+"team_1":0.0002,
+"team_2":0.0016,
+"team_3":0.0041,
+"any":0.0059
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0008,
+"team_1":0.0013,
 "team_2":0.0011,
-"any":0.0019
+"any":0.0024
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0155,
-"any":0.0155
+"team_1":0.0163,
+"any":0.0163
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":1.1,
 "team_drtg":114.6,
@@ -188,7 +188,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2026,
-"similarity":63,
+"similarity":61,
 "seasons":[
 {
 "season":2025,
@@ -208,7 +208,7 @@
 "id":"6622",
 "name":"Mike Scott",
 "season":2018,
-"similarity":54,
+"similarity":52,
 "seasons":[
 {
 "season":2017,
@@ -236,7 +236,7 @@
 "id":"3134907",
 "name":"Kyle Kuzma",
 "season":2026,
-"similarity":48,
+"similarity":45,
 "seasons":[
 {
 "season":2025,
@@ -256,7 +256,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2024,
-"similarity":45,
+"similarity":43,
 "seasons":[
 {
 "season":2023,
@@ -272,7 +272,7 @@
 "id":"2394",
 "name":"Kevin Martin",
 "season":2015,
-"similarity":38,
+"similarity":36,
 "seasons":[
 {
 "season":2015,
@@ -288,7 +288,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2026,
-"similarity":38,
+"similarity":36,
 "seasons":[
 {
 "season":2025,
