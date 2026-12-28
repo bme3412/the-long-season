@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T18:49:25.953819+00:00",
+"forecast_ts":"2026-12-28T02:20:16.526155+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__faacd07fb5__6a2507ece9",
-"team_run":"2026-12-27T1846Z__bc2e141250__8d38fdd9d5"
+"run_id":"2026-12-28__8c76addddb__6a2507ece9",
+"team_run":"2026-12-28T0218Z__37c4d808f5__8d38fdd9d5"
 },
 "player":{
 "id":"5279130",
@@ -54,7 +54,7 @@
 "fta100":4.6,
 "fg3a_rate":0.385,
 "fta_rate":0.222,
-"impact":-3.3,
+"impact":-3.4,
 "impact_season":1.4,
 "war":-0.3,
 "proj_war":[
@@ -69,9 +69,9 @@
 ],
 "proj_ppg":11.6,
 "min":312,
-"games_left":51,
-"max_gp":64,
-"can_miss":-1,
+"games_left":50,
+"max_gp":63,
+"can_miss":-2,
 "ineligible_65":true,
 "p65":0.0,
 "injury":{
@@ -100,30 +100,30 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0003,
-"any":0.0003
+"team_1":0.0002,
+"any":0.0002
 },
 "mip":0.0
 },
 "stocks100":3.4,
-"team_drtg":114.5,
+"team_drtg":114.6,
 "d_ppg":3.9,
-"d_impact":8.6,
+"d_impact":8.5,
 "bench_share":0.29,
 "rookie":false,
 "returning":true,
 "percentiles":{
 "ts":69,
 "usage100":76,
-"ft_pct":24,
+"ft_pct":23,
 "fg3a_rate":32,
-"fta_rate":41,
+"fta_rate":40,
 "ast100":66,
-"tov100":63,
+"tov100":64,
 "dreb100":1,
 "oreb100":11,
 "blk100":57,
-"stl100":90
+"stl100":91
 },
 "team_name":"Nets",
 "team_color":"#000000",
@@ -140,7 +140,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2024,
-"similarity":48,
+"similarity":49,
 "seasons":[
 {
 "season":2023,
@@ -280,7 +280,7 @@
 "id":"4593803",
 "name":"Jalen Williams",
 "season":2023,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2023,
@@ -300,7 +300,7 @@
 },
 {
 "season":2027,
-"war":0.0
+"war":0.1
 }
 ]
 }

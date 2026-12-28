@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-27T18:49:25.953819+00:00",
+"forecast_ts":"2026-12-28T02:20:16.526155+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-27__faacd07fb5__6a2507ece9",
-"team_run":"2026-12-27T1846Z__bc2e141250__8d38fdd9d5"
+"run_id":"2026-12-28__8c76addddb__6a2507ece9",
+"team_run":"2026-12-28T0218Z__37c4d808f5__8d38fdd9d5"
 },
 "player":{
 "id":"2581018",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 61,
-78,
+77,
 82
 ],
 "proj_ppg":5.9,
@@ -73,21 +73,21 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.3396,
+"p65":0.339,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0,
-"any":0.0
+"team_3":0.0001,
+"any":0.0001
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0006,
-"team_2":0.0012,
-"any":0.0018
+"team_1":0.0008,
+"team_2":0.0015,
+"any":0.0023
 },
 "roy":0.0,
 "all_rookie":{
@@ -110,15 +110,15 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":54,
+"ts":53,
 "usage100":1,
 "ft_pct":81,
 "fg3a_rate":85,
-"fta_rate":9,
-"ast100":25,
+"fta_rate":8,
+"ast100":24,
 "tov100":4,
 "dreb100":19,
-"oreb100":18,
+"oreb100":17,
 "blk100":37,
 "stl100":69
 },
@@ -239,7 +239,7 @@
 },
 {
 "season":2027,
-"war":0.0
+"war":-0.0
 }
 ]
 },
@@ -247,7 +247,7 @@
 "id":"3201",
 "name":"Jared Dudley",
 "season":2019,
-"similarity":55,
+"similarity":56,
 "seasons":[
 {
 "season":2018,
@@ -295,7 +295,7 @@
 "id":"3033",
 "name":"P.J. Tucker",
 "season":2020,
-"similarity":53,
+"similarity":54,
 "seasons":[
 {
 "season":2019,
