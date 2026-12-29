@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T23:44:42.191931+00:00",
+"forecast_ts":"2026-12-29T06:58:36.049017+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__026c38ff18__6a2507ece9",
-"team_run":"2026-12-28T2343Z__c3f0b7d3ba__8d38fdd9d5"
+"run_id":"2026-12-29__7fe2db3788__6a2507ece9",
+"team_run":"2026-12-29T0657Z__e1a359de08__8d38fdd9d5"
 },
 "player":{
 "id":"4065778",
@@ -59,7 +59,7 @@
 "war":0.6,
 "proj_war":[
 -0.5,
-1.5,
+1.4,
 3.9
 ],
 "proj_gp":[
@@ -73,21 +73,21 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.5675,
+"p65":0.5549,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0,
+"team_1":0.0001,
 "team_2":0.0,
-"team_3":0.0001,
-"any":0.0001
+"team_3":0.0002,
+"any":0.0003
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0006,
+"team_1":0.001,
 "team_2":0.001,
-"any":0.0016
+"any":0.002
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0018,
+"smoy":0.0022,
 "all_star":{
-"team_1":0.0009,
-"any":0.0009
+"team_1":0.0019,
+"any":0.0019
 },
 "mip":0.0
 },
@@ -111,13 +111,13 @@
 "returning":false,
 "percentiles":{
 "ts":14,
-"usage100":30,
+"usage100":31,
 "ft_pct":65,
 "fg3a_rate":94,
 "fta_rate":13,
 "ast100":61,
 "tov100":40,
-"dreb100":60,
+"dreb100":61,
 "oreb100":55,
 "blk100":0,
 "stl100":52
@@ -173,7 +173,7 @@
 "id":"2583632",
 "name":"Royce O'Neale",
 "season":2023,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2022,
@@ -205,7 +205,7 @@
 "id":"2488958",
 "name":"Solomon Hill",
 "season":2020,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2019,
@@ -229,7 +229,7 @@
 "id":"4032",
 "name":"Wesley Matthews",
 "season":2018,
-"similarity":44,
+"similarity":45,
 "seasons":[
 {
 "season":2017,
@@ -261,7 +261,7 @@
 "id":"3003",
 "name":"Randy Foye",
 "season":2015,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2015,
@@ -305,7 +305,7 @@
 "id":"3201",
 "name":"Jared Dudley",
 "season":2017,
-"similarity":37,
+"similarity":38,
 "seasons":[
 {
 "season":2016,

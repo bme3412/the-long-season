@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T23:44:42.191931+00:00",
+"forecast_ts":"2026-12-29T06:58:36.049017+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__026c38ff18__6a2507ece9",
-"team_run":"2026-12-28T2343Z__c3f0b7d3ba__8d38fdd9d5"
+"run_id":"2026-12-29__7fe2db3788__6a2507ece9",
+"team_run":"2026-12-29T0657Z__e1a359de08__8d38fdd9d5"
 },
 "player":{
 "id":"4431680",
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8605,
+"p65":0.862,
 "injury":null,
 "awards":{
-"mvp":0.0006,
+"mvp":0.0003,
 "all_nba":{
-"team_1":0.0024,
-"team_2":0.0157,
-"team_3":0.0439,
-"any":0.062
+"team_1":0.0026,
+"team_2":0.0189,
+"team_3":0.0424,
+"any":0.0639
 },
-"dpoy":0.001,
+"dpoy":0.0004,
 "all_def":{
-"team_1":0.0188,
-"team_2":0.0316,
-"any":0.0504
+"team_1":0.0213,
+"team_2":0.0313,
+"any":0.0526
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1212,
-"any":0.1212
+"team_1":0.1224,
+"any":0.1224
 },
-"mip":0.0007
+"mip":0.0008
 },
 "stocks100":2.7,
 "team_drtg":109.7,
@@ -114,10 +114,10 @@
 "usage100":55,
 "ft_pct":39,
 "fg3a_rate":60,
-"fta_rate":32,
+"fta_rate":31,
 "ast100":47,
-"tov100":32,
-"dreb100":84,
+"tov100":33,
+"dreb100":85,
 "oreb100":77,
 "blk100":78,
 "stl100":29
@@ -203,7 +203,7 @@
 "id":"4278355",
 "name":"Obi Toppin",
 "season":2025,
-"similarity":58,
+"similarity":59,
 "seasons":[
 {
 "season":2024,
@@ -247,7 +247,7 @@
 "id":"4593125",
 "name":"Santi Aldama",
 "season":2026,
-"similarity":47,
+"similarity":48,
 "seasons":[
 {
 "season":2025,
@@ -267,7 +267,7 @@
 "id":"4397189",
 "name":"Jalen Smith",
 "season":2026,
-"similarity":43,
+"similarity":44,
 "seasons":[
 {
 "season":2025,

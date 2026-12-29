@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T23:44:42.191931+00:00",
+"forecast_ts":"2026-12-29T06:58:36.049017+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__026c38ff18__6a2507ece9",
-"team_run":"2026-12-28T2343Z__c3f0b7d3ba__8d38fdd9d5"
+"run_id":"2026-12-29__7fe2db3788__6a2507ece9",
+"team_run":"2026-12-29T0657Z__e1a359de08__8d38fdd9d5"
 },
 "player":{
 "id":"4871144",
@@ -67,27 +67,27 @@
 70,
 78
 ],
-"proj_ppg":23.4,
+"proj_ppg":23.5,
 "min":935,
 "games_left":51,
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.6494,
+"p65":0.6488,
 "injury":null,
 "awards":{
 "mvp":0.0093,
 "all_nba":{
-"team_1":0.1044,
-"team_2":0.242,
-"team_3":0.1709,
-"any":0.5173
+"team_1":0.1105,
+"team_2":0.2406,
+"team_3":0.1691,
+"any":0.5202
 },
-"dpoy":0.0002,
+"dpoy":0.0003,
 "all_def":{
-"team_1":0.0212,
-"team_2":0.04,
-"any":0.0612
+"team_1":0.0235,
+"team_2":0.0379,
+"any":0.0614
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.7943,
-"any":0.7943
+"team_1":0.7916,
+"any":0.7916
 },
-"mip":0.0251
+"mip":0.0301
 },
 "stocks100":2.5,
 "team_drtg":110.3,
@@ -113,8 +113,8 @@
 "ts":83,
 "usage100":91,
 "ft_pct":34,
-"fg3a_rate":12,
-"fta_rate":84,
+"fg3a_rate":13,
+"fta_rate":85,
 "ast100":94,
 "tov100":86,
 "dreb100":83,
@@ -161,7 +161,7 @@
 "id":"3112335",
 "name":"Nikola Jokic",
 "season":2020,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2019,
@@ -193,7 +193,7 @@
 "id":"3032977",
 "name":"Giannis Antetokounmpo",
 "season":2021,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2020,
@@ -225,7 +225,7 @@
 "id":"3155942",
 "name":"Domantas Sabonis",
 "season":2023,
-"similarity":19,
+"similarity":20,
 "seasons":[
 {
 "season":2022,
@@ -309,7 +309,7 @@
 "id":"4065648",
 "name":"Jayson Tatum",
 "season":2024,
-"similarity":15,
+"similarity":16,
 "seasons":[
 {
 "season":2023,
@@ -329,7 +329,7 @@
 },
 {
 "season":2027,
-"war":4.0
+"war":3.9
 }
 ]
 }

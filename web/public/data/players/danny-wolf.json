@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T23:44:42.191931+00:00",
+"forecast_ts":"2026-12-29T06:58:36.049017+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__026c38ff18__6a2507ece9",
-"team_run":"2026-12-28T2343Z__c3f0b7d3ba__8d38fdd9d5"
+"run_id":"2026-12-29__7fe2db3788__6a2507ece9",
+"team_run":"2026-12-29T0657Z__e1a359de08__8d38fdd9d5"
 },
 "player":{
 "id":"5107173",
@@ -63,7 +63,7 @@
 2.6
 ],
 "proj_gp":[
-48,
+47,
 68,
 77
 ],
@@ -73,7 +73,7 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.0658,
+"p65":0.0672,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -85,9 +85,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0,
+"team_1":0.0001,
 "team_2":0.0,
-"any":0.0
+"any":0.0001
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0007,
-"any":0.0007
+"team_1":0.0009,
+"any":0.0009
 },
 "mip":0.0
 },
@@ -111,16 +111,16 @@
 "returning":true,
 "percentiles":{
 "ts":43,
-"usage100":33,
+"usage100":34,
 "ft_pct":25,
 "fg3a_rate":82,
 "fta_rate":29,
 "ast100":48,
 "tov100":53,
-"dreb100":84,
+"dreb100":85,
 "oreb100":61,
-"blk100":52,
-"stl100":12
+"blk100":50,
+"stl100":11
 },
 "team_name":"Nets",
 "team_color":"#000000",
@@ -137,7 +137,7 @@
 "id":"3032978",
 "name":"Dario Saric",
 "season":2019,
-"similarity":45,
+"similarity":46,
 "seasons":[
 {
 "season":2018,
@@ -217,7 +217,7 @@
 "id":"4593016",
 "name":"Quinten Post",
 "season":2026,
-"similarity":37,
+"similarity":38,
 "seasons":[
 {
 "season":2025,
@@ -269,7 +269,7 @@
 "id":"4066336",
 "name":"Lauri Markkanen",
 "season":2020,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2019,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T23:44:42.191931+00:00",
+"forecast_ts":"2026-12-29T06:58:36.049017+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__026c38ff18__6a2507ece9",
-"team_run":"2026-12-28T2343Z__c3f0b7d3ba__8d38fdd9d5"
+"run_id":"2026-12-29__7fe2db3788__6a2507ece9",
+"team_run":"2026-12-29T0657Z__e1a359de08__8d38fdd9d5"
 },
 "player":{
 "id":"4698719",
@@ -60,7 +60,7 @@
 "proj_war":[
 -0.9,
 0.5,
-2.0
+2.1
 ],
 "proj_gp":[
 44,
@@ -69,9 +69,9 @@
 ],
 "proj_ppg":6.4,
 "min":450,
-"games_left":52,
-"max_gp":63,
-"can_miss":-2,
+"games_left":51,
+"max_gp":62,
+"can_miss":-3,
 "ineligible_65":true,
 "p65":0.0,
 "injury":{
@@ -95,18 +95,18 @@
 "roy":0.0002,
 "all_rookie":{
 "team_1":0.0143,
-"team_2":0.0657,
-"any":0.08
+"team_2":0.0726,
+"any":0.0869
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0009,
-"any":0.0009
+"team_1":0.0007,
+"any":0.0007
 },
 "mip":0.0
 },
 "stocks100":2.9,
-"team_drtg":112.8,
+"team_drtg":112.6,
 "d_ppg":0.0,
 "d_impact":0.0,
 "bench_share":0.88,
@@ -120,7 +120,7 @@
 "fta_rate":50,
 "ast100":0,
 "tov100":7,
-"dreb100":80,
+"dreb100":81,
 "oreb100":80,
 "blk100":84,
 "stl100":22
@@ -133,7 +133,7 @@
 "id":"4431680",
 "name":"Onyeka Okongwu",
 "season":2024,
-"similarity":43,
+"similarity":44,
 "seasons":[
 {
 "season":2023,
@@ -161,7 +161,7 @@
 "id":"4066218",
 "name":"Grant Williams",
 "season":2022,
-"similarity":31,
+"similarity":32,
 "seasons":[
 {
 "season":2021,
@@ -193,7 +193,7 @@
 "id":"3908845",
 "name":"John Collins",
 "season":2023,
-"similarity":26,
+"similarity":27,
 "seasons":[
 {
 "season":2022,

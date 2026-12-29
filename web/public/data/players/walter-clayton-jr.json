@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T23:44:42.191931+00:00",
+"forecast_ts":"2026-12-29T06:58:36.049017+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__026c38ff18__6a2507ece9",
-"team_run":"2026-12-28T2343Z__c3f0b7d3ba__8d38fdd9d5"
+"run_id":"2026-12-29__7fe2db3788__6a2507ece9",
+"team_run":"2026-12-29T0657Z__e1a359de08__8d38fdd9d5"
 },
 "player":{
 "id":"4896372",
@@ -59,15 +59,15 @@
 "war":-0.2,
 "proj_war":[
 -1.8,
--0.3,
-1.0
+-0.4,
+0.9
 ],
 "proj_gp":[
 60,
 76,
 81
 ],
-"proj_ppg":6.1,
+"proj_ppg":6.0,
 "min":467,
 "games_left":52,
 "max_gp":64,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0004,
-"any":0.0004
+"team_1":0.0006,
+"any":0.0006
 },
 "mip":0.0
 },
@@ -110,15 +110,15 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":61,
-"usage100":55,
+"ts":60,
+"usage100":56,
 "ft_pct":73,
 "fg3a_rate":77,
 "fta_rate":51,
 "ast100":88,
 "tov100":89,
 "dreb100":34,
-"oreb100":12,
+"oreb100":13,
 "blk100":22,
 "stl100":34
 },
@@ -137,7 +137,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2022,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2021,
@@ -189,7 +189,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2023,
-"similarity":34,
+"similarity":35,
 "seasons":[
 {
 "season":2022,
@@ -245,7 +245,7 @@
 "id":"4396907",
 "name":"Darius Garland",
 "season":2024,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2023,
@@ -273,7 +273,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2023,
-"similarity":28,
+"similarity":29,
 "seasons":[
 {
 "season":2022,
@@ -297,7 +297,7 @@
 },
 {
 "season":2027,
-"war":0.4
+"war":0.5
 }
 ]
 }

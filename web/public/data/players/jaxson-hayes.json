@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T23:44:42.191931+00:00",
+"forecast_ts":"2026-12-29T06:58:36.049017+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__026c38ff18__6a2507ece9",
-"team_run":"2026-12-28T2343Z__c3f0b7d3ba__8d38fdd9d5"
+"run_id":"2026-12-29__7fe2db3788__6a2507ece9",
+"team_run":"2026-12-29T0657Z__e1a359de08__8d38fdd9d5"
 },
 "player":{
 "id":"4397077",
@@ -58,7 +58,7 @@
 "impact_season":-0.1,
 "war":0.8,
 "proj_war":[
-0.1,
+0.2,
 1.8,
 3.9
 ],
@@ -73,7 +73,7 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.033,
+"p65":0.035,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -86,8 +86,8 @@
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0002,
-"team_2":0.0002,
-"any":0.0004
+"team_2":0.0003,
+"any":0.0005
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0002,
+"smoy":0.0,
 "all_star":{
-"team_1":0.0021,
-"any":0.0021
+"team_1":0.0017,
+"any":0.0017
 },
 "mip":0.0
 },
@@ -116,8 +116,8 @@
 "fg3a_rate":2,
 "fta_rate":98,
 "ast100":33,
-"tov100":50,
-"dreb100":80,
+"tov100":49,
+"dreb100":81,
 "oreb100":84,
 "blk100":90,
 "stl100":34
@@ -197,7 +197,7 @@
 "id":"4278049",
 "name":"Daniel Gafford",
 "season":2026,
-"similarity":47,
+"similarity":48,
 "seasons":[
 {
 "season":2025,
@@ -273,7 +273,7 @@
 },
 {
 "season":2027,
-"war":1.5
+"war":1.8
 }
 ]
 },
@@ -281,7 +281,7 @@
 "id":"4278076",
 "name":"Nick Richards",
 "season":2024,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2023,
@@ -309,7 +309,7 @@
 "id":"3906665",
 "name":"Brandon Clarke",
 "season":2023,
-"similarity":19,
+"similarity":20,
 "seasons":[
 {
 "season":2022,

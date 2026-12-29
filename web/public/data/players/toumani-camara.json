@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T23:44:42.191931+00:00",
+"forecast_ts":"2026-12-29T06:58:36.049017+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__026c38ff18__6a2507ece9",
-"team_run":"2026-12-28T2343Z__c3f0b7d3ba__8d38fdd9d5"
+"run_id":"2026-12-29__7fe2db3788__6a2507ece9",
+"team_run":"2026-12-29T0657Z__e1a359de08__8d38fdd9d5"
 },
 "player":{
 "id":"4431736",
@@ -59,7 +59,7 @@
 "war":1.3,
 "proj_war":[
 0.5,
-3.1,
+3.0,
 6.1
 ],
 "proj_gp":[
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8725,
+"p65":0.8667,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0008,
-"team_2":0.0046,
-"team_3":0.0139,
-"any":0.0193
+"team_1":0.0005,
+"team_2":0.0068,
+"team_3":0.011,
+"any":0.0183
 },
-"dpoy":0.0015,
+"dpoy":0.0014,
 "all_def":{
-"team_1":0.069,
-"team_2":0.1183,
-"any":0.1873
+"team_1":0.0677,
+"team_2":0.1152,
+"any":0.1829
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0742,
-"any":0.0742
+"team_1":0.0682,
+"any":0.0682
 },
 "mip":0.001
 },
@@ -116,10 +116,10 @@
 "fg3a_rate":89,
 "fta_rate":12,
 "ast100":11,
-"tov100":28,
-"dreb100":36,
+"tov100":29,
+"dreb100":35,
 "oreb100":45,
-"blk100":52,
+"blk100":50,
 "stl100":34
 },
 "team_name":"Trail Blazers",
@@ -181,7 +181,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2021,
-"similarity":64,
+"similarity":65,
 "seasons":[
 {
 "season":2020,

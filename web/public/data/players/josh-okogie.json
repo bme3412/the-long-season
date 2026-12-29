@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T23:44:42.191931+00:00",
+"forecast_ts":"2026-12-29T06:58:36.049017+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__026c38ff18__6a2507ece9",
-"team_run":"2026-12-28T2343Z__c3f0b7d3ba__8d38fdd9d5"
+"run_id":"2026-12-29__7fe2db3788__6a2507ece9",
+"team_run":"2026-12-29T0657Z__e1a359de08__8d38fdd9d5"
 },
 "player":{
 "id":"4065663",
@@ -119,11 +119,11 @@
 "fg3a_rate":79,
 "fta_rate":66,
 "ast100":23,
-"tov100":50,
+"tov100":49,
 "dreb100":41,
 "oreb100":66,
-"blk100":45,
-"stl100":93
+"blk100":44,
+"stl100":92
 },
 "team_name":"Jazz",
 "team_color":"#002B5C",
@@ -182,7 +182,7 @@
 "id":"6637",
 "name":"Kent Bazemore",
 "season":2020,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2019,
@@ -230,7 +230,7 @@
 "id":"3138160",
 "name":"Caleb Martin",
 "season":2025,
-"similarity":15,
+"similarity":16,
 "seasons":[
 {
 "season":2024,
@@ -282,7 +282,7 @@
 },
 {
 "season":2027,
-"war":-2.0
+"war":-1.8
 }
 ]
 },

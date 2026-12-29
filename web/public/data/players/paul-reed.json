@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T23:44:42.191931+00:00",
+"forecast_ts":"2026-12-29T06:58:36.049017+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__026c38ff18__6a2507ece9",
-"team_run":"2026-12-28T2343Z__c3f0b7d3ba__8d38fdd9d5"
+"run_id":"2026-12-29__7fe2db3788__6a2507ece9",
+"team_run":"2026-12-29T0657Z__e1a359de08__8d38fdd9d5"
 },
 "player":{
 "id":"4278562",
@@ -58,12 +58,12 @@
 "impact_season":0.8,
 "war":1.4,
 "proj_war":[
-1.5,
-3.3,
+1.4,
+3.2,
 5.5
 ],
 "proj_gp":[
-47,
+48,
 68,
 76
 ],
@@ -73,21 +73,21 @@
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.1977,
+"p65":0.2007,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
+"team_1":0.0,
 "team_2":0.0005,
-"team_3":0.0015,
-"any":0.0021
+"team_3":0.0013,
+"any":0.0018
 },
-"dpoy":0.0004,
+"dpoy":0.0005,
 "all_def":{
 "team_1":0.0069,
-"team_2":0.0117,
-"any":0.0186
+"team_2":0.0116,
+"any":0.0185
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0015,
 "all_star":{
-"team_1":0.0116,
-"any":0.0116
+"team_1":0.011,
+"any":0.011
 },
 "mip":0.0
 },
@@ -111,12 +111,12 @@
 "returning":true,
 "percentiles":{
 "ts":61,
-"usage100":53,
+"usage100":54,
 "ft_pct":32,
 "fg3a_rate":10,
-"fta_rate":52,
-"ast100":44,
-"tov100":50,
+"fta_rate":51,
+"ast100":43,
+"tov100":49,
 "dreb100":80,
 "oreb100":93,
 "blk100":88,
@@ -223,7 +223,7 @@
 "id":"3015",
 "name":"Paul Millsap",
 "season":2015,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2015,
@@ -251,7 +251,7 @@
 "id":"2580365",
 "name":"Larry Nance Jr.",
 "season":2019,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2018,
@@ -283,7 +283,7 @@
 "id":"2991282",
 "name":"Willie Cauley-Stein",
 "season":2020,
-"similarity":22,
+"similarity":23,
 "seasons":[
 {
 "season":2019,
@@ -307,7 +307,7 @@
 "id":"3999",
 "name":"James Johnson",
 "season":2015,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2015,

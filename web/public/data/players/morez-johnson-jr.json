@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T23:44:42.191931+00:00",
+"forecast_ts":"2026-12-29T06:58:36.049017+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__026c38ff18__6a2507ece9",
-"team_run":"2026-12-28T2343Z__c3f0b7d3ba__8d38fdd9d5"
+"run_id":"2026-12-29__7fe2db3788__6a2507ece9",
+"team_run":"2026-12-29T0657Z__e1a359de08__8d38fdd9d5"
 },
 "player":{
 "id":"4873153",
@@ -58,13 +58,13 @@
 "impact_season":-3.7,
 "war":-0.2,
 "proj_war":[
--2.5,
+-2.6,
 -0.4,
 1.6
 ],
 "proj_gp":[
-59,
-76,
+60,
+77,
 81
 ],
 "proj_ppg":8.0,
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0011,
+"roy":0.0019,
 "all_rookie":{
-"team_1":0.0486,
-"team_2":0.1784,
-"any":0.227
+"team_1":0.0516,
+"team_2":0.1752,
+"any":0.2268
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0016,
-"any":0.0016
+"team_1":0.0021,
+"any":0.0021
 },
 "mip":0.0
 },
@@ -110,17 +110,17 @@
 "rookie":true,
 "returning":false,
 "percentiles":{
-"ts":16,
+"ts":15,
 "usage100":43,
 "ft_pct":30,
 "fg3a_rate":13,
-"fta_rate":57,
+"fta_rate":58,
 "ast100":41,
 "tov100":53,
 "dreb100":77,
 "oreb100":90,
-"blk100":52,
-"stl100":60
+"blk100":50,
+"stl100":59
 },
 "team_name":"Mavericks",
 "team_color":"#00538C",
@@ -130,7 +130,7 @@
 "id":"4610139",
 "name":"Jeremy Sochan",
 "season":2023,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2023,
@@ -154,7 +154,7 @@
 "id":"4066392",
 "name":"Isaiah Roby",
 "season":2021,
-"similarity":46,
+"similarity":47,
 "seasons":[
 {
 "season":2020,
@@ -210,7 +210,7 @@
 "id":"4431679",
 "name":"Precious Achiuwa",
 "season":2022,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2021,
@@ -274,7 +274,7 @@
 "id":"6647",
 "name":"Henry Sims",
 "season":2015,
-"similarity":34,
+"similarity":35,
 "seasons":[
 {
 "season":2015,

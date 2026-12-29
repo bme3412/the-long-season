@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T23:44:42.191931+00:00",
+"forecast_ts":"2026-12-29T06:58:36.049017+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__026c38ff18__6a2507ece9",
-"team_run":"2026-12-28T2343Z__c3f0b7d3ba__8d38fdd9d5"
+"run_id":"2026-12-29__7fe2db3788__6a2507ece9",
+"team_run":"2026-12-29T0657Z__e1a359de08__8d38fdd9d5"
 },
 "player":{
 "id":"4396907",
@@ -58,12 +58,12 @@
 "impact_season":-3.5,
 "war":0.2,
 "proj_war":[
--1.7,
+-1.8,
 0.4,
-2.8
+2.7
 ],
 "proj_gp":[
-51,
+50,
 70,
 78
 ],
@@ -73,7 +73,7 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.655,
+"p65":0.6476,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2026-12-29"
@@ -83,14 +83,14 @@
 "all_nba":{
 "team_1":0.0001,
 "team_2":0.0006,
-"team_3":0.0014,
-"any":0.0021
+"team_3":0.0021,
+"any":0.0028
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0015,
-"team_2":0.0024,
-"any":0.0039
+"team_1":0.0018,
+"team_2":0.0025,
+"any":0.0043
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0106,
-"any":0.0106
+"team_1":0.0117,
+"any":0.0117
 },
-"mip":0.0003
+"mip":0.0006
 },
 "stocks100":1.4,
 "team_drtg":114.8,
@@ -113,7 +113,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":54,
+"ts":55,
 "usage100":89,
 "ft_pct":73,
 "fg3a_rate":40,
@@ -176,7 +176,7 @@
 "id":"4277811",
 "name":"Collin Sexton",
 "season":2025,
-"similarity":26,
+"similarity":27,
 "seasons":[
 {
 "season":2024,
@@ -264,7 +264,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2023,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2022,
@@ -288,7 +288,7 @@
 },
 {
 "season":2027,
-"war":0.4
+"war":0.5
 }
 ]
 },
@@ -328,7 +328,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2026,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2025,

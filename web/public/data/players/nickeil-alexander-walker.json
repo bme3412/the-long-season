@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T23:44:42.191931+00:00",
+"forecast_ts":"2026-12-29T06:58:36.049017+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__026c38ff18__6a2507ece9",
-"team_run":"2026-12-28T2343Z__c3f0b7d3ba__8d38fdd9d5"
+"run_id":"2026-12-29__7fe2db3788__6a2507ece9",
+"team_run":"2026-12-29T0657Z__e1a359de08__8d38fdd9d5"
 },
 "player":{
 "id":"4278039",
@@ -60,7 +60,7 @@
 "proj_war":[
 1.1,
 3.5,
-6.4
+6.5
 ],
 "proj_gp":[
 62,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8645,
+"p65":0.8669,
 "injury":null,
 "awards":{
-"mvp":0.0005,
+"mvp":0.0008,
 "all_nba":{
-"team_1":0.0085,
-"team_2":0.0445,
-"team_3":0.0847,
-"any":0.1377
+"team_1":0.0084,
+"team_2":0.0398,
+"team_3":0.084,
+"any":0.1322
 },
 "dpoy":0.0002,
 "all_def":{
-"team_1":0.0209,
-"team_2":0.0361,
-"any":0.057
+"team_1":0.0186,
+"team_2":0.0354,
+"any":0.054
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2046,
-"any":0.2046
+"team_1":0.2061,
+"any":0.2061
 },
-"mip":0.0015
+"mip":0.0013
 },
 "stocks100":2.5,
 "team_drtg":109.7,
@@ -110,16 +110,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":22,
-"usage100":90,
-"ft_pct":90,
+"ts":21,
+"usage100":89,
+"ft_pct":91,
 "fg3a_rate":70,
-"fta_rate":57,
+"fta_rate":58,
 "ast100":51,
 "tov100":45,
-"dreb100":10,
+"dreb100":11,
 "oreb100":32,
-"blk100":52,
+"blk100":50,
 "stl100":52
 },
 "team_name":"Hawks",
@@ -173,7 +173,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2022,
-"similarity":58,
+"similarity":59,
 "seasons":[
 {
 "season":2021,
@@ -233,7 +233,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2025,
-"similarity":52,
+"similarity":53,
 "seasons":[
 {
 "season":2024,
@@ -257,7 +257,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2020,
-"similarity":51,
+"similarity":52,
 "seasons":[
 {
 "season":2019,
@@ -289,7 +289,7 @@
 "id":"2778",
 "name":"CJ Miles",
 "season":2016,
-"similarity":48,
+"similarity":49,
 "seasons":[
 {
 "season":2015,

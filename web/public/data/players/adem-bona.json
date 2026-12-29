@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T23:44:42.191931+00:00",
+"forecast_ts":"2026-12-29T06:58:36.049017+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__026c38ff18__6a2507ece9",
-"team_run":"2026-12-28T2343Z__c3f0b7d3ba__8d38fdd9d5"
+"run_id":"2026-12-29__7fe2db3788__6a2507ece9",
+"team_run":"2026-12-29T0657Z__e1a359de08__8d38fdd9d5"
 },
 "player":{
 "id":"5105637",
@@ -60,10 +60,10 @@
 "proj_war":[
 -1.8,
 -0.5,
-0.5
+0.4
 ],
 "proj_gp":[
-35,
+36,
 55,
 71
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0,
-"any":0.0
+"team_1":0.0001,
+"any":0.0001
 },
 "mip":0.0
 },
@@ -115,8 +115,8 @@
 "ft_pct":3,
 "fg3a_rate":7,
 "fta_rate":34,
-"ast100":7,
-"tov100":18,
+"ast100":8,
+"tov100":17,
 "dreb100":82,
 "oreb100":92,
 "blk100":98,
@@ -275,7 +275,7 @@
 "id":"4222252",
 "name":"Isaiah Hartenstein",
 "season":2023,
-"similarity":9,
+"similarity":10,
 "seasons":[
 {
 "season":2022,

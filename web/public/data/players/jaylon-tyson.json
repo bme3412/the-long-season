@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T23:44:42.191931+00:00",
+"forecast_ts":"2026-12-29T06:58:36.049017+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__026c38ff18__6a2507ece9",
-"team_run":"2026-12-28T2343Z__c3f0b7d3ba__8d38fdd9d5"
+"run_id":"2026-12-29__7fe2db3788__6a2507ece9",
+"team_run":"2026-12-29T0657Z__e1a359de08__8d38fdd9d5"
 },
 "player":{
 "id":"4683747",
@@ -54,8 +54,8 @@
 "fta100":1.6,
 "fg3a_rate":0.612,
 "fta_rate":0.107,
-"impact":-3.3,
-"impact_season":-7.0,
+"impact":-3.4,
+"impact_season":-7.1,
 "war":-0.3,
 "proj_war":[
 -3.0,
@@ -63,15 +63,15 @@
 0.9
 ],
 "proj_gp":[
-33,
+32,
 55,
 65
 ],
 "proj_ppg":7.5,
 "min":385,
-"games_left":50,
-"max_gp":64,
-"can_miss":-1,
+"games_left":49,
+"max_gp":63,
+"can_miss":-2,
 "ineligible_65":true,
 "p65":0.0,
 "injury":{
@@ -100,15 +100,15 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0004,
-"any":0.0004
+"team_1":0.0002,
+"any":0.0002
 },
 "mip":0.0
 },
 "stocks100":2.0,
-"team_drtg":115.4,
+"team_drtg":115.9,
 "d_ppg":-6.6,
-"d_impact":-5.8,
+"d_impact":-5.9,
 "bench_share":0.65,
 "rookie":false,
 "returning":true,
@@ -119,10 +119,10 @@
 "fg3a_rate":79,
 "fta_rate":10,
 "ast100":47,
-"tov100":62,
+"tov100":63,
 "dreb100":34,
 "oreb100":32,
-"blk100":37,
+"blk100":36,
 "stl100":34
 },
 "team_name":"Cavaliers",
@@ -146,7 +146,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2026,
-"similarity":26,
+"similarity":25,
 "seasons":[
 {
 "season":2025,
@@ -166,7 +166,7 @@
 "id":"3059316",
 "name":"Wayne Selden",
 "season":2019,
-"similarity":25,
+"similarity":24,
 "seasons":[
 {
 "season":2018,
@@ -210,7 +210,7 @@
 },
 {
 "season":2027,
-"war":-0.5
+"war":-0.4
 }
 ]
 },

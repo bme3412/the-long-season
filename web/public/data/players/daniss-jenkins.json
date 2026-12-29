@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T23:44:42.191931+00:00",
+"forecast_ts":"2026-12-29T06:58:36.049017+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__026c38ff18__6a2507ece9",
-"team_run":"2026-12-28T2343Z__c3f0b7d3ba__8d38fdd9d5"
+"run_id":"2026-12-29__7fe2db3788__6a2507ece9",
+"team_run":"2026-12-29T0657Z__e1a359de08__8d38fdd9d5"
 },
 "player":{
 "id":"5107199",
@@ -59,8 +59,8 @@
 "war":0.8,
 "proj_war":[
 -0.5,
-1.9,
-4.5
+1.8,
+4.4
 ],
 "proj_gp":[
 62,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8603,
+"p65":0.8631,
 "injury":null,
 "awards":{
-"mvp":0.0003,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.001,
-"team_2":0.0064,
-"team_3":0.0155,
-"any":0.0229
+"team_1":0.0009,
+"team_2":0.0042,
+"team_3":0.0166,
+"any":0.0217
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0093,
-"team_2":0.0143,
-"any":0.0236
+"team_1":0.0064,
+"team_2":0.0155,
+"any":0.0219
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0671,
-"any":0.0671
+"team_1":0.0673,
+"any":0.0673
 },
-"mip":0.0076
+"mip":0.0071
 },
 "stocks100":1.6,
 "team_drtg":109.5,
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":49,
+"ts":50,
 "usage100":65,
 "ft_pct":93,
 "fg3a_rate":55,
@@ -143,7 +143,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2018,
-"similarity":76,
+"similarity":77,
 "seasons":[
 {
 "season":2018,
@@ -171,7 +171,7 @@
 "id":"4397002",
 "name":"Ayo Dosunmu",
 "season":2025,
-"similarity":63,
+"similarity":64,
 "seasons":[
 {
 "season":2024,
@@ -187,7 +187,7 @@
 },
 {
 "season":2027,
-"war":1.8
+"war":1.9
 }
 ]
 },
@@ -195,7 +195,7 @@
 "id":"3074752",
 "name":"Terry Rozier",
 "season":2020,
-"similarity":60,
+"similarity":61,
 "seasons":[
 {
 "season":2019,
@@ -227,7 +227,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2024,
-"similarity":60,
+"similarity":61,
 "seasons":[
 {
 "season":2023,
@@ -255,7 +255,7 @@
 "id":"2566769",
 "name":"Malcolm Brogdon",
 "season":2018,
-"similarity":59,
+"similarity":60,
 "seasons":[
 {
 "season":2017,

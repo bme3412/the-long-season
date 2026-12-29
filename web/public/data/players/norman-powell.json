@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-28T23:44:42.191931+00:00",
+"forecast_ts":"2026-12-29T06:58:36.049017+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-28__026c38ff18__6a2507ece9",
-"team_run":"2026-12-28T2343Z__c3f0b7d3ba__8d38fdd9d5"
+"run_id":"2026-12-29__7fe2db3788__6a2507ece9",
+"team_run":"2026-12-29T0657Z__e1a359de08__8d38fdd9d5"
 },
 "player":{
 "id":"2595516",
@@ -60,7 +60,7 @@
 "proj_war":[
 -0.3,
 1.7,
-4.4
+4.5
 ],
 "proj_gp":[
 38,
@@ -73,21 +73,21 @@
 "max_gp":72,
 "can_miss":7,
 "ineligible_65":false,
-"p65":0.3559,
+"p65":0.3594,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0015,
-"team_3":0.0047,
-"any":0.0063
+"team_1":0.0002,
+"team_2":0.0013,
+"team_3":0.0039,
+"any":0.0054
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0007,
-"team_2":0.0022,
-"any":0.0029
+"team_1":0.0014,
+"team_2":0.0014,
+"any":0.0028
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0193,
-"any":0.0193
+"team_1":0.0189,
+"any":0.0189
 },
 "mip":0.0
 },
@@ -110,13 +110,13 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":53,
+"ts":54,
 "usage100":92,
 "ft_pct":55,
-"fg3a_rate":39,
+"fg3a_rate":40,
 "fta_rate":89,
 "ast100":30,
-"tov100":62,
+"tov100":63,
 "dreb100":7,
 "oreb100":2,
 "blk100":11,
@@ -197,7 +197,7 @@
 "id":"165",
 "name":"Jamal Crawford",
 "season":2015,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2015,
@@ -261,7 +261,7 @@
 "id":"2382",
 "name":"Devin Harris",
 "season":2018,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2017,
@@ -281,7 +281,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2023,
-"similarity":20,
+"similarity":21,
 "seasons":[
 {
 "season":2022,
