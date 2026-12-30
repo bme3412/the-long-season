@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-29T21:10:59.401041+00:00",
+"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-29__f9d3f70382__6a2507ece9",
-"team_run":"2026-12-29T2108Z__e1a359de08__8d38fdd9d5"
+"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
+"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
 },
 "player":{
 "id":"4897262",
@@ -113,16 +113,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":51,
-"usage100":11,
-"ft_pct":70,
+"ts":52,
+"usage100":12,
+"ft_pct":71,
 "fg3a_rate":67,
 "fta_rate":31,
 "ast100":25,
 "tov100":25,
 "dreb100":2,
 "oreb100":77,
-"blk100":44,
+"blk100":43,
 "stl100":69
 },
 "team_name":"Warriors",
@@ -172,7 +172,7 @@
 "id":"4397020",
 "name":"Luguentz Dort",
 "season":2024,
-"similarity":58,
+"similarity":57,
 "seasons":[
 {
 "season":2023,
@@ -192,7 +192,7 @@
 },
 {
 "season":2027,
-"war":0.4
+"war":0.2
 }
 ]
 },
@@ -200,7 +200,7 @@
 "id":"4396909",
 "name":"Aaron Nesmith",
 "season":2023,
-"similarity":55,
+"similarity":54,
 "seasons":[
 {
 "season":2022,
@@ -224,7 +224,7 @@
 },
 {
 "season":2027,
-"war":0.3
+"war":0.5
 }
 ]
 },
@@ -232,7 +232,7 @@
 "id":"4432811",
 "name":"Josh Green",
 "season":2025,
-"similarity":53,
+"similarity":52,
 "seasons":[
 {
 "season":2024,
@@ -256,7 +256,7 @@
 "id":"3136777",
 "name":"Jae'Sean Tate",
 "season":2021,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2021,
@@ -284,7 +284,7 @@
 "id":"4432822",
 "name":"Isaac Okoro",
 "season":2025,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2024,
@@ -300,7 +300,7 @@
 },
 {
 "season":2027,
-"war":-0.0
+"war":-0.2
 }
 ]
 }

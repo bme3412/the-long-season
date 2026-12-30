@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-29T21:10:59.401041+00:00",
+"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-29__f9d3f70382__6a2507ece9",
-"team_run":"2026-12-29T2108Z__e1a359de08__8d38fdd9d5"
+"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
+"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
 },
 "player":{
 "id":"4701233",
@@ -58,9 +58,9 @@
 "impact_season":-3.2,
 "war":0.2,
 "proj_war":[
--0.7,
+-0.6,
 0.4,
-1.7
+1.6
 ],
 "proj_gp":[
 35,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0,
-"any":0.0
+"team_1":0.0001,
+"any":0.0001
 },
 "mip":0.0
 },
@@ -110,13 +110,13 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":41,
+"ts":42,
 "usage100":2,
 "ft_pct":95,
 "fg3a_rate":27,
 "fta_rate":50,
 "ast100":78,
-"tov100":76,
+"tov100":77,
 "dreb100":60,
 "oreb100":75,
 "blk100":82,
@@ -149,7 +149,7 @@
 "id":"6637",
 "name":"Kent Bazemore",
 "season":2015,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2015,
@@ -177,7 +177,7 @@
 "id":"3062667",
 "name":"DeAndre' Bembry",
 "season":2019,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2018,
@@ -205,7 +205,7 @@
 "id":"3922230",
 "name":"Aaron Holiday",
 "season":2022,
-"similarity":15,
+"similarity":14,
 "seasons":[
 {
 "season":2021,
@@ -237,7 +237,7 @@
 "id":"4065670",
 "name":"Bruce Brown",
 "season":2020,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2019,
@@ -269,7 +269,7 @@
 "id":"3136777",
 "name":"Jae'Sean Tate",
 "season":2022,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2021,
@@ -317,7 +317,7 @@
 },
 {
 "season":2027,
-"war":1.2
+"war":1.3
 }
 ]
 }

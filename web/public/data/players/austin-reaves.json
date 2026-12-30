@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-29T21:10:59.401041+00:00",
+"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-29__f9d3f70382__6a2507ece9",
-"team_run":"2026-12-29T2108Z__e1a359de08__8d38fdd9d5"
+"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
+"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
 },
 "player":{
 "id":"4066457",
@@ -60,7 +60,7 @@
 "proj_war":[
 1.2,
 3.5,
-6.6
+6.5
 ],
 "proj_gp":[
 48,
@@ -73,21 +73,21 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.6143,
+"p65":0.6124,
 "injury":null,
 "awards":{
-"mvp":0.0017,
+"mvp":0.0019,
 "all_nba":{
-"team_1":0.0511,
-"team_2":0.1605,
-"team_3":0.1637,
-"any":0.3753
+"team_1":0.0489,
+"team_2":0.1575,
+"team_3":0.1577,
+"any":0.3641
 },
 "dpoy":0.0001,
 "all_def":{
-"team_1":0.0081,
-"team_2":0.0154,
-"any":0.0235
+"team_1":0.0086,
+"team_2":0.0156,
+"any":0.0242
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.4601,
-"any":0.4601
+"team_1":0.455,
+"any":0.455
 },
-"mip":0.0078
+"mip":0.0058
 },
 "stocks100":1.6,
 "team_drtg":111.5,
@@ -116,7 +116,7 @@
 "fg3a_rate":31,
 "fta_rate":85,
 "ast100":78,
-"tov100":92,
+"tov100":91,
 "dreb100":25,
 "oreb100":15,
 "blk100":11,
@@ -161,7 +161,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2026,
-"similarity":67,
+"similarity":66,
 "seasons":[
 {
 "season":2025,
@@ -181,7 +181,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2023,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2022,
@@ -213,7 +213,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2021,
-"similarity":43,
+"similarity":42,
 "seasons":[
 {
 "season":2020,
@@ -245,7 +245,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2026,
-"similarity":40,
+"similarity":39,
 "seasons":[
 {
 "season":2025,
@@ -265,7 +265,7 @@
 "id":"2580782",
 "name":"Spencer Dinwiddie",
 "season":2019,
-"similarity":34,
+"similarity":33,
 "seasons":[
 {
 "season":2018,
@@ -297,7 +297,7 @@
 "id":"4277811",
 "name":"Collin Sexton",
 "season":2024,
-"similarity":33,
+"similarity":32,
 "seasons":[
 {
 "season":2023,

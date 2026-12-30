@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-29T21:10:59.401041+00:00",
+"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-29__f9d3f70382__6a2507ece9",
-"team_run":"2026-12-29T2108Z__e1a359de08__8d38fdd9d5"
+"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
+"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
 },
 "player":{
 "id":"4278104",
@@ -64,30 +64,30 @@
 ],
 "proj_gp":[
 52,
-70,
+71,
 78
 ],
-"proj_ppg":19.3,
+"proj_ppg":19.2,
 "min":1020,
 "games_left":48,
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.7173,
+"p65":0.7295,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0005,
-"team_2":0.0035,
-"team_3":0.0084,
-"any":0.0124
+"team_1":0.0003,
+"team_2":0.0042,
+"team_3":0.0096,
+"any":0.0141
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0042,
-"team_2":0.0069,
-"any":0.0111
+"team_1":0.0038,
+"team_2":0.0063,
+"any":0.0101
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0457,
-"any":0.0457
+"team_1":0.0484,
+"any":0.0484
 },
 "mip":0.0
 },
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":59,
+"ts":58,
 "usage100":78,
-"ft_pct":52,
-"fg3a_rate":72,
-"fta_rate":59,
+"ft_pct":53,
+"fg3a_rate":71,
+"fta_rate":58,
 "ast100":19,
 "tov100":49,
 "dreb100":84,
 "oreb100":25,
 "blk100":29,
-"stl100":34
+"stl100":35
 },
 "team_name":"Pelicans",
 "team_color":"#0C2340",
@@ -173,7 +173,7 @@
 "id":"4066336",
 "name":"Lauri Markkanen",
 "season":2025,
-"similarity":52,
+"similarity":51,
 "seasons":[
 {
 "season":2024,
@@ -229,7 +229,7 @@
 "id":"4385",
 "name":"Mirza Teletovic",
 "season":2016,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2015,
@@ -253,7 +253,7 @@
 "id":"3554",
 "name":"Omri Casspi",
 "season":2016,
-"similarity":44,
+"similarity":43,
 "seasons":[
 {
 "season":2015,
@@ -313,7 +313,7 @@
 "id":"2489663",
 "name":"Kelly Olynyk",
 "season":2020,
-"similarity":42,
+"similarity":41,
 "seasons":[
 {
 "season":2019,

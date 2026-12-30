@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-29T21:10:59.401041+00:00",
+"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-29__f9d3f70382__6a2507ece9",
-"team_run":"2026-12-29T2108Z__e1a359de08__8d38fdd9d5"
+"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
+"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
 },
 "player":{
 "id":"5101761",
@@ -65,7 +65,7 @@
 "proj_gp":[
 48,
 68,
-76
+77
 ],
 "proj_ppg":14.4,
 "min":729,
@@ -73,32 +73,32 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.6052,
+"p65":0.5994,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0001,
-"team_2":0.0004,
+"team_2":0.0002,
 "team_3":0.0004,
-"any":0.0009
+"any":0.0007
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0009,
-"team_2":0.0027,
-"any":0.0036
+"team_1":0.0015,
+"team_2":0.0012,
+"any":0.0027
 },
-"roy":0.0209,
+"roy":0.0211,
 "all_rookie":{
-"team_1":0.3396,
-"team_2":0.383,
-"any":0.7226
+"team_1":0.3281,
+"team_2":0.3888,
+"any":0.7169
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.006,
-"any":0.006
+"team_1":0.0041,
+"any":0.0041
 },
 "mip":0.0
 },
@@ -110,14 +110,14 @@
 "rookie":true,
 "returning":false,
 "percentiles":{
-"ts":33,
+"ts":32,
 "usage100":85,
-"ft_pct":65,
-"fg3a_rate":69,
-"fta_rate":40,
+"ft_pct":64,
+"fg3a_rate":68,
+"fta_rate":41,
 "ast100":78,
 "tov100":89,
-"dreb100":18,
+"dreb100":19,
 "oreb100":0,
 "blk100":6,
 "stl100":44
@@ -130,7 +130,7 @@
 "id":"4433627",
 "name":"Keyonte George",
 "season":2025,
-"similarity":57,
+"similarity":56,
 "seasons":[
 {
 "season":2024,
@@ -154,7 +154,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2022,
-"similarity":56,
+"similarity":55,
 "seasons":[
 {
 "season":2021,
@@ -182,7 +182,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2016,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2015,
@@ -210,7 +210,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2018,
-"similarity":43,
+"similarity":42,
 "seasons":[
 {
 "season":2017,
@@ -238,7 +238,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2021,
-"similarity":40,
+"similarity":39,
 "seasons":[
 {
 "season":2020,
@@ -270,7 +270,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2023,
-"similarity":39,
+"similarity":38,
 "seasons":[
 {
 "season":2022,

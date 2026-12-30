@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-29T21:10:59.401041+00:00",
+"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-29__f9d3f70382__6a2507ece9",
-"team_run":"2026-12-29T2108Z__e1a359de08__8d38fdd9d5"
+"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
+"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
 },
 "player":{
 "id":"3907498",
@@ -60,7 +60,7 @@
 "proj_war":[
 2.6,
 4.5,
-6.8
+6.9
 ],
 "proj_gp":[
 60,
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6699,
+"p65":0.6606,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0002,
 "all_nba":{
 "team_1":0.0002,
-"team_2":0.0009,
-"team_3":0.0022,
-"any":0.0033
+"team_2":0.0015,
+"team_3":0.0021,
+"any":0.0038
 },
-"dpoy":0.0005,
+"dpoy":0.0008,
 "all_def":{
-"team_1":0.0728,
-"team_2":0.113,
-"any":0.1858
+"team_1":0.0675,
+"team_2":0.1093,
+"any":0.1768
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0134,
-"any":0.0134
+"team_1":0.0157,
+"any":0.0157
 },
 "mip":0.0
 },
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":false,
 "percentiles":{
-"ts":59,
+"ts":58,
 "usage100":5,
 "ft_pct":87,
 "fg3a_rate":95,
@@ -173,7 +173,7 @@
 "id":"2991350",
 "name":"Alex Caruso",
 "season":2025,
-"similarity":7,
+"similarity":6,
 "seasons":[
 {
 "season":2024,
@@ -189,7 +189,7 @@
 },
 {
 "season":2027,
-"war":1.2
+"war":1.5
 }
 ]
 },

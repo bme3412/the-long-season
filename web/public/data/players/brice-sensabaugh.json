@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-29T21:10:59.401041+00:00",
+"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-29__f9d3f70382__6a2507ece9",
-"team_run":"2026-12-29T2108Z__e1a359de08__8d38fdd9d5"
+"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
+"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
 },
 "player":{
 "id":"5105839",
@@ -58,12 +58,12 @@
 "impact_season":-0.3,
 "war":0.3,
 "proj_war":[
--1.2,
+-1.1,
 0.7,
 2.7
 ],
 "proj_gp":[
-62,
+61,
 78,
 82
 ],
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":68,
+"ts":69,
 "usage100":74,
-"ft_pct":54,
-"fg3a_rate":63,
-"fta_rate":16,
-"ast100":36,
+"ft_pct":55,
+"fg3a_rate":62,
+"fta_rate":15,
+"ast100":37,
 "tov100":67,
-"dreb100":66,
+"dreb100":65,
 "oreb100":36,
-"blk100":36,
-"stl100":34
+"blk100":37,
+"stl100":35
 },
 "team_name":"Jazz",
 "team_color":"#002B5C",
@@ -169,7 +169,7 @@
 "id":"3919454",
 "name":"Terence Davis",
 "season":2020,
-"similarity":61,
+"similarity":60,
 "seasons":[
 {
 "season":2020,
@@ -225,7 +225,7 @@
 "id":"4395725",
 "name":"Tyler Herro",
 "season":2023,
-"similarity":52,
+"similarity":51,
 "seasons":[
 {
 "season":2022,
@@ -249,7 +249,7 @@
 },
 {
 "season":2027,
-"war":0.2
+"war":0.3
 }
 ]
 },
@@ -257,7 +257,7 @@
 "id":"3907822",
 "name":"Malik Beasley",
 "season":2021,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2020,

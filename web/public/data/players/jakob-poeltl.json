@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-29T21:10:59.401041+00:00",
+"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-29__f9d3f70382__6a2507ece9",
-"team_run":"2026-12-29T2108Z__e1a359de08__8d38fdd9d5"
+"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
+"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
 },
 "player":{
 "id":"3134908",
@@ -73,21 +73,21 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.0666,
+"p65":0.0678,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
-"team_3":0.0001,
+"team_2":0.0001,
+"team_3":0.0,
 "any":0.0001
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0009,
-"team_2":0.0007,
-"any":0.0016
+"team_1":0.001,
+"team_2":0.0016,
+"any":0.0026
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.004,
-"any":0.004
+"team_1":0.0046,
+"any":0.0046
 },
 "mip":0.0
 },
@@ -111,14 +111,14 @@
 "returning":true,
 "percentiles":{
 "ts":77,
-"usage100":39,
+"usage100":38,
 "ft_pct":19,
 "fg3a_rate":0,
 "fta_rate":57,
-"ast100":27,
+"ast100":28,
 "tov100":49,
 "dreb100":84,
-"oreb100":89,
+"oreb100":90,
 "blk100":86,
 "stl100":64
 },
@@ -191,7 +191,7 @@
 "id":"3986",
 "name":"Taj Gibson",
 "season":2019,
-"similarity":38,
+"similarity":37,
 "seasons":[
 {
 "season":2018,
@@ -251,7 +251,7 @@
 "id":"2769",
 "name":"Amir Johnson",
 "season":2017,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2016,
@@ -275,7 +275,7 @@
 "id":"4298",
 "name":"Timofey Mozgov",
 "season":2016,
-"similarity":28,
+"similarity":27,
 "seasons":[
 {
 "season":2015,
@@ -299,7 +299,7 @@
 "id":"2772",
 "name":"David Lee",
 "season":2017,
-"similarity":26,
+"similarity":25,
 "seasons":[
 {
 "season":2016,
@@ -315,7 +315,7 @@
 "id":"2016",
 "name":"Zaza Pachulia",
 "season":2017,
-"similarity":26,
+"similarity":25,
 "seasons":[
 {
 "season":2016,

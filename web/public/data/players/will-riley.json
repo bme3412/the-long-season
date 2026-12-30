@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-29T21:10:59.401041+00:00",
+"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-29__f9d3f70382__6a2507ece9",
-"team_run":"2026-12-29T2108Z__e1a359de08__8d38fdd9d5"
+"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
+"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
 },
 "player":{
 "id":"5144126",
@@ -63,7 +63,7 @@
 1.2
 ],
 "proj_gp":[
-50,
+49,
 67,
 78
 ],
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0001,
-"any":0.0001
+"team_1":0.0004,
+"any":0.0004
 },
 "mip":0.0
 },
@@ -116,13 +116,13 @@
 "ts":68,
 "usage100":20,
 "ft_pct":16,
-"fg3a_rate":43,
-"fta_rate":39,
-"ast100":14,
+"fg3a_rate":42,
+"fta_rate":40,
+"ast100":15,
 "tov100":12,
 "dreb100":6,
 "oreb100":45,
-"blk100":44,
+"blk100":43,
 "stl100":44
 },
 "team_name":"Wizards",
@@ -140,7 +140,7 @@
 "id":"4431671",
 "name":"Jaden McDaniels",
 "season":2023,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2022,
@@ -200,7 +200,7 @@
 "id":"4433137",
 "name":"Ziaire Williams",
 "season":2022,
-"similarity":50,
+"similarity":49,
 "seasons":[
 {
 "season":2022,
@@ -228,7 +228,7 @@
 "id":"4431767",
 "name":"Christian Braun",
 "season":2023,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2023,
@@ -280,7 +280,7 @@
 "id":"5211175",
 "name":"Zaccharie Risacher",
 "season":2026,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2025,
@@ -292,7 +292,7 @@
 },
 {
 "season":2027,
-"war":0.7
+"war":0.8
 }
 ]
 }

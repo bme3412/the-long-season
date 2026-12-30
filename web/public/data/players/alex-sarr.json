@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-29T21:10:59.401041+00:00",
+"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-29__f9d3f70382__6a2507ece9",
-"team_run":"2026-12-29T2108Z__e1a359de08__8d38fdd9d5"
+"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
+"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
 },
 "player":{
 "id":"5160992",
@@ -58,12 +58,12 @@
 "impact_season":0.7,
 "war":1.1,
 "proj_war":[
-0.3,
+0.4,
 2.4,
 4.9
 ],
 "proj_gp":[
-61,
+60,
 77,
 81
 ],
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8261,
+"p65":0.8197,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0001,
-"team_3":0.0008,
-"any":0.0009
+"team_1":0.0001,
+"team_2":0.0003,
+"team_3":0.0006,
+"any":0.001
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0147,
-"team_2":0.0243,
-"any":0.039
+"team_1":0.0131,
+"team_2":0.0242,
+"any":0.0373
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.009,
-"any":0.009
+"team_1":0.0076,
+"any":0.0076
 },
-"mip":0.0
+"mip":0.0002
 },
 "stocks100":4.1,
 "team_drtg":114.8,
@@ -113,7 +113,7 @@
 "ts":52,
 "usage100":35,
 "ft_pct":10,
-"fg3a_rate":43,
+"fg3a_rate":42,
 "fta_rate":35,
 "ast100":19,
 "tov100":17,
@@ -143,7 +143,7 @@
 "id":"4065654",
 "name":"Jonathan Isaac",
 "season":2019,
-"similarity":57,
+"similarity":56,
 "seasons":[
 {
 "season":2018,
@@ -167,7 +167,7 @@
 "id":"3133628",
 "name":"Myles Turner",
 "season":2020,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2019,
@@ -199,7 +199,7 @@
 "id":"4277919",
 "name":"Mo Bamba",
 "season":2022,
-"similarity":44,
+"similarity":43,
 "seasons":[
 {
 "season":2021,
@@ -251,7 +251,7 @@
 },
 {
 "season":2027,
-"war":0.2
+"war":0.3
 }
 ]
 },
@@ -259,7 +259,7 @@
 "id":"5105623",
 "name":"Kel'el Ware",
 "season":2025,
-"similarity":34,
+"similarity":33,
 "seasons":[
 {
 "season":2025,
@@ -271,7 +271,7 @@
 },
 {
 "season":2027,
-"war":1.2
+"war":1.1
 }
 ]
 },
@@ -279,7 +279,7 @@
 "id":"3102531",
 "name":"Kristaps Porzingis",
 "season":2017,
-"similarity":34,
+"similarity":33,
 "seasons":[
 {
 "season":2016,

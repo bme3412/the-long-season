@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-29T21:10:59.401041+00:00",
+"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-29__f9d3f70382__6a2507ece9",
-"team_run":"2026-12-29T2108Z__e1a359de08__8d38fdd9d5"
+"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
+"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
 },
 "player":{
 "id":"3995",
@@ -59,35 +59,35 @@
 "war":1.6,
 "proj_war":[
 1.7,
-3.9,
-6.7
+4.0,
+6.8
 ],
 "proj_gp":[
 49,
 68,
 76
 ],
-"proj_ppg":14.2,
+"proj_ppg":14.3,
 "min":774,
 "games_left":50,
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.6581,
+"p65":0.6426,
 "injury":null,
 "awards":{
-"mvp":0.0003,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.001,
-"team_2":0.0059,
-"team_3":0.0094,
-"any":0.0163
+"team_1":0.0004,
+"team_2":0.0053,
+"team_3":0.0105,
+"any":0.0162
 },
-"dpoy":0.0021,
+"dpoy":0.0017,
 "all_def":{
-"team_1":0.0546,
-"team_2":0.0886,
-"any":0.1432
+"team_1":0.0515,
+"team_2":0.087,
+"any":0.1385
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.1325,
+"smoy":0.1318,
 "all_star":{
-"team_1":0.0406,
-"any":0.0406
+"team_1":0.0419,
+"any":0.0419
 },
-"mip":0.0002
+"mip":0.0
 },
 "stocks100":2.9,
 "team_drtg":108.4,
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":50,
-"usage100":66,
-"ft_pct":80,
-"fg3a_rate":71,
-"fta_rate":38,
-"ast100":83,
+"ts":49,
+"usage100":67,
+"ft_pct":79,
+"fg3a_rate":70,
+"fta_rate":39,
+"ast100":82,
 "tov100":79,
 "dreb100":27,
 "oreb100":45,
 "blk100":22,
-"stl100":86
+"stl100":88
 },
 "team_name":"Trail Blazers",
 "team_color":"#E03A3E",
@@ -179,7 +179,7 @@
 "id":"272",
 "name":"Manu Ginobili",
 "season":2016,
-"similarity":46,
+"similarity":45,
 "seasons":[
 {
 "season":2015,
@@ -235,7 +235,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2026,
-"similarity":28,
+"similarity":27,
 "seasons":[
 {
 "season":2025,
@@ -255,7 +255,7 @@
 "id":"2382",
 "name":"Devin Harris",
 "season":2015,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2015,
@@ -283,7 +283,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2022,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2021,

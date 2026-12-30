@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-29T21:10:59.401041+00:00",
+"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-29__f9d3f70382__6a2507ece9",
-"team_run":"2026-12-29T2108Z__e1a359de08__8d38fdd9d5"
+"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
+"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
 },
 "player":{
 "id":"4576086",
@@ -58,13 +58,13 @@
 "impact_season":-1.4,
 "war":0.1,
 "proj_war":[
--0.9,
+-1.0,
 0.2,
-1.7
+1.6
 ],
 "proj_gp":[
 31,
-50,
+49,
 65
 ],
 "proj_ppg":6.3,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0002,
-"any":0.0002
+"team_1":0.0001,
+"any":0.0001
 },
 "mip":0.0
 },
@@ -113,14 +113,14 @@
 "ts":89,
 "usage100":28,
 "ft_pct":75,
-"fg3a_rate":43,
+"fg3a_rate":42,
 "fta_rate":89,
-"ast100":27,
-"tov100":53,
+"ast100":28,
+"tov100":52,
 "dreb100":16,
 "oreb100":13,
 "blk100":50,
-"stl100":95
+"stl100":94
 },
 "team_name":"Pelicans",
 "team_color":"#0C2340",
@@ -155,7 +155,7 @@
 "id":"4433137",
 "name":"Ziaire Williams",
 "season":2026,
-"similarity":26,
+"similarity":25,
 "seasons":[
 {
 "season":2025,
@@ -231,7 +231,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2023,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2022,
@@ -263,7 +263,7 @@
 "id":"3147657",
 "name":"Mikal Bridges",
 "season":2020,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2019,

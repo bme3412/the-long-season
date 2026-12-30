@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-29T21:10:59.401041+00:00",
+"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-29__f9d3f70382__6a2507ece9",
-"team_run":"2026-12-29T2108Z__e1a359de08__8d38fdd9d5"
+"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
+"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
 },
 "player":{
 "id":"4066262",
@@ -63,8 +63,8 @@
 1.5
 ],
 "proj_gp":[
-47,
-65,
+46,
+66,
 77
 ],
 "proj_ppg":7.1,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0001,
-"any":0.0001
+"team_1":0.0,
+"any":0.0
 },
 "mip":0.0
 },
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":25,
+"ts":27,
 "usage100":79,
 "ft_pct":97,
 "fg3a_rate":58,
 "fta_rate":54,
 "ast100":89,
-"tov100":93,
-"dreb100":4,
+"tov100":94,
+"dreb100":5,
 "oreb100":2,
 "blk100":11,
-"stl100":52
+"stl100":53
 },
 "team_name":"Kings",
 "team_color":"#5A2D81",
@@ -185,7 +185,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2022,
-"similarity":42,
+"similarity":41,
 "seasons":[
 {
 "season":2021,
@@ -217,7 +217,7 @@
 "id":"3102532",
 "name":"Vasilije Micic",
 "season":2024,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2024,
@@ -233,7 +233,7 @@
 "id":"4299",
 "name":"Jeremy Lin",
 "season":2019,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2018,
@@ -249,7 +249,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2022,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2021,
@@ -281,7 +281,7 @@
 "id":"4237",
 "name":"John Wall",
 "season":2021,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2021,
@@ -297,7 +297,7 @@
 "id":"6454",
 "name":"Shelvin Mack",
 "season":2017,
-"similarity":28,
+"similarity":27,
 "seasons":[
 {
 "season":2016,

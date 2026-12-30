@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-29T21:10:59.401041+00:00",
+"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-29__f9d3f70382__6a2507ece9",
-"team_run":"2026-12-29T2108Z__e1a359de08__8d38fdd9d5"
+"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
+"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
 },
 "player":{
 "id":"6578",
@@ -55,7 +55,7 @@
 "fg3a_rate":0.667,
 "fta_rate":0.306,
 "impact":-1.1,
-"impact_season":-2.3,
+"impact_season":-2.4,
 "war":0.2,
 "proj_war":[
 -0.6,
@@ -65,13 +65,13 @@
 "proj_gp":[
 48,
 65,
-76
+75
 ],
 "proj_ppg":4.5,
 "min":398,
-"games_left":48,
-"max_gp":56,
-"can_miss":-9,
+"games_left":47,
+"max_gp":55,
+"can_miss":-10,
 "ineligible_65":true,
 "p65":0.0,
 "injury":null,
@@ -97,24 +97,24 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0008,
-"any":0.0008
+"team_1":0.0011,
+"any":0.0011
 },
 "mip":0.0
 },
 "stocks100":0.7,
-"team_drtg":104.8,
+"team_drtg":105.0,
 "d_ppg":-5.7,
 "d_impact":-2.1,
 "bench_share":0.9,
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":8,
-"usage100":16,
+"ts":9,
+"usage100":15,
 "ft_pct":13,
 "fg3a_rate":85,
-"fta_rate":65,
+"fta_rate":66,
 "ast100":21,
 "tov100":1,
 "dreb100":0,
@@ -239,7 +239,7 @@
 "id":"4032",
 "name":"Wesley Matthews",
 "season":2020,
-"similarity":20,
+"similarity":19,
 "seasons":[
 {
 "season":2019,
@@ -271,7 +271,7 @@
 "id":"3276",
 "name":"Anthony Tolliver",
 "season":2019,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2018,
@@ -295,7 +295,7 @@
 "id":"2528210",
 "name":"Tim Hardaway Jr.",
 "season":2025,
-"similarity":18,
+"similarity":17,
 "seasons":[
 {
 "season":2024,
@@ -311,7 +311,7 @@
 },
 {
 "season":2027,
-"war":-0.3
+"war":-0.2
 }
 ]
 },
@@ -319,7 +319,7 @@
 "id":"4385",
 "name":"Mirza Teletovic",
 "season":2017,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2016,
@@ -337,16 +337,6 @@
 }
 ],
 "game_log":[
-{
-"date":"2026-11-17",
-"opp":"DET",
-"min":10.0,
-"pts":0.0,
-"reb":3.0,
-"ast":4.0,
-"pm":3.0,
-"dnp":false
-},
 {
 "date":"2026-11-19",
 "opp":"LAC",
@@ -536,6 +526,16 @@
 "ast":2.0,
 "pm":26.0,
 "dnp":false
+},
+{
+"date":"2026-12-29",
+"opp":"MEM",
+"min":0.0,
+"pts":0.0,
+"reb":0.0,
+"ast":0.0,
+"pm":0.0,
+"dnp":true
 }
 ],
 "profile":[

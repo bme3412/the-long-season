@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-29T21:10:59.401041+00:00",
+"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-29__f9d3f70382__6a2507ece9",
-"team_run":"2026-12-29T2108Z__e1a359de08__8d38fdd9d5"
+"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
+"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
 },
 "player":{
 "id":"4277905",
@@ -60,10 +60,10 @@
 "proj_war":[
 2.6,
 5.1,
-8.0
+8.1
 ],
 "proj_gp":[
-63,
+62,
 78,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8766,
+"p65":0.875,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.0018,
-"team_2":0.0062,
-"team_3":0.015,
-"any":0.023
+"team_1":0.0012,
+"team_2":0.0067,
+"team_3":0.0153,
+"any":0.0232
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0063,
-"team_2":0.0105,
-"any":0.0168
+"team_1":0.0069,
+"team_2":0.0116,
+"any":0.0185
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1337,
-"any":0.1337
+"team_1":0.1351,
+"any":0.1351
 },
 "mip":0.0
 },
@@ -110,15 +110,15 @@
 "rookie":false,
 "returning":false,
 "percentiles":{
-"ts":47,
-"usage100":75,
-"ft_pct":80,
+"ts":46,
+"usage100":76,
+"ft_pct":79,
 "fg3a_rate":64,
-"fta_rate":93,
+"fta_rate":94,
 "ast100":98,
 "tov100":84,
 "dreb100":7,
-"oreb100":4,
+"oreb100":3,
 "blk100":6,
 "stl100":59
 },
@@ -179,7 +179,7 @@
 "id":"4015",
 "name":"Jeff Teague",
 "season":2017,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2016,
@@ -231,7 +231,7 @@
 "id":"4011",
 "name":"Ricky Rubio",
 "season":2020,
-"similarity":21,
+"similarity":20,
 "seasons":[
 {
 "season":2019,
@@ -279,7 +279,7 @@
 "id":"3415",
 "name":"D.J. Augustin",
 "season":2016,
-"similarity":18,
+"similarity":17,
 "seasons":[
 {
 "season":2015,

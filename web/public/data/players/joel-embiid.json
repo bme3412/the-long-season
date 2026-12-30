@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-29T21:10:59.401041+00:00",
+"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-29__f9d3f70382__6a2507ece9",
-"team_run":"2026-12-29T2108Z__e1a359de08__8d38fdd9d5"
+"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
+"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
 },
 "player":{
 "id":"3059318",
@@ -58,9 +58,9 @@
 "impact_season":-1.2,
 "war":0.9,
 "proj_war":[
-0.0,
+0.1,
 2.1,
-4.8
+4.9
 ],
 "proj_gp":[
 38,
@@ -73,24 +73,21 @@
 "max_gp":72,
 "can_miss":7,
 "ineligible_65":false,
-"p65":0.3607,
-"injury":{
-"status":"Day-To-Day",
-"return_date":"2026-12-29"
-},
+"p65":0.369,
+"injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0012,
-"team_2":0.0039,
-"team_3":0.0106,
-"any":0.0157
+"team_1":0.0006,
+"team_2":0.0045,
+"team_3":0.0134,
+"any":0.0185
 },
-"dpoy":0.0002,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0062,
-"team_2":0.0111,
-"any":0.0173
+"team_1":0.0063,
+"team_2":0.0131,
+"any":0.0194
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0373,
-"any":0.0373
+"team_1":0.0402,
+"any":0.0402
 },
 "mip":0.0
 },
@@ -113,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":22,
-"usage100":93,
+"ts":23,
+"usage100":94,
 "ft_pct":87,
 "fg3a_rate":15,
 "fta_rate":97,
-"ast100":74,
+"ast100":73,
 "tov100":89,
 "dreb100":93,
 "oreb100":73,
 "blk100":79,
-"stl100":52
+"stl100":53
 },
 "team_name":"76ers",
 "team_color":"#006BB6",
@@ -194,7 +191,7 @@
 "id":"1713",
 "name":"Nene ",
 "season":2016,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2015,
@@ -222,7 +219,7 @@
 "id":"3102530",
 "name":"Jusuf Nurkic",
 "season":2023,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2022,
@@ -302,7 +299,7 @@
 "id":"2488653",
 "name":"Mason Plumlee",
 "season":2020,
-"similarity":11,
+"similarity":10,
 "seasons":[
 {
 "season":2019,

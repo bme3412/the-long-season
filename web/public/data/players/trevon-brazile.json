@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-29T21:10:59.401041+00:00",
+"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-29__f9d3f70382__6a2507ece9",
-"team_run":"2026-12-29T2108Z__e1a359de08__8d38fdd9d5"
+"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
+"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
 },
 "player":{
 "id":"4698719",
@@ -92,16 +92,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0004,
+"roy":0.0002,
 "all_rookie":{
-"team_1":0.0171,
-"team_2":0.0721,
-"any":0.0892
+"team_1":0.0145,
+"team_2":0.0642,
+"any":0.0787
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0013,
-"any":0.0013
+"team_1":0.0009,
+"any":0.0009
 },
 "mip":0.0
 },
@@ -113,17 +113,17 @@
 "rookie":true,
 "returning":false,
 "percentiles":{
-"ts":96,
+"ts":97,
 "usage100":6,
 "ft_pct":6,
 "fg3a_rate":47,
 "fta_rate":50,
 "ast100":0,
-"tov100":7,
+"tov100":6,
 "dreb100":81,
 "oreb100":80,
-"blk100":84,
-"stl100":22
+"blk100":85,
+"stl100":23
 },
 "team_name":"Nuggets",
 "team_color":"#0E2240",
@@ -153,7 +153,7 @@
 },
 {
 "season":2027,
-"war":2.7
+"war":2.5
 }
 ]
 },
@@ -161,7 +161,7 @@
 "id":"4066218",
 "name":"Grant Williams",
 "season":2022,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2021,
@@ -193,7 +193,7 @@
 "id":"3908845",
 "name":"John Collins",
 "season":2023,
-"similarity":27,
+"similarity":26,
 "seasons":[
 {
 "season":2022,
@@ -245,7 +245,7 @@
 },
 {
 "season":2027,
-"war":1.5
+"war":1.7
 }
 ]
 },
@@ -253,7 +253,7 @@
 "id":"2960236",
 "name":"Maxi Kleber",
 "season":2018,
-"similarity":23,
+"similarity":22,
 "seasons":[
 {
 "season":2018,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-29T21:10:59.401041+00:00",
+"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-29__f9d3f70382__6a2507ece9",
-"team_run":"2026-12-29T2108Z__e1a359de08__8d38fdd9d5"
+"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
+"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
 },
 "player":{
 "id":"3157465",
@@ -60,7 +60,7 @@
 "proj_war":[
 1.5,
 3.6,
-6.3
+6.4
 ],
 "proj_gp":[
 42,
@@ -73,21 +73,21 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.4537,
+"p65":0.4559,
 "injury":null,
 "awards":{
 "mvp":0.0003,
 "all_nba":{
-"team_1":0.001,
-"team_2":0.0071,
-"team_3":0.021,
-"any":0.0291
+"team_1":0.0013,
+"team_2":0.0075,
+"team_3":0.0163,
+"any":0.0251
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0052,
-"team_2":0.0087,
-"any":0.0139
+"team_1":0.0055,
+"team_2":0.0091,
+"any":0.0146
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0651,
-"any":0.0651
+"team_1":0.0594,
+"any":0.0594
 },
 "mip":0.0015
 },
@@ -112,12 +112,12 @@
 "percentiles":{
 "ts":79,
 "usage100":56,
-"ft_pct":76,
+"ft_pct":77,
 "fg3a_rate":97,
-"fta_rate":55,
-"ast100":41,
+"fta_rate":56,
+"ast100":42,
 "tov100":17,
-"dreb100":4,
+"dreb100":5,
 "oreb100":0,
 "blk100":11,
 "stl100":59
@@ -179,7 +179,7 @@
 "id":"3899664",
 "name":"Simone Fontecchio",
 "season":2026,
-"similarity":40,
+"similarity":39,
 "seasons":[
 {
 "season":2025,
@@ -199,7 +199,7 @@
 "id":"2528210",
 "name":"Tim Hardaway Jr.",
 "season":2026,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2025,
@@ -211,7 +211,7 @@
 },
 {
 "season":2027,
-"war":-0.3
+"war":-0.2
 }
 ]
 },
@@ -219,7 +219,7 @@
 "id":"4004",
 "name":"Patty Mills",
 "season":2020,
-"similarity":35,
+"similarity":34,
 "seasons":[
 {
 "season":2019,
@@ -275,7 +275,7 @@
 "id":"3243",
 "name":"Nick Young",
 "season":2017,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2016,
@@ -299,7 +299,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2024,
-"similarity":28,
+"similarity":27,
 "seasons":[
 {
 "season":2023,

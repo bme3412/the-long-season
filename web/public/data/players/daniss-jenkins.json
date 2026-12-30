@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-29T21:10:59.401041+00:00",
+"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-29__f9d3f70382__6a2507ece9",
-"team_run":"2026-12-29T2108Z__e1a359de08__8d38fdd9d5"
+"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
+"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
 },
 "player":{
 "id":"5107199",
@@ -58,9 +58,9 @@
 "impact_season":-0.6,
 "war":0.8,
 "proj_war":[
--0.5,
+-0.4,
 1.8,
-4.5
+4.4
 ],
 "proj_gp":[
 62,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8632,
+"p65":0.8575,
 "injury":null,
 "awards":{
 "mvp":0.0002,
 "all_nba":{
-"team_1":0.0011,
-"team_2":0.0068,
-"team_3":0.0164,
-"any":0.0243
+"team_1":0.0009,
+"team_2":0.0067,
+"team_3":0.0178,
+"any":0.0254
 },
-"dpoy":0.0001,
+"dpoy":0.0002,
 "all_def":{
-"team_1":0.0087,
-"team_2":0.0144,
-"any":0.0231
+"team_1":0.0092,
+"team_2":0.0145,
+"any":0.0237
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0644,
-"any":0.0644
+"team_1":0.0689,
+"any":0.0689
 },
-"mip":0.0063
+"mip":0.0071
 },
 "stocks100":1.6,
 "team_drtg":109.5,
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":50,
+"ts":49,
 "usage100":65,
-"ft_pct":93,
+"ft_pct":92,
 "fg3a_rate":55,
 "fta_rate":29,
 "ast100":80,
 "tov100":57,
-"dreb100":12,
+"dreb100":13,
 "oreb100":32,
 "blk100":6,
-"stl100":34
+"stl100":35
 },
 "team_name":"Pistons",
 "team_color":"#C8102E",
@@ -143,7 +143,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2018,
-"similarity":77,
+"similarity":76,
 "seasons":[
 {
 "season":2018,
@@ -171,7 +171,7 @@
 "id":"4397002",
 "name":"Ayo Dosunmu",
 "season":2025,
-"similarity":64,
+"similarity":63,
 "seasons":[
 {
 "season":2024,
@@ -195,7 +195,7 @@
 "id":"3074752",
 "name":"Terry Rozier",
 "season":2020,
-"similarity":61,
+"similarity":60,
 "seasons":[
 {
 "season":2019,
@@ -255,7 +255,7 @@
 "id":"2566769",
 "name":"Malcolm Brogdon",
 "season":2018,
-"similarity":60,
+"similarity":59,
 "seasons":[
 {
 "season":2017,
