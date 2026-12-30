@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T14:08:41.151079+00:00",
+"forecast_ts":"2026-12-30T20:40:39.632785+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__4c435fd16e__6a2507ece9",
-"team_run":"2026-12-30T1405Z__6fe641581f__8d38fdd9d5"
+"run_id":"2026-12-30__71dbbbb5b2__6a2507ece9",
+"team_run":"2026-12-30T2038Z__6fe641581f__8d38fdd9d5"
 },
 "player":{
 "id":"4222252",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 51,
-71,
+70,
 79
 ],
 "proj_ppg":9.2,
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.5608,
+"p65":0.548,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0013,
-"team_3":0.0028,
-"any":0.0042
+"team_1":0.0,
+"team_2":0.0009,
+"team_3":0.0019,
+"any":0.0028
 },
-"dpoy":0.0002,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0055,
-"team_2":0.0115,
-"any":0.017
+"team_1":0.0048,
+"team_2":0.0113,
+"any":0.0161
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0151,
-"any":0.0151
+"team_1":0.0145,
+"any":0.0145
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":2.7,
 "team_drtg":111.1,
@@ -179,7 +179,7 @@
 "id":"3444",
 "name":"Kosta Koufos",
 "season":2018,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2017,
@@ -199,7 +199,7 @@
 "id":"4257",
 "name":"Derrick Favors",
 "season":2020,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2019,
@@ -223,7 +223,7 @@
 "id":"3134908",
 "name":"Jakob Poeltl",
 "season":2025,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2024,
@@ -247,7 +247,7 @@
 "id":"4270",
 "name":"Trevor Booker",
 "season":2017,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2016,
@@ -267,7 +267,7 @@
 "id":"2580913",
 "name":"Dewayne Dedmon",
 "season":2018,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2017,
@@ -299,7 +299,7 @@
 "id":"4278129",
 "name":"Deandre Ayton",
 "season":2025,
-"similarity":12,
+"similarity":14,
 "seasons":[
 {
 "season":2024,

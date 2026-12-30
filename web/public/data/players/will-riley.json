@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T14:08:41.151079+00:00",
+"forecast_ts":"2026-12-30T20:40:39.632785+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__4c435fd16e__6a2507ece9",
-"team_run":"2026-12-30T1405Z__6fe641581f__8d38fdd9d5"
+"run_id":"2026-12-30__71dbbbb5b2__6a2507ece9",
+"team_run":"2026-12-30T2038Z__6fe641581f__8d38fdd9d5"
 },
 "player":{
 "id":"5144126",
@@ -64,8 +64,8 @@
 ],
 "proj_gp":[
 49,
-67,
-78
+66,
+77
 ],
 "proj_ppg":6.7,
 "min":435,
@@ -75,8 +75,8 @@
 "ineligible_65":true,
 "p65":0.0,
 "injury":{
-"status":"Day-To-Day",
-"return_date":"2026-12-30"
+"status":"Out",
+"return_date":"2027-01-01"
 },
 "awards":{
 "mvp":0.0,
@@ -140,7 +140,7 @@
 "id":"4431671",
 "name":"Jaden McDaniels",
 "season":2023,
-"similarity":52,
+"similarity":54,
 "seasons":[
 {
 "season":2022,
@@ -172,7 +172,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2018,
-"similarity":48,
+"similarity":50,
 "seasons":[
 {
 "season":2018,
@@ -200,7 +200,7 @@
 "id":"4433137",
 "name":"Ziaire Williams",
 "season":2022,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2022,
@@ -228,7 +228,7 @@
 "id":"4431767",
 "name":"Christian Braun",
 "season":2023,
-"similarity":46,
+"similarity":48,
 "seasons":[
 {
 "season":2023,
@@ -256,7 +256,7 @@
 "id":"5105553",
 "name":"Julian Phillips",
 "season":2025,
-"similarity":44,
+"similarity":46,
 "seasons":[
 {
 "season":2024,
@@ -280,7 +280,7 @@
 "id":"5211175",
 "name":"Zaccharie Risacher",
 "season":2026,
-"similarity":42,
+"similarity":44,
 "seasons":[
 {
 "season":2025,

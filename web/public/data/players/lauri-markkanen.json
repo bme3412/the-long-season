@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T14:08:41.151079+00:00",
+"forecast_ts":"2026-12-30T20:40:39.632785+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__4c435fd16e__6a2507ece9",
-"team_run":"2026-12-30T1405Z__6fe641581f__8d38fdd9d5"
+"run_id":"2026-12-30__71dbbbb5b2__6a2507ece9",
+"team_run":"2026-12-30T2038Z__6fe641581f__8d38fdd9d5"
 },
 "player":{
 "id":"4066336",
@@ -59,7 +59,7 @@
 "war":1.4,
 "proj_war":[
 1.6,
-4.1,
+4.0,
 7.4
 ],
 "proj_gp":[
@@ -67,27 +67,27 @@
 55,
 65
 ],
-"proj_ppg":16.4,
+"proj_ppg":16.3,
 "min":537,
 "games_left":49,
 "max_gp":65,
 "can_miss":0,
 "ineligible_65":false,
-"p65":0.0177,
+"p65":0.0182,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0002,
+"team_2":0.0001,
 "team_3":0.0003,
-"any":0.0005
+"any":0.0004
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0001,
-"team_2":0.0004,
-"any":0.0005
+"team_1":0.0002,
+"team_2":0.0002,
+"any":0.0004
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0223,
-"any":0.0223
+"team_1":0.021,
+"any":0.021
 },
 "mip":0.0
 },
@@ -179,7 +179,7 @@
 "id":"6426",
 "name":"Davis Bertans",
 "season":2020,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2019,
@@ -211,7 +211,7 @@
 "id":"4385",
 "name":"Mirza Teletovic",
 "season":2016,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2015,
@@ -235,7 +235,7 @@
 "id":"3428",
 "name":"Danilo Gallinari",
 "season":2021,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2020,
@@ -259,7 +259,7 @@
 "id":"6459",
 "name":"Nikola Mirotic",
 "season":2019,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2019,
@@ -271,7 +271,7 @@
 "id":"2489663",
 "name":"Kelly Olynyk",
 "season":2020,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2019,
@@ -303,7 +303,7 @@
 "id":"2754",
 "name":"Channing Frye",
 "season":2017,
-"similarity":23,
+"similarity":25,
 "seasons":[
 {
 "season":2016,

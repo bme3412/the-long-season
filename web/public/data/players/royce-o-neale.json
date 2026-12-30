@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T14:08:41.151079+00:00",
+"forecast_ts":"2026-12-30T20:40:39.632785+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__4c435fd16e__6a2507ece9",
-"team_run":"2026-12-30T1405Z__6fe641581f__8d38fdd9d5"
+"run_id":"2026-12-30__71dbbbb5b2__6a2507ece9",
+"team_run":"2026-12-30T2038Z__6fe641581f__8d38fdd9d5"
 },
 "player":{
 "id":"2583632",
@@ -63,7 +63,7 @@
 2.7
 ],
 "proj_gp":[
-32,
+31,
 51,
 67
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0008,
-"any":0.0008
+"team_1":0.0007,
+"any":0.0007
 },
 "mip":0.0
 },
@@ -185,7 +185,7 @@
 "id":"3033",
 "name":"P.J. Tucker",
 "season":2018,
-"similarity":48,
+"similarity":50,
 "seasons":[
 {
 "season":2017,
@@ -217,7 +217,7 @@
 "id":"4032",
 "name":"Wesley Matthews",
 "season":2020,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2019,
@@ -249,7 +249,7 @@
 "id":"2528779",
 "name":"Reggie Bullock Jr.",
 "season":2023,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2022,
@@ -269,7 +269,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2022,
-"similarity":46,
+"similarity":48,
 "seasons":[
 {
 "season":2021,
@@ -293,7 +293,7 @@
 "id":"2444",
 "name":"JR Smith",
 "season":2018,
-"similarity":42,
+"similarity":44,
 "seasons":[
 {
 "season":2017,
@@ -317,7 +317,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2024,
-"similarity":41,
+"similarity":43,
 "seasons":[
 {
 "season":2023,

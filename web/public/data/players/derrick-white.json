@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T14:08:41.151079+00:00",
+"forecast_ts":"2026-12-30T20:40:39.632785+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__4c435fd16e__6a2507ece9",
-"team_run":"2026-12-30T1405Z__6fe641581f__8d38fdd9d5"
+"run_id":"2026-12-30__71dbbbb5b2__6a2507ece9",
+"team_run":"2026-12-30T2038Z__6fe641581f__8d38fdd9d5"
 },
 "player":{
 "id":"3078576",
@@ -58,12 +58,12 @@
 "impact_season":3.9,
 "war":3.0,
 "proj_war":[
-4.2,
+4.1,
 6.8,
-9.9
+9.8
 ],
 "proj_gp":[
-52,
+51,
 71,
 79
 ],
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.7251,
+"p65":0.715,
 "injury":null,
 "awards":{
-"mvp":0.0033,
+"mvp":0.0027,
 "all_nba":{
-"team_1":0.0145,
-"team_2":0.0714,
-"team_3":0.129,
-"any":0.2149
+"team_1":0.0141,
+"team_2":0.0741,
+"team_3":0.1262,
+"any":0.2144
 },
-"dpoy":0.0439,
+"dpoy":0.0456,
 "all_def":{
-"team_1":0.3307,
-"team_2":0.2487,
-"any":0.5794
+"team_1":0.3391,
+"team_2":0.2377,
+"any":0.5768
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2526,
-"any":0.2526
+"team_1":0.2531,
+"any":0.2531
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":2.9,
 "team_drtg":105.2,
@@ -185,7 +185,7 @@
 "id":"3064230",
 "name":"Cameron Payne",
 "season":2025,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2024,
@@ -205,7 +205,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2022,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2021,
@@ -237,7 +237,7 @@
 "id":"3995",
 "name":"Jrue Holiday",
 "season":2021,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2020,
@@ -269,7 +269,7 @@
 "id":"2490149",
 "name":"CJ McCollum",
 "season":2024,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2023,
@@ -297,7 +297,7 @@
 "id":"2991230",
 "name":"Fred VanVleet",
 "season":2025,
-"similarity":32,
+"similarity":34,
 "seasons":[
 {
 "season":2024,
@@ -317,7 +317,7 @@
 "id":"3964",
 "name":"Patrick Beverley",
 "season":2022,
-"similarity":31,
+"similarity":33,
 "seasons":[
 {
 "season":2021,
