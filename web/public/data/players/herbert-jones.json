@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
+"forecast_ts":"2026-12-30T14:08:41.151079+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__491951f928__6a2507ece9",
-"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
+"run_id":"2026-12-30__4c435fd16e__6a2507ece9",
+"team_run":"2026-12-30T1405Z__6fe641581f__8d38fdd9d5"
 },
 "player":{
 "id":"4277813",
@@ -73,7 +73,7 @@
 "max_gp":71,
 "can_miss":6,
 "ineligible_65":false,
-"p65":0.0002,
+"p65":0.0,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -116,7 +116,7 @@
 "fg3a_rate":54,
 "fta_rate":13,
 "ast100":18,
-"tov100":41,
+"tov100":42,
 "dreb100":14,
 "oreb100":36,
 "blk100":50,
@@ -161,7 +161,7 @@
 "id":"4065635",
 "name":"Ky Bowman",
 "season":2020,
-"similarity":13,
+"similarity":11,
 "seasons":[
 {
 "season":2020,
@@ -173,7 +173,7 @@
 "id":"3450",
 "name":"O.J. Mayo",
 "season":2016,
-"similarity":10,
+"similarity":8,
 "seasons":[
 {
 "season":2015,
@@ -189,7 +189,7 @@
 "id":"3191",
 "name":"Corey Brewer",
 "season":2017,
-"similarity":5,
+"similarity":4,
 "seasons":[
 {
 "season":2016,
@@ -217,7 +217,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2026,
-"similarity":5,
+"similarity":4,
 "seasons":[
 {
 "season":2025,
@@ -237,7 +237,7 @@
 "id":"4240",
 "name":"Avery Bradley",
 "season":2018,
-"similarity":5,
+"similarity":4,
 "seasons":[
 {
 "season":2017,
@@ -269,7 +269,7 @@
 "id":"4594326",
 "name":"Kris Murray",
 "season":2025,
-"similarity":5,
+"similarity":3,
 "seasons":[
 {
 "season":2024,

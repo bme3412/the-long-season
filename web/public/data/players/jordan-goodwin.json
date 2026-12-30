@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
+"forecast_ts":"2026-12-30T14:08:41.151079+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__491951f928__6a2507ece9",
-"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
+"run_id":"2026-12-30__4c435fd16e__6a2507ece9",
+"team_run":"2026-12-30T1405Z__6fe641581f__8d38fdd9d5"
 },
 "player":{
 "id":"4278402",
@@ -63,8 +63,8 @@
 6.3
 ],
 "proj_gp":[
-49,
-69,
+50,
+70,
 78
 ],
 "proj_ppg":8.1,
@@ -73,7 +73,7 @@
 "max_gp":71,
 "can_miss":6,
 "ineligible_65":false,
-"p65":0.0005,
+"p65":0.0003,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -85,9 +85,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0001,
+"team_1":0.0,
 "team_2":0.0,
-"any":0.0001
+"any":0.0
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0001,
+"smoy":0.0,
 "all_star":{
-"team_1":0.0078,
-"any":0.0078
+"team_1":0.0097,
+"any":0.0097
 },
 "mip":0.0
 },
@@ -114,9 +114,9 @@
 "usage100":29,
 "ft_pct":39,
 "fg3a_rate":85,
-"fta_rate":9,
+"fta_rate":10,
 "ast100":68,
-"tov100":10,
+"tov100":9,
 "dreb100":53,
 "oreb100":82,
 "blk100":37,
@@ -161,7 +161,7 @@
 "id":"3964",
 "name":"Patrick Beverley",
 "season":2017,
-"similarity":33,
+"similarity":30,
 "seasons":[
 {
 "season":2016,
@@ -193,7 +193,7 @@
 "id":"4066436",
 "name":"De'Anthony Melton",
 "season":2024,
-"similarity":24,
+"similarity":22,
 "seasons":[
 {
 "season":2023,
@@ -221,7 +221,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2022,
-"similarity":23,
+"similarity":20,
 "seasons":[
 {
 "season":2021,
@@ -249,7 +249,7 @@
 "id":"4277869",
 "name":"Jose Alvarado",
 "season":2024,
-"similarity":21,
+"similarity":19,
 "seasons":[
 {
 "season":2023,
@@ -277,7 +277,7 @@
 "id":"2991230",
 "name":"Fred VanVleet",
 "season":2025,
-"similarity":21,
+"similarity":18,
 "seasons":[
 {
 "season":2024,
@@ -289,7 +289,7 @@
 },
 {
 "season":2027,
-"war":3.6
+"war":3.4
 }
 ]
 },
@@ -297,7 +297,7 @@
 "id":"2594922",
 "name":"Otto Porter Jr.",
 "season":2022,
-"similarity":20,
+"similarity":18,
 "seasons":[
 {
 "season":2021,

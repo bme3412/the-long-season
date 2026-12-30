@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
+"forecast_ts":"2026-12-30T14:08:41.151079+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__491951f928__6a2507ece9",
-"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
+"run_id":"2026-12-30__4c435fd16e__6a2507ece9",
+"team_run":"2026-12-30T1405Z__6fe641581f__8d38fdd9d5"
 },
 "player":{
 "id":"4396971",
@@ -73,15 +73,15 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.829,
+"p65":0.8405,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0,
 "all_nba":{
 "team_1":0.001,
-"team_2":0.0059,
-"team_3":0.0136,
-"any":0.0205
+"team_2":0.0051,
+"team_3":0.0161,
+"any":0.0222
 },
 "dpoy":0.0001,
 "all_def":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0604,
-"any":0.0604
+"team_1":0.0652,
+"any":0.0652
 },
-"mip":0.0029
+"mip":0.0032
 },
 "stocks100":2.5,
 "team_drtg":112.8,
@@ -173,7 +173,7 @@
 "id":"3134907",
 "name":"Kyle Kuzma",
 "season":2022,
-"similarity":46,
+"similarity":43,
 "seasons":[
 {
 "season":2021,
@@ -205,7 +205,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2022,
-"similarity":38,
+"similarity":35,
 "seasons":[
 {
 "season":2021,
@@ -237,7 +237,7 @@
 "id":"4397885",
 "name":"Dalano Banton",
 "season":2024,
-"similarity":33,
+"similarity":30,
 "seasons":[
 {
 "season":2023,
@@ -261,7 +261,7 @@
 "id":"6461",
 "name":"Markieff Morris",
 "season":2016,
-"similarity":32,
+"similarity":29,
 "seasons":[
 {
 "season":2015,
@@ -293,7 +293,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2021,
-"similarity":26,
+"similarity":23,
 "seasons":[
 {
 "season":2020,
@@ -325,7 +325,7 @@
 "id":"3032978",
 "name":"Dario Saric",
 "season":2017,
-"similarity":25,
+"similarity":22,
 "seasons":[
 {
 "season":2017,

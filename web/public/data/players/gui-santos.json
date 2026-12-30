@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
+"forecast_ts":"2026-12-30T14:08:41.151079+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__491951f928__6a2507ece9",
-"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
+"run_id":"2026-12-30__4c435fd16e__6a2507ece9",
+"team_run":"2026-12-30T1405Z__6fe641581f__8d38fdd9d5"
 },
 "player":{
 "id":"4997536",
@@ -63,7 +63,7 @@
 2.7
 ],
 "proj_gp":[
-51,
+52,
 70,
 79
 ],
@@ -73,7 +73,7 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.0292,
+"p65":0.0286,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0026,
-"any":0.0026
+"team_1":0.0024,
+"any":0.0024
 },
 "mip":0.0
 },
@@ -149,7 +149,7 @@
 "id":"4278594",
 "name":"Naji Marshall",
 "season":2023,
-"similarity":58,
+"similarity":55,
 "seasons":[
 {
 "season":2022,
@@ -181,7 +181,7 @@
 "id":"4601025",
 "name":"Pelle Larsson",
 "season":2026,
-"similarity":51,
+"similarity":49,
 "seasons":[
 {
 "season":2025,
@@ -201,7 +201,7 @@
 "id":"4395723",
 "name":"Keldon Johnson",
 "season":2024,
-"similarity":50,
+"similarity":47,
 "seasons":[
 {
 "season":2023,
@@ -229,7 +229,7 @@
 "id":"4397014",
 "name":"Quentin Grimes",
 "season":2026,
-"similarity":49,
+"similarity":46,
 "seasons":[
 {
 "season":2025,
@@ -241,7 +241,7 @@
 },
 {
 "season":2027,
-"war":0.3
+"war":0.4
 }
 ]
 },
@@ -249,7 +249,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2021,
-"similarity":48,
+"similarity":45,
 "seasons":[
 {
 "season":2020,
@@ -281,7 +281,7 @@
 "id":"4397227",
 "name":"Vince Williams Jr.",
 "season":2024,
-"similarity":47,
+"similarity":44,
 "seasons":[
 {
 "season":2023,

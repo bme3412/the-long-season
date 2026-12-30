@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
+"forecast_ts":"2026-12-30T14:08:41.151079+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__491951f928__6a2507ece9",
-"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
+"run_id":"2026-12-30__4c435fd16e__6a2507ece9",
+"team_run":"2026-12-30T1405Z__6fe641581f__8d38fdd9d5"
 },
 "player":{
 "id":"3136195",
@@ -59,8 +59,8 @@
 "war":3.1,
 "proj_war":[
 4.2,
-7.0,
-10.1
+6.9,
+10.0
 ],
 "proj_gp":[
 52,
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.7345,
+"p65":0.733,
 "injury":null,
 "awards":{
-"mvp":0.0021,
+"mvp":0.0019,
 "all_nba":{
-"team_1":0.036,
-"team_2":0.1401,
-"team_3":0.1831,
-"any":0.3592
+"team_1":0.0366,
+"team_2":0.1453,
+"team_3":0.181,
+"any":0.3629
 },
-"dpoy":0.0012,
+"dpoy":0.0019,
 "all_def":{
-"team_1":0.0216,
-"team_2":0.0435,
-"any":0.0651
+"team_1":0.0238,
+"team_2":0.0452,
+"any":0.069
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.599,
-"any":0.599
+"team_1":0.6009,
+"any":0.6009
 },
 "mip":0.002
 },
@@ -197,7 +197,7 @@
 "id":"3155942",
 "name":"Domantas Sabonis",
 "season":2025,
-"similarity":15,
+"similarity":12,
 "seasons":[
 {
 "season":2024,
@@ -221,7 +221,7 @@
 "id":"3449",
 "name":"Kevin Love",
 "season":2018,
-"similarity":11,
+"similarity":9,
 "seasons":[
 {
 "season":2017,
@@ -253,7 +253,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2021,
-"similarity":8,
+"similarity":6,
 "seasons":[
 {
 "season":2021,
@@ -281,7 +281,7 @@
 "id":"3032977",
 "name":"Giannis Antetokounmpo",
 "season":2024,
-"similarity":7,
+"similarity":6,
 "seasons":[
 {
 "season":2023,
@@ -309,7 +309,7 @@
 "id":"3102531",
 "name":"Kristaps Porzingis",
 "season":2023,
-"similarity":5,
+"similarity":4,
 "seasons":[
 {
 "season":2022,
@@ -337,7 +337,7 @@
 "id":"6583",
 "name":"Anthony Davis",
 "season":2023,
-"similarity":5,
+"similarity":4,
 "seasons":[
 {
 "season":2022,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
+"forecast_ts":"2026-12-30T14:08:41.151079+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__491951f928__6a2507ece9",
-"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
+"run_id":"2026-12-30__4c435fd16e__6a2507ece9",
+"team_run":"2026-12-30T1405Z__6fe641581f__8d38fdd9d5"
 },
 "player":{
 "id":"3155526",
@@ -73,7 +73,7 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.5231,
+"p65":0.5148,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-02"
@@ -81,16 +81,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0012,
-"team_3":0.0022,
-"any":0.0035
+"team_1":0.0002,
+"team_2":0.0005,
+"team_3":0.0035,
+"any":0.0042
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0008,
-"team_2":0.0009,
-"any":0.0017
+"team_1":0.0005,
+"team_2":0.0014,
+"any":0.0019
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0118,
-"any":0.0118
+"team_1":0.0125,
+"any":0.0125
 },
-"mip":0.0001
+"mip":0.0002
 },
 "stocks100":1.1,
 "team_drtg":114.4,
@@ -188,7 +188,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2026,
-"similarity":62,
+"similarity":59,
 "seasons":[
 {
 "season":2025,
@@ -208,7 +208,7 @@
 "id":"6622",
 "name":"Mike Scott",
 "season":2018,
-"similarity":54,
+"similarity":51,
 "seasons":[
 {
 "season":2017,
@@ -236,7 +236,7 @@
 "id":"3134907",
 "name":"Kyle Kuzma",
 "season":2026,
-"similarity":47,
+"similarity":44,
 "seasons":[
 {
 "season":2025,
@@ -256,7 +256,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2024,
-"similarity":44,
+"similarity":41,
 "seasons":[
 {
 "season":2023,
@@ -272,7 +272,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2026,
-"similarity":37,
+"similarity":34,
 "seasons":[
 {
 "season":2025,
@@ -292,7 +292,7 @@
 "id":"4065732",
 "name":"De'Andre Hunter",
 "season":2026,
-"similarity":37,
+"similarity":34,
 "seasons":[
 {
 "season":2025,

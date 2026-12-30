@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
+"forecast_ts":"2026-12-30T14:08:41.151079+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__491951f928__6a2507ece9",
-"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
+"run_id":"2026-12-30__4c435fd16e__6a2507ece9",
+"team_run":"2026-12-30T1405Z__6fe641581f__8d38fdd9d5"
 },
 "player":{
 "id":"4711294",
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8643,
+"p65":0.8638,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0016,
-"team_3":0.0023,
-"any":0.004
+"team_1":0.0002,
+"team_2":0.0005,
+"team_3":0.0026,
+"any":0.0033
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0036,
-"team_2":0.0061,
-"any":0.0097
+"team_1":0.0028,
+"team_2":0.0052,
+"any":0.008
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,7 +100,7 @@
 "team_1":0.0131,
 "any":0.0131
 },
-"mip":0.0001
+"mip":0.0002
 },
 "stocks100":2.5,
 "team_drtg":114.6,
@@ -143,7 +143,7 @@
 "id":"5105550",
 "name":"GG Jackson",
 "season":2026,
-"similarity":67,
+"similarity":64,
 "seasons":[
 {
 "season":2025,
@@ -163,7 +163,7 @@
 "id":"4576087",
 "name":"Peyton Watson",
 "season":2026,
-"similarity":36,
+"similarity":33,
 "seasons":[
 {
 "season":2025,
@@ -183,7 +183,7 @@
 "id":"4433247",
 "name":"Jonathan Kuminga",
 "season":2023,
-"similarity":30,
+"similarity":27,
 "seasons":[
 {
 "season":2022,
@@ -215,7 +215,7 @@
 "id":"4903027",
 "name":"Cedric Coward",
 "season":2026,
-"similarity":27,
+"similarity":24,
 "seasons":[
 {
 "season":2026,
@@ -231,7 +231,7 @@
 "id":"4712896",
 "name":"Noah Clowney",
 "season":2026,
-"similarity":27,
+"similarity":24,
 "seasons":[
 {
 "season":2025,
@@ -251,7 +251,7 @@
 "id":"4683021",
 "name":"Deni Avdija",
 "season":2024,
-"similarity":27,
+"similarity":24,
 "seasons":[
 {
 "season":2023,

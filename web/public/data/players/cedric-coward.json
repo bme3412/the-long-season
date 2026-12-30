@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
+"forecast_ts":"2026-12-30T14:08:41.151079+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__491951f928__6a2507ece9",
-"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
+"run_id":"2026-12-30__4c435fd16e__6a2507ece9",
+"team_run":"2026-12-30T1405Z__6fe641581f__8d38fdd9d5"
 },
 "player":{
 "id":"4903027",
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8757,
+"p65":0.8726,
 "injury":null,
 "awards":{
-"mvp":0.0003,
+"mvp":0.0007,
 "all_nba":{
-"team_1":0.0047,
-"team_2":0.0253,
-"team_3":0.0632,
-"any":0.0932
+"team_1":0.0045,
+"team_2":0.0272,
+"team_3":0.0552,
+"any":0.0869
 },
-"dpoy":0.0003,
+"dpoy":0.0005,
 "all_def":{
-"team_1":0.018,
-"team_2":0.0352,
-"any":0.0532
+"team_1":0.0205,
+"team_2":0.0335,
+"any":0.054
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2018,
-"any":0.2018
+"team_1":0.2028,
+"any":0.2028
 },
-"mip":0.0267
+"mip":0.0212
 },
 "stocks100":2.7,
 "team_drtg":109.5,
@@ -119,7 +119,7 @@
 "tov100":82,
 "dreb100":92,
 "oreb100":60,
-"blk100":43,
+"blk100":42,
 "stl100":74
 },
 "team_name":"Grizzlies",
@@ -137,7 +137,7 @@
 "id":"4065648",
 "name":"Jayson Tatum",
 "season":2021,
-"similarity":35,
+"similarity":32,
 "seasons":[
 {
 "season":2020,
@@ -169,7 +169,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2025,
-"similarity":34,
+"similarity":31,
 "seasons":[
 {
 "season":2024,
@@ -193,7 +193,7 @@
 "id":"4593803",
 "name":"Jalen Williams",
 "season":2025,
-"similarity":31,
+"similarity":28,
 "seasons":[
 {
 "season":2024,
@@ -217,7 +217,7 @@
 "id":"4594268",
 "name":"Anthony Edwards",
 "season":2025,
-"similarity":27,
+"similarity":25,
 "seasons":[
 {
 "season":2024,
@@ -241,7 +241,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2017,
-"similarity":27,
+"similarity":24,
 "seasons":[
 {
 "season":2016,
@@ -273,7 +273,7 @@
 "id":"4433287",
 "name":"Brandon Miller",
 "season":2026,
-"similarity":25,
+"similarity":22,
 "seasons":[
 {
 "season":2025,

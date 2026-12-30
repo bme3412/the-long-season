@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
+"forecast_ts":"2026-12-30T14:08:41.151079+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__491951f928__6a2507ece9",
-"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
+"run_id":"2026-12-30__4c435fd16e__6a2507ece9",
+"team_run":"2026-12-30T1405Z__6fe641581f__8d38fdd9d5"
 },
 "player":{
 "id":"4395724",
@@ -58,8 +58,8 @@
 "impact_season":4.1,
 "war":3.2,
 "proj_war":[
-4.6,
-7.3,
+4.5,
+7.4,
 10.4
 ],
 "proj_gp":[
@@ -73,24 +73,24 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.7047,
+"p65":0.7063,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2026-12-30"
 },
 "awards":{
-"mvp":0.0005,
+"mvp":0.0007,
 "all_nba":{
-"team_1":0.0063,
-"team_2":0.0303,
-"team_3":0.061,
-"any":0.0976
+"team_1":0.0057,
+"team_2":0.0293,
+"team_3":0.0661,
+"any":0.1011
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0052,
-"team_2":0.0077,
-"any":0.0129
+"team_1":0.0045,
+"team_2":0.0067,
+"any":0.0112
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.165,
-"any":0.165
+"team_1":0.1751,
+"any":0.1751
 },
-"mip":0.0022
+"mip":0.0021
 },
 "stocks100":1.5,
 "team_drtg":112.5,
@@ -113,7 +113,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":31,
+"ts":30,
 "usage100":81,
 "ft_pct":76,
 "fg3a_rate":63,
@@ -123,7 +123,7 @@
 "dreb100":27,
 "oreb100":21,
 "blk100":1,
-"stl100":34
+"stl100":35
 },
 "team_name":"Raptors",
 "team_color":"#CE1141",
@@ -170,7 +170,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2018,
-"similarity":44,
+"similarity":41,
 "seasons":[
 {
 "season":2017,
@@ -202,7 +202,7 @@
 "id":"3133601",
 "name":"Devonte' Graham",
 "season":2021,
-"similarity":40,
+"similarity":37,
 "seasons":[
 {
 "season":2020,
@@ -230,7 +230,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2016,
-"similarity":39,
+"similarity":36,
 "seasons":[
 {
 "season":2015,
@@ -262,7 +262,7 @@
 "id":"2580782",
 "name":"Spencer Dinwiddie",
 "season":2018,
-"similarity":38,
+"similarity":35,
 "seasons":[
 {
 "season":2017,
@@ -294,7 +294,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2015,
-"similarity":35,
+"similarity":32,
 "seasons":[
 {
 "season":2015,
@@ -322,7 +322,7 @@
 "id":"3074752",
 "name":"Terry Rozier",
 "season":2024,
-"similarity":31,
+"similarity":28,
 "seasons":[
 {
 "season":2023,

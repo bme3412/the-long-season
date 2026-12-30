@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
+"forecast_ts":"2026-12-30T14:08:41.151079+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__491951f928__6a2507ece9",
-"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
+"run_id":"2026-12-30__4c435fd16e__6a2507ece9",
+"team_run":"2026-12-30T1405Z__6fe641581f__8d38fdd9d5"
 },
 "player":{
 "id":"4351852",
@@ -63,7 +63,7 @@
 4.3
 ],
 "proj_gp":[
-37,
+36,
 56,
 72
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0052,
-"any":0.0052
+"team_1":0.0045,
+"any":0.0045
 },
 "mip":0.0
 },
@@ -179,7 +179,7 @@
 "id":"3442",
 "name":"DeAndre Jordan",
 "season":2015,
-"similarity":18,
+"similarity":15,
 "seasons":[
 {
 "season":2015,
@@ -207,7 +207,7 @@
 "id":"2384",
 "name":"Dwight Howard",
 "season":2016,
-"similarity":9,
+"similarity":8,
 "seasons":[
 {
 "season":2015,
@@ -239,7 +239,7 @@
 "id":"3032976",
 "name":"Rudy Gobert",
 "season":2016,
-"similarity":5,
+"similarity":4,
 "seasons":[
 {
 "season":2015,
@@ -271,7 +271,7 @@
 "id":"4259",
 "name":"Ed Davis",
 "season":2016,
-"similarity":5,
+"similarity":4,
 "seasons":[
 {
 "season":2015,
@@ -303,7 +303,7 @@
 "id":"3991",
 "name":"Tyler Hansbrough",
 "season":2015,
-"similarity":4,
+"similarity":3,
 "seasons":[
 {
 "season":2015,
@@ -319,7 +319,7 @@
 "id":"2488653",
 "name":"Mason Plumlee",
 "season":2015,
-"similarity":3,
+"similarity":2,
 "seasons":[
 {
 "season":2015,

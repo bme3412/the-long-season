@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
+"forecast_ts":"2026-12-30T14:08:41.151079+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__491951f928__6a2507ece9",
-"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
+"run_id":"2026-12-30__4c435fd16e__6a2507ece9",
+"team_run":"2026-12-30T1405Z__6fe641581f__8d38fdd9d5"
 },
 "player":{
 "id":"3037789",
@@ -55,7 +55,7 @@
 "fg3a_rate":0.727,
 "fta_rate":0.182,
 "impact":-1.0,
-"impact_season":-0.4,
+"impact_season":-0.5,
 "war":0.2,
 "proj_war":[
 -0.5,
@@ -65,13 +65,13 @@
 "proj_gp":[
 47,
 65,
-77
+76
 ],
 "proj_ppg":4.1,
 "min":308,
-"games_left":51,
-"max_gp":56,
-"can_miss":-9,
+"games_left":50,
+"max_gp":55,
+"can_miss":-10,
 "ineligible_65":true,
 "p65":0.0,
 "injury":null,
@@ -97,22 +97,22 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0008,
-"any":0.0008
+"team_1":0.0002,
+"any":0.0002
 },
 "mip":0.0
 },
 "stocks100":1.9,
-"team_drtg":110.3,
+"team_drtg":111.0,
 "d_ppg":-3.1,
-"d_impact":2.9,
+"d_impact":2.8,
 "bench_share":1.0,
 "rookie":false,
 "returning":false,
 "percentiles":{
 "ts":73,
 "usage100":26,
-"ft_pct":62,
+"ft_pct":61,
 "fg3a_rate":94,
 "fta_rate":28,
 "ast100":54,
@@ -185,7 +185,7 @@
 "id":"3431",
 "name":"Eric Gordon",
 "season":2024,
-"similarity":50,
+"similarity":47,
 "seasons":[
 {
 "season":2023,
@@ -209,7 +209,7 @@
 "id":"6578",
 "name":"Harrison Barnes",
 "season":2026,
-"similarity":46,
+"similarity":43,
 "seasons":[
 {
 "season":2025,
@@ -229,7 +229,7 @@
 "id":"2968436",
 "name":"Joe Ingles",
 "season":2023,
-"similarity":43,
+"similarity":39,
 "seasons":[
 {
 "season":2022,
@@ -257,7 +257,7 @@
 "id":"1765",
 "name":"Matt Barnes",
 "season":2015,
-"similarity":42,
+"similarity":39,
 "seasons":[
 {
 "season":2015,
@@ -277,7 +277,7 @@
 "id":"3995",
 "name":"Jrue Holiday",
 "season":2025,
-"similarity":41,
+"similarity":37,
 "seasons":[
 {
 "season":2024,
@@ -301,7 +301,7 @@
 "id":"4004",
 "name":"Patty Mills",
 "season":2021,
-"similarity":39,
+"similarity":36,
 "seasons":[
 {
 "season":2020,
@@ -331,16 +331,6 @@
 }
 ],
 "game_log":[
-{
-"date":"2026-11-11",
-"opp":"GSW",
-"min":10.0,
-"pts":0.0,
-"reb":0.0,
-"ast":0.0,
-"pm":-9.0,
-"dnp":false
-},
 {
 "date":"2026-11-13",
 "opp":"UTA",
@@ -530,6 +520,16 @@
 "ast":1.0,
 "pm":-1.0,
 "dnp":false
+},
+{
+"date":"2026-12-29",
+"opp":"LAL",
+"min":0.0,
+"pts":0.0,
+"reb":0.0,
+"ast":0.0,
+"pm":0.0,
+"dnp":true
 }
 ],
 "profile":[

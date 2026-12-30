@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
+"forecast_ts":"2026-12-30T14:08:41.151079+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__491951f928__6a2507ece9",
-"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
+"run_id":"2026-12-30__4c435fd16e__6a2507ece9",
+"team_run":"2026-12-30T1405Z__6fe641581f__8d38fdd9d5"
 },
 "player":{
 "id":"4065648",
@@ -58,12 +58,12 @@
 "impact_season":4.4,
 "war":3.8,
 "proj_war":[
-5.6,
-8.7,
-12.2
+5.7,
+8.8,
+12.3
 ],
 "proj_gp":[
-50,
+52,
 70,
 78
 ],
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.7054,
+"p65":0.7131,
 "injury":null,
 "awards":{
-"mvp":0.0512,
+"mvp":0.0508,
 "all_nba":{
-"team_1":0.5297,
-"team_2":0.1566,
-"team_3":0.0176,
-"any":0.7039
+"team_1":0.5329,
+"team_2":0.1632,
+"team_3":0.0155,
+"any":0.7116
 },
-"dpoy":0.0106,
+"dpoy":0.0086,
 "all_def":{
-"team_1":0.0825,
-"team_2":0.1262,
-"any":0.2087
+"team_1":0.0813,
+"team_2":0.1306,
+"any":0.2119
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.9598,
-"any":0.9598
+"team_1":0.9661,
+"any":0.9661
 },
-"mip":0.0098
+"mip":0.0096
 },
 "stocks100":2.4,
 "team_drtg":105.2,
@@ -185,7 +185,7 @@
 "id":"1966",
 "name":"LeBron James",
 "season":2015,
-"similarity":35,
+"similarity":32,
 "seasons":[
 {
 "season":2015,
@@ -213,7 +213,7 @@
 "id":"3983",
 "name":"Tyreke Evans",
 "season":2018,
-"similarity":22,
+"similarity":19,
 "seasons":[
 {
 "season":2017,
@@ -233,7 +233,7 @@
 "id":"3945274",
 "name":"Luka Doncic",
 "season":2025,
-"similarity":22,
+"similarity":19,
 "seasons":[
 {
 "season":2024,
@@ -249,7 +249,7 @@
 },
 {
 "season":2027,
-"war":4.4
+"war":5.0
 }
 ]
 },
@@ -257,7 +257,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2020,
-"similarity":20,
+"similarity":17,
 "seasons":[
 {
 "season":2019,
@@ -289,7 +289,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2016,
-"similarity":19,
+"similarity":16,
 "seasons":[
 {
 "season":2015,
@@ -321,7 +321,7 @@
 "id":"3989",
 "name":"Blake Griffin",
 "season":2019,
-"similarity":18,
+"similarity":16,
 "seasons":[
 {
 "season":2018,

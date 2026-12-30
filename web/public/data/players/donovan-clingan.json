@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
+"forecast_ts":"2026-12-30T14:08:41.151079+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__491951f928__6a2507ece9",
-"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
+"run_id":"2026-12-30__4c435fd16e__6a2507ece9",
+"team_run":"2026-12-30T1405Z__6fe641581f__8d38fdd9d5"
 },
 "player":{
 "id":"5105565",
@@ -60,7 +60,7 @@
 "proj_war":[
 4.5,
 6.9,
-9.6
+9.7
 ],
 "proj_gp":[
 61,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8418,
+"p65":0.8381,
 "injury":null,
 "awards":{
-"mvp":0.0006,
+"mvp":0.0005,
 "all_nba":{
-"team_1":0.0013,
-"team_2":0.0058,
-"team_3":0.0157,
-"any":0.0228
+"team_1":0.0008,
+"team_2":0.007,
+"team_3":0.0182,
+"any":0.026
 },
-"dpoy":0.0088,
+"dpoy":0.0099,
 "all_def":{
-"team_1":0.0853,
-"team_2":0.1348,
-"any":0.2201
+"team_1":0.0857,
+"team_2":0.1316,
+"any":0.2173
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.062,
-"any":0.062
+"team_1":0.0672,
+"any":0.0672
 },
-"mip":0.0002
+"mip":0.0004
 },
 "stocks100":4.8,
 "team_drtg":108.7,
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":85,
+"ts":84,
 "usage100":34,
 "ft_pct":8,
 "fg3a_rate":19,
@@ -143,7 +143,7 @@
 "id":"4433255",
 "name":"Chet Holmgren",
 "season":2024,
-"similarity":29,
+"similarity":26,
 "seasons":[
 {
 "season":2024,
@@ -167,7 +167,7 @@
 "id":"4433136",
 "name":"Walker Kessler",
 "season":2025,
-"similarity":23,
+"similarity":20,
 "seasons":[
 {
 "season":2024,
@@ -183,7 +183,7 @@
 },
 {
 "season":2027,
-"war":2.2
+"war":2.3
 }
 ]
 },
@@ -191,7 +191,7 @@
 "id":"5105623",
 "name":"Kel'el Ware",
 "season":2026,
-"similarity":16,
+"similarity":13,
 "seasons":[
 {
 "season":2025,
@@ -211,7 +211,7 @@
 "id":"3102529",
 "name":"Clint Capela",
 "season":2018,
-"similarity":14,
+"similarity":12,
 "seasons":[
 {
 "season":2017,
@@ -243,7 +243,7 @@
 "id":"4277919",
 "name":"Mo Bamba",
 "season":2022,
-"similarity":11,
+"similarity":9,
 "seasons":[
 {
 "season":2021,
@@ -275,7 +275,7 @@
 "id":"3133628",
 "name":"Myles Turner",
 "season":2019,
-"similarity":11,
+"similarity":9,
 "seasons":[
 {
 "season":2018,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
+"forecast_ts":"2026-12-30T14:08:41.151079+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__491951f928__6a2507ece9",
-"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
+"run_id":"2026-12-30__4c435fd16e__6a2507ece9",
+"team_run":"2026-12-30T1405Z__6fe641581f__8d38fdd9d5"
 },
 "player":{
 "id":"3032977",
@@ -59,7 +59,7 @@
 "war":3.9,
 "proj_war":[
 5.6,
-8.5,
+8.4,
 11.5
 ],
 "proj_gp":[
@@ -67,27 +67,27 @@
 72,
 79
 ],
-"proj_ppg":26.7,
+"proj_ppg":26.8,
 "min":992,
 "games_left":49,
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.7416,
+"p65":0.7381,
 "injury":null,
 "awards":{
-"mvp":0.0101,
+"mvp":0.009,
 "all_nba":{
-"team_1":0.2197,
-"team_2":0.332,
-"team_3":0.1333,
-"any":0.685
+"team_1":0.2213,
+"team_2":0.329,
+"team_3":0.1344,
+"any":0.6847
 },
-"dpoy":0.0002,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.015,
-"team_2":0.027,
-"any":0.042
+"team_1":0.0138,
+"team_2":0.0257,
+"any":0.0395
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.8274,
-"any":0.8274
+"team_1":0.828,
+"any":0.828
 },
-"mip":0.0004
+"mip":0.0
 },
 "stocks100":3.3,
 "team_drtg":114.4,
@@ -116,7 +116,7 @@
 "fg3a_rate":11,
 "fta_rate":96,
 "ast100":80,
-"tov100":91,
+"tov100":92,
 "dreb100":98,
 "oreb100":87,
 "blk100":87,
@@ -203,7 +203,7 @@
 "id":"3059318",
 "name":"Joel Embiid",
 "season":2022,
-"similarity":16,
+"similarity":14,
 "seasons":[
 {
 "season":2021,
@@ -235,7 +235,7 @@
 "id":"6583",
 "name":"Anthony Davis",
 "season":2025,
-"similarity":14,
+"similarity":12,
 "seasons":[
 {
 "season":2024,
@@ -259,7 +259,7 @@
 "id":"3202",
 "name":"Kevin Durant",
 "season":2021,
-"similarity":12,
+"similarity":10,
 "seasons":[
 {
 "season":2021,
@@ -287,7 +287,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2026,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2025,
@@ -307,7 +307,7 @@
 "id":"1966",
 "name":"LeBron James",
 "season":2017,
-"similarity":7,
+"similarity":5,
 "seasons":[
 {
 "season":2016,
@@ -339,7 +339,7 @@
 "id":"4258",
 "name":"DeMarcus Cousins",
 "season":2017,
-"similarity":7,
+"similarity":5,
 "seasons":[
 {
 "season":2016,

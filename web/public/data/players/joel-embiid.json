@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
+"forecast_ts":"2026-12-30T14:08:41.151079+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__491951f928__6a2507ece9",
-"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
+"run_id":"2026-12-30__4c435fd16e__6a2507ece9",
+"team_run":"2026-12-30T1405Z__6fe641581f__8d38fdd9d5"
 },
 "player":{
 "id":"3059318",
@@ -63,7 +63,7 @@
 4.9
 ],
 "proj_gp":[
-40,
+39,
 61,
 71
 ],
@@ -73,21 +73,21 @@
 "max_gp":72,
 "can_miss":7,
 "ineligible_65":false,
-"p65":0.3702,
+"p65":0.3764,
 "injury":null,
 "awards":{
-"mvp":0.0004,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0023,
-"team_2":0.0114,
-"team_3":0.0254,
-"any":0.0391
+"team_1":0.0019,
+"team_2":0.0134,
+"team_3":0.0247,
+"any":0.04
 },
-"dpoy":0.0002,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0077,
-"team_2":0.0136,
-"any":0.0213
+"team_1":0.0081,
+"team_2":0.0126,
+"any":0.0207
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0647,
-"any":0.0647
+"team_1":0.0697,
+"any":0.0697
 },
 "mip":0.0
 },
@@ -110,9 +110,9 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":24,
+"ts":23,
 "usage100":93,
-"ft_pct":90,
+"ft_pct":89,
 "fg3a_rate":15,
 "fta_rate":97,
 "ast100":72,
@@ -191,7 +191,7 @@
 "id":"1713",
 "name":"Nene ",
 "season":2016,
-"similarity":17,
+"similarity":15,
 "seasons":[
 {
 "season":2015,
@@ -219,7 +219,7 @@
 "id":"3206",
 "name":"Marc Gasol",
 "season":2018,
-"similarity":16,
+"similarity":13,
 "seasons":[
 {
 "season":2017,
@@ -247,7 +247,7 @@
 "id":"3102530",
 "name":"Jusuf Nurkic",
 "season":2023,
-"similarity":15,
+"similarity":13,
 "seasons":[
 {
 "season":2022,
@@ -279,7 +279,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2026,
-"similarity":13,
+"similarity":11,
 "seasons":[
 {
 "season":2025,
@@ -299,7 +299,7 @@
 "id":"2488653",
 "name":"Mason Plumlee",
 "season":2020,
-"similarity":13,
+"similarity":11,
 "seasons":[
 {
 "season":2019,
@@ -331,7 +331,7 @@
 "id":"1727",
 "name":"Amar'e Stoudemire",
 "season":2015,
-"similarity":9,
+"similarity":7,
 "seasons":[
 {
 "season":2015,

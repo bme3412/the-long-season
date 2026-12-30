@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
+"forecast_ts":"2026-12-30T14:08:41.151079+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__491951f928__6a2507ece9",
-"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
+"run_id":"2026-12-30__4c435fd16e__6a2507ece9",
+"team_run":"2026-12-30T1405Z__6fe641581f__8d38fdd9d5"
 },
 "player":{
 "id":"5095151",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 12,
-39,
+38,
 57
 ],
 "proj_ppg":14.8,
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.008,
+"roy":0.0078,
 "all_rookie":{
-"team_1":0.0955,
-"team_2":0.2306,
-"any":0.3261
+"team_1":0.0971,
+"team_2":0.2256,
+"any":0.3227
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0012,
-"any":0.0012
+"team_1":0.0014,
+"any":0.0014
 },
 "mip":0.0
 },
@@ -110,16 +110,16 @@
 "rookie":true,
 "returning":false,
 "percentiles":{
-"ts":12,
+"ts":11,
 "usage100":87,
 "ft_pct":20,
 "fg3a_rate":45,
 "fta_rate":52,
-"ast100":23,
+"ast100":24,
 "tov100":77,
 "dreb100":63,
 "oreb100":66,
-"blk100":81,
+"blk100":82,
 "stl100":90
 },
 "team_name":"Bulls",
@@ -130,7 +130,7 @@
 "id":"4683771",
 "name":"Ronald Holland II",
 "season":2026,
-"similarity":40,
+"similarity":37,
 "seasons":[
 {
 "season":2025,
@@ -150,7 +150,7 @@
 "id":"3907487",
 "name":"Marquese Chriss",
 "season":2017,
-"similarity":33,
+"similarity":30,
 "seasons":[
 {
 "season":2017,
@@ -178,7 +178,7 @@
 "id":"5104155",
 "name":"Bilal Coulibaly",
 "season":2026,
-"similarity":32,
+"similarity":29,
 "seasons":[
 {
 "season":2025,
@@ -198,7 +198,7 @@
 "id":"4712849",
 "name":"Anthony Black",
 "season":2026,
-"similarity":28,
+"similarity":25,
 "seasons":[
 {
 "season":2025,
@@ -218,7 +218,7 @@
 "id":"4433192",
 "name":"Tari Eason",
 "season":2023,
-"similarity":27,
+"similarity":24,
 "seasons":[
 {
 "season":2023,
@@ -238,7 +238,7 @@
 },
 {
 "season":2027,
-"war":1.5
+"war":1.4
 }
 ]
 },
@@ -246,7 +246,7 @@
 "id":"4395627",
 "name":"Cam Reddish",
 "season":2022,
-"similarity":26,
+"similarity":24,
 "seasons":[
 {
 "season":2021,

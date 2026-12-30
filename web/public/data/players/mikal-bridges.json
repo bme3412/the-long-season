@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
+"forecast_ts":"2026-12-30T14:08:41.151079+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__491951f928__6a2507ece9",
-"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
+"run_id":"2026-12-30__4c435fd16e__6a2507ece9",
+"team_run":"2026-12-30T1405Z__6fe641581f__8d38fdd9d5"
 },
 "player":{
 "id":"3147657",
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.756,
+"p65":0.757,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0005,
-"team_2":0.004,
-"team_3":0.0081,
-"any":0.0126
+"team_1":0.0003,
+"team_2":0.0037,
+"team_3":0.0118,
+"any":0.0158
 },
-"dpoy":0.0001,
+"dpoy":0.0004,
 "all_def":{
-"team_1":0.0269,
-"team_2":0.046,
-"any":0.0729
+"team_1":0.0284,
+"team_2":0.0471,
+"any":0.0755
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0437,
-"any":0.0437
+"team_1":0.0467,
+"any":0.0467
 },
 "mip":0.0
 },
@@ -179,7 +179,7 @@
 "id":"4032",
 "name":"Wesley Matthews",
 "season":2018,
-"similarity":58,
+"similarity":56,
 "seasons":[
 {
 "season":2017,
@@ -211,7 +211,7 @@
 "id":"2581190",
 "name":"Josh Richardson",
 "season":2023,
-"similarity":55,
+"similarity":53,
 "seasons":[
 {
 "season":2022,
@@ -235,7 +235,7 @@
 "id":"4023",
 "name":"Garrett Temple",
 "season":2018,
-"similarity":52,
+"similarity":49,
 "seasons":[
 {
 "season":2017,
@@ -267,7 +267,7 @@
 "id":"2444",
 "name":"JR Smith",
 "season":2015,
-"similarity":50,
+"similarity":47,
 "seasons":[
 {
 "season":2015,
@@ -295,7 +295,7 @@
 "id":"4066372",
 "name":"Kevin Huerter",
 "season":2026,
-"similarity":48,
+"similarity":45,
 "seasons":[
 {
 "season":2025,
@@ -315,7 +315,7 @@
 "id":"6588",
 "name":"Evan Fournier",
 "season":2022,
-"similarity":48,
+"similarity":45,
 "seasons":[
 {
 "season":2021,
