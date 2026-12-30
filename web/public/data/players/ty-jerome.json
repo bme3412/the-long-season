@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
+"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
-"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
+"run_id":"2026-12-30__491951f928__6a2507ece9",
+"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
 },
 "player":{
 "id":"4065733",
@@ -59,8 +59,8 @@
 "war":1.7,
 "proj_war":[
 2.1,
-4.3,
-7.0
+4.4,
+7.2
 ],
 "proj_gp":[
 35,
@@ -73,7 +73,7 @@
 "max_gp":66,
 "can_miss":1,
 "ineligible_65":false,
-"p65":0.0717,
+"p65":0.068,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-05"
@@ -82,15 +82,15 @@
 "mvp":0.0001,
 "all_nba":{
 "team_1":0.0005,
-"team_2":0.0023,
+"team_2":0.0024,
 "team_3":0.0059,
-"any":0.0087
+"any":0.0088
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0008,
+"team_1":0.0011,
 "team_2":0.0017,
-"any":0.0025
+"any":0.0028
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0578,
-"any":0.0578
+"team_1":0.0632,
+"any":0.0632
 },
 "mip":0.0
 },
@@ -113,13 +113,13 @@
 "rookie":false,
 "returning":false,
 "percentiles":{
-"ts":43,
+"ts":44,
 "usage100":97,
 "ft_pct":94,
 "fg3a_rate":35,
 "fta_rate":42,
 "ast100":84,
-"tov100":86,
+"tov100":87,
 "dreb100":25,
 "oreb100":17,
 "blk100":11,
@@ -176,7 +176,7 @@
 "id":"3983",
 "name":"Tyreke Evans",
 "season":2018,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2017,
@@ -196,7 +196,7 @@
 "id":"6442",
 "name":"Kyrie Irving",
 "season":2022,
-"similarity":42,
+"similarity":44,
 "seasons":[
 {
 "season":2021,
@@ -224,7 +224,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2026,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2025,
@@ -244,7 +244,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2020,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2019,
@@ -276,7 +276,7 @@
 "id":"3907497",
 "name":"Dejounte Murray",
 "season":2024,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2023,
@@ -304,7 +304,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2021,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2020,

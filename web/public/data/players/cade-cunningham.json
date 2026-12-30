@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
+"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
-"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
+"run_id":"2026-12-30__491951f928__6a2507ece9",
+"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
 },
 "player":{
 "id":"4432166",
@@ -60,14 +60,14 @@
 "proj_war":[
 1.4,
 3.1,
-6.5
+6.6
 ],
 "proj_gp":[
 15,
-38,
-54
+39,
+55
 ],
-"proj_ppg":21.1,
+"proj_ppg":21.0,
 "min":524,
 "games_left":50,
 "max_gp":65,
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1385,
-"any":0.1385
+"team_1":0.1358,
+"any":0.1358
 },
 "mip":0.0
 },
@@ -113,15 +113,15 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":49,
+"ts":48,
 "usage100":95,
 "ft_pct":68,
 "fg3a_rate":26,
-"fta_rate":76,
+"fta_rate":75,
 "ast100":97,
 "tov100":92,
 "dreb100":59,
-"oreb100":8,
+"oreb100":7,
 "blk100":68,
 "stl100":69
 },
@@ -164,7 +164,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2022,
-"similarity":26,
+"similarity":28,
 "seasons":[
 {
 "season":2021,
@@ -196,7 +196,7 @@
 "id":"3983",
 "name":"Tyreke Evans",
 "season":2018,
-"similarity":26,
+"similarity":27,
 "seasons":[
 {
 "season":2017,
@@ -216,7 +216,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2024,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2023,
@@ -244,7 +244,7 @@
 "id":"4279888",
 "name":"Ja Morant",
 "season":2023,
-"similarity":25,
+"similarity":26,
 "seasons":[
 {
 "season":2022,
@@ -268,7 +268,7 @@
 },
 {
 "season":2027,
-"war":0.3
+"war":0.2
 }
 ]
 },
@@ -276,7 +276,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2016,
-"similarity":25,
+"similarity":26,
 "seasons":[
 {
 "season":2015,
@@ -308,7 +308,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2023,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2022,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
+"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
-"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
+"run_id":"2026-12-30__491951f928__6a2507ece9",
+"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
 },
 "player":{
 "id":"4684740",
@@ -60,10 +60,10 @@
 "proj_war":[
 1.8,
 4.3,
-7.2
+7.1
 ],
 "proj_gp":[
-61,
+60,
 77,
 81
 ],
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8533,
+"p65":0.8507,
 "injury":null,
 "awards":{
-"mvp":0.0015,
+"mvp":0.0011,
 "all_nba":{
-"team_1":0.0099,
-"team_2":0.0487,
-"team_3":0.1009,
-"any":0.1595
+"team_1":0.009,
+"team_2":0.051,
+"team_3":0.0919,
+"any":0.1519
 },
-"dpoy":0.0008,
+"dpoy":0.0004,
 "all_def":{
-"team_1":0.0373,
-"team_2":0.0634,
-"any":0.1007
+"team_1":0.0378,
+"team_2":0.0646,
+"any":0.1024
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2086,
-"any":0.2086
+"team_1":0.207,
+"any":0.207
 },
-"mip":0.0002
+"mip":0.0003
 },
 "stocks100":2.1,
 "team_drtg":110.3,
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":86,
+"ts":87,
 "usage100":58,
-"ft_pct":21,
-"fg3a_rate":11,
+"ft_pct":22,
+"fg3a_rate":12,
 "fta_rate":85,
 "ast100":54,
 "tov100":41,
 "dreb100":65,
-"oreb100":81,
-"blk100":57,
-"stl100":23
+"oreb100":80,
+"blk100":56,
+"stl100":22
 },
 "team_name":"Rockets",
 "team_color":"#CE1141",
@@ -149,7 +149,7 @@
 "id":"3149673",
 "name":"Pascal Siakam",
 "season":2019,
-"similarity":72,
+"similarity":73,
 "seasons":[
 {
 "season":2018,
@@ -181,7 +181,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2023,
-"similarity":42,
+"similarity":44,
 "seasons":[
 {
 "season":2022,
@@ -213,7 +213,7 @@
 "id":"4066383",
 "name":"Miles Bridges",
 "season":2022,
-"similarity":35,
+"similarity":36,
 "seasons":[
 {
 "season":2021,
@@ -241,7 +241,7 @@
 "id":"2991055",
 "name":"Montrezl Harrell",
 "season":2018,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2017,
@@ -273,7 +273,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2020,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2019,
@@ -305,7 +305,7 @@
 "id":"4396818",
 "name":"Jordan Miller",
 "season":2026,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2025,

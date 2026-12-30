@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
+"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
-"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
+"run_id":"2026-12-30__491951f928__6a2507ece9",
+"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
 },
 "player":{
 "id":"4433134",
@@ -60,10 +60,10 @@
 "proj_war":[
 1.8,
 4.2,
-7.3
+7.4
 ],
 "proj_gp":[
-36,
+35,
 57,
 66
 ],
@@ -73,7 +73,7 @@
 "max_gp":70,
 "can_miss":5,
 "ineligible_65":false,
-"p65":0.1609,
+"p65":0.159,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-05"
@@ -81,16 +81,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0012,
-"team_2":0.0115,
-"team_3":0.0197,
-"any":0.0324
+"team_1":0.0023,
+"team_2":0.0119,
+"team_3":0.022,
+"any":0.0362
 },
-"dpoy":0.0,
+"dpoy":0.0003,
 "all_def":{
-"team_1":0.0333,
-"team_2":0.0408,
-"any":0.0741
+"team_1":0.0355,
+"team_2":0.0403,
+"any":0.0758
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2255,
-"any":0.2255
+"team_1":0.2349,
+"any":0.2349
 },
-"mip":0.0038
+"mip":0.0057
 },
 "stocks100":3.8,
 "team_drtg":112.5,
@@ -115,14 +115,14 @@
 "percentiles":{
 "ts":41,
 "usage100":98,
-"ft_pct":36,
+"ft_pct":37,
 "fg3a_rate":12,
 "fta_rate":61,
 "ast100":83,
 "tov100":81,
 "dreb100":61,
-"oreb100":73,
-"blk100":82,
+"oreb100":72,
+"blk100":81,
 "stl100":81
 },
 "team_name":"Raptors",
@@ -164,7 +164,7 @@
 "id":"4566434",
 "name":"Franz Wagner",
 "season":2025,
-"similarity":28,
+"similarity":29,
 "seasons":[
 {
 "season":2024,
@@ -188,7 +188,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2022,
-"similarity":28,
+"similarity":29,
 "seasons":[
 {
 "season":2021,
@@ -220,7 +220,7 @@
 "id":"4593803",
 "name":"Jalen Williams",
 "season":2025,
-"similarity":24,
+"similarity":26,
 "seasons":[
 {
 "season":2024,
@@ -244,7 +244,7 @@
 "id":"3149673",
 "name":"Pascal Siakam",
 "season":2022,
-"similarity":20,
+"similarity":21,
 "seasons":[
 {
 "season":2021,
@@ -276,7 +276,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2017,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2016,
@@ -308,7 +308,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2022,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2021,

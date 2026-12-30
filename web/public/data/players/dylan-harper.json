@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
+"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
-"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
+"run_id":"2026-12-30__491951f928__6a2507ece9",
+"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
 },
 "player":{
 "id":"5037871",
@@ -58,7 +58,7 @@
 "impact_season":1.8,
 "war":1.6,
 "proj_war":[
-1.5,
+1.6,
 3.5,
 6.1
 ],
@@ -73,21 +73,21 @@
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.5341,
+"p65":0.5347,
 "injury":null,
 "awards":{
-"mvp":0.0014,
+"mvp":0.0012,
 "all_nba":{
-"team_1":0.0161,
-"team_2":0.0746,
-"team_3":0.118,
-"any":0.2087
+"team_1":0.0154,
+"team_2":0.0695,
+"team_3":0.1126,
+"any":0.1975
 },
-"dpoy":0.0007,
+"dpoy":0.0006,
 "all_def":{
-"team_1":0.0131,
-"team_2":0.0206,
-"any":0.0337
+"team_1":0.0117,
+"team_2":0.0191,
+"any":0.0308
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2685,
-"any":0.2685
+"team_1":0.2497,
+"any":0.2497
 },
-"mip":0.0267
+"mip":0.0266
 },
 "stocks100":1.5,
 "team_drtg":105.0,
@@ -113,13 +113,13 @@
 "ts":52,
 "usage100":85,
 "ft_pct":63,
-"fg3a_rate":18,
+"fg3a_rate":19,
 "fta_rate":40,
-"ast100":82,
+"ast100":83,
 "tov100":52,
 "dreb100":59,
 "oreb100":32,
-"blk100":6,
+"blk100":5,
 "stl100":29
 },
 "team_name":"Spurs",
@@ -137,7 +137,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2020,
-"similarity":49,
+"similarity":51,
 "seasons":[
 {
 "season":2019,
@@ -165,7 +165,7 @@
 "id":"4593803",
 "name":"Jalen Williams",
 "season":2024,
-"similarity":43,
+"similarity":44,
 "seasons":[
 {
 "season":2023,
@@ -193,7 +193,7 @@
 "id":"4395630",
 "name":"Devin Vassell",
 "season":2024,
-"similarity":35,
+"similarity":37,
 "seasons":[
 {
 "season":2023,
@@ -221,7 +221,7 @@
 "id":"4432809",
 "name":"Cole Anthony",
 "season":2023,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2022,
@@ -249,7 +249,7 @@
 "id":"4395725",
 "name":"Tyler Herro",
 "season":2023,
-"similarity":34,
+"similarity":35,
 "seasons":[
 {
 "season":2022,
@@ -281,7 +281,7 @@
 "id":"4066320",
 "name":"Desmond Bane",
 "season":2023,
-"similarity":32,
+"similarity":33,
 "seasons":[
 {
 "season":2022,

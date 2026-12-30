@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
+"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
-"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
+"run_id":"2026-12-30__491951f928__6a2507ece9",
+"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
 },
 "player":{
 "id":"4683689",
@@ -60,7 +60,7 @@
 "proj_war":[
 0.1,
 1.3,
-3.0
+2.9
 ],
 "proj_gp":[
 50,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0036,
-"any":0.0036
+"team_1":0.0027,
+"any":0.0027
 },
 "mip":0.0
 },
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":74,
+"ts":75,
 "usage100":18,
 "ft_pct":29,
 "fg3a_rate":78,
@@ -120,7 +120,7 @@
 "dreb100":63,
 "oreb100":77,
 "blk100":29,
-"stl100":64
+"stl100":65
 },
 "team_name":"Celtics",
 "team_color":"#007A33",
@@ -149,7 +149,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2020,
-"similarity":56,
+"similarity":57,
 "seasons":[
 {
 "season":2020,
@@ -177,7 +177,7 @@
 "id":"3062679",
 "name":"Josh Hart",
 "season":2018,
-"similarity":53,
+"similarity":54,
 "seasons":[
 {
 "season":2018,
@@ -205,7 +205,7 @@
 "id":"4592479",
 "name":"Julian Champagnie",
 "season":2026,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2025,
@@ -225,7 +225,7 @@
 "id":"4594327",
 "name":"Keegan Murray",
 "season":2023,
-"similarity":48,
+"similarity":49,
 "seasons":[
 {
 "season":2023,
@@ -245,7 +245,7 @@
 },
 {
 "season":2027,
-"war":-0.4
+"war":-0.5
 }
 ]
 },
@@ -253,7 +253,7 @@
 "id":"4432817",
 "name":"Johnny Juzang",
 "season":2025,
-"similarity":43,
+"similarity":45,
 "seasons":[
 {
 "season":2024,
@@ -273,7 +273,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2020,
-"similarity":42,
+"similarity":44,
 "seasons":[
 {
 "season":2019,

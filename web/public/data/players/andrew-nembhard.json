@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
+"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
-"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
+"run_id":"2026-12-30__491951f928__6a2507ece9",
+"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
 },
 "player":{
 "id":"4395712",
@@ -63,8 +63,8 @@
 2.6
 ],
 "proj_gp":[
-51,
-70,
+50,
+69,
 77
 ],
 "proj_ppg":12.5,
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.6966,
+"p65":0.6806,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0003,
-"team_3":0.0011,
-"any":0.0015
+"team_1":0.0002,
+"team_2":0.0004,
+"team_3":0.0017,
+"any":0.0023
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0032,
-"team_2":0.0063,
-"any":0.0095
+"team_1":0.0048,
+"team_2":0.0072,
+"any":0.012
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0075,
-"any":0.0075
+"team_1":0.0096,
+"any":0.0096
 },
 "mip":0.0
 },
@@ -113,13 +113,13 @@
 "ts":8,
 "usage100":59,
 "ft_pct":56,
-"fg3a_rate":42,
+"fg3a_rate":43,
 "fta_rate":43,
 "ast100":96,
 "tov100":79,
 "dreb100":6,
-"oreb100":8,
-"blk100":6,
+"oreb100":7,
+"blk100":5,
 "stl100":29
 },
 "team_name":"Pacers",
@@ -155,7 +155,7 @@
 "id":"2489716",
 "name":"Matthew Dellavedova",
 "season":2017,
-"similarity":51,
+"similarity":53,
 "seasons":[
 {
 "season":2016,
@@ -187,7 +187,7 @@
 "id":"3102532",
 "name":"Vasilije Micic",
 "season":2024,
-"similarity":44,
+"similarity":45,
 "seasons":[
 {
 "season":2024,
@@ -203,7 +203,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2017,
-"similarity":37,
+"similarity":38,
 "seasons":[
 {
 "season":2016,
@@ -235,7 +235,7 @@
 "id":"3064230",
 "name":"Cameron Payne",
 "season":2022,
-"similarity":36,
+"similarity":38,
 "seasons":[
 {
 "season":2021,
@@ -267,7 +267,7 @@
 "id":"2583639",
 "name":"Elfrid Payton",
 "season":2019,
-"similarity":31,
+"similarity":32,
 "seasons":[
 {
 "season":2018,
@@ -295,7 +295,7 @@
 "id":"4896372",
 "name":"Walter Clayton Jr.",
 "season":2026,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2026,

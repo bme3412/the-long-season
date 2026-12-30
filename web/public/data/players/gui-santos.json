@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
+"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
-"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
+"run_id":"2026-12-30__491951f928__6a2507ece9",
+"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
 },
 "player":{
 "id":"4997536",
@@ -59,12 +59,12 @@
 "war":0.3,
 "proj_war":[
 -1.2,
-0.7,
+0.6,
 2.7
 ],
 "proj_gp":[
-50,
-71,
+51,
+70,
 79
 ],
 "proj_ppg":9.2,
@@ -73,7 +73,7 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.0281,
+"p65":0.0292,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -86,8 +86,8 @@
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0,
-"team_2":0.0001,
-"any":0.0001
+"team_2":0.0,
+"any":0.0
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0023,
-"any":0.0023
+"team_1":0.0026,
+"any":0.0026
 },
 "mip":0.0
 },
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":47,
-"usage100":40,
+"ts":46,
+"usage100":42,
 "ft_pct":25,
 "fg3a_rate":46,
-"fta_rate":83,
+"fta_rate":82,
 "ast100":60,
 "tov100":45,
 "dreb100":49,
-"oreb100":71,
-"blk100":57,
-"stl100":23
+"oreb100":70,
+"blk100":56,
+"stl100":22
 },
 "team_name":"Warriors",
 "team_color":"#1D428A",
@@ -149,7 +149,7 @@
 "id":"4278594",
 "name":"Naji Marshall",
 "season":2023,
-"similarity":57,
+"similarity":58,
 "seasons":[
 {
 "season":2022,
@@ -181,7 +181,7 @@
 "id":"4601025",
 "name":"Pelle Larsson",
 "season":2026,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2025,
@@ -201,7 +201,7 @@
 "id":"4395723",
 "name":"Keldon Johnson",
 "season":2024,
-"similarity":48,
+"similarity":50,
 "seasons":[
 {
 "season":2023,
@@ -229,7 +229,7 @@
 "id":"4397014",
 "name":"Quentin Grimes",
 "season":2026,
-"similarity":48,
+"similarity":49,
 "seasons":[
 {
 "season":2025,
@@ -249,7 +249,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2021,
-"similarity":46,
+"similarity":48,
 "seasons":[
 {
 "season":2020,
@@ -281,7 +281,7 @@
 "id":"4397227",
 "name":"Vince Williams Jr.",
 "season":2024,
-"similarity":45,
+"similarity":47,
 "seasons":[
 {
 "season":2023,

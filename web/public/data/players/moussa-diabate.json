@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
+"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
-"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
+"run_id":"2026-12-30__491951f928__6a2507ece9",
+"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
 },
 "player":{
 "id":"4433249",
@@ -59,12 +59,12 @@
 "war":1.0,
 "proj_war":[
 0.4,
-2.3,
-4.9
+2.4,
+4.8
 ],
 "proj_gp":[
 48,
-68,
+67,
 75
 ],
 "proj_ppg":9.9,
@@ -73,21 +73,21 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.5904,
+"p65":0.5807,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0001,
-"team_2":0.0,
-"team_3":0.0006,
-"any":0.0007
+"team_2":0.0002,
+"team_3":0.001,
+"any":0.0013
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0076,
-"team_2":0.016,
-"any":0.0236
+"team_1":0.0105,
+"team_2":0.0198,
+"any":0.0303
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0052,
-"any":0.0052
+"team_1":0.0069,
+"any":0.0069
 },
-"mip":0.0002
+"mip":0.0003
 },
 "stocks100":3.4,
 "team_drtg":112.8,
@@ -111,16 +111,16 @@
 "returning":true,
 "percentiles":{
 "ts":94,
-"usage100":15,
-"ft_pct":31,
+"usage100":16,
+"ft_pct":32,
 "fg3a_rate":0,
 "fta_rate":90,
 "ast100":42,
-"tov100":57,
+"tov100":58,
 "dreb100":79,
 "oreb100":99,
-"blk100":82,
-"stl100":64
+"blk100":81,
+"stl100":65
 },
 "team_name":"Hornets",
 "team_color":"#1D1160",
@@ -155,7 +155,7 @@
 "id":"4066261",
 "name":"Bam Adebayo",
 "season":2019,
-"similarity":46,
+"similarity":48,
 "seasons":[
 {
 "season":2018,
@@ -187,7 +187,7 @@
 "id":"2991235",
 "name":"Steven Adams",
 "season":2018,
-"similarity":44,
+"similarity":46,
 "seasons":[
 {
 "season":2017,
@@ -219,7 +219,7 @@
 "id":"4017837",
 "name":"Ivica Zubac",
 "season":2022,
-"similarity":35,
+"similarity":36,
 "seasons":[
 {
 "season":2021,
@@ -251,7 +251,7 @@
 "id":"4222252",
 "name":"Isaiah Hartenstein",
 "season":2024,
-"similarity":31,
+"similarity":33,
 "seasons":[
 {
 "season":2023,
@@ -279,7 +279,7 @@
 "id":"3134908",
 "name":"Jakob Poeltl",
 "season":2023,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2022,
@@ -311,7 +311,7 @@
 "id":"3906665",
 "name":"Brandon Clarke",
 "season":2023,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2022,

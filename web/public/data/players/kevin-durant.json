@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
+"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
-"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
+"run_id":"2026-12-30__491951f928__6a2507ece9",
+"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
 },
 "player":{
 "id":"3202",
@@ -58,12 +58,12 @@
 "impact_season":1.0,
 "war":2.0,
 "proj_war":[
-2.1,
-4.6,
-7.7
+2.0,
+4.5,
+7.6
 ],
 "proj_gp":[
-61,
+62,
 78,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.864,
+"p65":0.8657,
 "injury":null,
 "awards":{
 "mvp":0.0026,
 "all_nba":{
-"team_1":0.072,
-"team_2":0.2382,
-"team_3":0.2458,
-"any":0.556
+"team_1":0.0714,
+"team_2":0.2378,
+"team_3":0.2452,
+"any":0.5544
 },
-"dpoy":0.0001,
+"dpoy":0.0002,
 "all_def":{
-"team_1":0.0146,
-"team_2":0.0231,
-"any":0.0377
+"team_1":0.0152,
+"team_2":0.0262,
+"any":0.0414
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.6459,
-"any":0.6459
+"team_1":0.6377,
+"any":0.6377
 },
 "mip":0.0
 },
@@ -113,8 +113,8 @@
 "ts":89,
 "usage100":83,
 "ft_pct":89,
-"fg3a_rate":20,
-"fta_rate":93,
+"fg3a_rate":21,
+"fta_rate":92,
 "ast100":65,
 "tov100":77,
 "dreb100":61,
@@ -197,7 +197,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2023,
-"similarity":7,
+"similarity":8,
 "seasons":[
 {
 "season":2022,
@@ -217,7 +217,7 @@
 "id":"3978",
 "name":"DeMar DeRozan",
 "season":2024,
-"similarity":5,
+"similarity":6,
 "seasons":[
 {
 "season":2023,
@@ -277,7 +277,7 @@
 },
 {
 "season":2027,
-"war":2.2
+"war":2.5
 }
 ]
 },
@@ -305,7 +305,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2026,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2025,

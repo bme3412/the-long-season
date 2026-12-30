@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
+"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
-"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
+"run_id":"2026-12-30__491951f928__6a2507ece9",
+"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
 },
 "player":{
 "id":"3138160",
@@ -73,7 +73,7 @@
 "max_gp":71,
 "can_miss":6,
 "ineligible_65":false,
-"p65":0.0077,
+"p65":0.0064,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -85,8 +85,8 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0001,
-"team_2":0.0,
+"team_1":0.0,
+"team_2":0.0001,
 "any":0.0001
 },
 "roy":0.0,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0047,
-"any":0.0047
+"team_1":0.0055,
+"any":0.0055
 },
 "mip":0.0
 },
@@ -118,7 +118,7 @@
 "ast100":65,
 "tov100":17,
 "dreb100":43,
-"oreb100":45,
+"oreb100":44,
 "blk100":43,
 "stl100":83
 },
@@ -173,7 +173,7 @@
 "id":"3201",
 "name":"Jared Dudley",
 "season":2015,
-"similarity":52,
+"similarity":54,
 "seasons":[
 {
 "season":2015,
@@ -201,7 +201,7 @@
 "id":"3416",
 "name":"Nicolas Batum",
 "season":2021,
-"similarity":45,
+"similarity":47,
 "seasons":[
 {
 "season":2020,
@@ -233,7 +233,7 @@
 "id":"2386",
 "name":"Andre Iguodala",
 "season":2015,
-"similarity":45,
+"similarity":46,
 "seasons":[
 {
 "season":2015,
@@ -261,7 +261,7 @@
 "id":"4023",
 "name":"Garrett Temple",
 "season":2017,
-"similarity":43,
+"similarity":45,
 "seasons":[
 {
 "season":2016,
@@ -293,7 +293,7 @@
 "id":"3133626",
 "name":"Kenrich Williams",
 "season":2025,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2024,
@@ -317,7 +317,7 @@
 "id":"3147657",
 "name":"Mikal Bridges",
 "season":2026,
-"similarity":40,
+"similarity":42,
 "seasons":[
 {
 "season":2025,

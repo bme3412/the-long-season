@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
+"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
-"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
+"run_id":"2026-12-30__491951f928__6a2507ece9",
+"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
 },
 "player":{
 "id":"5106262",
@@ -58,7 +58,7 @@
 "impact_season":-0.2,
 "war":0.3,
 "proj_war":[
--0.9,
+-1.0,
 0.6,
 2.4
 ],
@@ -91,14 +91,14 @@
 },
 "roy":0.0006,
 "all_rookie":{
-"team_1":0.0231,
-"team_2":0.1065,
-"any":0.1296
+"team_1":0.0228,
+"team_2":0.099,
+"any":0.1218
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0017,
-"any":0.0017
+"team_1":0.0011,
+"any":0.0011
 },
 "mip":0.0
 },
@@ -110,16 +110,16 @@
 "rookie":true,
 "returning":false,
 "percentiles":{
-"ts":49,
+"ts":48,
 "usage100":29,
-"ft_pct":9,
+"ft_pct":10,
 "fg3a_rate":45,
 "fta_rate":71,
-"ast100":28,
+"ast100":29,
 "tov100":17,
 "dreb100":64,
-"oreb100":90,
-"blk100":72,
+"oreb100":89,
+"blk100":71,
 "stl100":17
 },
 "team_name":"Hawks",
@@ -130,7 +130,7 @@
 "id":"4395652",
 "name":"Nassir Little",
 "season":2022,
-"similarity":73,
+"similarity":74,
 "seasons":[
 {
 "season":2021,
@@ -154,7 +154,7 @@
 "id":"4278031",
 "name":"Oshae Brissett",
 "season":2022,
-"similarity":56,
+"similarity":57,
 "seasons":[
 {
 "season":2021,
@@ -182,7 +182,7 @@
 "id":"4431767",
 "name":"Christian Braun",
 "season":2024,
-"similarity":55,
+"similarity":57,
 "seasons":[
 {
 "season":2023,
@@ -210,7 +210,7 @@
 "id":"4432810",
 "name":"Isaiah Stewart",
 "season":2023,
-"similarity":55,
+"similarity":56,
 "seasons":[
 {
 "season":2022,
@@ -242,7 +242,7 @@
 "id":"3078284",
 "name":"Noah Vonleh",
 "season":2019,
-"similarity":52,
+"similarity":54,
 "seasons":[
 {
 "season":2018,
@@ -270,7 +270,7 @@
 "id":"6591",
 "name":"Maurice Harkless",
 "season":2016,
-"similarity":52,
+"similarity":54,
 "seasons":[
 {
 "season":2015,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
+"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
-"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
+"run_id":"2026-12-30__491951f928__6a2507ece9",
+"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
 },
 "player":{
 "id":"4576086",
@@ -58,7 +58,7 @@
 "impact_season":-1.4,
 "war":0.1,
 "proj_war":[
--1.0,
+-0.9,
 0.2,
 1.6
 ],
@@ -112,10 +112,10 @@
 "percentiles":{
 "ts":89,
 "usage100":28,
-"ft_pct":75,
+"ft_pct":76,
 "fg3a_rate":42,
-"fta_rate":89,
-"ast100":28,
+"fta_rate":88,
+"ast100":29,
 "tov100":52,
 "dreb100":16,
 "oreb100":13,
@@ -155,7 +155,7 @@
 "id":"4433137",
 "name":"Ziaire Williams",
 "season":2026,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2025,
@@ -175,7 +175,7 @@
 "id":"4277813",
 "name":"Herbert Jones",
 "season":2023,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2022,
@@ -207,7 +207,7 @@
 "id":"4592691",
 "name":"Jake LaRavia",
 "season":2025,
-"similarity":22,
+"similarity":23,
 "seasons":[
 {
 "season":2024,
@@ -231,7 +231,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2023,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2022,
@@ -263,7 +263,7 @@
 "id":"3147657",
 "name":"Mikal Bridges",
 "season":2020,
-"similarity":15,
+"similarity":16,
 "seasons":[
 {
 "season":2019,
@@ -295,7 +295,7 @@
 "id":"4997536",
 "name":"Gui Santos",
 "season":2026,
-"similarity":15,
+"similarity":16,
 "seasons":[
 {
 "season":2025,

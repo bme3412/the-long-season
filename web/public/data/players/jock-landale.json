@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
+"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
-"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
+"run_id":"2026-12-30__491951f928__6a2507ece9",
+"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
 },
 "player":{
 "id":"3146557",
@@ -65,7 +65,7 @@
 "proj_gp":[
 31,
 50,
-66
+65
 ],
 "proj_ppg":6.8,
 "min":303,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0007,
-"any":0.0007
+"team_1":0.001,
+"any":0.001
 },
 "mip":0.0
 },
@@ -113,14 +113,14 @@
 "ts":82,
 "usage100":40,
 "ft_pct":9,
-"fg3a_rate":46,
+"fg3a_rate":47,
 "fta_rate":62,
 "ast100":62,
 "tov100":52,
-"dreb100":74,
+"dreb100":75,
 "oreb100":94,
 "blk100":77,
-"stl100":23
+"stl100":22
 },
 "team_name":"Hawks",
 "team_color":"#C8102E",
@@ -161,7 +161,7 @@
 "id":"3032978",
 "name":"Dario Saric",
 "season":2024,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2023,
@@ -185,7 +185,7 @@
 "id":"2489663",
 "name":"Kelly Olynyk",
 "season":2021,
-"similarity":39,
+"similarity":41,
 "seasons":[
 {
 "season":2020,
@@ -217,7 +217,7 @@
 "id":"4269",
 "name":"Nemanja Bjelica",
 "season":2019,
-"similarity":34,
+"similarity":36,
 "seasons":[
 {
 "season":2018,
@@ -245,7 +245,7 @@
 "id":"2580913",
 "name":"Dewayne Dedmon",
 "season":2018,
-"similarity":32,
+"similarity":33,
 "seasons":[
 {
 "season":2017,
@@ -277,7 +277,7 @@
 "id":"3998",
 "name":"Jonas Jerebko",
 "season":2019,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2018,
@@ -293,7 +293,7 @@
 "id":"3460",
 "name":"Marreese Speights",
 "season":2017,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2016,

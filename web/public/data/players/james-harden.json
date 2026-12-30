@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
+"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
-"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
+"run_id":"2026-12-30__491951f928__6a2507ece9",
+"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
 },
 "player":{
 "id":"3992",
@@ -60,11 +60,11 @@
 "proj_war":[
 2.6,
 5.0,
-7.9
+8.0
 ],
 "proj_gp":[
-52,
-72,
+53,
+71,
 79
 ],
 "proj_ppg":19.9,
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.7405,
+"p65":0.746,
 "injury":null,
 "awards":{
-"mvp":0.0005,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.0102,
-"team_2":0.0485,
-"team_3":0.0903,
-"any":0.149
+"team_1":0.0082,
+"team_2":0.0502,
+"team_3":0.0938,
+"any":0.1522
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0052,
+"team_1":0.0045,
 "team_2":0.0089,
-"any":0.0141
+"any":0.0134
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2001,
-"any":0.2001
+"team_1":0.2087,
+"any":0.2087
 },
 "mip":0.0
 },
@@ -110,15 +110,15 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":79,
+"ts":80,
 "usage100":79,
 "ft_pct":91,
 "fg3a_rate":69,
-"fta_rate":94,
+"fta_rate":93,
 "ast100":90,
 "tov100":89,
 "dreb100":46,
-"oreb100":8,
+"oreb100":7,
 "blk100":43,
 "stl100":29
 },
@@ -203,7 +203,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2020,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2019,
@@ -231,7 +231,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2024,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2023,
@@ -247,7 +247,7 @@
 },
 {
 "season":2027,
-"war":1.9
+"war":2.2
 }
 ]
 },
@@ -255,7 +255,7 @@
 "id":"272",
 "name":"Manu Ginobili",
 "season":2015,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2015,
@@ -279,7 +279,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2021,
-"similarity":10,
+"similarity":11,
 "seasons":[
 {
 "season":2020,
@@ -311,7 +311,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2020,
-"similarity":8,
+"similarity":9,
 "seasons":[
 {
 "season":2019,
@@ -335,7 +335,7 @@
 "id":"1966",
 "name":"LeBron James",
 "season":2026,
-"similarity":6,
+"similarity":7,
 "seasons":[
 {
 "season":2025,
@@ -347,7 +347,7 @@
 },
 {
 "season":2027,
-"war":2.2
+"war":2.5
 }
 ]
 }

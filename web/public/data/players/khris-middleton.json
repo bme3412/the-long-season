@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
+"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
-"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
+"run_id":"2026-12-30__491951f928__6a2507ece9",
+"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
 },
 "player":{
 "id":"6609",
@@ -59,15 +59,15 @@
 "war":-0.4,
 "proj_war":[
 -1.9,
--0.8,
+-0.7,
 0.1
 ],
 "proj_gp":[
-35,
-54,
-69
+34,
+53,
+68
 ],
-"proj_ppg":3.7,
+"proj_ppg":3.8,
 "min":321,
 "games_left":49,
 "max_gp":56,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0,
-"any":0.0
+"team_1":0.0001,
+"any":0.0001
 },
 "mip":0.0
 },
@@ -116,7 +116,7 @@
 "fg3a_rate":67,
 "fta_rate":48,
 "ast100":33,
-"tov100":69,
+"tov100":70,
 "dreb100":49,
 "oreb100":3,
 "blk100":0,
@@ -235,7 +235,7 @@
 "id":"3003",
 "name":"Randy Foye",
 "season":2017,
-"similarity":4,
+"similarity":5,
 "seasons":[
 {
 "season":2016,
@@ -251,7 +251,7 @@
 "id":"3138160",
 "name":"Caleb Martin",
 "season":2025,
-"similarity":2,
+"similarity":3,
 "seasons":[
 {
 "season":2024,
@@ -275,7 +275,7 @@
 "id":"2751",
 "name":"Monta Ellis",
 "season":2017,
-"similarity":2,
+"similarity":3,
 "seasons":[
 {
 "season":2016,

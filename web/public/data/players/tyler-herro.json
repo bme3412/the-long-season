@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
+"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
-"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
+"run_id":"2026-12-30__491951f928__6a2507ece9",
+"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
 },
 "player":{
 "id":"4395725",
@@ -60,10 +60,10 @@
 "proj_war":[
 0.1,
 2.1,
-4.7
+4.6
 ],
 "proj_gp":[
-50,
+49,
 68,
 75
 ],
@@ -73,21 +73,21 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.6327,
+"p65":0.6321,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0019,
-"team_3":0.005,
-"any":0.0069
+"team_1":0.0005,
+"team_2":0.0025,
+"team_3":0.0041,
+"any":0.0071
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0004,
-"team_2":0.0019,
-"any":0.0023
+"team_1":0.0011,
+"team_2":0.0018,
+"any":0.0029
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0265,
-"any":0.0265
+"team_1":0.0242,
+"any":0.0242
 },
-"mip":0.0003
+"mip":0.0013
 },
 "stocks100":1.5,
 "team_drtg":118.7,
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":49,
+"ts":48,
 "usage100":92,
 "ft_pct":76,
 "fg3a_rate":49,
-"fta_rate":45,
-"ast100":77,
+"fta_rate":44,
+"ast100":76,
 "tov100":86,
 "dreb100":35,
 "oreb100":25,
 "blk100":11,
-"stl100":23
+"stl100":22
 },
 "team_name":"Bucks",
 "team_color":"#00471B",
@@ -173,7 +173,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2020,
-"similarity":55,
+"similarity":57,
 "seasons":[
 {
 "season":2019,
@@ -205,7 +205,7 @@
 "id":"4277811",
 "name":"Collin Sexton",
 "season":2025,
-"similarity":52,
+"similarity":53,
 "seasons":[
 {
 "season":2024,
@@ -229,7 +229,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2025,
-"similarity":50,
+"similarity":52,
 "seasons":[
 {
 "season":2024,
@@ -253,7 +253,7 @@
 "id":"4351851",
 "name":"Anfernee Simons",
 "season":2024,
-"similarity":49,
+"similarity":51,
 "seasons":[
 {
 "season":2023,
@@ -281,7 +281,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2021,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2020,
@@ -313,7 +313,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2023,
-"similarity":47,
+"similarity":48,
 "seasons":[
 {
 "season":2022,

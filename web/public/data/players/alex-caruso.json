@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
+"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
-"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
+"run_id":"2026-12-30__491951f928__6a2507ece9",
+"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
 },
 "player":{
 "id":"2991350",
@@ -58,16 +58,16 @@
 "impact_season":3.2,
 "war":1.4,
 "proj_war":[
-1.6,
+1.5,
 3.6,
-6.2
+6.1
 ],
 "proj_gp":[
 37,
-60,
+61,
 70
 ],
-"proj_ppg":9.1,
+"proj_ppg":9.2,
 "min":488,
 "games_left":49,
 "max_gp":67,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.01,
-"any":0.01
+"team_1":0.0099,
+"any":0.0099
 },
 "mip":0.0
 },
@@ -114,12 +114,12 @@
 "usage100":35,
 "ft_pct":82,
 "fg3a_rate":76,
-"fta_rate":72,
+"fta_rate":71,
 "ast100":75,
 "tov100":64,
 "dreb100":57,
 "oreb100":36,
-"blk100":72,
+"blk100":71,
 "stl100":94
 },
 "team_name":"Thunder",
@@ -185,7 +185,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2026,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2025,
@@ -205,7 +205,7 @@
 "id":"2382",
 "name":"Devin Harris",
 "season":2015,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2015,
@@ -233,7 +233,7 @@
 "id":"3135045",
 "name":"Grayson Allen",
 "season":2026,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2025,
@@ -253,7 +253,7 @@
 "id":"3995",
 "name":"Jrue Holiday",
 "season":2021,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2020,
@@ -285,7 +285,7 @@
 "id":"2596112",
 "name":"Javonte Green",
 "season":2026,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2025,
@@ -305,7 +305,7 @@
 "id":"3964",
 "name":"Patrick Beverley",
 "season":2022,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2021,

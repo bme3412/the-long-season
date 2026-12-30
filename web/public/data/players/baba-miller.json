@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
+"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
-"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
+"run_id":"2026-12-30__491951f928__6a2507ece9",
+"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
 },
 "player":{
 "id":"5075626",
@@ -63,7 +63,7 @@
 1.7
 ],
 "proj_gp":[
-37,
+36,
 56,
 72
 ],
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0002,
+"roy":0.0,
 "all_rookie":{
-"team_1":0.0109,
-"team_2":0.0417,
+"team_1":0.0091,
+"team_2":0.0435,
 "any":0.0526
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0002,
-"any":0.0002
+"team_1":0.0,
+"any":0.0
 },
 "mip":0.0
 },
@@ -120,7 +120,7 @@
 "dreb100":83,
 "oreb100":60,
 "blk100":93,
-"stl100":35
+"stl100":34
 },
 "team_name":"Clippers",
 "team_color":"#C8102E",
@@ -130,7 +130,7 @@
 "id":"3907487",
 "name":"Marquese Chriss",
 "season":2020,
-"similarity":16,
+"similarity":17,
 "seasons":[
 {
 "season":2019,
@@ -154,7 +154,7 @@
 "id":"3064559",
 "name":"Damian Jones",
 "season":2022,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2021,
@@ -178,7 +178,7 @@
 "id":"4396971",
 "name":"Naz Reid",
 "season":2022,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2021,
@@ -238,7 +238,7 @@
 "id":"4066328",
 "name":"Jarrett Allen",
 "season":2018,
-"similarity":8,
+"similarity":9,
 "seasons":[
 {
 "season":2018,
@@ -266,7 +266,7 @@
 "id":"3032977",
 "name":"Giannis Antetokounmpo",
 "season":2015,
-"similarity":8,
+"similarity":9,
 "seasons":[
 {
 "season":2015,

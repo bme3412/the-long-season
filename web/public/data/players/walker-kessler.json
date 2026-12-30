@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
+"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
-"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
+"run_id":"2026-12-30__491951f928__6a2507ece9",
+"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
 },
 "player":{
 "id":"4433136",
@@ -60,34 +60,34 @@
 "proj_war":[
 2.1,
 4.5,
-7.3
+7.4
 ],
 "proj_gp":[
 61,
 77,
 81
 ],
-"proj_ppg":12.2,
+"proj_ppg":12.1,
 "min":985,
 "games_left":50,
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8594,
+"p65":0.8626,
 "injury":null,
 "awards":{
-"mvp":0.0004,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0015,
-"team_2":0.0113,
-"team_3":0.0281,
-"any":0.0409
+"team_1":0.001,
+"team_2":0.0121,
+"team_3":0.0253,
+"any":0.0384
 },
-"dpoy":0.0026,
+"dpoy":0.0014,
 "all_def":{
-"team_1":0.1203,
-"team_2":0.1705,
-"any":0.2908
+"team_1":0.116,
+"team_2":0.1678,
+"any":0.2838
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0921,
-"any":0.0921
+"team_1":0.0845,
+"any":0.0845
 },
 "mip":0.0
 },
@@ -110,9 +110,9 @@
 "rookie":false,
 "returning":false,
 "percentiles":{
-"ts":92,
+"ts":93,
 "usage100":19,
-"ft_pct":2,
+"ft_pct":3,
 "fg3a_rate":3,
 "fta_rate":92,
 "ast100":23,
@@ -120,7 +120,7 @@
 "dreb100":94,
 "oreb100":95,
 "blk100":98,
-"stl100":35
+"stl100":34
 },
 "team_name":"Lakers",
 "team_color":"#552583",
@@ -155,7 +155,7 @@
 "id":"4348700",
 "name":"Goga Bitadze",
 "season":2025,
-"similarity":46,
+"similarity":47,
 "seasons":[
 {
 "season":2024,
@@ -179,7 +179,7 @@
 "id":"4278067",
 "name":"Nic Claxton",
 "season":2024,
-"similarity":41,
+"similarity":43,
 "seasons":[
 {
 "season":2023,
@@ -207,7 +207,7 @@
 "id":"4351852",
 "name":"Mitchell Robinson",
 "season":2023,
-"similarity":38,
+"similarity":40,
 "seasons":[
 {
 "season":2022,
@@ -239,7 +239,7 @@
 "id":"4397424",
 "name":"Neemias Queta",
 "season":2026,
-"similarity":36,
+"similarity":38,
 "seasons":[
 {
 "season":2025,
@@ -259,7 +259,7 @@
 "id":"3134908",
 "name":"Jakob Poeltl",
 "season":2020,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2019,
@@ -291,7 +291,7 @@
 "id":"3032976",
 "name":"Rudy Gobert",
 "season":2018,
-"similarity":28,
+"similarity":30,
 "seasons":[
 {
 "season":2017,

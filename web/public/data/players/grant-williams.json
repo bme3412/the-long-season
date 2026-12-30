@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
+"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
-"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
+"run_id":"2026-12-30__491951f928__6a2507ece9",
+"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
 },
 "player":{
 "id":"4066218",
@@ -67,7 +67,7 @@
 58,
 68
 ],
-"proj_ppg":8.0,
+"proj_ppg":7.9,
 "min":405,
 "games_left":50,
 "max_gp":64,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0005,
-"any":0.0005
+"team_1":0.0011,
+"any":0.0011
 },
 "mip":0.0
 },
@@ -110,16 +110,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":46,
+"ts":45,
 "usage100":34,
-"ft_pct":5,
+"ft_pct":6,
 "fg3a_rate":86,
 "fta_rate":11,
 "ast100":4,
 "tov100":17,
-"dreb100":31,
+"dreb100":32,
 "oreb100":28,
-"blk100":72,
+"blk100":71,
 "stl100":17
 },
 "team_name":"Hornets",
@@ -173,7 +173,7 @@
 "id":"3899664",
 "name":"Simone Fontecchio",
 "season":2024,
-"similarity":68,
+"similarity":70,
 "seasons":[
 {
 "season":2023,
@@ -201,7 +201,7 @@
 "id":"2990969",
 "name":"Georges Niang",
 "season":2022,
-"similarity":55,
+"similarity":56,
 "seasons":[
 {
 "season":2021,
@@ -229,7 +229,7 @@
 "id":"3457",
 "name":"Brandon Rush",
 "season":2016,
-"similarity":51,
+"similarity":53,
 "seasons":[
 {
 "season":2015,
@@ -249,7 +249,7 @@
 "id":"3155526",
 "name":"Dillon Brooks",
 "season":2025,
-"similarity":51,
+"similarity":52,
 "seasons":[
 {
 "season":2024,
@@ -273,7 +273,7 @@
 "id":"2528779",
 "name":"Reggie Bullock Jr.",
 "season":2019,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2018,
@@ -305,7 +305,7 @@
 "id":"2990962",
 "name":"Taurean Prince",
 "season":2024,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2023,

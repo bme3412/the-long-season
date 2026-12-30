@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
+"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
-"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
+"run_id":"2026-12-30__491951f928__6a2507ece9",
+"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
 },
 "player":{
 "id":"3032979",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0011,
-"any":0.0011
+"team_1":0.0005,
+"any":0.0005
 },
 "mip":0.0
 },
@@ -113,12 +113,12 @@
 "ts":16,
 "usage100":59,
 "ft_pct":87,
-"fg3a_rate":32,
-"fta_rate":64,
+"fg3a_rate":33,
+"fta_rate":63,
 "ast100":88,
 "tov100":81,
-"dreb100":31,
-"oreb100":8,
+"dreb100":32,
+"oreb100":7,
 "blk100":1,
 "stl100":17
 },
@@ -203,7 +203,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2021,
-"similarity":49,
+"similarity":51,
 "seasons":[
 {
 "season":2020,
@@ -227,7 +227,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2021,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2020,
@@ -247,7 +247,7 @@
 "id":"2798",
 "name":"Deron Williams",
 "season":2017,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2016,
@@ -263,7 +263,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2024,
-"similarity":36,
+"similarity":38,
 "seasons":[
 {
 "season":2023,
@@ -283,7 +283,7 @@
 "id":"4299",
 "name":"Jeremy Lin",
 "season":2019,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2018,
@@ -299,7 +299,7 @@
 "id":"1015",
 "name":"Tony Parker",
 "season":2015,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2015,

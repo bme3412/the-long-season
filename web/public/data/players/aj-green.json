@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
+"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
-"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
+"run_id":"2026-12-30__491951f928__6a2507ece9",
+"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
 },
 "player":{
 "id":"4397475",
@@ -58,7 +58,7 @@
 "impact_season":-1.5,
 "war":0.2,
 "proj_war":[
--1.1,
+-1.2,
 0.4,
 2.0
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0,
-"any":0.0
+"team_1":0.0004,
+"any":0.0004
 },
 "mip":0.0
 },
@@ -111,14 +111,14 @@
 "returning":true,
 "percentiles":{
 "ts":71,
-"usage100":19,
+"usage100":20,
 "ft_pct":99,
 "fg3a_rate":100,
 "fta_rate":5,
 "ast100":35,
 "tov100":12,
 "dreb100":16,
-"oreb100":8,
+"oreb100":7,
 "blk100":11,
 "stl100":1
 },
@@ -155,7 +155,7 @@
 "id":"2489530",
 "name":"Troy Daniels",
 "season":2018,
-"similarity":57,
+"similarity":58,
 "seasons":[
 {
 "season":2017,
@@ -179,7 +179,7 @@
 "id":"2990969",
 "name":"Georges Niang",
 "season":2022,
-"similarity":50,
+"similarity":52,
 "seasons":[
 {
 "season":2021,
@@ -207,7 +207,7 @@
 "id":"3907822",
 "name":"Malik Beasley",
 "season":2024,
-"similarity":44,
+"similarity":46,
 "seasons":[
 {
 "season":2023,
@@ -227,7 +227,7 @@
 "id":"3157465",
 "name":"Duncan Robinson",
 "season":2021,
-"similarity":43,
+"similarity":44,
 "seasons":[
 {
 "season":2020,
@@ -259,7 +259,7 @@
 "id":"3133602",
 "name":"Svi Mykhailiuk",
 "season":2026,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2025,
@@ -279,7 +279,7 @@
 "id":"4065778",
 "name":"Max Strus",
 "season":2023,
-"similarity":34,
+"similarity":35,
 "seasons":[
 {
 "season":2022,

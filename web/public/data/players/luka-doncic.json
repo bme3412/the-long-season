@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
+"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
-"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
+"run_id":"2026-12-30__491951f928__6a2507ece9",
+"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
 },
 "player":{
 "id":"3945274",
@@ -58,12 +58,12 @@
 "impact_season":6.0,
 "war":4.5,
 "proj_war":[
-7.1,
-11.1,
+6.9,
+11.0,
 14.9
 ],
 "proj_gp":[
-43,
+42,
 64,
 74
 ],
@@ -73,21 +73,21 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.498,
+"p65":0.487,
 "injury":null,
 "awards":{
-"mvp":0.1144,
+"mvp":0.1161,
 "all_nba":{
-"team_1":0.4838,
-"team_2":0.0141,
-"team_3":0.0001,
-"any":0.498
+"team_1":0.471,
+"team_2":0.0157,
+"team_3":0.0002,
+"any":0.4869
 },
 "dpoy":0.0005,
 "all_def":{
-"team_1":0.0283,
-"team_2":0.046,
-"any":0.0743
+"team_1":0.0261,
+"team_2":0.0476,
+"any":0.0737
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.998,
-"any":0.998
+"team_1":0.997,
+"any":0.997
 },
-"mip":0.009
+"mip":0.008
 },
 "stocks100":3.0,
 "team_drtg":111.5,
@@ -114,7 +114,7 @@
 "usage100":100,
 "ft_pct":77,
 "fg3a_rate":63,
-"fta_rate":81,
+"fta_rate":80,
 "ast100":94,
 "tov100":99,
 "dreb100":78,
@@ -179,7 +179,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2019,
-"similarity":47,
+"similarity":49,
 "seasons":[
 {
 "season":2018,
@@ -239,7 +239,7 @@
 "id":"3468",
 "name":"Russell Westbrook",
 "season":2017,
-"similarity":5,
+"similarity":6,
 "seasons":[
 {
 "season":2016,

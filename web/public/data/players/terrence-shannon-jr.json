@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
+"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
-"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
+"run_id":"2026-12-30__491951f928__6a2507ece9",
+"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
 },
 "player":{
 "id":"4432847",
@@ -73,7 +73,7 @@
 "max_gp":71,
 "can_miss":6,
 "ineligible_65":false,
-"p65":0.0811,
+"p65":0.0787,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-05"
@@ -82,14 +82,14 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0002,
-"team_3":0.0006,
-"any":0.0008
+"team_2":0.0004,
+"team_3":0.0005,
+"any":0.0009
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0003,
-"team_2":0.0007,
+"team_1":0.0005,
+"team_2":0.0005,
 "any":0.001
 },
 "roy":0.0,
@@ -98,12 +98,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0021,
+"smoy":0.0027,
 "all_star":{
-"team_1":0.0078,
-"any":0.0078
+"team_1":0.0083,
+"any":0.0083
 },
-"mip":0.0008
+"mip":0.0012
 },
 "stocks100":1.1,
 "team_drtg":106.5,
@@ -113,13 +113,13 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":77,
+"ts":78,
 "usage100":71,
-"ft_pct":46,
-"fg3a_rate":35,
+"ft_pct":47,
+"fg3a_rate":36,
 "fta_rate":93,
 "ast100":65,
-"tov100":69,
+"tov100":70,
 "dreb100":30,
 "oreb100":13,
 "blk100":1,
@@ -146,7 +146,7 @@
 "id":"2580782",
 "name":"Spencer Dinwiddie",
 "season":2019,
-"similarity":53,
+"similarity":54,
 "seasons":[
 {
 "season":2018,
@@ -178,7 +178,7 @@
 "id":"4395625",
 "name":"RJ Barrett",
 "season":2026,
-"similarity":36,
+"similarity":38,
 "seasons":[
 {
 "season":2025,
@@ -198,7 +198,7 @@
 "id":"4396818",
 "name":"Jordan Miller",
 "season":2026,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2025,
@@ -214,7 +214,7 @@
 "id":"4066457",
 "name":"Austin Reaves",
 "season":2024,
-"similarity":32,
+"similarity":33,
 "seasons":[
 {
 "season":2023,
@@ -242,7 +242,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2023,
-"similarity":32,
+"similarity":33,
 "seasons":[
 {
 "season":2022,
@@ -266,7 +266,7 @@
 },
 {
 "season":2027,
-"war":1.2
+"war":1.1
 }
 ]
 },
@@ -274,7 +274,7 @@
 "id":"6578",
 "name":"Harrison Barnes",
 "season":2022,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2021,

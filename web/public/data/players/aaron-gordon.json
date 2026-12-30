@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T03:50:34.488775+00:00",
+"forecast_ts":"2026-12-30T06:05:09.731498+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__eec6cb15e3__6a2507ece9",
-"team_run":"2026-12-30T0348Z__5661269d3e__8d38fdd9d5"
+"run_id":"2026-12-30__491951f928__6a2507ece9",
+"team_run":"2026-12-30T0601Z__7a39be13d0__8d38fdd9d5"
 },
 "player":{
 "id":"3064290",
@@ -60,34 +60,34 @@
 "proj_war":[
 -0.9,
 1.0,
-3.3
+3.2
 ],
 "proj_gp":[
-50,
-70,
+51,
+69,
 77
 ],
-"proj_ppg":10.8,
+"proj_ppg":10.7,
 "min":784,
 "games_left":50,
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.6719,
+"p65":0.6618,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
-"team_3":0.0003,
-"any":0.0003
+"team_2":0.0001,
+"team_3":0.0,
+"any":0.0001
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0014,
-"team_2":0.0022,
-"any":0.0036
+"team_1":0.0006,
+"team_2":0.0023,
+"any":0.0029
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0014,
-"any":0.0014
+"team_1":0.001,
+"any":0.001
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":2.0,
 "team_drtg":115.0,
@@ -111,16 +111,16 @@
 "returning":true,
 "percentiles":{
 "ts":16,
-"usage100":44,
-"ft_pct":59,
-"fg3a_rate":31,
-"fta_rate":76,
+"usage100":45,
+"ft_pct":60,
+"fg3a_rate":32,
+"fta_rate":75,
 "ast100":50,
 "tov100":32,
 "dreb100":57,
-"oreb100":71,
+"oreb100":70,
 "blk100":50,
-"stl100":23
+"stl100":22
 },
 "team_name":"Clippers",
 "team_color":"#C8102E",
@@ -203,7 +203,7 @@
 "id":"3209",
 "name":"Jeff Green",
 "season":2017,
-"similarity":62,
+"similarity":63,
 "seasons":[
 {
 "season":2016,
@@ -235,7 +235,7 @@
 "id":"2579321",
 "name":"James Ennis III",
 "season":2020,
-"similarity":44,
+"similarity":46,
 "seasons":[
 {
 "season":2019,
@@ -259,7 +259,7 @@
 "id":"4249",
 "name":"Gordon Hayward",
 "season":2024,
-"similarity":44,
+"similarity":45,
 "seasons":[
 {
 "season":2023,
@@ -275,7 +275,7 @@
 "id":"3194",
 "name":"Wilson Chandler",
 "season":2018,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2017,
@@ -299,7 +299,7 @@
 "id":"6461",
 "name":"Markieff Morris",
 "season":2019,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2018,
@@ -331,7 +331,7 @@
 "id":"6619",
 "name":"Terrence Ross",
 "season":2022,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2021,
