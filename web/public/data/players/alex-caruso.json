@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T20:40:39.632785+00:00",
+"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__71dbbbb5b2__6a2507ece9",
-"team_run":"2026-12-30T2038Z__6fe641581f__8d38fdd9d5"
+"run_id":"2026-12-31__43b80db452__6a2507ece9",
+"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
 },
 "player":{
 "id":"2991350",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0089,
-"any":0.0089
+"team_1":0.0121,
+"any":0.0121
 },
 "mip":0.0
 },
@@ -116,8 +116,8 @@
 "fg3a_rate":76,
 "fta_rate":71,
 "ast100":75,
-"tov100":64,
-"dreb100":57,
+"tov100":63,
+"dreb100":56,
 "oreb100":36,
 "blk100":71,
 "stl100":94
@@ -185,7 +185,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2026,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2025,
@@ -197,7 +197,7 @@
 },
 {
 "season":2027,
-"war":2.2
+"war":2.3
 }
 ]
 },
@@ -205,7 +205,7 @@
 "id":"2382",
 "name":"Devin Harris",
 "season":2015,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2015,
@@ -233,7 +233,7 @@
 "id":"3135045",
 "name":"Grayson Allen",
 "season":2026,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2025,
@@ -253,7 +253,7 @@
 "id":"3995",
 "name":"Jrue Holiday",
 "season":2021,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2020,
@@ -285,7 +285,7 @@
 "id":"2596112",
 "name":"Javonte Green",
 "season":2026,
-"similarity":14,
+"similarity":16,
 "seasons":[
 {
 "season":2025,
@@ -297,7 +297,7 @@
 },
 {
 "season":2027,
-"war":1.0
+"war":1.1
 }
 ]
 },
@@ -305,7 +305,7 @@
 "id":"3964",
 "name":"Patrick Beverley",
 "season":2022,
-"similarity":13,
+"similarity":16,
 "seasons":[
 {
 "season":2021,

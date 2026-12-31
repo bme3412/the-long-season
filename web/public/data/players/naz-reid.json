@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T20:40:39.632785+00:00",
+"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__71dbbbb5b2__6a2507ece9",
-"team_run":"2026-12-30T2038Z__6fe641581f__8d38fdd9d5"
+"run_id":"2026-12-31__43b80db452__6a2507ece9",
+"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
 },
 "player":{
 "id":"4396971",
@@ -63,31 +63,31 @@
 4.8
 ],
 "proj_gp":[
-60,
+61,
 77,
 81
 ],
-"proj_ppg":18.3,
+"proj_ppg":18.2,
 "min":1029,
 "games_left":50,
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.8284,
+"p65":0.8281,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0003,
 "all_nba":{
-"team_1":0.001,
-"team_2":0.006,
-"team_3":0.0174,
-"any":0.0244
+"team_1":0.0014,
+"team_2":0.0068,
+"team_3":0.0157,
+"any":0.0239
 },
 "dpoy":0.0001,
 "all_def":{
-"team_1":0.0107,
-"team_2":0.0281,
-"any":0.0388
+"team_1":0.0131,
+"team_2":0.0228,
+"any":0.0359
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0672,
-"any":0.0672
+"team_1":0.0667,
+"any":0.0667
 },
-"mip":0.0018
+"mip":0.0039
 },
 "stocks100":2.5,
 "team_drtg":112.8,
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":12,
+"ts":11,
 "usage100":91,
 "ft_pct":22,
 "fg3a_rate":43,
@@ -118,7 +118,7 @@
 "ast100":44,
 "tov100":90,
 "dreb100":95,
-"oreb100":52,
+"oreb100":51,
 "blk100":66,
 "stl100":44
 },
@@ -173,7 +173,7 @@
 "id":"3134907",
 "name":"Kyle Kuzma",
 "season":2022,
-"similarity":45,
+"similarity":48,
 "seasons":[
 {
 "season":2021,
@@ -205,7 +205,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2022,
-"similarity":37,
+"similarity":40,
 "seasons":[
 {
 "season":2021,
@@ -237,7 +237,7 @@
 "id":"4397885",
 "name":"Dalano Banton",
 "season":2024,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2023,
@@ -261,7 +261,7 @@
 "id":"6461",
 "name":"Markieff Morris",
 "season":2016,
-"similarity":30,
+"similarity":33,
 "seasons":[
 {
 "season":2015,
@@ -293,7 +293,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2021,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2020,
@@ -325,7 +325,7 @@
 "id":"3032978",
 "name":"Dario Saric",
 "season":2017,
-"similarity":24,
+"similarity":27,
 "seasons":[
 {
 "season":2017,

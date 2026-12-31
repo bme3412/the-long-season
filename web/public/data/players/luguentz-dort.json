@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T20:40:39.632785+00:00",
+"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__71dbbbb5b2__6a2507ece9",
-"team_run":"2026-12-30T2038Z__6fe641581f__8d38fdd9d5"
+"run_id":"2026-12-31__43b80db452__6a2507ece9",
+"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
 },
 "player":{
 "id":"4397020",
@@ -58,13 +58,13 @@
 "impact_season":-1.5,
 "war":0.4,
 "proj_war":[
--1.1,
+-1.2,
 0.7,
-3.0
+2.9
 ],
 "proj_gp":[
-51,
-71,
+52,
+72,
 80
 ],
 "proj_ppg":10.5,
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.5002,
+"p65":0.5034,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0003,
+"team_1":0.0002,
+"team_2":0.0005,
 "team_3":0.0012,
-"any":0.0015
+"any":0.0019
 },
 "dpoy":0.0001,
 "all_def":{
-"team_1":0.0118,
-"team_2":0.0232,
-"any":0.035
+"team_1":0.0122,
+"team_2":0.0187,
+"any":0.0309
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0032,
+"smoy":0.0036,
 "all_star":{
-"team_1":0.0076,
-"any":0.0076
+"team_1":0.0073,
+"any":0.0073
 },
-"mip":0.0003
+"mip":0.0007
 },
 "stocks100":2.5,
 "team_drtg":109.4,
@@ -111,7 +111,7 @@
 "returning":true,
 "percentiles":{
 "ts":21,
-"usage100":40,
+"usage100":39,
 "ft_pct":75,
 "fg3a_rate":72,
 "fta_rate":57,
@@ -120,7 +120,7 @@
 "dreb100":16,
 "oreb100":57,
 "blk100":22,
-"stl100":81
+"stl100":80
 },
 "team_name":"Hawks",
 "team_color":"#C8102E",
@@ -173,7 +173,7 @@
 "id":"4065663",
 "name":"Josh Okogie",
 "season":2026,
-"similarity":64,
+"similarity":66,
 "seasons":[
 {
 "season":2025,
@@ -193,7 +193,7 @@
 "id":"2999547",
 "name":"Gary Harris",
 "season":2020,
-"similarity":50,
+"similarity":53,
 "seasons":[
 {
 "season":2019,
@@ -225,7 +225,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2018,
-"similarity":50,
+"similarity":53,
 "seasons":[
 {
 "season":2017,
@@ -257,7 +257,7 @@
 "id":"2581018",
 "name":"Kentavious Caldwell-Pope",
 "season":2022,
-"similarity":47,
+"similarity":50,
 "seasons":[
 {
 "season":2021,
@@ -289,7 +289,7 @@
 "id":"4023",
 "name":"Garrett Temple",
 "season":2016,
-"similarity":47,
+"similarity":50,
 "seasons":[
 {
 "season":2015,
@@ -321,7 +321,7 @@
 "id":"6617",
 "name":"Austin Rivers",
 "season":2020,
-"similarity":46,
+"similarity":49,
 "seasons":[
 {
 "season":2019,

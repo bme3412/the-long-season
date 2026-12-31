@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T20:40:39.632785+00:00",
+"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__71dbbbb5b2__6a2507ece9",
-"team_run":"2026-12-30T2038Z__6fe641581f__8d38fdd9d5"
+"run_id":"2026-12-31__43b80db452__6a2507ece9",
+"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
 },
 "player":{
 "id":"3059318",
@@ -59,21 +59,21 @@
 "war":0.9,
 "proj_war":[
 0.2,
-2.1,
-4.7
+2.2,
+4.9
 ],
 "proj_gp":[
-39,
-61,
-70
+40,
+62,
+71
 ],
-"proj_ppg":19.7,
+"proj_ppg":19.8,
 "min":727,
 "games_left":49,
 "max_gp":72,
 "can_miss":7,
 "ineligible_65":false,
-"p65":0.3389,
+"p65":0.3821,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-01"
@@ -81,16 +81,16 @@
 "awards":{
 "mvp":0.0001,
 "all_nba":{
-"team_1":0.0008,
-"team_2":0.0107,
-"team_3":0.0252,
-"any":0.0367
+"team_1":0.0015,
+"team_2":0.0116,
+"team_3":0.028,
+"any":0.0411
 },
-"dpoy":0.0001,
+"dpoy":0.0002,
 "all_def":{
-"team_1":0.005,
-"team_2":0.0129,
-"any":0.0179
+"team_1":0.0065,
+"team_2":0.0152,
+"any":0.0217
 },
 "roy":0.0,
 "all_rookie":{
@@ -194,7 +194,7 @@
 "id":"1713",
 "name":"Nene ",
 "season":2016,
-"similarity":16,
+"similarity":19,
 "seasons":[
 {
 "season":2015,
@@ -222,7 +222,7 @@
 "id":"3206",
 "name":"Marc Gasol",
 "season":2018,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2017,
@@ -250,7 +250,7 @@
 "id":"3102530",
 "name":"Jusuf Nurkic",
 "season":2023,
-"similarity":14,
+"similarity":17,
 "seasons":[
 {
 "season":2022,
@@ -282,7 +282,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2026,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2025,
@@ -302,7 +302,7 @@
 "id":"2488653",
 "name":"Mason Plumlee",
 "season":2020,
-"similarity":12,
+"similarity":15,
 "seasons":[
 {
 "season":2019,
@@ -334,7 +334,7 @@
 "id":"1727",
 "name":"Amar'e Stoudemire",
 "season":2015,
-"similarity":9,
+"similarity":10,
 "seasons":[
 {
 "season":2015,

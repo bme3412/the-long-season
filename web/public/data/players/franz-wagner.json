@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T20:40:39.632785+00:00",
+"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__71dbbbb5b2__6a2507ece9",
-"team_run":"2026-12-30T2038Z__6fe641581f__8d38fdd9d5"
+"run_id":"2026-12-31__43b80db452__6a2507ece9",
+"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
 },
 "player":{
 "id":"4566434",
@@ -60,37 +60,37 @@
 "proj_war":[
 1.6,
 3.7,
-6.8
+6.7
 ],
 "proj_gp":[
 39,
 61,
-71
+70
 ],
-"proj_ppg":24.4,
+"proj_ppg":24.5,
 "min":818,
 "games_left":50,
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.3292,
+"p65":0.2945,
 "injury":{
 "status":"Out",
-"return_date":"2027-01-01"
+"return_date":"2027-01-03"
 },
 "awards":{
-"mvp":0.0004,
+"mvp":0.0006,
 "all_nba":{
 "team_1":0.0083,
-"team_2":0.0386,
-"team_3":0.061,
-"any":0.1079
+"team_2":0.0326,
+"team_3":0.0473,
+"any":0.0882
 },
-"dpoy":0.0002,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0078,
-"team_2":0.014,
-"any":0.0218
+"team_1":0.0073,
+"team_2":0.0127,
+"any":0.02
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2352,
-"any":0.2352
+"team_1":0.2287,
+"any":0.2287
 },
-"mip":0.0084
+"mip":0.007
 },
 "stocks100":2.0,
 "team_drtg":110.2,
@@ -115,12 +115,12 @@
 "percentiles":{
 "ts":40,
 "usage100":96,
-"ft_pct":78,
+"ft_pct":77,
 "fg3a_rate":16,
 "fta_rate":67,
 "ast100":95,
 "tov100":97,
-"dreb100":74,
+"dreb100":73,
 "oreb100":44,
 "blk100":29,
 "stl100":44
@@ -164,7 +164,7 @@
 "id":"4701230",
 "name":"Jalen Johnson",
 "season":2026,
-"similarity":39,
+"similarity":42,
 "seasons":[
 {
 "season":2025,
@@ -184,7 +184,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2021,
-"similarity":37,
+"similarity":40,
 "seasons":[
 {
 "season":2020,
@@ -216,7 +216,7 @@
 "id":"3913176",
 "name":"Brandon Ingram",
 "season":2023,
-"similarity":35,
+"similarity":38,
 "seasons":[
 {
 "season":2022,
@@ -248,7 +248,7 @@
 "id":"4432166",
 "name":"Cade Cunningham",
 "season":2025,
-"similarity":31,
+"similarity":34,
 "seasons":[
 {
 "season":2024,
@@ -272,7 +272,7 @@
 "id":"4871144",
 "name":"Alperen Sengun",
 "season":2026,
-"similarity":27,
+"similarity":30,
 "seasons":[
 {
 "season":2025,
@@ -292,7 +292,7 @@
 "id":"3989",
 "name":"Blake Griffin",
 "season":2018,
-"similarity":25,
+"similarity":28,
 "seasons":[
 {
 "season":2017,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T20:40:39.632785+00:00",
+"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__71dbbbb5b2__6a2507ece9",
-"team_run":"2026-12-30T2038Z__6fe641581f__8d38fdd9d5"
+"run_id":"2026-12-31__43b80db452__6a2507ece9",
+"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
 },
 "player":{
 "id":"5254165",
@@ -58,12 +58,12 @@
 "impact_season":-2.2,
 "war":0.1,
 "proj_war":[
--1.8,
-0.2,
-2.1
+-1.9,
+0.1,
+2.2
 ],
 "proj_gp":[
-60,
+61,
 77,
 81
 ],
@@ -74,7 +74,10 @@
 "can_miss":3,
 "ineligible_65":false,
 "p65":0.0,
-"injury":null,
+"injury":{
+"status":"Day-To-Day",
+"return_date":"2026-12-31"
+},
 "awards":{
 "mvp":0.0,
 "all_nba":{
@@ -89,16 +92,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0046,
+"roy":0.0035,
 "all_rookie":{
-"team_1":0.1229,
-"team_2":0.3312,
-"any":0.4541
+"team_1":0.1275,
+"team_2":0.3255,
+"any":0.453
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0015,
-"any":0.0015
+"team_1":0.0008,
+"any":0.0008
 },
 "mip":0.0
 },
@@ -113,11 +116,11 @@
 "ts":17,
 "usage100":82,
 "ft_pct":83,
-"fg3a_rate":56,
+"fg3a_rate":55,
 "fta_rate":96,
 "ast100":62,
-"tov100":70,
-"dreb100":51,
+"tov100":69,
+"dreb100":50,
 "oreb100":41,
 "blk100":5,
 "stl100":29
@@ -130,7 +133,7 @@
 "id":"4683634",
 "name":"Bennedict Mathurin",
 "season":2026,
-"similarity":28,
+"similarity":31,
 "seasons":[
 {
 "season":2025,
@@ -142,7 +145,7 @@
 },
 {
 "season":2027,
-"war":-0.5
+"war":-0.3
 }
 ]
 },
@@ -150,7 +153,7 @@
 "id":"4437244",
 "name":"Jalen Green",
 "season":2023,
-"similarity":28,
+"similarity":31,
 "seasons":[
 {
 "season":2022,
@@ -182,7 +185,7 @@
 "id":"4395625",
 "name":"RJ Barrett",
 "season":2022,
-"similarity":23,
+"similarity":26,
 "seasons":[
 {
 "season":2021,
@@ -214,7 +217,7 @@
 "id":"4432573",
 "name":"Paolo Banchero",
 "season":2023,
-"similarity":21,
+"similarity":24,
 "seasons":[
 {
 "season":2023,
@@ -242,7 +245,7 @@
 "id":"4845367",
 "name":"Stephon Castle",
 "season":2025,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2025,
@@ -262,7 +265,7 @@
 "id":"4433247",
 "name":"Jonathan Kuminga",
 "season":2025,
-"similarity":19,
+"similarity":22,
 "seasons":[
 {
 "season":2024,

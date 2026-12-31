@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T20:40:39.632785+00:00",
+"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__71dbbbb5b2__6a2507ece9",
-"team_run":"2026-12-30T2038Z__6fe641581f__8d38fdd9d5"
+"run_id":"2026-12-31__43b80db452__6a2507ece9",
+"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
 },
 "player":{
 "id":"5149077",
@@ -60,10 +60,10 @@
 "proj_war":[
 -3.1,
 -0.6,
-1.7
+1.6
 ],
 "proj_gp":[
-49,
+50,
 69,
 78
 ],
@@ -73,32 +73,32 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.2495,
+"p65":0.2577,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0,
-"team_3":0.0002,
-"any":0.0002
+"team_1":0.0001,
+"team_2":0.0002,
+"team_3":0.0006,
+"any":0.0009
 },
-"dpoy":0.0,
+"dpoy":0.0002,
 "all_def":{
-"team_1":0.0016,
-"team_2":0.0038,
-"any":0.0054
+"team_1":0.0029,
+"team_2":0.0036,
+"any":0.0065
 },
-"roy":0.0061,
+"roy":0.0067,
 "all_rookie":{
-"team_1":0.1144,
-"team_2":0.2693,
-"any":0.3837
+"team_1":0.1133,
+"team_2":0.2717,
+"any":0.385
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0044,
-"any":0.0044
+"team_1":0.005,
+"any":0.005
 },
 "mip":0.0
 },
@@ -110,17 +110,17 @@
 "rookie":true,
 "returning":false,
 "percentiles":{
-"ts":27,
+"ts":28,
 "usage100":39,
 "ft_pct":63,
 "fg3a_rate":17,
 "fta_rate":26,
 "ast100":90,
 "tov100":81,
-"dreb100":19,
+"dreb100":20,
 "oreb100":21,
 "blk100":22,
-"stl100":58
+"stl100":59
 },
 "team_name":"Hawks",
 "team_color":"#C8102E",
@@ -130,7 +130,7 @@
 "id":"4066636",
 "name":"Markelle Fultz",
 "season":2020,
-"similarity":40,
+"similarity":43,
 "seasons":[
 {
 "season":2019,
@@ -162,7 +162,7 @@
 "id":"4396907",
 "name":"Darius Garland",
 "season":2021,
-"similarity":37,
+"similarity":40,
 "seasons":[
 {
 "season":2020,
@@ -194,7 +194,7 @@
 "id":"4395712",
 "name":"Andrew Nembhard",
 "season":2023,
-"similarity":34,
+"similarity":37,
 "seasons":[
 {
 "season":2023,
@@ -222,7 +222,7 @@
 "id":"4432241",
 "name":"Jamal Shead",
 "season":2025,
-"similarity":32,
+"similarity":35,
 "seasons":[
 {
 "season":2025,
@@ -242,7 +242,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2018,
-"similarity":31,
+"similarity":34,
 "seasons":[
 {
 "season":2018,
@@ -270,7 +270,7 @@
 "id":"3892818",
 "name":"Emmanuel Mudiay",
 "season":2017,
-"similarity":30,
+"similarity":32,
 "seasons":[
 {
 "season":2016,

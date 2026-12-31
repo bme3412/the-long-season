@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T20:40:39.632785+00:00",
+"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__71dbbbb5b2__6a2507ece9",
-"team_run":"2026-12-30T2038Z__6fe641581f__8d38fdd9d5"
+"run_id":"2026-12-31__43b80db452__6a2507ece9",
+"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
 },
 "player":{
 "id":"3936099",
@@ -58,7 +58,7 @@
 "impact_season":0.3,
 "war":0.9,
 "proj_war":[
-0.1,
+0.0,
 2.0,
 4.3
 ],
@@ -73,7 +73,7 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.7847,
+"p65":0.7772,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-02"
@@ -81,16 +81,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0011,
-"team_3":0.0024,
-"any":0.0035
+"team_1":0.0001,
+"team_2":0.0008,
+"team_3":0.0023,
+"any":0.0032
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0074,
-"team_2":0.0144,
-"any":0.0218
+"team_1":0.0082,
+"team_2":0.0132,
+"any":0.0214
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0112,
-"any":0.0112
+"team_1":0.0124,
+"any":0.0124
 },
-"mip":0.0001
+"mip":0.0002
 },
 "stocks100":3.6,
 "team_drtg":112.6,
@@ -113,12 +113,12 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":87,
+"ts":88,
 "usage100":23,
-"ft_pct":12,
+"ft_pct":11,
 "fg3a_rate":47,
 "fta_rate":69,
-"ast100":3,
+"ast100":4,
 "tov100":17,
 "dreb100":48,
 "oreb100":69,
@@ -194,7 +194,7 @@
 "id":"2596112",
 "name":"Javonte Green",
 "season":2022,
-"similarity":53,
+"similarity":56,
 "seasons":[
 {
 "season":2021,
@@ -226,7 +226,7 @@
 "id":"3138160",
 "name":"Caleb Martin",
 "season":2022,
-"similarity":44,
+"similarity":47,
 "seasons":[
 {
 "season":2021,
@@ -258,7 +258,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2026,
-"similarity":40,
+"similarity":43,
 "seasons":[
 {
 "season":2025,
@@ -278,7 +278,7 @@
 "id":"4277813",
 "name":"Herbert Jones",
 "season":2024,
-"similarity":34,
+"similarity":37,
 "seasons":[
 {
 "season":2023,
@@ -298,7 +298,7 @@
 },
 {
 "season":2027,
-"war":-1.8
+"war":-1.9
 }
 ]
 },
@@ -306,7 +306,7 @@
 "id":"3133603",
 "name":"Kelly Oubre Jr.",
 "season":2026,
-"similarity":33,
+"similarity":36,
 "seasons":[
 {
 "season":2025,
@@ -326,7 +326,7 @@
 "id":"2990962",
 "name":"Taurean Prince",
 "season":2022,
-"similarity":33,
+"similarity":35,
 "seasons":[
 {
 "season":2021,

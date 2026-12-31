@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T20:40:39.632785+00:00",
+"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__71dbbbb5b2__6a2507ece9",
-"team_run":"2026-12-30T2038Z__6fe641581f__8d38fdd9d5"
+"run_id":"2026-12-31__43b80db452__6a2507ece9",
+"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
 },
 "player":{
 "id":"4601025",
@@ -58,36 +58,36 @@
 "impact_season":-3.4,
 "war":-0.3,
 "proj_war":[
--2.9,
+-2.8,
 -0.7,
 1.2
 ],
 "proj_gp":[
 50,
-69,
+70,
 78
 ],
-"proj_ppg":10.8,
+"proj_ppg":10.7,
 "min":788,
 "games_left":49,
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.4063,
+"p65":0.406,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0002,
-"team_3":0.0001,
-"any":0.0003
+"team_2":0.0005,
+"team_3":0.0005,
+"any":0.001
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0003,
-"team_2":0.0011,
-"any":0.0014
+"team_1":0.0009,
+"team_2":0.0024,
+"any":0.0033
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0024,
-"any":0.0024
+"team_1":0.0035,
+"any":0.0035
 },
 "mip":0.0
 },
@@ -112,15 +112,15 @@
 "percentiles":{
 "ts":91,
 "usage100":29,
-"ft_pct":86,
+"ft_pct":85,
 "fg3a_rate":44,
-"fta_rate":85,
+"fta_rate":84,
 "ast100":56,
-"tov100":64,
+"tov100":63,
 "dreb100":8,
-"oreb100":52,
+"oreb100":51,
 "blk100":5,
-"stl100":58
+"stl100":59
 },
 "team_name":"Heat",
 "team_color":"#98002E",
@@ -143,7 +143,7 @@
 "id":"4432811",
 "name":"Josh Green",
 "season":2023,
-"similarity":30,
+"similarity":33,
 "seasons":[
 {
 "season":2022,
@@ -175,7 +175,7 @@
 "id":"4397014",
 "name":"Quentin Grimes",
 "season":2026,
-"similarity":28,
+"similarity":31,
 "seasons":[
 {
 "season":2025,
@@ -195,7 +195,7 @@
 "id":"4277811",
 "name":"Collin Sexton",
 "season":2023,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2022,
@@ -227,7 +227,7 @@
 "id":"4065732",
 "name":"De'Andre Hunter",
 "season":2024,
-"similarity":17,
+"similarity":20,
 "seasons":[
 {
 "season":2023,
@@ -255,7 +255,7 @@
 "id":"4431675",
 "name":"Trendon Watford",
 "season":2023,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2022,
@@ -279,7 +279,7 @@
 },
 {
 "season":2027,
-"war":-0.1
+"war":-0.2
 }
 ]
 },
@@ -287,7 +287,7 @@
 "id":"4396818",
 "name":"Jordan Miller",
 "season":2026,
-"similarity":16,
+"similarity":19,
 "seasons":[
 {
 "season":2025,

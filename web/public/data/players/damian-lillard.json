@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T20:40:39.632785+00:00",
+"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__71dbbbb5b2__6a2507ece9",
-"team_run":"2026-12-30T2038Z__6fe641581f__8d38fdd9d5"
+"run_id":"2026-12-31__43b80db452__6a2507ece9",
+"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
 },
 "player":{
 "id":"6606",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 36,
-58,
+57,
 67
 ],
 "proj_ppg":17.9,
@@ -73,21 +73,21 @@
 "max_gp":68,
 "can_miss":3,
 "ineligible_65":false,
-"p65":0.2038,
+"p65":0.2004,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0003,
 "all_nba":{
-"team_1":0.0007,
-"team_2":0.0079,
-"team_3":0.0158,
-"any":0.0244
+"team_1":0.0017,
+"team_2":0.0086,
+"team_3":0.0163,
+"any":0.0266
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0009,
-"team_2":0.0034,
-"any":0.0043
+"team_1":0.0021,
+"team_2":0.0033,
+"any":0.0054
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1312,
-"any":0.1312
+"team_1":0.1322,
+"any":0.1322
 },
 "mip":0.0
 },
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":false,
 "percentiles":{
-"ts":57,
+"ts":56,
 "usage100":93,
 "ft_pct":95,
 "fg3a_rate":79,
@@ -197,7 +197,7 @@
 "id":"3975",
 "name":"Stephen Curry",
 "season":2024,
-"similarity":21,
+"similarity":24,
 "seasons":[
 {
 "season":2023,
@@ -225,7 +225,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2020,
-"similarity":13,
+"similarity":15,
 "seasons":[
 {
 "season":2019,
@@ -257,7 +257,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2026,
-"similarity":9,
+"similarity":11,
 "seasons":[
 {
 "season":2025,
@@ -277,7 +277,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2023,
-"similarity":9,
+"similarity":10,
 "seasons":[
 {
 "season":2022,
@@ -301,7 +301,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2019,
-"similarity":8,
+"similarity":10,
 "seasons":[
 {
 "season":2018,
@@ -333,7 +333,7 @@
 "id":"3024",
 "name":"JJ Redick",
 "season":2018,
-"similarity":7,
+"similarity":9,
 "seasons":[
 {
 "season":2017,

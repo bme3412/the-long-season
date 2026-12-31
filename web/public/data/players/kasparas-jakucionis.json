@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T20:40:39.632785+00:00",
+"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__71dbbbb5b2__6a2507ece9",
-"team_run":"2026-12-30T2038Z__6fe641581f__8d38fdd9d5"
+"run_id":"2026-12-31__43b80db452__6a2507ece9",
+"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
 },
 "player":{
 "id":"5214640",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0,
-"any":0.0
+"team_1":0.0003,
+"any":0.0003
 },
 "mip":0.0
 },
@@ -117,7 +117,7 @@
 "fta_rate":89,
 "ast100":85,
 "tov100":87,
-"dreb100":33,
+"dreb100":34,
 "oreb100":60,
 "blk100":1,
 "stl100":83
@@ -137,7 +137,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2023,
-"similarity":38,
+"similarity":41,
 "seasons":[
 {
 "season":2022,
@@ -165,7 +165,7 @@
 "id":"4683678",
 "name":"Scoot Henderson",
 "season":2025,
-"similarity":21,
+"similarity":24,
 "seasons":[
 {
 "season":2024,
@@ -189,7 +189,7 @@
 "id":"4845367",
 "name":"Stephon Castle",
 "season":2026,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2025,
@@ -209,7 +209,7 @@
 "id":"4997536",
 "name":"Gui Santos",
 "season":2026,
-"similarity":18,
+"similarity":21,
 "seasons":[
 {
 "season":2025,
@@ -229,7 +229,7 @@
 "id":"4433627",
 "name":"Keyonte George",
 "season":2026,
-"similarity":18,
+"similarity":21,
 "seasons":[
 {
 "season":2025,
@@ -249,7 +249,7 @@
 "id":"4712849",
 "name":"Anthony Black",
 "season":2026,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2025,

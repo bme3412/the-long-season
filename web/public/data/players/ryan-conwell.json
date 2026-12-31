@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T20:40:39.632785+00:00",
+"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__71dbbbb5b2__6a2507ece9",
-"team_run":"2026-12-30T2038Z__6fe641581f__8d38fdd9d5"
+"run_id":"2026-12-31__43b80db452__6a2507ece9",
+"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
 },
 "player":{
 "id":"5107157",
@@ -59,8 +59,8 @@
 "war":-0.0,
 "proj_war":[
 -1.6,
--0.0,
-1.4
+-0.1,
+1.5
 ],
 "proj_gp":[
 50,
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0008,
+"roy":0.0005,
 "all_rookie":{
-"team_1":0.0247,
-"team_2":0.1105,
-"any":0.1352
+"team_1":0.0241,
+"team_2":0.1161,
+"any":0.1402
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.001,
-"any":0.001
+"team_1":0.0012,
+"any":0.0012
 },
 "mip":0.0
 },
@@ -120,7 +120,7 @@
 "dreb100":0,
 "oreb100":36,
 "blk100":11,
-"stl100":69
+"stl100":70
 },
 "team_name":"Heat",
 "team_color":"#98002E",
@@ -130,7 +130,7 @@
 "id":"4432582",
 "name":"Max Christie",
 "season":2025,
-"similarity":35,
+"similarity":38,
 "seasons":[
 {
 "season":2024,
@@ -154,7 +154,7 @@
 "id":"4432181",
 "name":"Julian Strawther",
 "season":2025,
-"similarity":35,
+"similarity":38,
 "seasons":[
 {
 "season":2024,
@@ -178,7 +178,7 @@
 "id":"3919454",
 "name":"Terence Davis",
 "season":2021,
-"similarity":34,
+"similarity":37,
 "seasons":[
 {
 "season":2020,
@@ -206,7 +206,7 @@
 "id":"3137259",
 "name":"Gabe Vincent",
 "season":2023,
-"similarity":34,
+"similarity":37,
 "seasons":[
 {
 "season":2022,
@@ -238,7 +238,7 @@
 "id":"4683778",
 "name":"Jared McCain",
 "season":2026,
-"similarity":33,
+"similarity":36,
 "seasons":[
 {
 "season":2025,
@@ -258,7 +258,7 @@
 "id":"3133602",
 "name":"Svi Mykhailiuk",
 "season":2020,
-"similarity":31,
+"similarity":34,
 "seasons":[
 {
 "season":2019,

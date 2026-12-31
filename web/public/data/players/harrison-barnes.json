@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T20:40:39.632785+00:00",
+"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__71dbbbb5b2__6a2507ece9",
-"team_run":"2026-12-30T2038Z__6fe641581f__8d38fdd9d5"
+"run_id":"2026-12-31__43b80db452__6a2507ece9",
+"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
 },
 "player":{
 "id":"6578",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 47,
-65,
+64,
 75
 ],
 "proj_ppg":4.5,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0006,
-"any":0.0006
+"team_1":0.0009,
+"any":0.0009
 },
 "mip":0.0
 },
@@ -203,7 +203,7 @@
 "id":"1006",
 "name":"Richard Jefferson",
 "season":2017,
-"similarity":26,
+"similarity":29,
 "seasons":[
 {
 "season":2016,
@@ -223,7 +223,7 @@
 "id":"1705",
 "name":"Caron Butler",
 "season":2015,
-"similarity":20,
+"similarity":23,
 "seasons":[
 {
 "season":2015,
@@ -239,7 +239,7 @@
 "id":"4032",
 "name":"Wesley Matthews",
 "season":2020,
-"similarity":20,
+"similarity":23,
 "seasons":[
 {
 "season":2019,
@@ -271,7 +271,7 @@
 "id":"3276",
 "name":"Anthony Tolliver",
 "season":2019,
-"similarity":18,
+"similarity":21,
 "seasons":[
 {
 "season":2018,
@@ -295,7 +295,7 @@
 "id":"2528210",
 "name":"Tim Hardaway Jr.",
 "season":2025,
-"similarity":18,
+"similarity":20,
 "seasons":[
 {
 "season":2024,
@@ -319,7 +319,7 @@
 "id":"4385",
 "name":"Mirza Teletovic",
 "season":2017,
-"similarity":17,
+"similarity":19,
 "seasons":[
 {
 "season":2016,

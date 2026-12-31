@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T20:40:39.632785+00:00",
+"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__71dbbbb5b2__6a2507ece9",
-"team_run":"2026-12-30T2038Z__6fe641581f__8d38fdd9d5"
+"run_id":"2026-12-31__43b80db452__6a2507ece9",
+"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
 },
 "player":{
 "id":"3133635",
@@ -63,7 +63,7 @@
 2.3
 ],
 "proj_gp":[
-46,
+45,
 64,
 75
 ],
@@ -179,7 +179,7 @@
 "id":"2991230",
 "name":"Fred VanVleet",
 "season":2025,
-"similarity":30,
+"similarity":33,
 "seasons":[
 {
 "season":2024,
@@ -199,7 +199,7 @@
 "id":"3981",
 "name":"Wayne Ellington",
 "season":2019,
-"similarity":26,
+"similarity":29,
 "seasons":[
 {
 "season":2018,
@@ -227,7 +227,7 @@
 "id":"2807",
 "name":"Ronnie Price",
 "season":2016,
-"similarity":21,
+"similarity":23,
 "seasons":[
 {
 "season":2015,
@@ -247,7 +247,7 @@
 "id":"3934673",
 "name":"Donte DiVincenzo",
 "season":2026,
-"similarity":20,
+"similarity":22,
 "seasons":[
 {
 "season":2025,
@@ -267,7 +267,7 @@
 "id":"3964",
 "name":"Patrick Beverley",
 "season":2020,
-"similarity":19,
+"similarity":21,
 "seasons":[
 {
 "season":2019,
@@ -299,7 +299,7 @@
 "id":"4066757",
 "name":"Sam Merrill",
 "season":2025,
-"similarity":17,
+"similarity":20,
 "seasons":[
 {
 "season":2024,

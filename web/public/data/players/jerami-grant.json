@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T20:40:39.632785+00:00",
+"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__71dbbbb5b2__6a2507ece9",
-"team_run":"2026-12-30T2038Z__6fe641581f__8d38fdd9d5"
+"run_id":"2026-12-31__43b80db452__6a2507ece9",
+"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
 },
 "player":{
 "id":"2991070",
@@ -73,21 +73,21 @@
 "max_gp":71,
 "can_miss":6,
 "ineligible_65":false,
-"p65":0.083,
+"p65":0.0827,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
-"team_3":0.0001,
-"any":0.0001
+"team_2":0.0001,
+"team_3":0.0002,
+"any":0.0003
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0002,
-"team_2":0.0004,
-"any":0.0006
+"team_1":0.0003,
+"team_2":0.0008,
+"any":0.0011
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0002,
+"smoy":0.0001,
 "all_star":{
-"team_1":0.0045,
-"any":0.0045
+"team_1":0.0031,
+"any":0.0031
 },
 "mip":0.0
 },
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":69,
+"ts":70,
 "usage100":49,
 "ft_pct":56,
 "fg3a_rate":62,
@@ -120,7 +120,7 @@
 "dreb100":6,
 "oreb100":21,
 "blk100":84,
-"stl100":17
+"stl100":16
 },
 "team_name":"Grizzlies",
 "team_color":"#5D76A9",
@@ -203,7 +203,7 @@
 "id":"2991043",
 "name":"Caris LeVert",
 "season":2025,
-"similarity":31,
+"similarity":34,
 "seasons":[
 {
 "season":2024,
@@ -227,7 +227,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2026,
-"similarity":30,
+"similarity":33,
 "seasons":[
 {
 "season":2025,
@@ -247,7 +247,7 @@
 "id":"3209",
 "name":"Jeff Green",
 "season":2021,
-"similarity":29,
+"similarity":32,
 "seasons":[
 {
 "season":2020,
@@ -279,7 +279,7 @@
 "id":"2797",
 "name":"Marvin Williams",
 "season":2018,
-"similarity":29,
+"similarity":31,
 "seasons":[
 {
 "season":2017,
@@ -303,7 +303,7 @@
 "id":"6440",
 "name":"Tobias Harris",
 "season":2025,
-"similarity":25,
+"similarity":27,
 "seasons":[
 {
 "season":2024,
@@ -327,7 +327,7 @@
 "id":"6462",
 "name":"Marcus Morris Sr.",
 "season":2020,
-"similarity":24,
+"similarity":27,
 "seasons":[
 {
 "season":2019,

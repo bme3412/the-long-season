@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-30T20:40:39.632785+00:00",
+"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-30__71dbbbb5b2__6a2507ece9",
-"team_run":"2026-12-30T2038Z__6fe641581f__8d38fdd9d5"
+"run_id":"2026-12-31__43b80db452__6a2507ece9",
+"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
 },
 "player":{
 "id":"6583",
@@ -55,42 +55,42 @@
 "fg3a_rate":0.114,
 "fta_rate":0.346,
 "impact":3.1,
-"impact_season":3.3,
+"impact_season":3.2,
 "war":2.9,
 "proj_war":[
-4.0,
-6.8,
-10.0
+3.8,
+6.5,
+9.7
 ],
 "proj_gp":[
-48,
-67,
+43,
+65,
 74
 ],
 "proj_ppg":24.6,
 "min":934,
-"games_left":49,
-"max_gp":76,
-"can_miss":11,
+"games_left":48,
+"max_gp":75,
+"can_miss":10,
 "ineligible_65":false,
-"p65":0.5901,
+"p65":0.5015,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-02"
 },
 "awards":{
-"mvp":0.0004,
+"mvp":0.0008,
 "all_nba":{
-"team_1":0.0186,
-"team_2":0.0812,
-"team_3":0.1111,
-"any":0.2109
+"team_1":0.015,
+"team_2":0.0641,
+"team_3":0.0901,
+"any":0.1692
 },
-"dpoy":0.0002,
+"dpoy":0.0005,
 "all_def":{
-"team_1":0.0689,
-"team_2":0.1094,
-"any":0.1783
+"team_1":0.0589,
+"team_2":0.0921,
+"any":0.151
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,13 +100,13 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.3767,
-"any":0.3767
+"team_1":0.3336,
+"any":0.3336
 },
-"mip":0.011
+"mip":0.0124
 },
 "stocks100":3.8,
-"team_drtg":114.8,
+"team_drtg":115.0,
 "d_ppg":3.9,
 "d_impact":1.7,
 "bench_share":0.0,
@@ -121,9 +121,9 @@
 "ast100":33,
 "tov100":45,
 "dreb100":96,
-"oreb100":86,
+"oreb100":85,
 "blk100":90,
-"stl100":54
+"stl100":53
 },
 "team_name":"Wizards",
 "team_color":"#002B5C",
@@ -182,7 +182,7 @@
 "id":"2983",
 "name":"LaMarcus Aldridge",
 "season":2018,
-"similarity":36,
+"similarity":39,
 "seasons":[
 {
 "season":2017,
@@ -214,7 +214,7 @@
 "id":"996",
 "name":"Pau Gasol",
 "season":2017,
-"similarity":16,
+"similarity":18,
 "seasons":[
 {
 "season":2016,
@@ -238,7 +238,7 @@
 "id":"1977",
 "name":"Chris Bosh",
 "season":2016,
-"similarity":15,
+"similarity":17,
 "seasons":[
 {
 "season":2015,
@@ -254,7 +254,7 @@
 "id":"3206",
 "name":"Marc Gasol",
 "season":2015,
-"similarity":14,
+"similarity":17,
 "seasons":[
 {
 "season":2015,
@@ -282,7 +282,7 @@
 "id":"6477",
 "name":"Jonas Valanciunas",
 "season":2024,
-"similarity":12,
+"similarity":14,
 "seasons":[
 {
 "season":2023,
@@ -306,7 +306,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2025,
-"similarity":12,
+"similarity":14,
 "seasons":[
 {
 "season":2024,
