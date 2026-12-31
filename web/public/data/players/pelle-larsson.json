@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
+"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__43b80db452__6a2507ece9",
-"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
+"run_id":"2026-12-31__544995fd90__6a2507ece9",
+"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
 },
 "player":{
 "id":"4601025",
@@ -63,31 +63,31 @@
 1.2
 ],
 "proj_gp":[
-50,
-70,
+49,
+69,
 78
 ],
-"proj_ppg":10.7,
+"proj_ppg":10.8,
 "min":788,
 "games_left":49,
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.406,
+"p65":0.397,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0005,
-"team_3":0.0005,
-"any":0.001
+"team_2":0.0003,
+"team_3":0.0,
+"any":0.0003
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0009,
-"team_2":0.0024,
-"any":0.0033
+"team_1":0.0003,
+"team_2":0.0014,
+"any":0.0017
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0035,
-"any":0.0035
+"team_1":0.0037,
+"any":0.0037
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":1.9,
 "team_drtg":114.4,
@@ -117,10 +117,10 @@
 "fta_rate":84,
 "ast100":56,
 "tov100":63,
-"dreb100":8,
+"dreb100":9,
 "oreb100":51,
 "blk100":5,
-"stl100":59
+"stl100":58
 },
 "team_name":"Heat",
 "team_color":"#98002E",
@@ -143,7 +143,7 @@
 "id":"4432811",
 "name":"Josh Green",
 "season":2023,
-"similarity":33,
+"similarity":32,
 "seasons":[
 {
 "season":2022,
@@ -175,7 +175,7 @@
 "id":"4397014",
 "name":"Quentin Grimes",
 "season":2026,
-"similarity":31,
+"similarity":30,
 "seasons":[
 {
 "season":2025,
@@ -227,7 +227,7 @@
 "id":"4065732",
 "name":"De'Andre Hunter",
 "season":2024,
-"similarity":20,
+"similarity":19,
 "seasons":[
 {
 "season":2023,
@@ -255,7 +255,7 @@
 "id":"4431675",
 "name":"Trendon Watford",
 "season":2023,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2022,
@@ -287,7 +287,7 @@
 "id":"4396818",
 "name":"Jordan Miller",
 "season":2026,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2025,

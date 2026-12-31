@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
+"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__43b80db452__6a2507ece9",
-"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
+"run_id":"2026-12-31__544995fd90__6a2507ece9",
+"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
 },
 "player":{
 "id":"5105623",
@@ -60,7 +60,7 @@
 "proj_war":[
 1.6,
 3.7,
-6.2
+6.3
 ],
 "proj_gp":[
 62,
@@ -73,20 +73,20 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.0132,
+"p65":0.0123,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0,
-"any":0.0
+"team_3":0.0001,
+"any":0.0001
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0,
-"team_2":0.0002,
+"team_1":0.0001,
+"team_2":0.0001,
 "any":0.0002
 },
 "roy":0.0,
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0008,
+"smoy":0.0005,
 "all_star":{
-"team_1":0.0067,
-"any":0.0067
+"team_1":0.0063,
+"any":0.0063
 },
 "mip":0.0
 },
@@ -112,7 +112,7 @@
 "percentiles":{
 "ts":32,
 "usage100":69,
-"ft_pct":33,
+"ft_pct":34,
 "fg3a_rate":25,
 "fta_rate":38,
 "ast100":21,
@@ -171,7 +171,7 @@
 "id":"4432158",
 "name":"Evan Mobley",
 "season":2022,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2022,
@@ -199,7 +199,7 @@
 "id":"5160992",
 "name":"Alex Sarr",
 "season":2026,
-"similarity":31,
+"similarity":30,
 "seasons":[
 {
 "season":2025,
@@ -219,7 +219,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2016,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2016,
@@ -247,7 +247,7 @@
 "id":"4396971",
 "name":"Naz Reid",
 "season":2022,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2021,

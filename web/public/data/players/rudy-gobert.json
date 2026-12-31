@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
+"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__43b80db452__6a2507ece9",
-"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
+"run_id":"2026-12-31__544995fd90__6a2507ece9",
+"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
 },
 "player":{
 "id":"3032976",
@@ -58,9 +58,9 @@
 "impact_season":0.9,
 "war":1.8,
 "proj_war":[
-1.8,
-3.9,
-6.5
+1.7,
+3.8,
+6.6
 ],
 "proj_gp":[
 53,
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.7196,
+"p65":0.7338,
 "injury":null,
 "awards":{
-"mvp":0.0004,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0006,
-"team_2":0.0039,
-"team_3":0.0113,
-"any":0.0158
+"team_1":0.0007,
+"team_2":0.0035,
+"team_3":0.0101,
+"any":0.0143
 },
-"dpoy":0.103,
+"dpoy":0.098,
 "all_def":{
-"team_1":0.4119,
-"team_2":0.2235,
-"any":0.6354
+"team_1":0.4165,
+"team_2":0.2328,
+"any":0.6493
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0408,
-"any":0.0408
+"team_1":0.037,
+"any":0.037
 },
-"mip":0.0003
+"mip":0.0002
 },
 "stocks100":2.4,
 "team_drtg":106.5,
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":23,
+"ts":24,
 "usage100":18,
 "ft_pct":1,
 "fg3a_rate":5,
@@ -118,7 +118,7 @@
 "ast100":35,
 "tov100":24,
 "dreb100":95,
-"oreb100":92,
+"oreb100":93,
 "blk100":79,
 "stl100":8
 },
@@ -227,7 +227,7 @@
 "id":"2384",
 "name":"Dwight Howard",
 "season":2016,
-"similarity":5,
+"similarity":4,
 "seasons":[
 {
 "season":2015,
@@ -259,7 +259,7 @@
 "id":"3991",
 "name":"Tyler Hansbrough",
 "season":2015,
-"similarity":5,
+"similarity":4,
 "seasons":[
 {
 "season":2015,

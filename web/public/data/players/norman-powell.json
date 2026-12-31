@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
+"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__43b80db452__6a2507ece9",
-"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
+"run_id":"2026-12-31__544995fd90__6a2507ece9",
+"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
 },
 "player":{
 "id":"2595516",
@@ -58,9 +58,9 @@
 "impact_season":-1.2,
 "war":0.7,
 "proj_war":[
--0.2,
+-0.3,
 1.7,
-4.3
+4.2
 ],
 "proj_gp":[
 40,
@@ -73,21 +73,21 @@
 "max_gp":72,
 "can_miss":7,
 "ineligible_65":false,
-"p65":0.3727,
+"p65":0.3715,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0004,
-"team_2":0.002,
-"team_3":0.0027,
+"team_1":0.0,
+"team_2":0.0017,
+"team_3":0.0034,
 "any":0.0051
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0016,
-"team_2":0.0026,
-"any":0.0042
+"team_1":0.0017,
+"team_2":0.0023,
+"any":0.004
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0172,
-"any":0.0172
+"team_1":0.0195,
+"any":0.0195
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":2.2,
 "team_drtg":114.7,
@@ -112,7 +112,7 @@
 "percentiles":{
 "ts":51,
 "usage100":92,
-"ft_pct":56,
+"ft_pct":55,
 "fg3a_rate":40,
 "fta_rate":88,
 "ast100":25,
@@ -197,7 +197,7 @@
 "id":"165",
 "name":"Jamal Crawford",
 "season":2015,
-"similarity":34,
+"similarity":33,
 "seasons":[
 {
 "season":2015,
@@ -225,7 +225,7 @@
 "id":"2394",
 "name":"Kevin Martin",
 "season":2015,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2015,
@@ -241,7 +241,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2026,
-"similarity":28,
+"similarity":27,
 "seasons":[
 {
 "season":2025,
@@ -261,7 +261,7 @@
 "id":"2382",
 "name":"Devin Harris",
 "season":2018,
-"similarity":28,
+"similarity":27,
 "seasons":[
 {
 "season":2017,
@@ -281,7 +281,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2023,
-"similarity":21,
+"similarity":20,
 "seasons":[
 {
 "season":2022,

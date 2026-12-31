@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
+"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__43b80db452__6a2507ece9",
-"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
+"run_id":"2026-12-31__544995fd90__6a2507ece9",
+"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
 },
 "player":{
 "id":"4066354",
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6458,
+"p65":0.6378,
 "injury":null,
 "awards":{
-"mvp":0.0015,
+"mvp":0.001,
 "all_nba":{
-"team_1":0.0077,
-"team_2":0.0487,
-"team_3":0.0969,
-"any":0.1533
+"team_1":0.0093,
+"team_2":0.0466,
+"team_3":0.0946,
+"any":0.1505
 },
-"dpoy":0.0009,
+"dpoy":0.0004,
 "all_def":{
-"team_1":0.0097,
-"team_2":0.0177,
-"any":0.0274
+"team_1":0.011,
+"team_2":0.0156,
+"any":0.0266
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.2141,
+"smoy":0.2077,
 "all_star":{
-"team_1":0.1642,
-"any":0.1642
+"team_1":0.1581,
+"any":0.1581
 },
-"mip":0.0002
+"mip":0.0001
 },
 "stocks100":1.4,
 "team_drtg":105.1,
@@ -110,12 +110,12 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":40,
+"ts":39,
 "usage100":72,
 "ft_pct":63,
 "fg3a_rate":70,
-"fta_rate":21,
-"ast100":79,
+"fta_rate":20,
+"ast100":78,
 "tov100":45,
 "dreb100":7,
 "oreb100":36,
@@ -167,7 +167,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2021,
-"similarity":71,
+"similarity":70,
 "seasons":[
 {
 "season":2020,
@@ -223,7 +223,7 @@
 "id":"4004",
 "name":"Patty Mills",
 "season":2017,
-"similarity":61,
+"similarity":60,
 "seasons":[
 {
 "season":2016,
@@ -307,7 +307,7 @@
 "id":"4351851",
 "name":"Anfernee Simons",
 "season":2025,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2024,

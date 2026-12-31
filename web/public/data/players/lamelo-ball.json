@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
+"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__43b80db452__6a2507ece9",
-"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
+"run_id":"2026-12-31__544995fd90__6a2507ece9",
+"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
 },
 "player":{
 "id":"4432816",
@@ -59,7 +59,7 @@
 "war":2.2,
 "proj_war":[
 2.8,
-5.0,
+5.1,
 8.0
 ],
 "proj_gp":[
@@ -73,21 +73,21 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.4715,
+"p65":0.4724,
 "injury":null,
 "awards":{
-"mvp":0.0011,
+"mvp":0.0007,
 "all_nba":{
-"team_1":0.0103,
-"team_2":0.0531,
-"team_3":0.0841,
-"any":0.1475
+"team_1":0.0108,
+"team_2":0.0562,
+"team_3":0.0797,
+"any":0.1467
 },
-"dpoy":0.0004,
+"dpoy":0.0009,
 "all_def":{
-"team_1":0.0166,
-"team_2":0.0305,
-"any":0.0471
+"team_1":0.0168,
+"team_2":0.0284,
+"any":0.0452
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1696,
-"any":0.1696
+"team_1":0.1686,
+"any":0.1686
 },
-"mip":0.0002
+"mip":0.0004
 },
 "stocks100":2.4,
 "team_drtg":106.5,
@@ -120,7 +120,7 @@
 "dreb100":49,
 "oreb100":17,
 "blk100":5,
-"stl100":80
+"stl100":81
 },
 "team_name":"Timberwolves",
 "team_color":"#0C2340",
@@ -199,7 +199,7 @@
 "id":"3907497",
 "name":"Dejounte Murray",
 "season":2024,
-"similarity":20,
+"similarity":19,
 "seasons":[
 {
 "season":2023,
@@ -247,7 +247,7 @@
 "id":"6448",
 "name":"Brandon Knight",
 "season":2015,
-"similarity":18,
+"similarity":17,
 "seasons":[
 {
 "season":2015,

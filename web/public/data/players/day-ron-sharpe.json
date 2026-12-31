@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
+"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__43b80db452__6a2507ece9",
-"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
+"run_id":"2026-12-31__544995fd90__6a2507ece9",
+"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
 },
 "player":{
 "id":"4432194",
@@ -59,11 +59,11 @@
 "war":1.4,
 "proj_war":[
 1.2,
-3.4,
-5.9
+3.3,
+5.8
 ],
 "proj_gp":[
-60,
+61,
 77,
 81
 ],
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.7767,
+"p65":0.7798,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0002,
-"team_3":0.0008,
-"any":0.001
+"team_1":0.0001,
+"team_2":0.0004,
+"team_3":0.0003,
+"any":0.0008
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0119,
-"team_2":0.0211,
-"any":0.033
+"team_1":0.0112,
+"team_2":0.0204,
+"any":0.0316
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0084,
-"any":0.0084
+"team_1":0.0072,
+"any":0.0072
 },
-"mip":0.0005
+"mip":0.0002
 },
 "stocks100":4.2,
 "team_drtg":115.2,
@@ -114,10 +114,10 @@
 "usage100":23,
 "ft_pct":39,
 "fg3a_rate":13,
-"fta_rate":77,
+"fta_rate":76,
 "ast100":81,
 "tov100":57,
-"dreb100":71,
+"dreb100":72,
 "oreb100":98,
 "blk100":90,
 "stl100":74
@@ -181,7 +181,7 @@
 "id":"2991235",
 "name":"Steven Adams",
 "season":2020,
-"similarity":33,
+"similarity":32,
 "seasons":[
 {
 "season":2019,
@@ -209,7 +209,7 @@
 "id":"4684740",
 "name":"Amen Thompson",
 "season":2025,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2024,
@@ -225,7 +225,7 @@
 },
 {
 "season":2027,
-"war":1.7
+"war":1.9
 }
 ]
 },
@@ -233,7 +233,7 @@
 "id":"2488653",
 "name":"Mason Plumlee",
 "season":2019,
-"similarity":31,
+"similarity":30,
 "seasons":[
 {
 "season":2018,

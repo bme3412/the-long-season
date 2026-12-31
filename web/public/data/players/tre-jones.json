@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
+"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__43b80db452__6a2507ece9",
-"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
+"run_id":"2026-12-31__544995fd90__6a2507ece9",
+"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
 },
 "player":{
 "id":"4395626",
@@ -63,7 +63,7 @@
 6.0
 ],
 "proj_gp":[
-62,
+61,
 78,
 82
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0095,
-"any":0.0095
+"team_1":0.0112,
+"any":0.0112
 },
 "mip":0.0
 },
@@ -112,7 +112,7 @@
 "percentiles":{
 "ts":62,
 "usage100":82,
-"ft_pct":81,
+"ft_pct":80,
 "fg3a_rate":13,
 "fta_rate":89,
 "ast100":93,
@@ -120,7 +120,7 @@
 "dreb100":13,
 "oreb100":51,
 "blk100":22,
-"stl100":80
+"stl100":81
 },
 "team_name":"Bulls",
 "team_color":"#CE1141",
@@ -167,7 +167,7 @@
 "id":"4015",
 "name":"Jeff Teague",
 "season":2017,
-"similarity":43,
+"similarity":42,
 "seasons":[
 {
 "season":2016,
@@ -199,7 +199,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2015,
-"similarity":39,
+"similarity":38,
 "seasons":[
 {
 "season":2015,
@@ -227,7 +227,7 @@
 "id":"3973",
 "name":"Darren Collison",
 "season":2015,
-"similarity":39,
+"similarity":38,
 "seasons":[
 {
 "season":2015,
@@ -287,7 +287,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2023,
-"similarity":34,
+"similarity":33,
 "seasons":[
 {
 "season":2022,
@@ -319,7 +319,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2016,
-"similarity":28,
+"similarity":27,
 "seasons":[
 {
 "season":2015,

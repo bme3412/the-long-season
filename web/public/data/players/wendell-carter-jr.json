@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
+"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__43b80db452__6a2507ece9",
-"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
+"run_id":"2026-12-31__544995fd90__6a2507ece9",
+"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
 },
 "player":{
 "id":"4277847",
@@ -59,8 +59,8 @@
 "war":1.2,
 "proj_war":[
 0.4,
-2.6,
-5.2
+2.7,
+5.3
 ],
 "proj_gp":[
 61,
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8556,
+"p65":0.8612,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0009,
-"team_3":0.0028,
-"any":0.0038
+"team_1":0.0002,
+"team_2":0.0011,
+"team_3":0.0032,
+"any":0.0045
 },
-"dpoy":0.0003,
+"dpoy":0.0004,
 "all_def":{
-"team_1":0.014,
-"team_2":0.0236,
-"any":0.0376
+"team_1":0.0141,
+"team_2":0.0242,
+"any":0.0383
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0243,
-"any":0.0243
+"team_1":0.0251,
+"any":0.0251
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":2.4,
 "team_drtg":110.2,
@@ -111,10 +111,10 @@
 "returning":true,
 "percentiles":{
 "ts":82,
-"usage100":25,
+"usage100":24,
 "ft_pct":24,
 "fg3a_rate":28,
-"fta_rate":81,
+"fta_rate":82,
 "ast100":16,
 "tov100":28,
 "dreb100":88,
@@ -179,7 +179,7 @@
 "id":"2327577",
 "name":"JaMychal Green",
 "season":2017,
-"similarity":53,
+"similarity":52,
 "seasons":[
 {
 "season":2016,
@@ -211,7 +211,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2022,
-"similarity":53,
+"similarity":52,
 "seasons":[
 {
 "season":2021,
@@ -239,7 +239,7 @@
 "id":"2451037",
 "name":"Daniel Theis",
 "season":2021,
-"similarity":44,
+"similarity":43,
 "seasons":[
 {
 "season":2020,
@@ -291,7 +291,7 @@
 "id":"4277848",
 "name":"Marvin Bagley III",
 "season":2026,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2025,
@@ -311,7 +311,7 @@
 "id":"3908845",
 "name":"John Collins",
 "season":2024,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2023,

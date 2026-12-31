@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
+"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__43b80db452__6a2507ece9",
-"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
+"run_id":"2026-12-31__544995fd90__6a2507ece9",
+"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
 },
 "player":{
 "id":"3157465",
@@ -63,7 +63,7 @@
 6.1
 ],
 "proj_gp":[
-42,
+43,
 64,
 74
 ],
@@ -73,21 +73,21 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.4626,
+"p65":0.4608,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0004,
 "all_nba":{
-"team_1":0.0014,
-"team_2":0.0067,
-"team_3":0.0177,
-"any":0.0258
+"team_1":0.0017,
+"team_2":0.0064,
+"team_3":0.0163,
+"any":0.0244
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0061,
-"team_2":0.0109,
-"any":0.017
+"team_1":0.0062,
+"team_2":0.0094,
+"any":0.0156
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0556,
-"any":0.0556
+"team_1":0.0555,
+"any":0.0555
 },
-"mip":0.0009
+"mip":0.0012
 },
 "stocks100":2.1,
 "team_drtg":109.1,
@@ -179,7 +179,7 @@
 "id":"3899664",
 "name":"Simone Fontecchio",
 "season":2026,
-"similarity":46,
+"similarity":45,
 "seasons":[
 {
 "season":2025,
@@ -219,7 +219,7 @@
 "id":"4004",
 "name":"Patty Mills",
 "season":2020,
-"similarity":39,
+"similarity":38,
 "seasons":[
 {
 "season":2019,
@@ -251,7 +251,7 @@
 "id":"3190",
 "name":"Marco Belinelli",
 "season":2018,
-"similarity":38,
+"similarity":37,
 "seasons":[
 {
 "season":2017,
@@ -275,7 +275,7 @@
 "id":"3243",
 "name":"Nick Young",
 "season":2017,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2016,
@@ -299,7 +299,7 @@
 "id":"3276",
 "name":"Anthony Tolliver",
 "season":2018,
-"similarity":34,
+"similarity":33,
 "seasons":[
 {
 "season":2017,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
+"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__43b80db452__6a2507ece9",
-"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
+"run_id":"2026-12-31__544995fd90__6a2507ece9",
+"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
 },
 "player":{
 "id":"5060701",
@@ -58,12 +58,12 @@
 "impact_season":-0.8,
 "war":0.2,
 "proj_war":[
--1.2,
-0.5,
+-1.1,
+0.6,
 2.4
 ],
 "proj_gp":[
-59,
+60,
 76,
 81
 ],
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0012,
+"roy":0.0013,
 "all_rookie":{
-"team_1":0.0434,
-"team_2":0.1867,
-"any":0.2301
+"team_1":0.047,
+"team_2":0.1863,
+"any":0.2333
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0011,
-"any":0.0011
+"team_1":0.0009,
+"any":0.0009
 },
 "mip":0.0
 },
@@ -110,17 +110,17 @@
 "rookie":true,
 "returning":false,
 "percentiles":{
-"ts":56,
+"ts":57,
 "usage100":60,
 "ft_pct":94,
 "fg3a_rate":82,
 "fta_rate":13,
-"ast100":79,
+"ast100":78,
 "tov100":83,
-"dreb100":8,
+"dreb100":9,
 "oreb100":51,
 "blk100":37,
-"stl100":34
+"stl100":35
 },
 "team_name":"Hornets",
 "team_color":"#1D1160",
@@ -154,7 +154,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2021,
-"similarity":34,
+"similarity":33,
 "seasons":[
 {
 "season":2020,
@@ -186,7 +186,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2022,
-"similarity":33,
+"similarity":32,
 "seasons":[
 {
 "season":2021,
@@ -218,7 +218,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2018,
-"similarity":31,
+"similarity":30,
 "seasons":[
 {
 "season":2017,
@@ -246,7 +246,7 @@
 "id":"4592492",
 "name":"Bones Hyland",
 "season":2022,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2022,
@@ -274,7 +274,7 @@
 "id":"4351851",
 "name":"Anfernee Simons",
 "season":2022,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2021,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
+"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__43b80db452__6a2507ece9",
-"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
+"run_id":"2026-12-31__544995fd90__6a2507ece9",
+"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
 },
 "player":{
 "id":"4066211",
@@ -63,7 +63,7 @@
 4.4
 ],
 "proj_gp":[
-38,
+37,
 56,
 72
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0012,
-"any":0.0012
+"team_1":0.0025,
+"any":0.0025
 },
 "mip":0.0
 },
@@ -111,12 +111,12 @@
 "returning":true,
 "percentiles":{
 "ts":97,
-"usage100":11,
+"usage100":12,
 "ft_pct":28,
 "fg3a_rate":3,
-"fta_rate":48,
+"fta_rate":47,
 "ast100":17,
-"tov100":32,
+"tov100":31,
 "dreb100":96,
 "oreb100":98,
 "blk100":97,
@@ -199,7 +199,7 @@
 "id":"3102529",
 "name":"Clint Capela",
 "season":2023,
-"similarity":44,
+"similarity":43,
 "seasons":[
 {
 "season":2022,
@@ -223,7 +223,7 @@
 },
 {
 "season":2027,
-"war":0.3
+"war":0.2
 }
 ]
 },
@@ -263,7 +263,7 @@
 "id":"4397424",
 "name":"Neemias Queta",
 "season":2026,
-"similarity":33,
+"similarity":32,
 "seasons":[
 {
 "season":2025,

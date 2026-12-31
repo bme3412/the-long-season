@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
+"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__43b80db452__6a2507ece9",
-"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
+"run_id":"2026-12-31__544995fd90__6a2507ece9",
+"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
 },
 "player":{
 "id":"4278104",
@@ -58,9 +58,9 @@
 "impact_season":1.5,
 "war":2.1,
 "proj_war":[
-2.3,
+2.2,
 4.4,
-7.0
+7.1
 ],
 "proj_gp":[
 52,
@@ -73,24 +73,24 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.7028,
+"p65":0.7025,
 "injury":{
-"status":"Out",
+"status":"Day-To-Day",
 "return_date":"2026-12-31"
 },
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0003,
-"team_2":0.0026,
-"team_3":0.0086,
-"any":0.0115
+"team_1":0.0002,
+"team_2":0.0037,
+"team_3":0.0091,
+"any":0.013
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0035,
-"team_2":0.0069,
-"any":0.0104
+"team_1":0.0039,
+"team_2":0.0064,
+"any":0.0103
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0417,
-"any":0.0417
+"team_1":0.0432,
+"any":0.0432
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":1.9,
 "team_drtg":114.8,
@@ -113,17 +113,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":58,
+"ts":59,
 "usage100":78,
-"ft_pct":54,
+"ft_pct":53,
 "fg3a_rate":71,
 "fta_rate":58,
-"ast100":18,
+"ast100":19,
 "tov100":50,
 "dreb100":84,
-"oreb100":25,
+"oreb100":24,
 "blk100":29,
-"stl100":34
+"stl100":35
 },
 "team_name":"Pelicans",
 "team_color":"#0C2340",
@@ -176,7 +176,7 @@
 "id":"4066336",
 "name":"Lauri Markkanen",
 "season":2025,
-"similarity":55,
+"similarity":54,
 "seasons":[
 {
 "season":2024,
@@ -192,7 +192,7 @@
 },
 {
 "season":2027,
-"war":1.5
+"war":1.6
 }
 ]
 },
@@ -232,7 +232,7 @@
 "id":"4385",
 "name":"Mirza Teletovic",
 "season":2016,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2015,
@@ -256,7 +256,7 @@
 "id":"3554",
 "name":"Omri Casspi",
 "season":2016,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2015,
@@ -284,7 +284,7 @@
 "id":"2767",
 "name":"Ersan Ilyasova",
 "season":2017,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2016,
@@ -316,7 +316,7 @@
 "id":"2489663",
 "name":"Kelly Olynyk",
 "season":2019,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2018,

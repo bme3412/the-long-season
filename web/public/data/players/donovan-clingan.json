@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
+"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__43b80db452__6a2507ece9",
-"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
+"run_id":"2026-12-31__544995fd90__6a2507ece9",
+"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
 },
 "player":{
 "id":"5105565",
@@ -63,7 +63,7 @@
 9.6
 ],
 "proj_gp":[
-61,
+62,
 78,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8386,
+"p65":0.8404,
 "injury":null,
 "awards":{
-"mvp":0.0003,
+"mvp":0.0004,
 "all_nba":{
-"team_1":0.0005,
-"team_2":0.0077,
-"team_3":0.0183,
-"any":0.0265
+"team_1":0.0009,
+"team_2":0.0051,
+"team_3":0.0159,
+"any":0.0219
 },
-"dpoy":0.008,
+"dpoy":0.0066,
 "all_def":{
-"team_1":0.0847,
-"team_2":0.1345,
-"any":0.2192
+"team_1":0.0818,
+"team_2":0.1301,
+"any":0.2119
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0664,
-"any":0.0664
+"team_1":0.0611,
+"any":0.0611
 },
-"mip":0.0
+"mip":0.0003
 },
 "stocks100":4.8,
 "team_drtg":108.7,
@@ -115,8 +115,8 @@
 "ft_pct":8,
 "fg3a_rate":19,
 "fta_rate":47,
-"ast100":32,
-"tov100":37,
+"ast100":31,
+"tov100":38,
 "dreb100":97,
 "oreb100":98,
 "blk100":98,
@@ -167,7 +167,7 @@
 "id":"4433136",
 "name":"Walker Kessler",
 "season":2025,
-"similarity":25,
+"similarity":24,
 "seasons":[
 {
 "season":2024,
@@ -211,7 +211,7 @@
 "id":"3102529",
 "name":"Clint Capela",
 "season":2018,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2017,

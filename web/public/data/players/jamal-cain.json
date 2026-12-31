@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
+"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__43b80db452__6a2507ece9",
-"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
+"run_id":"2026-12-31__544995fd90__6a2507ece9",
+"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
 },
 "player":{
 "id":"4278572",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0001,
-"any":0.0001
+"team_1":0.0,
+"any":0.0
 },
 "mip":0.0
 },
@@ -110,14 +110,14 @@
 "rookie":false,
 "returning":false,
 "percentiles":{
-"ts":38,
+"ts":37,
 "usage100":27,
 "ft_pct":24,
 "fg3a_rate":75,
 "fta_rate":64,
 "ast100":0,
 "tov100":50,
-"dreb100":71,
+"dreb100":72,
 "oreb100":64,
 "blk100":29,
 "stl100":1
@@ -187,7 +187,7 @@
 "id":"4066218",
 "name":"Grant Williams",
 "season":2024,
-"similarity":31,
+"similarity":30,
 "seasons":[
 {
 "season":2023,
@@ -215,7 +215,7 @@
 "id":"4396909",
 "name":"Aaron Nesmith",
 "season":2026,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2025,
@@ -235,7 +235,7 @@
 "id":"6485",
 "name":"Lance Thomas",
 "season":2016,
-"similarity":29,
+"similarity":28,
 "seasons":[
 {
 "season":2015,
@@ -267,7 +267,7 @@
 "id":"4065732",
 "name":"De'Andre Hunter",
 "season":2026,
-"similarity":25,
+"similarity":24,
 "seasons":[
 {
 "season":2025,
@@ -287,7 +287,7 @@
 "id":"4431714",
 "name":"Jalen Wilson",
 "season":2025,
-"similarity":24,
+"similarity":23,
 "seasons":[
 {
 "season":2024,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
+"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__43b80db452__6a2507ece9",
-"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
+"run_id":"2026-12-31__544995fd90__6a2507ece9",
+"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
 },
 "player":{
 "id":"4433083",
@@ -67,27 +67,27 @@
 78,
 82
 ],
-"proj_ppg":15.3,
+"proj_ppg":15.2,
 "min":938,
 "games_left":47,
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.5031,
+"p65":0.5049,
 "injury":null,
 "awards":{
-"mvp":0.0009,
+"mvp":0.001,
 "all_nba":{
-"team_1":0.0061,
-"team_2":0.0329,
-"team_3":0.0649,
-"any":0.1039
+"team_1":0.0074,
+"team_2":0.0315,
+"team_3":0.0655,
+"any":0.1044
 },
-"dpoy":0.0002,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0085,
+"team_1":0.0076,
 "team_2":0.0125,
-"any":0.021
+"any":0.0201
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.2563,
+"smoy":0.2581,
 "all_star":{
-"team_1":0.2702,
-"any":0.2702
+"team_1":0.2716,
+"any":0.2716
 },
-"mip":0.0063
+"mip":0.0058
 },
 "stocks100":2.4,
 "team_drtg":109.5,
@@ -143,7 +143,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2017,
-"similarity":28,
+"similarity":27,
 "seasons":[
 {
 "season":2016,
@@ -231,7 +231,7 @@
 "id":"6442",
 "name":"Kyrie Irving",
 "season":2019,
-"similarity":23,
+"similarity":22,
 "seasons":[
 {
 "season":2018,
@@ -291,7 +291,7 @@
 "id":"4396993",
 "name":"Tyrese Haliburton",
 "season":2025,
-"similarity":22,
+"similarity":21,
 "seasons":[
 {
 "season":2024,

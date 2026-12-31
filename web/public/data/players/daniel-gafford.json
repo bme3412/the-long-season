@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
+"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__43b80db452__6a2507ece9",
-"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
+"run_id":"2026-12-31__544995fd90__6a2507ece9",
+"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
 },
 "player":{
 "id":"4278049",
@@ -60,7 +60,7 @@
 "proj_war":[
 1.0,
 3.2,
-5.9
+6.0
 ],
 "proj_gp":[
 61,
@@ -73,21 +73,21 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.2038,
+"p65":0.1945,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0006,
-"team_3":0.0021,
-"any":0.0029
+"team_1":0.0001,
+"team_2":0.0004,
+"team_3":0.0022,
+"any":0.0027
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0087,
-"team_2":0.0152,
-"any":0.0239
+"team_1":0.0081,
+"team_2":0.0136,
+"any":0.0217
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.027,
-"any":0.027
+"team_1":0.0282,
+"any":0.0282
 },
-"mip":0.0
+"mip":0.0002
 },
 "stocks100":4.6,
 "team_drtg":111.7,
@@ -197,7 +197,7 @@
 "id":"2993370",
 "name":"Richaun Holmes",
 "season":2020,
-"similarity":35,
+"similarity":34,
 "seasons":[
 {
 "season":2019,
@@ -229,7 +229,7 @@
 "id":"3906665",
 "name":"Brandon Clarke",
 "season":2023,
-"similarity":29,
+"similarity":28,
 "seasons":[
 {
 "season":2022,
@@ -257,7 +257,7 @@
 "id":"3914285",
 "name":"Drew Eubanks",
 "season":2023,
-"similarity":28,
+"similarity":27,
 "seasons":[
 {
 "season":2022,
@@ -285,7 +285,7 @@
 "id":"4397424",
 "name":"Neemias Queta",
 "season":2026,
-"similarity":25,
+"similarity":24,
 "seasons":[
 {
 "season":2025,
@@ -305,7 +305,7 @@
 "id":"3134908",
 "name":"Jakob Poeltl",
 "season":2023,
-"similarity":24,
+"similarity":23,
 "seasons":[
 {
 "season":2022,

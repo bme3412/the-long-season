@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
+"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__43b80db452__6a2507ece9",
-"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
+"run_id":"2026-12-31__544995fd90__6a2507ece9",
+"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
 },
 "player":{
 "id":"4395724",
@@ -58,12 +58,12 @@
 "impact_season":4.2,
 "war":3.2,
 "proj_war":[
-4.6,
+4.5,
 7.3,
 10.3
 ],
 "proj_gp":[
-51,
+50,
 69,
 77
 ],
@@ -73,24 +73,24 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.6868,
+"p65":0.6867,
 "injury":{
-"status":"Out",
+"status":"Day-To-Day",
 "return_date":"2027-01-01"
 },
 "awards":{
-"mvp":0.0005,
+"mvp":0.0008,
 "all_nba":{
-"team_1":0.0054,
-"team_2":0.028,
-"team_3":0.0634,
-"any":0.0968
+"team_1":0.0058,
+"team_2":0.03,
+"team_3":0.0683,
+"any":0.1041
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0032,
-"team_2":0.007,
-"any":0.0102
+"team_1":0.0041,
+"team_2":0.0087,
+"any":0.0128
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1707,
-"any":0.1707
+"team_1":0.1742,
+"any":0.1742
 },
-"mip":0.0021
+"mip":0.002
 },
 "stocks100":1.5,
 "team_drtg":112.3,
@@ -120,10 +120,10 @@
 "fta_rate":64,
 "ast100":95,
 "tov100":45,
-"dreb100":27,
+"dreb100":28,
 "oreb100":21,
 "blk100":1,
-"stl100":34
+"stl100":35
 },
 "team_name":"Raptors",
 "team_color":"#CE1141",
@@ -202,7 +202,7 @@
 "id":"3133601",
 "name":"Devonte' Graham",
 "season":2021,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2020,
@@ -230,7 +230,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2016,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2015,
@@ -294,7 +294,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2015,
-"similarity":37,
+"similarity":36,
 "seasons":[
 {
 "season":2015,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
+"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__43b80db452__6a2507ece9",
-"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
+"run_id":"2026-12-31__544995fd90__6a2507ece9",
+"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
 },
 "player":{
 "id":"4702384",
@@ -58,12 +58,12 @@
 "impact_season":-4.2,
 "war":-0.5,
 "proj_war":[
--2.5,
+-2.4,
 -1.1,
--0.1
+-0.0
 ],
 "proj_gp":[
-49,
+50,
 67,
 78
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0001,
-"any":0.0001
+"team_1":0.0003,
+"any":0.0003
 },
 "mip":0.0
 },
@@ -111,14 +111,14 @@
 "returning":true,
 "percentiles":{
 "ts":8,
-"usage100":11,
+"usage100":12,
 "ft_pct":52,
-"fg3a_rate":23,
+"fg3a_rate":24,
 "fta_rate":18,
 "ast100":12,
 "tov100":9,
-"dreb100":41,
-"oreb100":66,
+"dreb100":42,
+"oreb100":67,
 "blk100":11,
 "stl100":29
 },
@@ -161,7 +161,7 @@
 "id":"3907821",
 "name":"Dwayne Bacon",
 "season":2021,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2020,
@@ -177,7 +177,7 @@
 "id":"4397018",
 "name":"Ochai Agbaji",
 "season":2024,
-"similarity":46,
+"similarity":45,
 "seasons":[
 {
 "season":2023,
@@ -201,7 +201,7 @@
 "id":"4065670",
 "name":"Bruce Brown",
 "season":2019,
-"similarity":42,
+"similarity":41,
 "seasons":[
 {
 "season":2019,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
+"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__43b80db452__6a2507ece9",
-"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
+"run_id":"2026-12-31__544995fd90__6a2507ece9",
+"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
 },
 "player":{
 "id":"2990984",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0038,
-"any":0.0038
+"team_1":0.0035,
+"any":0.0035
 },
 "mip":0.0
 },
@@ -110,9 +110,9 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":91,
+"ts":92,
 "usage100":60,
-"ft_pct":76,
+"ft_pct":75,
 "fg3a_rate":94,
 "fta_rate":5,
 "ast100":58,
@@ -191,7 +191,7 @@
 "id":"2490149",
 "name":"CJ McCollum",
 "season":2024,
-"similarity":22,
+"similarity":21,
 "seasons":[
 {
 "season":2023,
@@ -219,7 +219,7 @@
 "id":"2583632",
 "name":"Royce O'Neale",
 "season":2026,
-"similarity":20,
+"similarity":19,
 "seasons":[
 {
 "season":2025,
@@ -239,7 +239,7 @@
 "id":"3438",
 "name":"George Hill",
 "season":2020,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2019,
@@ -267,7 +267,7 @@
 "id":"2968436",
 "name":"Joe Ingles",
 "season":2021,
-"similarity":18,
+"similarity":17,
 "seasons":[
 {
 "season":2020,
@@ -299,7 +299,7 @@
 "id":"3078576",
 "name":"Derrick White",
 "season":2025,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2024,

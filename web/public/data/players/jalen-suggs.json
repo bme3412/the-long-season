@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
+"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__43b80db452__6a2507ece9",
-"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
+"run_id":"2026-12-31__544995fd90__6a2507ece9",
+"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
 },
 "player":{
 "id":"4432165",
@@ -59,11 +59,11 @@
 "war":0.6,
 "proj_war":[
 -0.5,
-1.4,
+1.5,
 4.0
 ],
 "proj_gp":[
-40,
+41,
 63,
 73
 ],
@@ -73,21 +73,21 @@
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.4471,
+"p65":0.4476,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0005,
-"team_3":0.0019,
-"any":0.0024
+"team_1":0.0003,
+"team_2":0.0009,
+"team_3":0.0017,
+"any":0.0029
 },
-"dpoy":0.0001,
+"dpoy":0.0009,
 "all_def":{
-"team_1":0.0297,
-"team_2":0.0524,
-"any":0.0821
+"team_1":0.0306,
+"team_2":0.054,
+"any":0.0846
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0091,
-"any":0.0091
+"team_1":0.0081,
+"any":0.0081
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":3.2,
 "team_drtg":110.2,
@@ -110,14 +110,14 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":12,
+"ts":13,
 "usage100":78,
-"ft_pct":49,
+"ft_pct":48,
 "fg3a_rate":53,
-"fta_rate":52,
+"fta_rate":53,
 "ast100":87,
 "tov100":97,
-"dreb100":71,
+"dreb100":72,
 "oreb100":41,
 "blk100":37,
 "stl100":93
@@ -161,7 +161,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2025,
-"similarity":52,
+"similarity":51,
 "seasons":[
 {
 "season":2025,
@@ -205,7 +205,7 @@
 "id":"2990992",
 "name":"Marcus Smart",
 "season":2018,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2017,
@@ -237,7 +237,7 @@
 "id":"2991043",
 "name":"Caris LeVert",
 "season":2018,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2017,
@@ -269,7 +269,7 @@
 "id":"5107199",
 "name":"Daniss Jenkins",
 "season":2026,
-"similarity":26,
+"similarity":25,
 "seasons":[
 {
 "season":2025,

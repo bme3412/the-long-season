@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T03:58:43.883890+00:00",
+"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__43b80db452__6a2507ece9",
-"team_run":"2026-12-31T0355Z__48d52450ca__8d38fdd9d5"
+"run_id":"2026-12-31__544995fd90__6a2507ece9",
+"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
 },
 "player":{
 "id":"4065733",
@@ -73,7 +73,7 @@
 "max_gp":66,
 "can_miss":1,
 "ineligible_65":false,
-"p65":0.0685,
+"p65":0.0748,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-05"
@@ -82,15 +82,15 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0003,
-"team_2":0.0021,
-"team_3":0.0038,
-"any":0.0062
+"team_2":0.0022,
+"team_3":0.005,
+"any":0.0075
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0004,
-"team_2":0.001,
-"any":0.0014
+"team_1":0.0006,
+"team_2":0.0011,
+"any":0.0017
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0586,
-"any":0.0586
+"team_1":0.0574,
+"any":0.0574
 },
 "mip":0.0
 },
@@ -123,7 +123,7 @@
 "dreb100":25,
 "oreb100":17,
 "blk100":11,
-"stl100":59
+"stl100":58
 },
 "team_name":"Grizzlies",
 "team_color":"#5D76A9",
@@ -176,7 +176,7 @@
 "id":"3983",
 "name":"Tyreke Evans",
 "season":2018,
-"similarity":53,
+"similarity":52,
 "seasons":[
 {
 "season":2017,
@@ -196,7 +196,7 @@
 "id":"6442",
 "name":"Kyrie Irving",
 "season":2022,
-"similarity":46,
+"similarity":45,
 "seasons":[
 {
 "season":2021,
@@ -244,7 +244,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2020,
-"similarity":44,
+"similarity":43,
 "seasons":[
 {
 "season":2019,
@@ -304,7 +304,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2021,
-"similarity":42,
+"similarity":41,
 "seasons":[
 {
 "season":2020,
