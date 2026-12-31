@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
+"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
-"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
+"run_id":"2026-12-31__4e01151d04__6a2507ece9",
+"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
 },
 "player":{
 "id":"4593841",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0114,
-"any":0.0114
+"team_1":0.0126,
+"any":0.0126
 },
 "mip":0.0
 },
@@ -111,14 +111,14 @@
 "returning":true,
 "percentiles":{
 "ts":66,
-"usage100":24,
+"usage100":25,
 "ft_pct":99,
 "fg3a_rate":81,
 "fta_rate":20,
 "ast100":42,
 "tov100":42,
 "dreb100":73,
-"oreb100":78,
+"oreb100":77,
 "blk100":1,
 "stl100":74
 },
@@ -143,7 +143,7 @@
 "id":"3934673",
 "name":"Donte DiVincenzo",
 "season":2023,
-"similarity":50,
+"similarity":49,
 "seasons":[
 {
 "season":2022,
@@ -175,7 +175,7 @@
 "id":"3062679",
 "name":"Josh Hart",
 "season":2020,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2019,
@@ -207,7 +207,7 @@
 "id":"4431736",
 "name":"Toumani Camara",
 "season":2026,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2025,
@@ -227,7 +227,7 @@
 "id":"2990962",
 "name":"Taurean Prince",
 "season":2022,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2021,
@@ -259,7 +259,7 @@
 "id":"2578185",
 "name":"Dorian Finney-Smith",
 "season":2022,
-"similarity":35,
+"similarity":34,
 "seasons":[
 {
 "season":2021,

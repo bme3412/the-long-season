@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
+"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
-"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
+"run_id":"2026-12-31__4e01151d04__6a2507ece9",
+"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
 },
 "player":{
 "id":"4251",
@@ -60,7 +60,7 @@
 "proj_war":[
 2.4,
 4.8,
-7.7
+7.6
 ],
 "proj_gp":[
 48,
@@ -73,21 +73,21 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.6198,
+"p65":0.6223,
 "injury":null,
 "awards":{
-"mvp":0.0024,
+"mvp":0.0019,
 "all_nba":{
-"team_1":0.0207,
-"team_2":0.0998,
-"team_3":0.1488,
-"any":0.2693
+"team_1":0.0202,
+"team_2":0.0993,
+"team_3":0.1476,
+"any":0.2671
 },
-"dpoy":0.0078,
+"dpoy":0.0096,
 "all_def":{
-"team_1":0.0803,
-"team_2":0.122,
-"any":0.2023
+"team_1":0.0823,
+"team_2":0.1221,
+"any":0.2044
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.3482,
-"any":0.3482
+"team_1":0.3511,
+"any":0.3511
 },
-"mip":0.0011
+"mip":0.0014
 },
 "stocks100":3.6,
 "team_drtg":105.1,
@@ -114,12 +114,12 @@
 "usage100":88,
 "ft_pct":68,
 "fg3a_rate":62,
-"fta_rate":22,
+"fta_rate":23,
 "ast100":67,
 "tov100":87,
-"dreb100":62,
-"oreb100":17,
-"blk100":22,
+"dreb100":63,
+"oreb100":16,
+"blk100":23,
 "stl100":96
 },
 "team_name":"Celtics",
@@ -203,7 +203,7 @@
 "id":"272",
 "name":"Manu Ginobili",
 "season":2016,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2015,
@@ -227,7 +227,7 @@
 "id":"6450",
 "name":"Kawhi Leonard",
 "season":2025,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2024,
@@ -335,7 +335,7 @@
 "id":"2991350",
 "name":"Alex Caruso",
 "season":2026,
-"similarity":3,
+"similarity":2,
 "seasons":[
 {
 "season":2025,

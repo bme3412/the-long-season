@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
+"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
-"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
+"run_id":"2026-12-31__4e01151d04__6a2507ece9",
+"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
 },
 "player":{
 "id":"4395723",
@@ -63,7 +63,7 @@
 2.4
 ],
 "proj_gp":[
-39,
+38,
 59,
 68
 ],
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0034,
-"any":0.0034
+"team_1":0.0027,
+"any":0.0027
 },
 "mip":0.0
 },
@@ -117,9 +117,9 @@
 "usage100":35,
 "ft_pct":46,
 "fg3a_rate":20,
-"fta_rate":78,
+"fta_rate":77,
 "ast100":52,
-"tov100":38,
+"tov100":36,
 "dreb100":65,
 "oreb100":81,
 "blk100":1,
@@ -176,7 +176,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2019,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2018,
@@ -208,7 +208,7 @@
 "id":"4065670",
 "name":"Bruce Brown",
 "season":2024,
-"similarity":44,
+"similarity":43,
 "seasons":[
 {
 "season":2023,
@@ -264,7 +264,7 @@
 "id":"2579466",
 "name":"Jonathon Simmons",
 "season":2017,
-"similarity":43,
+"similarity":42,
 "seasons":[
 {
 "season":2016,
@@ -308,7 +308,7 @@
 "id":"6462",
 "name":"Marcus Morris Sr.",
 "season":2016,
-"similarity":39,
+"similarity":38,
 "seasons":[
 {
 "season":2015,

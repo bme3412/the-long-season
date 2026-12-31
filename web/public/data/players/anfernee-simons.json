@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
+"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
-"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
+"run_id":"2026-12-31__4e01151d04__6a2507ece9",
+"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
 },
 "player":{
 "id":"4351851",
@@ -58,7 +58,7 @@
 "impact_season":-1.0,
 "war":0.7,
 "proj_war":[
--0.2,
+-0.1,
 1.5,
 3.4
 ],
@@ -73,7 +73,7 @@
 "max_gp":72,
 "can_miss":7,
 "ineligible_65":false,
-"p65":0.0012,
+"p65":0.0006,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0067,
-"any":0.0067
+"team_1":0.0051,
+"any":0.0051
 },
 "mip":0.0
 },
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":41,
+"ts":40,
 "usage100":45,
 "ft_pct":89,
 "fg3a_rate":90,
@@ -211,7 +211,7 @@
 "id":"2994526",
 "name":"Bryn Forbes",
 "season":2020,
-"similarity":68,
+"similarity":67,
 "seasons":[
 {
 "season":2019,
@@ -239,7 +239,7 @@
 "id":"2528779",
 "name":"Reggie Bullock Jr.",
 "season":2019,
-"similarity":67,
+"similarity":66,
 "seasons":[
 {
 "season":2018,
@@ -295,7 +295,7 @@
 "id":"3907822",
 "name":"Malik Beasley",
 "season":2024,
-"similarity":63,
+"similarity":62,
 "seasons":[
 {
 "season":2023,

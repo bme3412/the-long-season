@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
+"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
-"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
+"run_id":"2026-12-31__4e01151d04__6a2507ece9",
+"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
 },
 "player":{
 "id":"3134903",
@@ -63,7 +63,7 @@
 2.2
 ],
 "proj_gp":[
-48,
+49,
 66,
 77
 ],
@@ -114,14 +114,14 @@
 "returning":true,
 "percentiles":{
 "ts":19,
-"usage100":37,
+"usage100":36,
 "ft_pct":99,
 "fg3a_rate":31,
 "fta_rate":1,
 "ast100":37,
 "tov100":53,
 "dreb100":35,
-"oreb100":79,
+"oreb100":80,
 "blk100":11,
 "stl100":94
 },
@@ -194,7 +194,7 @@
 "id":"3244",
 "name":"Thaddeus Young",
 "season":2020,
-"similarity":18,
+"similarity":17,
 "seasons":[
 {
 "season":2019,
@@ -226,7 +226,7 @@
 "id":"2367",
 "name":"Tony Allen",
 "season":2017,
-"similarity":18,
+"similarity":17,
 "seasons":[
 {
 "season":2016,
@@ -298,7 +298,7 @@
 },
 {
 "season":2027,
-"war":1.5
+"war":1.4
 }
 ]
 },
@@ -306,7 +306,7 @@
 "id":"2527963",
 "name":"Victor Oladipo",
 "season":2023,
-"similarity":12,
+"similarity":11,
 "seasons":[
 {
 "season":2022,

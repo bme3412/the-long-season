@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
+"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
-"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
+"run_id":"2026-12-31__4e01151d04__6a2507ece9",
+"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
 },
 "player":{
 "id":"4348700",
@@ -69,9 +69,9 @@
 ],
 "proj_ppg":5.7,
 "min":473,
-"games_left":50,
-"max_gp":64,
-"can_miss":-1,
+"games_left":49,
+"max_gp":63,
+"can_miss":-2,
 "ineligible_65":true,
 "p65":0.0,
 "injury":{
@@ -106,7 +106,7 @@
 "mip":0.0
 },
 "stocks100":3.6,
-"team_drtg":110.2,
+"team_drtg":110.1,
 "d_ppg":-0.2,
 "d_impact":-3.4,
 "bench_share":0.6,
@@ -115,15 +115,15 @@
 "percentiles":{
 "ts":89,
 "usage100":8,
-"ft_pct":13,
-"fg3a_rate":6,
-"fta_rate":85,
+"ft_pct":12,
+"fg3a_rate":5,
+"fta_rate":84,
 "ast100":12,
 "tov100":28,
 "dreb100":92,
 "oreb100":93,
 "blk100":95,
-"stl100":4
+"stl100":3
 },
 "team_name":"Magic",
 "team_color":"#0077C0",
@@ -200,7 +200,7 @@
 "id":"4017837",
 "name":"Ivica Zubac",
 "season":2023,
-"similarity":50,
+"similarity":49,
 "seasons":[
 {
 "season":2022,
@@ -232,7 +232,7 @@
 "id":"3134908",
 "name":"Jakob Poeltl",
 "season":2021,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2020,
@@ -285,10 +285,34 @@
 ]
 },
 {
+"id":"6592",
+"name":"John Henson",
+"season":2018,
+"similarity":30,
+"seasons":[
+{
+"season":2017,
+"war":0.8
+},
+{
+"season":2018,
+"war":1.0
+},
+{
+"season":2019,
+"war":0.6
+},
+{
+"season":2020,
+"war":1.2
+}
+]
+},
+{
 "id":"4278067",
 "name":"Nic Claxton",
 "season":2024,
-"similarity":31,
+"similarity":30,
 "seasons":[
 {
 "season":2023,
@@ -309,30 +333,6 @@
 {
 "season":2027,
 "war":0.5
-}
-]
-},
-{
-"id":"6592",
-"name":"John Henson",
-"season":2018,
-"similarity":31,
-"seasons":[
-{
-"season":2017,
-"war":0.8
-},
-{
-"season":2018,
-"war":1.0
-},
-{
-"season":2019,
-"war":0.6
-},
-{
-"season":2020,
-"war":1.2
 }
 ]
 }

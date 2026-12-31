@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
+"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
-"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
+"run_id":"2026-12-31__4e01151d04__6a2507ece9",
+"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
 },
 "player":{
 "id":"4997528",
@@ -63,7 +63,7 @@
 1.6
 ],
 "proj_gp":[
-35,
+36,
 54,
 70
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0005,
-"any":0.0005
+"team_1":0.0004,
+"any":0.0004
 },
 "mip":0.0
 },
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":72,
+"ts":73,
 "usage100":22,
-"ft_pct":28,
+"ft_pct":27,
 "fg3a_rate":84,
 "fta_rate":73,
-"ast100":78,
-"tov100":50,
+"ast100":77,
+"tov100":49,
 "dreb100":55,
-"oreb100":50,
+"oreb100":48,
 "blk100":66,
-"stl100":1
+"stl100":2
 },
 "team_name":"Heat",
 "team_color":"#98002E",
@@ -155,7 +155,7 @@
 "id":"4066218",
 "name":"Grant Williams",
 "season":2023,
-"similarity":25,
+"similarity":24,
 "seasons":[
 {
 "season":2022,
@@ -187,7 +187,7 @@
 "id":"4066790",
 "name":"Anthony Lamb",
 "season":2023,
-"similarity":21,
+"similarity":20,
 "seasons":[
 {
 "season":2022,
@@ -203,7 +203,7 @@
 "id":"3032978",
 "name":"Dario Saric",
 "season":2020,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2019,
@@ -231,7 +231,7 @@
 "id":"4066383",
 "name":"Miles Bridges",
 "season":2021,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2020,
@@ -291,7 +291,7 @@
 "id":"4432810",
 "name":"Isaiah Stewart",
 "season":2024,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2023,

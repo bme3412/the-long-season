@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
+"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
-"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
+"run_id":"2026-12-31__4e01151d04__6a2507ece9",
+"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
 },
 "player":{
 "id":"5061568",
@@ -63,7 +63,7 @@
 2.8
 ],
 "proj_gp":[
-62,
+61,
 76,
 81
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0055,
-"any":0.0055
+"team_1":0.0049,
+"any":0.0049
 },
 "mip":0.0
 },
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":41,
+"ts":40,
 "usage100":14,
 "ft_pct":26,
 "fg3a_rate":96,
@@ -137,7 +137,7 @@
 "id":"4592479",
 "name":"Julian Champagnie",
 "season":2025,
-"similarity":56,
+"similarity":55,
 "seasons":[
 {
 "season":2024,
@@ -161,7 +161,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2018,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2018,
@@ -189,7 +189,7 @@
 "id":"4278508",
 "name":"Troy Brown Jr.",
 "season":2023,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2022,
@@ -209,7 +209,7 @@
 "id":"2995702",
 "name":"Alex Abrines",
 "season":2018,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2017,
@@ -229,7 +229,7 @@
 "id":"4432817",
 "name":"Johnny Juzang",
 "season":2025,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2024,
@@ -249,7 +249,7 @@
 "id":"6634",
 "name":"Hollis Thompson",
 "season":2015,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2015,

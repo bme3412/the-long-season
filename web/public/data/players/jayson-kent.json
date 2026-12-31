@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
+"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
-"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
+"run_id":"2026-12-31__4e01151d04__6a2507ece9",
+"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
 },
 "player":{
 "id":"4703889",
@@ -59,12 +59,12 @@
 "war":0.1,
 "proj_war":[
 -1.0,
-0.1,
+0.2,
 1.5
 ],
 "proj_gp":[
-32,
-52,
+33,
+51,
 67
 ],
 "proj_ppg":5.3,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0001,
-"any":0.0001
+"team_1":0.0002,
+"any":0.0002
 },
 "mip":0.0
 },
@@ -110,13 +110,13 @@
 "rookie":false,
 "returning":false,
 "percentiles":{
-"ts":4,
-"usage100":28,
+"ts":3,
+"usage100":27,
 "ft_pct":6,
 "fg3a_rate":97,
-"fta_rate":2,
+"fta_rate":3,
 "ast100":0,
-"tov100":31,
+"tov100":32,
 "dreb100":28,
 "oreb100":57,
 "blk100":0,
@@ -173,7 +173,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2026,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2025,
@@ -193,7 +193,7 @@
 "id":"2578185",
 "name":"Dorian Finney-Smith",
 "season":2017,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2017,
@@ -221,7 +221,7 @@
 "id":"4594326",
 "name":"Kris Murray",
 "season":2024,
-"similarity":27,
+"similarity":26,
 "seasons":[
 {
 "season":2024,
@@ -245,7 +245,7 @@
 "id":"2528794",
 "name":"Joe Harris",
 "season":2017,
-"similarity":26,
+"similarity":25,
 "seasons":[
 {
 "season":2016,

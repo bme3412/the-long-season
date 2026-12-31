@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
+"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
-"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
+"run_id":"2026-12-31__4e01151d04__6a2507ece9",
+"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
 },
 "player":{
 "id":"3936099",
@@ -73,24 +73,24 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.786,
+"p65":0.7851,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-02"
 },
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
 "team_1":0.0001,
-"team_2":0.0012,
-"team_3":0.0028,
-"any":0.0041
+"team_2":0.0008,
+"team_3":0.0023,
+"any":0.0032
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.007,
-"team_2":0.0136,
-"any":0.0206
+"team_1":0.0076,
+"team_2":0.0145,
+"any":0.0221
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,15 +100,15 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0115,
-"any":0.0115
+"team_1":0.0108,
+"any":0.0108
 },
-"mip":0.0002
+"mip":0.0
 },
 "stocks100":3.6,
 "team_drtg":112.6,
 "d_ppg":0.4,
-"d_impact":0.8,
+"d_impact":0.7,
 "bench_share":0.1,
 "rookie":false,
 "returning":true,
@@ -117,7 +117,7 @@
 "usage100":23,
 "ft_pct":11,
 "fg3a_rate":47,
-"fta_rate":69,
+"fta_rate":68,
 "ast100":3,
 "tov100":17,
 "dreb100":48,
@@ -194,7 +194,7 @@
 "id":"2596112",
 "name":"Javonte Green",
 "season":2022,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2021,
@@ -226,7 +226,7 @@
 "id":"3138160",
 "name":"Caleb Martin",
 "season":2022,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2021,
@@ -258,7 +258,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2026,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2025,
@@ -278,7 +278,7 @@
 "id":"4277813",
 "name":"Herbert Jones",
 "season":2024,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2023,
@@ -318,7 +318,7 @@
 },
 {
 "season":2027,
-"war":1.8
+"war":1.7
 }
 ]
 },
@@ -326,7 +326,7 @@
 "id":"2990962",
 "name":"Taurean Prince",
 "season":2022,
-"similarity":34,
+"similarity":33,
 "seasons":[
 {
 "season":2021,

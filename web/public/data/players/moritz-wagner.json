@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
+"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
-"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
+"run_id":"2026-12-31__4e01151d04__6a2507ece9",
+"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
 },
 "player":{
 "id":"3150844",
@@ -65,7 +65,7 @@
 "proj_gp":[
 35,
 54,
-69
+70
 ],
 "proj_ppg":6.6,
 "min":360,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0004,
-"any":0.0004
+"team_1":0.0,
+"any":0.0
 },
 "mip":0.0
 },
@@ -114,7 +114,7 @@
 "usage100":62,
 "ft_pct":28,
 "fg3a_rate":31,
-"fta_rate":87,
+"fta_rate":88,
 "ast100":56,
 "tov100":76,
 "dreb100":64,
@@ -179,7 +179,7 @@
 "id":"2489663",
 "name":"Kelly Olynyk",
 "season":2023,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2022,
@@ -227,7 +227,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2025,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2024,
@@ -251,7 +251,7 @@
 "id":"3032978",
 "name":"Dario Saric",
 "season":2024,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2023,
@@ -275,7 +275,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2024,
-"similarity":18,
+"similarity":17,
 "seasons":[
 {
 "season":2023,
@@ -303,7 +303,7 @@
 "id":"6578",
 "name":"Harrison Barnes",
 "season":2021,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2020,

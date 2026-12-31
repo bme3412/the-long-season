@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
+"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
-"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
+"run_id":"2026-12-31__4e01151d04__6a2507ece9",
+"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
 },
 "player":{
 "id":"4278078",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 39,
-60,
+61,
 70
 ],
 "proj_ppg":12.9,
@@ -73,7 +73,7 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.2811,
+"p65":0.2829,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-04"
@@ -83,14 +83,14 @@
 "all_nba":{
 "team_1":0.0001,
 "team_2":0.0006,
-"team_3":0.001,
-"any":0.0017
+"team_3":0.0013,
+"any":0.002
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0031,
-"team_2":0.0049,
-"any":0.008
+"team_1":0.0032,
+"team_2":0.0063,
+"any":0.0095
 },
 "roy":0.0,
 "all_rookie":{
@@ -103,7 +103,7 @@
 "team_1":0.0114,
 "any":0.0114
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":2.5,
 "team_drtg":111.7,
@@ -113,7 +113,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":53,
+"ts":52,
 "usage100":51,
 "ft_pct":43,
 "fg3a_rate":75,
@@ -122,8 +122,8 @@
 "tov100":40,
 "dreb100":78,
 "oreb100":64,
-"blk100":71,
-"stl100":22
+"blk100":72,
+"stl100":23
 },
 "team_name":"Mavericks",
 "team_color":"#00538C",
@@ -176,7 +176,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2023,
-"similarity":72,
+"similarity":71,
 "seasons":[
 {
 "season":2022,
@@ -204,7 +204,7 @@
 "id":"4066268",
 "name":"Duop Reath",
 "season":2024,
-"similarity":57,
+"similarity":56,
 "seasons":[
 {
 "season":2024,
@@ -228,7 +228,7 @@
 "id":"6462",
 "name":"Marcus Morris Sr.",
 "season":2019,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2018,
@@ -284,7 +284,7 @@
 "id":"4017844",
 "name":"Guerschon Yabusele",
 "season":2025,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2025,

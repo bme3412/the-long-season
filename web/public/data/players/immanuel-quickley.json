@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
+"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
-"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
+"run_id":"2026-12-31__4e01151d04__6a2507ece9",
+"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
 },
 "player":{
 "id":"4395724",
@@ -58,13 +58,13 @@
 "impact_season":4.2,
 "war":3.2,
 "proj_war":[
-4.6,
+4.5,
 7.3,
 10.3
 ],
 "proj_gp":[
 50,
-69,
+70,
 77
 ],
 "proj_ppg":18.0,
@@ -73,24 +73,24 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.6841,
+"p65":0.6934,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2027-01-01"
 },
 "awards":{
-"mvp":0.0007,
+"mvp":0.0008,
 "all_nba":{
-"team_1":0.0056,
+"team_1":0.0052,
 "team_2":0.0299,
-"team_3":0.0641,
-"any":0.0996
+"team_3":0.0671,
+"any":0.1022
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0031,
-"team_2":0.007,
-"any":0.0101
+"team_1":0.0051,
+"team_2":0.0083,
+"any":0.0134
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1694,
-"any":0.1694
+"team_1":0.1727,
+"any":0.1727
 },
-"mip":0.002
+"mip":0.0022
 },
 "stocks100":1.5,
 "team_drtg":112.3,
@@ -121,7 +121,7 @@
 "ast100":95,
 "tov100":45,
 "dreb100":28,
-"oreb100":21,
+"oreb100":22,
 "blk100":1,
 "stl100":35
 },
@@ -170,7 +170,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2018,
-"similarity":44,
+"similarity":43,
 "seasons":[
 {
 "season":2017,
@@ -262,7 +262,7 @@
 "id":"2580782",
 "name":"Spencer Dinwiddie",
 "season":2018,
-"similarity":38,
+"similarity":37,
 "seasons":[
 {
 "season":2017,
@@ -294,7 +294,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2015,
-"similarity":35,
+"similarity":34,
 "seasons":[
 {
 "season":2015,
@@ -322,7 +322,7 @@
 "id":"3074752",
 "name":"Terry Rozier",
 "season":2024,
-"similarity":31,
+"similarity":30,
 "seasons":[
 {
 "season":2023,

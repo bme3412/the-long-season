@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
+"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
-"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
+"run_id":"2026-12-31__4e01151d04__6a2507ece9",
+"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
 },
 "player":{
 "id":"4432816",
@@ -60,11 +60,11 @@
 "proj_war":[
 2.8,
 5.1,
-8.0
+8.1
 ],
 "proj_gp":[
 43,
-64,
+65,
 74
 ],
 "proj_ppg":19.4,
@@ -73,21 +73,21 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.4668,
+"p65":0.4768,
 "injury":null,
 "awards":{
 "mvp":0.0012,
 "all_nba":{
-"team_1":0.0113,
-"team_2":0.0485,
-"team_3":0.0848,
-"any":0.1446
+"team_1":0.0111,
+"team_2":0.0524,
+"team_3":0.086,
+"any":0.1495
 },
-"dpoy":0.0011,
+"dpoy":0.0006,
 "all_def":{
-"team_1":0.0179,
-"team_2":0.0276,
-"any":0.0455
+"team_1":0.0164,
+"team_2":0.0294,
+"any":0.0458
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.166,
-"any":0.166
+"team_1":0.1744,
+"any":0.1744
 },
-"mip":0.0002
+"mip":0.0004
 },
 "stocks100":2.4,
 "team_drtg":106.5,
@@ -110,15 +110,15 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":26,
+"ts":25,
 "usage100":94,
-"ft_pct":63,
+"ft_pct":62,
 "fg3a_rate":70,
 "fta_rate":13,
 "ast100":93,
-"tov100":98,
-"dreb100":49,
-"oreb100":17,
+"tov100":97,
+"dreb100":48,
+"oreb100":16,
 "blk100":5,
 "stl100":81
 },
@@ -167,7 +167,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2019,
-"similarity":34,
+"similarity":33,
 "seasons":[
 {
 "season":2018,
@@ -227,7 +227,7 @@
 "id":"4591725",
 "name":"Ryan Rollins",
 "season":2026,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2025,
@@ -239,7 +239,7 @@
 },
 {
 "season":2027,
-"war":-0.3
+"war":-0.4
 }
 ]
 },
@@ -271,7 +271,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2026,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2025,
@@ -283,7 +283,7 @@
 },
 {
 "season":2027,
-"war":0.1
+"war":0.2
 }
 ]
 },
@@ -291,7 +291,7 @@
 "id":"3995",
 "name":"Jrue Holiday",
 "season":2019,
-"similarity":15,
+"similarity":14,
 "seasons":[
 {
 "season":2019,

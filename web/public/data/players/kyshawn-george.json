@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
+"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
-"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
+"run_id":"2026-12-31__4e01151d04__6a2507ece9",
+"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
 },
 "player":{
 "id":"5174563",
@@ -58,14 +58,14 @@
 "impact_season":-2.0,
 "war":-0.1,
 "proj_war":[
--2.5,
+-2.4,
 -0.2,
 2.0
 ],
 "proj_gp":[
 52,
-71,
-78
+70,
+77
 ],
 "proj_ppg":17.7,
 "min":1047,
@@ -73,24 +73,24 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.721,
+"p65":0.6998,
 "injury":{
 "status":"Out",
-"return_date":"2027-01-01"
+"return_date":"2027-01-03"
 },
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0004,
-"team_3":0.0012,
-"any":0.0016
+"team_2":0.0003,
+"team_3":0.0014,
+"any":0.0017
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0112,
-"team_2":0.0222,
-"any":0.0334
+"team_1":0.0128,
+"team_2":0.0248,
+"any":0.0376
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0148,
-"any":0.0148
+"team_1":0.0141,
+"any":0.0141
 },
-"mip":0.0019
+"mip":0.002
 },
 "stocks100":3.1,
 "team_drtg":115.0,
@@ -113,14 +113,14 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":57,
-"usage100":75,
+"ts":56,
+"usage100":74,
 "ft_pct":45,
 "fg3a_rate":47,
 "fta_rate":37,
 "ast100":69,
 "tov100":84,
-"dreb100":49,
+"dreb100":48,
 "oreb100":15,
 "blk100":87,
 "stl100":35
@@ -146,7 +146,7 @@
 "id":"5105550",
 "name":"GG Jackson",
 "season":2026,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2025,
@@ -166,7 +166,7 @@
 "id":"2990962",
 "name":"Taurean Prince",
 "season":2018,
-"similarity":40,
+"similarity":39,
 "seasons":[
 {
 "season":2017,
@@ -198,7 +198,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2020,
-"similarity":39,
+"similarity":38,
 "seasons":[
 {
 "season":2019,
@@ -230,7 +230,7 @@
 "id":"4711294",
 "name":"Matas Buzelis",
 "season":2026,
-"similarity":37,
+"similarity":36,
 "seasons":[
 {
 "season":2025,
@@ -250,7 +250,7 @@
 "id":"4576087",
 "name":"Peyton Watson",
 "season":2026,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2025,
@@ -270,7 +270,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2021,
-"similarity":35,
+"similarity":34,
 "seasons":[
 {
 "season":2020,

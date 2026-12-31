@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
+"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
-"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
+"run_id":"2026-12-31__4e01151d04__6a2507ece9",
+"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
 },
 "player":{
 "id":"3037789",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0006,
-"any":0.0006
+"team_1":0.0002,
+"any":0.0002
 },
 "mip":0.0
 },
@@ -110,14 +110,14 @@
 "rookie":false,
 "returning":false,
 "percentiles":{
-"ts":57,
+"ts":56,
 "usage100":32,
 "ft_pct":59,
 "fg3a_rate":92,
-"fta_rate":36,
+"fta_rate":37,
 "ast100":54,
-"tov100":31,
-"dreb100":20,
+"tov100":32,
+"dreb100":19,
 "oreb100":12,
 "blk100":11,
 "stl100":53
@@ -209,7 +209,7 @@
 "id":"3995",
 "name":"Jrue Holiday",
 "season":2025,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2024,
@@ -233,7 +233,7 @@
 "id":"6578",
 "name":"Harrison Barnes",
 "season":2026,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2025,
@@ -305,7 +305,7 @@
 "id":"4004",
 "name":"Patty Mills",
 "season":2021,
-"similarity":43,
+"similarity":42,
 "seasons":[
 {
 "season":2020,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
+"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
-"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
+"run_id":"2026-12-31__4e01151d04__6a2507ece9",
+"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
 },
 "player":{
 "id":"4397002",
@@ -59,7 +59,7 @@
 "war":1.7,
 "proj_war":[
 1.4,
-3.7,
+3.6,
 6.5
 ],
 "proj_gp":[
@@ -67,27 +67,27 @@
 78,
 82
 ],
-"proj_ppg":18.1,
+"proj_ppg":18.0,
 "min":1130,
 "games_left":48,
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8882,
+"p65":0.8794,
 "injury":null,
 "awards":{
-"mvp":0.0006,
+"mvp":0.0004,
 "all_nba":{
-"team_1":0.0054,
-"team_2":0.0358,
-"team_3":0.0754,
-"any":0.1166
+"team_1":0.0062,
+"team_2":0.0351,
+"team_3":0.0756,
+"any":0.1169
 },
 "dpoy":0.0018,
 "all_def":{
-"team_1":0.0542,
-"team_2":0.1027,
-"any":0.1569
+"team_1":0.0565,
+"team_2":0.0964,
+"any":0.1529
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2102,
-"any":0.2102
+"team_1":0.2119,
+"any":0.2119
 },
-"mip":0.0032
+"mip":0.0038
 },
 "stocks100":2.6,
 "team_drtg":106.5,
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":61,
+"ts":62,
 "usage100":70,
 "ft_pct":73,
-"fg3a_rate":29,
+"fg3a_rate":30,
 "fta_rate":20,
 "ast100":62,
 "tov100":66,
 "dreb100":35,
-"oreb100":17,
+"oreb100":16,
 "blk100":50,
-"stl100":65
+"stl100":64
 },
 "team_name":"Timberwolves",
 "team_color":"#0C2340",
@@ -161,7 +161,7 @@
 "id":"3056247",
 "name":"Kendrick Nunn",
 "season":2021,
-"similarity":56,
+"similarity":55,
 "seasons":[
 {
 "season":2020,
@@ -241,7 +241,7 @@
 "id":"2566769",
 "name":"Malcolm Brogdon",
 "season":2018,
-"similarity":53,
+"similarity":52,
 "seasons":[
 {
 "season":2017,
@@ -273,7 +273,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2020,
-"similarity":53,
+"similarity":52,
 "seasons":[
 {
 "season":2019,
@@ -305,7 +305,7 @@
 "id":"6579",
 "name":"Will Barton",
 "season":2018,
-"similarity":52,
+"similarity":51,
 "seasons":[
 {
 "season":2017,

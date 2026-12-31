@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
+"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
-"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
+"run_id":"2026-12-31__4e01151d04__6a2507ece9",
+"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
 },
 "player":{
 "id":"5037871",
@@ -63,31 +63,31 @@
 5.8
 ],
 "proj_gp":[
-48,
+49,
 67,
 74
 ],
-"proj_ppg":18.6,
+"proj_ppg":18.7,
 "min":892,
 "games_left":46,
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.5357,
+"p65":0.5398,
 "injury":null,
 "awards":{
-"mvp":0.0007,
+"mvp":0.0005,
 "all_nba":{
-"team_1":0.0113,
-"team_2":0.0622,
-"team_3":0.1066,
-"any":0.1801
+"team_1":0.0121,
+"team_2":0.0588,
+"team_3":0.1086,
+"any":0.1795
 },
-"dpoy":0.001,
+"dpoy":0.0007,
 "all_def":{
-"team_1":0.0097,
-"team_2":0.0186,
-"any":0.0283
+"team_1":0.0114,
+"team_2":0.0167,
+"any":0.0281
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.223,
-"any":0.223
+"team_1":0.2309,
+"any":0.2309
 },
-"mip":0.021
+"mip":0.0178
 },
 "stocks100":1.5,
 "team_drtg":104.9,
@@ -110,9 +110,9 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":46,
+"ts":45,
 "usage100":84,
-"ft_pct":64,
+"ft_pct":63,
 "fg3a_rate":19,
 "fta_rate":40,
 "ast100":83,
@@ -165,7 +165,7 @@
 "id":"4593803",
 "name":"Jalen Williams",
 "season":2024,
-"similarity":39,
+"similarity":38,
 "seasons":[
 {
 "season":2023,
@@ -193,7 +193,7 @@
 "id":"4395725",
 "name":"Tyler Herro",
 "season":2023,
-"similarity":39,
+"similarity":38,
 "seasons":[
 {
 "season":2022,
@@ -217,7 +217,7 @@
 },
 {
 "season":2027,
-"war":0.3
+"war":0.2
 }
 ]
 },
@@ -225,7 +225,7 @@
 "id":"4432809",
 "name":"Cole Anthony",
 "season":2023,
-"similarity":39,
+"similarity":38,
 "seasons":[
 {
 "season":2022,
@@ -253,7 +253,7 @@
 "id":"4395630",
 "name":"Devin Vassell",
 "season":2024,
-"similarity":38,
+"similarity":37,
 "seasons":[
 {
 "season":2023,
@@ -281,7 +281,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2020,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2019,

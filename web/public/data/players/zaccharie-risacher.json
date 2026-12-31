@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
+"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
-"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
+"run_id":"2026-12-31__4e01151d04__6a2507ece9",
+"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
 },
 "player":{
 "id":"5211175",
@@ -73,21 +73,21 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.3679,
+"p65":0.3691,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0004,
-"team_3":0.0009,
-"any":0.0014
+"team_1":0.0,
+"team_2":0.0006,
+"team_3":0.0007,
+"any":0.0013
 },
 "dpoy":0.0001,
 "all_def":{
-"team_1":0.0046,
-"team_2":0.01,
-"any":0.0146
+"team_1":0.005,
+"team_2":0.0087,
+"any":0.0137
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0016,
+"smoy":0.0018,
 "all_star":{
-"team_1":0.0089,
-"any":0.0089
+"team_1":0.0104,
+"any":0.0104
 },
 "mip":0.0001
 },
@@ -110,15 +110,15 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":38,
-"usage100":37,
+"ts":37,
+"usage100":36,
 "ft_pct":17,
 "fg3a_rate":42,
-"fta_rate":19,
+"fta_rate":20,
 "ast100":9,
 "tov100":17,
 "dreb100":45,
-"oreb100":71,
+"oreb100":70,
 "blk100":82,
 "stl100":74
 },
@@ -143,7 +143,7 @@
 "id":"4066383",
 "name":"Miles Bridges",
 "season":2019,
-"similarity":66,
+"similarity":65,
 "seasons":[
 {
 "season":2019,
@@ -167,7 +167,7 @@
 "id":"6591",
 "name":"Maurice Harkless",
 "season":2017,
-"similarity":64,
+"similarity":63,
 "seasons":[
 {
 "season":2016,
@@ -263,7 +263,7 @@
 "id":"2995706",
 "name":"Mario Hezonja",
 "season":2018,
-"similarity":53,
+"similarity":52,
 "seasons":[
 {
 "season":2017,

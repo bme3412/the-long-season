@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
+"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
-"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
+"run_id":"2026-12-31__4e01151d04__6a2507ece9",
+"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
 },
 "player":{
 "id":"4066261",
@@ -58,9 +58,9 @@
 "impact_season":3.6,
 "war":3.3,
 "proj_war":[
-4.8,
+4.7,
 7.5,
-10.6
+10.5
 ],
 "proj_gp":[
 62,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8677,
+"p65":0.8649,
 "injury":null,
 "awards":{
-"mvp":0.0019,
+"mvp":0.0016,
 "all_nba":{
-"team_1":0.026,
-"team_2":0.1109,
-"team_3":0.175,
-"any":0.3119
+"team_1":0.0221,
+"team_2":0.1095,
+"team_3":0.1708,
+"any":0.3024
 },
-"dpoy":0.0009,
+"dpoy":0.0006,
 "all_def":{
-"team_1":0.1396,
-"team_2":0.1976,
-"any":0.3372
+"team_1":0.1399,
+"team_2":0.1969,
+"any":0.3368
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.4359,
-"any":0.4359
+"team_1":0.4415,
+"any":0.4415
 },
 "mip":0.0015
 },
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":72,
+"ts":73,
 "usage100":72,
 "ft_pct":38,
 "fg3a_rate":18,
@@ -118,7 +118,7 @@
 "ast100":56,
 "tov100":40,
 "dreb100":84,
-"oreb100":75,
+"oreb100":74,
 "blk100":57,
 "stl100":81
 },
@@ -185,7 +185,7 @@
 "id":"6430",
 "name":"Jimmy Butler III",
 "season":2018,
-"similarity":25,
+"similarity":24,
 "seasons":[
 {
 "season":2018,
@@ -213,7 +213,7 @@
 "id":"3015",
 "name":"Paul Millsap",
 "season":2017,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2016,
@@ -245,7 +245,7 @@
 "id":"4066328",
 "name":"Jarrett Allen",
 "season":2026,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2025,
@@ -257,7 +257,7 @@
 },
 {
 "season":2027,
-"war":1.7
+"war":1.6
 }
 ]
 },
@@ -329,7 +329,7 @@
 "id":"3428",
 "name":"Danilo Gallinari",
 "season":2019,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2018,

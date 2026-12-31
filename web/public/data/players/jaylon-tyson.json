@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
+"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
-"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
+"run_id":"2026-12-31__4e01151d04__6a2507ece9",
+"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
 },
 "player":{
 "id":"4683747",
@@ -60,7 +60,7 @@
 "proj_war":[
 -2.8,
 -0.8,
-0.8
+0.7
 ],
 "proj_gp":[
 31,
@@ -69,9 +69,9 @@
 ],
 "proj_ppg":7.5,
 "min":385,
-"games_left":49,
-"max_gp":63,
-"can_miss":-2,
+"games_left":48,
+"max_gp":62,
+"can_miss":-3,
 "ineligible_65":true,
 "p65":0.0,
 "injury":{
@@ -100,29 +100,29 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0004,
-"any":0.0004
+"team_1":0.0003,
+"any":0.0003
 },
 "mip":0.0
 },
 "stocks100":2.0,
-"team_drtg":115.9,
+"team_drtg":116.1,
 "d_ppg":-6.6,
-"d_impact":-5.9,
+"d_impact":-6.0,
 "bench_share":0.65,
 "rookie":false,
 "returning":true,
 "percentiles":{
 "ts":2,
-"usage100":37,
-"ft_pct":74,
+"usage100":36,
+"ft_pct":73,
 "fg3a_rate":79,
 "fta_rate":10,
 "ast100":47,
 "tov100":63,
 "dreb100":34,
 "oreb100":31,
-"blk100":37,
+"blk100":38,
 "stl100":35
 },
 "team_name":"Cavaliers",
@@ -146,7 +146,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2026,
-"similarity":26,
+"similarity":25,
 "seasons":[
 {
 "season":2025,
@@ -166,7 +166,7 @@
 "id":"3059316",
 "name":"Wayne Selden",
 "season":2019,
-"similarity":25,
+"similarity":24,
 "seasons":[
 {
 "season":2018,
@@ -182,7 +182,7 @@
 "id":"4702384",
 "name":"Nique Clifford",
 "season":2026,
-"similarity":23,
+"similarity":22,
 "seasons":[
 {
 "season":2026,
@@ -198,7 +198,7 @@
 "id":"4895758",
 "name":"Cody Williams",
 "season":2025,
-"similarity":22,
+"similarity":21,
 "seasons":[
 {
 "season":2025,
@@ -218,7 +218,7 @@
 "id":"4397018",
 "name":"Ochai Agbaji",
 "season":2024,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2023,
