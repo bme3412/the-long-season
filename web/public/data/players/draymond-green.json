@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
+"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__544995fd90__6a2507ece9",
-"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
+"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
+"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
 },
 "player":{
 "id":"6589",
@@ -59,7 +59,7 @@
 "war":-0.5,
 "proj_war":[
 -3.2,
--1.0,
+-1.1,
 0.6
 ],
 "proj_gp":[
@@ -73,7 +73,7 @@
 "max_gp":72,
 "can_miss":7,
 "ineligible_65":false,
-"p65":0.1675,
+"p65":0.1738,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-05"
@@ -88,9 +88,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0024,
-"team_2":0.0047,
-"any":0.0071
+"team_1":0.0023,
+"team_2":0.0046,
+"any":0.0069
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0002,
-"any":0.0002
+"team_1":0.0004,
+"any":0.0004
 },
 "mip":0.0
 },
@@ -118,7 +118,7 @@
 "ft_pct":6,
 "fg3a_rate":61,
 "fta_rate":37,
-"ast100":95,
+"ast100":94,
 "tov100":95,
 "dreb100":50,
 "oreb100":60,
@@ -226,7 +226,7 @@
 "id":"3468",
 "name":"Russell Westbrook",
 "season":2025,
-"similarity":5,
+"similarity":4,
 "seasons":[
 {
 "season":2024,
@@ -274,7 +274,7 @@
 "id":"2167",
 "name":"Boris Diaw",
 "season":2017,
-"similarity":3,
+"similarity":2,
 "seasons":[
 {
 "season":2016,
@@ -290,7 +290,7 @@
 "id":"6609",
 "name":"Khris Middleton",
 "season":2026,
-"similarity":3,
+"similarity":2,
 "seasons":[
 {
 "season":2025,

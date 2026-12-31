@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
+"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__544995fd90__6a2507ece9",
-"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
+"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
+"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
 },
 "player":{
 "id":"4398207",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0003,
-"any":0.0003
+"team_1":0.0012,
+"any":0.0012
 },
 "mip":0.0
 },
@@ -171,7 +171,7 @@
 "id":"2531367",
 "name":"Dwight Powell",
 "season":2018,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2017,
@@ -203,7 +203,7 @@
 "id":"4222252",
 "name":"Isaiah Hartenstein",
 "season":2024,
-"similarity":11,
+"similarity":10,
 "seasons":[
 {
 "season":2023,
@@ -231,7 +231,7 @@
 "id":"2534781",
 "name":"Gorgui Dieng",
 "season":2020,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2019,
@@ -259,7 +259,7 @@
 "id":"2580913",
 "name":"Dewayne Dedmon",
 "season":2019,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2018,

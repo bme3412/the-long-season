@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
+"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__544995fd90__6a2507ece9",
-"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
+"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
+"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
 },
 "player":{
 "id":"3945274",
@@ -63,7 +63,7 @@
 15.5
 ],
 "proj_gp":[
-43,
+42,
 64,
 74
 ],
@@ -73,21 +73,21 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.4958,
+"p65":0.4835,
 "injury":null,
 "awards":{
-"mvp":0.1389,
+"mvp":0.1419,
 "all_nba":{
-"team_1":0.4868,
-"team_2":0.009,
+"team_1":0.4756,
+"team_2":0.0079,
 "team_3":0.0,
-"any":0.4958
+"any":0.4835
 },
-"dpoy":0.0003,
+"dpoy":0.0002,
 "all_def":{
-"team_1":0.0301,
-"team_2":0.0518,
-"any":0.0819
+"team_1":0.0286,
+"team_2":0.0545,
+"any":0.0831
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.9994,
-"any":0.9994
+"team_1":0.9997,
+"any":0.9997
 },
-"mip":0.0119
+"mip":0.0131
 },
 "stocks100":3.0,
 "team_drtg":111.6,
@@ -179,7 +179,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2019,
-"similarity":52,
+"similarity":51,
 "seasons":[
 {
 "season":2018,
@@ -271,7 +271,7 @@
 "id":"3975",
 "name":"Stephen Curry",
 "season":2018,
-"similarity":4,
+"similarity":3,
 "seasons":[
 {
 "season":2017,
@@ -303,7 +303,7 @@
 "id":"6450",
 "name":"Kawhi Leonard",
 "season":2020,
-"similarity":4,
+"similarity":3,
 "seasons":[
 {
 "season":2019,

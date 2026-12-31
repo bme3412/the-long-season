@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
+"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__544995fd90__6a2507ece9",
-"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
+"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
+"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
 },
 "player":{
 "id":"4066261",
@@ -58,9 +58,9 @@
 "impact_season":3.6,
 "war":3.3,
 "proj_war":[
-4.7,
-7.4,
-10.5
+4.8,
+7.5,
+10.6
 ],
 "proj_gp":[
 62,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8653,
+"p65":0.8677,
 "injury":null,
 "awards":{
-"mvp":0.0021,
+"mvp":0.0019,
 "all_nba":{
-"team_1":0.0248,
-"team_2":0.1142,
-"team_3":0.1648,
-"any":0.3038
+"team_1":0.026,
+"team_2":0.1109,
+"team_3":0.175,
+"any":0.3119
 },
-"dpoy":0.0005,
+"dpoy":0.0009,
 "all_def":{
-"team_1":0.1419,
-"team_2":0.1965,
-"any":0.3384
+"team_1":0.1396,
+"team_2":0.1976,
+"any":0.3372
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.434,
-"any":0.434
+"team_1":0.4359,
+"any":0.4359
 },
-"mip":0.0021
+"mip":0.0015
 },
 "stocks100":3.2,
 "team_drtg":114.4,
@@ -114,12 +114,12 @@
 "usage100":72,
 "ft_pct":38,
 "fg3a_rate":18,
-"fta_rate":98,
+"fta_rate":97,
 "ast100":56,
 "tov100":40,
 "dreb100":84,
 "oreb100":75,
-"blk100":56,
+"blk100":57,
 "stl100":81
 },
 "team_name":"Heat",
@@ -185,7 +185,7 @@
 "id":"6430",
 "name":"Jimmy Butler III",
 "season":2018,
-"similarity":26,
+"similarity":25,
 "seasons":[
 {
 "season":2018,
@@ -245,7 +245,7 @@
 "id":"4066328",
 "name":"Jarrett Allen",
 "season":2026,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2025,
@@ -265,7 +265,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2023,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2022,
@@ -297,7 +297,7 @@
 "id":"2531367",
 "name":"Dwight Powell",
 "season":2018,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2017,

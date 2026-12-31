@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
+"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__544995fd90__6a2507ece9",
-"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
+"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
+"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
 },
 "player":{
 "id":"4395628",
@@ -58,14 +58,14 @@
 "impact_season":-0.2,
 "war":1.2,
 "proj_war":[
-0.4,
+0.5,
 2.5,
-5.2
+5.1
 ],
 "proj_gp":[
-52,
-70,
-77
+51,
+69,
+76
 ],
 "proj_ppg":22.7,
 "min":1045,
@@ -73,21 +73,24 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.7097,
-"injury":null,
+"p65":0.6845,
+"injury":{
+"status":"Out",
+"return_date":"2027-01-02"
+},
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0004,
-"team_2":0.0045,
-"team_3":0.0105,
-"any":0.0154
+"team_1":0.0005,
+"team_2":0.0044,
+"team_3":0.0119,
+"any":0.0168
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.019,
-"team_2":0.0312,
-"any":0.0502
+"team_1":0.0189,
+"team_2":0.0301,
+"any":0.049
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0601,
-"any":0.0601
+"team_1":0.0578,
+"any":0.0578
 },
-"mip":0.0031
+"mip":0.003
 },
 "stocks100":3.3,
 "team_drtg":114.8,
@@ -112,7 +115,7 @@
 "percentiles":{
 "ts":87,
 "usage100":83,
-"ft_pct":35,
+"ft_pct":34,
 "fg3a_rate":8,
 "fta_rate":97,
 "ast100":44,
@@ -167,7 +170,7 @@
 "id":"3978",
 "name":"DeMar DeRozan",
 "season":2016,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2015,
@@ -199,7 +202,7 @@
 "id":"4396818",
 "name":"Jordan Miller",
 "season":2026,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2025,
@@ -215,7 +218,7 @@
 "id":"4066261",
 "name":"Bam Adebayo",
 "season":2023,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2022,
@@ -247,7 +250,7 @@
 "id":"4278594",
 "name":"Naji Marshall",
 "season":2026,
-"similarity":12,
+"similarity":11,
 "seasons":[
 {
 "season":2025,
@@ -267,7 +270,7 @@
 "id":"2991055",
 "name":"Montrezl Harrell",
 "season":2019,
-"similarity":12,
+"similarity":11,
 "seasons":[
 {
 "season":2018,
@@ -299,7 +302,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2023,
-"similarity":12,
+"similarity":11,
 "seasons":[
 {
 "season":2022,

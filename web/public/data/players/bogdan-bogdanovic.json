@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
+"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__544995fd90__6a2507ece9",
-"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
+"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
+"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
 },
 "player":{
 "id":"3037789",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0008,
-"any":0.0008
+"team_1":0.0006,
+"any":0.0006
 },
 "mip":0.0
 },
@@ -185,7 +185,7 @@
 "id":"3431",
 "name":"Eric Gordon",
 "season":2024,
-"similarity":53,
+"similarity":52,
 "seasons":[
 {
 "season":2023,
@@ -209,7 +209,7 @@
 "id":"3995",
 "name":"Jrue Holiday",
 "season":2025,
-"similarity":52,
+"similarity":51,
 "seasons":[
 {
 "season":2024,
@@ -233,7 +233,7 @@
 "id":"6578",
 "name":"Harrison Barnes",
 "season":2026,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2025,
@@ -253,7 +253,7 @@
 "id":"1765",
 "name":"Matt Barnes",
 "season":2015,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2015,
@@ -273,7 +273,7 @@
 "id":"3201",
 "name":"Jared Dudley",
 "season":2017,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2016,
@@ -305,7 +305,7 @@
 "id":"4004",
 "name":"Patty Mills",
 "season":2021,
-"similarity":44,
+"similarity":43,
 "seasons":[
 {
 "season":2020,

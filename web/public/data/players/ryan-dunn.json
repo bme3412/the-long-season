@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
+"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__544995fd90__6a2507ece9",
-"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
+"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
+"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
 },
 "player":{
 "id":"4888725",
@@ -43,7 +43,7 @@
 "ts":0.578,
 "fg3_pct":0.389,
 "ft_pct":0.478,
-"usage100":12.3,
+"usage100":12.2,
 "ast100":3.4,
 "tov100":1.2,
 "stl100":1.9,
@@ -63,7 +63,7 @@
 3.3
 ],
 "proj_gp":[
-61,
+62,
 77,
 82
 ],
@@ -116,11 +116,11 @@
 "fg3a_rate":50,
 "fta_rate":32,
 "ast100":31,
-"tov100":5,
+"tov100":4,
 "dreb100":74,
 "oreb100":83,
 "blk100":66,
-"stl100":69
+"stl100":70
 },
 "team_name":"Suns",
 "team_color":"#1D1160",
@@ -143,7 +143,7 @@
 "id":"2530596",
 "name":"Andre Roberson",
 "season":2016,
-"similarity":59,
+"similarity":58,
 "seasons":[
 {
 "season":2015,
@@ -171,7 +171,7 @@
 "id":"4683689",
 "name":"Jordan Walsh",
 "season":2026,
-"similarity":55,
+"similarity":54,
 "seasons":[
 {
 "season":2025,
@@ -191,7 +191,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2020,
-"similarity":55,
+"similarity":54,
 "seasons":[
 {
 "season":2019,
@@ -223,7 +223,7 @@
 "id":"4432907",
 "name":"Justin Champagnie",
 "season":2026,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2025,
@@ -243,7 +243,7 @@
 "id":"3134932",
 "name":"John Konchar",
 "season":2022,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2021,
@@ -275,7 +275,7 @@
 "id":"3149673",
 "name":"Pascal Siakam",
 "season":2018,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2017,

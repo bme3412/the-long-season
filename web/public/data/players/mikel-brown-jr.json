@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
+"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__544995fd90__6a2507ece9",
-"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
+"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
+"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
 },
 "player":{
 "id":"5101761",
@@ -58,13 +58,13 @@
 "impact_season":-2.3,
 "war":0.0,
 "proj_war":[
--2.0,
-0.1,
+-2.1,
+0.0,
 2.4
 ],
 "proj_gp":[
-49,
-69,
+48,
+68,
 77
 ],
 "proj_ppg":15.9,
@@ -73,32 +73,32 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.6177,
+"p65":0.6111,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0003,
-"team_3":0.0009,
+"team_1":0.0,
+"team_2":0.0004,
+"team_3":0.001,
 "any":0.0014
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0008,
-"team_2":0.0017,
-"any":0.0025
+"team_1":0.001,
+"team_2":0.0019,
+"any":0.0029
 },
-"roy":0.0355,
+"roy":0.0339,
 "all_rookie":{
-"team_1":0.3889,
-"team_2":0.3829,
-"any":0.7718
+"team_1":0.3775,
+"team_2":0.382,
+"any":0.7595
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0063,
-"any":0.0063
+"team_1":0.0081,
+"any":0.0081
 },
 "mip":0.0
 },
@@ -130,7 +130,7 @@
 "id":"4433627",
 "name":"Keyonte George",
 "season":2025,
-"similarity":58,
+"similarity":57,
 "seasons":[
 {
 "season":2024,
@@ -154,7 +154,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2022,
-"similarity":56,
+"similarity":55,
 "seasons":[
 {
 "season":2021,
@@ -182,7 +182,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2016,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2015,
@@ -210,7 +210,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2021,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2020,
@@ -242,7 +242,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2019,
-"similarity":43,
+"similarity":42,
 "seasons":[
 {
 "season":2018,
@@ -274,7 +274,7 @@
 "id":"4437244",
 "name":"Jalen Green",
 "season":2023,
-"similarity":42,
+"similarity":41,
 "seasons":[
 {
 "season":2022,

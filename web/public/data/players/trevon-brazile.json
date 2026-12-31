@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
+"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__544995fd90__6a2507ece9",
-"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
+"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
+"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
 },
 "player":{
 "id":"4698719",
@@ -92,16 +92,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.001,
+"roy":0.0003,
 "all_rookie":{
-"team_1":0.0145,
-"team_2":0.0674,
-"any":0.0819
+"team_1":0.0143,
+"team_2":0.0741,
+"any":0.0884
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0012,
-"any":0.0012
+"team_1":0.0004,
+"any":0.0004
 },
 "mip":0.0
 },
@@ -120,9 +120,9 @@
 "fta_rate":50,
 "ast100":0,
 "tov100":7,
-"dreb100":81,
+"dreb100":80,
 "oreb100":79,
-"blk100":84,
+"blk100":83,
 "stl100":22
 },
 "team_name":"Nuggets",
@@ -133,7 +133,7 @@
 "id":"4431680",
 "name":"Onyeka Okongwu",
 "season":2024,
-"similarity":46,
+"similarity":45,
 "seasons":[
 {
 "season":2023,
@@ -161,7 +161,7 @@
 "id":"4066218",
 "name":"Grant Williams",
 "season":2022,
-"similarity":34,
+"similarity":33,
 "seasons":[
 {
 "season":2021,
@@ -193,7 +193,7 @@
 "id":"3908845",
 "name":"John Collins",
 "season":2023,
-"similarity":29,
+"similarity":28,
 "seasons":[
 {
 "season":2022,
@@ -225,7 +225,7 @@
 "id":"4278355",
 "name":"Obi Toppin",
 "season":2024,
-"similarity":26,
+"similarity":25,
 "seasons":[
 {
 "season":2023,
@@ -253,7 +253,7 @@
 "id":"2960236",
 "name":"Maxi Kleber",
 "season":2018,
-"similarity":25,
+"similarity":24,
 "seasons":[
 {
 "season":2018,
@@ -281,7 +281,7 @@
 "id":"4017839",
 "name":"Juancho Hernangomez",
 "season":2019,
-"similarity":24,
+"similarity":23,
 "seasons":[
 {
 "season":2018,

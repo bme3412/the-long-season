@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
+"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__544995fd90__6a2507ece9",
-"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
+"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
+"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
 },
 "player":{
 "id":"4066262",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 47,
-66,
+65,
 77
 ],
 "proj_ppg":7.5,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0002,
-"any":0.0002
+"team_1":0.0,
+"any":0.0
 },
 "mip":0.0
 },
@@ -117,7 +117,7 @@
 "fta_rate":50,
 "ast100":90,
 "tov100":93,
-"dreb100":11,
+"dreb100":10,
 "oreb100":1,
 "blk100":11,
 "stl100":44
@@ -185,7 +185,7 @@
 "id":"3102532",
 "name":"Vasilije Micic",
 "season":2024,
-"similarity":53,
+"similarity":52,
 "seasons":[
 {
 "season":2024,
@@ -201,7 +201,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2022,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2021,
@@ -233,7 +233,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2018,
-"similarity":37,
+"similarity":36,
 "seasons":[
 {
 "season":2017,
@@ -265,7 +265,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2022,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2021,
@@ -297,7 +297,7 @@
 "id":"4237",
 "name":"John Wall",
 "season":2021,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2021,
@@ -313,7 +313,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2024,
-"similarity":35,
+"similarity":34,
 "seasons":[
 {
 "season":2023,

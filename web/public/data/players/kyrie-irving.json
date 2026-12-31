@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
+"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__544995fd90__6a2507ece9",
-"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
+"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
+"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
 },
 "player":{
 "id":"6442",
@@ -59,13 +59,13 @@
 "war":1.8,
 "proj_war":[
 2.3,
-5.0,
-8.3
+4.9,
+8.2
 ],
 "proj_gp":[
-37,
-60,
-70
+36,
+59,
+69
 ],
 "proj_ppg":16.9,
 "min":615,
@@ -73,24 +73,24 @@
 "max_gp":71,
 "can_miss":6,
 "ineligible_65":false,
-"p65":0.3291,
+"p65":0.2858,
 "injury":{
 "status":"Out",
-"return_date":"2027-01-01"
+"return_date":"2027-01-02"
 },
 "awards":{
-"mvp":0.0002,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0022,
-"team_2":0.012,
-"team_3":0.0275,
-"any":0.0417
+"team_1":0.0024,
+"team_2":0.0119,
+"team_3":0.0247,
+"any":0.039
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.003,
-"team_2":0.0063,
-"any":0.0093
+"team_1":0.0034,
+"team_2":0.0084,
+"any":0.0118
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1252,
-"any":0.1252
+"team_1":0.1255,
+"any":0.1255
 },
 "mip":0.0
 },
@@ -200,7 +200,7 @@
 "id":"2490149",
 "name":"CJ McCollum",
 "season":2024,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2023,
@@ -228,7 +228,7 @@
 "id":"2566769",
 "name":"Malcolm Brogdon",
 "season":2024,
-"similarity":33,
+"similarity":32,
 "seasons":[
 {
 "season":2023,
@@ -248,7 +248,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2021,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2020,
@@ -272,7 +272,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2022,
-"similarity":31,
+"similarity":30,
 "seasons":[
 {
 "season":2021,
@@ -304,7 +304,7 @@
 "id":"3078576",
 "name":"Derrick White",
 "season":2026,
-"similarity":25,
+"similarity":24,
 "seasons":[
 {
 "season":2025,
@@ -324,7 +324,7 @@
 "id":"3074752",
 "name":"Terry Rozier",
 "season":2024,
-"similarity":25,
+"similarity":24,
 "seasons":[
 {
 "season":2023,

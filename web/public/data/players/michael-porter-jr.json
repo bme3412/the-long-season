@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
+"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__544995fd90__6a2507ece9",
-"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
+"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
+"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
 },
 "player":{
 "id":"4278104",
@@ -63,7 +63,7 @@
 7.1
 ],
 "proj_gp":[
-52,
+51,
 70,
 77
 ],
@@ -73,7 +73,7 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.7025,
+"p65":0.7039,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2026-12-31"
@@ -81,16 +81,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0037,
-"team_3":0.0091,
-"any":0.013
+"team_1":0.0004,
+"team_2":0.0035,
+"team_3":0.0088,
+"any":0.0127
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0039,
-"team_2":0.0064,
-"any":0.0103
+"team_1":0.0031,
+"team_2":0.0074,
+"any":0.0105
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0432,
-"any":0.0432
+"team_1":0.0443,
+"any":0.0443
 },
 "mip":0.0
 },
@@ -200,7 +200,7 @@
 "id":"6466",
 "name":"Chandler Parsons",
 "season":2016,
-"similarity":52,
+"similarity":51,
 "seasons":[
 {
 "season":2015,
@@ -232,7 +232,7 @@
 "id":"4385",
 "name":"Mirza Teletovic",
 "season":2016,
-"similarity":50,
+"similarity":49,
 "seasons":[
 {
 "season":2015,
@@ -256,7 +256,7 @@
 "id":"3554",
 "name":"Omri Casspi",
 "season":2016,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2015,
@@ -284,7 +284,7 @@
 "id":"2767",
 "name":"Ersan Ilyasova",
 "season":2017,
-"similarity":46,
+"similarity":45,
 "seasons":[
 {
 "season":2016,
@@ -316,7 +316,7 @@
 "id":"2489663",
 "name":"Kelly Olynyk",
 "season":2019,
-"similarity":44,
+"similarity":43,
 "seasons":[
 {
 "season":2018,

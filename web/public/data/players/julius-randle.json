@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
+"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__544995fd90__6a2507ece9",
-"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
+"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
+"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
 },
 "player":{
 "id":"3064514",
@@ -58,8 +58,8 @@
 "impact_season":-2.2,
 "war":0.3,
 "proj_war":[
--1.7,
-0.8,
+-1.6,
+0.7,
 3.3
 ],
 "proj_gp":[
@@ -67,27 +67,27 @@
 78,
 82
 ],
-"proj_ppg":22.8,
+"proj_ppg":22.9,
 "min":1121,
 "games_left":49,
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8711,
+"p65":0.8723,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0014,
-"team_2":0.0076,
-"team_3":0.0173,
-"any":0.0263
+"team_1":0.001,
+"team_2":0.0058,
+"team_3":0.0153,
+"any":0.0221
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.004,
-"team_2":0.0068,
-"any":0.0108
+"team_1":0.0025,
+"team_2":0.0066,
+"any":0.0091
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0878,
-"any":0.0878
+"team_1":0.084,
+"any":0.084
 },
-"mip":0.0028
+"mip":0.0015
 },
 "stocks100":1.5,
 "team_drtg":115.2,
@@ -203,7 +203,7 @@
 "id":"3917376",
 "name":"Jaylen Brown",
 "season":2026,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2025,
@@ -223,7 +223,7 @@
 "id":"3149673",
 "name":"Pascal Siakam",
 "season":2026,
-"similarity":18,
+"similarity":17,
 "seasons":[
 {
 "season":2025,
@@ -243,7 +243,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2023,
-"similarity":15,
+"similarity":14,
 "seasons":[
 {
 "season":2022,
@@ -263,7 +263,7 @@
 "id":"6609",
 "name":"Khris Middleton",
 "season":2022,
-"similarity":14,
+"similarity":13,
 "seasons":[
 {
 "season":2021,

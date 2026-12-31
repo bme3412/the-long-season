@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
+"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__544995fd90__6a2507ece9",
-"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
+"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
+"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
 },
 "player":{
 "id":"4873153",
@@ -58,12 +58,12 @@
 "impact_season":-3.8,
 "war":-0.2,
 "proj_war":[
--2.7,
+-2.6,
 -0.5,
-1.5
+1.7
 ],
 "proj_gp":[
-59,
+60,
 77,
 81
 ],
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0019,
+"roy":0.0018,
 "all_rookie":{
-"team_1":0.05,
-"team_2":0.1764,
-"any":0.2264
+"team_1":0.0528,
+"team_2":0.1829,
+"any":0.2357
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0026,
-"any":0.0026
+"team_1":0.0017,
+"any":0.0017
 },
 "mip":0.0
 },
@@ -112,15 +112,15 @@
 "percentiles":{
 "ts":19,
 "usage100":43,
-"ft_pct":34,
+"ft_pct":33,
 "fg3a_rate":14,
 "fta_rate":58,
 "ast100":37,
 "tov100":61,
 "dreb100":77,
 "oreb100":89,
-"blk100":56,
-"stl100":64
+"blk100":57,
+"stl100":65
 },
 "team_name":"Mavericks",
 "team_color":"#00538C",
@@ -130,7 +130,7 @@
 "id":"4066392",
 "name":"Isaiah Roby",
 "season":2021,
-"similarity":56,
+"similarity":55,
 "seasons":[
 {
 "season":2020,
@@ -154,7 +154,7 @@
 "id":"4610139",
 "name":"Jeremy Sochan",
 "season":2023,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2023,
@@ -178,7 +178,7 @@
 "id":"4683021",
 "name":"Deni Avdija",
 "season":2023,
-"similarity":39,
+"similarity":38,
 "seasons":[
 {
 "season":2022,
@@ -210,7 +210,7 @@
 "id":"4684742",
 "name":"Ausar Thompson",
 "season":2024,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2024,
@@ -234,7 +234,7 @@
 "id":"3078284",
 "name":"Noah Vonleh",
 "season":2017,
-"similarity":36,
+"similarity":34,
 "seasons":[
 {
 "season":2016,
@@ -266,7 +266,7 @@
 "id":"6647",
 "name":"Henry Sims",
 "season":2015,
-"similarity":36,
+"similarity":34,
 "seasons":[
 {
 "season":2015,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
+"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__544995fd90__6a2507ece9",
-"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
+"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
+"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
 },
 "player":{
 "id":"5041955",
@@ -58,12 +58,12 @@
 "impact_season":-0.8,
 "war":0.5,
 "proj_war":[
--1.0,
+-0.9,
 0.9,
 3.2
 ],
 "proj_gp":[
-43,
+42,
 63,
 72
 ],
@@ -73,7 +73,7 @@
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.3146,
+"p65":0.3096,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-04"
@@ -81,27 +81,27 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0006,
-"team_3":0.0005,
-"any":0.0012
+"team_1":0.0,
+"team_2":0.0,
+"team_3":0.0004,
+"any":0.0004
 },
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0035,
-"team_2":0.0055,
-"any":0.009
+"team_2":0.005,
+"any":0.0085
 },
-"roy":0.0477,
+"roy":0.0469,
 "all_rookie":{
-"team_1":0.4692,
-"team_2":0.3715,
-"any":0.8407
+"team_1":0.4653,
+"team_2":0.3699,
+"any":0.8352
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0074,
-"any":0.0074
+"team_1":0.0065,
+"any":0.0065
 },
 "mip":0.0
 },
@@ -123,7 +123,7 @@
 "dreb100":25,
 "oreb100":41,
 "blk100":71,
-"stl100":69
+"stl100":70
 },
 "team_name":"Jazz",
 "team_color":"#002B5C",
@@ -133,7 +133,7 @@
 "id":"4712849",
 "name":"Anthony Black",
 "season":2026,
-"similarity":63,
+"similarity":62,
 "seasons":[
 {
 "season":2025,
@@ -153,7 +153,7 @@
 "id":"4396991",
 "name":"Talen Horton-Tucker",
 "season":2021,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2020,
@@ -185,7 +185,7 @@
 "id":"5124612",
 "name":"VJ Edgecombe",
 "season":2026,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2026,
@@ -201,7 +201,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2023,
-"similarity":46,
+"similarity":45,
 "seasons":[
 {
 "season":2022,
@@ -233,7 +233,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2019,
-"similarity":46,
+"similarity":45,
 "seasons":[
 {
 "season":2019,
@@ -261,7 +261,7 @@
 "id":"4594268",
 "name":"Anthony Edwards",
 "season":2021,
-"similarity":46,
+"similarity":45,
 "seasons":[
 {
 "season":2021,

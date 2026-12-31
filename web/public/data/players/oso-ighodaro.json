@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
+"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__544995fd90__6a2507ece9",
-"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
+"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
+"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
 },
 "player":{
 "id":"4601023",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 52,
-72,
+71,
 80
 ],
 "proj_ppg":6.1,
@@ -73,7 +73,7 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.006,
+"p65":0.0055,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -85,9 +85,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0,
+"team_1":0.0001,
 "team_2":0.0,
-"any":0.0
+"any":0.0001
 },
 "roy":0.0,
 "all_rookie":{
@@ -140,30 +140,10 @@
 ],
 "comps":[
 {
-"id":"3064517",
-"name":"Jarell Martin",
-"season":2018,
-"similarity":20,
-"seasons":[
-{
-"season":2017,
-"war":-0.8
-},
-{
-"season":2018,
-"war":-1.8
-},
-{
-"season":2019,
-"war":0.0
-}
-]
-},
-{
 "id":"2579258",
 "name":"Cody Zeller",
 "season":2015,
-"similarity":20,
+"similarity":19,
 "seasons":[
 {
 "season":2015,
@@ -188,10 +168,30 @@
 ]
 },
 {
+"id":"3064517",
+"name":"Jarell Martin",
+"season":2018,
+"similarity":19,
+"seasons":[
+{
+"season":2017,
+"war":-0.8
+},
+{
+"season":2018,
+"war":-1.8
+},
+{
+"season":2019,
+"war":0.0
+}
+]
+},
+{
 "id":"2327577",
 "name":"JaMychal Green",
 "season":2016,
-"similarity":20,
+"similarity":19,
 "seasons":[
 {
 "season":2015,
@@ -239,7 +239,7 @@
 "id":"5107897",
 "name":"Jonathan Mogbo",
 "season":2025,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2025,
@@ -259,7 +259,7 @@
 "id":"2991235",
 "name":"Steven Adams",
 "season":2017,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2016,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
+"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__544995fd90__6a2507ece9",
-"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
+"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
+"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
 },
 "player":{
 "id":"4432446",
@@ -63,7 +63,7 @@
 1.5
 ],
 "proj_gp":[
-46,
+47,
 64,
 75
 ],
@@ -97,13 +97,13 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0004,
-"any":0.0004
+"team_1":0.0008,
+"any":0.0008
 },
 "mip":0.0
 },
 "stocks100":1.2,
-"team_drtg":112.5,
+"team_drtg":112.4,
 "d_ppg":1.0,
 "d_impact":0.7,
 "bench_share":0.82,
@@ -116,7 +116,7 @@
 "fg3a_rate":42,
 "fta_rate":63,
 "ast100":15,
-"tov100":12,
+"tov100":11,
 "dreb100":89,
 "oreb100":81,
 "blk100":1,
@@ -155,7 +155,7 @@
 "id":"4397136",
 "name":"Saddiq Bey",
 "season":2024,
-"similarity":60,
+"similarity":59,
 "seasons":[
 {
 "season":2023,
@@ -179,7 +179,7 @@
 "id":"3032978",
 "name":"Dario Saric",
 "season":2019,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2018,
@@ -207,7 +207,7 @@
 "id":"4278031",
 "name":"Oshae Brissett",
 "season":2022,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2021,
@@ -235,7 +235,7 @@
 "id":"3907823",
 "name":"Terance Mann",
 "season":2022,
-"similarity":44,
+"similarity":43,
 "seasons":[
 {
 "season":2021,
@@ -267,7 +267,7 @@
 "id":"4395723",
 "name":"Keldon Johnson",
 "season":2025,
-"similarity":42,
+"similarity":41,
 "seasons":[
 {
 "season":2024,
@@ -291,7 +291,7 @@
 "id":"4432813",
 "name":"Jeremiah Robinson-Earl",
 "season":2025,
-"similarity":42,
+"similarity":40,
 "seasons":[
 {
 "season":2024,

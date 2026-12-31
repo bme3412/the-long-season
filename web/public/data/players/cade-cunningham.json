@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
+"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__544995fd90__6a2507ece9",
-"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
+"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
+"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
 },
 "player":{
 "id":"4432166",
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1574,
-"any":0.1574
+"team_1":0.1513,
+"any":0.1513
 },
 "mip":0.0
 },
@@ -113,7 +113,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":47,
+"ts":48,
 "usage100":95,
 "ft_pct":67,
 "fg3a_rate":26,
@@ -123,7 +123,7 @@
 "dreb100":58,
 "oreb100":7,
 "blk100":68,
-"stl100":69
+"stl100":70
 },
 "team_name":"Pistons",
 "team_color":"#C8102E",
@@ -164,7 +164,7 @@
 "id":"3983",
 "name":"Tyreke Evans",
 "season":2018,
-"similarity":29,
+"similarity":28,
 "seasons":[
 {
 "season":2017,
@@ -184,7 +184,7 @@
 "id":"4278073",
 "name":"Shai Gilgeous-Alexander",
 "season":2022,
-"similarity":28,
+"similarity":27,
 "seasons":[
 {
 "season":2021,
@@ -216,7 +216,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2024,
-"similarity":28,
+"similarity":27,
 "seasons":[
 {
 "season":2023,
@@ -244,7 +244,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2016,
-"similarity":27,
+"similarity":26,
 "seasons":[
 {
 "season":2015,
@@ -276,7 +276,7 @@
 "id":"4279888",
 "name":"Ja Morant",
 "season":2023,
-"similarity":27,
+"similarity":26,
 "seasons":[
 {
 "season":2022,
@@ -308,7 +308,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2023,
-"similarity":26,
+"similarity":25,
 "seasons":[
 {
 "season":2022,

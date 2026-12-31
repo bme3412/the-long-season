@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T06:04:19.433154+00:00",
+"forecast_ts":"2026-12-31T20:53:42.209440+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__544995fd90__6a2507ece9",
-"team_run":"2026-12-31T0602Z__8ad5f667b1__8d38fdd9d5"
+"run_id":"2026-12-31__6ea7d5420c__6a2507ece9",
+"team_run":"2026-12-31T2051Z__b7f47c7dbc__8d38fdd9d5"
 },
 "player":{
 "id":"5149115",
@@ -58,12 +58,12 @@
 "impact_season":-1.4,
 "war":0.2,
 "proj_war":[
--1.4,
+-1.3,
 0.5,
 2.5
 ],
 "proj_gp":[
-61,
+62,
 78,
 82
 ],
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0011,
+"roy":0.0018,
 "all_rookie":{
-"team_1":0.0725,
-"team_2":0.2343,
-"any":0.3068
+"team_1":0.0742,
+"team_2":0.2421,
+"any":0.3163
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0014,
-"any":0.0014
+"team_1":0.0019,
+"any":0.0019
 },
 "mip":0.0
 },
@@ -117,10 +117,10 @@
 "fta_rate":48,
 "ast100":2,
 "tov100":2,
-"dreb100":39,
+"dreb100":38,
 "oreb100":89,
 "blk100":50,
-"stl100":64
+"stl100":65
 },
 "team_name":"Raptors",
 "team_color":"#CE1141",
@@ -130,7 +130,7 @@
 "id":"3133603",
 "name":"Kelly Oubre Jr.",
 "season":2017,
-"similarity":72,
+"similarity":71,
 "seasons":[
 {
 "season":2016,
@@ -162,7 +162,7 @@
 "id":"4395630",
 "name":"Devin Vassell",
 "season":2021,
-"similarity":52,
+"similarity":51,
 "seasons":[
 {
 "season":2021,
@@ -190,7 +190,7 @@
 "id":"4683021",
 "name":"Deni Avdija",
 "season":2021,
-"similarity":50,
+"similarity":49,
 "seasons":[
 {
 "season":2021,
@@ -218,7 +218,7 @@
 "id":"4432813",
 "name":"Jeremiah Robinson-Earl",
 "season":2022,
-"similarity":50,
+"similarity":49,
 "seasons":[
 {
 "season":2022,
@@ -246,7 +246,7 @@
 "id":"5211175",
 "name":"Zaccharie Risacher",
 "season":2026,
-"similarity":42,
+"similarity":41,
 "seasons":[
 {
 "season":2025,
@@ -266,7 +266,7 @@
 "id":"4278508",
 "name":"Troy Brown Jr.",
 "season":2022,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2021,
