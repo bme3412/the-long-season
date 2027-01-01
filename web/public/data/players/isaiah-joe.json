@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T04:08:42.130899+00:00",
+"forecast_ts":"2027-01-01T06:39:36.149388+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__9d2b229db3__6a2507ece9",
-"team_run":"2027-01-01T0407Z__abfdca5b09__8d38fdd9d5"
+"run_id":"2027-01-01__578cc629c2__6a2507ece9",
+"team_run":"2027-01-01T0637Z__1b9f6d77ce__8d38fdd9d5"
 },
 "player":{
 "id":"4395702",
@@ -63,17 +63,17 @@
 8.1
 ],
 "proj_gp":[
-37,
+36,
 60,
 70
 ],
-"proj_ppg":13.8,
+"proj_ppg":13.9,
 "min":595,
 "games_left":49,
 "max_gp":68,
 "can_miss":3,
 "ineligible_65":false,
-"p65":0.0009,
+"p65":0.0007,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -86,8 +86,8 @@
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0,
-"team_2":0.0002,
-"any":0.0002
+"team_2":0.0,
+"any":0.0
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0623,
-"any":0.0623
+"team_1":0.0618,
+"any":0.0618
 },
 "mip":0.0
 },
@@ -116,8 +116,8 @@
 "fg3a_rate":90,
 "fta_rate":55,
 "ast100":66,
-"tov100":37,
-"dreb100":15,
+"tov100":36,
+"dreb100":14,
 "oreb100":4,
 "blk100":12,
 "stl100":93
@@ -267,7 +267,7 @@
 "id":"4395724",
 "name":"Immanuel Quickley",
 "season":2026,
-"similarity":25,
+"similarity":26,
 "seasons":[
 {
 "season":2025,

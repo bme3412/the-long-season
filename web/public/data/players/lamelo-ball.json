@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T04:08:42.130899+00:00",
+"forecast_ts":"2027-01-01T06:39:36.149388+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__9d2b229db3__6a2507ece9",
-"team_run":"2027-01-01T0407Z__abfdca5b09__8d38fdd9d5"
+"run_id":"2027-01-01__578cc629c2__6a2507ece9",
+"team_run":"2027-01-01T0637Z__1b9f6d77ce__8d38fdd9d5"
 },
 "player":{
 "id":"4432816",
@@ -73,21 +73,21 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.5938,
+"p65":0.5853,
 "injury":null,
 "awards":{
-"mvp":0.0009,
+"mvp":0.0013,
 "all_nba":{
-"team_1":0.011,
-"team_2":0.0586,
-"team_3":0.0996,
-"any":0.1692
+"team_1":0.0114,
+"team_2":0.0595,
+"team_3":0.0943,
+"any":0.1652
 },
-"dpoy":0.0007,
+"dpoy":0.0013,
 "all_def":{
-"team_1":0.0207,
-"team_2":0.036,
-"any":0.0567
+"team_1":0.0215,
+"team_2":0.0393,
+"any":0.0608
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1778,
-"any":0.1778
+"team_1":0.1771,
+"any":0.1771
 },
 "mip":0.0001
 },
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":24,
+"ts":23,
 "usage100":94,
 "ft_pct":66,
 "fg3a_rate":70,
@@ -167,7 +167,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2019,
-"similarity":32,
+"similarity":33,
 "seasons":[
 {
 "season":2018,
@@ -199,7 +199,7 @@
 "id":"3907497",
 "name":"Dejounte Murray",
 "season":2024,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2023,
@@ -267,7 +267,7 @@
 "id":"6448",
 "name":"Brandon Knight",
 "season":2015,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2015,
