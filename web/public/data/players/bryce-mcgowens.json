@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T06:39:36.149388+00:00",
+"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__578cc629c2__6a2507ece9",
-"team_run":"2027-01-01T0637Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
+"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
 },
 "player":{
 "id":"4576086",
@@ -63,8 +63,8 @@
 1.5
 ],
 "proj_gp":[
-31,
-50,
+32,
+51,
 65
 ],
 "proj_ppg":6.2,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0001,
-"any":0.0001
+"team_1":0.0002,
+"any":0.0002
 },
 "mip":0.0
 },
@@ -187,7 +187,7 @@
 "id":"4592691",
 "name":"Jake LaRavia",
 "season":2026,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2025,
@@ -199,7 +199,7 @@
 },
 {
 "season":2027,
-"war":0.6
+"war":0.5
 }
 ]
 },
@@ -267,7 +267,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2023,
-"similarity":21,
+"similarity":20,
 "seasons":[
 {
 "season":2022,

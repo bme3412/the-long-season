@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T06:39:36.149388+00:00",
+"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__578cc629c2__6a2507ece9",
-"team_run":"2027-01-01T0637Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
+"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
 },
 "player":{
 "id":"4278585",
@@ -73,21 +73,21 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.4851,
+"p65":0.4739,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
 "team_1":0.0002,
-"team_2":0.0009,
-"team_3":0.0029,
-"any":0.004
+"team_2":0.0013,
+"team_3":0.0028,
+"any":0.0043
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0015,
-"team_2":0.0032,
-"any":0.0047
+"team_1":0.0023,
+"team_2":0.0033,
+"any":0.0056
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0101,
+"smoy":0.0118,
 "all_star":{
-"team_1":0.0155,
-"any":0.0155
+"team_1":0.0163,
+"any":0.0163
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":2.8,
 "team_drtg":114.5,
@@ -149,7 +149,7 @@
 "id":"4277869",
 "name":"Jose Alvarado",
 "season":2026,
-"similarity":64,
+"similarity":63,
 "seasons":[
 {
 "season":2025,
@@ -169,7 +169,7 @@
 "id":"3934673",
 "name":"Donte DiVincenzo",
 "season":2025,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2024,
@@ -225,7 +225,7 @@
 "id":"4004",
 "name":"Patty Mills",
 "season":2017,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2016,

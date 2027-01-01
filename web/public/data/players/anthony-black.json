@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T06:39:36.149388+00:00",
+"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__578cc629c2__6a2507ece9",
-"team_run":"2027-01-01T0637Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
+"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
 },
 "player":{
 "id":"4712849",
@@ -58,7 +58,7 @@
 "impact_season":0.2,
 "war":0.8,
 "proj_war":[
--0.3,
+-0.2,
 1.8,
 4.3
 ],
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.6733,
+"p65":0.6695,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0003,
-"team_2":0.0017,
-"team_3":0.0039,
-"any":0.0059
+"team_1":0.0001,
+"team_2":0.0013,
+"team_3":0.0035,
+"any":0.0049
 },
-"dpoy":0.0007,
+"dpoy":0.0003,
 "all_def":{
-"team_1":0.0397,
-"team_2":0.0657,
-"any":0.1054
+"team_1":0.0367,
+"team_2":0.0655,
+"any":0.1022
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0525,
+"smoy":0.051,
 "all_star":{
-"team_1":0.0247,
-"any":0.0247
+"team_1":0.0239,
+"any":0.0239
 },
-"mip":0.0003
+"mip":0.0002
 },
 "stocks100":3.8,
 "team_drtg":110.1,
@@ -149,7 +149,7 @@
 "id":"4432165",
 "name":"Jalen Suggs",
 "season":2023,
-"similarity":40,
+"similarity":39,
 "seasons":[
 {
 "season":2022,
@@ -181,7 +181,7 @@
 "id":"4433134",
 "name":"Scottie Barnes",
 "season":2025,
-"similarity":34,
+"similarity":33,
 "seasons":[
 {
 "season":2024,
@@ -205,7 +205,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2023,
-"similarity":33,
+"similarity":32,
 "seasons":[
 {
 "season":2022,
@@ -265,7 +265,7 @@
 "id":"4396991",
 "name":"Talen Horton-Tucker",
 "season":2021,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2020,

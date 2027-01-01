@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T06:39:36.149388+00:00",
+"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__578cc629c2__6a2507ece9",
-"team_run":"2027-01-01T0637Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
+"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
 },
 "player":{
 "id":"5041939",
@@ -73,24 +73,24 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8468,
+"p65":0.8489,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2027-01-01"
 },
 "awards":{
-"mvp":0.0382,
+"mvp":0.0409,
 "all_nba":{
-"team_1":0.4246,
-"team_2":0.3102,
-"team_3":0.0865,
-"any":0.8213
+"team_1":0.421,
+"team_2":0.313,
+"team_3":0.0857,
+"any":0.8197
 },
-"dpoy":0.001,
+"dpoy":0.0019,
 "all_def":{
-"team_1":0.177,
-"team_2":0.237,
-"any":0.414
+"team_1":0.1833,
+"team_2":0.2338,
+"any":0.4171
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.9683,
-"any":0.9683
+"team_1":0.9704,
+"any":0.9704
 },
-"mip":0.5331
+"mip":0.5311
 },
 "stocks100":4.4,
 "team_drtg":111.7,
@@ -140,7 +140,7 @@
 "id":"3945274",
 "name":"Luka Doncic",
 "season":2023,
-"similarity":15,
+"similarity":14,
 "seasons":[
 {
 "season":2022,
@@ -260,7 +260,7 @@
 "id":"6450",
 "name":"Kawhi Leonard",
 "season":2017,
-"similarity":4,
+"similarity":3,
 "seasons":[
 {
 "season":2016,

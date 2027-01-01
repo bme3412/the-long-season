@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T06:39:36.149388+00:00",
+"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__578cc629c2__6a2507ece9",
-"team_run":"2027-01-01T0637Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
+"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
 },
 "player":{
 "id":"4432446",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 47,
-64,
+65,
 75
 ],
 "proj_ppg":5.0,
@@ -155,7 +155,7 @@
 "id":"4397136",
 "name":"Saddiq Bey",
 "season":2024,
-"similarity":60,
+"similarity":59,
 "seasons":[
 {
 "season":2023,
@@ -179,7 +179,7 @@
 "id":"3032978",
 "name":"Dario Saric",
 "season":2019,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2018,
@@ -235,7 +235,7 @@
 "id":"3907823",
 "name":"Terance Mann",
 "season":2022,
-"similarity":44,
+"similarity":43,
 "seasons":[
 {
 "season":2021,
@@ -291,7 +291,7 @@
 "id":"4432813",
 "name":"Jeremiah Robinson-Earl",
 "season":2025,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2024,

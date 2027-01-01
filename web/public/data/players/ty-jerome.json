@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T06:39:36.149388+00:00",
+"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__578cc629c2__6a2507ece9",
-"team_run":"2027-01-01T0637Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
+"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
 },
 "player":{
 "id":"4065733",
@@ -59,8 +59,8 @@
 "war":1.7,
 "proj_war":[
 2.0,
-4.2,
-7.0
+4.3,
+7.1
 ],
 "proj_gp":[
 32,
@@ -73,24 +73,24 @@
 "max_gp":66,
 "can_miss":1,
 "ineligible_65":false,
-"p65":0.0717,
+"p65":0.0712,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-05"
 },
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0004,
-"team_2":0.0019,
-"team_3":0.0035,
-"any":0.0058
+"team_1":0.0002,
+"team_2":0.0028,
+"team_3":0.0043,
+"any":0.0073
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0007,
-"team_2":0.0007,
-"any":0.0014
+"team_1":0.0006,
+"team_2":0.0018,
+"any":0.0024
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.056,
-"any":0.056
+"team_1":0.0552,
+"any":0.0552
 },
 "mip":0.0
 },
@@ -176,7 +176,7 @@
 "id":"3983",
 "name":"Tyreke Evans",
 "season":2018,
-"similarity":52,
+"similarity":51,
 "seasons":[
 {
 "season":2017,
@@ -244,7 +244,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2020,
-"similarity":43,
+"similarity":42,
 "seasons":[
 {
 "season":2019,
@@ -276,7 +276,7 @@
 "id":"3907497",
 "name":"Dejounte Murray",
 "season":2024,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2023,
@@ -304,7 +304,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2021,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2020,

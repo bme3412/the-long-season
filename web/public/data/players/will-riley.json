@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T06:39:36.149388+00:00",
+"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__578cc629c2__6a2507ece9",
-"team_run":"2027-01-01T0637Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
+"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
 },
 "player":{
 "id":"5144126",
@@ -60,11 +60,11 @@
 "proj_war":[
 -2.2,
 -0.4,
-1.2
+1.1
 ],
 "proj_gp":[
-48,
-66,
+49,
+67,
 77
 ],
 "proj_ppg":6.7,
@@ -76,7 +76,7 @@
 "p65":0.0,
 "injury":{
 "status":"Day-To-Day",
-"return_date":"2027-01-01"
+"return_date":"2027-01-03"
 },
 "awards":{
 "mvp":0.0,
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0006,
-"any":0.0006
+"team_1":0.0003,
+"any":0.0003
 },
 "mip":0.0
 },
@@ -140,7 +140,7 @@
 "id":"4431671",
 "name":"Jaden McDaniels",
 "season":2023,
-"similarity":55,
+"similarity":54,
 "seasons":[
 {
 "season":2022,
@@ -200,7 +200,7 @@
 "id":"4433137",
 "name":"Ziaire Williams",
 "season":2022,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2022,
@@ -228,7 +228,7 @@
 "id":"4431767",
 "name":"Christian Braun",
 "season":2023,
-"similarity":50,
+"similarity":49,
 "seasons":[
 {
 "season":2023,
@@ -280,7 +280,7 @@
 "id":"5112087",
 "name":"Jaylen Wells",
 "season":2026,
-"similarity":46,
+"similarity":45,
 "seasons":[
 {
 "season":2025,

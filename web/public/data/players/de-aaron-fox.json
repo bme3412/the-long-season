@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T06:39:36.149388+00:00",
+"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__578cc629c2__6a2507ece9",
-"team_run":"2027-01-01T0637Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
+"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
 },
 "player":{
 "id":"4066259",
@@ -60,7 +60,7 @@
 "proj_war":[
 0.4,
 2.0,
-4.5
+4.4
 ],
 "proj_gp":[
 34,
@@ -73,7 +73,7 @@
 "max_gp":68,
 "can_miss":3,
 "ineligible_65":false,
-"p65":0.068,
+"p65":0.0664,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-06"
@@ -81,16 +81,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
-"team_2":0.0006,
-"team_3":0.0024,
-"any":0.003
+"team_1":0.0001,
+"team_2":0.0009,
+"team_3":0.0019,
+"any":0.0029
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0012,
-"team_2":0.0036,
-"any":0.0048
+"team_1":0.0015,
+"team_2":0.0035,
+"any":0.005
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0283,
-"any":0.0283
+"team_1":0.0277,
+"any":0.0277
 },
 "mip":0.0
 },
@@ -224,7 +224,7 @@
 "id":"3231",
 "name":"Ramon Sessions",
 "season":2016,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2015,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T06:39:36.149388+00:00",
+"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__578cc629c2__6a2507ece9",
-"team_run":"2027-01-01T0637Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
+"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
 },
 "player":{
 "id":"6583",
@@ -60,7 +60,7 @@
 "proj_war":[
 3.6,
 6.4,
-9.7
+9.6
 ],
 "proj_gp":[
 40,
@@ -73,24 +73,21 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.475,
-"injury":{
-"status":"Day-To-Day",
-"return_date":"2027-01-02"
-},
+"p65":0.4719,
+"injury":null,
 "awards":{
-"mvp":0.001,
+"mvp":0.0006,
 "all_nba":{
-"team_1":0.0138,
-"team_2":0.0577,
-"team_3":0.0903,
-"any":0.1618
+"team_1":0.0136,
+"team_2":0.0542,
+"team_3":0.0908,
+"any":0.1586
 },
-"dpoy":0.0005,
+"dpoy":0.0002,
 "all_def":{
-"team_1":0.0553,
-"team_2":0.0896,
-"any":0.1449
+"team_1":0.055,
+"team_2":0.0872,
+"any":0.1422
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.3349,
-"any":0.3349
+"team_1":0.3317,
+"any":0.3317
 },
-"mip":0.0106
+"mip":0.0092
 },
 "stocks100":3.8,
 "team_drtg":115.0,
@@ -238,7 +235,7 @@
 "id":"1977",
 "name":"Chris Bosh",
 "season":2016,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2015,
@@ -254,7 +251,7 @@
 "id":"3206",
 "name":"Marc Gasol",
 "season":2015,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2015,

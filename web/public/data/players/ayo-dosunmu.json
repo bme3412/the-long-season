@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T06:39:36.149388+00:00",
+"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__578cc629c2__6a2507ece9",
-"team_run":"2027-01-01T0637Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
+"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
 },
 "player":{
 "id":"4397002",
@@ -59,7 +59,7 @@
 "war":1.7,
 "proj_war":[
 1.4,
-3.7,
+3.6,
 6.4
 ],
 "proj_gp":[
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8883,
+"p65":0.8899,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0004,
 "all_nba":{
-"team_1":0.0051,
-"team_2":0.0271,
-"team_3":0.0689,
-"any":0.1011
+"team_1":0.0052,
+"team_2":0.0291,
+"team_3":0.0672,
+"any":0.1015
 },
-"dpoy":0.0017,
+"dpoy":0.0012,
 "all_def":{
-"team_1":0.0573,
-"team_2":0.1025,
-"any":0.1598
+"team_1":0.052,
+"team_2":0.1008,
+"any":0.1528
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2012,
-"any":0.2012
+"team_1":0.196,
+"any":0.196
 },
-"mip":0.0041
+"mip":0.0031
 },
 "stocks100":2.6,
 "team_drtg":106.8,
@@ -221,7 +221,7 @@
 "id":"6637",
 "name":"Kent Bazemore",
 "season":2016,
-"similarity":55,
+"similarity":54,
 "seasons":[
 {
 "season":2015,
@@ -253,7 +253,7 @@
 "id":"3056247",
 "name":"Kendrick Nunn",
 "season":2021,
-"similarity":55,
+"similarity":54,
 "seasons":[
 {
 "season":2020,
