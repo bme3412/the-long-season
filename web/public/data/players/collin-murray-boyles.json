@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
+"forecast_ts":"2027-01-01T04:08:42.130899+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__4e01151d04__6a2507ece9",
-"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
+"run_id":"2027-01-01__9d2b229db3__6a2507ece9",
+"team_run":"2027-01-01T0407Z__abfdca5b09__8d38fdd9d5"
 },
 "player":{
 "id":"5093267",
@@ -60,7 +60,7 @@
 "proj_war":[
 0.3,
 2.1,
-4.4
+4.5
 ],
 "proj_gp":[
 48,
@@ -73,21 +73,21 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.1345,
+"p65":0.1454,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0003,
+"team_2":0.0002,
 "team_3":0.0001,
-"any":0.0004
+"any":0.0003
 },
-"dpoy":0.0001,
+"dpoy":0.0004,
 "all_def":{
-"team_1":0.014,
-"team_2":0.0211,
-"any":0.0351
+"team_1":0.0163,
+"team_2":0.0217,
+"any":0.038
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0073,
-"any":0.0073
+"team_1":0.0063,
+"any":0.0063
 },
 "mip":0.0001
 },
@@ -110,9 +110,9 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":51,
+"ts":50,
 "usage100":64,
-"ft_pct":53,
+"ft_pct":54,
 "fg3a_rate":15,
 "fta_rate":84,
 "ast100":48,
@@ -137,7 +137,7 @@
 "id":"4684742",
 "name":"Ausar Thompson",
 "season":2025,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2024,
@@ -161,7 +161,7 @@
 "id":"4684740",
 "name":"Amen Thompson",
 "season":2024,
-"similarity":20,
+"similarity":21,
 "seasons":[
 {
 "season":2024,
@@ -185,7 +185,7 @@
 "id":"2991280",
 "name":"Nerlens Noel",
 "season":2016,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2015,
@@ -217,7 +217,7 @@
 "id":"2993874",
 "name":"Kyle Anderson",
 "season":2018,
-"similarity":10,
+"similarity":11,
 "seasons":[
 {
 "season":2017,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
+"forecast_ts":"2027-01-01T04:08:42.130899+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__4e01151d04__6a2507ece9",
-"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
+"run_id":"2027-01-01__9d2b229db3__6a2507ece9",
+"team_run":"2027-01-01T0407Z__abfdca5b09__8d38fdd9d5"
 },
 "player":{
 "id":"4066328",
@@ -60,34 +60,34 @@
 "proj_war":[
 2.0,
 4.0,
-6.5
+6.6
 ],
 "proj_gp":[
-52,
+51,
 71,
 78
 ],
-"proj_ppg":13.2,
+"proj_ppg":13.1,
 "min":874,
 "games_left":48,
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.6501,
+"p65":0.652,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0004,
-"team_2":0.0027,
-"team_3":0.0077,
-"any":0.0108
+"team_1":0.0002,
+"team_2":0.0025,
+"team_3":0.0085,
+"any":0.0112
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0041,
-"team_2":0.0077,
-"any":0.0118
+"team_1":0.0045,
+"team_2":0.0072,
+"any":0.0117
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.028,
-"any":0.028
+"team_1":0.0265,
+"any":0.0265
 },
-"mip":0.0002
+"mip":0.0001
 },
 "stocks100":3.2,
 "team_drtg":116.1,
@@ -112,13 +112,13 @@
 "percentiles":{
 "ts":98,
 "usage100":34,
-"ft_pct":23,
+"ft_pct":24,
 "fg3a_rate":6,
 "fta_rate":95,
 "ast100":27,
-"tov100":23,
+"tov100":25,
 "dreb100":88,
-"oreb100":88,
+"oreb100":87,
 "blk100":88,
 "stl100":23
 },
@@ -185,7 +185,7 @@
 "id":"4278049",
 "name":"Daniel Gafford",
 "season":2026,
-"similarity":51,
+"similarity":52,
 "seasons":[
 {
 "season":2025,
@@ -205,7 +205,7 @@
 "id":"3906665",
 "name":"Brandon Clarke",
 "season":2023,
-"similarity":51,
+"similarity":52,
 "seasons":[
 {
 "season":2022,
@@ -233,7 +233,7 @@
 "id":"2991055",
 "name":"Montrezl Harrell",
 "season":2022,
-"similarity":45,
+"similarity":46,
 "seasons":[
 {
 "season":2021,
@@ -253,7 +253,7 @@
 "id":"3064559",
 "name":"Damian Jones",
 "season":2022,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2021,

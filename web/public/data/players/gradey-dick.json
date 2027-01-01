@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
+"forecast_ts":"2027-01-01T04:08:42.130899+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__4e01151d04__6a2507ece9",
-"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
+"run_id":"2027-01-01__9d2b229db3__6a2507ece9",
+"team_run":"2027-01-01T0407Z__abfdca5b09__8d38fdd9d5"
 },
 "player":{
 "id":"5106258",
@@ -63,8 +63,8 @@
 0.9
 ],
 "proj_gp":[
-37,
-56,
+36,
+57,
 72
 ],
 "proj_ppg":6.4,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0,
-"any":0.0
+"team_1":0.0001,
+"any":0.0001
 },
 "mip":0.0
 },
@@ -110,16 +110,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":42,
+"ts":41,
 "usage100":40,
-"ft_pct":27,
+"ft_pct":28,
 "fg3a_rate":27,
-"fta_rate":46,
+"fta_rate":45,
 "ast100":21,
-"tov100":36,
-"dreb100":48,
+"tov100":37,
+"dreb100":49,
 "oreb100":79,
-"blk100":11,
+"blk100":12,
 "stl100":58
 },
 "team_name":"Clippers",
@@ -149,7 +149,7 @@
 "id":"4431736",
 "name":"Toumani Camara",
 "season":2024,
-"similarity":68,
+"similarity":69,
 "seasons":[
 {
 "season":2024,
@@ -173,7 +173,7 @@
 "id":"4432848",
 "name":"Jaime Jaquez Jr.",
 "season":2024,
-"similarity":66,
+"similarity":67,
 "seasons":[
 {
 "season":2024,
@@ -197,7 +197,7 @@
 "id":"4066405",
 "name":"Lamar Stevens",
 "season":2022,
-"similarity":63,
+"similarity":64,
 "seasons":[
 {
 "season":2021,
@@ -257,7 +257,7 @@
 "id":"4066731",
 "name":"Jalen McDaniels",
 "season":2023,
-"similarity":54,
+"similarity":55,
 "seasons":[
 {
 "season":2022,
@@ -281,7 +281,7 @@
 "id":"4592402",
 "name":"Chris Duarte",
 "season":2022,
-"similarity":54,
+"similarity":55,
 "seasons":[
 {
 "season":2022,

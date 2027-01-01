@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
+"forecast_ts":"2027-01-01T04:08:42.130899+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__4e01151d04__6a2507ece9",
-"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
+"run_id":"2027-01-01__9d2b229db3__6a2507ece9",
+"team_run":"2027-01-01T0407Z__abfdca5b09__8d38fdd9d5"
 },
 "player":{
 "id":"4871144",
@@ -60,7 +60,7 @@
 "proj_war":[
 3.7,
 6.3,
-9.4
+9.3
 ],
 "proj_gp":[
 51,
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.6697,
+"p65":0.6749,
 "injury":null,
 "awards":{
-"mvp":0.0066,
+"mvp":0.0051,
 "all_nba":{
-"team_1":0.0745,
+"team_1":0.0649,
 "team_2":0.21,
-"team_3":0.1925,
-"any":0.477
+"team_3":0.1882,
+"any":0.4631
 },
-"dpoy":0.0003,
+"dpoy":0.0005,
 "all_def":{
-"team_1":0.0178,
-"team_2":0.0344,
-"any":0.0522
+"team_1":0.0162,
+"team_2":0.0327,
+"any":0.0489
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.7196,
-"any":0.7196
+"team_1":0.7124,
+"any":0.7124
 },
-"mip":0.0203
+"mip":0.0154
 },
 "stocks100":2.4,
 "team_drtg":110.8,
@@ -117,9 +117,9 @@
 "fta_rate":84,
 "ast100":94,
 "tov100":89,
-"dreb100":83,
+"dreb100":82,
 "oreb100":86,
-"blk100":66,
+"blk100":65,
 "stl100":29
 },
 "team_name":"Rockets",
@@ -193,7 +193,7 @@
 "id":"4701230",
 "name":"Jalen Johnson",
 "season":2026,
-"similarity":26,
+"similarity":27,
 "seasons":[
 {
 "season":2025,
@@ -213,7 +213,7 @@
 "id":"3155942",
 "name":"Domantas Sabonis",
 "season":2023,
-"similarity":26,
+"similarity":27,
 "seasons":[
 {
 "season":2022,
@@ -245,7 +245,7 @@
 "id":"3032977",
 "name":"Giannis Antetokounmpo",
 "season":2018,
-"similarity":22,
+"similarity":23,
 "seasons":[
 {
 "season":2017,
@@ -277,7 +277,7 @@
 "id":"4066261",
 "name":"Bam Adebayo",
 "season":2021,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2020,

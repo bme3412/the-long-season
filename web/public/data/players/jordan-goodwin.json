@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
+"forecast_ts":"2027-01-01T04:08:42.130899+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__4e01151d04__6a2507ece9",
-"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
+"run_id":"2027-01-01__9d2b229db3__6a2507ece9",
+"team_run":"2027-01-01T0407Z__abfdca5b09__8d38fdd9d5"
 },
 "player":{
 "id":"4278402",
@@ -59,15 +59,15 @@
 "war":1.7,
 "proj_war":[
 2.0,
-3.9,
+3.8,
 6.2
 ],
 "proj_gp":[
-50,
-70,
+51,
+69,
 78
 ],
-"proj_ppg":8.0,
+"proj_ppg":8.1,
 "min":631,
 "games_left":49,
 "max_gp":71,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0077,
-"any":0.0077
+"team_1":0.0094,
+"any":0.0094
 },
 "mip":0.0
 },
@@ -110,14 +110,14 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":19,
+"ts":18,
 "usage100":28,
 "ft_pct":40,
-"fg3a_rate":84,
+"fg3a_rate":85,
 "fta_rate":8,
-"ast100":67,
+"ast100":66,
 "tov100":9,
-"dreb100":58,
+"dreb100":57,
 "oreb100":81,
 "blk100":30,
 "stl100":93
@@ -161,7 +161,7 @@
 "id":"3964",
 "name":"Patrick Beverley",
 "season":2017,
-"similarity":34,
+"similarity":35,
 "seasons":[
 {
 "season":2016,
@@ -193,7 +193,7 @@
 "id":"4066436",
 "name":"De'Anthony Melton",
 "season":2024,
-"similarity":26,
+"similarity":27,
 "seasons":[
 {
 "season":2023,
@@ -221,7 +221,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2022,
-"similarity":25,
+"similarity":26,
 "seasons":[
 {
 "season":2021,
@@ -249,7 +249,7 @@
 "id":"4277869",
 "name":"Jose Alvarado",
 "season":2024,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2023,
@@ -277,7 +277,7 @@
 "id":"2991230",
 "name":"Fred VanVleet",
 "season":2025,
-"similarity":20,
+"similarity":21,
 "seasons":[
 {
 "season":2024,
@@ -297,7 +297,7 @@
 "id":"2426",
 "name":"Trevor Ariza",
 "season":2017,
-"similarity":19,
+"similarity":20,
 "seasons":[
 {
 "season":2016,

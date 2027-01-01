@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
+"forecast_ts":"2027-01-01T04:08:42.130899+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__4e01151d04__6a2507ece9",
-"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
+"run_id":"2027-01-01__9d2b229db3__6a2507ece9",
+"team_run":"2027-01-01T0407Z__abfdca5b09__8d38fdd9d5"
 },
 "player":{
 "id":"3134908",
@@ -58,7 +58,7 @@
 "impact_season":-1.2,
 "war":0.6,
 "proj_war":[
--0.5,
+-0.6,
 1.4,
 3.7
 ],
@@ -67,13 +67,13 @@
 68,
 77
 ],
-"proj_ppg":10.9,
+"proj_ppg":11.0,
 "min":731,
 "games_left":49,
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.0874,
+"p65":0.081,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2027-01-01"
@@ -81,16 +81,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0,
-"team_3":0.0,
-"any":0.0001
+"team_1":0.0,
+"team_2":0.0001,
+"team_3":0.0002,
+"any":0.0003
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0013,
-"team_2":0.0023,
-"any":0.0036
+"team_1":0.0012,
+"team_2":0.0014,
+"any":0.0026
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0044,
-"any":0.0044
+"team_1":0.006,
+"any":0.006
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":3.5,
 "team_drtg":112.3,
@@ -114,12 +114,12 @@
 "returning":true,
 "percentiles":{
 "ts":78,
-"usage100":39,
+"usage100":40,
 "ft_pct":16,
 "fg3a_rate":0,
-"fta_rate":57,
+"fta_rate":56,
 "ast100":29,
-"tov100":45,
+"tov100":46,
 "dreb100":84,
 "oreb100":89,
 "blk100":84,
@@ -194,7 +194,7 @@
 "id":"3986",
 "name":"Taj Gibson",
 "season":2019,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2018,
@@ -226,7 +226,7 @@
 "id":"2758",
 "name":"Marcin Gortat",
 "season":2016,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2015,
@@ -278,7 +278,7 @@
 "id":"2772",
 "name":"David Lee",
 "season":2017,
-"similarity":30,
+"similarity":31,
 "seasons":[
 {
 "season":2016,
@@ -294,7 +294,7 @@
 "id":"2579258",
 "name":"Cody Zeller",
 "season":2021,
-"similarity":27,
+"similarity":28,
 "seasons":[
 {
 "season":2020,
@@ -322,7 +322,7 @@
 "id":"3102529",
 "name":"Clint Capela",
 "season":2025,
-"similarity":27,
+"similarity":28,
 "seasons":[
 {
 "season":2024,

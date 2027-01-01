@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
+"forecast_ts":"2027-01-01T04:08:42.130899+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__4e01151d04__6a2507ece9",
-"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
+"run_id":"2027-01-01__9d2b229db3__6a2507ece9",
+"team_run":"2027-01-01T0407Z__abfdca5b09__8d38fdd9d5"
 },
 "player":{
 "id":"4278039",
@@ -60,34 +60,34 @@
 "proj_war":[
 1.7,
 4.1,
-6.8
+6.9
 ],
 "proj_gp":[
 63,
 78,
 82
 ],
-"proj_ppg":20.9,
+"proj_ppg":21.0,
 "min":1048,
 "games_left":49,
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8774,
+"p65":0.8812,
 "injury":null,
 "awards":{
 "mvp":0.0004,
 "all_nba":{
-"team_1":0.0105,
-"team_2":0.0582,
-"team_3":0.1173,
-"any":0.186
+"team_1":0.0119,
+"team_2":0.0588,
+"team_3":0.1163,
+"any":0.187
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0218,
-"team_2":0.039,
-"any":0.0608
+"team_1":0.0214,
+"team_2":0.0402,
+"any":0.0616
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2659,
-"any":0.2659
+"team_1":0.2646,
+"any":0.2646
 },
-"mip":0.0021
+"mip":0.002
 },
 "stocks100":2.5,
 "team_drtg":109.4,
@@ -114,9 +114,9 @@
 "usage100":90,
 "ft_pct":89,
 "fg3a_rate":70,
-"fta_rate":62,
+"fta_rate":61,
 "ast100":54,
-"tov100":45,
+"tov100":46,
 "dreb100":10,
 "oreb100":31,
 "blk100":57,
@@ -173,7 +173,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2020,
-"similarity":56,
+"similarity":57,
 "seasons":[
 {
 "season":2019,
@@ -205,7 +205,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2020,
-"similarity":56,
+"similarity":57,
 "seasons":[
 {
 "season":2019,
@@ -289,7 +289,7 @@
 "id":"3147657",
 "name":"Mikal Bridges",
 "season":2024,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2023,
@@ -317,7 +317,7 @@
 "id":"2778",
 "name":"CJ Miles",
 "season":2016,
-"similarity":46,
+"similarity":47,
 "seasons":[
 {
 "season":2015,

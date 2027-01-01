@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
+"forecast_ts":"2027-01-01T04:08:42.130899+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__4e01151d04__6a2507ece9",
-"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
+"run_id":"2027-01-01__9d2b229db3__6a2507ece9",
+"team_run":"2027-01-01T0407Z__abfdca5b09__8d38fdd9d5"
 },
 "player":{
 "id":"5105623",
@@ -63,17 +63,17 @@
 6.5
 ],
 "proj_gp":[
-62,
+63,
 78,
 82
 ],
-"proj_ppg":13.7,
+"proj_ppg":13.6,
 "min":851,
 "games_left":47,
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.0197,
+"p65":0.0232,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -85,9 +85,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0003,
-"team_2":0.0003,
-"any":0.0006
+"team_1":0.0001,
+"team_2":0.0001,
+"any":0.0002
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0024,
+"smoy":0.0022,
 "all_star":{
-"team_1":0.0094,
-"any":0.0094
+"team_1":0.0085,
+"any":0.0085
 },
 "mip":0.0001
 },
@@ -116,11 +116,11 @@
 "fg3a_rate":26,
 "fta_rate":34,
 "ast100":23,
-"tov100":45,
+"tov100":46,
 "dreb100":95,
 "oreb100":92,
 "blk100":91,
-"stl100":44
+"stl100":43
 },
 "team_name":"Bucks",
 "team_color":"#00471B",
@@ -171,7 +171,7 @@
 "id":"4432158",
 "name":"Evan Mobley",
 "season":2023,
-"similarity":31,
+"similarity":32,
 "seasons":[
 {
 "season":2022,
@@ -203,7 +203,7 @@
 "id":"3102531",
 "name":"Kristaps Porzingis",
 "season":2017,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2016,
@@ -231,7 +231,7 @@
 "id":"5160992",
 "name":"Alex Sarr",
 "season":2026,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2025,
@@ -251,7 +251,7 @@
 "id":"4277919",
 "name":"Mo Bamba",
 "season":2022,
-"similarity":27,
+"similarity":28,
 "seasons":[
 {
 "season":2021,
@@ -283,7 +283,7 @@
 "id":"4396971",
 "name":"Naz Reid",
 "season":2022,
-"similarity":27,
+"similarity":28,
 "seasons":[
 {
 "season":2021,

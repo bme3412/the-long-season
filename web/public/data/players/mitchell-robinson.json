@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
+"forecast_ts":"2027-01-01T04:08:42.130899+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__4e01151d04__6a2507ece9",
-"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
+"run_id":"2027-01-01__9d2b229db3__6a2507ece9",
+"team_run":"2027-01-01T0407Z__abfdca5b09__8d38fdd9d5"
 },
 "player":{
 "id":"4351852",
@@ -74,7 +74,10 @@
 "can_miss":-3,
 "ineligible_65":true,
 "p65":0.0,
-"injury":null,
+"injury":{
+"status":"Day-To-Day",
+"return_date":"2027-01-01"
+},
 "awards":{
 "mvp":0.0,
 "all_nba":{
@@ -97,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0039,
-"any":0.0039
+"team_1":0.0046,
+"any":0.0046
 },
 "mip":0.0
 },
@@ -111,7 +114,7 @@
 "returning":true,
 "percentiles":{
 "ts":87,
-"usage100":4,
+"usage100":5,
 "ft_pct":1,
 "fg3a_rate":0,
 "fta_rate":100,
@@ -239,7 +242,7 @@
 "id":"4259",
 "name":"Ed Davis",
 "season":2016,
-"similarity":4,
+"similarity":5,
 "seasons":[
 {
 "season":2015,
@@ -271,7 +274,7 @@
 "id":"3032976",
 "name":"Rudy Gobert",
 "season":2016,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2015,
@@ -303,7 +306,7 @@
 "id":"2488653",
 "name":"Mason Plumlee",
 "season":2015,
-"similarity":3,
+"similarity":4,
 "seasons":[
 {
 "season":2015,

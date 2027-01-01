@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
+"forecast_ts":"2027-01-01T04:08:42.130899+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__4e01151d04__6a2507ece9",
-"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
+"run_id":"2027-01-01__9d2b229db3__6a2507ece9",
+"team_run":"2027-01-01T0407Z__abfdca5b09__8d38fdd9d5"
 },
 "player":{
 "id":"4431678",
@@ -73,21 +73,21 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8721,
+"p65":0.8668,
 "injury":null,
 "awards":{
-"mvp":0.0113,
+"mvp":0.0118,
 "all_nba":{
-"team_1":0.2026,
-"team_2":0.3707,
-"team_3":0.1976,
-"any":0.7709
+"team_1":0.1976,
+"team_2":0.3724,
+"team_3":0.1965,
+"any":0.7665
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0229,
-"team_2":0.0408,
-"any":0.0637
+"team_1":0.0221,
+"team_2":0.0406,
+"any":0.0627
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.8554,
-"any":0.8554
+"team_1":0.8521,
+"any":0.8521
 },
 "mip":0.0001
 },
@@ -116,7 +116,7 @@
 "fg3a_rate":34,
 "fta_rate":86,
 "ast100":79,
-"tov100":42,
+"tov100":43,
 "dreb100":19,
 "oreb100":1,
 "blk100":57,
@@ -167,7 +167,7 @@
 "id":"6479",
 "name":"Kemba Walker",
 "season":2018,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2017,
@@ -199,7 +199,7 @@
 "id":"3934672",
 "name":"Jalen Brunson",
 "season":2023,
-"similarity":47,
+"similarity":48,
 "seasons":[
 {
 "season":2022,
@@ -231,7 +231,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2017,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2016,
@@ -263,7 +263,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2023,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2022,
@@ -323,7 +323,7 @@
 "id":"3908809",
 "name":"Donovan Mitchell",
 "season":2025,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2024,

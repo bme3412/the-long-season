@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
+"forecast_ts":"2027-01-01T04:08:42.130899+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__4e01151d04__6a2507ece9",
-"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
+"run_id":"2027-01-01__9d2b229db3__6a2507ece9",
+"team_run":"2027-01-01T0407Z__abfdca5b09__8d38fdd9d5"
 },
 "player":{
 "id":"5144126",
@@ -60,14 +60,14 @@
 "proj_war":[
 -2.2,
 -0.4,
-1.1
+1.2
 ],
 "proj_gp":[
-48,
-66,
+49,
+67,
 77
 ],
-"proj_ppg":6.6,
+"proj_ppg":6.7,
 "min":435,
 "games_left":48,
 "max_gp":61,
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0004,
-"any":0.0004
+"team_1":0.0002,
+"any":0.0002
 },
 "mip":0.0
 },
@@ -114,16 +114,16 @@
 "returning":true,
 "percentiles":{
 "ts":69,
-"usage100":21,
+"usage100":22,
 "ft_pct":17,
-"fg3a_rate":43,
-"fta_rate":41,
-"ast100":15,
+"fg3a_rate":44,
+"fta_rate":40,
+"ast100":14,
 "tov100":11,
 "dreb100":5,
 "oreb100":44,
 "blk100":42,
-"stl100":44
+"stl100":43
 },
 "team_name":"Wizards",
 "team_color":"#002B5C",
@@ -140,7 +140,7 @@
 "id":"4431671",
 "name":"Jaden McDaniels",
 "season":2023,
-"similarity":54,
+"similarity":55,
 "seasons":[
 {
 "season":2022,
@@ -172,7 +172,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2018,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2018,
@@ -200,7 +200,7 @@
 "id":"4433137",
 "name":"Ziaire Williams",
 "season":2022,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2022,
@@ -228,7 +228,7 @@
 "id":"4431767",
 "name":"Christian Braun",
 "season":2023,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2023,
@@ -248,7 +248,7 @@
 },
 {
 "season":2027,
-"war":0.9
+"war":1.0
 }
 ]
 },
@@ -256,7 +256,7 @@
 "id":"5105553",
 "name":"Julian Phillips",
 "season":2025,
-"similarity":47,
+"similarity":48,
 "seasons":[
 {
 "season":2024,
@@ -280,7 +280,7 @@
 "id":"5112087",
 "name":"Jaylen Wells",
 "season":2026,
-"similarity":45,
+"similarity":46,
 "seasons":[
 {
 "season":2025,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
+"forecast_ts":"2027-01-01T04:08:42.130899+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__4e01151d04__6a2507ece9",
-"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
+"run_id":"2027-01-01__9d2b229db3__6a2507ece9",
+"team_run":"2027-01-01T0407Z__abfdca5b09__8d38fdd9d5"
 },
 "player":{
 "id":"2995706",
@@ -58,12 +58,12 @@
 "impact_season":-1.7,
 "war":0.1,
 "proj_war":[
--0.8,
+-0.7,
 0.2,
-1.3
+1.2
 ],
 "proj_gp":[
-36,
+35,
 55,
 70
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0002,
-"any":0.0002
+"team_1":0.0003,
+"any":0.0003
 },
 "mip":0.0
 },
@@ -113,14 +113,14 @@
 "ts":20,
 "usage100":60,
 "ft_pct":17,
-"fg3a_rate":51,
+"fg3a_rate":52,
 "fta_rate":2,
 "ast100":46,
-"tov100":42,
+"tov100":43,
 "dreb100":91,
 "oreb100":77,
-"blk100":11,
-"stl100":16
+"blk100":12,
+"stl100":17
 },
 "team_name":"Cavaliers",
 "team_color":"#860038",
@@ -161,7 +161,7 @@
 "id":"6461",
 "name":"Markieff Morris",
 "season":2021,
-"similarity":46,
+"similarity":47,
 "seasons":[
 {
 "season":2020,
@@ -193,7 +193,7 @@
 "id":"2767",
 "name":"Ersan Ilyasova",
 "season":2019,
-"similarity":37,
+"similarity":38,
 "seasons":[
 {
 "season":2018,
@@ -217,7 +217,7 @@
 "id":"2327577",
 "name":"JaMychal Green",
 "season":2021,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2020,
@@ -241,7 +241,7 @@
 "id":"3005",
 "name":"Rudy Gay",
 "season":2020,
-"similarity":32,
+"similarity":33,
 "seasons":[
 {
 "season":2019,

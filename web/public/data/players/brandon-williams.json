@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
+"forecast_ts":"2027-01-01T04:08:42.130899+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__4e01151d04__6a2507ece9",
-"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
+"run_id":"2027-01-01__9d2b229db3__6a2507ece9",
+"team_run":"2027-01-01T0407Z__abfdca5b09__8d38fdd9d5"
 },
 "player":{
 "id":"4397040",
@@ -60,14 +60,14 @@
 "proj_war":[
 0.1,
 1.1,
-2.5
+2.6
 ],
 "proj_gp":[
-38,
+37,
 57,
 72
 ],
-"proj_ppg":10.4,
+"proj_ppg":10.5,
 "min":448,
 "games_left":48,
 "max_gp":56,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0019,
-"any":0.0019
+"team_1":0.0013,
+"any":0.0013
 },
 "mip":0.0
 },
@@ -120,7 +120,7 @@
 "dreb100":25,
 "oreb100":44,
 "blk100":62,
-"stl100":77
+"stl100":78
 },
 "team_name":"Warriors",
 "team_color":"#1D428A",
@@ -155,7 +155,7 @@
 "id":"4238",
 "name":"Eric Bledsoe",
 "season":2017,
-"similarity":43,
+"similarity":44,
 "seasons":[
 {
 "season":2016,
@@ -187,7 +187,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2017,
-"similarity":32,
+"similarity":33,
 "seasons":[
 {
 "season":2016,
@@ -219,7 +219,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2025,
-"similarity":26,
+"similarity":27,
 "seasons":[
 {
 "season":2024,
@@ -275,7 +275,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2017,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2016,
@@ -307,7 +307,7 @@
 "id":"3978",
 "name":"DeMar DeRozan",
 "season":2018,
-"similarity":20,
+"similarity":21,
 "seasons":[
 {
 "season":2017,

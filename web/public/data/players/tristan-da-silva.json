@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
+"forecast_ts":"2027-01-01T04:08:42.130899+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__4e01151d04__6a2507ece9",
-"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
+"run_id":"2027-01-01__9d2b229db3__6a2507ece9",
+"team_run":"2027-01-01T0407Z__abfdca5b09__8d38fdd9d5"
 },
 "player":{
 "id":"4702382",
@@ -58,9 +58,9 @@
 "impact_season":-0.1,
 "war":0.9,
 "proj_war":[
--0.2,
+-0.1,
 1.9,
-4.3
+4.4
 ],
 "proj_gp":[
 53,
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.7409,
+"p65":0.7479,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0004,
-"team_2":0.0014,
-"team_3":0.0046,
-"any":0.0064
+"team_1":0.0,
+"team_2":0.001,
+"team_3":0.005,
+"any":0.006
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0034,
-"team_2":0.0057,
-"any":0.0091
+"team_1":0.0031,
+"team_2":0.0061,
+"any":0.0092
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0793,
+"smoy":0.0843,
 "all_star":{
-"team_1":0.0263,
-"any":0.0263
+"team_1":0.0307,
+"any":0.0307
 },
-"mip":0.0024
+"mip":0.002
 },
 "stocks100":1.2,
 "team_drtg":110.1,
@@ -110,16 +110,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":72,
+"ts":73,
 "usage100":48,
 "ft_pct":32,
 "fg3a_rate":93,
 "fta_rate":4,
-"ast100":15,
-"tov100":23,
+"ast100":14,
+"tov100":25,
 "dreb100":16,
-"oreb100":57,
-"blk100":11,
+"oreb100":58,
+"blk100":12,
 "stl100":8
 },
 "team_name":"Magic",
@@ -143,7 +143,7 @@
 "id":"3157465",
 "name":"Duncan Robinson",
 "season":2021,
-"similarity":72,
+"similarity":73,
 "seasons":[
 {
 "season":2020,
@@ -227,7 +227,7 @@
 "id":"3913174",
 "name":"Luke Kennard",
 "season":2021,
-"similarity":53,
+"similarity":54,
 "seasons":[
 {
 "season":2020,
@@ -259,7 +259,7 @@
 "id":"2528794",
 "name":"Joe Harris",
 "season":2018,
-"similarity":52,
+"similarity":53,
 "seasons":[
 {
 "season":2017,
@@ -291,7 +291,7 @@
 "id":"4897943",
 "name":"Dalton Knecht",
 "season":2025,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2025,

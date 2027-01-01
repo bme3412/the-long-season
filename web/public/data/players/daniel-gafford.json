@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
+"forecast_ts":"2027-01-01T04:08:42.130899+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__4e01151d04__6a2507ece9",
-"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
+"run_id":"2027-01-01__9d2b229db3__6a2507ece9",
+"team_run":"2027-01-01T0407Z__abfdca5b09__8d38fdd9d5"
 },
 "player":{
 "id":"4278049",
@@ -58,12 +58,12 @@
 "impact_season":0.8,
 "war":1.3,
 "proj_war":[
-1.0,
+0.9,
 3.2,
 5.9
 ],
 "proj_gp":[
-60,
+62,
 78,
 82
 ],
@@ -73,24 +73,24 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.2037,
+"p65":0.2088,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2027-01-01"
 },
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0004,
-"team_2":0.001,
-"team_3":0.0021,
-"any":0.0035
+"team_1":0.0,
+"team_2":0.0006,
+"team_3":0.0015,
+"any":0.0021
 },
-"dpoy":0.0003,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0106,
-"team_2":0.0144,
-"any":0.025
+"team_1":0.0089,
+"team_2":0.0133,
+"any":0.0222
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.031,
-"any":0.031
+"team_1":0.0298,
+"any":0.0298
 },
-"mip":0.0003
+"mip":0.0001
 },
 "stocks100":4.6,
 "team_drtg":111.7,
@@ -115,7 +115,7 @@
 "percentiles":{
 "ts":98,
 "usage100":27,
-"ft_pct":10,
+"ft_pct":11,
 "fg3a_rate":9,
 "fta_rate":91,
 "ast100":44,
@@ -176,7 +176,7 @@
 "id":"3064559",
 "name":"Damian Jones",
 "season":2022,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2021,
@@ -200,7 +200,7 @@
 "id":"2993370",
 "name":"Richaun Holmes",
 "season":2020,
-"similarity":32,
+"similarity":33,
 "seasons":[
 {
 "season":2019,
@@ -232,7 +232,7 @@
 "id":"3906665",
 "name":"Brandon Clarke",
 "season":2023,
-"similarity":26,
+"similarity":27,
 "seasons":[
 {
 "season":2022,
@@ -288,7 +288,7 @@
 "id":"4397424",
 "name":"Neemias Queta",
 "season":2026,
-"similarity":22,
+"similarity":23,
 "seasons":[
 {
 "season":2025,
@@ -308,7 +308,7 @@
 "id":"3134908",
 "name":"Jakob Poeltl",
 "season":2023,
-"similarity":22,
+"similarity":23,
 "seasons":[
 {
 "season":2022,

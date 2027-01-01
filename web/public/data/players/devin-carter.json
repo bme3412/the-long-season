@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
+"forecast_ts":"2027-01-01T04:08:42.130899+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__4e01151d04__6a2507ece9",
-"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
+"run_id":"2027-01-01__9d2b229db3__6a2507ece9",
+"team_run":"2027-01-01T0407Z__abfdca5b09__8d38fdd9d5"
 },
 "player":{
 "id":"4433188",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 4,
-18,
+17,
 41
 ],
 "proj_ppg":1.5,
@@ -122,7 +122,7 @@
 "dreb100":95,
 "oreb100":81,
 "blk100":0,
-"stl100":70
+"stl100":69
 },
 "team_name":"Celtics",
 "team_color":"#007A33",

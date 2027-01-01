@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
+"forecast_ts":"2027-01-01T04:08:42.130899+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__4e01151d04__6a2507ece9",
-"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
+"run_id":"2027-01-01__9d2b229db3__6a2507ece9",
+"team_run":"2027-01-01T0407Z__abfdca5b09__8d38fdd9d5"
 },
 "player":{
 "id":"4683689",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0036,
-"any":0.0036
+"team_1":0.0038,
+"any":0.0038
 },
 "mip":0.0
 },
@@ -111,14 +111,14 @@
 "returning":true,
 "percentiles":{
 "ts":74,
-"usage100":19,
+"usage100":18,
 "ft_pct":29,
-"fg3a_rate":78,
+"fg3a_rate":79,
 "fta_rate":15,
 "ast100":2,
-"tov100":4,
+"tov100":5,
 "dreb100":64,
-"oreb100":80,
+"oreb100":79,
 "blk100":30,
 "stl100":64
 },
@@ -149,7 +149,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2020,
-"similarity":52,
+"similarity":53,
 "seasons":[
 {
 "season":2020,
@@ -205,7 +205,7 @@
 "id":"4592479",
 "name":"Julian Champagnie",
 "season":2026,
-"similarity":47,
+"similarity":48,
 "seasons":[
 {
 "season":2025,
@@ -225,7 +225,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2020,
-"similarity":44,
+"similarity":45,
 "seasons":[
 {
 "season":2019,
@@ -257,7 +257,7 @@
 "id":"4594327",
 "name":"Keegan Murray",
 "season":2023,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2023,
@@ -277,7 +277,7 @@
 },
 {
 "season":2027,
-"war":-0.5
+"war":-0.6
 }
 ]
 },
@@ -285,7 +285,7 @@
 "id":"4432817",
 "name":"Johnny Juzang",
 "season":2025,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2024,

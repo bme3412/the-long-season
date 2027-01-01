@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
+"forecast_ts":"2027-01-01T04:08:42.130899+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__4e01151d04__6a2507ece9",
-"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
+"run_id":"2027-01-01__9d2b229db3__6a2507ece9",
+"team_run":"2027-01-01T0407Z__abfdca5b09__8d38fdd9d5"
 },
 "player":{
 "id":"4432185",
@@ -60,18 +60,18 @@
 "proj_war":[
 -1.6,
 -0.3,
-0.8
+0.9
 ],
 "proj_gp":[
-32,
+31,
 51,
-67
+66
 ],
 "proj_ppg":4.5,
 "min":355,
-"games_left":49,
-"max_gp":59,
-"can_miss":-6,
+"games_left":48,
+"max_gp":58,
+"can_miss":-7,
 "ineligible_65":true,
 "p65":0.0,
 "injury":null,
@@ -103,7 +103,7 @@
 "mip":0.0
 },
 "stocks100":2.2,
-"team_drtg":111.1,
+"team_drtg":111.2,
 "d_ppg":-0.9,
 "d_impact":-0.1,
 "bench_share":0.71,
@@ -112,7 +112,7 @@
 "percentiles":{
 "ts":0,
 "usage100":4,
-"ft_pct":7,
+"ft_pct":8,
 "fg3a_rate":50,
 "fta_rate":21,
 "ast100":2,
@@ -137,7 +137,7 @@
 "id":"2578185",
 "name":"Dorian Finney-Smith",
 "season":2017,
-"similarity":46,
+"similarity":47,
 "seasons":[
 {
 "season":2017,
@@ -165,7 +165,7 @@
 "id":"4594326",
 "name":"Kris Murray",
 "season":2025,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2024,
@@ -189,7 +189,7 @@
 "id":"2594816",
 "name":"P.J. Hairston",
 "season":2016,
-"similarity":28,
+"similarity":29,
 "seasons":[
 {
 "season":2015,
@@ -233,7 +233,7 @@
 "id":"4065670",
 "name":"Bruce Brown",
 "season":2019,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2019,
@@ -261,7 +261,7 @@
 "id":"3133626",
 "name":"Kenrich Williams",
 "season":2019,
-"similarity":16,
+"similarity":17,
 "seasons":[
 {
 "season":2019,
@@ -287,16 +287,6 @@
 }
 ],
 "game_log":[
-{
-"date":"2026-11-02",
-"opp":"CLE",
-"min":16.0,
-"pts":8.0,
-"reb":5.0,
-"ast":0.0,
-"pm":-1.0,
-"dnp":false
-},
 {
 "date":"2026-11-04",
 "opp":"CLE",
@@ -480,6 +470,16 @@
 {
 "date":"2026-12-29",
 "opp":"MIL",
+"min":0.0,
+"pts":0.0,
+"reb":0.0,
+"ast":0.0,
+"pm":0.0,
+"dnp":true
+},
+{
+"date":"2026-12-31",
+"opp":"MIA",
 "min":0.0,
 "pts":0.0,
 "reb":0.0,

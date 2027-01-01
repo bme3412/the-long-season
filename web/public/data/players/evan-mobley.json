@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
+"forecast_ts":"2027-01-01T04:08:42.130899+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__4e01151d04__6a2507ece9",
-"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
+"run_id":"2027-01-01__9d2b229db3__6a2507ece9",
+"team_run":"2027-01-01T0407Z__abfdca5b09__8d38fdd9d5"
 },
 "player":{
 "id":"4432158",
@@ -58,13 +58,13 @@
 "impact_season":2.1,
 "war":1.9,
 "proj_war":[
-2.2,
-4.6,
-7.6
+2.1,
+4.5,
+7.7
 ],
 "proj_gp":[
-39,
-61,
+36,
+60,
 70
 ],
 "proj_ppg":17.2,
@@ -73,21 +73,21 @@
 "max_gp":71,
 "can_miss":6,
 "ineligible_65":false,
-"p65":0.3378,
+"p65":0.3205,
 "injury":null,
 "awards":{
-"mvp":0.0004,
+"mvp":0.0003,
 "all_nba":{
-"team_1":0.0026,
-"team_2":0.0091,
-"team_3":0.0251,
-"any":0.0368
+"team_1":0.002,
+"team_2":0.0108,
+"team_3":0.0234,
+"any":0.0362
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0064,
-"team_2":0.0113,
-"any":0.0177
+"team_1":0.0065,
+"team_2":0.012,
+"any":0.0185
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0891,
-"any":0.0891
+"team_1":0.0867,
+"any":0.0867
 },
 "mip":0.0001
 },
@@ -113,12 +113,12 @@
 "ts":81,
 "usage100":57,
 "ft_pct":7,
-"fg3a_rate":26,
+"fg3a_rate":27,
 "fta_rate":81,
 "ast100":58,
-"tov100":23,
-"dreb100":83,
-"oreb100":73,
+"tov100":25,
+"dreb100":82,
+"oreb100":72,
 "blk100":76,
 "stl100":8
 },
@@ -161,7 +161,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2023,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2022,
@@ -193,7 +193,7 @@
 "id":"4277847",
 "name":"Wendell Carter Jr.",
 "season":2024,
-"similarity":48,
+"similarity":49,
 "seasons":[
 {
 "season":2023,
@@ -253,7 +253,7 @@
 "id":"4278355",
 "name":"Obi Toppin",
 "season":2022,
-"similarity":43,
+"similarity":44,
 "seasons":[
 {
 "season":2021,
@@ -285,7 +285,7 @@
 "id":"4431680",
 "name":"Onyeka Okongwu",
 "season":2025,
-"similarity":38,
+"similarity":39,
 "seasons":[
 {
 "season":2024,
@@ -309,7 +309,7 @@
 "id":"3058254",
 "name":"Christian Wood",
 "season":2022,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2021,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
+"forecast_ts":"2027-01-01T04:08:42.130899+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__4e01151d04__6a2507ece9",
-"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
+"run_id":"2027-01-01__9d2b229db3__6a2507ece9",
+"team_run":"2027-01-01T0407Z__abfdca5b09__8d38fdd9d5"
 },
 "player":{
 "id":"3134907",
@@ -59,7 +59,7 @@
 "war":-0.3,
 "proj_war":[
 -2.8,
--0.6,
+-0.7,
 1.1
 ],
 "proj_gp":[
@@ -73,7 +73,7 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.3124,
+"p65":0.3105,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-01"
@@ -83,14 +83,14 @@
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0,
-"any":0.0
+"team_3":0.0001,
+"any":0.0001
 },
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0003,
-"team_2":0.0005,
-"any":0.0008
+"team_2":0.0002,
+"any":0.0005
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0012,
-"any":0.0012
+"team_1":0.0011,
+"any":0.0011
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":2.0,
 "team_drtg":119.0,
@@ -113,11 +113,11 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":23,
+"ts":24,
 "usage100":67,
-"ft_pct":2,
+"ft_pct":3,
 "fg3a_rate":51,
-"fta_rate":53,
+"fta_rate":52,
 "ast100":48,
 "tov100":53,
 "dreb100":63,
@@ -220,7 +220,7 @@
 "id":"4249",
 "name":"Gordon Hayward",
 "season":2022,
-"similarity":53,
+"similarity":54,
 "seasons":[
 {
 "season":2021,
@@ -244,7 +244,7 @@
 "id":"3999",
 "name":"James Johnson",
 "season":2019,
-"similarity":53,
+"similarity":54,
 "seasons":[
 {
 "season":2018,
@@ -308,7 +308,7 @@
 "id":"6619",
 "name":"Terrence Ross",
 "season":2022,
-"similarity":52,
+"similarity":53,
 "seasons":[
 {
 "season":2021,
@@ -328,7 +328,7 @@
 "id":"4065732",
 "name":"De'Andre Hunter",
 "season":2026,
-"similarity":51,
+"similarity":52,
 "seasons":[
 {
 "season":2025,

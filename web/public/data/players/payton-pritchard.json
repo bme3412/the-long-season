@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
+"forecast_ts":"2027-01-01T04:08:42.130899+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__4e01151d04__6a2507ece9",
-"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
+"run_id":"2027-01-01__9d2b229db3__6a2507ece9",
+"team_run":"2027-01-01T0407Z__abfdca5b09__8d38fdd9d5"
 },
 "player":{
 "id":"4066354",
@@ -58,13 +58,13 @@
 "impact_season":1.8,
 "war":2.2,
 "proj_war":[
-2.8,
+2.7,
 5.0,
 7.8
 ],
 "proj_gp":[
 51,
-70,
+71,
 78
 ],
 "proj_ppg":15.2,
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6457,
+"p65":0.6522,
 "injury":null,
 "awards":{
-"mvp":0.0012,
+"mvp":0.001,
 "all_nba":{
-"team_1":0.0068,
-"team_2":0.0481,
-"team_3":0.0865,
-"any":0.1414
+"team_1":0.0067,
+"team_2":0.0452,
+"team_3":0.0953,
+"any":0.1472
 },
 "dpoy":0.0001,
 "all_def":{
-"team_1":0.0092,
-"team_2":0.0177,
-"any":0.0269
+"team_1":0.0083,
+"team_2":0.0182,
+"any":0.0265
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.2133,
+"smoy":0.2053,
 "all_star":{
-"team_1":0.1559,
-"any":0.1559
+"team_1":0.1555,
+"any":0.1555
 },
-"mip":0.0001
+"mip":0.0002
 },
 "stocks100":1.4,
 "team_drtg":105.1,
@@ -112,11 +112,11 @@
 "percentiles":{
 "ts":38,
 "usage100":72,
-"ft_pct":62,
+"ft_pct":63,
 "fg3a_rate":70,
 "fta_rate":20,
-"ast100":78,
-"tov100":45,
+"ast100":77,
+"tov100":46,
 "dreb100":7,
 "oreb100":37,
 "blk100":5,
@@ -199,7 +199,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2024,
-"similarity":61,
+"similarity":62,
 "seasons":[
 {
 "season":2023,
@@ -223,7 +223,7 @@
 "id":"4004",
 "name":"Patty Mills",
 "season":2017,
-"similarity":58,
+"similarity":59,
 "seasons":[
 {
 "season":2016,
@@ -307,7 +307,7 @@
 "id":"4351851",
 "name":"Anfernee Simons",
 "season":2025,
-"similarity":52,
+"similarity":53,
 "seasons":[
 {
 "season":2024,

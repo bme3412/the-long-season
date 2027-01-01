@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
+"forecast_ts":"2027-01-01T04:08:42.130899+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__4e01151d04__6a2507ece9",
-"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
+"run_id":"2027-01-01__9d2b229db3__6a2507ece9",
+"team_run":"2027-01-01T0407Z__abfdca5b09__8d38fdd9d5"
 },
 "player":{
 "id":"3136193",
@@ -59,11 +59,11 @@
 "war":2.0,
 "proj_war":[
 2.0,
-4.4,
-7.3
+4.5,
+7.4
 ],
 "proj_gp":[
-62,
+63,
 78,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8756,
+"p65":0.8835,
 "injury":null,
 "awards":{
-"mvp":0.0017,
+"mvp":0.0012,
 "all_nba":{
-"team_1":0.0589,
-"team_2":0.2017,
-"team_3":0.2355,
-"any":0.4961
+"team_1":0.0596,
+"team_2":0.2084,
+"team_3":0.2346,
+"any":0.5026
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0079,
-"team_2":0.0152,
-"any":0.0231
+"team_1":0.0076,
+"team_2":0.0144,
+"any":0.022
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.6974,
-"any":0.6974
+"team_1":0.7081,
+"any":0.7081
 },
-"mip":0.0059
+"mip":0.0062
 },
 "stocks100":1.7,
 "team_drtg":114.6,
@@ -110,16 +110,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":63,
+"ts":64,
 "usage100":96,
 "ft_pct":84,
-"fg3a_rate":27,
+"fg3a_rate":28,
 "fta_rate":88,
 "ast100":76,
 "tov100":76,
 "dreb100":7,
 "oreb100":10,
-"blk100":11,
+"blk100":12,
 "stl100":35
 },
 "team_name":"Suns",
@@ -197,7 +197,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2018,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2017,
@@ -229,7 +229,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2021,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2020,
@@ -293,7 +293,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2023,
-"similarity":43,
+"similarity":44,
 "seasons":[
 {
 "season":2022,
@@ -317,7 +317,7 @@
 },
 {
 "season":2027,
-"war":1.1
+"war":1.2
 }
 ]
 },
@@ -325,7 +325,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2026,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2025,
@@ -345,7 +345,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2017,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2016,

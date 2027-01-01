@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
+"forecast_ts":"2027-01-01T04:08:42.130899+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__4e01151d04__6a2507ece9",
-"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
+"run_id":"2027-01-01__9d2b229db3__6a2507ece9",
+"team_run":"2027-01-01T0407Z__abfdca5b09__8d38fdd9d5"
 },
 "player":{
 "id":"5106262",
@@ -59,12 +59,12 @@
 "war":0.3,
 "proj_war":[
 -0.9,
-0.6,
+0.7,
 2.5
 ],
 "proj_gp":[
 47,
-64,
+65,
 75
 ],
 "proj_ppg":7.1,
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.001,
+"roy":0.0008,
 "all_rookie":{
-"team_1":0.0292,
-"team_2":0.1097,
-"any":0.1389
+"team_1":0.0269,
+"team_2":0.1145,
+"any":0.1414
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0017,
-"any":0.0017
+"team_1":0.001,
+"any":0.001
 },
 "mip":0.0
 },
@@ -110,14 +110,14 @@
 "rookie":true,
 "returning":false,
 "percentiles":{
-"ts":45,
+"ts":44,
 "usage100":28,
 "ft_pct":9,
 "fg3a_rate":42,
-"fta_rate":70,
+"fta_rate":69,
 "ast100":29,
 "tov100":16,
-"dreb100":67,
+"dreb100":68,
 "oreb100":89,
 "blk100":76,
 "stl100":12
@@ -130,7 +130,7 @@
 "id":"4395652",
 "name":"Nassir Little",
 "season":2022,
-"similarity":71,
+"similarity":72,
 "seasons":[
 {
 "season":2021,
@@ -154,7 +154,7 @@
 "id":"4432810",
 "name":"Isaiah Stewart",
 "season":2023,
-"similarity":57,
+"similarity":58,
 "seasons":[
 {
 "season":2022,
@@ -186,7 +186,7 @@
 "id":"4278031",
 "name":"Oshae Brissett",
 "season":2022,
-"similarity":55,
+"similarity":56,
 "seasons":[
 {
 "season":2021,
@@ -214,7 +214,7 @@
 "id":"3078284",
 "name":"Noah Vonleh",
 "season":2019,
-"similarity":54,
+"similarity":55,
 "seasons":[
 {
 "season":2018,
@@ -262,7 +262,7 @@
 },
 {
 "season":2027,
-"war":0.9
+"war":1.0
 }
 ]
 },
@@ -270,7 +270,7 @@
 "id":"6591",
 "name":"Maurice Harkless",
 "season":2016,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2015,

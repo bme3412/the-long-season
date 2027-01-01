@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
+"forecast_ts":"2027-01-01T04:08:42.130899+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__4e01151d04__6a2507ece9",
-"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
+"run_id":"2027-01-01__9d2b229db3__6a2507ece9",
+"team_run":"2027-01-01T0407Z__abfdca5b09__8d38fdd9d5"
 },
 "player":{
 "id":"4701230",
@@ -63,34 +63,34 @@
 4.8
 ],
 "proj_gp":[
-36,
-57,
+34,
+56,
 66
 ],
-"proj_ppg":17.4,
+"proj_ppg":17.5,
 "min":694,
 "games_left":49,
 "max_gp":69,
 "can_miss":4,
 "ineligible_65":false,
-"p65":0.0697,
+"p65":0.0723,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-07"
 },
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0004,
-"team_2":0.0018,
-"team_3":0.0024,
-"any":0.0046
+"team_1":0.0005,
+"team_2":0.0014,
+"team_3":0.0025,
+"any":0.0044
 },
 "dpoy":0.0001,
 "all_def":{
-"team_1":0.0017,
-"team_2":0.0018,
-"any":0.0035
+"team_1":0.0009,
+"team_2":0.0019,
+"any":0.0028
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0429,
-"any":0.0429
+"team_1":0.0371,
+"any":0.0371
 },
 "mip":0.0
 },
@@ -113,17 +113,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":34,
+"ts":33,
 "usage100":86,
 "ft_pct":51,
-"fg3a_rate":17,
-"fta_rate":76,
+"fg3a_rate":18,
+"fta_rate":75,
 "ast100":88,
-"tov100":92,
+"tov100":93,
 "dreb100":92,
-"oreb100":60,
+"oreb100":61,
 "blk100":42,
-"stl100":16
+"stl100":17
 },
 "team_name":"Hawks",
 "team_color":"#C8102E",
@@ -188,7 +188,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2022,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2021,
@@ -252,7 +252,7 @@
 "id":"4432573",
 "name":"Paolo Banchero",
 "season":2026,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2025,
@@ -272,7 +272,7 @@
 "id":"3155942",
 "name":"Domantas Sabonis",
 "season":2021,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2020,
@@ -304,7 +304,7 @@
 "id":"3989",
 "name":"Blake Griffin",
 "season":2016,
-"similarity":28,
+"similarity":29,
 "seasons":[
 {
 "season":2015,

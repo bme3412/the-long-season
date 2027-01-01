@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
+"forecast_ts":"2027-01-01T04:08:42.130899+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__4e01151d04__6a2507ece9",
-"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
+"run_id":"2027-01-01__9d2b229db3__6a2507ece9",
+"team_run":"2027-01-01T0407Z__abfdca5b09__8d38fdd9d5"
 },
 "player":{
 "id":"5254165",
@@ -60,14 +60,14 @@
 "proj_war":[
 -1.7,
 0.3,
-2.2
+2.3
 ],
 "proj_gp":[
-61,
+62,
 77,
 81
 ],
-"proj_ppg":11.1,
+"proj_ppg":11.0,
 "min":697,
 "games_left":49,
 "max_gp":68,
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0035,
+"roy":0.0049,
 "all_rookie":{
-"team_1":0.139,
-"team_2":0.3376,
-"any":0.4766
+"team_1":0.1393,
+"team_2":0.3408,
+"any":0.4801
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0012,
-"any":0.0012
+"team_1":0.0013,
+"any":0.0013
 },
 "mip":0.0
 },
@@ -113,11 +113,11 @@
 "ts":18,
 "usage100":82,
 "ft_pct":83,
-"fg3a_rate":55,
+"fg3a_rate":56,
 "fta_rate":96,
 "ast100":64,
 "tov100":69,
-"dreb100":48,
+"dreb100":49,
 "oreb100":37,
 "blk100":5,
 "stl100":35
@@ -154,7 +154,7 @@
 },
 {
 "season":2027,
-"war":-0.7
+"war":-1.0
 }
 ]
 },
@@ -162,7 +162,7 @@
 "id":"4683634",
 "name":"Bennedict Mathurin",
 "season":2026,
-"similarity":26,
+"similarity":27,
 "seasons":[
 {
 "season":2025,
@@ -174,7 +174,7 @@
 },
 {
 "season":2027,
-"war":-0.3
+"war":-0.2
 }
 ]
 },
@@ -238,7 +238,7 @@
 "id":"4432573",
 "name":"Paolo Banchero",
 "season":2023,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2023,
@@ -266,7 +266,7 @@
 "id":"4845367",
 "name":"Stephon Castle",
 "season":2025,
-"similarity":20,
+"similarity":21,
 "seasons":[
 {
 "season":2025,

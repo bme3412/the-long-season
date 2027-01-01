@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
+"forecast_ts":"2027-01-01T04:08:42.130899+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__4e01151d04__6a2507ece9",
-"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
+"run_id":"2027-01-01__9d2b229db3__6a2507ece9",
+"team_run":"2027-01-01T0407Z__abfdca5b09__8d38fdd9d5"
 },
 "player":{
 "id":"5149115",
@@ -63,7 +63,7 @@
 2.5
 ],
 "proj_gp":[
-61,
+62,
 78,
 82
 ],
@@ -91,9 +91,9 @@
 },
 "roy":0.0018,
 "all_rookie":{
-"team_1":0.0746,
-"team_2":0.2272,
-"any":0.3018
+"team_1":0.0679,
+"team_2":0.2308,
+"any":0.2987
 },
 "smoy":0.0,
 "all_star":{
@@ -110,16 +110,16 @@
 "rookie":true,
 "returning":false,
 "percentiles":{
-"ts":13,
+"ts":12,
 "usage100":12,
 "ft_pct":44,
 "fg3a_rate":58,
-"fta_rate":48,
+"fta_rate":47,
 "ast100":2,
 "tov100":2,
-"dreb100":38,
+"dreb100":37,
 "oreb100":89,
-"blk100":50,
+"blk100":51,
 "stl100":64
 },
 "team_name":"Raptors",
@@ -162,7 +162,7 @@
 "id":"4395630",
 "name":"Devin Vassell",
 "season":2021,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2021,
@@ -190,7 +190,7 @@
 "id":"4683021",
 "name":"Deni Avdija",
 "season":2021,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2021,
@@ -218,7 +218,7 @@
 "id":"4432813",
 "name":"Jeremiah Robinson-Earl",
 "season":2022,
-"similarity":48,
+"similarity":49,
 "seasons":[
 {
 "season":2022,
@@ -246,7 +246,7 @@
 "id":"5211175",
 "name":"Zaccharie Risacher",
 "season":2026,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2025,
@@ -266,7 +266,7 @@
 "id":"4278508",
 "name":"Troy Brown Jr.",
 "season":2022,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2021,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
+"forecast_ts":"2027-01-01T04:08:42.130899+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__4e01151d04__6a2507ece9",
-"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
+"run_id":"2027-01-01__9d2b229db3__6a2507ece9",
+"team_run":"2027-01-01T0407Z__abfdca5b09__8d38fdd9d5"
 },
 "player":{
 "id":"4395630",
@@ -59,11 +59,11 @@
 "war":2.6,
 "proj_war":[
 3.0,
-5.2,
-7.8
+5.3,
+7.9
 ],
 "proj_gp":[
-54,
+53,
 71,
 78
 ],
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.7402,
+"p65":0.7364,
 "injury":null,
 "awards":{
-"mvp":0.0012,
+"mvp":0.0015,
 "all_nba":{
-"team_1":0.0055,
-"team_2":0.0311,
-"team_3":0.0687,
-"any":0.1053
+"team_1":0.0044,
+"team_2":0.0318,
+"team_3":0.0668,
+"any":0.103
 },
-"dpoy":0.0081,
+"dpoy":0.0086,
 "all_def":{
-"team_1":0.0935,
-"team_2":0.1384,
-"any":0.2319
+"team_1":0.089,
+"team_2":0.1375,
+"any":0.2265
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.162,
-"any":0.162
+"team_1":0.159,
+"any":0.159
 },
-"mip":0.0001
+"mip":0.0003
 },
 "stocks100":3.3,
 "team_drtg":104.9,
@@ -112,14 +112,14 @@
 "percentiles":{
 "ts":27,
 "usage100":33,
-"ft_pct":84,
-"fg3a_rate":60,
+"ft_pct":85,
+"fg3a_rate":61,
 "fta_rate":32,
 "ast100":54,
-"tov100":4,
-"dreb100":38,
+"tov100":5,
+"dreb100":37,
 "oreb100":15,
-"blk100":50,
+"blk100":51,
 "stl100":88
 },
 "team_name":"Spurs",
@@ -167,7 +167,7 @@
 "id":"4066436",
 "name":"De'Anthony Melton",
 "season":2024,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2023,
@@ -195,7 +195,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2016,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2015,
@@ -227,7 +227,7 @@
 "id":"2581018",
 "name":"Kentavious Caldwell-Pope",
 "season":2018,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2017,
@@ -259,7 +259,7 @@
 "id":"4431823",
 "name":"Miles McBride",
 "season":2025,
-"similarity":38,
+"similarity":39,
 "seasons":[
 {
 "season":2024,
@@ -283,7 +283,7 @@
 "id":"3064447",
 "name":"Delon Wright",
 "season":2019,
-"similarity":37,
+"similarity":38,
 "seasons":[
 {
 "season":2018,
@@ -315,7 +315,7 @@
 "id":"6619",
 "name":"Terrence Ross",
 "season":2017,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2016,

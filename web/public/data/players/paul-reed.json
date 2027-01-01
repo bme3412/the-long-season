@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
+"forecast_ts":"2027-01-01T04:08:42.130899+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__4e01151d04__6a2507ece9",
-"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
+"run_id":"2027-01-01__9d2b229db3__6a2507ece9",
+"team_run":"2027-01-01T0407Z__abfdca5b09__8d38fdd9d5"
 },
 "player":{
 "id":"4278562",
@@ -73,21 +73,21 @@
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.2321,
+"p65":0.2216,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0003,
-"team_3":0.0016,
-"any":0.002
+"team_1":0.0,
+"team_2":0.0004,
+"team_3":0.0008,
+"any":0.0012
 },
-"dpoy":0.0003,
+"dpoy":0.0006,
 "all_def":{
-"team_1":0.009,
-"team_2":0.0173,
-"any":0.0263
+"team_1":0.0082,
+"team_2":0.0175,
+"any":0.0257
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0018,
+"smoy":0.0012,
 "all_star":{
-"team_1":0.0107,
-"any":0.0107
+"team_1":0.01,
+"any":0.01
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":4.8,
 "team_drtg":109.1,
@@ -110,13 +110,13 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":54,
+"ts":53,
 "usage100":51,
 "ft_pct":32,
 "fg3a_rate":10,
-"fta_rate":50,
+"fta_rate":49,
 "ast100":44,
-"tov100":49,
+"tov100":50,
 "dreb100":80,
 "oreb100":92,
 "blk100":88,
@@ -167,7 +167,7 @@
 "id":"2534781",
 "name":"Gorgui Dieng",
 "season":2019,
-"similarity":63,
+"similarity":64,
 "seasons":[
 {
 "season":2018,
@@ -199,7 +199,7 @@
 "id":"4260",
 "name":"Greg Monroe",
 "season":2017,
-"similarity":26,
+"similarity":27,
 "seasons":[
 {
 "season":2016,
@@ -223,7 +223,7 @@
 "id":"2991282",
 "name":"Willie Cauley-Stein",
 "season":2020,
-"similarity":25,
+"similarity":26,
 "seasons":[
 {
 "season":2019,
@@ -247,7 +247,7 @@
 "id":"3015",
 "name":"Paul Millsap",
 "season":2015,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2015,
@@ -275,7 +275,7 @@
 "id":"2580365",
 "name":"Larry Nance Jr.",
 "season":2019,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2018,

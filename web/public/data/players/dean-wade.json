@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2026-12-31T23:31:30.540619+00:00",
+"forecast_ts":"2027-01-01T04:08:42.130899+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2026-12-31__4e01151d04__6a2507ece9",
-"team_run":"2026-12-31T2329Z__8d38684ac5__8d38fdd9d5"
+"run_id":"2027-01-01__9d2b229db3__6a2507ece9",
+"team_run":"2027-01-01T0407Z__abfdca5b09__8d38fdd9d5"
 },
 "player":{
 "id":"3912848",
@@ -60,7 +60,7 @@
 "proj_war":[
 0.3,
 1.8,
-4.1
+4.0
 ],
 "proj_gp":[
 37,
@@ -73,7 +73,7 @@
 "max_gp":69,
 "can_miss":4,
 "ineligible_65":false,
-"p65":0.0449,
+"p65":0.0397,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -85,9 +85,9 @@
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0004,
-"team_2":0.0003,
-"any":0.0007
+"team_1":0.0003,
+"team_2":0.0005,
+"any":0.0008
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0022,
-"any":0.0022
+"team_1":0.0012,
+"any":0.0012
 },
 "mip":0.0
 },
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":65,
+"ts":66,
 "usage100":0,
 "ft_pct":17,
 "fg3a_rate":95,
@@ -173,7 +173,7 @@
 "id":"4264",
 "name":"Patrick Patterson",
 "season":2018,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2017,
@@ -201,7 +201,7 @@
 "id":"2583632",
 "name":"Royce O'Neale",
 "season":2022,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2021,
@@ -233,7 +233,7 @@
 "id":"2578185",
 "name":"Dorian Finney-Smith",
 "season":2022,
-"similarity":31,
+"similarity":32,
 "seasons":[
 {
 "season":2021,
@@ -265,7 +265,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2021,
-"similarity":31,
+"similarity":32,
 "seasons":[
 {
 "season":2020,
@@ -293,7 +293,7 @@
 "id":"2797",
 "name":"Marvin Williams",
 "season":2020,
-"similarity":30,
+"similarity":31,
 "seasons":[
 {
 "season":2019,
@@ -309,7 +309,7 @@
 "id":"2490620",
 "name":"Robert Covington",
 "season":2021,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2020,
