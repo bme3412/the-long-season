@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
+"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
-"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-02__d8f013551b__6a2507ece9",
+"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
 },
 "player":{
 "id":"5106060",
@@ -63,7 +63,7 @@
 0.5
 ],
 "proj_gp":[
-36,
+35,
 55,
 70
 ],
@@ -149,7 +149,7 @@
 "id":"4397166",
 "name":"CJ Elleby",
 "season":2022,
-"similarity":38,
+"similarity":36,
 "seasons":[
 {
 "season":2021,
@@ -165,7 +165,7 @@
 "id":"4683021",
 "name":"Deni Avdija",
 "season":2023,
-"similarity":38,
+"similarity":36,
 "seasons":[
 {
 "season":2022,
@@ -197,7 +197,7 @@
 "id":"4701234",
 "name":"Ricky Council IV",
 "season":2025,
-"similarity":37,
+"similarity":36,
 "seasons":[
 {
 "season":2024,
@@ -213,7 +213,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2017,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2016,
@@ -245,7 +245,7 @@
 "id":"4423545",
 "name":"Darius Bazley",
 "season":2021,
-"similarity":33,
+"similarity":32,
 "seasons":[
 {
 "season":2020,
@@ -273,7 +273,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2025,
-"similarity":31,
+"similarity":30,
 "seasons":[
 {
 "season":2024,

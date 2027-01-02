@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
+"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
-"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-02__d8f013551b__6a2507ece9",
+"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
 },
 "player":{
 "id":"5242496",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 48,
-66,
+67,
 77
 ],
 "proj_ppg":6.1,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0002,
-"any":0.0002
+"team_1":0.0,
+"any":0.0
 },
 "mip":0.0
 },
@@ -111,15 +111,15 @@
 "returning":false,
 "percentiles":{
 "ts":25,
-"usage100":57,
-"ft_pct":15,
+"usage100":56,
+"ft_pct":14,
 "fg3a_rate":55,
 "fta_rate":77,
 "ast100":5,
 "tov100":50,
 "dreb100":59,
-"oreb100":74,
-"blk100":42,
+"oreb100":75,
+"blk100":43,
 "stl100":78
 },
 "team_name":"Bulls",
@@ -137,7 +137,7 @@
 "id":"4683771",
 "name":"Ronald Holland II",
 "season":2025,
-"similarity":42,
+"similarity":41,
 "seasons":[
 {
 "season":2025,
@@ -149,7 +149,7 @@
 },
 {
 "season":2027,
-"war":0.8
+"war":0.9
 }
 ]
 },
@@ -157,7 +157,7 @@
 "id":"5144126",
 "name":"Will Riley",
 "season":2026,
-"similarity":33,
+"similarity":32,
 "seasons":[
 {
 "season":2026,
@@ -173,7 +173,7 @@
 "id":"4230548",
 "name":"Rodions Kurucs",
 "season":2019,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2019,
@@ -193,7 +193,7 @@
 "id":"4712896",
 "name":"Noah Clowney",
 "season":2026,
-"similarity":28,
+"similarity":27,
 "seasons":[
 {
 "season":2025,
@@ -213,7 +213,7 @@
 "id":"4433137",
 "name":"Ziaire Williams",
 "season":2024,
-"similarity":28,
+"similarity":27,
 "seasons":[
 {
 "season":2023,
@@ -241,7 +241,7 @@
 "id":"5104155",
 "name":"Bilal Coulibaly",
 "season":2025,
-"similarity":28,
+"similarity":27,
 "seasons":[
 {
 "season":2024,
@@ -257,7 +257,7 @@
 },
 {
 "season":2027,
-"war":-0.2
+"war":-0.1
 }
 ]
 }

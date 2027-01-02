@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
+"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
-"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-02__d8f013551b__6a2507ece9",
+"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
 },
 "player":{
 "id":"3992",
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.7438,
+"p65":0.7496,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0005,
 "all_nba":{
-"team_1":0.0094,
-"team_2":0.0529,
-"team_3":0.0955,
-"any":0.1578
+"team_1":0.0076,
+"team_2":0.0472,
+"team_3":0.096,
+"any":0.1508
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0052,
-"team_2":0.0084,
-"any":0.0136
+"team_1":0.0043,
+"team_2":0.0089,
+"any":0.0132
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2127,
-"any":0.2127
+"team_1":0.2061,
+"any":0.2061
 },
 "mip":0.0
 },
@@ -114,12 +114,12 @@
 "usage100":78,
 "ft_pct":91,
 "fg3a_rate":70,
-"fta_rate":93,
+"fta_rate":94,
 "ast100":90,
 "tov100":90,
 "dreb100":45,
 "oreb100":7,
-"blk100":42,
+"blk100":43,
 "stl100":29
 },
 "team_name":"Cavaliers",
@@ -203,7 +203,7 @@
 "id":"3423",
 "name":"Goran Dragic",
 "season":2020,
-"similarity":20,
+"similarity":19,
 "seasons":[
 {
 "season":2019,
@@ -231,7 +231,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2024,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2023,
@@ -255,7 +255,7 @@
 "id":"272",
 "name":"Manu Ginobili",
 "season":2015,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2015,
@@ -279,7 +279,7 @@
 "id":"3012",
 "name":"Kyle Lowry",
 "season":2021,
-"similarity":11,
+"similarity":10,
 "seasons":[
 {
 "season":2020,
@@ -311,7 +311,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2020,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2019,

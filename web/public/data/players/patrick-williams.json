@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
+"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
-"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-02__d8f013551b__6a2507ece9",
+"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
 },
 "player":{
 "id":"4431687",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0002,
-"any":0.0002
+"team_1":0.0001,
+"any":0.0001
 },
 "mip":0.0
 },
@@ -116,8 +116,8 @@
 "fg3a_rate":64,
 "fta_rate":6,
 "ast100":35,
-"tov100":41,
-"dreb100":40,
+"tov100":40,
+"dreb100":39,
 "oreb100":41,
 "blk100":72,
 "stl100":69
@@ -167,7 +167,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2024,
-"similarity":64,
+"similarity":63,
 "seasons":[
 {
 "season":2023,
@@ -195,7 +195,7 @@
 "id":"2583632",
 "name":"Royce O'Neale",
 "season":2019,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2018,
@@ -227,7 +227,7 @@
 "id":"4397183",
 "name":"Aaron Wiggins",
 "season":2026,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2025,
@@ -247,7 +247,7 @@
 "id":"4291678",
 "name":"Haywood Highsmith",
 "season":2025,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2024,
@@ -267,7 +267,7 @@
 "id":"4278078",
 "name":"P.J. Washington",
 "season":2022,
-"similarity":46,
+"similarity":44,
 "seasons":[
 {
 "season":2021,
@@ -299,7 +299,7 @@
 "id":"4431736",
 "name":"Toumani Camara",
 "season":2025,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2024,

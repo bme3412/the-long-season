@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
+"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
-"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-02__d8f013551b__6a2507ece9",
+"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
 },
 "player":{
 "id":"4065733",
@@ -59,11 +59,11 @@
 "war":1.7,
 "proj_war":[
 2.0,
-4.3,
+4.2,
 7.1
 ],
 "proj_gp":[
-32,
+31,
 54,
 64
 ],
@@ -73,7 +73,7 @@
 "max_gp":66,
 "can_miss":1,
 "ineligible_65":false,
-"p65":0.0712,
+"p65":0.0689,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-05"
@@ -81,15 +81,15 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0028,
-"team_3":0.0043,
-"any":0.0073
+"team_1":0.0006,
+"team_2":0.0024,
+"team_3":0.0041,
+"any":0.0071
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0006,
-"team_2":0.0018,
+"team_1":0.0011,
+"team_2":0.0013,
 "any":0.0024
 },
 "roy":0.0,
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0552,
-"any":0.0552
+"team_1":0.0529,
+"any":0.0529
 },
 "mip":0.0
 },
@@ -117,13 +117,13 @@
 "usage100":97,
 "ft_pct":94,
 "fg3a_rate":36,
-"fta_rate":41,
+"fta_rate":40,
 "ast100":85,
 "tov100":87,
 "dreb100":25,
-"oreb100":17,
-"blk100":12,
-"stl100":58
+"oreb100":16,
+"blk100":11,
+"stl100":59
 },
 "team_name":"Grizzlies",
 "team_color":"#5D76A9",
@@ -176,7 +176,7 @@
 "id":"3983",
 "name":"Tyreke Evans",
 "season":2018,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2017,
@@ -196,7 +196,7 @@
 "id":"6442",
 "name":"Kyrie Irving",
 "season":2022,
-"similarity":44,
+"similarity":43,
 "seasons":[
 {
 "season":2021,
@@ -224,7 +224,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2026,
-"similarity":44,
+"similarity":42,
 "seasons":[
 {
 "season":2025,
@@ -244,7 +244,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2020,
-"similarity":42,
+"similarity":41,
 "seasons":[
 {
 "season":2019,
@@ -276,7 +276,7 @@
 "id":"3907497",
 "name":"Dejounte Murray",
 "season":2024,
-"similarity":40,
+"similarity":39,
 "seasons":[
 {
 "season":2023,
@@ -304,7 +304,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2021,
-"similarity":40,
+"similarity":39,
 "seasons":[
 {
 "season":2020,

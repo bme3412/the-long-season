@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
+"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
-"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-02__d8f013551b__6a2507ece9",
+"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
 },
 "player":{
 "id":"4873138",
@@ -58,14 +58,14 @@
 "impact_season":-0.9,
 "war":0.1,
 "proj_war":[
--2.0,
+-2.2,
 0.2,
 2.5
 ],
 "proj_gp":[
 63,
-77,
-81
+78,
+82
 ],
 "proj_ppg":14.9,
 "min":1048,
@@ -73,7 +73,7 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8673,
+"p65":0.8825,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-02"
@@ -82,15 +82,15 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0001,
-"team_2":0.0003,
-"team_3":0.0011,
-"any":0.0015
+"team_2":0.0002,
+"team_3":0.0008,
+"any":0.0011
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0073,
-"team_2":0.0113,
-"any":0.0186
+"team_1":0.0079,
+"team_2":0.0146,
+"any":0.0225
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0108,
-"any":0.0108
+"team_1":0.0134,
+"any":0.0134
 },
 "mip":0.0014
 },
@@ -120,7 +120,7 @@
 "fta_rate":11,
 "ast100":23,
 "tov100":43,
-"dreb100":42,
+"dreb100":41,
 "oreb100":70,
 "blk100":68,
 "stl100":53
@@ -140,7 +140,7 @@
 "id":"5211175",
 "name":"Zaccharie Risacher",
 "season":2026,
-"similarity":64,
+"similarity":63,
 "seasons":[
 {
 "season":2025,
@@ -160,7 +160,7 @@
 "id":"4065648",
 "name":"Jayson Tatum",
 "season":2019,
-"similarity":57,
+"similarity":56,
 "seasons":[
 {
 "season":2018,
@@ -192,7 +192,7 @@
 "id":"4278078",
 "name":"P.J. Washington",
 "season":2020,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2020,
@@ -220,7 +220,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2023,
-"similarity":44,
+"similarity":43,
 "seasons":[
 {
 "season":2022,
@@ -252,7 +252,7 @@
 "id":"4566434",
 "name":"Franz Wagner",
 "season":2022,
-"similarity":44,
+"similarity":43,
 "seasons":[
 {
 "season":2022,
@@ -280,7 +280,7 @@
 "id":"4684806",
 "name":"Taylor Hendricks",
 "season":2026,
-"similarity":44,
+"similarity":43,
 "seasons":[
 {
 "season":2025,

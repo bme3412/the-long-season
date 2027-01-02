@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
+"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
-"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-02__d8f013551b__6a2507ece9",
+"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
 },
 "player":{
 "id":"3136195",
@@ -58,9 +58,9 @@
 "impact_season":4.3,
 "war":3.3,
 "proj_war":[
-4.5,
+4.4,
 7.1,
-10.1
+10.0
 ],
 "proj_gp":[
 53,
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.7498,
+"p65":0.7511,
 "injury":null,
 "awards":{
-"mvp":0.0017,
+"mvp":0.0018,
 "all_nba":{
-"team_1":0.0323,
-"team_2":0.1391,
-"team_3":0.1865,
-"any":0.3579
+"team_1":0.0304,
+"team_2":0.1318,
+"team_3":0.1817,
+"any":0.3439
 },
-"dpoy":0.001,
+"dpoy":0.0012,
 "all_def":{
-"team_1":0.023,
-"team_2":0.0459,
-"any":0.0689
+"team_1":0.0225,
+"team_2":0.0428,
+"any":0.0653
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.6114,
-"any":0.6114
+"team_1":0.5974,
+"any":0.5974
 },
-"mip":0.0018
+"mip":0.003
 },
 "stocks100":2.6,
 "team_drtg":110.1,
@@ -111,9 +111,9 @@
 "returning":true,
 "percentiles":{
 "ts":97,
-"usage100":83,
+"usage100":82,
 "ft_pct":65,
-"fg3a_rate":26,
+"fg3a_rate":27,
 "fta_rate":88,
 "ast100":70,
 "tov100":89,
@@ -197,7 +197,7 @@
 "id":"3155942",
 "name":"Domantas Sabonis",
 "season":2025,
-"similarity":12,
+"similarity":11,
 "seasons":[
 {
 "season":2024,
@@ -333,7 +333,7 @@
 },
 {
 "season":2027,
-"war":3.0
+"war":2.9
 }
 ]
 },
@@ -341,7 +341,7 @@
 "id":"3102531",
 "name":"Kristaps Porzingis",
 "season":2023,
-"similarity":5,
+"similarity":4,
 "seasons":[
 {
 "season":2022,

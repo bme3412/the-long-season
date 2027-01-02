@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
+"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
-"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-02__d8f013551b__6a2507ece9",
+"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
 },
 "player":{
 "id":"4066336",
@@ -59,11 +59,11 @@
 "war":1.5,
 "proj_war":[
 1.6,
-4.1,
+4.0,
 7.3
 ],
 "proj_gp":[
-32,
+31,
 55,
 65
 ],
@@ -73,21 +73,21 @@
 "max_gp":65,
 "can_miss":0,
 "ineligible_65":false,
-"p65":0.0232,
+"p65":0.0216,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
-"team_3":0.0005,
+"team_2":0.0003,
+"team_3":0.0002,
 "any":0.0005
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0004,
+"team_1":0.0003,
 "team_2":0.0002,
-"any":0.0006
+"any":0.0005
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0198,
-"any":0.0198
+"team_1":0.0212,
+"any":0.0212
 },
 "mip":0.0
 },
@@ -118,7 +118,7 @@
 "ast100":16,
 "tov100":36,
 "dreb100":69,
-"oreb100":50,
+"oreb100":51,
 "blk100":57,
 "stl100":17
 },
@@ -179,7 +179,7 @@
 "id":"3428",
 "name":"Danilo Gallinari",
 "season":2021,
-"similarity":38,
+"similarity":36,
 "seasons":[
 {
 "season":2020,
@@ -203,7 +203,7 @@
 "id":"4385",
 "name":"Mirza Teletovic",
 "season":2016,
-"similarity":37,
+"similarity":36,
 "seasons":[
 {
 "season":2015,
@@ -227,7 +227,7 @@
 "id":"6426",
 "name":"Davis Bertans",
 "season":2020,
-"similarity":37,
+"similarity":36,
 "seasons":[
 {
 "season":2019,
@@ -259,7 +259,7 @@
 "id":"6459",
 "name":"Nikola Mirotic",
 "season":2019,
-"similarity":35,
+"similarity":34,
 "seasons":[
 {
 "season":2019,
@@ -271,7 +271,7 @@
 "id":"2489663",
 "name":"Kelly Olynyk",
 "season":2020,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2019,
@@ -303,7 +303,7 @@
 "id":"2754",
 "name":"Channing Frye",
 "season":2017,
-"similarity":26,
+"similarity":25,
 "seasons":[
 {
 "season":2016,

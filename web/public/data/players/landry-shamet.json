@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
+"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
-"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-02__d8f013551b__6a2507ece9",
+"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
 },
 "player":{
 "id":"3914044",
@@ -58,12 +58,12 @@
 "impact_season":0.1,
 "war":0.9,
 "proj_war":[
-0.1,
+0.0,
 1.9,
 4.2
 ],
 "proj_gp":[
-49,
+51,
 69,
 76
 ],
@@ -73,7 +73,7 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.6513,
+"p65":0.6604,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2027-01-02"
@@ -82,15 +82,15 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0009,
-"team_3":0.0013,
-"any":0.0022
+"team_2":0.0005,
+"team_3":0.0021,
+"any":0.0026
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0022,
-"team_2":0.0045,
-"any":0.0067
+"team_1":0.0026,
+"team_2":0.0053,
+"any":0.0079
 },
 "roy":0.0,
 "all_rookie":{
@@ -98,12 +98,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0112,
+"smoy":0.0108,
 "all_star":{
-"team_1":0.0098,
-"any":0.0098
+"team_1":0.0097,
+"any":0.0097
 },
-"mip":0.0002
+"mip":0.0
 },
 "stocks100":1.4,
 "team_drtg":110.1,
@@ -115,13 +115,13 @@
 "percentiles":{
 "ts":92,
 "usage100":23,
-"ft_pct":61,
+"ft_pct":62,
 "fg3a_rate":92,
 "fta_rate":36,
 "ast100":27,
-"tov100":11,
+"tov100":12,
 "dreb100":3,
-"oreb100":17,
+"oreb100":16,
 "blk100":5,
 "stl100":23
 },
@@ -182,7 +182,7 @@
 "id":"4066757",
 "name":"Sam Merrill",
 "season":2026,
-"similarity":61,
+"similarity":60,
 "seasons":[
 {
 "season":2025,
@@ -230,7 +230,7 @@
 "id":"3135045",
 "name":"Grayson Allen",
 "season":2023,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2022,
@@ -262,7 +262,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2026,
-"similarity":53,
+"similarity":52,
 "seasons":[
 {
 "season":2025,
@@ -282,7 +282,7 @@
 "id":"3913174",
 "name":"Luke Kennard",
 "season":2026,
-"similarity":53,
+"similarity":52,
 "seasons":[
 {
 "season":2025,
@@ -302,7 +302,7 @@
 "id":"2990969",
 "name":"Georges Niang",
 "season":2023,
-"similarity":50,
+"similarity":48,
 "seasons":[
 {
 "season":2022,

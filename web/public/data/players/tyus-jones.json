@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
+"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
-"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-02__d8f013551b__6a2507ece9",
+"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
 },
 "player":{
 "id":"3135046",
@@ -60,7 +60,7 @@
 "proj_war":[
 -0.2,
 0.4,
-1.2
+1.1
 ],
 "proj_gp":[
 34,
@@ -112,15 +112,15 @@
 "percentiles":{
 "ts":0,
 "usage100":8,
-"ft_pct":84,
+"ft_pct":85,
 "fg3a_rate":47,
 "fta_rate":30,
 "ast100":86,
 "tov100":46,
 "dreb100":1,
 "oreb100":7,
-"blk100":42,
-"stl100":58
+"blk100":43,
+"stl100":59
 },
 "team_name":"Nuggets",
 "team_color":"#0E2240",

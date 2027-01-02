@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
+"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
-"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-02__d8f013551b__6a2507ece9",
+"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
 },
 "player":{
 "id":"4592691",
@@ -63,7 +63,7 @@
 3.3
 ],
 "proj_gp":[
-62,
+61,
 77,
 81
 ],
@@ -73,21 +73,21 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.5581,
+"p65":0.5621,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0004,
-"team_3":0.0008,
-"any":0.0012
+"team_3":0.0012,
+"any":0.0016
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0057,
-"team_2":0.0141,
-"any":0.0198
+"team_1":0.0078,
+"team_2":0.0125,
+"any":0.0203
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0089,
-"any":0.0089
+"team_1":0.0083,
+"any":0.0083
 },
-"mip":0.0001
+"mip":0.0
 },
 "stocks100":3.3,
 "team_drtg":111.5,
@@ -112,10 +112,10 @@
 "percentiles":{
 "ts":48,
 "usage100":7,
-"ft_pct":15,
+"ft_pct":14,
 "fg3a_rate":51,
 "fta_rate":39,
-"ast100":31,
+"ast100":30,
 "tov100":21,
 "dreb100":33,
 "oreb100":72,
@@ -211,7 +211,7 @@
 "id":"6591",
 "name":"Maurice Harkless",
 "season":2020,
-"similarity":73,
+"similarity":72,
 "seasons":[
 {
 "season":2019,
@@ -247,7 +247,7 @@
 "id":"3134881",
 "name":"Stanley Johnson",
 "season":2022,
-"similarity":65,
+"similarity":64,
 "seasons":[
 {
 "season":2021,
@@ -267,7 +267,7 @@
 "id":"4594326",
 "name":"Kris Murray",
 "season":2026,
-"similarity":63,
+"similarity":62,
 "seasons":[
 {
 "season":2025,

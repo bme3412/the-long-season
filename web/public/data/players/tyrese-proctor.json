@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
+"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
-"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-02__d8f013551b__6a2507ece9",
+"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
 },
 "player":{
 "id":"5023693",
@@ -60,11 +60,11 @@
 "proj_war":[
 -1.0,
 0.1,
-1.2
+1.3
 ],
 "proj_gp":[
 48,
-65,
+66,
 76
 ],
 "proj_ppg":5.9,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0002,
-"any":0.0002
+"team_1":0.0001,
+"any":0.0001
 },
 "mip":0.0
 },
@@ -112,14 +112,14 @@
 "percentiles":{
 "ts":35,
 "usage100":32,
-"ft_pct":21,
+"ft_pct":20,
 "fg3a_rate":58,
 "fta_rate":17,
-"ast100":61,
+"ast100":60,
 "tov100":17,
 "dreb100":35,
-"oreb100":31,
-"blk100":12,
+"oreb100":32,
+"blk100":11,
 "stl100":6
 },
 "team_name":"Cavaliers",
@@ -137,7 +137,7 @@
 "id":"3057187",
 "name":"Sterling Brown",
 "season":2019,
-"similarity":64,
+"similarity":63,
 "seasons":[
 {
 "season":2018,
@@ -193,7 +193,7 @@
 "id":"4277890",
 "name":"Lonnie Walker IV",
 "season":2021,
-"similarity":57,
+"similarity":56,
 "seasons":[
 {
 "season":2020,
@@ -225,7 +225,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2022,
-"similarity":53,
+"similarity":52,
 "seasons":[
 {
 "season":2021,
@@ -257,7 +257,7 @@
 "id":"4066372",
 "name":"Kevin Huerter",
 "season":2022,
-"similarity":53,
+"similarity":52,
 "seasons":[
 {
 "season":2021,
@@ -289,7 +289,7 @@
 "id":"4683750",
 "name":"Jordan Hawkins",
 "season":2024,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2024,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
+"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
-"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-02__d8f013551b__6a2507ece9",
+"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
 },
 "player":{
 "id":"3078576",
@@ -60,33 +60,33 @@
 "proj_war":[
 4.0,
 6.6,
-9.6
+9.5
 ],
 "proj_gp":[
 52,
 72,
 79
 ],
-"proj_ppg":13.9,
+"proj_ppg":13.8,
 "min":942,
 "games_left":49,
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.728,
+"p65":0.7312,
 "injury":null,
 "awards":{
-"mvp":0.0029,
+"mvp":0.0017,
 "all_nba":{
-"team_1":0.0137,
-"team_2":0.0627,
-"team_3":0.1193,
-"any":0.1957
+"team_1":0.0091,
+"team_2":0.056,
+"team_3":0.1179,
+"any":0.183
 },
-"dpoy":0.0433,
+"dpoy":0.0343,
 "all_def":{
-"team_1":0.3332,
-"team_2":0.2511,
+"team_1":0.3312,
+"team_2":0.2531,
 "any":0.5843
 },
 "roy":0.0,
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2356,
-"any":0.2356
+"team_1":0.2268,
+"any":0.2268
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":2.9,
 "team_drtg":105.1,
@@ -111,12 +111,12 @@
 "returning":true,
 "percentiles":{
 "ts":22,
-"usage100":63,
+"usage100":64,
 "ft_pct":93,
 "fg3a_rate":62,
 "fta_rate":25,
 "ast100":86,
-"tov100":41,
+"tov100":40,
 "dreb100":19,
 "oreb100":37,
 "blk100":62,
@@ -185,7 +185,7 @@
 "id":"3064230",
 "name":"Cameron Payne",
 "season":2025,
-"similarity":56,
+"similarity":55,
 "seasons":[
 {
 "season":2024,
@@ -205,7 +205,7 @@
 "id":"2991230",
 "name":"Fred VanVleet",
 "season":2025,
-"similarity":39,
+"similarity":37,
 "seasons":[
 {
 "season":2024,
@@ -225,7 +225,7 @@
 "id":"3195",
 "name":"Mike Conley",
 "season":2022,
-"similarity":38,
+"similarity":37,
 "seasons":[
 {
 "season":2021,
@@ -257,7 +257,7 @@
 "id":"3964",
 "name":"Patrick Beverley",
 "season":2022,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2021,
@@ -281,7 +281,7 @@
 "id":"3995",
 "name":"Jrue Holiday",
 "season":2021,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2020,
@@ -313,7 +313,7 @@
 "id":"2490149",
 "name":"CJ McCollum",
 "season":2024,
-"similarity":31,
+"similarity":30,
 "seasons":[
 {
 "season":2023,

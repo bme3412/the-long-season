@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
+"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
-"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-02__d8f013551b__6a2507ece9",
+"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
 },
 "player":{
 "id":"3136196",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0084,
-"any":0.0084
+"team_1":0.0091,
+"any":0.0091
 },
 "mip":0.0
 },
@@ -110,15 +110,15 @@
 "rookie":false,
 "returning":false,
 "percentiles":{
-"ts":66,
-"usage100":16,
+"ts":67,
+"usage100":15,
 "ft_pct":20,
 "fg3a_rate":83,
 "fta_rate":46,
 "ast100":25,
 "tov100":17,
 "dreb100":75,
-"oreb100":74,
+"oreb100":75,
 "blk100":51,
 "stl100":6
 },
@@ -191,7 +191,7 @@
 "id":"3998",
 "name":"Jonas Jerebko",
 "season":2019,
-"similarity":68,
+"similarity":67,
 "seasons":[
 {
 "season":2018,
@@ -207,7 +207,7 @@
 "id":"3412",
 "name":"Ryan Anderson",
 "season":2018,
-"similarity":57,
+"similarity":56,
 "seasons":[
 {
 "season":2017,
@@ -231,7 +231,7 @@
 "id":"2797",
 "name":"Marvin Williams",
 "season":2018,
-"similarity":56,
+"similarity":55,
 "seasons":[
 {
 "season":2017,
@@ -255,7 +255,7 @@
 "id":"3276",
 "name":"Anthony Tolliver",
 "season":2017,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2016,
@@ -287,7 +287,7 @@
 "id":"2327577",
 "name":"JaMychal Green",
 "season":2020,
-"similarity":44,
+"similarity":43,
 "seasons":[
 {
 "season":2019,
@@ -315,7 +315,7 @@
 "id":"2754",
 "name":"Channing Frye",
 "season":2016,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2015,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
+"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
-"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-02__d8f013551b__6a2507ece9",
+"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
 },
 "player":{
 "id":"4711294",
@@ -60,7 +60,7 @@
 "proj_war":[
 -2.1,
 0.1,
-2.4
+2.3
 ],
 "proj_gp":[
 63,
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8739,
+"p65":0.8708,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0003,
-"team_2":0.0005,
-"team_3":0.0019,
-"any":0.0027
+"team_1":0.0001,
+"team_2":0.0007,
+"team_3":0.0017,
+"any":0.0025
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.003,
+"team_1":0.0025,
 "team_2":0.0062,
-"any":0.0092
+"any":0.0087
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0135,
-"any":0.0135
+"team_1":0.0141,
+"any":0.0141
 },
-"mip":0.0003
+"mip":0.0001
 },
 "stocks100":2.4,
 "team_drtg":114.7,
@@ -114,8 +114,8 @@
 "usage100":73,
 "ft_pct":89,
 "fg3a_rate":61,
-"fta_rate":67,
-"ast100":33,
+"fta_rate":66,
+"ast100":32,
 "tov100":76,
 "dreb100":69,
 "oreb100":25,
@@ -143,7 +143,7 @@
 "id":"5105550",
 "name":"GG Jackson",
 "season":2026,
-"similarity":65,
+"similarity":64,
 "seasons":[
 {
 "season":2025,
@@ -163,7 +163,7 @@
 "id":"4576087",
 "name":"Peyton Watson",
 "season":2026,
-"similarity":34,
+"similarity":33,
 "seasons":[
 {
 "season":2025,
@@ -183,7 +183,7 @@
 "id":"4433247",
 "name":"Jonathan Kuminga",
 "season":2023,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2022,
@@ -215,7 +215,7 @@
 "id":"4903027",
 "name":"Cedric Coward",
 "season":2026,
-"similarity":28,
+"similarity":27,
 "seasons":[
 {
 "season":2026,
@@ -231,7 +231,7 @@
 "id":"4712896",
 "name":"Noah Clowney",
 "season":2026,
-"similarity":27,
+"similarity":26,
 "seasons":[
 {
 "season":2025,
@@ -251,7 +251,7 @@
 "id":"4683021",
 "name":"Deni Avdija",
 "season":2024,
-"similarity":27,
+"similarity":26,
 "seasons":[
 {
 "season":2023,

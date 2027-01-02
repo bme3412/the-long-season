@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
+"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
-"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-02__d8f013551b__6a2507ece9",
+"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
 },
 "player":{
 "id":"3138160",
@@ -63,7 +63,7 @@
 3.3
 ],
 "proj_gp":[
-39,
+40,
 64,
 74
 ],
@@ -73,10 +73,10 @@
 "max_gp":71,
 "can_miss":6,
 "ineligible_65":false,
-"p65":0.0062,
+"p65":0.0067,
 "injury":{
-"status":"Day-To-Day",
-"return_date":"2027-01-01"
+"status":"Out",
+"return_date":"2027-01-02"
 },
 "awards":{
 "mvp":0.0,
@@ -89,8 +89,8 @@
 "dpoy":0.0,
 "all_def":{
 "team_1":0.0,
-"team_2":0.0001,
-"any":0.0001
+"team_2":0.0002,
+"any":0.0002
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0045,
-"any":0.0045
+"team_1":0.0037,
+"any":0.0037
 },
 "mip":0.0
 },
@@ -117,12 +117,12 @@
 "usage100":13,
 "ft_pct":97,
 "fg3a_rate":68,
-"fta_rate":9,
+"fta_rate":8,
 "ast100":65,
 "tov100":17,
-"dreb100":43,
+"dreb100":42,
 "oreb100":44,
-"blk100":42,
+"blk100":43,
 "stl100":85
 },
 "team_name":"Mavericks",
@@ -176,7 +176,7 @@
 "id":"3201",
 "name":"Jared Dudley",
 "season":2015,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2015,
@@ -204,7 +204,7 @@
 "id":"3416",
 "name":"Nicolas Batum",
 "season":2021,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2020,
@@ -236,7 +236,7 @@
 "id":"2386",
 "name":"Andre Iguodala",
 "season":2015,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2015,
@@ -264,7 +264,7 @@
 "id":"4023",
 "name":"Garrett Temple",
 "season":2017,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2016,
@@ -296,7 +296,7 @@
 "id":"3133626",
 "name":"Kenrich Williams",
 "season":2025,
-"similarity":43,
+"similarity":42,
 "seasons":[
 {
 "season":2024,
@@ -320,7 +320,7 @@
 "id":"3147657",
 "name":"Mikal Bridges",
 "season":2026,
-"similarity":42,
+"similarity":41,
 "seasons":[
 {
 "season":2025,

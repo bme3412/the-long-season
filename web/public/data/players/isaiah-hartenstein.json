@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
+"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
-"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-02__d8f013551b__6a2507ece9",
+"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
 },
 "player":{
 "id":"4222252",
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.5689,
+"p65":0.5811,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0003,
-"team_2":0.0005,
-"team_3":0.0028,
-"any":0.0036
+"team_1":0.0004,
+"team_2":0.0009,
+"team_3":0.0029,
+"any":0.0042
 },
-"dpoy":0.0001,
+"dpoy":0.0002,
 "all_def":{
-"team_1":0.0066,
-"team_2":0.0117,
-"any":0.0183
+"team_1":0.0075,
+"team_2":0.013,
+"any":0.0205
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0134,
-"any":0.0134
+"team_1":0.0155,
+"any":0.0155
 },
 "mip":0.0001
 },
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":63,
+"ts":64,
 "usage100":16,
 "ft_pct":21,
 "fg3a_rate":10,
 "fta_rate":26,
-"ast100":71,
+"ast100":72,
 "tov100":63,
 "dreb100":98,
 "oreb100":89,
 "blk100":62,
-"stl100":58
+"stl100":59
 },
 "team_name":"Thunder",
 "team_color":"#007AC1",
@@ -179,7 +179,7 @@
 "id":"3444",
 "name":"Kosta Koufos",
 "season":2018,
-"similarity":37,
+"similarity":35,
 "seasons":[
 {
 "season":2017,
@@ -199,7 +199,7 @@
 "id":"4257",
 "name":"Derrick Favors",
 "season":2020,
-"similarity":21,
+"similarity":20,
 "seasons":[
 {
 "season":2019,
@@ -223,7 +223,7 @@
 "id":"3134908",
 "name":"Jakob Poeltl",
 "season":2025,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2024,
@@ -239,7 +239,7 @@
 },
 {
 "season":2027,
-"war":0.4
+"war":0.3
 }
 ]
 },
@@ -247,7 +247,7 @@
 "id":"4270",
 "name":"Trevor Booker",
 "season":2017,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2016,
@@ -267,7 +267,7 @@
 "id":"2580913",
 "name":"Dewayne Dedmon",
 "season":2018,
-"similarity":18,
+"similarity":17,
 "seasons":[
 {
 "season":2017,
@@ -299,7 +299,7 @@
 "id":"6452",
 "name":"Jon Leuer",
 "season":2016,
-"similarity":15,
+"similarity":14,
 "seasons":[
 {
 "season":2015,

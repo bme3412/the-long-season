@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
+"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
-"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-02__d8f013551b__6a2507ece9",
+"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
 },
 "player":{
 "id":"4683021",
@@ -59,8 +59,8 @@
 "war":2.1,
 "proj_war":[
 2.1,
-4.6,
-7.5
+4.5,
+7.6
 ],
 "proj_gp":[
 53,
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.7378,
+"p65":0.7327,
 "injury":null,
 "awards":{
-"mvp":0.0008,
+"mvp":0.0007,
 "all_nba":{
-"team_1":0.0207,
-"team_2":0.0947,
-"team_3":0.1421,
-"any":0.2575
+"team_1":0.0183,
+"team_2":0.0893,
+"team_3":0.1356,
+"any":0.2432
 },
-"dpoy":0.0005,
+"dpoy":0.0004,
 "all_def":{
-"team_1":0.0262,
-"team_2":0.0496,
-"any":0.0758
+"team_1":0.0261,
+"team_2":0.0452,
+"any":0.0713
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.4048,
-"any":0.4048
+"team_1":0.3966,
+"any":0.3966
 },
-"mip":0.0021
+"mip":0.0024
 },
 "stocks100":2.2,
 "team_drtg":108.7,
@@ -110,16 +110,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":47,
+"ts":46,
 "usage100":94,
 "ft_pct":21,
 "fg3a_rate":31,
 "fta_rate":95,
-"ast100":88,
+"ast100":89,
 "tov100":99,
 "dreb100":86,
 "oreb100":37,
-"blk100":42,
+"blk100":43,
 "stl100":43
 },
 "team_name":"Trail Blazers",
@@ -167,7 +167,7 @@
 "id":"3989",
 "name":"Blake Griffin",
 "season":2019,
-"similarity":27,
+"similarity":26,
 "seasons":[
 {
 "season":2018,
@@ -199,7 +199,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2021,
-"similarity":25,
+"similarity":24,
 "seasons":[
 {
 "season":2020,
@@ -231,7 +231,7 @@
 "id":"4701230",
 "name":"Jalen Johnson",
 "season":2026,
-"similarity":23,
+"similarity":22,
 "seasons":[
 {
 "season":2025,
@@ -251,7 +251,7 @@
 "id":"4432573",
 "name":"Paolo Banchero",
 "season":2025,
-"similarity":23,
+"similarity":22,
 "seasons":[
 {
 "season":2024,
@@ -275,7 +275,7 @@
 "id":"3992",
 "name":"James Harden",
 "season":2016,
-"similarity":23,
+"similarity":22,
 "seasons":[
 {
 "season":2015,
@@ -307,7 +307,7 @@
 "id":"4249",
 "name":"Gordon Hayward",
 "season":2015,
-"similarity":22,
+"similarity":21,
 "seasons":[
 {
 "season":2015,

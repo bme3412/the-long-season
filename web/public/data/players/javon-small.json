@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
+"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
-"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-02__d8f013551b__6a2507ece9",
+"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
 },
 "player":{
 "id":"4781746",
@@ -67,7 +67,7 @@
 56,
 71
 ],
-"proj_ppg":7.4,
+"proj_ppg":7.5,
 "min":477,
 "games_left":47,
 "max_gp":57,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.003,
-"any":0.003
+"team_1":0.001,
+"any":0.001
 },
 "mip":0.0
 },
@@ -116,11 +116,11 @@
 "fg3a_rate":50,
 "fta_rate":44,
 "ast100":97,
-"tov100":72,
-"dreb100":43,
+"tov100":71,
+"dreb100":42,
 "oreb100":44,
-"blk100":12,
-"stl100":35
+"blk100":11,
+"stl100":36
 },
 "team_name":"Grizzlies",
 "team_color":"#5D76A9",
@@ -137,7 +137,7 @@
 "id":"3997",
 "name":"Brandon Jennings",
 "season":2015,
-"similarity":51,
+"similarity":49,
 "seasons":[
 {
 "season":2015,
@@ -161,7 +161,7 @@
 "id":"3136776",
 "name":"D'Angelo Russell",
 "season":2022,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2021,
@@ -193,7 +193,7 @@
 "id":"3133601",
 "name":"Devonte' Graham",
 "season":2020,
-"similarity":43,
+"similarity":42,
 "seasons":[
 {
 "season":2019,
@@ -225,7 +225,7 @@
 "id":"2580782",
 "name":"Spencer Dinwiddie",
 "season":2018,
-"similarity":42,
+"similarity":41,
 "seasons":[
 {
 "season":2017,
@@ -257,7 +257,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2015,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2015,
@@ -285,7 +285,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2023,
-"similarity":37,
+"similarity":36,
 "seasons":[
 {
 "season":2023,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
+"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
-"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-02__d8f013551b__6a2507ece9",
+"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
 },
 "player":{
 "id":"4432446",
@@ -55,7 +55,7 @@
 "fg3a_rate":0.426,
 "fta_rate":0.296,
 "impact":-1.1,
-"impact_season":-1.2,
+"impact_season":-1.1,
 "war":0.2,
 "proj_war":[
 -0.6,
@@ -63,15 +63,15 @@
 1.5
 ],
 "proj_gp":[
-47,
-65,
-75
+46,
+64,
+74
 ],
 "proj_ppg":5.0,
 "min":390,
-"games_left":48,
-"max_gp":57,
-"can_miss":-8,
+"games_left":47,
+"max_gp":56,
+"can_miss":-9,
 "ineligible_65":true,
 "p65":0.0,
 "injury":null,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0003,
-"any":0.0003
+"team_1":0.0006,
+"any":0.0006
 },
 "mip":0.0
 },
@@ -112,11 +112,11 @@
 "percentiles":{
 "ts":48,
 "usage100":29,
-"ft_pct":15,
+"ft_pct":14,
 "fg3a_rate":42,
 "fta_rate":62,
 "ast100":14,
-"tov100":11,
+"tov100":12,
 "dreb100":88,
 "oreb100":81,
 "blk100":1,
@@ -155,7 +155,7 @@
 "id":"4397136",
 "name":"Saddiq Bey",
 "season":2024,
-"similarity":59,
+"similarity":58,
 "seasons":[
 {
 "season":2023,
@@ -179,7 +179,7 @@
 "id":"3032978",
 "name":"Dario Saric",
 "season":2019,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2018,
@@ -207,7 +207,7 @@
 "id":"4278031",
 "name":"Oshae Brissett",
 "season":2022,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2021,
@@ -235,7 +235,7 @@
 "id":"3907823",
 "name":"Terance Mann",
 "season":2022,
-"similarity":43,
+"similarity":42,
 "seasons":[
 {
 "season":2021,
@@ -267,7 +267,7 @@
 "id":"4395723",
 "name":"Keldon Johnson",
 "season":2025,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2024,
@@ -288,37 +288,35 @@
 ]
 },
 {
-"id":"4432813",
-"name":"Jeremiah Robinson-Earl",
-"season":2025,
-"similarity":40,
+"id":"6578",
+"name":"Harrison Barnes",
+"season":2015,
+"similarity":39,
 "seasons":[
 {
-"season":2024,
-"war":-0.1
+"season":2015,
+"war":3.1
 },
 {
-"season":2025,
-"war":-0.0
+"season":2016,
+"war":1.6
 },
 {
-"season":2026,
-"war":-0.5
+"season":2017,
+"war":0.1
+},
+{
+"season":2018,
+"war":1.2
+},
+{
+"season":2019,
+"war":1.4
 }
 ]
 }
 ],
 "game_log":[
-{
-"date":"2026-11-15",
-"opp":"IND",
-"min":25.0,
-"pts":11.0,
-"reb":7.0,
-"ast":1.0,
-"pm":11.0,
-"dnp":false
-},
 {
 "date":"2026-11-16",
 "opp":"BKN",
@@ -508,6 +506,16 @@
 "ast":0.0,
 "pm":-7.0,
 "dnp":false
+},
+{
+"date":"2027-01-01",
+"opp":"MIL",
+"min":0.0,
+"pts":0.0,
+"reb":0.0,
+"ast":0.0,
+"pm":0.0,
+"dnp":true
 }
 ],
 "profile":[

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
+"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
-"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-02__d8f013551b__6a2507ece9",
+"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
 },
 "player":{
 "id":"4576087",
@@ -73,21 +73,21 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.627,
+"p65":0.6412,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0003,
-"team_3":0.001,
-"any":0.0014
+"team_1":0.0003,
+"team_2":0.0001,
+"team_3":0.0006,
+"any":0.001
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0058,
-"team_2":0.0081,
-"any":0.0139
+"team_1":0.006,
+"team_2":0.0089,
+"any":0.0149
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0041,
-"any":0.0041
+"team_1":0.0037,
+"any":0.0037
 },
 "mip":0.0
 },
@@ -110,12 +110,12 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":16,
+"ts":15,
 "usage100":51,
-"ft_pct":16,
+"ft_pct":15,
 "fg3a_rate":39,
-"fta_rate":41,
-"ast100":31,
+"fta_rate":40,
+"ast100":30,
 "tov100":43,
 "dreb100":45,
 "oreb100":44,
@@ -155,7 +155,7 @@
 "id":"4278078",
 "name":"P.J. Washington",
 "season":2021,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2020,
@@ -187,7 +187,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2024,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2023,
@@ -215,7 +215,7 @@
 "id":"4423545",
 "name":"Darius Bazley",
 "season":2022,
-"similarity":35,
+"similarity":34,
 "seasons":[
 {
 "season":2021,
@@ -239,7 +239,7 @@
 "id":"5106268",
 "name":"Nae'Qwan Tomlin",
 "season":2026,
-"similarity":31,
+"similarity":30,
 "seasons":[
 {
 "season":2025,
@@ -255,7 +255,7 @@
 "id":"3923250",
 "name":"PJ Dozier",
 "season":2021,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2020,
@@ -283,7 +283,7 @@
 "id":"4431671",
 "name":"Jaden McDaniels",
 "season":2022,
-"similarity":27,
+"similarity":26,
 "seasons":[
 {
 "season":2021,

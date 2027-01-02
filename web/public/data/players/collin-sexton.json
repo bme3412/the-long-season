@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
+"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
-"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-02__d8f013551b__6a2507ece9",
+"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
 },
 "player":{
 "id":"4277811",
@@ -58,8 +58,8 @@
 "impact_season":-3.3,
 "war":-0.0,
 "proj_war":[
--1.5,
--0.1,
+-1.4,
+-0.0,
 1.4
 ],
 "proj_gp":[
@@ -112,15 +112,15 @@
 "percentiles":{
 "ts":30,
 "usage100":86,
-"ft_pct":37,
+"ft_pct":36,
 "fg3a_rate":39,
-"fta_rate":57,
-"ast100":71,
+"fta_rate":56,
+"ast100":72,
 "tov100":90,
 "dreb100":5,
-"oreb100":55,
-"blk100":42,
-"stl100":58
+"oreb100":54,
+"blk100":43,
+"stl100":59
 },
 "team_name":"Lakers",
 "team_color":"#552583",
@@ -179,7 +179,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2024,
-"similarity":46,
+"similarity":45,
 "seasons":[
 {
 "season":2023,
@@ -207,7 +207,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2022,
-"similarity":43,
+"similarity":41,
 "seasons":[
 {
 "season":2021,
@@ -239,7 +239,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2022,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2021,
@@ -271,7 +271,7 @@
 "id":"4299",
 "name":"Jeremy Lin",
 "season":2016,
-"similarity":38,
+"similarity":37,
 "seasons":[
 {
 "season":2015,
@@ -299,7 +299,7 @@
 "id":"6448",
 "name":"Brandon Knight",
 "season":2016,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2015,
@@ -327,7 +327,7 @@
 "id":"4066259",
 "name":"De'Aaron Fox",
 "season":2022,
-"similarity":33,
+"similarity":32,
 "seasons":[
 {
 "season":2021,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
+"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
-"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-02__d8f013551b__6a2507ece9",
+"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
 },
 "player":{
 "id":"5105839",
@@ -58,7 +58,7 @@
 "impact_season":-0.3,
 "war":0.3,
 "proj_war":[
--1.0,
+-1.1,
 0.7,
 2.6
 ],
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":65,
+"ts":66,
 "usage100":75,
 "ft_pct":59,
 "fg3a_rate":65,
@@ -118,8 +118,8 @@
 "ast100":37,
 "tov100":66,
 "dreb100":65,
-"oreb100":31,
-"blk100":38,
+"oreb100":32,
+"blk100":39,
 "stl100":29
 },
 "team_name":"Jazz",
@@ -149,7 +149,7 @@
 "id":"4683747",
 "name":"Jaylon Tyson",
 "season":2026,
-"similarity":72,
+"similarity":71,
 "seasons":[
 {
 "season":2025,
@@ -169,7 +169,7 @@
 "id":"3919454",
 "name":"Terence Davis",
 "season":2020,
-"similarity":62,
+"similarity":61,
 "seasons":[
 {
 "season":2020,
@@ -193,7 +193,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2022,
-"similarity":58,
+"similarity":57,
 "seasons":[
 {
 "season":2021,
@@ -225,7 +225,7 @@
 "id":"4395725",
 "name":"Tyler Herro",
 "season":2023,
-"similarity":57,
+"similarity":56,
 "seasons":[
 {
 "season":2022,
@@ -249,7 +249,7 @@
 },
 {
 "season":2027,
-"war":0.2
+"war":0.3
 }
 ]
 },
@@ -257,7 +257,7 @@
 "id":"3907822",
 "name":"Malik Beasley",
 "season":2021,
-"similarity":55,
+"similarity":54,
 "seasons":[
 {
 "season":2020,
@@ -289,7 +289,7 @@
 "id":"3917376",
 "name":"Jaylen Brown",
 "season":2020,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2019,

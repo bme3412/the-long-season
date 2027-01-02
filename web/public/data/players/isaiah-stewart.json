@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
+"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
-"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-02__d8f013551b__6a2507ece9",
+"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
 },
 "player":{
 "id":"4432810",
@@ -63,7 +63,7 @@
 2.6
 ],
 "proj_gp":[
-47,
+48,
 65,
 75
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0023,
-"any":0.0023
+"team_1":0.0026,
+"any":0.0026
 },
 "mip":0.0
 },
@@ -110,8 +110,8 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":79,
-"usage100":71,
+"ts":80,
+"usage100":72,
 "ft_pct":69,
 "fg3a_rate":25,
 "fta_rate":46,
@@ -120,7 +120,7 @@
 "dreb100":65,
 "oreb100":87,
 "blk100":96,
-"stl100":2
+"stl100":1
 },
 "team_name":"Grizzlies",
 "team_color":"#5D76A9",
@@ -167,7 +167,7 @@
 "id":"3133628",
 "name":"Myles Turner",
 "season":2024,
-"similarity":37,
+"similarity":36,
 "seasons":[
 {
 "season":2023,
@@ -195,7 +195,7 @@
 "id":"4396971",
 "name":"Naz Reid",
 "season":2021,
-"similarity":35,
+"similarity":34,
 "seasons":[
 {
 "season":2020,
@@ -227,7 +227,7 @@
 "id":"3439",
 "name":"Serge Ibaka",
 "season":2017,
-"similarity":34,
+"similarity":32,
 "seasons":[
 {
 "season":2016,
@@ -259,7 +259,7 @@
 "id":"3908845",
 "name":"John Collins",
 "season":2024,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2023,
@@ -287,7 +287,7 @@
 "id":"2596107",
 "name":"Alex Len",
 "season":2019,
-"similarity":24,
+"similarity":23,
 "seasons":[
 {
 "season":2018,
@@ -319,7 +319,7 @@
 "id":"4397189",
 "name":"Jalen Smith",
 "season":2023,
-"similarity":24,
+"similarity":23,
 "seasons":[
 {
 "season":2022,

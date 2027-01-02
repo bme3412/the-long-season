@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
+"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
-"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-02__d8f013551b__6a2507ece9",
+"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
 },
 "player":{
 "id":"3134903",
@@ -58,14 +58,14 @@
 "impact_season":-2.7,
 "war":0.4,
 "proj_war":[
--0.4,
+-0.3,
 0.8,
 2.2
 ],
 "proj_gp":[
 49,
 66,
-77
+76
 ],
 "proj_ppg":5.5,
 "min":443,
@@ -75,8 +75,8 @@
 "ineligible_65":true,
 "p65":0.0,
 "injury":{
-"status":"Day-To-Day",
-"return_date":"2027-01-02"
+"status":"Out",
+"return_date":"2027-01-06"
 },
 "awards":{
 "mvp":0.0,
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0005,
-"any":0.0005
+"team_1":0.0003,
+"any":0.0003
 },
 "mip":0.0
 },
@@ -119,10 +119,10 @@
 "fg3a_rate":31,
 "fta_rate":1,
 "ast100":37,
-"tov100":53,
+"tov100":54,
 "dreb100":35,
 "oreb100":79,
-"blk100":12,
+"blk100":11,
 "stl100":94
 },
 "team_name":"Warriors",
@@ -194,7 +194,7 @@
 "id":"3244",
 "name":"Thaddeus Young",
 "season":2020,
-"similarity":18,
+"similarity":17,
 "seasons":[
 {
 "season":2019,
@@ -226,7 +226,7 @@
 "id":"2367",
 "name":"Tony Allen",
 "season":2017,
-"similarity":18,
+"similarity":17,
 "seasons":[
 {
 "season":2016,
@@ -242,7 +242,7 @@
 "id":"6637",
 "name":"Kent Bazemore",
 "season":2021,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2020,
@@ -286,7 +286,7 @@
 "id":"2991139",
 "name":"Kris Dunn",
 "season":2026,
-"similarity":12,
+"similarity":11,
 "seasons":[
 {
 "season":2025,
@@ -306,7 +306,7 @@
 "id":"2527963",
 "name":"Victor Oladipo",
 "season":2023,
-"similarity":12,
+"similarity":11,
 "seasons":[
 {
 "season":2022,

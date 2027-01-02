@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
+"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
-"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-02__d8f013551b__6a2507ece9",
+"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
 },
 "player":{
 "id":"2490149",
@@ -60,7 +60,7 @@
 "proj_war":[
 -0.5,
 0.6,
-2.8
+2.9
 ],
 "proj_gp":[
 16,
@@ -73,7 +73,7 @@
 "max_gp":65,
 "can_miss":0,
 "ineligible_65":false,
-"p65":0.0,
+"p65":0.0002,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0018,
-"any":0.0018
+"team_1":0.0024,
+"any":0.0024
 },
 "mip":0.0
 },
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":20,
+"ts":19,
 "usage100":79,
 "ft_pct":61,
 "fg3a_rate":40,
@@ -118,7 +118,7 @@
 "ast100":76,
 "tov100":73,
 "dreb100":19,
-"oreb100":17,
+"oreb100":16,
 "blk100":57,
 "stl100":69
 },
@@ -203,7 +203,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2021,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2020,
@@ -223,7 +223,7 @@
 "id":"1987",
 "name":"Dwyane Wade",
 "season":2019,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2018,
@@ -239,7 +239,7 @@
 "id":"165",
 "name":"Jamal Crawford",
 "season":2017,
-"similarity":34,
+"similarity":32,
 "seasons":[
 {
 "season":2016,
@@ -267,7 +267,7 @@
 "id":"2581018",
 "name":"Kentavious Caldwell-Pope",
 "season":2026,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2025,
@@ -279,7 +279,7 @@
 },
 {
 "season":2027,
-"war":-0.0
+"war":0.0
 }
 ]
 },
@@ -287,7 +287,7 @@
 "id":"2382",
 "name":"Devin Harris",
 "season":2018,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2017,
@@ -307,7 +307,7 @@
 "id":"4238",
 "name":"Eric Bledsoe",
 "season":2022,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2021,

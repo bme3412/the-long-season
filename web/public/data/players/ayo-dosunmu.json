@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
+"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
-"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-02__d8f013551b__6a2507ece9",
+"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
 },
 "player":{
 "id":"4397002",
@@ -63,7 +63,7 @@
 6.4
 ],
 "proj_gp":[
-64,
+63,
 78,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8899,
+"p65":0.8805,
 "injury":null,
 "awards":{
-"mvp":0.0004,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.0052,
-"team_2":0.0291,
-"team_3":0.0672,
-"any":0.1015
+"team_1":0.0043,
+"team_2":0.0283,
+"team_3":0.0657,
+"any":0.0983
 },
-"dpoy":0.0012,
+"dpoy":0.0018,
 "all_def":{
-"team_1":0.052,
-"team_2":0.1008,
-"any":0.1528
+"team_1":0.0548,
+"team_2":0.095,
+"any":0.1498
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.196,
-"any":0.196
+"team_1":0.1893,
+"any":0.1893
 },
-"mip":0.0031
+"mip":0.003
 },
 "stocks100":2.6,
 "team_drtg":106.8,
@@ -115,10 +115,10 @@
 "ft_pct":64,
 "fg3a_rate":30,
 "fta_rate":20,
-"ast100":62,
+"ast100":63,
 "tov100":66,
 "dreb100":37,
-"oreb100":17,
+"oreb100":16,
 "blk100":51,
 "stl100":64
 },
@@ -161,7 +161,7 @@
 "id":"2990984",
 "name":"Buddy Hield",
 "season":2018,
-"similarity":61,
+"similarity":60,
 "seasons":[
 {
 "season":2017,
@@ -193,7 +193,7 @@
 "id":"4065670",
 "name":"Bruce Brown",
 "season":2023,
-"similarity":56,
+"similarity":55,
 "seasons":[
 {
 "season":2022,
@@ -221,7 +221,7 @@
 "id":"6637",
 "name":"Kent Bazemore",
 "season":2016,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2015,
@@ -253,7 +253,7 @@
 "id":"3056247",
 "name":"Kendrick Nunn",
 "season":2021,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2020,
@@ -273,7 +273,7 @@
 "id":"3037789",
 "name":"Bogdan Bogdanovic",
 "season":2020,
-"similarity":53,
+"similarity":52,
 "seasons":[
 {
 "season":2019,
@@ -305,7 +305,7 @@
 "id":"2566769",
 "name":"Malcolm Brogdon",
 "season":2018,
-"similarity":52,
+"similarity":51,
 "seasons":[
 {
 "season":2017,

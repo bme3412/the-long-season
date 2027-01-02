@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
+"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
-"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-02__d8f013551b__6a2507ece9",
+"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
 },
 "player":{
 "id":"4066383",
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8793,
+"p65":0.875,
 "injury":null,
 "awards":{
-"mvp":0.0007,
+"mvp":0.0004,
 "all_nba":{
-"team_1":0.0057,
-"team_2":0.0255,
-"team_3":0.0612,
-"any":0.0924
+"team_1":0.0035,
+"team_2":0.0286,
+"team_3":0.064,
+"any":0.0961
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.007,
-"team_2":0.0113,
-"any":0.0183
+"team_1":0.0055,
+"team_2":0.0106,
+"any":0.0161
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1933,
-"any":0.1933
+"team_1":0.1953,
+"any":0.1953
 },
-"mip":0.0007
+"mip":0.0004
 },
 "stocks100":2.3,
 "team_drtg":114.5,
@@ -110,16 +110,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":67,
+"ts":68,
 "usage100":62,
-"ft_pct":61,
+"ft_pct":62,
 "fg3a_rate":46,
 "fta_rate":45,
-"ast100":53,
-"tov100":16,
+"ast100":52,
+"tov100":15,
 "dreb100":79,
 "oreb100":58,
-"blk100":42,
+"blk100":43,
 "stl100":53
 },
 "team_name":"Suns",
@@ -173,7 +173,7 @@
 "id":"4278580",
 "name":"Sandro Mamukelashvili",
 "season":2026,
-"similarity":60,
+"similarity":59,
 "seasons":[
 {
 "season":2025,
@@ -193,7 +193,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2021,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2020,
@@ -225,7 +225,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2023,
-"similarity":50,
+"similarity":49,
 "seasons":[
 {
 "season":2022,
@@ -257,7 +257,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2017,
-"similarity":46,
+"similarity":45,
 "seasons":[
 {
 "season":2016,
@@ -289,7 +289,7 @@
 "id":"3970",
 "name":"DeMarre Carroll",
 "season":2015,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2015,
@@ -317,7 +317,7 @@
 "id":"2767",
 "name":"Ersan Ilyasova",
 "season":2015,
-"similarity":44,
+"similarity":42,
 "seasons":[
 {
 "season":2015,

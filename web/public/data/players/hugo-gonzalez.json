@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
+"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
-"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-02__d8f013551b__6a2507ece9",
+"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
 },
 "player":{
 "id":"5175647",
@@ -58,9 +58,9 @@
 "impact_season":-2.0,
 "war":0.1,
 "proj_war":[
--1.0,
+-1.1,
 0.2,
-1.6
+1.5
 ],
 "proj_gp":[
 62,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0012,
-"any":0.0012
+"team_1":0.0009,
+"any":0.0009
 },
 "mip":0.0
 },
@@ -110,7 +110,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":14,
+"ts":13,
 "usage100":18,
 "ft_pct":17,
 "fg3a_rate":74,
@@ -118,7 +118,7 @@
 "ast100":10,
 "tov100":36,
 "dreb100":56,
-"oreb100":74,
+"oreb100":75,
 "blk100":72,
 "stl100":53
 },
@@ -137,7 +137,7 @@
 "id":"4683021",
 "name":"Deni Avdija",
 "season":2022,
-"similarity":53,
+"similarity":52,
 "seasons":[
 {
 "season":2021,
@@ -169,7 +169,7 @@
 "id":"4066218",
 "name":"Grant Williams",
 "season":2020,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2020,
@@ -197,7 +197,7 @@
 "id":"5174563",
 "name":"Kyshawn George",
 "season":2025,
-"similarity":50,
+"similarity":48,
 "seasons":[
 {
 "season":2025,
@@ -209,7 +209,7 @@
 },
 {
 "season":2027,
-"war":-0.0
+"war":-0.1
 }
 ]
 },
@@ -217,7 +217,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2019,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2018,
@@ -249,7 +249,7 @@
 "id":"5081727",
 "name":"Sidy Cissoko",
 "season":2026,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2025,
@@ -269,7 +269,7 @@
 "id":"4278078",
 "name":"P.J. Washington",
 "season":2020,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2020,

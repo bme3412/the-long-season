@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
+"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
-"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-02__d8f013551b__6a2507ece9",
+"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
 },
 "player":{
 "id":"4576086",
@@ -67,7 +67,7 @@
 51,
 65
 ],
-"proj_ppg":6.2,
+"proj_ppg":6.1,
 "min":358,
 "games_left":46,
 "max_gp":56,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0002,
-"any":0.0002
+"team_1":0.0,
+"any":0.0
 },
 "mip":0.0
 },
@@ -116,10 +116,10 @@
 "fg3a_rate":43,
 "fta_rate":84,
 "ast100":35,
-"tov100":53,
+"tov100":54,
 "dreb100":15,
-"oreb100":31,
-"blk100":42,
+"oreb100":32,
+"blk100":43,
 "stl100":95
 },
 "team_name":"Pelicans",
@@ -155,7 +155,7 @@
 "id":"4277813",
 "name":"Herbert Jones",
 "season":2023,
-"similarity":42,
+"similarity":41,
 "seasons":[
 {
 "season":2022,
@@ -187,7 +187,7 @@
 "id":"4592691",
 "name":"Jake LaRavia",
 "season":2026,
-"similarity":40,
+"similarity":39,
 "seasons":[
 {
 "season":2025,
@@ -207,7 +207,7 @@
 "id":"4433137",
 "name":"Ziaire Williams",
 "season":2026,
-"similarity":31,
+"similarity":30,
 "seasons":[
 {
 "season":2025,
@@ -227,7 +227,7 @@
 "id":"4606840",
 "name":"Jamir Watkins",
 "season":2026,
-"similarity":23,
+"similarity":22,
 "seasons":[
 {
 "season":2026,
@@ -239,7 +239,7 @@
 "id":"4395627",
 "name":"Cam Reddish",
 "season":2022,
-"similarity":21,
+"similarity":20,
 "seasons":[
 {
 "season":2021,
@@ -267,7 +267,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2023,
-"similarity":20,
+"similarity":19,
 "seasons":[
 {
 "season":2022,

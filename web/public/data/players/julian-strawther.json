@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
+"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
-"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-02__d8f013551b__6a2507ece9",
+"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
 },
 "player":{
 "id":"4432181",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0008,
-"any":0.0008
+"team_1":0.0006,
+"any":0.0006
 },
 "mip":0.0
 },
@@ -114,11 +114,11 @@
 "usage100":79,
 "ft_pct":78,
 "fg3a_rate":69,
-"fta_rate":47,
+"fta_rate":48,
 "ast100":55,
 "tov100":63,
-"dreb100":49,
-"oreb100":22,
+"dreb100":50,
+"oreb100":23,
 "blk100":1,
 "stl100":69
 },
@@ -149,7 +149,7 @@
 "id":"4397014",
 "name":"Quentin Grimes",
 "season":2025,
-"similarity":76,
+"similarity":75,
 "seasons":[
 {
 "season":2024,
@@ -173,7 +173,7 @@
 "id":"6588",
 "name":"Evan Fournier",
 "season":2016,
-"similarity":55,
+"similarity":54,
 "seasons":[
 {
 "season":2015,
@@ -205,7 +205,7 @@
 "id":"3917376",
 "name":"Jaylen Brown",
 "season":2020,
-"similarity":52,
+"similarity":51,
 "seasons":[
 {
 "season":2019,
@@ -237,7 +237,7 @@
 "id":"6609",
 "name":"Khris Middleton",
 "season":2018,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2017,
@@ -269,7 +269,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2025,
-"similarity":50,
+"similarity":49,
 "seasons":[
 {
 "season":2024,
@@ -293,7 +293,7 @@
 "id":"4278039",
 "name":"Nickeil Alexander-Walker",
 "season":2026,
-"similarity":46,
+"similarity":45,
 "seasons":[
 {
 "season":2025,

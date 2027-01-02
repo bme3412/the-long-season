@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
+"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
-"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-02__d8f013551b__6a2507ece9",
+"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
 },
 "player":{
 "id":"4251",
@@ -73,21 +73,21 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.6289,
+"p65":0.6342,
 "injury":null,
 "awards":{
-"mvp":0.0037,
+"mvp":0.0027,
 "all_nba":{
-"team_1":0.0247,
-"team_2":0.1012,
-"team_3":0.1454,
-"any":0.2713
+"team_1":0.022,
+"team_2":0.0996,
+"team_3":0.1468,
+"any":0.2684
 },
 "dpoy":0.009,
 "all_def":{
-"team_1":0.0896,
-"team_2":0.1227,
-"any":0.2123
+"team_1":0.0858,
+"team_2":0.1262,
+"any":0.212
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.3569,
-"any":0.3569
+"team_1":0.348,
+"any":0.348
 },
-"mip":0.0033
+"mip":0.0024
 },
 "stocks100":3.6,
 "team_drtg":105.1,
@@ -110,16 +110,16 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":45,
+"ts":44,
 "usage100":88,
 "ft_pct":68,
 "fg3a_rate":62,
 "fta_rate":22,
-"ast100":67,
+"ast100":66,
 "tov100":87,
-"dreb100":63,
-"oreb100":17,
-"blk100":23,
+"dreb100":61,
+"oreb100":16,
+"blk100":22,
 "stl100":96
 },
 "team_name":"Celtics",
@@ -203,7 +203,7 @@
 "id":"272",
 "name":"Manu Ginobili",
 "season":2016,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2015,
@@ -227,7 +227,7 @@
 "id":"6450",
 "name":"Kawhi Leonard",
 "season":2025,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2024,
@@ -315,7 +315,7 @@
 "id":"3134903",
 "name":"Gary Payton II",
 "season":2026,
-"similarity":3,
+"similarity":2,
 "seasons":[
 {
 "season":2025,
@@ -335,7 +335,7 @@
 "id":"2991350",
 "name":"Alex Caruso",
 "season":2026,
-"similarity":3,
+"similarity":2,
 "seasons":[
 {
 "season":2025,

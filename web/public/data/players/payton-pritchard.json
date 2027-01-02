@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
+"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
-"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-02__d8f013551b__6a2507ece9",
+"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
 },
 "player":{
 "id":"4066354",
@@ -63,7 +63,7 @@
 7.8
 ],
 "proj_gp":[
-50,
+51,
 71,
 78
 ],
@@ -73,21 +73,21 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6458,
+"p65":0.6559,
 "injury":null,
 "awards":{
-"mvp":0.0011,
+"mvp":0.0013,
 "all_nba":{
-"team_1":0.0079,
-"team_2":0.0459,
-"team_3":0.0906,
-"any":0.1444
+"team_1":0.008,
+"team_2":0.0449,
+"team_3":0.0932,
+"any":0.1461
 },
 "dpoy":0.0005,
 "all_def":{
-"team_1":0.0078,
-"team_2":0.0176,
-"any":0.0254
+"team_1":0.008,
+"team_2":0.0197,
+"any":0.0277
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.2033,
+"smoy":0.2241,
 "all_star":{
-"team_1":0.1551,
-"any":0.1551
+"team_1":0.1629,
+"any":0.1629
 },
-"mip":0.0002
+"mip":0.0003
 },
 "stocks100":1.4,
 "team_drtg":105.1,
@@ -112,9 +112,9 @@
 "percentiles":{
 "ts":37,
 "usage100":72,
-"ft_pct":63,
+"ft_pct":64,
 "fg3a_rate":70,
-"fta_rate":20,
+"fta_rate":21,
 "ast100":77,
 "tov100":46,
 "dreb100":7,
@@ -167,7 +167,7 @@
 "id":"6443",
 "name":"Reggie Jackson",
 "season":2021,
-"similarity":70,
+"similarity":69,
 "seasons":[
 {
 "season":2020,
@@ -223,7 +223,7 @@
 "id":"4004",
 "name":"Patty Mills",
 "season":2017,
-"similarity":59,
+"similarity":58,
 "seasons":[
 {
 "season":2016,
@@ -255,7 +255,7 @@
 "id":"2566769",
 "name":"Malcolm Brogdon",
 "season":2021,
-"similarity":56,
+"similarity":55,
 "seasons":[
 {
 "season":2020,
@@ -287,7 +287,7 @@
 "id":"3074752",
 "name":"Terry Rozier",
 "season":2024,
-"similarity":55,
+"similarity":54,
 "seasons":[
 {
 "season":2023,
@@ -307,7 +307,7 @@
 "id":"4351851",
 "name":"Anfernee Simons",
 "season":2025,
-"similarity":53,
+"similarity":52,
 "seasons":[
 {
 "season":2024,

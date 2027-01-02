@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
+"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
-"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-02__d8f013551b__6a2507ece9",
+"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
 },
 "player":{
 "id":"3133603",
@@ -58,9 +58,9 @@
 "impact_season":1.2,
 "war":1.1,
 "proj_war":[
-0.6,
+0.5,
 2.3,
-4.6
+4.7
 ],
 "proj_gp":[
 52,
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.6719,
+"p65":0.6782,
 "injury":null,
 "awards":{
-"mvp":0.0002,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0003,
-"team_2":0.0008,
-"team_3":0.0018,
-"any":0.0029
+"team_1":0.0001,
+"team_2":0.001,
+"team_3":0.0028,
+"any":0.0039
 },
-"dpoy":0.0002,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0072,
-"team_2":0.0153,
-"any":0.0225
+"team_1":0.0084,
+"team_2":0.0151,
+"any":0.0235
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0148,
-"any":0.0148
+"team_1":0.0182,
+"any":0.0182
 },
-"mip":0.0007
+"mip":0.0004
 },
 "stocks100":3.4,
 "team_drtg":113.0,
@@ -110,17 +110,17 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":64,
+"ts":65,
 "usage100":51,
 "ft_pct":43,
 "fg3a_rate":57,
 "fta_rate":69,
-"ast100":4,
+"ast100":3,
 "tov100":7,
 "dreb100":33,
 "oreb100":37,
 "blk100":83,
-"stl100":58
+"stl100":59
 },
 "team_name":"Pacers",
 "team_color":"#002D62",
@@ -197,7 +197,7 @@
 "id":"2797",
 "name":"Marvin Williams",
 "season":2018,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2017,
@@ -221,7 +221,7 @@
 "id":"6440",
 "name":"Tobias Harris",
 "season":2025,
-"similarity":35,
+"similarity":34,
 "seasons":[
 {
 "season":2024,
@@ -237,7 +237,7 @@
 },
 {
 "season":2027,
-"war":0.5
+"war":0.6
 }
 ]
 },
@@ -245,7 +245,7 @@
 "id":"3934719",
 "name":"OG Anunoby",
 "season":2025,
-"similarity":33,
+"similarity":32,
 "seasons":[
 {
 "season":2024,
@@ -269,7 +269,7 @@
 "id":"3059319",
 "name":"Andrew Wiggins",
 "season":2026,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2025,
@@ -289,7 +289,7 @@
 "id":"3936099",
 "name":"Derrick Jones Jr.",
 "season":2026,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2025,
@@ -309,7 +309,7 @@
 "id":"3948153",
 "name":"Chris Boucher",
 "season":2023,
-"similarity":29,
+"similarity":27,
 "seasons":[
 {
 "season":2022,

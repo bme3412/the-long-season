@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-01T21:16:51.855020+00:00",
+"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-01__3f4a205a8f__6a2507ece9",
-"team_run":"2027-01-01T2114Z__1b9f6d77ce__8d38fdd9d5"
+"run_id":"2027-01-02__d8f013551b__6a2507ece9",
+"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
 },
 "player":{
 "id":"4433247",
@@ -60,10 +60,10 @@
 "proj_war":[
 -0.7,
 0.7,
-2.4
+2.5
 ],
 "proj_gp":[
-46,
+45,
 59,
 65
 ],
@@ -73,7 +73,7 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.0555,
+"p65":0.0576,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-27"
@@ -82,15 +82,15 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0001,
-"team_3":0.0005,
-"any":0.0006
+"team_2":0.0,
+"team_3":0.0004,
+"any":0.0004
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0019,
-"team_2":0.0034,
-"any":0.0053
+"team_1":0.002,
+"team_2":0.0029,
+"any":0.0049
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0161,
-"any":0.0161
+"team_1":0.0146,
+"any":0.0146
 },
 "mip":0.0001
 },
@@ -115,13 +115,13 @@
 "percentiles":{
 "ts":31,
 "usage100":61,
-"ft_pct":14,
+"ft_pct":13,
 "fg3a_rate":32,
 "fta_rate":73,
 "ast100":42,
-"tov100":53,
+"tov100":54,
 "dreb100":56,
-"oreb100":55,
+"oreb100":54,
 "blk100":57,
 "stl100":43
 },
@@ -224,7 +224,7 @@
 "id":"6462",
 "name":"Marcus Morris Sr.",
 "season":2016,
-"similarity":60,
+"similarity":59,
 "seasons":[
 {
 "season":2015,
@@ -256,7 +256,7 @@
 "id":"4395723",
 "name":"Keldon Johnson",
 "season":2024,
-"similarity":59,
+"similarity":58,
 "seasons":[
 {
 "season":2023,
@@ -284,7 +284,7 @@
 "id":"3917376",
 "name":"Jaylen Brown",
 "season":2018,
-"similarity":58,
+"similarity":57,
 "seasons":[
 {
 "season":2017,
@@ -316,7 +316,7 @@
 "id":"2583632",
 "name":"Royce O'Neale",
 "season":2018,
-"similarity":57,
+"similarity":56,
 "seasons":[
 {
 "season":2018,
