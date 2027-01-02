@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
+"forecast_ts":"2027-01-02T19:19:41.227406+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
-"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
+"run_id":"2027-01-02__a7d1661b67__6a2507ece9",
+"team_run":"2027-01-02T1917Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"3059319",
@@ -63,7 +63,7 @@
 2.1
 ],
 "proj_gp":[
-51,
+52,
 71,
 79
 ],
@@ -73,7 +73,7 @@
 "max_gp":72,
 "can_miss":7,
 "ineligible_65":false,
-"p65":0.0027,
+"p65":0.0013,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -203,7 +203,7 @@
 "id":"4023",
 "name":"Garrett Temple",
 "season":2019,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2018,
@@ -235,7 +235,7 @@
 "id":"2991070",
 "name":"Jerami Grant",
 "season":2025,
-"similarity":52,
+"similarity":51,
 "seasons":[
 {
 "season":2024,
@@ -259,7 +259,7 @@
 "id":"3899664",
 "name":"Simone Fontecchio",
 "season":2025,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2024,
@@ -283,7 +283,7 @@
 "id":"4032",
 "name":"Wesley Matthews",
 "season":2019,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2018,
@@ -315,7 +315,7 @@
 "id":"2579321",
 "name":"James Ennis III",
 "season":2020,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2019,
@@ -339,7 +339,7 @@
 "id":"3201",
 "name":"Jared Dudley",
 "season":2019,
-"similarity":46,
+"similarity":45,
 "seasons":[
 {
 "season":2018,

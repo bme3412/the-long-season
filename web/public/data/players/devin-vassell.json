@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
+"forecast_ts":"2027-01-02T19:19:41.227406+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
-"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
+"run_id":"2027-01-02__a7d1661b67__6a2507ece9",
+"team_run":"2027-01-02T1917Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"4395630",
@@ -64,30 +64,30 @@
 ],
 "proj_gp":[
 54,
-72,
+71,
 78
 ],
-"proj_ppg":12.4,
+"proj_ppg":12.3,
 "min":1068,
 "games_left":45,
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.7555,
+"p65":0.7511,
 "injury":null,
 "awards":{
-"mvp":0.0013,
+"mvp":0.0006,
 "all_nba":{
-"team_1":0.0046,
-"team_2":0.0324,
-"team_3":0.0781,
-"any":0.1151
+"team_1":0.0047,
+"team_2":0.0354,
+"team_3":0.0727,
+"any":0.1128
 },
-"dpoy":0.0065,
+"dpoy":0.0063,
 "all_def":{
-"team_1":0.0846,
-"team_2":0.1379,
-"any":0.2225
+"team_1":0.086,
+"team_2":0.1294,
+"any":0.2154
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.17,
-"any":0.17
+"team_1":0.1644,
+"any":0.1644
 },
 "mip":0.0002
 },
@@ -167,7 +167,7 @@
 "id":"4066436",
 "name":"De'Anthony Melton",
 "season":2024,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2023,
@@ -195,7 +195,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2016,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2015,
@@ -227,7 +227,7 @@
 "id":"2581018",
 "name":"Kentavious Caldwell-Pope",
 "season":2018,
-"similarity":40,
+"similarity":39,
 "seasons":[
 {
 "season":2017,
@@ -259,7 +259,7 @@
 "id":"6619",
 "name":"Terrence Ross",
 "season":2017,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2016,
@@ -291,7 +291,7 @@
 "id":"2594922",
 "name":"Otto Porter Jr.",
 "season":2019,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2018,
@@ -323,7 +323,7 @@
 "id":"4431823",
 "name":"Miles McBride",
 "season":2025,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2024,

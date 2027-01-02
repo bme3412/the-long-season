@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
+"forecast_ts":"2027-01-02T19:19:41.227406+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
-"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
+"run_id":"2027-01-02__a7d1661b67__6a2507ece9",
+"team_run":"2027-01-02T1917Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"4896372",
@@ -60,10 +60,10 @@
 "proj_war":[
 -1.8,
 -0.4,
-1.0
+0.9
 ],
 "proj_gp":[
-61,
+60,
 76,
 81
 ],
@@ -137,7 +137,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2022,
-"similarity":50,
+"similarity":49,
 "seasons":[
 {
 "season":2021,
@@ -165,7 +165,7 @@
 "id":"4433627",
 "name":"Keyonte George",
 "season":2025,
-"similarity":43,
+"similarity":42,
 "seasons":[
 {
 "season":2024,
@@ -189,7 +189,7 @@
 "id":"4683678",
 "name":"Scoot Henderson",
 "season":2025,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2024,
@@ -213,7 +213,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2023,
-"similarity":33,
+"similarity":32,
 "seasons":[
 {
 "season":2022,
@@ -245,7 +245,7 @@
 "id":"4396907",
 "name":"Darius Garland",
 "season":2024,
-"similarity":33,
+"similarity":32,
 "seasons":[
 {
 "season":2023,
@@ -273,7 +273,7 @@
 "id":"4395695",
 "name":"Jared Butler",
 "season":2025,
-"similarity":29,
+"similarity":28,
 "seasons":[
 {
 "season":2024,

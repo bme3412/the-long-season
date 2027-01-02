@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
+"forecast_ts":"2027-01-02T19:19:41.227406+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
-"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
+"run_id":"2027-01-02__a7d1661b67__6a2507ece9",
+"team_run":"2027-01-02T1917Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"5211176",
@@ -59,12 +59,12 @@
 "war":0.5,
 "proj_war":[
 0.1,
-1.2,
+1.1,
 2.5
 ],
 "proj_gp":[
-49,
-67,
+48,
+66,
 77
 ],
 "proj_ppg":5.3,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0012,
-"any":0.0012
+"team_1":0.0014,
+"any":0.0014
 },
 "mip":0.0
 },
@@ -143,7 +143,7 @@
 "id":"4397688",
 "name":"Trey Murphy III",
 "season":2023,
-"similarity":21,
+"similarity":20,
 "seasons":[
 {
 "season":2022,
@@ -175,7 +175,7 @@
 "id":"4278104",
 "name":"Michael Porter Jr.",
 "season":2021,
-"similarity":16,
+"similarity":15,
 "seasons":[
 {
 "season":2020,
@@ -207,7 +207,7 @@
 "id":"2594922",
 "name":"Otto Porter Jr.",
 "season":2017,
-"similarity":13,
+"similarity":12,
 "seasons":[
 {
 "season":2016,
@@ -239,7 +239,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2022,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2021,
@@ -271,7 +271,7 @@
 "id":"4278580",
 "name":"Sandro Mamukelashvili",
 "season":2026,
-"similarity":10,
+"similarity":9,
 "seasons":[
 {
 "season":2025,
@@ -291,7 +291,7 @@
 "id":"4592479",
 "name":"Julian Champagnie",
 "season":2026,
-"similarity":9,
+"similarity":8,
 "seasons":[
 {
 "season":2025,

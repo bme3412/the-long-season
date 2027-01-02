@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
+"forecast_ts":"2027-01-02T19:19:41.227406+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
-"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
+"run_id":"2027-01-02__a7d1661b67__6a2507ece9",
+"team_run":"2027-01-02T1917Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"3134908",
@@ -73,7 +73,7 @@
 "max_gp":72,
 "can_miss":7,
 "ineligible_65":false,
-"p65":0.0558,
+"p65":0.0568,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2027-01-03"
@@ -83,14 +83,14 @@
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0,
-"team_3":0.0,
-"any":0.0
+"team_3":0.0001,
+"any":0.0001
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0003,
-"team_2":0.0009,
-"any":0.0012
+"team_1":0.0011,
+"team_2":0.0016,
+"any":0.0027
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0033,
-"any":0.0033
+"team_1":0.0039,
+"any":0.0039
 },
 "mip":0.0
 },
@@ -194,7 +194,7 @@
 "id":"3986",
 "name":"Taj Gibson",
 "season":2019,
-"similarity":42,
+"similarity":41,
 "seasons":[
 {
 "season":2018,
@@ -226,7 +226,7 @@
 "id":"2758",
 "name":"Marcin Gortat",
 "season":2016,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2015,
@@ -254,7 +254,7 @@
 "id":"2769",
 "name":"Amir Johnson",
 "season":2017,
-"similarity":34,
+"similarity":33,
 "seasons":[
 {
 "season":2016,
@@ -278,7 +278,7 @@
 "id":"2772",
 "name":"David Lee",
 "season":2017,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2016,
@@ -294,7 +294,7 @@
 "id":"2579258",
 "name":"Cody Zeller",
 "season":2021,
-"similarity":27,
+"similarity":26,
 "seasons":[
 {
 "season":2020,
@@ -322,7 +322,7 @@
 "id":"3102529",
 "name":"Clint Capela",
 "season":2025,
-"similarity":27,
+"similarity":26,
 "seasons":[
 {
 "season":2024,

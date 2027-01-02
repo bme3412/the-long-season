@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
+"forecast_ts":"2027-01-02T19:19:41.227406+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
-"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
+"run_id":"2027-01-02__a7d1661b67__6a2507ece9",
+"team_run":"2027-01-02T1917Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"4683678",
@@ -63,8 +63,8 @@
 -0.0
 ],
 "proj_gp":[
-62,
-78,
+63,
+79,
 82
 ],
 "proj_ppg":11.4,
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.6085,
+"p65":0.614,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0002,
-"team_3":0.0008,
-"any":0.001
+"team_2":0.0003,
+"team_3":0.0003,
+"any":0.0006
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0023,
-"team_2":0.0037,
-"any":0.006
+"team_1":0.0028,
+"team_2":0.0041,
+"any":0.0069
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,10 +95,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0035,
+"smoy":0.0037,
 "all_star":{
-"team_1":0.0034,
-"any":0.0034
+"team_1":0.0044,
+"any":0.0044
 },
 "mip":0.0
 },
@@ -149,7 +149,7 @@
 "id":"2578213",
 "name":"Ben McLemore",
 "season":2016,
-"similarity":52,
+"similarity":51,
 "seasons":[
 {
 "season":2015,
@@ -181,7 +181,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2020,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2020,
@@ -209,7 +209,7 @@
 "id":"4590530",
 "name":"R.J. Hampton",
 "season":2022,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2021,
@@ -233,7 +233,7 @@
 "id":"4914336",
 "name":"Shaedon Sharpe",
 "season":2024,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2023,
@@ -257,7 +257,7 @@
 "id":"4683027",
 "name":"Theo Maledon",
 "season":2021,
-"similarity":44,
+"similarity":43,
 "seasons":[
 {
 "season":2021,
@@ -281,7 +281,7 @@
 "id":"4397020",
 "name":"Luguentz Dort",
 "season":2021,
-"similarity":43,
+"similarity":42,
 "seasons":[
 {
 "season":2020,

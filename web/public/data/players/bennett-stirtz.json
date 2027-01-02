@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
+"forecast_ts":"2027-01-02T19:19:41.227406+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
-"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
+"run_id":"2027-01-02__a7d1661b67__6a2507ece9",
+"team_run":"2027-01-02T1917Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"5241364",
@@ -73,7 +73,7 @@
 "max_gp":72,
 "can_miss":7,
 "ineligible_65":false,
-"p65":0.0012,
+"p65":0.0015,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0112,
+"roy":0.0101,
 "all_rookie":{
-"team_1":0.319,
-"team_2":0.4155,
-"any":0.7345
+"team_1":0.3173,
+"team_2":0.4121,
+"any":0.7294
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0149,
-"any":0.0149
+"team_1":0.0155,
+"any":0.0155
 },
 "mip":0.0
 },
@@ -130,7 +130,7 @@
 "id":"4431823",
 "name":"Miles McBride",
 "season":2024,
-"similarity":71,
+"similarity":70,
 "seasons":[
 {
 "season":2023,
@@ -182,7 +182,7 @@
 "id":"4066372",
 "name":"Kevin Huerter",
 "season":2023,
-"similarity":55,
+"similarity":54,
 "seasons":[
 {
 "season":2022,
@@ -214,7 +214,7 @@
 "id":"3907822",
 "name":"Malik Beasley",
 "season":2019,
-"similarity":52,
+"similarity":51,
 "seasons":[
 {
 "season":2018,
@@ -246,7 +246,7 @@
 "id":"3913174",
 "name":"Luke Kennard",
 "season":2022,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2021,
@@ -278,7 +278,7 @@
 "id":"4395630",
 "name":"Devin Vassell",
 "season":2026,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2025,

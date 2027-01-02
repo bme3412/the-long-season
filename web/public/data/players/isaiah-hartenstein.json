@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
+"forecast_ts":"2027-01-02T19:19:41.227406+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
-"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
+"run_id":"2027-01-02__a7d1661b67__6a2507ece9",
+"team_run":"2027-01-02T1917Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"4222252",
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.5704,
+"p65":0.5743,
 "injury":null,
 "awards":{
-"mvp":0.0,
+"mvp":0.0001,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0009,
-"team_3":0.0027,
-"any":0.0038
+"team_1":0.0004,
+"team_2":0.001,
+"team_3":0.002,
+"any":0.0034
 },
 "dpoy":0.0001,
 "all_def":{
-"team_1":0.0063,
-"team_2":0.0127,
-"any":0.019
+"team_1":0.0048,
+"team_2":0.0125,
+"any":0.0173
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0138,
-"any":0.0138
+"team_1":0.0131,
+"any":0.0131
 },
-"mip":0.0
+"mip":0.0004
 },
 "stocks100":2.7,
 "team_drtg":111.2,
@@ -179,7 +179,7 @@
 "id":"3444",
 "name":"Kosta Koufos",
 "season":2018,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2017,
@@ -199,7 +199,7 @@
 "id":"4257",
 "name":"Derrick Favors",
 "season":2020,
-"similarity":21,
+"similarity":20,
 "seasons":[
 {
 "season":2019,
@@ -223,7 +223,7 @@
 "id":"3134908",
 "name":"Jakob Poeltl",
 "season":2025,
-"similarity":19,
+"similarity":18,
 "seasons":[
 {
 "season":2024,
@@ -247,7 +247,7 @@
 "id":"4270",
 "name":"Trevor Booker",
 "season":2017,
-"similarity":18,
+"similarity":17,
 "seasons":[
 {
 "season":2016,
@@ -267,7 +267,7 @@
 "id":"2580913",
 "name":"Dewayne Dedmon",
 "season":2018,
-"similarity":17,
+"similarity":16,
 "seasons":[
 {
 "season":2017,
@@ -299,7 +299,7 @@
 "id":"6452",
 "name":"Jon Leuer",
 "season":2016,
-"similarity":15,
+"similarity":14,
 "seasons":[
 {
 "season":2015,

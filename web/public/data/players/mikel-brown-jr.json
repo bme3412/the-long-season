@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
+"forecast_ts":"2027-01-02T19:19:41.227406+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
-"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
+"run_id":"2027-01-02__a7d1661b67__6a2507ece9",
+"team_run":"2027-01-02T1917Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"5101761",
@@ -58,7 +58,7 @@
 "impact_season":-1.9,
 "war":0.1,
 "proj_war":[
--1.9,
+-1.8,
 0.3,
 2.5
 ],
@@ -73,32 +73,32 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.6239,
+"p65":0.6306,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0004,
-"team_3":0.0012,
+"team_1":0.0001,
+"team_2":0.0002,
+"team_3":0.0015,
 "any":0.0018
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0013,
-"team_2":0.0022,
-"any":0.0035
+"team_1":0.0015,
+"team_2":0.0023,
+"any":0.0038
 },
-"roy":0.0378,
+"roy":0.0365,
 "all_rookie":{
-"team_1":0.3787,
-"team_2":0.3857,
-"any":0.7644
+"team_1":0.3925,
+"team_2":0.3791,
+"any":0.7716
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0086,
-"any":0.0086
+"team_1":0.0093,
+"any":0.0093
 },
 "mip":0.0
 },
@@ -130,7 +130,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2016,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2015,
@@ -158,7 +158,7 @@
 "id":"4433627",
 "name":"Keyonte George",
 "season":2025,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2024,
@@ -182,7 +182,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2022,
-"similarity":53,
+"similarity":52,
 "seasons":[
 {
 "season":2021,
@@ -210,7 +210,7 @@
 "id":"3936299",
 "name":"Jamal Murray",
 "season":2018,
-"similarity":46,
+"similarity":45,
 "seasons":[
 {
 "season":2017,
@@ -238,7 +238,7 @@
 "id":"4395651",
 "name":"Coby White",
 "season":2021,
-"similarity":42,
+"similarity":41,
 "seasons":[
 {
 "season":2020,
@@ -270,7 +270,7 @@
 "id":"4914336",
 "name":"Shaedon Sharpe",
 "season":2025,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2024,

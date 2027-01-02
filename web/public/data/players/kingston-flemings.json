@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
+"forecast_ts":"2027-01-02T19:19:41.227406+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
-"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
+"run_id":"2027-01-02__a7d1661b67__6a2507ece9",
+"team_run":"2027-01-02T1917Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"5149077",
@@ -59,11 +59,11 @@
 "war":-0.2,
 "proj_war":[
 -3.0,
--0.5,
-1.8
+-0.6,
+1.7
 ],
 "proj_gp":[
-51,
+50,
 70,
 78
 ],
@@ -73,32 +73,32 @@
 "max_gp":75,
 "can_miss":10,
 "ineligible_65":false,
-"p65":0.2856,
+"p65":0.285,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
 "team_2":0.0003,
-"team_3":0.0007,
-"any":0.001
+"team_3":0.0004,
+"any":0.0007
 },
 "dpoy":0.0001,
 "all_def":{
-"team_1":0.0033,
-"team_2":0.0031,
-"any":0.0064
+"team_1":0.0032,
+"team_2":0.0044,
+"any":0.0076
 },
-"roy":0.0074,
+"roy":0.0077,
 "all_rookie":{
-"team_1":0.1203,
-"team_2":0.2679,
-"any":0.3882
+"team_1":0.1202,
+"team_2":0.265,
+"any":0.3852
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0052,
-"any":0.0052
+"team_1":0.0049,
+"any":0.0049
 },
 "mip":0.0
 },
@@ -130,7 +130,7 @@
 "id":"4066636",
 "name":"Markelle Fultz",
 "season":2020,
-"similarity":40,
+"similarity":39,
 "seasons":[
 {
 "season":2019,
@@ -162,7 +162,7 @@
 "id":"4395712",
 "name":"Andrew Nembhard",
 "season":2023,
-"similarity":38,
+"similarity":37,
 "seasons":[
 {
 "season":2023,
@@ -190,7 +190,7 @@
 "id":"4396907",
 "name":"Darius Garland",
 "season":2021,
-"similarity":37,
+"similarity":36,
 "seasons":[
 {
 "season":2020,
@@ -222,7 +222,7 @@
 "id":"4432241",
 "name":"Jamal Shead",
 "season":2025,
-"similarity":34,
+"similarity":33,
 "seasons":[
 {
 "season":2025,
@@ -242,7 +242,7 @@
 "id":"3892818",
 "name":"Emmanuel Mudiay",
 "season":2017,
-"similarity":31,
+"similarity":30,
 "seasons":[
 {
 "season":2016,
@@ -270,7 +270,7 @@
 "id":"4896372",
 "name":"Walter Clayton Jr.",
 "season":2026,
-"similarity":31,
+"similarity":30,
 "seasons":[
 {
 "season":2026,

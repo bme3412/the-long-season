@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
+"forecast_ts":"2027-01-02T19:19:41.227406+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
-"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
+"run_id":"2027-01-02__a7d1661b67__6a2507ece9",
+"team_run":"2027-01-02T1917Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"4873138",
@@ -58,14 +58,14 @@
 "impact_season":-1.0,
 "war":0.0,
 "proj_war":[
--2.2,
-0.0,
+-2.1,
+0.1,
 2.3
 ],
 "proj_gp":[
 62,
-77,
-81
+76,
+80
 ],
 "proj_ppg":14.9,
 "min":1048,
@@ -73,24 +73,24 @@
 "max_gp":81,
 "can_miss":16,
 "ineligible_65":false,
-"p65":0.8649,
+"p65":0.8567,
 "injury":{
-"status":"Day-To-Day",
-"return_date":"2027-01-02"
+"status":"Out",
+"return_date":"2027-01-04"
 },
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0,
-"team_3":0.0002,
-"any":0.0003
+"team_1":0.0,
+"team_2":0.0002,
+"team_3":0.0006,
+"any":0.0008
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0058,
-"team_2":0.0144,
-"any":0.0202
+"team_1":0.0074,
+"team_2":0.0148,
+"any":0.0222
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0098,
-"any":0.0098
+"team_1":0.012,
+"any":0.012
 },
-"mip":0.001
+"mip":0.0017
 },
 "stocks100":2.8,
 "team_drtg":115.0,
@@ -140,7 +140,7 @@
 "id":"5211175",
 "name":"Zaccharie Risacher",
 "season":2026,
-"similarity":65,
+"similarity":64,
 "seasons":[
 {
 "season":2025,
@@ -160,7 +160,7 @@
 "id":"4065648",
 "name":"Jayson Tatum",
 "season":2019,
-"similarity":55,
+"similarity":54,
 "seasons":[
 {
 "season":2018,
@@ -192,7 +192,7 @@
 "id":"4278078",
 "name":"P.J. Washington",
 "season":2020,
-"similarity":51,
+"similarity":50,
 "seasons":[
 {
 "season":2020,
@@ -220,7 +220,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2023,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2022,
@@ -252,7 +252,7 @@
 "id":"4684806",
 "name":"Taylor Hendricks",
 "season":2026,
-"similarity":44,
+"similarity":43,
 "seasons":[
 {
 "season":2025,
@@ -272,7 +272,7 @@
 "id":"4433287",
 "name":"Brandon Miller",
 "season":2024,
-"similarity":44,
+"similarity":43,
 "seasons":[
 {
 "season":2024,

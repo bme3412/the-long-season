@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
+"forecast_ts":"2027-01-02T19:19:41.227406+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
-"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
+"run_id":"2027-01-02__a7d1661b67__6a2507ece9",
+"team_run":"2027-01-02T1917Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"3155526",
@@ -58,7 +58,7 @@
 "impact_season":-2.7,
 "war":-0.1,
 "proj_war":[
--2.0,
+-2.1,
 -0.2,
 1.6
 ],
@@ -67,30 +67,30 @@
 61,
 71
 ],
-"proj_ppg":17.4,
+"proj_ppg":17.3,
 "min":787,
 "games_left":48,
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.298,
+"p65":0.292,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-08"
 },
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0002,
-"team_3":0.0017,
-"any":0.002
+"team_1":0.0002,
+"team_2":0.0009,
+"team_3":0.0015,
+"any":0.0026
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0003,
-"team_2":0.0005,
-"any":0.0008
+"team_1":0.0005,
+"team_2":0.0009,
+"any":0.0014
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0095,
-"any":0.0095
+"team_1":0.0106,
+"any":0.0106
 },
 "mip":0.0
 },
@@ -188,7 +188,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2026,
-"similarity":62,
+"similarity":61,
 "seasons":[
 {
 "season":2025,
@@ -208,7 +208,7 @@
 "id":"6622",
 "name":"Mike Scott",
 "season":2018,
-"similarity":54,
+"similarity":52,
 "seasons":[
 {
 "season":2017,
@@ -236,7 +236,7 @@
 "id":"3134907",
 "name":"Kyle Kuzma",
 "season":2026,
-"similarity":46,
+"similarity":45,
 "seasons":[
 {
 "season":2025,
@@ -256,7 +256,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2024,
-"similarity":44,
+"similarity":43,
 "seasons":[
 {
 "season":2023,
@@ -272,7 +272,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2026,
-"similarity":37,
+"similarity":36,
 "seasons":[
 {
 "season":2025,
@@ -292,7 +292,7 @@
 "id":"4065732",
 "name":"De'Andre Hunter",
 "season":2026,
-"similarity":37,
+"similarity":35,
 "seasons":[
 {
 "season":2025,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
+"forecast_ts":"2027-01-02T19:19:41.227406+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
-"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
+"run_id":"2027-01-02__a7d1661b67__6a2507ece9",
+"team_run":"2027-01-02T1917Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"4066328",
@@ -60,37 +60,37 @@
 "proj_war":[
 2.0,
 4.1,
-6.6
+6.5
 ],
 "proj_gp":[
 52,
 71,
 78
 ],
-"proj_ppg":13.2,
+"proj_ppg":13.1,
 "min":874,
 "games_left":48,
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.6638,
+"p65":0.6542,
 "injury":{
-"status":"Day-To-Day",
+"status":"Out",
 "return_date":"2027-01-02"
 },
 "awards":{
-"mvp":0.0002,
+"mvp":0.0003,
 "all_nba":{
 "team_1":0.0005,
-"team_2":0.0033,
-"team_3":0.0074,
-"any":0.0112
+"team_2":0.0024,
+"team_3":0.0073,
+"any":0.0102
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0051,
-"team_2":0.0089,
-"any":0.014
+"team_1":0.0041,
+"team_2":0.0078,
+"any":0.0119
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0271,
-"any":0.0271
+"team_1":0.0248,
+"any":0.0248
 },
-"mip":0.0002
+"mip":0.0001
 },
 "stocks100":3.2,
 "team_drtg":116.1,
@@ -188,7 +188,7 @@
 "id":"4278049",
 "name":"Daniel Gafford",
 "season":2026,
-"similarity":52,
+"similarity":51,
 "seasons":[
 {
 "season":2025,
@@ -208,7 +208,7 @@
 "id":"3906665",
 "name":"Brandon Clarke",
 "season":2023,
-"similarity":52,
+"similarity":50,
 "seasons":[
 {
 "season":2022,
@@ -236,7 +236,7 @@
 "id":"2991055",
 "name":"Montrezl Harrell",
 "season":2022,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2021,
@@ -256,7 +256,7 @@
 "id":"3064559",
 "name":"Damian Jones",
 "season":2022,
-"similarity":41,
+"similarity":40,
 "seasons":[
 {
 "season":2021,
@@ -280,7 +280,7 @@
 "id":"2531367",
 "name":"Dwight Powell",
 "season":2019,
-"similarity":39,
+"similarity":38,
 "seasons":[
 {
 "season":2018,
@@ -312,7 +312,7 @@
 "id":"2745",
 "name":"Brandon Bass",
 "season":2016,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2015,

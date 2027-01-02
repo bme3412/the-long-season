@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
+"forecast_ts":"2027-01-02T19:19:41.227406+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
-"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
+"run_id":"2027-01-02__a7d1661b67__6a2507ece9",
+"team_run":"2027-01-02T1917Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"4397020",
@@ -60,10 +60,10 @@
 "proj_war":[
 -1.1,
 0.8,
-2.9
+3.0
 ],
 "proj_gp":[
-53,
+52,
 72,
 80
 ],
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.5194,
+"p65":0.5219,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0001,
-"team_2":0.0002,
-"team_3":0.0017,
-"any":0.002
+"team_1":0.0,
+"team_2":0.0006,
+"team_3":0.0009,
+"any":0.0015
 },
 "dpoy":0.0001,
 "all_def":{
-"team_1":0.011,
-"team_2":0.0221,
-"any":0.0331
+"team_1":0.0107,
+"team_2":0.0228,
+"any":0.0335
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0029,
+"smoy":0.0031,
 "all_star":{
 "team_1":0.0078,
 "any":0.0078
 },
-"mip":0.0005
+"mip":0.0003
 },
 "stocks100":2.5,
 "team_drtg":109.4,
@@ -173,7 +173,7 @@
 "id":"4065663",
 "name":"Josh Okogie",
 "season":2026,
-"similarity":65,
+"similarity":64,
 "seasons":[
 {
 "season":2025,
@@ -193,7 +193,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2018,
-"similarity":56,
+"similarity":55,
 "seasons":[
 {
 "season":2017,
@@ -225,7 +225,7 @@
 "id":"2581018",
 "name":"Kentavious Caldwell-Pope",
 "season":2022,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2021,
@@ -257,7 +257,7 @@
 "id":"6617",
 "name":"Austin Rivers",
 "season":2020,
-"similarity":53,
+"similarity":52,
 "seasons":[
 {
 "season":2019,
@@ -285,7 +285,7 @@
 "id":"2999547",
 "name":"Gary Harris",
 "season":2020,
-"similarity":50,
+"similarity":49,
 "seasons":[
 {
 "season":2019,
@@ -317,7 +317,7 @@
 "id":"4023",
 "name":"Garrett Temple",
 "season":2016,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2015,

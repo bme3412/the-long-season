@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
+"forecast_ts":"2027-01-02T19:19:41.227406+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
-"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
+"run_id":"2027-01-02__a7d1661b67__6a2507ece9",
+"team_run":"2027-01-02T1917Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"4397233",
@@ -59,12 +59,12 @@
 "war":-0.1,
 "proj_war":[
 -1.8,
--0.3,
+-0.2,
 1.0
 ],
 "proj_gp":[
 29,
-48,
+47,
 62
 ],
 "proj_ppg":6.1,
@@ -149,7 +149,7 @@
 "id":"4066218",
 "name":"Grant Williams",
 "season":2024,
-"similarity":34,
+"similarity":33,
 "seasons":[
 {
 "season":2023,
@@ -177,7 +177,7 @@
 "id":"4280151",
 "name":"Corey Kispert",
 "season":2025,
-"similarity":27,
+"similarity":26,
 "seasons":[
 {
 "season":2024,
@@ -201,7 +201,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2016,
-"similarity":22,
+"similarity":21,
 "seasons":[
 {
 "season":2015,
@@ -233,7 +233,7 @@
 "id":"6634",
 "name":"Hollis Thompson",
 "season":2016,
-"similarity":21,
+"similarity":20,
 "seasons":[
 {
 "season":2015,
@@ -253,7 +253,7 @@
 "id":"2528794",
 "name":"Joe Harris",
 "season":2017,
-"similarity":20,
+"similarity":19,
 "seasons":[
 {
 "season":2016,
@@ -285,7 +285,7 @@
 "id":"4431714",
 "name":"Jalen Wilson",
 "season":2025,
-"similarity":20,
+"similarity":19,
 "seasons":[
 {
 "season":2024,

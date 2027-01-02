@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
+"forecast_ts":"2027-01-02T19:19:41.227406+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
-"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
+"run_id":"2027-01-02__a7d1661b67__6a2507ece9",
+"team_run":"2027-01-02T1917Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"4278078",
@@ -73,24 +73,24 @@
 "max_gp":72,
 "can_miss":7,
 "ineligible_65":false,
-"p65":0.2597,
+"p65":0.2563,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-04"
 },
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0002,
-"team_3":0.0018,
-"any":0.002
+"team_2":0.0003,
+"team_3":0.0016,
+"any":0.0019
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.003,
-"team_2":0.0049,
-"any":0.0079
+"team_1":0.0027,
+"team_2":0.006,
+"any":0.0087
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0104,
-"any":0.0104
+"team_1":0.0112,
+"any":0.0112
 },
-"mip":0.0
+"mip":0.0001
 },
 "stocks100":2.5,
 "team_drtg":111.6,
@@ -176,7 +176,7 @@
 "id":"3136196",
 "name":"Trey Lyles",
 "season":2023,
-"similarity":71,
+"similarity":70,
 "seasons":[
 {
 "season":2022,
@@ -204,7 +204,7 @@
 "id":"4066268",
 "name":"Duop Reath",
 "season":2024,
-"similarity":56,
+"similarity":55,
 "seasons":[
 {
 "season":2024,
@@ -228,7 +228,7 @@
 "id":"6462",
 "name":"Marcus Morris Sr.",
 "season":2019,
-"similarity":54,
+"similarity":52,
 "seasons":[
 {
 "season":2018,
@@ -260,7 +260,7 @@
 "id":"2327577",
 "name":"JaMychal Green",
 "season":2021,
-"similarity":49,
+"similarity":48,
 "seasons":[
 {
 "season":2020,
@@ -284,7 +284,7 @@
 "id":"4017844",
 "name":"Guerschon Yabusele",
 "season":2025,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2025,
@@ -300,7 +300,7 @@
 "id":"3554",
 "name":"Omri Casspi",
 "season":2016,
-"similarity":46,
+"similarity":44,
 "seasons":[
 {
 "season":2015,

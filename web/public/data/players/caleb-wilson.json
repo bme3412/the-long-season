@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
+"forecast_ts":"2027-01-02T19:19:41.227406+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
-"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
+"run_id":"2027-01-02__a7d1661b67__6a2507ece9",
+"team_run":"2027-01-02T1917Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"5095151",
@@ -58,16 +58,16 @@
 "impact_season":-3.2,
 "war":-0.0,
 "proj_war":[
--1.9,
+-2.0,
 -0.0,
 1.8
 ],
 "proj_gp":[
 13,
-40,
+41,
 58
 ],
-"proj_ppg":14.0,
+"proj_ppg":13.9,
 "min":370,
 "games_left":49,
 "max_gp":62,
@@ -91,14 +91,14 @@
 },
 "roy":0.0055,
 "all_rookie":{
-"team_1":0.0658,
-"team_2":0.1766,
-"any":0.2424
+"team_1":0.067,
+"team_2":0.1763,
+"any":0.2433
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0012,
-"any":0.0012
+"team_1":0.0007,
+"any":0.0007
 },
 "mip":0.0
 },
@@ -130,7 +130,7 @@
 "id":"4066297",
 "name":"Josh Jackson",
 "season":2018,
-"similarity":39,
+"similarity":38,
 "seasons":[
 {
 "season":2018,
@@ -158,7 +158,7 @@
 "id":"2608891",
 "name":"JaKarr Sampson",
 "season":2015,
-"similarity":30,
+"similarity":29,
 "seasons":[
 {
 "season":2015,
@@ -182,7 +182,7 @@
 "id":"2995706",
 "name":"Mario Hezonja",
 "season":2019,
-"similarity":28,
+"similarity":27,
 "seasons":[
 {
 "season":2018,
@@ -202,7 +202,7 @@
 "id":"3907487",
 "name":"Marquese Chriss",
 "season":2017,
-"similarity":27,
+"similarity":26,
 "seasons":[
 {
 "season":2017,
@@ -230,7 +230,7 @@
 "id":"4712849",
 "name":"Anthony Black",
 "season":2025,
-"similarity":26,
+"similarity":25,
 "seasons":[
 {
 "season":2024,
@@ -254,7 +254,7 @@
 "id":"4683771",
 "name":"Ronald Holland II",
 "season":2026,
-"similarity":25,
+"similarity":23,
 "seasons":[
 {
 "season":2025,

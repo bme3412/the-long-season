@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
+"forecast_ts":"2027-01-02T19:19:41.227406+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
-"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
+"run_id":"2027-01-02__a7d1661b67__6a2507ece9",
+"team_run":"2027-01-02T1917Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"3112335",
@@ -58,7 +58,7 @@
 "impact_season":4.0,
 "war":5.5,
 "proj_war":[
-9.1,
+9.2,
 12.5,
 15.9
 ],
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8645,
+"p65":0.8705,
 "injury":null,
 "awards":{
-"mvp":0.0415,
+"mvp":0.0374,
 "all_nba":{
-"team_1":0.5407,
-"team_2":0.2757,
-"team_3":0.0406,
-"any":0.857
+"team_1":0.5516,
+"team_2":0.2719,
+"team_3":0.0405,
+"any":0.864
 },
-"dpoy":0.0002,
+"dpoy":0.0004,
 "all_def":{
-"team_1":0.0402,
-"team_2":0.0619,
-"any":0.1021
+"team_1":0.0366,
+"team_2":0.0672,
+"any":0.1038
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.9118,
-"any":0.9118
+"team_1":0.9179,
+"any":0.9179
 },
 "mip":0.0
 },
@@ -197,7 +197,7 @@
 "id":"1966",
 "name":"LeBron James",
 "season":2016,
-"similarity":43,
+"similarity":42,
 "seasons":[
 {
 "season":2015,
@@ -229,7 +229,7 @@
 "id":"4251",
 "name":"Paul George",
 "season":2021,
-"similarity":11,
+"similarity":10,
 "seasons":[
 {
 "season":2020,

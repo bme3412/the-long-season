@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
+"forecast_ts":"2027-01-02T19:19:41.227406+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
-"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
+"run_id":"2027-01-02__a7d1661b67__6a2507ece9",
+"team_run":"2027-01-02T1917Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"5174983",
@@ -63,7 +63,7 @@
 3.3
 ],
 "proj_gp":[
-51,
+50,
 69,
 77
 ],
@@ -73,32 +73,32 @@
 "max_gp":74,
 "can_miss":9,
 "ineligible_65":false,
-"p65":0.3767,
+"p65":0.3705,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0002,
-"team_3":0.0013,
-"any":0.0015
+"team_2":0.0005,
+"team_3":0.0011,
+"any":0.0016
 },
-"dpoy":0.0001,
+"dpoy":0.0002,
 "all_def":{
-"team_1":0.0108,
-"team_2":0.0173,
-"any":0.0281
+"team_1":0.0089,
+"team_2":0.016,
+"any":0.0249
 },
-"roy":0.0122,
+"roy":0.0118,
 "all_rookie":{
-"team_1":0.2279,
-"team_2":0.3753,
-"any":0.6032
+"team_1":0.2291,
+"team_2":0.368,
+"any":0.5971
 },
 "smoy":0.0053,
 "all_star":{
-"team_1":0.0098,
-"any":0.0098
+"team_1":0.0097,
+"any":0.0097
 },
 "mip":0.0
 },
@@ -130,7 +130,7 @@
 "id":"4600663",
 "name":"Zach Edey",
 "season":2025,
-"similarity":40,
+"similarity":39,
 "seasons":[
 {
 "season":2025,
@@ -150,7 +150,7 @@
 "id":"4017837",
 "name":"Ivica Zubac",
 "season":2019,
-"similarity":35,
+"similarity":34,
 "seasons":[
 {
 "season":2018,
@@ -182,7 +182,7 @@
 "id":"3136195",
 "name":"Karl-Anthony Towns",
 "season":2016,
-"similarity":23,
+"similarity":22,
 "seasons":[
 {
 "season":2016,
@@ -210,7 +210,7 @@
 "id":"4278067",
 "name":"Nic Claxton",
 "season":2024,
-"similarity":22,
+"similarity":21,
 "seasons":[
 {
 "season":2023,
@@ -238,7 +238,7 @@
 "id":"3134908",
 "name":"Jakob Poeltl",
 "season":2018,
-"similarity":22,
+"similarity":21,
 "seasons":[
 {
 "season":2017,
@@ -270,7 +270,7 @@
 "id":"6477",
 "name":"Jonas Valanciunas",
 "season":2015,
-"similarity":20,
+"similarity":19,
 "seasons":[
 {
 "season":2015,

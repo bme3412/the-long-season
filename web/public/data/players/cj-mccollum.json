@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
+"forecast_ts":"2027-01-02T19:19:41.227406+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
-"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
+"run_id":"2027-01-02__a7d1661b67__6a2507ece9",
+"team_run":"2027-01-02T1917Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"2490149",
@@ -73,7 +73,7 @@
 "max_gp":65,
 "can_miss":0,
 "ineligible_65":false,
-"p65":0.0004,
+"p65":0.0001,
 "injury":null,
 "awards":{
 "mvp":0.0,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0014,
-"any":0.0014
+"team_1":0.0023,
+"any":0.0023
 },
 "mip":0.0
 },
@@ -203,7 +203,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2021,
-"similarity":48,
+"similarity":47,
 "seasons":[
 {
 "season":2020,
@@ -223,7 +223,7 @@
 "id":"1987",
 "name":"Dwyane Wade",
 "season":2019,
-"similarity":47,
+"similarity":46,
 "seasons":[
 {
 "season":2018,
@@ -239,7 +239,7 @@
 "id":"165",
 "name":"Jamal Crawford",
 "season":2017,
-"similarity":33,
+"similarity":32,
 "seasons":[
 {
 "season":2016,
@@ -267,7 +267,7 @@
 "id":"2581018",
 "name":"Kentavious Caldwell-Pope",
 "season":2026,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2025,
@@ -287,7 +287,7 @@
 "id":"2382",
 "name":"Devin Harris",
 "season":2018,
-"similarity":32,
+"similarity":31,
 "seasons":[
 {
 "season":2017,
@@ -307,7 +307,7 @@
 "id":"4238",
 "name":"Eric Bledsoe",
 "season":2022,
-"similarity":29,
+"similarity":28,
 "seasons":[
 {
 "season":2021,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
+"forecast_ts":"2027-01-02T19:19:41.227406+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
-"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
+"run_id":"2027-01-02__a7d1661b67__6a2507ece9",
+"team_run":"2027-01-02T1917Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"4437244",
@@ -59,34 +59,34 @@
 "war":-0.2,
 "proj_war":[
 -2.5,
--0.3,
+-0.4,
 1.6
 ],
 "proj_gp":[
 53,
-72,
+71,
 78
 ],
-"proj_ppg":15.1,
+"proj_ppg":15.0,
 "min":939,
 "games_left":46,
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.6946,
+"p65":0.6886,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0001,
-"team_3":0.0004,
-"any":0.0005
+"team_2":0.0,
+"team_3":0.0003,
+"any":0.0003
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0029,
-"team_2":0.0041,
+"team_1":0.0025,
+"team_2":0.0045,
 "any":0.007
 },
 "roy":0.0,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0033,
-"any":0.0033
+"team_1":0.0028,
+"any":0.0028
 },
 "mip":0.0
 },
@@ -161,7 +161,7 @@
 "id":"4277956",
 "name":"Jordan Poole",
 "season":2024,
-"similarity":63,
+"similarity":62,
 "seasons":[
 {
 "season":2023,
@@ -189,7 +189,7 @@
 "id":"3892818",
 "name":"Emmanuel Mudiay",
 "season":2019,
-"similarity":61,
+"similarity":60,
 "seasons":[
 {
 "season":2018,
@@ -213,7 +213,7 @@
 "id":"6448",
 "name":"Brandon Knight",
 "season":2017,
-"similarity":60,
+"similarity":59,
 "seasons":[
 {
 "season":2016,
@@ -237,7 +237,7 @@
 "id":"2528426",
 "name":"Jordan Clarkson",
 "season":2017,
-"similarity":55,
+"similarity":54,
 "seasons":[
 {
 "season":2016,
@@ -269,7 +269,7 @@
 "id":"2581190",
 "name":"Josh Richardson",
 "season":2020,
-"similarity":54,
+"similarity":53,
 "seasons":[
 {
 "season":2019,
@@ -301,7 +301,7 @@
 "id":"4433218",
 "name":"Jaden Ivey",
 "season":2024,
-"similarity":52,
+"similarity":51,
 "seasons":[
 {
 "season":2023,

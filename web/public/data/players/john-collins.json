@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
+"forecast_ts":"2027-01-02T19:19:41.227406+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
-"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
+"run_id":"2027-01-02__a7d1661b67__6a2507ece9",
+"team_run":"2027-01-02T1917Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"3908845",
@@ -59,11 +59,11 @@
 "war":0.2,
 "proj_war":[
 -1.2,
-0.5,
+0.4,
 2.3
 ],
 "proj_gp":[
-52,
+51,
 70,
 78
 ],
@@ -73,7 +73,7 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.449,
+"p65":0.4521,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-05"
@@ -81,16 +81,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0002,
-"team_2":0.0008,
-"team_3":0.002,
+"team_1":0.0001,
+"team_2":0.0005,
+"team_3":0.0024,
 "any":0.003
 },
-"dpoy":0.0001,
+"dpoy":0.0,
 "all_def":{
-"team_1":0.0043,
-"team_2":0.0077,
-"any":0.012
+"team_1":0.0037,
+"team_2":0.0095,
+"any":0.0132
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0089,
-"any":0.0089
+"team_1":0.0082,
+"any":0.0082
 },
 "mip":0.0001
 },
@@ -188,7 +188,7 @@
 "id":"2327577",
 "name":"JaMychal Green",
 "season":2019,
-"similarity":45,
+"similarity":44,
 "seasons":[
 {
 "season":2018,
@@ -220,7 +220,7 @@
 "id":"6461",
 "name":"Markieff Morris",
 "season":2018,
-"similarity":42,
+"similarity":41,
 "seasons":[
 {
 "season":2017,
@@ -252,7 +252,7 @@
 "id":"3064290",
 "name":"Aaron Gordon",
 "season":2022,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2021,
@@ -284,7 +284,7 @@
 "id":"3439",
 "name":"Serge Ibaka",
 "season":2020,
-"similarity":36,
+"similarity":35,
 "seasons":[
 {
 "season":2019,
@@ -312,7 +312,7 @@
 "id":"3134907",
 "name":"Kyle Kuzma",
 "season":2026,
-"similarity":36,
+"similarity":34,
 "seasons":[
 {
 "season":2025,
@@ -332,7 +332,7 @@
 "id":"3146557",
 "name":"Jock Landale",
 "season":2026,
-"similarity":35,
+"similarity":34,
 "seasons":[
 {
 "season":2025,
