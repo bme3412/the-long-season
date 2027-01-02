@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
+"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__d8f013551b__6a2507ece9",
-"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
+"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
+"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"4594326",
@@ -63,7 +63,7 @@
 2.8
 ],
 "proj_gp":[
-50,
+49,
 68,
 76
 ],
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0023,
-"any":0.0023
+"team_1":0.0016,
+"any":0.0016
 },
 "mip":0.0
 },
@@ -118,7 +118,7 @@
 "ft_pct":4,
 "fg3a_rate":73,
 "fta_rate":8,
-"ast100":40,
+"ast100":39,
 "tov100":17,
 "dreb100":32,
 "oreb100":70,
@@ -152,7 +152,7 @@
 "id":"3134932",
 "name":"John Konchar",
 "season":2023,
-"similarity":53,
+"similarity":54,
 "seasons":[
 {
 "season":2022,
@@ -204,7 +204,7 @@
 "id":"2284101",
 "name":"Justin Holiday",
 "season":2017,
-"similarity":41,
+"similarity":42,
 "seasons":[
 {
 "season":2016,
@@ -232,7 +232,7 @@
 "id":"4247",
 "name":"Wesley Johnson",
 "season":2016,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2015,
@@ -260,7 +260,7 @@
 "id":"4291678",
 "name":"Haywood Highsmith",
 "season":2024,
-"similarity":37,
+"similarity":38,
 "seasons":[
 {
 "season":2023,

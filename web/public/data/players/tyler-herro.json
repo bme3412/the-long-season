@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
+"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__d8f013551b__6a2507ece9",
-"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
+"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
+"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"4395725",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 50,
-69,
+68,
 75
 ],
 "proj_ppg":21.1,
@@ -73,21 +73,21 @@
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.6691,
+"p65":0.6601,
 "injury":null,
 "awards":{
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0023,
-"team_3":0.004,
-"any":0.0063
+"team_2":0.0018,
+"team_3":0.0048,
+"any":0.0066
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0012,
-"team_2":0.0019,
-"any":0.0031
+"team_1":0.0006,
+"team_2":0.0022,
+"any":0.0028
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.028,
-"any":0.028
+"team_1":0.0269,
+"any":0.0269
 },
-"mip":0.0009
+"mip":0.0008
 },
 "stocks100":1.4,
 "team_drtg":119.1,
@@ -112,7 +112,7 @@
 "percentiles":{
 "ts":48,
 "usage100":91,
-"ft_pct":77,
+"ft_pct":76,
 "fg3a_rate":50,
 "fta_rate":44,
 "ast100":76,
@@ -173,7 +173,7 @@
 "id":"3032979",
 "name":"Dennis Schroder",
 "season":2020,
-"similarity":56,
+"similarity":57,
 "seasons":[
 {
 "season":2019,
@@ -205,7 +205,7 @@
 "id":"4277811",
 "name":"Collin Sexton",
 "season":2025,
-"similarity":53,
+"similarity":54,
 "seasons":[
 {
 "season":2024,
@@ -253,7 +253,7 @@
 "id":"4351851",
 "name":"Anfernee Simons",
 "season":2024,
-"similarity":51,
+"similarity":52,
 "seasons":[
 {
 "season":2023,
@@ -281,7 +281,7 @@
 "id":"3136193",
 "name":"Devin Booker",
 "season":2021,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2020,
@@ -313,7 +313,7 @@
 "id":"4066262",
 "name":"Malik Monk",
 "season":2023,
-"similarity":46,
+"similarity":47,
 "seasons":[
 {
 "season":2022,

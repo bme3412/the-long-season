@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
+"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__d8f013551b__6a2507ece9",
-"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
+"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
+"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"4712849",
@@ -60,7 +60,7 @@
 "proj_war":[
 -0.2,
 1.7,
-4.2
+4.1
 ],
 "proj_gp":[
 50,
@@ -73,21 +73,21 @@
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.6796,
+"p65":0.6784,
 "injury":null,
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0006,
-"team_2":0.0013,
-"team_3":0.0026,
-"any":0.0045
+"team_1":0.0002,
+"team_2":0.0012,
+"team_3":0.0035,
+"any":0.0049
 },
 "dpoy":0.0001,
 "all_def":{
-"team_1":0.0307,
-"team_2":0.056,
-"any":0.0867
+"team_1":0.0328,
+"team_2":0.0565,
+"any":0.0893
 },
 "roy":0.0,
 "all_rookie":{
@@ -95,12 +95,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0428,
+"smoy":0.0468,
 "all_star":{
-"team_1":0.0201,
-"any":0.0201
+"team_1":0.0239,
+"any":0.0239
 },
-"mip":0.0003
+"mip":0.0002
 },
 "stocks100":3.6,
 "team_drtg":110.6,
@@ -114,10 +114,10 @@
 "usage100":67,
 "ft_pct":33,
 "fg3a_rate":38,
-"fta_rate":78,
+"fta_rate":77,
 "ast100":83,
 "tov100":84,
-"dreb100":58,
+"dreb100":57,
 "oreb100":48,
 "blk100":68,
 "stl100":88
@@ -181,7 +181,7 @@
 "id":"2991043",
 "name":"Caris LeVert",
 "season":2018,
-"similarity":38,
+"similarity":39,
 "seasons":[
 {
 "season":2017,
@@ -213,7 +213,7 @@
 "id":"4433134",
 "name":"Scottie Barnes",
 "season":2025,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2024,
@@ -237,7 +237,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2023,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2022,
@@ -265,7 +265,7 @@
 "id":"4396991",
 "name":"Talen Horton-Tucker",
 "season":2021,
-"similarity":32,
+"similarity":33,
 "seasons":[
 {
 "season":2020,
@@ -297,7 +297,7 @@
 "id":"5107199",
 "name":"Daniss Jenkins",
 "season":2026,
-"similarity":31,
+"similarity":32,
 "seasons":[
 {
 "season":2025,

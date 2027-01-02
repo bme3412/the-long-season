@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
+"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__d8f013551b__6a2507ece9",
-"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
+"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
+"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"4566434",
@@ -73,24 +73,24 @@
 "max_gp":71,
 "can_miss":6,
 "ineligible_65":false,
-"p65":0.2661,
+"p65":0.2642,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-03"
 },
 "awards":{
-"mvp":0.0003,
+"mvp":0.0002,
 "all_nba":{
-"team_1":0.0056,
-"team_2":0.03,
-"team_3":0.0471,
-"any":0.0827
+"team_1":0.0058,
+"team_2":0.0302,
+"team_3":0.0503,
+"any":0.0863
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0056,
-"team_2":0.0122,
-"any":0.0178
+"team_1":0.0045,
+"team_2":0.0119,
+"any":0.0164
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.2126,
-"any":0.2126
+"team_1":0.2214,
+"any":0.2214
 },
-"mip":0.0052
+"mip":0.0066
 },
 "stocks100":2.0,
 "team_drtg":110.6,
@@ -120,7 +120,7 @@
 "fta_rate":66,
 "ast100":94,
 "tov100":97,
-"dreb100":73,
+"dreb100":74,
 "oreb100":44,
 "blk100":30,
 "stl100":43
@@ -184,7 +184,7 @@
 "id":"3913176",
 "name":"Brandon Ingram",
 "season":2023,
-"similarity":37,
+"similarity":38,
 "seasons":[
 {
 "season":2022,
@@ -272,7 +272,7 @@
 "id":"4871144",
 "name":"Alperen Sengun",
 "season":2026,
-"similarity":27,
+"similarity":28,
 "seasons":[
 {
 "season":2025,
@@ -284,7 +284,7 @@
 },
 {
 "season":2027,
-"war":3.5
+"war":3.4
 }
 ]
 },
@@ -292,7 +292,7 @@
 "id":"3989",
 "name":"Blake Griffin",
 "season":2018,
-"similarity":25,
+"similarity":26,
 "seasons":[
 {
 "season":2017,

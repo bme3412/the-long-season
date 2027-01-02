@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
+"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__d8f013551b__6a2507ece9",
-"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
+"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
+"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"5175643",
@@ -64,7 +64,7 @@
 ],
 "proj_gp":[
 41,
-64,
+65,
 74
 ],
 "proj_ppg":10.2,
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0003,
-"any":0.0003
+"team_1":0.0004,
+"any":0.0004
 },
 "mip":0.0
 },
@@ -120,7 +120,7 @@
 "dreb100":10,
 "oreb100":16,
 "blk100":43,
-"stl100":69
+"stl100":68
 },
 "team_name":"Nets",
 "team_color":"#000000",
@@ -137,7 +137,7 @@
 "id":"4397140",
 "name":"Kevin Porter Jr.",
 "season":2022,
-"similarity":35,
+"similarity":36,
 "seasons":[
 {
 "season":2021,
@@ -165,7 +165,7 @@
 "id":"5174563",
 "name":"Kyshawn George",
 "season":2026,
-"similarity":26,
+"similarity":27,
 "seasons":[
 {
 "season":2025,
@@ -185,7 +185,7 @@
 "id":"4845367",
 "name":"Stephon Castle",
 "season":2025,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2025,
@@ -205,7 +205,7 @@
 "id":"4683678",
 "name":"Scoot Henderson",
 "season":2025,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2024,
@@ -229,7 +229,7 @@
 "id":"4432168",
 "name":"Josh Christopher",
 "season":2022,
-"similarity":19,
+"similarity":20,
 "seasons":[
 {
 "season":2022,
@@ -249,7 +249,7 @@
 "id":"5106060",
 "name":"Jarace Walker",
 "season":2026,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2025,

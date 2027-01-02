@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
+"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__d8f013551b__6a2507ece9",
-"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
+"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
+"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"4702384",
@@ -60,7 +60,7 @@
 "proj_war":[
 -2.4,
 -1.1,
--0.1
+-0.0
 ],
 "proj_gp":[
 49,
@@ -117,7 +117,7 @@
 "fta_rate":17,
 "ast100":12,
 "tov100":9,
-"dreb100":41,
+"dreb100":42,
 "oreb100":66,
 "blk100":11,
 "stl100":29
@@ -161,7 +161,7 @@
 "id":"3907821",
 "name":"Dwayne Bacon",
 "season":2021,
-"similarity":45,
+"similarity":46,
 "seasons":[
 {
 "season":2020,
@@ -177,7 +177,7 @@
 "id":"4397018",
 "name":"Ochai Agbaji",
 "season":2024,
-"similarity":43,
+"similarity":44,
 "seasons":[
 {
 "season":2023,
@@ -201,7 +201,7 @@
 "id":"4065670",
 "name":"Bruce Brown",
 "season":2019,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2019,
@@ -229,7 +229,7 @@
 "id":"3059316",
 "name":"Wayne Selden",
 "season":2019,
-"similarity":39,
+"similarity":40,
 "seasons":[
 {
 "season":2018,
@@ -245,7 +245,7 @@
 "id":"2999547",
 "name":"Gary Harris",
 "season":2021,
-"similarity":37,
+"similarity":38,
 "seasons":[
 {
 "season":2020,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
+"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__d8f013551b__6a2507ece9",
-"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
+"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
+"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"4433247",
@@ -58,22 +58,22 @@
 "impact_season":-0.7,
 "war":0.4,
 "proj_war":[
--0.7,
+-0.8,
 0.7,
-2.5
+2.4
 ],
 "proj_gp":[
-45,
-59,
+46,
+60,
 65
 ],
-"proj_ppg":14.5,
+"proj_ppg":14.4,
 "min":980,
 "games_left":47,
 "max_gp":78,
 "can_miss":13,
 "ineligible_65":false,
-"p65":0.0576,
+"p65":0.0583,
 "injury":{
 "status":"Out",
 "return_date":"2027-01-27"
@@ -82,15 +82,15 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0,
-"team_3":0.0004,
-"any":0.0004
+"team_2":0.0001,
+"team_3":0.0006,
+"any":0.0007
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.002,
-"team_2":0.0029,
-"any":0.0049
+"team_1":0.0025,
+"team_2":0.0034,
+"any":0.0059
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0146,
-"any":0.0146
+"team_1":0.0158,
+"any":0.0158
 },
-"mip":0.0001
+"mip":0.0003
 },
 "stocks100":2.3,
 "team_drtg":106.8,
@@ -113,7 +113,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":31,
+"ts":32,
 "usage100":61,
 "ft_pct":13,
 "fg3a_rate":32,
@@ -188,7 +188,7 @@
 },
 {
 "season":2027,
-"war":0.8
+"war":0.6
 }
 ]
 },
@@ -256,7 +256,7 @@
 "id":"4395723",
 "name":"Keldon Johnson",
 "season":2024,
-"similarity":58,
+"similarity":59,
 "seasons":[
 {
 "season":2023,
@@ -284,7 +284,7 @@
 "id":"3917376",
 "name":"Jaylen Brown",
 "season":2018,
-"similarity":57,
+"similarity":58,
 "seasons":[
 {
 "season":2017,
@@ -316,7 +316,7 @@
 "id":"2583632",
 "name":"Royce O'Neale",
 "season":2018,
-"similarity":56,
+"similarity":57,
 "seasons":[
 {
 "season":2018,

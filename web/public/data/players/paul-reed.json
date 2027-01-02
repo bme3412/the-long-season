@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
+"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__d8f013551b__6a2507ece9",
-"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
+"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
+"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"4278562",
@@ -58,9 +58,9 @@
 "impact_season":0.8,
 "war":1.5,
 "proj_war":[
-1.5,
-3.2,
-5.1
+1.6,
+3.1,
+5.2
 ],
 "proj_gp":[
 49,
@@ -73,24 +73,24 @@
 "max_gp":73,
 "can_miss":8,
 "ineligible_65":false,
-"p65":0.0891,
+"p65":0.0892,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2027-01-03"
 },
 "awards":{
-"mvp":0.0001,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0,
+"team_1":0.0001,
 "team_2":0.0002,
-"team_3":0.0007,
-"any":0.0009
+"team_3":0.0005,
+"any":0.0008
 },
-"dpoy":0.0005,
+"dpoy":0.0002,
 "all_def":{
-"team_1":0.0032,
-"team_2":0.0067,
-"any":0.0099
+"team_1":0.0037,
+"team_2":0.0047,
+"any":0.0084
 },
 "roy":0.0,
 "all_rookie":{
@@ -98,10 +98,10 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0007,
+"smoy":0.0005,
 "all_star":{
-"team_1":0.0082,
-"any":0.0082
+"team_1":0.0092,
+"any":0.0092
 },
 "mip":0.0
 },
@@ -118,7 +118,7 @@
 "ft_pct":32,
 "fg3a_rate":11,
 "fta_rate":49,
-"ast100":45,
+"ast100":44,
 "tov100":50,
 "dreb100":80,
 "oreb100":92,
@@ -170,7 +170,7 @@
 "id":"2534781",
 "name":"Gorgui Dieng",
 "season":2019,
-"similarity":64,
+"similarity":65,
 "seasons":[
 {
 "season":2018,
@@ -226,7 +226,7 @@
 "id":"4260",
 "name":"Greg Monroe",
 "season":2017,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2016,

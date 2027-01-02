@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
+"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__d8f013551b__6a2507ece9",
-"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
+"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
+"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"5106262",
@@ -59,12 +59,12 @@
 "war":0.3,
 "proj_war":[
 -0.9,
-0.6,
+0.7,
 2.5
 ],
 "proj_gp":[
-46,
-65,
+47,
+64,
 75
 ],
 "proj_ppg":7.1,
@@ -89,16 +89,16 @@
 "team_2":0.0,
 "any":0.0
 },
-"roy":0.0004,
+"roy":0.0007,
 "all_rookie":{
-"team_1":0.0261,
-"team_2":0.1084,
-"any":0.1345
+"team_1":0.0286,
+"team_2":0.1029,
+"any":0.1315
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0012,
-"any":0.0012
+"team_1":0.001,
+"any":0.001
 },
 "mip":0.0
 },
@@ -116,9 +116,9 @@
 "fg3a_rate":42,
 "fta_rate":69,
 "ast100":29,
-"tov100":15,
+"tov100":16,
 "dreb100":67,
-"oreb100":88,
+"oreb100":89,
 "blk100":76,
 "stl100":12
 },
@@ -154,7 +154,7 @@
 "id":"4432810",
 "name":"Isaiah Stewart",
 "season":2023,
-"similarity":56,
+"similarity":57,
 "seasons":[
 {
 "season":2022,
@@ -214,7 +214,7 @@
 "id":"3078284",
 "name":"Noah Vonleh",
 "season":2019,
-"similarity":54,
+"similarity":55,
 "seasons":[
 {
 "season":2018,
@@ -242,7 +242,7 @@
 "id":"4431767",
 "name":"Christian Braun",
 "season":2024,
-"similarity":53,
+"similarity":54,
 "seasons":[
 {
 "season":2023,
@@ -270,7 +270,7 @@
 "id":"6591",
 "name":"Maurice Harkless",
 "season":2016,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2015,

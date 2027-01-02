@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
+"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__d8f013551b__6a2507ece9",
-"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
+"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
+"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"4845367",
@@ -60,11 +60,11 @@
 "proj_war":[
 2.1,
 4.1,
-6.6
+6.5
 ],
 "proj_gp":[
 54,
-72,
+73,
 79
 ],
 "proj_ppg":18.2,
@@ -73,24 +73,24 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.7695,
+"p65":0.7676,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2027-01-03"
 },
 "awards":{
-"mvp":0.0025,
+"mvp":0.0018,
 "all_nba":{
-"team_1":0.0166,
-"team_2":0.0934,
-"team_3":0.1517,
-"any":0.2617
+"team_1":0.0163,
+"team_2":0.0919,
+"team_3":0.1554,
+"any":0.2636
 },
-"dpoy":0.0034,
+"dpoy":0.0042,
 "all_def":{
-"team_1":0.0529,
-"team_2":0.0909,
-"any":0.1438
+"team_1":0.0512,
+"team_2":0.0852,
+"any":0.1364
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.3751,
-"any":0.3751
+"team_1":0.3663,
+"any":0.3663
 },
-"mip":0.003
+"mip":0.0039
 },
 "stocks100":2.6,
 "team_drtg":104.9,
@@ -120,10 +120,10 @@
 "fta_rate":65,
 "ast100":95,
 "tov100":84,
-"dreb100":50,
+"dreb100":49,
 "oreb100":44,
 "blk100":43,
-"stl100":69
+"stl100":68
 },
 "team_name":"Spurs",
 "team_color":"#2F3B45",
@@ -146,7 +146,7 @@
 "id":"4432816",
 "name":"LaMelo Ball",
 "season":2022,
-"similarity":38,
+"similarity":39,
 "seasons":[
 {
 "season":2021,
@@ -178,7 +178,7 @@
 "id":"6606",
 "name":"Damian Lillard",
 "season":2015,
-"similarity":35,
+"similarity":36,
 "seasons":[
 {
 "season":2015,
@@ -206,7 +206,7 @@
 "id":"4396993",
 "name":"Tyrese Haliburton",
 "season":2022,
-"similarity":34,
+"similarity":35,
 "seasons":[
 {
 "season":2021,
@@ -234,7 +234,7 @@
 "id":"4871145",
 "name":"Josh Giddey",
 "season":2025,
-"similarity":32,
+"similarity":33,
 "seasons":[
 {
 "season":2024,
@@ -258,7 +258,7 @@
 "id":"4593803",
 "name":"Jalen Williams",
 "season":2025,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2024,

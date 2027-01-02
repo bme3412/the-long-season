@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
+"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__d8f013551b__6a2507ece9",
-"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
+"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
+"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"3914044",
@@ -58,12 +58,12 @@
 "impact_season":0.1,
 "war":0.9,
 "proj_war":[
-0.0,
+0.1,
 1.9,
 4.2
 ],
 "proj_gp":[
-51,
+49,
 69,
 76
 ],
@@ -73,7 +73,7 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.6604,
+"p65":0.6533,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2027-01-02"
@@ -82,15 +82,15 @@
 "mvp":0.0,
 "all_nba":{
 "team_1":0.0,
-"team_2":0.0005,
-"team_3":0.0021,
-"any":0.0026
+"team_2":0.0016,
+"team_3":0.0025,
+"any":0.0041
 },
-"dpoy":0.0,
+"dpoy":0.0001,
 "all_def":{
-"team_1":0.0026,
-"team_2":0.0053,
-"any":0.0079
+"team_1":0.0048,
+"team_2":0.0061,
+"any":0.0109
 },
 "roy":0.0,
 "all_rookie":{
@@ -98,12 +98,12 @@
 "team_2":0.0,
 "any":0.0
 },
-"smoy":0.0108,
+"smoy":0.0128,
 "all_star":{
-"team_1":0.0097,
-"any":0.0097
+"team_1":0.0131,
+"any":0.0131
 },
-"mip":0.0
+"mip":0.0004
 },
 "stocks100":1.4,
 "team_drtg":110.1,
@@ -115,7 +115,7 @@
 "percentiles":{
 "ts":92,
 "usage100":23,
-"ft_pct":62,
+"ft_pct":61,
 "fg3a_rate":92,
 "fta_rate":36,
 "ast100":27,
@@ -182,7 +182,7 @@
 "id":"4066757",
 "name":"Sam Merrill",
 "season":2026,
-"similarity":60,
+"similarity":61,
 "seasons":[
 {
 "season":2025,
@@ -230,7 +230,7 @@
 "id":"3135045",
 "name":"Grayson Allen",
 "season":2023,
-"similarity":53,
+"similarity":54,
 "seasons":[
 {
 "season":2022,
@@ -262,7 +262,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2026,
-"similarity":52,
+"similarity":53,
 "seasons":[
 {
 "season":2025,
@@ -302,7 +302,7 @@
 "id":"2990969",
 "name":"Georges Niang",
 "season":2023,
-"similarity":48,
+"similarity":49,
 "seasons":[
 {
 "season":2022,

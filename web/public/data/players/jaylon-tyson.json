@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
+"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__d8f013551b__6a2507ece9",
-"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
+"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
+"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"4683747",
@@ -100,8 +100,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0003,
-"any":0.0003
+"team_1":0.0004,
+"any":0.0004
 },
 "mip":0.0
 },
@@ -113,7 +113,7 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":2,
+"ts":1,
 "usage100":37,
 "ft_pct":74,
 "fg3a_rate":79,
@@ -146,7 +146,7 @@
 "id":"4431687",
 "name":"Patrick Williams",
 "season":2026,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2025,
@@ -166,7 +166,7 @@
 "id":"3059316",
 "name":"Wayne Selden",
 "season":2019,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2018,
@@ -182,7 +182,7 @@
 "id":"4702384",
 "name":"Nique Clifford",
 "season":2026,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2026,
@@ -198,7 +198,7 @@
 "id":"4895758",
 "name":"Cody Williams",
 "season":2025,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2025,
@@ -242,7 +242,7 @@
 "id":"4593041",
 "name":"David Roddy",
 "season":2024,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2023,

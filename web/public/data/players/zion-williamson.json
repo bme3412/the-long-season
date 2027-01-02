@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
+"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__d8f013551b__6a2507ece9",
-"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
+"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
+"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"4395628",
@@ -58,12 +58,12 @@
 "impact_season":-0.2,
 "war":1.2,
 "proj_war":[
-0.4,
+0.5,
 2.5,
 5.1
 ],
 "proj_gp":[
-50,
+51,
 69,
 76
 ],
@@ -73,7 +73,7 @@
 "max_gp":77,
 "can_miss":12,
 "ineligible_65":false,
-"p65":0.6863,
+"p65":0.6898,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2027-01-02"
@@ -81,16 +81,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0006,
-"team_2":0.004,
-"team_3":0.009,
-"any":0.0136
+"team_1":0.0003,
+"team_2":0.0037,
+"team_3":0.012,
+"any":0.016
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0162,
-"team_2":0.0329,
-"any":0.0491
+"team_1":0.0191,
+"team_2":0.032,
+"any":0.0511
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0565,
-"any":0.0565
+"team_1":0.0569,
+"any":0.0569
 },
-"mip":0.004
+"mip":0.005
 },
 "stocks100":3.3,
 "team_drtg":114.8,
@@ -115,10 +115,10 @@
 "percentiles":{
 "ts":86,
 "usage100":83,
-"ft_pct":35,
+"ft_pct":34,
 "fg3a_rate":9,
 "fta_rate":97,
-"ast100":45,
+"ast100":44,
 "tov100":69,
 "dreb100":30,
 "oreb100":70,
@@ -170,7 +170,7 @@
 "id":"3978",
 "name":"DeMar DeRozan",
 "season":2016,
-"similarity":17,
+"similarity":18,
 "seasons":[
 {
 "season":2015,
@@ -202,7 +202,7 @@
 "id":"4396818",
 "name":"Jordan Miller",
 "season":2026,
-"similarity":15,
+"similarity":16,
 "seasons":[
 {
 "season":2025,
@@ -218,7 +218,7 @@
 "id":"4066261",
 "name":"Bam Adebayo",
 "season":2023,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2022,
@@ -294,7 +294,7 @@
 },
 {
 "season":2027,
-"war":0.8
+"war":0.6
 }
 ]
 },
@@ -302,7 +302,7 @@
 "id":"2595516",
 "name":"Norman Powell",
 "season":2023,
-"similarity":10,
+"similarity":11,
 "seasons":[
 {
 "season":2022,

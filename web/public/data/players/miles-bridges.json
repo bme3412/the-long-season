@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
+"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__d8f013551b__6a2507ece9",
-"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
+"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
+"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"4066383",
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.875,
+"p65":0.8824,
 "injury":null,
 "awards":{
-"mvp":0.0004,
+"mvp":0.0005,
 "all_nba":{
-"team_1":0.0035,
-"team_2":0.0286,
-"team_3":0.064,
-"any":0.0961
+"team_1":0.0041,
+"team_2":0.0301,
+"team_3":0.0633,
+"any":0.0975
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0055,
-"team_2":0.0106,
-"any":0.0161
+"team_1":0.0075,
+"team_2":0.0128,
+"any":0.0203
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.1953,
-"any":0.1953
+"team_1":0.1888,
+"any":0.1888
 },
-"mip":0.0004
+"mip":0.001
 },
 "stocks100":2.3,
 "team_drtg":114.5,
@@ -112,11 +112,11 @@
 "percentiles":{
 "ts":68,
 "usage100":62,
-"ft_pct":62,
+"ft_pct":61,
 "fg3a_rate":46,
 "fta_rate":45,
 "ast100":52,
-"tov100":15,
+"tov100":16,
 "dreb100":79,
 "oreb100":58,
 "blk100":43,
@@ -193,7 +193,7 @@
 "id":"6429",
 "name":"Alec Burks",
 "season":2021,
-"similarity":50,
+"similarity":51,
 "seasons":[
 {
 "season":2020,
@@ -225,7 +225,7 @@
 "id":"3138196",
 "name":"Cameron Johnson",
 "season":2023,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2022,
@@ -257,7 +257,7 @@
 "id":"6581",
 "name":"Jae Crowder",
 "season":2017,
-"similarity":45,
+"similarity":46,
 "seasons":[
 {
 "season":2016,
@@ -317,7 +317,7 @@
 "id":"2767",
 "name":"Ersan Ilyasova",
 "season":2015,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2015,

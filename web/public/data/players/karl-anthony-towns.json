@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
+"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__d8f013551b__6a2507ece9",
-"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
+"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
+"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"3136195",
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.7511,
+"p65":0.7536,
 "injury":null,
 "awards":{
-"mvp":0.0018,
+"mvp":0.0021,
 "all_nba":{
-"team_1":0.0304,
-"team_2":0.1318,
-"team_3":0.1817,
-"any":0.3439
+"team_1":0.0344,
+"team_2":0.1399,
+"team_3":0.1805,
+"any":0.3548
 },
 "dpoy":0.0012,
 "all_def":{
-"team_1":0.0225,
-"team_2":0.0428,
-"any":0.0653
+"team_1":0.0267,
+"team_2":0.0415,
+"any":0.0682
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.5974,
-"any":0.5974
+"team_1":0.5957,
+"any":0.5957
 },
-"mip":0.003
+"mip":0.0039
 },
 "stocks100":2.6,
 "team_drtg":110.1,
@@ -197,7 +197,7 @@
 "id":"3155942",
 "name":"Domantas Sabonis",
 "season":2025,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2024,
@@ -341,7 +341,7 @@
 "id":"3102531",
 "name":"Kristaps Porzingis",
 "season":2023,
-"similarity":4,
+"similarity":5,
 "seasons":[
 {
 "season":2022,

@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
+"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__d8f013551b__6a2507ece9",
-"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
+"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
+"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"4997538",
@@ -117,7 +117,7 @@
 "fta_rate":24,
 "ast100":10,
 "tov100":63,
-"dreb100":70,
+"dreb100":71,
 "oreb100":69,
 "blk100":81,
 "stl100":53
@@ -143,7 +143,7 @@
 "id":"4066218",
 "name":"Grant Williams",
 "season":2024,
-"similarity":29,
+"similarity":30,
 "seasons":[
 {
 "season":2023,
@@ -191,7 +191,7 @@
 "id":"4431736",
 "name":"Toumani Camara",
 "season":2024,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2024,
@@ -243,7 +243,7 @@
 "id":"4278078",
 "name":"P.J. Washington",
 "season":2024,
-"similarity":22,
+"similarity":23,
 "seasons":[
 {
 "season":2023,
@@ -271,7 +271,7 @@
 "id":"4702352",
 "name":"Kobe Sanders",
 "season":2026,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2026,

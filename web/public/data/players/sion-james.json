@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
+"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__d8f013551b__6a2507ece9",
-"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
+"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
+"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"4602025",
@@ -60,10 +60,10 @@
 "proj_war":[
 -1.1,
 0.1,
-1.4
+1.5
 ],
 "proj_gp":[
-52,
+53,
 72,
 80
 ],
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0003,
-"any":0.0003
+"team_1":0.0004,
+"any":0.0004
 },
 "mip":0.0
 },
@@ -137,7 +137,7 @@
 "id":"3893019",
 "name":"Timothe Luwawu-Cabarrot",
 "season":2021,
-"similarity":55,
+"similarity":56,
 "seasons":[
 {
 "season":2020,
@@ -201,7 +201,7 @@
 "id":"3929325",
 "name":"Furkan Korkmaz",
 "season":2022,
-"similarity":44,
+"similarity":45,
 "seasons":[
 {
 "season":2021,
@@ -225,7 +225,7 @@
 "id":"2578185",
 "name":"Dorian Finney-Smith",
 "season":2017,
-"similarity":40,
+"similarity":41,
 "seasons":[
 {
 "season":2017,

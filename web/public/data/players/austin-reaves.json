@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
+"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__d8f013551b__6a2507ece9",
-"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
+"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
+"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"4066457",
@@ -60,34 +60,34 @@
 "proj_war":[
 1.6,
 3.8,
-6.8
+6.7
 ],
 "proj_gp":[
 49,
 68,
 75
 ],
-"proj_ppg":25.8,
+"proj_ppg":25.7,
 "min":1003,
 "games_left":48,
 "max_gp":76,
 "can_miss":11,
 "ineligible_65":false,
-"p65":0.6452,
+"p65":0.6371,
 "injury":null,
 "awards":{
-"mvp":0.0026,
+"mvp":0.0025,
 "all_nba":{
-"team_1":0.055,
-"team_2":0.1835,
-"team_3":0.1824,
-"any":0.4209
+"team_1":0.0618,
+"team_2":0.1847,
+"team_3":0.1723,
+"any":0.4188
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0092,
-"team_2":0.0171,
-"any":0.0263
+"team_1":0.0093,
+"team_2":0.0172,
+"any":0.0265
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.5128,
-"any":0.5128
+"team_1":0.5011,
+"any":0.5011
 },
-"mip":0.0068
+"mip":0.0109
 },
 "stocks100":1.6,
 "team_drtg":111.5,
@@ -110,10 +110,10 @@
 "rookie":false,
 "returning":true,
 "percentiles":{
-"ts":82,
+"ts":83,
 "usage100":93,
 "ft_pct":91,
-"fg3a_rate":32,
+"fg3a_rate":33,
 "fta_rate":86,
 "ast100":79,
 "tov100":91,
@@ -181,7 +181,7 @@
 "id":"3064440",
 "name":"Zach LaVine",
 "season":2023,
-"similarity":45,
+"similarity":46,
 "seasons":[
 {
 "season":2022,
@@ -213,7 +213,7 @@
 "id":"6580",
 "name":"Bradley Beal",
 "season":2021,
-"similarity":42,
+"similarity":43,
 "seasons":[
 {
 "season":2020,
@@ -245,7 +245,7 @@
 "id":"4277811",
 "name":"Collin Sexton",
 "season":2024,
-"similarity":34,
+"similarity":35,
 "seasons":[
 {
 "season":2023,
@@ -293,7 +293,7 @@
 "id":"2799",
 "name":"Lou Williams",
 "season":2018,
-"similarity":33,
+"similarity":34,
 "seasons":[
 {
 "season":2017,

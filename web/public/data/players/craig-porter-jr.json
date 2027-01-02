@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
+"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__d8f013551b__6a2507ece9",
-"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
+"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
+"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"4701233",
@@ -63,7 +63,7 @@
 1.7
 ],
 "proj_gp":[
-35,
+34,
 54,
 69
 ],
@@ -149,7 +149,7 @@
 "id":"4278053",
 "name":"Davion Mitchell",
 "season":2025,
-"similarity":15,
+"similarity":16,
 "seasons":[
 {
 "season":2024,
@@ -173,7 +173,7 @@
 "id":"3136777",
 "name":"Jae'Sean Tate",
 "season":2022,
-"similarity":14,
+"similarity":15,
 "seasons":[
 {
 "season":2021,
@@ -237,7 +237,7 @@
 "id":"6637",
 "name":"Kent Bazemore",
 "season":2015,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2015,
@@ -265,7 +265,7 @@
 "id":"6446",
 "name":"Cory Joseph",
 "season":2021,
-"similarity":12,
+"similarity":13,
 "seasons":[
 {
 "season":2020,
@@ -297,7 +297,7 @@
 "id":"4065670",
 "name":"Bruce Brown",
 "season":2020,
-"similarity":11,
+"similarity":12,
 "seasons":[
 {
 "season":2019,

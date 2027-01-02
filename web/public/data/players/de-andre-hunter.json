@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
+"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__d8f013551b__6a2507ece9",
-"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
+"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
+"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"4065732",
@@ -73,7 +73,7 @@
 "max_gp":79,
 "can_miss":14,
 "ineligible_65":false,
-"p65":0.7173,
+"p65":0.721,
 "injury":{
 "status":"Day-To-Day",
 "return_date":"2027-01-02"
@@ -81,16 +81,16 @@
 "awards":{
 "mvp":0.0,
 "all_nba":{
-"team_1":0.0,
+"team_1":0.0001,
 "team_2":0.0,
-"team_3":0.0,
-"any":0.0
+"team_3":0.0002,
+"any":0.0003
 },
 "dpoy":0.0,
 "all_def":{
-"team_1":0.0007,
-"team_2":0.0024,
-"any":0.0031
+"team_1":0.0014,
+"team_2":0.0014,
+"any":0.0028
 },
 "roy":0.0,
 "all_rookie":{
@@ -100,10 +100,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.003,
-"any":0.003
+"team_1":0.0024,
+"any":0.0024
 },
-"mip":0.0003
+"mip":0.0001
 },
 "stocks100":1.1,
 "team_drtg":118.2,
@@ -196,7 +196,7 @@
 "id":"6485",
 "name":"Lance Thomas",
 "season":2016,
-"similarity":55,
+"similarity":56,
 "seasons":[
 {
 "season":2015,
@@ -228,7 +228,7 @@
 "id":"2990962",
 "name":"Taurean Prince",
 "season":2023,
-"similarity":53,
+"similarity":54,
 "seasons":[
 {
 "season":2022,
@@ -260,7 +260,7 @@
 "id":"6619",
 "name":"Terrence Ross",
 "season":2022,
-"similarity":49,
+"similarity":50,
 "seasons":[
 {
 "season":2021,
@@ -280,7 +280,7 @@
 "id":"3593",
 "name":"Bojan Bogdanovic",
 "season":2017,
-"similarity":48,
+"similarity":49,
 "seasons":[
 {
 "season":2016,

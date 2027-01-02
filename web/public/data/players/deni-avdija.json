@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
+"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__d8f013551b__6a2507ece9",
-"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
+"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
+"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"4683021",
@@ -59,11 +59,11 @@
 "war":2.1,
 "proj_war":[
 2.1,
-4.5,
+4.6,
 7.6
 ],
 "proj_gp":[
-53,
+52,
 72,
 79
 ],
@@ -73,21 +73,21 @@
 "max_gp":80,
 "can_miss":15,
 "ineligible_65":false,
-"p65":0.7327,
+"p65":0.7262,
 "injury":null,
 "awards":{
-"mvp":0.0007,
+"mvp":0.0008,
 "all_nba":{
-"team_1":0.0183,
-"team_2":0.0893,
-"team_3":0.1356,
-"any":0.2432
+"team_1":0.0212,
+"team_2":0.0943,
+"team_3":0.1399,
+"any":0.2554
 },
-"dpoy":0.0004,
+"dpoy":0.0008,
 "all_def":{
-"team_1":0.0261,
-"team_2":0.0452,
-"any":0.0713
+"team_1":0.0291,
+"team_2":0.0476,
+"any":0.0767
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,10 +97,10 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.3966,
-"any":0.3966
+"team_1":0.4079,
+"any":0.4079
 },
-"mip":0.0024
+"mip":0.0027
 },
 "stocks100":2.2,
 "team_drtg":108.7,
@@ -118,7 +118,7 @@
 "ast100":89,
 "tov100":99,
 "dreb100":86,
-"oreb100":37,
+"oreb100":36,
 "blk100":43,
 "stl100":43
 },
@@ -199,7 +199,7 @@
 "id":"3064514",
 "name":"Julius Randle",
 "season":2021,
-"similarity":24,
+"similarity":25,
 "seasons":[
 {
 "season":2020,
@@ -231,7 +231,7 @@
 "id":"4701230",
 "name":"Jalen Johnson",
 "season":2026,
-"similarity":22,
+"similarity":23,
 "seasons":[
 {
 "season":2025,
@@ -251,7 +251,7 @@
 "id":"4432573",
 "name":"Paolo Banchero",
 "season":2025,
-"similarity":22,
+"similarity":23,
 "seasons":[
 {
 "season":2024,

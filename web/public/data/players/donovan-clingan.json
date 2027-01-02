@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
+"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__d8f013551b__6a2507ece9",
-"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
+"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
+"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"5105565",
@@ -59,11 +59,11 @@
 "war":3.1,
 "proj_war":[
 4.5,
-6.9,
+7.0,
 9.6
 ],
 "proj_gp":[
-63,
+62,
 78,
 82
 ],
@@ -73,21 +73,21 @@
 "max_gp":82,
 "can_miss":17,
 "ineligible_65":false,
-"p65":0.8538,
+"p65":0.8497,
 "injury":null,
 "awards":{
-"mvp":0.0004,
+"mvp":0.0,
 "all_nba":{
-"team_1":0.0006,
-"team_2":0.0068,
-"team_3":0.0187,
-"any":0.0261
+"team_1":0.0008,
+"team_2":0.0074,
+"team_3":0.0172,
+"any":0.0254
 },
-"dpoy":0.0095,
+"dpoy":0.0067,
 "all_def":{
-"team_1":0.0858,
-"team_2":0.1381,
-"any":0.2239
+"team_1":0.0819,
+"team_2":0.1354,
+"any":0.2173
 },
 "roy":0.0,
 "all_rookie":{
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0692,
-"any":0.0692
+"team_1":0.0669,
+"any":0.0669
 },
 "mip":0.0002
 },
@@ -112,14 +112,14 @@
 "percentiles":{
 "ts":85,
 "usage100":33,
-"ft_pct":9,
+"ft_pct":8,
 "fg3a_rate":20,
 "fta_rate":47,
 "ast100":30,
 "tov100":36,
 "dreb100":97,
 "oreb100":97,
-"blk100":98,
+"blk100":99,
 "stl100":17
 },
 "team_name":"Trail Blazers",
@@ -167,7 +167,7 @@
 "id":"4433136",
 "name":"Walker Kessler",
 "season":2025,
-"similarity":22,
+"similarity":23,
 "seasons":[
 {
 "season":2024,
@@ -211,7 +211,7 @@
 "id":"3102529",
 "name":"Clint Capela",
 "season":2018,
-"similarity":13,
+"similarity":14,
 "seasons":[
 {
 "season":2017,
@@ -275,7 +275,7 @@
 "id":"3133628",
 "name":"Myles Turner",
 "season":2019,
-"similarity":10,
+"similarity":11,
 "seasons":[
 {
 "season":2018,

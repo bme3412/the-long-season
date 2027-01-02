@@ -2,7 +2,7 @@
 "run":{
 "season":2027,
 "as_of":null,
-"forecast_ts":"2027-01-02T03:47:56.396421+00:00",
+"forecast_ts":"2027-01-02T05:55:39.411419+00:00",
 "n_sims":10000,
 "seed":20262027,
 "replay":false,
@@ -13,8 +13,8 @@
 "replacement":-2.0,
 "pts_per_win":34.24
 },
-"run_id":"2027-01-02__d8f013551b__6a2507ece9",
-"team_run":"2027-01-02T0344Z__cf1debb55a__8d38fdd9d5"
+"run_id":"2027-01-02__4bf2891e0b__6a2507ece9",
+"team_run":"2027-01-02T0554Z__ef08d8fb31__8d38fdd9d5"
 },
 "player":{
 "id":"6478",
@@ -97,8 +97,8 @@
 },
 "smoy":0.0,
 "all_star":{
-"team_1":0.0053,
-"any":0.0053
+"team_1":0.0033,
+"any":0.0033
 },
 "mip":0.0
 },
@@ -114,12 +114,12 @@
 "usage100":31,
 "ft_pct":55,
 "fg3a_rate":51,
-"fta_rate":22,
+"fta_rate":21,
 "ast100":60,
 "tov100":9,
 "dreb100":94,
 "oreb100":84,
-"blk100":65,
+"blk100":64,
 "stl100":8
 },
 "team_name":"Magic",
@@ -203,7 +203,7 @@
 "id":"3213",
 "name":"Al Horford",
 "season":2020,
-"similarity":36,
+"similarity":37,
 "seasons":[
 {
 "season":2019,
@@ -235,7 +235,7 @@
 "id":"609",
 "name":"Dirk Nowitzki",
 "season":2018,
-"similarity":23,
+"similarity":24,
 "seasons":[
 {
 "season":2017,
@@ -255,7 +255,7 @@
 "id":"3206",
 "name":"Marc Gasol",
 "season":2020,
-"similarity":21,
+"similarity":22,
 "seasons":[
 {
 "season":2019,
@@ -275,7 +275,7 @@
 "id":"3449",
 "name":"Kevin Love",
 "season":2023,
-"similarity":18,
+"similarity":19,
 "seasons":[
 {
 "season":2022,
